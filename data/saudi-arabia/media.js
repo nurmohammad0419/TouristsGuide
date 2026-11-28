@@ -4465,5 +4465,14 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "Used with permission",
    "page": ""
   }
+ ],
+ "bajdah-wildlife-reserve": [
+  {
+   "src": "assets/photos/bajdah-wildlife-reserve/1.jpg",
+   "thumb": "assets/photos/bajdah-wildlife-reserve/1-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  }
  ]
 } });
