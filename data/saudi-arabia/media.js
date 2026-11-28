@@ -4456,5 +4456,14 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "CC BY 2.0",
    "page": "https://commons.wikimedia.org/w/index.php?curid=145183673"
   }
+ ],
+ "jabal-al-safinah": [
+  {
+   "src": "assets/photos/jabal-al-safinah/1.jpg",
+   "thumb": "assets/photos/jabal-al-safinah/1-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  }
  ]
 } });
