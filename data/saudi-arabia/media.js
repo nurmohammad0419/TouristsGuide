@@ -4474,5 +4474,42 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "Used with permission",
    "page": ""
   }
+ ],
+ "alqan-heritage-village": [
+  {
+   "src": "assets/photos/alqan-heritage-village/1.jpg",
+   "thumb": "assets/photos/alqan-heritage-village/1-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/alqan-heritage-village/2.jpg",
+   "thumb": "assets/photos/alqan-heritage-village/2-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/alqan-heritage-village/3.jpg",
+   "thumb": "assets/photos/alqan-heritage-village/3-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/alqan-heritage-village/4.jpg",
+   "thumb": "assets/photos/alqan-heritage-village/4-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/alqan-heritage-village/5.jpg",
+   "thumb": "assets/photos/alqan-heritage-village/5-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  }
  ]
 } });

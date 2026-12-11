@@ -877,6 +877,24 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: 'Half day', dress: 'Sturdy shoes, sun protection.', tips: ['Combine with Wadi Al-Disah on the same day trip.']
     },
     {
+      id: 'alqan-heritage-village', name: 'Alqan Heritage Village', nativeName: 'قرية علقان الأثرية',
+      region: 'tabuk', city: 'Alqan', categories: ['heritage', 'archaeology', 'nature'], featured: true,
+      coords: [29.1504, 35.4021],
+      tagline: 'A remote stone-and-mud heritage village in Haql governorate, home to a rare bilingual 5th-century inscription and a winter snow destination.',
+      overview: [
+        'Alqan is a small administrative centre in Haql governorate, about 66 km from Haql city via Road 55 and roughly 180 km from Tabuk city. Its nearby heritage village has traditional houses built from mud and local stone, trimmed with palm trunks and fronds, set among dramatic sandstone canyon walls.',
+        'In June 2024 the Saudi Heritage Commission announced the discovery of a rare bilingual inscription at the site: three lines carved into rock, two in Thamudic script and one in early Arabic script, dated (via letterform analysis) to the 5th century CE. The find offers new scientific insight into the historical overlap between the two writing systems.',
+        'Alqan is also one of the region\'s notable winter destinations, known for snowfall that draws visitors from across Tabuk Province.'
+      ],
+      history: ['Its mud-and-stone houses reflect a traditional Hisma-region building style; the 2024 discovery of a dated bilingual Thamudic/early-Arabic inscription is among the more significant recent epigraphic finds in north-west Saudi Arabia.'],
+      religious: null,
+      highlights: ['Bilingual Thamudic/early-Arabic inscription (5th century CE)', 'Traditional mud-and-stone houses with palm-trunk trim', 'Dramatic sandstone canyon setting', 'Winter snowfall destination'],
+      hours: { summary: 'Open at all times — remote heritage site', details: [], note: 'No visitor facilities on site; a 4x4 is recommended for the approach roads.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'About 66 km from Haql city via Road 55, roughly 180 km from Tabuk city.', transport: 'Car or 4x4; a local guide is recommended for the remote approach.' },
+      bestTime: 'Winter (for snowfall) or October – April generally', duration: '1–2 hours', dress: 'Sturdy shoes, warm layers in winter, sun protection in other seasons.', tips: ['Do not touch or disturb the inscriptions — this is an active Heritage Commission research site.', 'Combine with Haql Castle and Haql Corniche on the same Tabuk coastal trip.']
+    },
+    {
       id: 'haql-castle', name: 'King Abdulaziz Castle, Haql', nativeName: 'قلعة حقل (قلعة الملك عبدالعزيز)',
       region: 'tabuk', city: 'Haql', categories: ['heritage'],
       approx: true, coords: [29.2860, 34.9450],
