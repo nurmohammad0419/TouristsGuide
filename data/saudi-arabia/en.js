@@ -1026,6 +1026,22 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April, late afternoon', duration: '30–45 minutes', dress: 'Comfortable clothes, sun protection.', tips: ['Visit close to sunset for the best light through the crack.', 'Combine with the Tayma oasis sites.']
     },
     {
+      id: 'tarasia-fortress', name: 'Tarasia Fortress', nativeName: 'قلعة طرسية',
+      region: 'tabuk', city: 'Al-Bad\'', categories: ['heritage', 'archaeology'],
+      status: 'check',
+      notice: 'Sourcing for this site is thin — we could not find it described in any heritage-authority or press source. Location is confirmed via Google Maps; please verify access and visiting details locally before planning a trip.',
+      coords: [28.4658, 35.9936],
+      tagline: 'A little-documented desert fortress in Tabuk\'s Al-Bad\' governorate.',
+      overview: ['A fortress site in the Al-Bad\' governorate of Tabuk Province, listed on Google Maps as "Tarasia Fortress" (قلعة طرسية). We could not find it covered in any heritage-authority publication, academic source or press article — treat its history and condition as unconfirmed until verified on the ground.'],
+      history: ['Not documented in any source we could verify; its age, builder and historical role are unknown to us.'],
+      religious: null,
+      highlights: ['Desert fortress ruins (unconfirmed condition)'],
+      hours: { summary: 'Unknown — no public source confirms access or hours', details: [], note: 'Confirm access with a local guide before visiting.' },
+      tickets: { required: false, price: 'Unknown', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Al-Bad\' governorate, Tabuk Province.', transport: 'Car or 4x4; a local guide is recommended.' },
+      bestTime: 'October – April', duration: 'Unknown', dress: 'Sturdy shoes, sun protection.', tips: ['Confirm this site\'s condition and access with a local guide before planning a special trip.']
+    },
+    {
       id: 'qurayyah-archaeological-site', name: 'Qurayyah Archaeological Site', nativeName: 'موقع القريّة الأثري',
       region: 'tabuk', city: 'Tabuk', categories: ['archaeology'],
       approx: true, coords: [28.7833, 36.0167],
