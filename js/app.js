@@ -119,11 +119,37 @@
         <p>${esc(t('footer.about'))}</p>
       </div>
       <div class="footer__col"><h4>${t('nav.countries')}</h4>${CFG.countries.map((c) => c.status === 'live' ? `<a href="#/c/${c.id}">${c.flag} ${esc(c.name)}</a>` : `<span class="muted">${c.flag} ${esc(c.name)} · ${t('common.comingSoon')}</span>`).join('')}</div>
+      <div class="footer__col"><h4>${t('about.title')}</h4><a href="#/about">${t('about.title')}</a><a href="https://github.com/nurmohammad0419/TouristsGuide" target="_blank" rel="noopener">${t('about.contactCta')}</a></div>
       ${links2.length ? `<div class="footer__col"><h4>${t('footer.useful')}</h4>${links2.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>` : ''}
       <div class="footer__bottom"><span>© ${new Date().getFullYear()} TouristsGuide · ${esc(t('footer.made'))}</span><span class="muted">${esc(t('common.photoCredit'))}</span></div>`;
   }
 
   /* ---------------- HOME ---------------- */
+  function renderAbout() {
+    document.title = 'About — TouristsGuide';
+    return `
+      <section class="section" style="padding-top:calc(var(--nav-h, 72px) + 48px)">
+        <div class="container" style="max-width:760px">
+          <span class="eyebrow reveal">${esc(t('about.eyebrow'))}</span>
+          <h1 class="reveal">${esc(t('about.title'))}</h1>
+          <p class="hero__sub reveal" style="margin-bottom:2rem">${esc(t('about.subtitle'))}</p>
+
+          <h2 class="reveal">${esc(t('about.missionTitle'))}</h2>
+          <p class="reveal">${esc(t('about.mission'))}</p>
+
+          <h2 class="reveal">${esc(t('about.approachTitle'))}</h2>
+          <ul class="reveal">${t('about.approach').map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
+
+          <h2 class="reveal">${esc(t('about.scopeTitle'))}</h2>
+          <p class="reveal">${esc(t('about.scope'))}</p>
+
+          <h2 class="reveal">${esc(t('about.contactTitle'))}</h2>
+          <p class="reveal">${esc(t('about.contact'))}</p>
+          <p class="reveal"><a class="btn btn--primary" href="https://github.com/nurmohammad0419/TouristsGuide" target="_blank" rel="noopener">${esc(t('about.contactCta'))} ${icon.arrow}</a></p>
+        </div>
+      </section>`;
+  }
+
   function renderHome() {
     document.title = 'TouristsGuide — Explore Countries, Spot by Spot';
     const live = CFG.countries.find((c) => c.status === 'live');
@@ -757,6 +783,9 @@
         } else {
           app.innerHTML = renderCountry(cid, data); window.scrollTo(0, 0); bindCountry(cid, data);
         }
+      } else if (parts[0] === 'about') {
+        renderChrome(null);
+        app.innerHTML = renderAbout(); window.scrollTo(0, 0);
       } else {
         renderChrome(null);
         app.innerHTML = renderHome(); window.scrollTo(0, 0);

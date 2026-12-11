@@ -92,5 +92,24 @@ window.TG_I18N.en = {
   footer: { useful: 'Useful links',
     about: 'TouristsGuide is an independent travel guide. Content is for planning purposes; always check official sources.',
     made: 'Built with care for travellers.'
+  },
+  about: {
+    title: 'About TouristsGuide',
+    eyebrow: 'An independent travel guide project',
+    subtitle: 'Deep, honest, spot-by-spot travel information — built to help travellers plan with confidence.',
+    missionTitle: 'Our mission',
+    mission: 'TouristsGuide exists to give travellers the depth that most tourism sites skip: not just a name and a photo, but the history, religious significance, how to actually get there, opening hours, ticket details and practical tips for every single spot — including smaller, less-documented destinations that rarely get this level of attention.',
+    approachTitle: 'How we work',
+    approach: [
+      'Every spot is cross-checked against multiple sources (heritage authorities, news coverage, official tourism sites, Wikipedia, and verified visitor-submitted locations) before it is added.',
+      'We never invent facts, coordinates or history. When a detail is uncertain or sourcing is thin, the page says so plainly — marked for a visitor to confirm locally — rather than presenting a guess as fact.',
+      'Photos are either openly licensed (Wikimedia Commons, with full attribution and a link to the source) or contributed directly by travellers who have visited the spot.',
+      'The site is under continuous expansion — new spots, corrected locations and fresh photos are added as they are verified.'
+    ],
+    scopeTitle: 'What\'s covered today',
+    scope: 'Saudi Arabia (all 13 provinces and 139 governorates) and Türkiye, with an interactive Tour Plan wizard for building a visa-aware itinerary. More countries are planned.',
+    contactTitle: 'Get in touch',
+    contact: 'This is an independent, community-built project. If you have a correction, a location to verify, or your own photos to contribute, the best way to reach the project right now is through its GitHub repository.',
+    contactCta: 'View the project on GitHub'
   }
 };
