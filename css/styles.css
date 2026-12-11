@@ -56,6 +56,16 @@
   color-scheme: dark;
 }
 
+/* Saudi Arabia pages pick up a palm-green accent (echoing the national colour)
+   instead of the default gold, everywhere var(--gold)/--accent is used. */
+body[data-country="saudi-arabia"] {
+  --gold: var(--green);
+  --gold-2: #0e7245;
+  --grad: linear-gradient(135deg, #2fbf7e 0%, #0e7245 100%);
+}
+:root[data-theme="light"] body[data-country="saudi-arabia"] { --accent: #0e6e45; }
+:root[data-theme="dark"] body[data-country="saudi-arabia"] { --accent: #3dd68c; }
+
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {

@@ -92,6 +92,7 @@
 
   /* ---------------- Chrome: nav, footer, language, theme ---------------- */
   function renderChrome(country) {
+    if (country) document.body.dataset.country = country; else delete document.body.dataset.country;
     const links = [`<a href="#/" data-nav="home">${t('nav.home')}</a>`];
     CFG.countries.filter((c) => c.status === 'live').forEach((c) => links.push(`<a href="#/c/${c.id}" data-nav="${c.id}">${c.flag} ${esc(c.name)}</a>`));
     if (country) {
