@@ -3341,31 +3341,80 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "maghaer-shuaib": [
   {
-   "src": "assets/photos/maghaer-shuaib/u2.jpg",
-   "thumb": "assets/photos/maghaer-shuaib/u2-sm.jpg",
-   "credit": "Shared by site owner",
-   "license": "",
+   "src": "assets/photos/maghaer-shuaib/1.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/1-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
    "page": ""
   },
   {
-   "src": "assets/photos/maghaer-shuaib/u3.jpg",
-   "thumb": "assets/photos/maghaer-shuaib/u3-sm.jpg",
-   "credit": "Shared by site owner",
-   "license": "",
+   "src": "assets/photos/maghaer-shuaib/2.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/2-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
    "page": ""
   },
   {
-   "src": "assets/photos/maghaer-shuaib/u4.jpg",
-   "thumb": "assets/photos/maghaer-shuaib/u4-sm.jpg",
-   "credit": "Shared by site owner",
-   "license": "",
+   "src": "assets/photos/maghaer-shuaib/3.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/3-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
    "page": ""
   },
   {
-   "src": "assets/photos/maghaer-shuaib/u1.jpg",
-   "thumb": "assets/photos/maghaer-shuaib/u1-sm.jpg",
-   "credit": "Shared by site owner",
-   "license": "",
+   "src": "assets/photos/maghaer-shuaib/4.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/4-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/maghaer-shuaib/5.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/5-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/maghaer-shuaib/6.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/6-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/maghaer-shuaib/7.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/7-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/maghaer-shuaib/8.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/8-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/maghaer-shuaib/9.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/9-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/maghaer-shuaib/10.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/10-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/maghaer-shuaib/11.jpg",
+   "thumb": "assets/photos/maghaer-shuaib/11-sm.jpg",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
    "page": ""
   }
  ],
