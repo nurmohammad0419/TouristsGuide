@@ -90,15 +90,15 @@ window.TG_I18N.en = {
     }
   },
   footer: { useful: 'Useful links',
-    about: 'TouristsGuide is an independent travel guide. Content is for planning purposes; always check official sources.',
+    about: 'GoSpotGuide is an independent travel guide. Content is for planning purposes; always check official sources.',
     made: 'Built with care for travellers.'
   },
   about: {
-    title: 'About TouristsGuide',
+    title: 'About GoSpotGuide',
     eyebrow: 'An independent travel guide project',
     subtitle: 'Deep, honest, spot-by-spot travel information — built to help travellers plan with confidence.',
     missionTitle: 'Our mission',
-    mission: 'TouristsGuide exists to give travellers the depth that most tourism sites skip: not just a name and a photo, but the history, religious significance, how to actually get there, opening hours, ticket details and practical tips for every single spot — including smaller, less-documented destinations that rarely get this level of attention.',
+    mission: 'GoSpotGuide exists to give travellers the depth that most tourism sites skip: not just a name and a photo, but the history, religious significance, how to actually get there, opening hours, ticket details and practical tips for every single spot — including smaller, less-documented destinations that rarely get this level of attention.',
     approachTitle: 'How we work',
     approach: [
       'Every spot is cross-checked against multiple sources (heritage authorities, news coverage, official tourism sites, Wikipedia, and verified visitor-submitted locations) before it is added.',

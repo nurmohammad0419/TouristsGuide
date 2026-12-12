@@ -1,4 +1,4 @@
-/* TouristsGuide — single-page app (no build step, works from file:// and any static host). */
+/* GoSpotGuide — single-page app (no build step, works from file:// and any static host). */
 (function () {
   'use strict';
 
@@ -122,12 +122,12 @@
       <div class="footer__col"><h4>${t('nav.countries')}</h4>${CFG.countries.map((c) => c.status === 'live' ? `<a href="#/c/${c.id}">${c.flag} ${esc(c.name)}</a>` : `<span class="muted">${c.flag} ${esc(c.name)} · ${t('common.comingSoon')}</span>`).join('')}</div>
       <div class="footer__col"><h4>${t('about.title')}</h4><a href="#/about">${t('about.title')}</a><a href="https://github.com/nurmohammad0419/TouristsGuide" target="_blank" rel="noopener">${t('about.contactCta')}</a></div>
       ${links2.length ? `<div class="footer__col"><h4>${t('footer.useful')}</h4>${links2.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>` : ''}
-      <div class="footer__bottom"><span>© ${new Date().getFullYear()} TouristsGuide · ${esc(t('footer.made'))}</span><span class="muted">${esc(t('common.photoCredit'))}</span></div>`;
+      <div class="footer__bottom"><span>© ${new Date().getFullYear()} GoSpotGuide · ${esc(t('footer.made'))}</span><span class="muted">${esc(t('common.photoCredit'))}</span></div>`;
   }
 
   /* ---------------- HOME ---------------- */
   function renderAbout() {
-    document.title = 'About — TouristsGuide';
+    document.title = 'About — GoSpotGuide';
     return `
       <section class="section" style="padding-top:calc(var(--nav-h, 72px) + 48px)">
         <div class="container" style="max-width:760px">
@@ -152,7 +152,7 @@
   }
 
   function renderHome() {
-    document.title = 'TouristsGuide — Explore Countries, Spot by Spot';
+    document.title = 'GoSpotGuide — Explore Countries, Spot by Spot';
     const live = CFG.countries.find((c) => c.status === 'live');
     return `
       <section class="hero hero--home">
@@ -232,7 +232,7 @@
   }
 
   function renderCountry(cid, data) {
-    document.title = `${data.name} Travel Guide — TouristsGuide`;
+    document.title = `${data.name} Travel Guide — GoSpotGuide`;
     const govTotal = data.regions.reduce((a, r) => a + r.governorates.length, 0);
     const countBy = (rid) => data.spots.filter((s) => s.region === rid).length;
     const stats = data.stats.map((s) => (s.label === 'Governorates' ? { ...s, value: govTotal } : s));
@@ -427,7 +427,7 @@
 
   /* ---------------- SPOT ---------------- */
   function renderSpot(cid, data, s) {
-    document.title = `${s.name} — ${data.name} — TouristsGuide`;
+    document.title = `${s.name} — ${data.name} — GoSpotGuide`;
     const r = data.regions.find((x) => x.id === s.region) || {};
     const gal = media(cid, s.id);
     const idx = data.spots.findIndex((x) => x.id === s.id);
@@ -559,7 +559,7 @@
     return { cid, data, P: store.planner[cid], t, esc, cover, img, icon, toast, coverThumb: (c, id) => (media(c, id)[0] || {}).thumb || cover(c, id) };
   }
   function renderPlanPage(cid, data) {
-    document.title = `${t('nav.plan')} — ${data.name} — TouristsGuide`;
+    document.title = `${t('nav.plan')} — ${data.name} — GoSpotGuide`;
     const P = store.planner[cid];
     if (!P) return `<section class="section notfound"><div class="container"><h1>…</h1><p>Planner data not available for this country yet.</p></div></section>`;
     return `

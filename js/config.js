@@ -1,5 +1,5 @@
 /*
- * TouristsGuide configuration
+ * GoSpotGuide configuration
  * ---------------------------------------------------------------
  * HOW TO ADD A NEW LANGUAGE
  *   1. Copy i18n/en.js to i18n/<code>.js and translate the strings.

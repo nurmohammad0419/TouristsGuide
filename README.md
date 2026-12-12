@@ -1,4 +1,4 @@
-# TouristsGuide
+# GoSpotGuide
 
 A travel guide website that covers a country spot by spot. Each country page has:
 

@@ -1,4 +1,4 @@
-/* TouristsGuide — Tour Planner
+/* GoSpotGuide — Tour Planner
  * A step-by-step wizard that turns the country's spot data into a day-by-day itinerary.
  * Loaded by app.js; data comes from data/<country>/plan.js (TG.registerPlanner).
  */
