@@ -174,8 +174,8 @@
       <section class="section">
         <div class="container">
           <div class="section__head reveal"><h2>${t('home.countriesTitle')}</h2><p>${t('home.countriesSub')}</p></div>
-          <div class="country-grid">
-            ${CFG.countries.map((c, i) => c.status === 'live' ? `
+          <div class="country-grid country-grid--live">
+            ${CFG.countries.filter((c) => c.status === 'live').map((c, i) => `
               <a class="country-card country-card--live reveal" style="--d:${i * 60}ms" href="#/c/${c.id}">
                 ${img(c.cover, c.name, 'country-card__img', '', 1280)}
                 <div class="country-card__body">
@@ -183,7 +183,10 @@
                   <h3>${c.flag} ${esc(c.name)}</h3><p>${esc(c.tagline)}</p>
                   <span class="link">${t('common.exploreCountry')} ${icon.arrow}</span>
                 </div>
-              </a>` : `
+              </a>`).join('')}
+          </div>
+          <div class="country-grid country-grid--soon">
+            ${CFG.countries.filter((c) => c.status !== 'live').map((c, i) => `
               <div class="country-card reveal" style="--d:${i * 60}ms">
                 <div class="country-card__flag">${c.flag}</div>
                 <div class="country-card__body"><span class="chip">${t('common.comingSoon')}</span><h3>${esc(c.name)}</h3><p>${esc(c.tagline)}</p></div>
