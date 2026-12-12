@@ -98,9 +98,13 @@ svg { flex-shrink: 0; }
 .nav--solid { background: var(--glass); backdrop-filter: saturate(160%) blur(16px); -webkit-backdrop-filter: saturate(160%) blur(16px); box-shadow: 0 1px 0 var(--border); color: var(--text); }
 .nav__inner { display: flex; align-items: center; gap: 24px; height: 100%; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 1.15rem; letter-spacing: -.01em; }
-.brand b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.brand__mark { display: grid; transition: transform .6s var(--ease); }
-.brand:hover .brand__mark { transform: rotate(90deg); }
+.brand__logo { height: 26px; width: auto; display: block; }
+/* White logo shows by default (matches the transparent nav's white text); the
+   navy logo only takes over once the nav is solid AND the theme is light,
+   the one state where dark text sits on a light bar. */
+.brand__logo--navy { display: none; }
+:root:not([data-theme="dark"]) .nav--solid .brand__logo--navy { display: block; }
+:root:not([data-theme="dark"]) .nav--solid .brand__logo--white { display: none; }
 .nav__links { display: flex; gap: 4px; margin-inline-start: auto; }
 .nav__links a { padding: 8px 14px; border-radius: 999px; font-size: .93rem; font-weight: 500; opacity: .85; transition: background .2s, opacity .2s; }
 .nav__links a:hover, .nav__links a.active { opacity: 1; background: rgba(127, 127, 127, .14); }
