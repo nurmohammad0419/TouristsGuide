@@ -5,6 +5,10 @@
   "scripts": {
     "validate": "node tools/validate.js data/saudi-arabia/en.js data/saudi-arabia/media.js && node tools/validate.js data/turkey/en.js data/turkey/media.js && node tools/plan-check.js",
     "build": "npm run validate && node tools/build.js",
-    "serve": "python3 -m http.server 8080 --directory dist"
+    "serve": "python3 -m http.server 8080 --directory dist",
+    "optimize-images": "node tools/optimize-images.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
   }
 }

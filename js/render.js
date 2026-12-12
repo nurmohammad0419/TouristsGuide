@@ -30,7 +30,9 @@
   function img(src, alt, cls, attrs, width) {
     cls = cls || ''; attrs = attrs || '';
     if (!src) return `<div class="ph ${cls}" aria-hidden="true"></div>`;
-    const small = width && width <= 960 && /^assets\/photos\/.+\.jpg$/.test(src) && !/-sm\.jpg$/.test(src) ? src.replace(/\.jpg$/, '-sm.jpg') : src;
+    // Local photos have a small version: name.<ext> -> name-sm.<ext> (used for cards, popups, search).
+    const m = width && width <= 960 && /^assets\/photos\/.+\.(jpe?g|webp)$/i.exec(src);
+    const small = m && !/-sm\.(jpe?g|webp)$/i.test(src) ? src.replace(/\.(jpe?g|webp)$/i, (e) => `-sm${e}`) : src;
     return `<img class="${cls}" src="/${esc(small)}" ${small !== src ? `data-full="/${esc(src)}"` : ''} alt="${esc(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="TG_imgErr(this)" ${attrs}>`;
   }
   const mapsUrl = (c) => `https://www.google.com/maps/search/?api=1&query=${c[0]},${c[1]}`;
@@ -427,7 +429,7 @@
               <li>${icon.cal}<div><small>${t('spot.bestTime')}</small><b>${esc(s.bestTime)}</b></div></li>
               <li>${icon.pin}<div><small>${t('spot.location')}</small><b>${esc(s.city)}, ${esc(r.name)}</b>${s.approx ? `<em class="approx">${t('spot.approxLocation')}</em>` : ''}</div></li>
             </ul>
-            ${T.links && T.links[0] ? `<a class="btn btn--primary btn--block" href="${esc(T.links[0].url)}" target="_blank" rel="noopener">${icon.ticket} ${T.required ? t('common.bookNow') : esc(T.links[0].label)}</a>` : ''}
+            ${T.links && T.links[0] ? `<a class="btn btn--primary btn--block" href="${esc(T.links[0].url)}" target="_blank" rel="noopener noreferrer sponsored">${icon.ticket} ${T.required ? t('common.bookNow') : esc(T.links[0].label)}</a>` : ''}
             <a class="btn btn--ghost btn--block" href="${mapsUrl(s.coords)}" target="_blank" rel="noopener">${icon.pin} ${t('common.openMap')}</a>
             <button class="btn btn--ghost btn--block" data-share>${icon.share} ${t('common.copyLink')}</button>
             <button class="btn btn--ghost btn--block" data-bookmark="${esc(saveKey)}" aria-pressed="false"><span class="bm-ic">${icon.bookmark}</span> ${t('common.saveSpot')}</button>
@@ -462,7 +464,7 @@
                 <div class="visit__row"><span>${t('spot.price')}</span><b>${esc(T.price)}</b></div>
                 <h4>${t('spot.howToBook')}</h4>
                 <ol class="steps">${T.how.map((h) => `<li>${esc(h)}</li>`).join('')}</ol>
-                ${T.links && T.links.length ? `<div class="btn-row">${T.links.map((l) => `<a class="btn btn--primary btn--sm" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ${icon.ext}</a>`).join('')}</div>` : ''}
+                ${T.links && T.links.length ? `<div class="btn-row">${T.links.map((l) => `<a class="btn btn--primary btn--sm" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer sponsored">${esc(l.label)} ${icon.ext}</a>`).join('')}</div>` : ''}
               </div>
             </div>
             <p class="note">⚠️ ${esc(t('common.disclaimer'))}</p>`)}

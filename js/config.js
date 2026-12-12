@@ -29,7 +29,7 @@ window.TG_CONFIG = {
       region: 'Middle East',
       status: 'live',
       tagline: 'Holy cities, Nabataean tombs, coral seas and endless dunes.',
-      cover: 'assets/photos/hegra/1.jpg'
+      cover: 'assets/photos/hegra/1.webp'
     },
     {
       id: 'turkey',
@@ -38,7 +38,7 @@ window.TG_CONFIG = {
       region: 'Europe / Asia',
       status: 'live',
       tagline: 'Two continents, ten thousand years of cities, and a coastline that never ends.',
-      cover: 'assets/photos/cappadocia-goreme/e1.jpg'
+      cover: 'assets/photos/cappadocia-goreme/e1.webp'
     },
     { id: 'egypt', name: 'Egypt', flag: '🇪🇬', region: 'Africa', status: 'soon', tagline: 'Pharaohs, the Nile and the Red Sea.' },
     { id: 'malaysia', name: 'Malaysia', flag: '🇲🇾', region: 'Southeast Asia', status: 'soon', tagline: 'Rainforests, islands and skylines.' },

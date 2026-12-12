@@ -400,8 +400,8 @@
         </div>
         ${((P.visa || {}).qualifyingDocs || {}).label ? `<label class="choice choice--sm ${s.visaHolder ? 'on' : ''}"><input type="checkbox" name="visaHolder" ${s.visaHolder ? 'checked' : ''}><span><b>${esc(t('plan.visaHolderHave', { doc: P.visa.qualifyingDocs.label }))}</b></span></label>` : ''}
         ${v ? `<div class="verdict verdict--${v.level}"><b>${v.level === 'ok' ? '✅' : '⚠️'} ${esc(v.title)}</b><p>${esc(v.text)}</p>
-          ${v.link ? `<a class="btn btn--sm btn--primary" href="${v.link}" target="_blank" rel="noopener">${v.kind === 'exempt' ? t('plan.checkPortal') : v.level === 'ok' ? t('plan.applyEvisa') : t('plan.checkPortal')}</a>` : ''}
-          ${v.nusukLink && s.religion === 'muslim' ? `<a class="btn btn--sm btn--ghost" href="${v.nusukLink}" target="_blank" rel="noopener">${esc((faithOf(P) || {}).permitLabel || t('plan.nusukUmrah'))}</a>` : ''}
+          ${v.link ? `<a class="btn btn--sm btn--primary" href="${v.link}" target="_blank" rel="noopener noreferrer sponsored">${v.kind === 'exempt' ? t('plan.checkPortal') : v.level === 'ok' ? t('plan.applyEvisa') : t('plan.checkPortal')}</a>` : ''}
+          ${v.nusukLink && s.religion === 'muslim' ? `<a class="btn btn--sm btn--ghost" href="${v.nusukLink}" target="_blank" rel="noopener noreferrer sponsored">${esc((faithOf(P) || {}).permitLabel || t('plan.nusukUmrah'))}</a>` : ''}
           <small class="muted">${t('plan.visaDisclaimer')} (${esc(P.reviewed)}${(P.visa || {}).source ? ' · ' + esc(P.visa.source) : ''})</small></div>` : ''}`, !!s.nat));
       if (s.nat && faithOf(P)) out.push(step(n++, t('plan.q.religion'), `<div class="choices">
         ${choice('religion', 'muslim', t('plan.muslim'), '🕋', s.religion, esc((faithOf(P) || {}).muslimSub || ''))}
@@ -586,9 +586,9 @@
               <small>${esc(x.city)} · ${esc(r.name || '')}</small>
               <div class="tags">${x.muslimsOnly ? `<span class="tag tag--g">☪️ ${t('common.muslimsOnly')}</span>` : ''}${x.muslimSite && !x.muslimsOnly ? `<span class="tag tag--s">🕌 ${t('common.muslimSite')}</span>` : ''}${x.unesco ? `<span class="tag tag--b">🏛️ ${t('common.unesco')}</span>` : ''}${x.status === 'check' ? `<span class="tag tag--o">⚠️ ${t('common.checkStatus')}</span>` : ''}${s.ad.includes(x.id) ? `<span class="tag tag--p">➕ ${t('plan.addedByYou')}</span>` : ''}</div>
               <div class="pitem__meta"><span>${icon.clock} ${esc((x.hours && x.hours.summary) || '')}</span></div>
-              <div class="pitem__meta"><span class="pill pill--${cls}">${icon.ticket} ${tk.required === true ? t('common.required') : tk.required === 'partial' ? t('common.partly') : t('common.notRequired')}${tk.price ? ' · ' + esc(tk.price.split('(')[0].trim().slice(0, 40)) : ''}</span>${tk.links && tk.links[0] && tk.required ? `<a class="link" href="${esc(tk.links[0].url)}" target="_blank" rel="noopener">${t('common.bookNow')} ${icon.ext}</a>` : ''}${x.duration ? `<span>⏱ ${esc(x.duration)}</span>` : ''}</div>${ctrl(x.id, d)}</div></li>`;
+              <div class="pitem__meta"><span class="pill pill--${cls}">${icon.ticket} ${tk.required === true ? t('common.required') : tk.required === 'partial' ? t('common.partly') : t('common.notRequired')}${tk.price ? ' · ' + esc(tk.price.split('(')[0].trim().slice(0, 40)) : ''}</span>${tk.links && tk.links[0] && tk.required ? `<a class="link" href="${esc(tk.links[0].url)}" target="_blank" rel="noopener noreferrer sponsored">${t('common.bookNow')} ${icon.ext}</a>` : ''}${x.duration ? `<span>⏱ ${esc(x.duration)}</span>` : ''}</div>${ctrl(x.id, d)}</div></li>`;
           }
-          return `<li class="pitem pitem--${it.type}"><span class="pitem__icon">${it.type === 'free' ? '🌴' : '🧭'}</span><div><p>${esc(it.text)}</p>${it.url ? `<a class="link" href="${esc(it.url)}" target="_blank" rel="noopener">${t('plan.bookTransport')} ${icon.ext}</a>` : ''}${it.alt && it.alt.length ? `<small class="muted">${t('plan.alternatives')}: ${it.alt.map(esc).join(' · ')}</small>` : ''}</div></li>`;
+          return `<li class="pitem pitem--${it.type}"><span class="pitem__icon">${it.type === 'free' ? '🌴' : '🧭'}</span><div><p>${esc(it.text)}</p>${it.url ? `<a class="link" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer sponsored">${t('plan.bookTransport')} ${icon.ext}</a>` : ''}${it.alt && it.alt.length ? `<small class="muted">${t('plan.alternatives')}: ${it.alt.map(esc).join(' · ')}</small>` : ''}</div></li>`;
         }).join('')}</ol>
       </article>`;
     }).join('');
@@ -600,8 +600,8 @@
         ${stayList.map((st) => `<div class="pstay__row"><div class="pstay__head"><b>${esc(st.city)}</b><span>${st.nights} ${t('plan.nights')} · ${fmtDate(st.from)} → ${fmtDate(st.to)}</span></div>
           <p>${esc(P.stay[st.city] || P.stay.default)}</p>
           <div class="pstay__foot"><span class="pill pill--info">≈ ${sar(st.rate[0])} – ${sar(st.rate[1])} ${t('plan.perRoomNight')}</span>
-          ${(() => { if (!PT || !PT.hotels) return ''; const cc = (PT.cityCodes || {})[st.city] || (P.hubs[st.prov] || {}).airport || ''; return cc ? `<a class="btn btn--sm btn--primary" href="${esc(fillUrl(PT.hotels, { citycode: cc, checkin: fmtShort(st.from), checkout: fmtShort(st.to), adults: bud.ppl, rooms: st.rooms }))}" target="_blank" rel="noopener">${t('plan.bookOn')} ${esc(PT.name)} ${icon.ext}</a>` : ''; })()}
-          <a class="btn btn--sm btn--ghost" href="https://www.booking.com/searchresults.html?ss=${encodeURIComponent(st.city + ', ' + data.name)}&checkin=${fmtShort(st.from)}&checkout=${fmtShort(st.to)}&group_adults=${bud.ppl}&no_rooms=${st.rooms}" target="_blank" rel="noopener">${t('plan.searchHotels')} ${icon.ext}</a>
+          ${(() => { if (!PT || !PT.hotels) return ''; const cc = (PT.cityCodes || {})[st.city] || (P.hubs[st.prov] || {}).airport || ''; return cc ? `<a class="btn btn--sm btn--primary" href="${esc(fillUrl(PT.hotels, { citycode: cc, checkin: fmtShort(st.from), checkout: fmtShort(st.to), adults: bud.ppl, rooms: st.rooms }))}" target="_blank" rel="noopener noreferrer sponsored">${t('plan.bookOn')} ${esc(PT.name)} ${icon.ext}</a>` : ''; })()}
+          <a class="btn btn--sm btn--ghost" href="https://www.booking.com/searchresults.html?ss=${encodeURIComponent(st.city + ', ' + data.name)}&checkin=${fmtShort(st.from)}&checkout=${fmtShort(st.to)}&group_adults=${bud.ppl}&no_rooms=${st.rooms}" target="_blank" rel="noopener noreferrer sponsored">${t('plan.searchHotels')} ${icon.ext}</a>
           <a class="link" href="https://www.google.com/maps/search/hotels+in+${encodeURIComponent(st.city + ' ' + data.name)}" target="_blank" rel="noopener">${icon.pin} ${t('common.openMap')}</a></div></div>`).join('')}
         ${PT ? `<p class="note">✈️ ${t('plan.partnerNote').replace('{name}', esc(PT.name))}</p>` : ''}
       </section>` : '';
@@ -658,7 +658,7 @@
           <aside class="presult__side">
             ${verdict ? `<div class="glass-card verdict verdict--${verdict.level}"><h3>${t('plan.visaStatus')}</h3><b>${verdict.level === 'ok' ? '✅' : '⚠️'} ${esc(verdict.title)}</b></div>` : ''}
             ${budgetHtml}
-            <div class="glass-card"><h3>📋 ${t('plan.bookings')}</h3>${bookings.length ? `<ul class="plist">${bookings.map((b) => `<li><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.label)} ${icon.ext}</a></li>`).join('')}</ul>` : `<p class="muted">${t('plan.noBookings')}</p>`}</div>
+            <div class="glass-card"><h3>📋 ${t('plan.bookings')}</h3>${bookings.length ? `<ul class="plist">${bookings.map((b) => `<li><a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer sponsored">${esc(b.label)} ${icon.ext}</a></li>`).join('')}</ul>` : `<p class="muted">${t('plan.noBookings')}</p>`}</div>
             <div class="glass-card"><h3>🧳 ${t('plan.documents')}</h3><ul class="plist plist--check">${docs.map((d) => `<li>${esc(d)}</li>`).join('')}</ul></div>
             <div class="glass-card"><h3>💡 ${t('plan.tips')}</h3><ul class="plist">${tips.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
             <p class="note">⚠️ ${esc(t('common.disclaimer'))}</p>

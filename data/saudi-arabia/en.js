@@ -21,7 +21,7 @@ TG.registerCountry('saudi-arabia', 'en', {
   regionLabelPlural: 'Provinces',
   flag: '🇸🇦',
   tagline: 'From the two holiest sites in Islam to Nabataean tombs, coral reefs and the Empty Quarter.',
-  heroImage: 'assets/photos/hegra/1.jpg',
+  heroImage: 'assets/photos/hegra/1.webp',
 
   intro: [
     'Saudi Arabia occupies most of the Arabian Peninsula and is the largest country in the Middle East. It is the birthplace of Islam and home to its two holiest cities, Makkah and Madinah, which receive millions of pilgrims every year.',

@@ -37,7 +37,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612122130'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612122230'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -113,8 +113,9 @@
   };
   function img(src, alt, cls = '', attrs = '', width) {
     if (!src) return `<div class="ph ${cls}" aria-hidden="true"></div>`;
-    // Local photos have a small version: name.jpg -> name-sm.jpg (used for cards, popups, search).
-    const small = width && width <= 960 && /^assets\/photos\/.+\.jpg$/.test(src) && !/-sm\.jpg$/.test(src) ? src.replace(/\.jpg$/, '-sm.jpg') : src;
+    // Local photos have a small version: name.<ext> -> name-sm.<ext> (used for cards, popups, search).
+    const m = width && width <= 960 && /^assets\/photos\/.+\.(jpe?g|webp)$/i.exec(src);
+    const small = m && !/-sm\.(jpe?g|webp)$/i.test(src) ? src.replace(/\.(jpe?g|webp)$/i, (e) => `-sm${e}`) : src;
     return `<img class="${cls}" src="/${esc(small)}" ${small !== src ? `data-full="/${esc(src)}"` : ''} alt="${esc(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="TG_imgErr(this)" ${attrs}>`;
   }
   const mapsUrl = (c) => `https://www.google.com/maps/search/?api=1&query=${c[0]},${c[1]}`;
