@@ -24,7 +24,7 @@
   }
 
   function readState() {
-    const q = (location.hash.split('?')[1] || '');
+    const q = location.search.slice(1);
     const p = new URLSearchParams(q);
     const s = {
       origin: p.get('o') || '', nat: p.get('n') || '', res: p.get('r') || '', visaHolder: p.get('vh') === '1',
@@ -42,8 +42,7 @@
     put('o', s.origin); put('n', s.nat); put('r', s.res); if (s.visaHolder) p.set('vh', '1');
     put('f', s.religion); put('from', s.from); put('to', s.to); put('g', s.group); put('tr', s.transport); if (s.idp) p.set('idp', '1');
     put('a', s.airport); put('st', s.style); put('ex', s.ex.join(',')); put('bl', s.bl); put('fr', s.fr); put('ppl', s.ppl); put('ord', s.ord.join(',')); put('mv', Object.entries(s.mv).map(([k, v]) => k + ':' + v).join(',')); put('ad', s.ad.join(',')); put('x', s.extras.join(',')); put('cp', s.curProv); put('dp', s.dest.join(',')); put('car', s.car);
-    const base = location.hash.split('?')[0];
-    history.replaceState(null, '', base + '?' + p.toString());
+    history.replaceState(null, '', location.pathname + '?' + p.toString());
   }
 
   /* ---------------- Visa logic ---------------- */
@@ -581,8 +580,8 @@
           if (it.type === 'spot') {
             const x = spot(it.id); const r = data.regions.find((z) => z.id === x.region) || {};
             const tk = x.tickets || {}; const cls = tk.required === true ? 'warn' : tk.required === 'partial' ? 'info' : 'ok';
-            return `<li class="pitem pitem--spot"><a href="#/c/${cid}/spot/${x.id}" class="pitem__thumb">${img(cover(cid, x.id), x.name, '', '', 330)}</a>
-              <div class="pitem__body"><div class="pitem__top"><a href="#/c/${cid}/spot/${x.id}"><b>${esc(x.name)}</b></a>
+            return `<li class="pitem pitem--spot"><a href="/${cid}/${x.id}/" class="pitem__thumb">${img(cover(cid, x.id), x.name, '', '', 330)}</a>
+              <div class="pitem__body"><div class="pitem__top"><a href="/${cid}/${x.id}/"><b>${esc(x.name)}</b></a>
                 <button class="pitem__rm" data-rm="${x.id}" title="${esc(t('plan.removeHint'))}" aria-label="${esc(t('plan.remove'))}">✕ <span>${t('plan.remove')}</span></button></div>
               <small>${esc(x.city)} · ${esc(r.name || '')}</small>
               <div class="tags">${x.muslimsOnly ? `<span class="tag tag--g">☪️ ${t('common.muslimsOnly')}</span>` : ''}${x.muslimSite && !x.muslimsOnly ? `<span class="tag tag--s">🕌 ${t('common.muslimSite')}</span>` : ''}${x.unesco ? `<span class="tag tag--b">🏛️ ${t('common.unesco')}</span>` : ''}${x.status === 'check' ? `<span class="tag tag--o">⚠️ ${t('common.checkStatus')}</span>` : ''}${s.ad.includes(x.id) ? `<span class="tag tag--p">➕ ${t('plan.addedByYou')}</span>` : ''}</div>
@@ -647,7 +646,7 @@
         <div class="presult__head reveal">
           <div><span class="eyebrow">${t('plan.yourPlan')}</span><h2>${s.days} ${t('plan.daysIn')} ${esc(data.name)}</h2>
             <p class="muted">${fmtDate(s.fromDate)} → ${fmtDate(s.toDate)} · ${t('plan.' + s.group)} · ${t('plan.' + s.style)} · ${allSpots.length} ${t('common.spots')}</p></div>
-          <div class="btn-row"><button class="btn btn--ghost btn--sm" data-plan-copy>${icon.share} ${t('common.copyLink')}</button><button class="btn btn--primary btn--sm" data-plan-print>🖨️ ${t('plan.print')}</button></div>
+          <div class="btn-row"><button class="btn btn--ghost btn--sm" data-plan-copy>${icon.share} ${t('common.copyLink')}</button><a class="btn btn--ghost btn--sm" data-plan-whatsapp href="#" target="_blank" rel="noopener">💬 ${t('plan.whatsapp')}</a><button class="btn btn--primary btn--sm" data-plan-print>🖨️ ${t('plan.print')}</button></div>
         </div>
         <div class="pstats reveal">
           <div><b>${s.days}</b><span>${t('plan.statDays')}</span></div><div><b>${allSpots.length}</b><span>${t('plan.statSpots')}</span></div><div><b>${cities.length}</b><span>${t('plan.statCities')}</span></div><div><b>${bookings.length}</b><span>${t('plan.statBookings')}</span></div>
@@ -716,6 +715,19 @@
     if (copy) copy.addEventListener('click', () => { const u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.resolve()).then(() => ctx.toast(ctx.t('common.copied'))); });
     const pr = root.querySelector('[data-plan-print]');
     if (pr) pr.addEventListener('click', () => window.print());
+    const wa = root.querySelector('[data-plan-whatsapp]');
+    if (wa) wa.addEventListener('click', (e) => {
+      e.preventDefault();
+      const data = ctx.data, days = ctx.days || [];
+      const spot = (id) => data.spots.find((x) => x.id === id);
+      const names = days.flatMap((d) => d.items.filter((i) => i.type === 'spot').map((i) => spot(i.id))).filter(Boolean).map((x) => x.name.split(' — ')[0].split('(')[0].trim());
+      const top = names.slice(0, 5);
+      const extra = names.length > top.length ? ` +${names.length - top.length} more` : '';
+      const dateLine = s.fromDate && s.toDate ? `📅 ${s.fromDate.toLocaleDateString(undefined, { day: 'numeric', month: 'short' })} → ${s.toDate.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}\n` : '';
+      const lines = [`🗺️ My ${s.days}-day ${data.name} tour plan`, dateLine + `📍 ${top.join(', ')}${extra}`, location.href];
+      wa.href = 'https://wa.me/?text=' + encodeURIComponent(lines.join('\n\n'));
+      window.open(wa.href, '_blank', 'noopener');
+    });
   }
 
   window.TG_PLANNER = { render, bind };

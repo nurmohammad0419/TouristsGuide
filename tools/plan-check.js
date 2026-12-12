@@ -7,7 +7,7 @@ function render(cid, query) {
   global.TG = { registerCountry:(id,l,d)=>{store.countries[id]=d;}, registerMedia:()=>{}, registerPlanner:(id,p)=>{store.planner[id]=p;} };
   new Function(fs.readFileSync(`data/${cid}/en.js`,'utf8'))();
   new Function(fs.readFileSync(`data/${cid}/plan.js`,'utf8'))();
-  global.location = { hash: `#/c/${cid}/plan?${query}` };
+  global.location = { pathname: `/${cid}/plan/`, search: `?${query}`, hash: '' };
   new Function(fs.readFileSync('js/planner.js','utf8'))();
   const ctx = { cid, data: store.countries[cid], P: store.planner[cid], t:(k)=>k, esc:(x)=>String(x==null?'':x),
     icon: new Proxy({}, { get: () => '' }), img: () => '', cover: () => '', coverThumb: () => '', toast(){} };
