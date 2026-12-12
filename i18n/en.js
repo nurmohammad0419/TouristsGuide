@@ -13,6 +13,7 @@ window.TG_I18N.en = {
     muslimsOnly: 'Muslims only', muslimSite: 'Muslim sacred site', photos: 'photos', photoCredit: 'Photos are openly licensed — open any photo to see its author, licence and source',
     lastReviewed: 'Information last reviewed', disclaimer: 'Opening hours, prices and booking rules change often — always confirm on the official link before you travel.',
     showAll: 'Show all', showLess: 'Show less', copyLink: 'Copy link', copied: 'Link copied!', km2: 'km²', grid: 'Grid', list: 'List',
+    saveSpot: 'Save to my trip', savedSpots: 'Saved spots', addedToSaved: 'Added to your saved spots', removedFromSaved: 'Removed from saved spots', noSavedSpots: 'No saved spots yet. Tap the bookmark icon on any spot to shortlist it here.',
     prev: 'Previous', next: 'Next'
   },
   home: {
@@ -43,7 +44,7 @@ window.TG_I18N.en = {
     ticketRequired: 'Advance booking', price: 'Price', howToBook: 'How to book', gettingThere: 'How to get there',
     nearestAirport: 'Nearest airport', byRoad: 'By road', publicTransport: 'Public transport', tips: 'Travel tips',
     bestTime: 'Best time to visit', duration: 'Time needed', dressCode: 'Dress code & etiquette', location: 'Location',
-    morePlaces: 'More places in', related: 'You may also like', quickInfo: 'Quick info', links: 'Useful links',
+    morePlaces: 'More places in', related: 'You may also like', nearby: 'Nearby spots', quickInfo: 'Quick info', links: 'Useful links',
     nonMuslimNote: 'Access note', noticeTitle: 'Important notice', approxLocation: 'Map pin shows the approximate area'
   },
   plan: {

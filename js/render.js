@@ -34,6 +34,19 @@
     return `<img class="${cls}" src="/${esc(small)}" ${small !== src ? `data-full="/${esc(src)}"` : ''} alt="${esc(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="TG_imgErr(this)" ${attrs}>`;
   }
   const mapsUrl = (c) => `https://www.google.com/maps/search/?api=1&query=${c[0]},${c[1]}`;
+  function haversine(a, b) {
+    const R = 6371, r = Math.PI / 180;
+    const h = Math.sin((b[0] - a[0]) * r / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin((b[1] - a[1]) * r / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(h));
+  }
+  function nearbySpots(data, s, n) {
+    if (!s.coords) return [];
+    return data.spots
+      .filter((x) => x.id !== s.id && x.coords)
+      .map((x) => ({ s: x, d: haversine(s.coords, x.coords) }))
+      .sort((a, b) => a.d - b.d)
+      .slice(0, n || 5);
+  }
   const ticketLabel = (r, t) => r === true ? t('common.required') : r === 'partial' ? t('common.partly') : t('common.notRequired');
   const ticketClass = (r) => r === true ? 'warn' : r === 'partial' ? 'info' : 'ok';
   const icon = {
@@ -47,7 +60,9 @@
     bus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 21v-3M16 21v-3"/></svg>',
     ext: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>',
     arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
-    share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>'
+    share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>',
+    bookmark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4V3z"/></svg>',
+    bookmarkFill: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4V3z"/></svg>'
   };
 
   // Clean, SEO-friendly paths. Country ids ('saudi-arabia', 'turkey') are
@@ -158,34 +173,38 @@
     return { title: 'GoSpotGuide — Explore Countries, Spot by Spot', description: t('home.subtitle'), html };
   }
 
-  function spotCard(ctx, cid, data, s, i) {
+  function spotCard(ctx, cid, data, s, i, distKm) {
     const { t, esc, img, icon, cover, url, ticketClass } = ctx;
     i = i || 0;
     const r = data.regions.find((x) => x.id === s.region) || {};
     const cats = s.categories.map((c) => data.categories[c]).filter(Boolean);
+    const key = `${cid}:${s.id}`;
     return `
-      <a class="spot-card reveal" style="--d:${(i % 6) * 50}ms" href="${url.spot(cid, s.id)}" data-id="${s.id}">
-        <div class="spot-card__media">
-          ${img(cover(cid, s.id), s.name, 'spot-card__img', '', 960)}
-          <div class="spot-card__badges">
-            ${s.unesco ? `<span class="badge badge--unesco">${t('common.unesco')}</span>` : ''}
-            ${s.muslimsOnly ? `<span class="badge badge--muslim">${t('common.muslimsOnly')}</span>` : ''}
-            ${s.muslimSite && !s.muslimsOnly ? `<span class="badge badge--site">🕌 ${t('common.muslimSite')}</span>` : ''}
-            ${s.status === 'closed' ? `<span class="badge badge--closed">⛔ ${t('common.closed')}</span>` : ''}
-            ${s.status === 'check' ? `<span class="badge badge--check">⚠️ ${t('common.checkStatus')}</span>` : ''}
+      <div class="spot-card reveal" style="--d:${(i % 6) * 50}ms">
+        <button class="spot-card__save" data-bookmark="${esc(key)}" aria-pressed="false" aria-label="${esc(t('common.saveSpot'))}"><span class="bm-ic">${icon.bookmark}</span></button>
+        <a class="spot-card__link" href="${url.spot(cid, s.id)}" data-id="${s.id}">
+          <div class="spot-card__media">
+            ${img(cover(cid, s.id), s.name, 'spot-card__img', '', 960)}
+            <div class="spot-card__badges">
+              ${s.unesco ? `<span class="badge badge--unesco">${t('common.unesco')}</span>` : ''}
+              ${s.muslimsOnly ? `<span class="badge badge--muslim">${t('common.muslimsOnly')}</span>` : ''}
+              ${s.muslimSite && !s.muslimsOnly ? `<span class="badge badge--site">🕌 ${t('common.muslimSite')}</span>` : ''}
+              ${s.status === 'closed' ? `<span class="badge badge--closed">⛔ ${t('common.closed')}</span>` : ''}
+              ${s.status === 'check' ? `<span class="badge badge--check">⚠️ ${t('common.checkStatus')}</span>` : ''}
+            </div>
+            <span class="spot-card__cat">${cats.map((c) => c.icon).join(' ')}</span>
           </div>
-          <span class="spot-card__cat">${cats.map((c) => c.icon).join(' ')}</span>
-        </div>
-        <div class="spot-card__body">
-          <span class="spot-card__loc">${icon.pin} ${esc(s.city)} · ${esc(r.name || '')}</span>
-          <h3>${esc(s.name)}</h3>
-          <p>${esc(s.tagline)}</p>
-          <div class="spot-card__meta">
-            <span title="${t('spot.hours')}">${icon.clock} ${esc(s.hours.summary.split(';')[0].split('(')[0].trim().slice(0, 34))}</span>
-            <span class="pill pill--${ticketClass(s.tickets.required)}">${icon.ticket} ${esc(s.tickets.price.split('(')[0].split('·')[0].trim().slice(0, 22))}</span>
+          <div class="spot-card__body">
+            <span class="spot-card__loc">${icon.pin} ${esc(s.city)} · ${esc(r.name || '')}</span>
+            <h3>${esc(s.name)}</h3>
+            <p>${esc(s.tagline)}</p>
+            <div class="spot-card__meta">
+              <span title="${t('spot.hours')}">${icon.clock} ${esc(s.hours.summary.split(';')[0].split('(')[0].trim().slice(0, 34))}</span>
+              ${typeof distKm === 'number' ? `<span class="pill pill--info">${icon.pin} ${distKm < 1 ? Math.round(distKm * 1000) + ' m' : distKm.toFixed(distKm < 10 ? 1 : 0) + ' km'}</span>` : `<span class="pill pill--${ticketClass(s.tickets.required)}">${icon.ticket} ${esc(s.tickets.price.split('(')[0].split('·')[0].trim().slice(0, 22))}</span>`}
+            </div>
           </div>
-        </div>
-      </a>`;
+        </a>
+      </div>`;
   }
 
   function renderCountry(ctx, cid, data) {
@@ -369,9 +388,9 @@
     const idx = data.spots.findIndex((x) => x.id === s.id);
     const prev = data.spots[(idx - 1 + data.spots.length) % data.spots.length];
     const next = data.spots[(idx + 1) % data.spots.length];
-    const related = data.spots.filter((x) => x.region === s.region && x.id !== s.id).slice(0, 3);
-    const more = related.length < 3 ? data.spots.filter((x) => x.region !== s.region && x.featured && x.id !== s.id).slice(0, 3 - related.length) : [];
+    const nearby = nearbySpots(data, s, 5);
     const T = s.tickets;
+    const saveKey = `${cid}:${s.id}`;
     const sec = (id, title, body, cls) => body ? `<section class="block ${cls || ''} reveal" id="b-${id}"><h2>${title}</h2>${body}</section>` : '';
     const paras = (arr) => (arr && arr.length ? arr.map((p) => `<p>${esc(p)}</p>`).join('') : '');
     const toc = [['overview', t('spot.overview')], ['history', t('spot.history')], s.religious && ['religious', t('spot.religious')], ['highlights', t('spot.highlights')], gal.length && ['gallery', t('spot.gallery')], ['visiting', t('spot.visiting')], ['getting', t('spot.gettingThere')], ['tips', t('spot.tips')]].filter(Boolean);
@@ -411,6 +430,7 @@
             ${T.links && T.links[0] ? `<a class="btn btn--primary btn--block" href="${esc(T.links[0].url)}" target="_blank" rel="noopener">${icon.ticket} ${T.required ? t('common.bookNow') : esc(T.links[0].label)}</a>` : ''}
             <a class="btn btn--ghost btn--block" href="${mapsUrl(s.coords)}" target="_blank" rel="noopener">${icon.pin} ${t('common.openMap')}</a>
             <button class="btn btn--ghost btn--block" data-share>${icon.share} ${t('common.copyLink')}</button>
+            <button class="btn btn--ghost btn--block" data-bookmark="${esc(saveKey)}" aria-pressed="false"><span class="bm-ic">${icon.bookmark}</span> ${t('common.saveSpot')}</button>
           </div>
           <nav class="toc glass-card" aria-label="On this page">
             ${toc.map(([id, l]) => `<button data-to="b-${id}">${esc(l)}</button>`).join('')}
@@ -467,12 +487,12 @@
         </article>
       </div>
 
-      <section class="section section--alt">
+      ${nearby.length ? `<section class="section section--alt">
         <div class="container">
-          <div class="section__head reveal"><h2>${related.length ? `${t('spot.morePlaces')} ${esc(r.name)}` : t('spot.related')}</h2></div>
-          <div class="spot-grid">${related.concat(more).map((x, i) => spotCard(ctx, cid, data, x, i)).join('')}</div>
+          <div class="section__head reveal"><h2>${t('spot.nearby')}</h2></div>
+          <div class="spot-grid">${nearby.map((n, i) => spotCard(ctx, cid, data, n.s, i, n.d)).join('')}</div>
         </div>
-      </section>`;
+      </section>` : ''}`;
     const descSrc = (s.overview && s.overview[0]) || s.tagline;
     return { title: `${s.name} — ${data.name} — GoSpotGuide`, description: descSrc, html };
   }
@@ -516,5 +536,5 @@
     return { title: `${t('nav.plan')} — ${data.name} — GoSpotGuide`, description: t('plan.subtitle'), html };
   }
 
-  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, renderAbout, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
+  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, renderAbout, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
 });

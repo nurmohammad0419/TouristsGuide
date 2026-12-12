@@ -37,7 +37,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612122010'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612122130'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -57,6 +57,50 @@
     await store.loading[key];
     return store.countries[key] || store.countries[id + ':en'];
   }
+
+  /* ---------------- Saved spots (local, no login) ---------------- */
+  const SAVED_KEY = 'tg-saved-spots';
+  function getSaved() { try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); } catch (_) { return []; } }
+  function setSaved(arr) { try { localStorage.setItem(SAVED_KEY, JSON.stringify(arr)); } catch (_) {} }
+  function paintSaved(root) {
+    const saved = getSaved();
+    (root ? [root] : [document]).forEach((scope) => {
+      scope.querySelectorAll('[data-bookmark]').forEach((el) => {
+        const on = saved.includes(el.dataset.bookmark);
+        el.classList.toggle('on', on);
+        el.setAttribute('aria-pressed', on ? 'true' : 'false');
+        const ic = el.querySelector('.bm-ic');
+        if (ic) ic.innerHTML = on ? TG_RENDER.icon.bookmarkFill : TG_RENDER.icon.bookmark;
+      });
+    });
+    const countEl = $('#savedCount'); if (countEl) countEl.textContent = saved.length;
+    const btn = $('#savedBtn'); if (btn) btn.classList.toggle('has-items', saved.length > 0);
+  }
+  function toggleSaved(key) {
+    const arr = getSaved(); const i = arr.indexOf(key);
+    if (i >= 0) arr.splice(i, 1); else arr.push(key);
+    setSaved(arr); paintSaved();
+    toast(i >= 0 ? t('common.removedFromSaved') : t('common.addedToSaved'));
+    if ($('#savedDrawer').classList.contains('open')) renderSavedDrawer();
+  }
+  async function renderSavedDrawer() {
+    const list = $('#savedList');
+    const saved = getSaved();
+    if (!saved.length) { list.innerHTML = `<p class="muted" style="padding:24px">${t('common.noSavedSpots')}</p>`; return; }
+    list.innerHTML = `<div class="loader"><span></span></div>`;
+    const rows = [];
+    for (const key of saved) {
+      const [cid, sid] = key.split(':');
+      const data = await loadCountry(cid).catch(() => null);
+      const s = data && data.spots.find((x) => x.id === sid);
+      if (s) rows.push(TG_RENDER.spotCard(makeCtx(), cid, data, s));
+    }
+    list.innerHTML = rows.length ? `<div class="spot-grid spot-grid--drawer">${rows.join('')}</div>` : `<p class="muted" style="padding:24px">${t('common.noSavedSpots')}</p>`;
+    paintSaved(list);
+    observeReveal();
+  }
+  function openSavedDrawer() { $('#savedDrawer').classList.add('open'); document.body.classList.add('locked'); renderSavedDrawer(); }
+  function closeSavedDrawer() { $('#savedDrawer').classList.remove('open'); document.body.classList.remove('locked'); }
 
   const media = (cid, sid) => ((store.media[cid] || {}).spots || {})[sid] || [];
   const cover = (cid, sid) => (media(cid, sid)[0] || {}).src || '';
@@ -230,6 +274,7 @@
   function observeReveal() {
     if (!revealIO) revealIO = new IntersectionObserver((ents) => ents.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); } }), { threshold: 0.08 });
     $$('.reveal:not(.in)').forEach((el) => revealIO.observe(el));
+    paintSaved();
   }
 
   function initCounters() {
@@ -331,6 +376,10 @@
   let pendingJump = null;
   document.addEventListener('click', (e) => {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const bm = e.target.closest('[data-bookmark]');
+    if (bm) { e.preventDefault(); e.stopPropagation(); toggleSaved(bm.dataset.bookmark); return; }
+    if (e.target.closest('[data-saved-open]')) { openSavedDrawer(); return; }
+    if (e.target.closest('[data-saved-close]') || e.target === $('#savedDrawer')) { closeSavedDrawer(); return; }
     const j = e.target.closest('[data-jump]');
     if (j) {
       e.preventDefault();
