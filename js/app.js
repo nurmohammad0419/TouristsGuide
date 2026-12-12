@@ -116,11 +116,11 @@
     const links2 = ((cdata && cdata.travel) || []).map((x) => x.link).filter(Boolean).slice(0, 4);
     $('#footer').innerHTML = `
       <div class="footer__brand">
-        <a href="#/" class="brand"><span class="brand__text">Tourists<b>Guide</b></span></a>
+        <a href="#/" class="brand"><span class="brand__text">Go<b>SpotGuide</b></span></a>
         <p>${esc(t('footer.about'))}</p>
       </div>
       <div class="footer__col"><h4>${t('nav.countries')}</h4>${CFG.countries.map((c) => c.status === 'live' ? `<a href="#/c/${c.id}">${c.flag} ${esc(c.name)}</a>` : `<span class="muted">${c.flag} ${esc(c.name)} · ${t('common.comingSoon')}</span>`).join('')}</div>
-      <div class="footer__col"><h4>${t('about.title')}</h4><a href="#/about">${t('about.title')}</a><a href="https://github.com/nurmohammad0419/TouristsGuide" target="_blank" rel="noopener">${t('about.contactCta')}</a></div>
+      <div class="footer__col"><h4>${t('footer.more')}</h4><a href="#/about">${t('about.title')}</a></div>
       ${links2.length ? `<div class="footer__col"><h4>${t('footer.useful')}</h4>${links2.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>` : ''}
       <div class="footer__bottom"><span>© ${new Date().getFullYear()} GoSpotGuide · ${esc(t('footer.made'))}</span><span class="muted">${esc(t('common.photoCredit'))}</span></div>`;
   }
