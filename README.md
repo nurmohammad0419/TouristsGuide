@@ -28,19 +28,54 @@ The Tour Plan wizard is per country and needs a `data/<country>/plan.js` file. C
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
+This serves the site exactly as the browser runs it (clean-URL client-side
+router, hash-based old links redirected). For the full pre-rendered static
+build (what actually gets deployed), see **Static build & SEO** below.
 
 ## Project structure
 ```
-index.html              page shell
+index.html              page shell (reused as the template for every built page)
 css/styles.css          design system & layout
 js/config.js            languages + country registry
-js/app.js               router, rendering, search, maps, lightbox
+js/render.js            shared page templates — used by the browser (js/app.js)
+                        AND by tools/build.js in Node, so pre-rendered HTML and
+                        client-rendered HTML are always identical
+js/app.js               router (History API, clean paths), search, maps, lightbox
 i18n/en.js              interface text (English)
 data/<country>/en.js    all content for that country (English)
 data/<country>/media.js photos for each spot (Wikimedia Commons)
 data/<country>/plan.js  Tour Plan rules (optional)
 assets/photos/<spot-id>/  downloaded photos + -sm thumbnails
+tools/build.js          SSG build: generates dist/ (every page as real static HTML)
 ```
+
+## Static build & SEO
+```bash
+npm run build   # validates all content, then builds dist/
+npm run serve   # serves dist/ on :8080 to check the real built output
+```
+`npm run build` generates a fully static `dist/` folder: clean URLs
+(`/<country>/`, `/<country>/<province>/`, `/<country>/<spot-id>/`,
+`/<country>/plan/`), each with a unique `<title>`, meta description,
+canonical link, Open Graph/Twitter tags, `TouristAttraction`/`Place`/
+`BreadcrumbList` JSON-LD, and the full spot content pre-rendered into the
+HTML body — so it's crawlable without JavaScript. It also writes
+`sitemap.xml` and `robots.txt`. The client-side app (`js/app.js`) then
+hydrates on top of the same markup for maps, search, filters and the Tour
+Plan wizard. `dist/` is git-ignored — a fresh build runs on every deploy
+(see `.github/workflows/deploy.yml`).
+
+The Tour Plan wizard itself is inherently interactive (dates, group type,
+budget), so its static page pre-renders the hero plus a plain list of the
+country's itinerary clusters/spots for crawlers; the step-by-step wizard
+still only runs once `js/planner.js` loads in the browser.
+
+Multilingual pages (e.g. a future `i18n/bn.js`) are supported by the same
+build: add the language in `js/config.js`, and `tools/build.js` will need a
+small loop added over `CFG.languages` to also emit `/<lang>/...` paths with
+`hreflang` alternates — the `pageShell()` helper already accepts an
+`hreflang` list, it's just not looped over multiple languages yet since
+only English exists today.
 
 ## Adding content
 - **Add or edit a spot:** add or edit an object in `spots` in `data/<country>/en.js`. The template comment at the top of that file lists the fields.

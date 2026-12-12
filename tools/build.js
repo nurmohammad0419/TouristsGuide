@@ -1,0 +1,231 @@
+#!/usr/bin/env node
+/*
+ * GoSpotGuide static-site build.
+ * -----------------------------------------------------------------------
+ * Pre-renders every route (home, each live country, each province's spots,
+ * every individual tourist spot, and each Tour Plan page) to a real static
+ * HTML file under dist/, using the exact same template functions as the
+ * browser (js/render.js) so Googlebot and a real visitor see identical
+ * markup. Also writes sitemap.xml and robots.txt.
+ *
+ * Usage: node tools/build.js
+ * (wired up as `npm run build`, see package.json)
+ */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.join(__dirname, '..');
+const DIST = path.join(ROOT, 'dist');
+const SITE_URL = process.env.SITE_URL || 'https://gospotguide.com';
+
+/* ---------------- Load config/i18n/render the same way the browser does ---------------- */
+function loadScriptIntoGlobal(file) {
+  const code = fs.readFileSync(file, 'utf8');
+  new Function(code)();
+}
+
+global.window = global;
+global.localStorage = { getItem: () => null, setItem: () => {} };
+global.document = { title: '' }; // render.js never touches more than this in Node mode
+
+loadScriptIntoGlobal(path.join(ROOT, 'js/config.js'));
+loadScriptIntoGlobal(path.join(ROOT, 'i18n/en.js'));
+const TG_RENDER = require(path.join(ROOT, 'js/render.js'));
+const CFG = global.TG_CONFIG;
+const TG_I18N = global.TG_I18N;
+
+function loadCountryData(cid) {
+  const store = { countries: {}, media: {}, planner: {} };
+  global.TG = {
+    registerCountry: (id, lang, data) => { store.countries[id + ':' + lang] = data; },
+    registerMedia: (id, data) => { store.media[id] = data; },
+    registerPlanner: (id, data) => { store.planner[id] = data; }
+  };
+  const dir = path.join(ROOT, 'data', cid);
+  loadScriptIntoGlobal(path.join(dir, 'en.js'));
+  const mediaPath = path.join(dir, 'media.js');
+  if (fs.existsSync(mediaPath)) loadScriptIntoGlobal(mediaPath);
+  const planPath = path.join(dir, 'plan.js');
+  if (fs.existsSync(planPath)) loadScriptIntoGlobal(planPath);
+  return store;
+}
+
+/* ---------------- Tiny helpers ---------------- */
+function mkdirp(p) { fs.mkdirSync(p, { recursive: true }); }
+function writeFile(relPath, content) {
+  const full = path.join(DIST, relPath);
+  mkdirp(path.dirname(full));
+  fs.writeFileSync(full, content);
+}
+function abs(url) { return SITE_URL + url; }
+function escAttr(s) { return String(s == null ? '' : s).replace(/"/g, '&quot;'); }
+function imgAbs(src) { return src ? abs('/' + src.replace(/^\/+/, '')) : abs('/assets/favicon.png'); }
+
+const SHELL = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+
+/* Assemble a full page from the shell template: swap <title>, inject SEO
+ * head tags where <!--SEO_HEAD--> is, and drop the rendered body between the
+ * <!--APP_CONTENT--> markers. */
+function pageShell({ title, description, canonical, html, ogImage, jsonLd, hreflang }) {
+  let out = SHELL.replace(/<title>.*?<\/title>/, `<title>${title.replace(/</g, '&lt;')}</title>`);
+  out = out.replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${escAttr(description || '')}">`);
+  out = out.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${canonical}">`);
+
+  const headExtras = [
+    `<meta property="og:type" content="website">`,
+    `<meta property="og:title" content="${escAttr(title)}">`,
+    `<meta property="og:description" content="${escAttr(description || '')}">`,
+    `<meta property="og:url" content="${canonical}">`,
+    `<meta property="og:image" content="${ogImage || abs('/assets/favicon.png')}">`,
+    `<meta property="og:site_name" content="GoSpotGuide">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+    `<meta name="twitter:title" content="${escAttr(title)}">`,
+    `<meta name="twitter:description" content="${escAttr(description || '')}">`,
+    `<meta name="twitter:image" content="${ogImage || abs('/assets/favicon.png')}">`
+  ];
+  (hreflang || []).forEach((h) => headExtras.push(`<link rel="alternate" hreflang="${h.lang}" href="${h.href}">`));
+  if (jsonLd) headExtras.push(`<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`);
+
+  out = out.replace('<!--SEO_HEAD-->', headExtras.join('\n  '));
+  out = out.replace(/<!--APP_CONTENT-->[\s\S]*?<!--\/APP_CONTENT-->/, html);
+  return out;
+}
+
+function breadcrumbLd(items) {
+  return {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: it.url }))
+  };
+}
+
+/* ---------------- Build ---------------- */
+const urls = []; // { loc, lastmod }
+function registerUrl(loc, lastmod) { urls.push({ loc, lastmod: lastmod || new Date().toISOString().slice(0, 10) }); }
+
+function buildHome() {
+  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, 'en');
+  const { title, description, html } = TG_RENDER.renderHome(ctx);
+  const canonical = abs('/');
+  writeFile('index.html', pageShell({
+    title, description, canonical, html,
+    ogImage: imgAbs(CFG.countries.find((c) => c.status === 'live').cover),
+    jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GoSpotGuide', url: SITE_URL }
+  }));
+  registerUrl('/');
+}
+
+function buildAbout() {
+  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, 'en');
+  const { title, description, html } = TG_RENDER.renderAbout(ctx);
+  const canonical = abs('/about/');
+  writeFile('about/index.html', pageShell({ title, description, canonical, html }));
+  registerUrl('/about/');
+}
+
+const ISO_COUNTRY = { 'saudi-arabia': 'SA', turkey: 'TR' };
+
+function buildCountry(cid, store, dataMtime) {
+  const data = store.countries[cid + ':en'];
+  const ctx = TG_RENDER.makeCtx(CFG, store, TG_I18N, 'en');
+  const { title, description, html } = TG_RENDER.renderCountry(ctx, cid, data);
+  const canonical = abs(`/${cid}/`);
+  const heroImg = data.heroImage || ctx.cover(cid, data.spots[0].id);
+  writeFile(`${cid}/index.html`, pageShell({
+    title, description, canonical, html, ogImage: imgAbs(heroImg),
+    jsonLd: [
+      { '@context': 'https://schema.org', '@type': 'TouristDestination', name: data.name, description: data.tagline, url: canonical, image: imgAbs(heroImg), containedInPlace: { '@type': 'Country', name: data.name } },
+      breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }])
+    ]
+  }));
+  registerUrl(`/${cid}/`, dataMtime);
+
+  // Tour Plan page (static hero + a crawlable cluster/spot list; the
+  // interactive wizard itself still hydrates client-side from js/planner.js).
+  if (store.planner[cid]) {
+    const { title: pt, description: pd, html: ph } = TG_RENDER.renderPlanPage(ctx, cid, data, true);
+    const planCanonical = abs(`/${cid}/plan/`);
+    writeFile(`${cid}/plan/index.html`, pageShell({
+      title: pt, description: pd, canonical: planCanonical, html: ph, ogImage: imgAbs(heroImg),
+      jsonLd: breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: 'Tour Plan', url: planCanonical }])
+    }));
+    registerUrl(`/${cid}/plan/`, dataMtime);
+  }
+
+  // Every province/region page.
+  data.regions.forEach((r) => {
+    const { title: rt, description: rd, html: rh } = TG_RENDER.renderProvince(ctx, cid, data, r);
+    const rCanonical = abs(`/${cid}/${r.id}/`);
+    writeFile(`${cid}/${r.id}/index.html`, pageShell({
+      title: rt, description: rd, canonical: rCanonical, html: rh, ogImage: imgAbs(heroImg),
+      jsonLd: [
+        { '@context': 'https://schema.org', '@type': 'Place', name: r.name, description: r.description, url: rCanonical },
+        breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: r.name, url: rCanonical }])
+      ]
+    }));
+    registerUrl(`/${cid}/${r.id}/`, dataMtime);
+  });
+
+  // Every individual spot.
+  data.spots.forEach((s) => {
+    const r = data.regions.find((x) => x.id === s.region) || {};
+    const { title: st, description: sd, html: sh } = TG_RENDER.renderSpot(ctx, cid, data, s);
+    const spotCanonical = abs(`/${cid}/${s.id}/`);
+    const spotImg = imgAbs((ctx.media(cid, s.id)[0] || {}).src);
+    writeFile(`${cid}/${s.id}/index.html`, pageShell({
+      title: st, description: sd, canonical: spotCanonical, html: sh, ogImage: spotImg,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org', '@type': 'TouristAttraction',
+          name: s.name, description: sd, image: spotImg, url: spotCanonical,
+          address: { '@type': 'PostalAddress', addressLocality: s.city, addressRegion: r.name, addressCountry: ISO_COUNTRY[cid] || undefined },
+          geo: { '@type': 'GeoCoordinates', latitude: s.coords[0], longitude: s.coords[1] }
+        },
+        breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: r.name || data.name, url: r.id ? abs(`/${cid}/${r.id}/`) : canonical }, { name: s.name, url: spotCanonical }])
+      ]
+    }));
+    registerUrl(`/${cid}/${s.id}/`, dataMtime);
+  });
+
+  console.log(`  ${cid}: 1 country page, ${store.planner[cid] ? 1 : 0} plan page, ${data.spots.length} spot pages`);
+}
+
+function buildSitemap() {
+  const body = urls.map((u) => `  <url>\n    <loc>${abs(u.loc)}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n  </url>`).join('\n');
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
+  writeFile('sitemap.xml', xml);
+}
+
+function buildRobots() {
+  writeFile('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+}
+
+function copyStaticDirs() {
+  ['css', 'js', 'assets', 'data', 'i18n', 'CNAME'].forEach((name) => {
+    const src = path.join(ROOT, name);
+    if (!fs.existsSync(src)) return;
+    fs.cpSync(src, path.join(DIST, name), { recursive: true });
+  });
+}
+
+function main() {
+  fs.rmSync(DIST, { recursive: true, force: true });
+  mkdirp(DIST);
+
+  buildHome();
+  buildAbout();
+
+  CFG.countries.filter((c) => c.status === 'live').forEach((c) => {
+    const store = loadCountryData(c.id);
+    const mtime = fs.statSync(path.join(ROOT, 'data', c.id, 'en.js')).mtime.toISOString().slice(0, 10);
+    buildCountry(c.id, store, mtime);
+  });
+
+  buildSitemap();
+  buildRobots();
+  copyStaticDirs();
+
+  console.log(`\nBuilt ${urls.length} pages into dist/`);
+}
+
+main();

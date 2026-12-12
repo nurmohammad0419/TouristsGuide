@@ -1,0 +1,10 @@
+{
+  "name": "gospotguide",
+  "private": true,
+  "description": "GoSpotGuide — static travel guide site with a Node SSG build pipeline for SEO-crawlable country, province, spot and Tour Plan pages.",
+  "scripts": {
+    "validate": "node tools/validate.js data/saudi-arabia/en.js data/saudi-arabia/media.js && node tools/validate.js data/turkey/en.js data/turkey/media.js && node tools/plan-check.js",
+    "build": "npm run validate && node tools/build.js",
+    "serve": "python3 -m http.server 8080 --directory dist"
+  }
+}
