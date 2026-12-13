@@ -49,6 +49,35 @@
       .sort((a, b) => a.d - b.d)
       .slice(0, n || 5);
   }
+  // Builds the list of a province's districts/governorates for display,
+  // marking which ones have at least one tourist spot. The spot data's
+  // free-text `city` field (e.g. "Near Taif", "Göreme, Nevşehir") doesn't
+  // always match a governorate name exactly, so matching is tolerant:
+  // case-insensitive, ignores Arabic/Turkish definite-article prefix
+  // variants (Al-/Ad-/Az-/As-), and treats "X, Y" city values as X.
+  function normDistrict(s) {
+    return String(s || '').toLowerCase().trim()
+      .replace(/^(al|ad|az|as|ar)[-\s]/, '')
+      .replace(/[ً-ٟ'’]/g, '');
+  }
+  function provinceDistricts(data, r) {
+    const names = [];
+    const seen = new Set();
+    [r.capital, ...r.governorates].forEach((n) => {
+      const key = normDistrict(n);
+      if (seen.has(key)) return;
+      seen.add(key);
+      names.push(n);
+    });
+    const spots = data.spots.filter((s) => s.region === r.id);
+    const cities = spots.map((s) => ({ s, norms: String(s.city || '').split(',').map((p) => normDistrict(p)).filter(Boolean) }));
+    return names.map((name) => {
+      const key = normDistrict(name);
+      const matches = cities.filter((c) => c.norms.some((n) => n === key || n.includes(key) || key.includes(n)));
+      const history = r.districtNotes && (r.districtNotes[name] || r.districtNotes[key]);
+      return { name, isCapital: name === r.capital, count: matches.length, spots: matches.map((m) => m.s), history };
+    }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+  }
   const ticketLabel = (r, t) => r === true ? t('common.required') : r === 'partial' ? t('common.partly') : t('common.notRequired');
   const ticketClass = (r) => r === true ? 'warn' : r === 'partial' ? 'info' : 'ok';
   const icon = {
@@ -357,6 +386,7 @@
   function renderProvince(ctx, cid, data, r) {
     const { t, esc, fmt, rlab, url } = ctx;
     const spots = data.spots.filter((s) => s.region === r.id);
+    const districts = provinceDistricts(data, r);
     const html = `
       <section class="hero hero--country">
         <div class="hero__bg">${ctx.img(ctx.cover(cid, (spots[0] || {}).id), r.name, 'hero__img', 'loading="eager" fetchpriority="high"')}</div>
@@ -374,6 +404,30 @@
           <div class="stat reveal"><b>${spots.length}</b><span>${t('nav.spots')}</span></div>
         </div>
       </section>
+      ${r.history && r.history.length ? `<section class="section section--alt">
+        <div class="container">
+          <div class="section__head reveal"><h2>${t('province.history')}</h2></div>
+          <div class="province-history reveal">${r.history.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+        </div>
+      </section>` : ''}
+      ${districts.length ? `<section class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2>${t('province.districts')}</h2>
+            <p class="section__sub">${t('province.districtsSub')}</p>
+          </div>
+          <div class="district-grid reveal">
+            ${districts.map((d) => `<div class="district-card${d.count ? ' district-card--active' : ''}">
+              <div class="district-card__head">
+                <b>${esc(d.name)}</b>
+                ${d.isCapital ? `<span class="chip chip--capital" title="${t('province.districtCapital')}">★</span>` : ''}
+              </div>
+              ${d.count ? `<span class="district-card__count">${t('province.districtSpots', { n: d.count })}</span>` : ''}
+              ${d.history ? `<p class="district-card__note">${esc(d.history)}</p>` : ''}
+            </div>`).join('')}
+          </div>
+        </div>
+      </section>` : ''}
       <section class="section">
         <div class="container">
           <div class="section__head reveal"><h2>${t('nav.spots')} ${t('common.sortRegion', { region: '' }).split(':')[0]} ${esc(r.name)}</h2></div>
@@ -538,5 +592,5 @@
     return { title: `${t('nav.plan')} — ${data.name} — GoSpotGuide`, description: t('plan.subtitle'), html };
   }
 
-  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, renderAbout, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
+  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, renderAbout, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
 });

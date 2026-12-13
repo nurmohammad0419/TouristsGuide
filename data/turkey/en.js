@@ -105,24 +105,59 @@ TG.registerCountry('turkey', 'en', {
   regions: [
     { id: 'marmara', name: 'Marmara Region', nativeName: 'Marmara Bölgesi', capital: 'Istanbul', area: 67000, population: 26.0,
       description: 'The gateway between Europe and Asia: Istanbul\'s skyline of domes and minarets, the first Ottoman capitals at Bursa and Edirne, and the battlefields and ruins of the Dardanelles.',
+      history: [
+        'Straddling the Bosphorus between Europe and Asia, Istanbul was founded as the Greek colony of Byzantium before becoming Constantinople, capital of the Roman and then Byzantine Empire for over a thousand years, and finally the Ottoman capital after Mehmed II\'s conquest in 1453.',
+        'Before Constantinople\'s conquest, the early Ottomans ruled from Bursa (captured 1326) and then Edirne (from 1369), both of which still hold major early-Ottoman mosques, tombs and complexes predating the move of the capital.',
+        'The Dardanelles strait, at the region\'s southern edge, was the site of the Gallipoli campaign of 1915–16, one of the First World War\'s bloodiest fronts, and its battlefields and cemeteries remain an important site of remembrance for Turkey, Australia, New Zealand, the UK and other nations involved.'
+      ],
       governorates: ['Istanbul', 'Bursa', 'Edirne', 'Çanakkale', 'Balıkesir', 'Kocaeli', 'Tekirdağ', 'Sakarya', 'Kırklareli', 'Yalova', 'Bilecik'] },
     { id: 'aegean', name: 'Aegean Region', nativeName: 'Ege Bölgesi', capital: 'İzmir', area: 90000, population: 10.7,
       description: 'Classical antiquity on a turquoise coast: Ephesus, Pergamon and Aphrodisias inland, olive groves and whitewashed harbour towns along the shore.',
+      history: [
+        'The Aegean coast was part of ancient Ionia and later Lydia, dotted with major Greek and Roman cities such as Ephesus (near modern Selçuk), Pergamon and Aphrodisias, whose temples, theatres and libraries remain among the best-preserved classical ruins in the Mediterranean.',
+        'İzmir, the region\'s capital, traces its roots to the ancient city of Smyrna and grew into a major cosmopolitan trading port under the Ottomans before a large fire in 1922 reshaped much of the modern city during the final stages of the Turkish War of Independence.',
+        'Inland, the region\'s volcanic soils and long growing season have supported olive, fig and grape cultivation for thousands of years, an agricultural identity that continues today.'
+      ],
       governorates: ['İzmir', 'Aydın', 'Muğla', 'Denizli', 'Manisa', 'Afyonkarahisar', 'Kütahya', 'Uşak'] },
     { id: 'mediterranean', name: 'Mediterranean Region', nativeName: 'Akdeniz Bölgesi', capital: 'Antalya', area: 120000, population: 10.9,
       description: 'The Turkish Riviera: Lycian rock tombs and sunken cities, Roman theatres still used for concerts, pine-covered Taurus mountains and the long resort coast around Antalya.',
+      history: [
+        'This coast was home to the ancient Lycian civilisation, whose rock-cut tombs and federation of city-states (one of antiquity\'s earliest known democratic unions) left ruins scattered along the shore from Antalya to Fethiye, many now partly submerged by millennia of shifting sea levels.',
+        'Antalya itself was founded in the 2nd century BCE as Attaleia by the Hellenistic king Attalos II of Pergamon, later flourishing under Rome and Byzantium before passing to Seljuk and then Ottoman rule.',
+        'From the mid-20th century the region\'s warm climate and dense concentration of ancient sites made it Turkey\'s main package-holiday coast, while inland the Taurus mountains still shelter forests, canyons and Roman-era mountain towns.'
+      ],
       governorates: ['Antalya', 'Mersin', 'Adana', 'Hatay', 'Isparta', 'Burdur', 'Kahramanmaraş', 'Osmaniye'] },
     { id: 'central-anatolia', name: 'Central Anatolia Region', nativeName: 'İç Anadolu Bölgesi', capital: 'Ankara', area: 151000, population: 13.5,
       description: 'The high plateau at the heart of the country: the capital Ankara, the whirling dervishes of Konya, Hittite Hattusha and the volcanic dreamscape of Cappadocia.',
+      history: [
+        'The high Anatolian plateau was the heartland of the Hittite Empire in the Bronze Age, whose capital Hattusha (near modern Boğazkale) has yielded thousands of cuneiform tablets and was inscribed by UNESCO in 1986.',
+        'Konya later became the capital of the Seljuk Sultanate of Rum in the 12th–13th centuries and the home of the mystic poet Rumi (Mevlana), whose Sufi order of "whirling" dervishes still performs its ceremony (sema) there today.',
+        'Ankara, a modest Anatolian town for much of its history, was chosen by Mustafa Kemal Atatürk as the capital of the new Turkish Republic in 1923, while the volcanic landscape of Cappadocia further east — carved by erosion into "fairy chimneys" — has been inhabited since antiquity, with extensive rock-cut churches and underground cities used for shelter across many centuries.'
+      ],
       governorates: ['Ankara', 'Konya', 'Kayseri', 'Eskişehir', 'Sivas', 'Nevşehir', 'Aksaray', 'Niğde', 'Kırşehir', 'Kırıkkale', 'Çankırı', 'Yozgat', 'Karaman', 'Çorum'] },
     { id: 'black-sea', name: 'Black Sea Region', nativeName: 'Karadeniz Bölgesi', capital: 'Samsun', area: 141000, population: 8.0,
       description: 'Rain-green mountains, tea and hazelnut terraces, wooden highland houses, and the Sumela Monastery clinging to a cliff above a forest.',
+      history: [
+        'The Black Sea coast and its steep, forested mountains were historically part of the Kingdom of Pontus and, from the 13th century, the Byzantine-successor Empire of Trebizond, centred on Trabzon, which survived as an independent Greek state until the Ottoman conquest in 1461.',
+        'The Sumela Monastery, founded in the Byzantine era on a cliff face above Trabzon, remained an active Greek Orthodox monastery into the early 20th century and is one of the region\'s most striking historic sites.',
+        'Samsun, the modern capital, holds a central place in Turkish national history as the town where Mustafa Kemal Atatürk landed in May 1919 to begin organising the resistance movement that led to the Turkish War of Independence.'
+      ],
       governorates: ['Trabzon', 'Samsun', 'Rize', 'Ordu', 'Giresun', 'Artvin', 'Amasya', 'Tokat', 'Kastamonu', 'Sinop', 'Bolu', 'Düzce', 'Zonguldak', 'Karabük', 'Bartın', 'Gümüşhane', 'Bayburt'] },
     { id: 'eastern-anatolia', name: 'Eastern Anatolia Region', nativeName: 'Doğu Anadolu Bölgesi', capital: 'Erzurum', area: 164000, population: 5.8,
       description: 'The highest, wildest part of the country: Mount Ararat, the blue expanse of Lake Van, the ghost city of Ani on the Armenian border and deep snow every winter.',
+      history: [
+        'This high, mountainous region on Turkey\'s borders with Armenia, Iran and Iraq was historically part of Armenian, Urartian and Persian spheres before becoming part of the Seljuk and then Ottoman realms; Lake Van\'s shoreline preserves the 10th-century Armenian church of Akdamar Island, among other medieval remains.',
+        'The ruined city of Ani, on the modern Armenian border, was once a major medieval Armenian capital known for its many churches ("the city of a thousand and one churches") before a series of earthquakes and the shifting of trade routes led to its decline.',
+        'Mount Ararat, Turkey\'s highest peak, overlooks the region\'s eastern edge and is traditionally associated in Abrahamic tradition with the resting place of Noah\'s Ark, though this is a matter of belief and legend rather than established historical or archaeological fact.'
+      ],
       governorates: ['Erzurum', 'Van', 'Malatya', 'Elazığ', 'Ağrı', 'Kars', 'Erzincan', 'Bitlis', 'Muş', 'Bingöl', 'Tunceli', 'Hakkari', 'Iğdır', 'Ardahan'] },
     { id: 'southeastern-anatolia', name: 'Southeastern Anatolia Region', nativeName: 'Güneydoğu Anadolu Bölgesi', capital: 'Gaziantep', area: 75000, population: 9.3,
       description: 'Where civilisation began: Göbekli Tepe, the prophets\' city of Şanlıurfa, the stone terraces of Mardin, Roman mosaics at Zeugma and the colossal heads on Mount Nemrut.',
+      history: [
+        'This region sits at the edge of the Fertile Crescent and holds some of the oldest known monumental architecture in the world: Göbekli Tepe, near Şanlıurfa, dates to roughly 9600 BCE and predates both agriculture and pottery, reshaping scholarly understanding of when organised human construction began.',
+        'Şanlıurfa itself (ancient Edessa) is linked in local and Islamic tradition with the Prophet Ibrahim (Abraham), while Mardin\'s old town of honey-coloured stone houses and Diyarbakır\'s basalt city walls reflect centuries of Byzantine, Artuqid, and Ottoman rule along the upper Tigris and Euphrates.',
+        'Further east, the colossal stone heads atop Mount Nemrut were built around 62 BCE as the funerary sanctuary of King Antiochus I of Commagene, a small kingdom that blended Greek and Persian traditions, while the Roman-era mosaics at Zeugma, on the Euphrates, record a once-thriving river-crossing city.'
+      ],
       governorates: ['Gaziantep', 'Şanlıurfa', 'Diyarbakır', 'Mardin', 'Adıyaman', 'Batman', 'Siirt', 'Şırnak', 'Kilis'] }
   ],
 

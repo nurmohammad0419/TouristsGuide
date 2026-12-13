@@ -47,6 +47,10 @@ window.TG_I18N.en = {
     morePlaces: 'More places in', related: 'You may also like', nearby: 'Nearby spots', quickInfo: 'Quick info', links: 'Useful links',
     nonMuslimNote: 'Access note', noticeTitle: 'Important notice', approxLocation: 'Map pin shows the approximate area'
   },
+  province: {
+    history: 'History', districts: 'Districts & governorates', districtsSub: 'Districts with at least one tourist spot are highlighted below.',
+    districtSpots: '{n} spots', districtCapital: 'Regional capital'
+  },
   plan: {
     title: 'Plan your trip, step by step',
     subtitle: 'Answer a few questions and get a complete day-by-day itinerary: visa check, where to land, how to move around, what to book in advance and which spots fit your dates.',

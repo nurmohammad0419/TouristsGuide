@@ -87,42 +87,107 @@ TG.registerCountry('saudi-arabia', 'en', {
   regions: [
     { id: 'riyadh', name: 'Riyadh Province', nativeName: 'منطقة الرياض', capital: 'Riyadh', area: 404240, population: 8.6,
       description: 'The political heart of the Kingdom on the Najd plateau: a booming capital, the birthplace of the Saudi state at Diriyah and dramatic Tuwaiq escarpment cliffs.',
+      history: [
+        'Riyadh sits on the Najd plateau, long a crossroads of central-Arabian tribes and caravan routes between the Gulf and the Hejaz. A few kilometres to the north-west, the oasis town of Diriyah became the first capital of the Saudi state in 1727, when the Al Saud and the religious reformer Muhammad ibn Abd al-Wahhab formed an alliance there that grew into the First Saudi State.',
+        'Diriyah\'s mudbrick quarter of Al-Turaif was destroyed by an Ottoman-Egyptian force in 1818, ending that first state. The family later re-based itself in Riyadh, and in 1902 a young Abdulaziz Al Saud recaptured Riyadh\'s Masmak Fort in a night raid, the founding event of the modern Saudi state that he completed in 1932.',
+        'Since the mid-20th century Riyadh has grown from a walled mud-brick town into a modern capital of several million people, while Diriyah\'s restored Al-Turaif district was inscribed as a UNESCO World Heritage Site in 2010 and is now being developed as a major heritage and lifestyle destination.'
+      ],
       governorates: ['Al-Kharj', 'Al-Dawadmi', 'Majmaah', 'Diriyah', 'Wadi Al-Dawasir', 'Al-Zulfi', 'Afif', 'Al-Quway\'iyah', 'Al-Muzahmiyya', 'Al-Dilam', 'Al-Aflaj', 'Shaqra', 'Hotat Bani Tamim', 'Rimah', 'Al-Sulayyil', 'Al-Rayn', 'Dhurma', 'Huraymila', 'Thadig', 'Al-Ghat', 'Al-Hariq', 'Marat'] },
     { id: 'makkah', name: 'Makkah Province', nativeName: 'منطقة مكة المكرمة', capital: 'Makkah', area: 153128, population: 8.0,
       description: 'Home to the holiest city in Islam, the historic Red Sea port of Jeddah and the cool mountain resort of Taif.',
+      history: [
+        'Makkah\'s history centres on the Kaaba, a pilgrimage site in Arabian tradition since well before Islam. In 630 CE the Prophet Muhammad ﷺ returned to the city and rededicated it to the worship of one God, after which it became the permanent focus of the Hajj and Umrah pilgrimages performed by Muslims worldwide.',
+        'Jeddah grew from the 7th century onward as the official sea port for pilgrims and goods bound for Makkah, and its old quarter, Al-Balad, still preserves multi-storey coral-stone merchant houses from the Ottoman era. Taif, in the cooler Hijaz highlands above Makkah, has long served as a summer retreat and is associated with early Islamic history, including the Prophet\'s ﷺ visit there before the migration to Madinah.',
+        'The province came under Saudi control in 1925 when Abdulaziz Al Saud took the Hejaz from the Hashemite Kingdom, unifying it with the Najd heartland that became Saudi Arabia in 1932.'
+      ],
       governorates: ['Jeddah', 'Taif', 'Al-Qunfudhah', 'Rabigh', 'Bahrah', 'Al-Jumum', 'Al-Lith', 'Al-Ardiyat', 'Khulays', 'Ranyah', 'Turubah', 'Al-Khurmah', 'Adum', 'Al-Muwayh', 'Maysan', 'Al-Kamil'] },
     { id: 'madinah', name: 'Madinah Province', nativeName: 'منطقة المدينة المنورة', capital: 'Madinah', area: 151990, population: 2.1,
       description: 'The City of the Prophet ﷺ and, to the north, AlUla — an open-air museum of Nabataean and Dadanite civilisation.',
+      history: [
+        'Madinah (then Yathrib) became the second-holiest city in Islam after the Prophet Muhammad ﷺ and his followers migrated there from Makkah in 622 CE, an event that marks the start of the Islamic calendar. The Prophet\'s Mosque, built around his house and later his tomb, has been repeatedly enlarged by successive Muslim rulers up to the present day.',
+        'To the north, the AlUla region sits astride ancient incense-trade routes and was home first to the Dadanite and Lihyanite kingdoms and then, from around the 1st century BCE, to the southern reach of the Nabataean civilisation, whose rock-cut tombs at Hegra (Mada\'in Salih) became Saudi Arabia\'s first UNESCO World Heritage Site in 2008.',
+        'Khaybar, an oasis further north, was a Jewish agricultural settlement that came under Muslim control in 628 CE, while Badr, south-west of Madinah, is the site of the first major battle of early Islamic history in 624 CE.'
+      ],
       governorates: ['Yanbu', 'AlUla', 'Badr', 'Mahd adh-Dhahab', 'Khaybar', 'Al-Hunakiyah', 'Wadi al-Fara', 'Al-Ais'] },
     { id: 'eastern', name: 'Eastern Province', nativeName: 'المنطقة الشرقية', capital: 'Dammam', area: 672522, population: 5.1,
       description: 'The largest province: Gulf coastline, the oil industry\'s heartland around Dhahran, and the vast Al-Ahsa palm oasis.',
+      history: [
+        'The Eastern Province has been inhabited for millennia around its Gulf-coast oases, most notably Al-Ahsa, one of the largest oases in the world and a continuously farmed palm-growing region since antiquity, inscribed by UNESCO in 2018 for its depth of agricultural and architectural heritage.',
+        'Historically known as Al-Hasa or (more broadly) Bahrain in older Arabic usage, the region passed through Dilmun-era, Islamic Qarmatian and later Ottoman control before being taken by Abdulaziz Al Saud in 1913, well before the unification of the Kingdom in 1932.',
+        'In 1938 the discovery of commercial quantities of oil at Dammam Well No. 7 transformed the province: Dhahran grew up around the Saudi Aramco oil company, and Dammam, Khobar and the surrounding coast became the industrial and administrative heart of Saudi Arabia\'s petroleum economy.'
+      ],
       governorates: ['Al-Ahsa', 'Khobar', 'Qatif', 'Jubail', 'Hafar al-Batin', 'Khafji', 'Nariyah', 'Abqaiq', 'Ras Tanura', 'Qaryat al-Ulya', 'Al-Udeid', 'Al-Bayda'] },
     { id: 'asir', name: 'Asir Province', nativeName: 'منطقة عسير', capital: 'Abha', area: 76693, population: 2.0,
       description: 'Green highlands with the country\'s highest peaks, misty forests, colourful stone villages and the Al-Qatt Al-Asiri art tradition.',
+      history: [
+        'Asir\'s rugged Sarawat mountains made it historically more isolated than much of the Arabian Peninsula, allowing distinct local traditions to develop, including stone-tower hill villages, terraced agriculture and the Al-Qatt Al-Asiri geometric wall-painting tradition practised by local women, inscribed by UNESCO on the Intangible Cultural Heritage list in 2017.',
+        'The region was historically part of the wider Yemeni and Hejazi cultural sphere and changed hands between local tribal confederations and the Ottoman and Idrisid administrations before Abdulaziz Al Saud brought it under Saudi control in 1920, following negotiations and military campaigns in the early 1920s.',
+        'Its relatively cool, high-altitude climate — unusual for Saudi Arabia, with occasional frost and fog — has long made Abha and the surrounding highlands a traditional summer retreat.'
+      ],
       governorates: ['Khamis Mushait', 'Muhayil', 'Bisha', 'Ahad Rafidah', 'Balqarn', 'Sarat Ubaida', 'Rijal Almaa', 'Al-Majaridah', 'Bariq', 'Al-Namas', 'Tathlith', 'Dhahran Al-Janub', 'Al-Birk', 'Tarib', 'Al-Harjah', 'Tanomah', 'Al-Amwah'] },
     { id: 'qassim', name: 'Al-Qassim Province', nativeName: 'منطقة القصيم', capital: 'Buraidah', area: 58046, population: 1.3,
       description: 'The agricultural breadbasket of Najd, famous for dates, camel markets and traditional mud-brick towns like Unaizah.',
+      history: [
+        'Al-Qassim lies on the ancient routes linking Makkah and Madinah to Iraq and the Gulf, and its wells and wadis made it one of the more fertile pockets of the arid Najd plateau, long known for date farming, livestock markets and caravan trade.',
+        'Its towns, including Buraidah and Unaizah, were governed in the 19th century by local emirates that were drawn into the rivalry between the Al Saud and Al Rashid dynasties for control of central Arabia, before the region was consolidated into the Saudi state in the early 20th century.',
+        'Mud-brick architecture, old souqs and camel markets survive in several Qassim towns, reflecting the province\'s long identity as Najd\'s main agricultural centre.'
+      ],
       governorates: ['Unaizah', 'Ar Rass', 'Al-Bukiryah', 'Al-Badai\'', 'Al-Mithnab', 'Al-Nabhaniyah', 'Asyah', 'Riyadh Al-Khabra', 'Uyun Al-Jiwa', 'Dhariyah', 'Uqlat Al-Suqur', 'Al-Shimasiyah', 'Abanat'] },
     { id: 'tabuk', name: 'Tabuk Province', nativeName: 'منطقة تبوك', capital: 'Tabuk', area: 146072, population: 0.89,
       description: 'The north-west frontier: red-rock canyons, a long Red Sea coast, the Hejaz Railway and the NEOM development area.',
+      history: [
+        'Tabuk sits on the old pilgrim and trade route between the Levant and the Hejaz, and the Prophet Muhammad ﷺ led an expedition to the area in 630 CE, an event recorded in early Islamic history. The town later grew around wells and a fort that supplied passing caravans and pilgrims.',
+        'In the early 20th century Tabuk became a station on the Ottoman Hejaz Railway (opened 1908), built to carry pilgrims from Damascus to Madinah; stretches of track and several station buildings survive along the province\'s old rail corridor, including in Tabuk itself.',
+        'Today the province is also the site of NEOM, a large new economic and tourism development project announced in 2017 along its Red Sea coastline, alongside long-standing coastal towns such as Duba, Al-Wajh and Haql.'
+      ],
       governorates: ['Umluj', 'Al-Wajh', 'Duba', 'Tayma', 'Haql', 'Al-Bad\''] },
     { id: 'hail', name: 'Hail Province', nativeName: 'منطقة حائل', capital: 'Hail', area: 103887, population: 0.75,
       description: 'Granite mountains on the edge of the Nafud desert, legendary for generosity (the home of Hatim al-Tai) and world-class prehistoric rock art.',
+      history: [
+        'Hail sits between the Nafud desert and the granite Aja and Salma mountains, and has been a waypoint on caravan routes across northern Arabia for thousands of years, leaving behind some of the richest prehistoric rock-art galleries in the peninsula, notably at Jubbah, inscribed by UNESCO in 2015.',
+        'The town is closely associated with Hatim al-Tai, a pre-Islamic poet renowned across the Arab world for his generosity, and later became the seat of the Al Rashid dynasty, which ruled much of northern and central Arabia through the 19th century and was a major rival to the Al Saud before its defeat in 1921.',
+        'Hail\'s incorporation into the growing Saudi state that year was an important step toward the unification completed in 1932.'
+      ],
       governorates: ['Hait', 'Baqaa', 'Shanan', 'Shamli', 'Sumairah', 'Sulaimi', 'Mawqaq', 'Ghazalah'] },
     { id: 'jazan', name: 'Jazan Province', nativeName: 'منطقة جازان', capital: 'Jazan', area: 11671, population: 1.4,
       description: 'The tropical south-west: coffee-growing Fayfa mountains, mango farms and the pristine Farasan Islands in the Red Sea.',
+      history: [
+        'Jazan\'s Red Sea coast and the Farasan Islands have been used by traders and fishermen since antiquity, sitting on sea routes linking Arabia, the Horn of Africa and the wider Indian Ocean; Ottoman-era coral-stone buildings survive on Farasan from a 19th-century pearling and trading boom.',
+        'Inland, the cool Fayfa and Al-Dayer highlands have long been known for terraced agriculture and for growing Khawlani coffee, a variety tied to the Arabian coffee tradition shared with neighbouring Yemen.',
+        'The province came under Saudi rule in stages during the first half of the 20th century, completing the Kingdom\'s control of the south-western border region.'
+      ],
       governorates: ['Sabya', 'Abu \'Arish', 'Samtah', 'Ahad Al-Masarihah', 'Baish', 'Al-Ardah', 'Al-Darb', 'Damad', 'Al-Dayer', 'Al-Tuwal', 'Al-Eidabi', 'Harub', 'Fayfa', 'Ar Rayth', 'Farasan Islands', 'Al-Harth'] },
     { id: 'najran', name: 'Najran Province', nativeName: 'منطقة نجران', capital: 'Najran', area: 149511, population: 0.59,
       description: 'A fertile valley on the Yemeni border with tall mud towers, ancient Al-Ukhdood and the Hima rock-art landscape.',
+      history: [
+        'Najran\'s fertile valley on the old incense route was home to pre-Islamic South Arabian kingdoms and to an early Christian community; the ruins of Al-Ukhdood are traditionally linked to the 6th-century persecution of Najran\'s Christians recorded in the Qur\'an and other historical sources.',
+        'The wider Najran region also contains the Hima cultural area, a landscape of rock inscriptions spanning thousands of years of trade and travel through Arabia, recognised by UNESCO in 2021.',
+        'Najran\'s multi-storey mud-brick tower houses, built for defence and to cope with the valley\'s seasonal floods, reflect a building tradition shared with parts of neighbouring Yemen.'
+      ],
       governorates: ['Sharurah', 'Habona', 'Yadamah', 'Thar', 'Badr Al-Janub', 'Khubash'] },
     { id: 'bahah', name: 'Al-Bahah Province', nativeName: 'منطقة الباحة', capital: 'Al-Bahah', area: 9921, population: 0.34,
       description: 'The smallest province, a mountain retreat with more than 50 forests, stone watchtowers and the marble village of Thee Ain.',
+      history: [
+        'Al-Bahah\'s position in the forested southern Hijaz mountains, between the Red Sea coast and the Asir highlands, made it a historic meeting point of tribal confederations and a staging area on routes linking the Hejaz with Yemen.',
+        'The province\'s hill villages built stone watchtowers (qasabat) on ridgelines for defence and to watch over farmland, a pattern still visible across the region, while the marble-built village of Thee Ain is one of the best-preserved examples of this older architecture.',
+        'Like the rest of the southern Hejaz, Al-Bahah came under the growing Saudi state in the early 20th century as Abdulaziz Al Saud consolidated control over the region.'
+      ],
       governorates: ['Baljurashi', 'Al-Mikhwah', 'Al-Aqiq', 'Qilwah', 'Al-Mandaq', 'Al-Qura', 'Bani Hasan', 'Far\'at Ghamid az-Zinad', 'Al-Hujrah'] },
     { id: 'northern-borders', name: 'Northern Borders Province', nativeName: 'منطقة الحدود الشمالية', capital: 'Arar', area: 111797, population: 0.37,
       description: 'Open steppe along the Iraqi and Jordanian borders, crossed by the ancient Darb Zubaydah pilgrim road.',
+      history: [
+        'This sparsely populated steppe region along the Iraqi and Jordanian borders lies on the route of Darb Zubaydah, the historic pilgrim road built up under the Abbasid Caliphate (notably with investment credited to Queen Zubaydah, wife of Harun al-Rashid) to bring pilgrims from Iraq to Makkah, with wells, cisterns and waystations whose remains survive across the province.',
+        'Arar itself grew substantially in the 20th century as a garrison and administrative town securing the Kingdom\'s northern frontier, rather than as an ancient settlement in its own right.',
+        'The province\'s modern borders were fixed in the early-to-mid 20th century as Saudi Arabia, Iraq and Jordan settled their mutual frontiers following the collapse of Ottoman rule in the region.'
+      ],
       governorates: ['Rafha', 'Turaif', 'Al-Uwayqilah'] },
     { id: 'jawf', name: 'Al-Jawf Province', nativeName: 'منطقة الجوف', capital: 'Sakaka', area: 100212, population: 0.6,
       description: 'An ancient crossroads of caravans, olive groves and the historic oasis town of Dumat al-Jandal.',
+      history: [
+        'Al-Jawf\'s oases have watered caravans crossing northern Arabia since antiquity, and the town of Dumat al-Jandal (ancient Dumah/Adummatu) is mentioned in Assyrian and early Islamic sources as a fortified oasis settlement and trading post on routes linking Arabia with the Levant and Mesopotamia.',
+        'Sakaka, the modern provincial capital, grew up as a market and administrative centre near these older sites and today is known alongside the wider province for extensive olive cultivation, a relatively recent but now major part of the local economy.',
+        'Like the Northern Borders region, Al-Jawf\'s modern borders were settled in the early-to-mid 20th century as Saudi Arabia consolidated its northern frontier after the end of Ottoman rule.'
+      ],
       governorates: ['Qurayyat', 'Dumat al-Jandal', 'Tabarjal'] }
   ],
 
