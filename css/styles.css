@@ -327,6 +327,10 @@ svg { flex-shrink: 0; }
 .district-card--clickable { cursor: pointer; }
 .district-card--clickable:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .district-card--selected { box-shadow: 0 0 0 2px var(--gold) inset; }
+.district-drawer { grid-column: 1 / -1; padding: 18px; border-radius: var(--radius-sm, 12px); background: var(--surface-2, var(--surface)); border: 1px solid var(--border); }
+.district-drawer .spot-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 860px) { .district-drawer .spot-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .district-drawer .spot-grid { grid-template-columns: 1fr; } }
 .district-card__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .district-card__head b { font-size: .98rem; }
 .district-card__count { display: inline-block; margin-top: 6px; font-size: .82rem; font-weight: 600; color: var(--gold); }

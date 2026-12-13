@@ -221,29 +221,31 @@
 
   /* ---------------- PROVINCE ---------------- */
   function bindProvince(cid, data, r) {
-    const grid = $('#provinceSpotGrid');
-    const title = $('#provinceSpotsTitle');
-    if (!grid) return;
+    const cards = $$('.district-card--clickable');
+    if (!cards.length) return;
     const spots = data.spots.filter((s) => s.region === r.id);
-    const baseTitle = title ? title.textContent : '';
     const ctx = makeCtx();
-    function draw(ids, name) {
-      const list = ids ? spots.filter((s) => ids.includes(s.id)) : spots;
-      grid.innerHTML = list.length ? list.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, i)).join('') : `<div class="empty">${t('common.noResults')}</div>`;
-      if (title) title.textContent = name ? `${baseTitle} · ${name}` : baseTitle;
-      observeReveal();
+    let openCard = null;
+    let drawer = null;
+    function close() {
+      if (drawer) { drawer.remove(); drawer = null; }
+      if (openCard) { openCard.classList.remove('district-card--selected'); openCard = null; }
     }
-    $$('.district-card--clickable').forEach((card) => {
+    cards.forEach((card) => {
       const activate = () => {
-        const already = card.classList.contains('district-card--selected');
-        $$('.district-card--selected').forEach((c) => c.classList.remove('district-card--selected'));
-        if (already) { draw(null, null); }
-        else {
-          card.classList.add('district-card--selected');
-          const ids = (card.dataset.spotIds || '').split(',').filter(Boolean);
-          draw(ids, card.dataset.district);
-          document.getElementById('provinceSpots').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
+        const reopening = card === openCard;
+        close();
+        if (reopening) return;
+        const ids = (card.dataset.spotIds || '').split(',').filter(Boolean);
+        const list = spots.filter((s) => ids.includes(s.id));
+        drawer = document.createElement('div');
+        drawer.className = 'district-drawer reveal';
+        drawer.innerHTML = `<div class="spot-grid">${list.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, i)).join('')}</div>`;
+        card.insertAdjacentElement('afterend', drawer);
+        card.classList.add('district-card--selected');
+        openCard = card;
+        observeReveal();
+        drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       };
       card.addEventListener('click', activate);
       card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(); } });
