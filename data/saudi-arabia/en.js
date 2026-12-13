@@ -6078,6 +6078,114 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Sturdy shoes, hat and water.',
       tips: ['Do not climb on or remove material from the old walls — they are fragile and unprotected.', 'Ask locally for directions, as these sites have little or no signage.', 'Combine with Al Dawadmi\'s other heritage and archaeological sites for a full day.']
     },
+    {
+      id: 'dilam-wall', name: 'Ad-Dilam Wall (1796 Fortress & Battle Site)', nativeName: 'سور الدلم',
+      region: 'riyadh', city: 'Al-Dilam', categories: ['heritage'],
+      approx: true, coords: [23.9903, 47.2094], wiki: '',
+      tagline: 'An 18th-century mud defence wall that witnessed the historic Battle of Dilam.',
+      overview: [
+        'The Ad-Dilam Wall, built in 1796, is a mud-brick defensive wall with a tower about 8 metres high at the centre of the town of Al-Dilam, one of the older fortifications surviving in this part of Najd.',
+        'The wall is remembered as a witness to the historic Battle of Dilam in 1902, one of the formative clashes in the campaigns through which King Abdulaziz Al Saud began reunifying Najd in the early 20th century.',
+      ],
+      history: [
+        'Like other Najdi towns, Al-Dilam built defensive walls and towers to protect against raids and conflict between rival tribes and emirates in the centuries before national unification.',
+        'The 1902 Battle of Dilam sits within the wider story of King Abdulaziz\'s early campaigns after retaking Riyadh in 1902, as he worked to bring the towns of central Arabia back under Al Saud control.',
+      ],
+      religious: null,
+      highlights: ['The 8-metre defence tower', '18th-century mud-brick wall construction', 'Connection to the 1902 Battle of Dilam'],
+      hours: { summary: 'Viewable from outside, daylight hours', details: [], note: 'A historic town wall with no staffed visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required — view from outside.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 100 km south of Riyadh on the Riyadh–Al-Kharj–Al-Dilam road, in Al-Dilam town centre.', transport: 'A car is the practical way to reach Al-Dilam; day trips from Riyadh are straightforward.' },
+      bestTime: 'Year-round; cooler November – March', duration: '30 minutes',
+      dress: 'Casual, modest dress.',
+      tips: ['Combine with the Ad-Dilam Museum and the town\'s heritage sites for a fuller stop.', 'Ask locally about the Battle of Dilam for more on the wall\'s role in it.']
+    },
+    {
+      id: 'wadi-mawan-canyon', name: 'Wadi Mawan, Qasr Mawan & Hidden Canyon', nativeName: 'وادي ماوان وقصوره والوادي المخفي',
+      region: 'riyadh', city: 'Al-Dilam', categories: ['nature', 'heritage'],
+      approx: true, coords: [23.95, 47.05], wiki: '',
+      tagline: 'A valley flowing off the Tuwaiq escarpment, with two old forts and a hidden canyon for hiking.',
+      overview: [
+        'Wadi Mawan, west of Al-Dilam, is a valley descending from the Tuwaiq mountain escarpment, with marked hiking trails and two historic stone-and-mud forts known as Qasr Mawan standing at points along it.',
+        'Deeper into the valley near Khubay, the Mawan Hidden Canyon offers a more dramatic stretch of natural canyon scenery, popular with hikers looking for something less visited than the main wadi floor.',
+      ],
+      history: [
+        'The Tuwaiq escarpment\'s valleys have long provided water, shelter and defensible high ground for Najdi communities, and Qasr Mawan\'s forts reflect that same pattern of small fortified strongholds guarding a valley\'s approach.',
+      ],
+      religious: null,
+      highlights: ['Qasr Mawan\'s two historic forts', 'Tuwaiq escarpment valley scenery', 'The Mawan Hidden Canyon near Khubay', 'Marked hiking trails'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An open valley and canyon with no facilities — hike with care on rocky terrain.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 110 km south of Riyadh to Al-Dilam, then local roads west into Wadi Mawan.', transport: 'A car is essential, ideally with good ground clearance for the valley tracks.' },
+      bestTime: 'November – March', duration: '2–4 hours',
+      dress: 'Sturdy hiking shoes, hat and water.',
+      tips: ['Combine the wadi floor, the forts and the hidden canyon into one hiking loop if time allows.', 'Do not climb on the old fort walls — they are fragile and unprotected.', 'Check the weather before visiting, as wadis can flash-flood after heavy rain.']
+    },
+    {
+      id: 'khafs-daghrah', name: 'Khafs Daghrah Ruins and Springs', nativeName: 'خفس دغرة',
+      region: 'riyadh', city: 'Al-Dilam', categories: ['archaeology', 'nature'],
+      coords: [23.8345, 47.1925], wiki: '',
+      tagline: 'A natural sinkhole with ancient springs, carved tombs and ruins south-east of Al-Dilam.',
+      overview: [
+        'Khafs Daghrah, south-east of Al-Dilam, is a natural ground depression (khafs) fed by ancient springs, with underground rock-cut tombs and scattered ruins found alongside it.',
+        'The combination of a reliable water source and ancient burial remains suggests the site was significant to earlier inhabitants of the area, though it remains lightly documented compared to Saudi Arabia\'s major excavated sites.',
+      ],
+      history: [
+        'Natural depressions with springs like Khafs Daghrah were valuable water sources on the arid Najd plateau, often drawing settlement and burial activity around them over long periods.',
+        'The rock-cut tombs nearby point to funerary use of the site in antiquity, though detailed dating has not been as widely published as for better-known Saudi archaeological sites.',
+      ],
+      religious: null,
+      highlights: ['The Khafs Daghrah sinkhole and its springs', 'Underground rock-cut tombs', 'Scattered ancient ruins nearby'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unmanaged natural and archaeological area — no facilities, fencing or lighting.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 120 km south of Riyadh via Al-Dilam, then local roads south-east to Khafs Daghrah.', transport: 'A car is essential; local directions are recommended as the site is unsignposted.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Take care near the sinkhole edge and any open tomb shafts.', 'Do not enter or disturb the rock-cut tombs — they are part of the archaeological record.', 'Combine with Wadi Mawan or the Ad-Dilam Wall for a fuller day south of Riyadh.']
+    },
+    {
+      id: 'dilam-museum', name: 'Ad-Dilam Museum (Abaq Al-Tareekh)', nativeName: 'متحف الدلم عبق التاريخ',
+      region: 'riyadh', city: 'Al-Dilam', categories: ['heritage'],
+      approx: true, coords: [23.9903, 47.2094], wiki: '',
+      tagline: 'A local museum preserving Al-Dilam\'s heritage and archaeological finds.',
+      overview: [
+        'The Ad-Dilam Museum, known locally as "Abaq Al-Tareekh" ("the scent of history"), houses a collection of local heritage items and archaeological finds from the Al-Dilam area, run as a community effort to preserve the governorate\'s past.',
+      ],
+      history: [
+        'Small town museums like this one have become common across Saudi Arabia\'s governorates in recent decades, often started by local heritage enthusiasts to keep family and community history from being lost as modern development continues.',
+      ],
+      religious: null,
+      highlights: ['Local archaeological finds', 'Everyday heritage items from Al-Dilam\'s past', 'A community-run collection'],
+      hours: { summary: 'By arrangement; check locally for opening times', details: [], note: 'A small local museum without widely published fixed hours — contact ahead if possible.' },
+      tickets: { required: false, price: 'Free or a small donation', how: ['Usually free; a small donation may be welcomed.', 'Check locally or through the Al-Dilam governorate office for current opening times.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 100 km south of Riyadh on the Riyadh–Al-Kharj–Al-Dilam road, in Al-Dilam town.', transport: 'A car is the practical way to reach Al-Dilam.' },
+      bestTime: 'Year-round', duration: '45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with the Ad-Dilam Wall and the town\'s other heritage landmarks.', 'Call ahead or ask locally if opening hours are not posted.']
+    },
+    {
+      id: 'dilam-town-heritage-landmarks', name: 'Heritage Landmarks of Al-Dilam Town', nativeName: 'معالم الدلم التراثية',
+      region: 'riyadh', city: 'Al-Dilam', categories: ['heritage', 'religious'],
+      approx: true, coords: [23.9903, 47.2094], wiki: '',
+      tagline: 'A mosque, a market, a restored village and a pigeon tower that make up the town\'s everyday heritage.',
+      overview: [
+        'Al-Dilam town holds a cluster of smaller heritage landmarks that together show how the community lived, worshipped and traded. Al Ethar Grand Mosque, in the traditional Al Ethar quarter, is a Najdi-style Friday mosque still in use.',
+        'Al-Dilam Traditional Market — known locally as "Al-Masahab" — on Prince Salman Road, is the town\'s old market area, while Ad-Dilam Heritage Village in Shari Al-Athar preserves restored mud houses set among palm gardens.',
+        'Also nearby is Jabal Abu Walad, a hill with historic and poetic associations shared between the Al-Dilam and Al-Kharj areas, and a traditional pigeon tower — a mud structure once used to raise pigeons for their droppings, prized as fertiliser for local farms.',
+      ],
+      history: [
+        'These sites reflect everyday rural Najdi life before modernisation: a working mosque, a trading market, mud-brick housing amid palm groves, and agricultural structures like the pigeon tower that supported traditional farming.',
+        'Jabal Abu Walad\'s poetic reputation ties the landscape itself into local oral tradition, a reminder that heritage here is carried in stories as much as in buildings.',
+      ],
+      religious: null,
+      highlights: ['Al Ethar Grand Mosque', 'Al-Masahab traditional market', 'Ad-Dilam Heritage Village among palm gardens', 'Jabal Abu Walad', 'A traditional pigeon tower'],
+      hours: { summary: 'Viewable from outside, daylight hours; mosque open at prayer times', details: [], note: 'These are small town landmarks rather than staffed attractions.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access to view from outside.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 100 km south of Riyadh on the Riyadh–Al-Kharj–Al-Dilam road; the sites are spread across Al-Dilam town (Al Ethar and Shari Al-Athar areas).', transport: 'A car is the practical way to get around Al-Dilam town.' },
+      bestTime: 'Year-round; cooler November – March', duration: '2 hours to see several',
+      dress: 'Modest dress; remove shoes if entering the mosque.',
+      tips: ['Dress respectfully near Al Ethar Grand Mosque, especially around prayer times.', 'Ask locally for the exact pigeon tower and Jabal Abu Walad locations, as they are not signposted.', 'Combine with the Ad-Dilam Wall and Museum for a full day in Al-Dilam.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
