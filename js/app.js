@@ -219,6 +219,37 @@
     initSubnav();
   }
 
+  /* ---------------- PROVINCE ---------------- */
+  function bindProvince(cid, data, r) {
+    const grid = $('#provinceSpotGrid');
+    const title = $('#provinceSpotsTitle');
+    if (!grid) return;
+    const spots = data.spots.filter((s) => s.region === r.id);
+    const baseTitle = title ? title.textContent : '';
+    const ctx = makeCtx();
+    function draw(ids, name) {
+      const list = ids ? spots.filter((s) => ids.includes(s.id)) : spots;
+      grid.innerHTML = list.length ? list.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, i)).join('') : `<div class="empty">${t('common.noResults')}</div>`;
+      if (title) title.textContent = name ? `${baseTitle} · ${name}` : baseTitle;
+      observeReveal();
+    }
+    $$('.district-card--clickable').forEach((card) => {
+      const activate = () => {
+        const already = card.classList.contains('district-card--selected');
+        $$('.district-card--selected').forEach((c) => c.classList.remove('district-card--selected'));
+        if (already) { draw(null, null); }
+        else {
+          card.classList.add('district-card--selected');
+          const ids = (card.dataset.spotIds || '').split(',').filter(Boolean);
+          draw(ids, card.dataset.district);
+          document.getElementById('provinceSpots').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      };
+      card.addEventListener('click', activate);
+      card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(); } });
+    });
+  }
+
   /* ---------------- SPOT ---------------- */
   function bindSpot(cid, data, s) {
     initMap('spotMap', cid, data, [s], 9);
@@ -477,6 +508,7 @@
           const r = data.regions.find((x) => x.id === parts[1]);
           const { title, html } = TG_RENDER.renderProvince(ctx, cid, data, r);
           document.title = title; app.innerHTML = html; window.scrollTo(0, 0); observeReveal();
+          bindProvince(cid, data, r);
         } else if (parts[1]) {
           const s = data.spots.find((x) => x.id === parts[1]); if (!s) throw new Error('notfound');
           const { title, html } = TG_RENDER.renderSpot(ctx, cid, data, s);

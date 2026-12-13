@@ -324,6 +324,9 @@ svg { flex-shrink: 0; }
 .district-card { padding: 14px 16px; border-radius: var(--radius-sm, 12px); background: var(--surface); border: 1px solid var(--border); transition: border-color .2s, transform .2s; }
 .district-card--active { border-color: var(--gold); background: linear-gradient(135deg, rgba(201, 162, 90, .08), transparent 70%); }
 .district-card--active:hover { transform: translateY(-2px); }
+.district-card--clickable { cursor: pointer; }
+.district-card--clickable:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.district-card--selected { box-shadow: 0 0 0 2px var(--gold) inset; }
 .district-card__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .district-card__head b { font-size: .98rem; }
 .district-card__count { display: inline-block; margin-top: 6px; font-size: .82rem; font-weight: 600; color: var(--gold); }

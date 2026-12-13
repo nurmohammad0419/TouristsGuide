@@ -417,7 +417,7 @@
             <p class="section__sub">${t('province.districtsSub')}</p>
           </div>
           <div class="district-grid reveal">
-            ${districts.map((d) => `<div class="district-card${d.count ? ' district-card--active' : ''}">
+            ${districts.map((d) => `<div class="district-card${d.count ? ' district-card--active district-card--clickable' : ''}"${d.count ? ` role="button" tabindex="0" data-district="${esc(d.name)}" data-spot-ids="${esc(d.spots.map((s) => s.id).join(','))}"` : ''}>
               <div class="district-card__head">
                 <b>${esc(d.name)}</b>
                 ${d.isCapital ? `<span class="chip chip--capital" title="${t('province.districtCapital')}">★</span>` : ''}
@@ -428,10 +428,12 @@
           </div>
         </div>
       </section>` : ''}
-      <section class="section">
+      <section class="section" id="provinceSpots">
         <div class="container">
-          <div class="section__head reveal"><h2>${t('nav.spots')} ${t('common.sortRegion', { region: '' }).split(':')[0]} ${esc(r.name)}</h2></div>
-          <div class="spot-grid">${spots.map((s, i) => spotCard(ctx, cid, data, s, i)).join('') || `<div class="empty">${t('common.noResults')}</div>`}</div>
+          <div class="section__head reveal">
+            <h2 id="provinceSpotsTitle">${t('nav.spots')} ${t('common.sortRegion', { region: '' }).split(':')[0]} ${esc(r.name)}</h2>
+          </div>
+          <div class="spot-grid" id="provinceSpotGrid">${spots.map((s, i) => spotCard(ctx, cid, data, s, i)).join('') || `<div class="empty">${t('common.noResults')}</div>`}</div>
         </div>
       </section>`;
     return { title: `${r.name} — ${data.name} — GoSpotGuide`, description: r.description, html };
