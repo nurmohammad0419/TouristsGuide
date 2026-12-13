@@ -37,7 +37,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612130700'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612131400'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -498,6 +498,9 @@
     }
     $$('#navLinks a').forEach((a) => a.classList.toggle('active', !a.dataset.jump && (location.pathname + '/').startsWith(a.getAttribute('href')) && (a.getAttribute('href') !== '/' || parts.length === 0)));
     observeReveal();
+    if (typeof gtag === 'function') {
+      gtag('event', 'page_view', { page_title: document.title, page_location: location.href, page_path: location.pathname + location.search });
+    }
     if (pendingJump) { const j = pendingJump; pendingJump = null; setTimeout(() => jump(j), 120); }
   }
 
