@@ -5858,6 +5858,94 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Modest dress; remove shoes before entering any mosque still in occasional use.',
       tips: ['Dress and behave respectfully, as some of these mosques are still occasionally used for prayer.', 'The ruined mosques have fragile, unfenced walls — avoid climbing on them.', 'Combine with Al-Aflaj\'s mud palaces and historic quarters, all within the same villages.']
     },
+    {
+      id: 'bir-afif-al-oud', name: 'Bi\'r Afif Al-Oud (The Well That Named a City)', nativeName: 'بئر عفيف العود',
+      region: 'riyadh', city: 'Afif', categories: ['heritage', 'archaeology'],
+      approx: true, coords: [23.91, 42.9203],
+      tagline: 'The pre-Islamic well said to have given the town of Afif its name.',
+      overview: [
+        'Afif, a governorate roughly midway between Riyadh and Makkah in the "Aliyah Najd" (upper Najd) plateau, takes its name from this old well, Bi\'r Afif Al-Oud, which dates back to the Jahiliyyah (pre-Islamic) period.',
+        'The well sits at the historic heart of the modern town and is valued less for its scale than for its place in local memory as the settlement\'s founding landmark.',
+      ],
+      history: [
+        'Wells like this one were vital waypoints on the old caravan and pilgrimage routes crossing central Arabia, and many Najdi towns — Afif among them — grew up around a single reliable water source.',
+        'Local tradition holds that the well\'s name passed directly to the town that formed around it, making it the namesake and symbolic founding point of Afif.',
+      ],
+      religious: null,
+      highlights: ['The historic well itself', 'The town\'s founding landmark and namesake', 'A glimpse of pre-Islamic Najdi water-well architecture'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A small historic well in the town — no formal visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 300 km west of Riyadh on the Riyadh–Makkah highway, in Afif town.', transport: 'A car is the practical way to reach Afif; there is no scheduled public transport within the town.' },
+      bestTime: 'Year-round; cooler November – March', duration: '30 minutes',
+      dress: 'Casual, modest dress.',
+      tips: ['Combine with Afif\'s volcanic hills and heritage landmarks for a fuller stop while travelling the Riyadh–Makkah road.', 'Ask locally for the exact well location, as it is a small town landmark rather than a signposted attraction.']
+    },
+    {
+      id: 'afif-volcanic-hills', name: 'Volcanic Hills of Afif', nativeName: 'جبال عفيف البركانية',
+      region: 'riyadh', city: 'Afif', categories: ['nature', 'heritage'],
+      coords: [23.7008, 43.1400], wiki: '',
+      tagline: 'Black and reddish volcanic hills with ancient wells hidden among them.',
+      overview: [
+        'Afif\'s desert is studded with striking volcanic hills (harrat) that rise abruptly from the plateau. Jabal Al-Mardamah, south-east of the town, is a large hill of black volcanic rock with an old water well and the "Darat Al-Mardamah" basin at its foot.',
+        'Further south-east, Jabal Al-Atwalah — historically known as "Suwaj Al-Mardamah" — stretches for about 20 km of black volcanic terrain, with ancient wells and small valleys tucked inside it.',
+        'About 73 km north-west of Afif, Jabal Al-Juthum offers a contrast: reddish rock and an old freshwater spring, making it a popular stop for those exploring the wider governorate.',
+      ],
+      history: [
+        'These hills are part of the volcanic fields (harrat) that run through large stretches of central and western Arabia, formed by ancient lava flows.',
+        'The wells and springs found within and around them made the hills useful waypoints for Najdi travellers and herders long before paved roads reached this part of the plateau.',
+      ],
+      religious: null,
+      highlights: ['Jabal Al-Mardamah and the Darat Al-Mardamah basin', 'Jabal Al-Atwalah\'s 20 km volcanic ridge', 'Jabal Al-Juthum\'s reddish rock and freshwater spring', 'Ancient wells scattered through the hills'],
+      hours: { summary: 'Open desert terrain, daylight hours', details: [], note: 'Remote, unmanaged terrain — take water, fuel and tell someone your route.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 300 km west of Riyadh via the Riyadh–Makkah highway to Afif, then local desert tracks to each hill (Jabal Al-Juthum is a further ~73 km north-west).', transport: 'A sturdy car or 4x4 is recommended; there is no public transport to these sites.' },
+      bestTime: 'November – March', duration: 'Half a day to visit more than one hill',
+      dress: 'Sturdy shoes, hat and sun protection.',
+      tips: ['The hills are spread well apart — plan which one(s) to visit rather than trying to see all three in a single short trip.', 'Carry extra water and fuel; mobile signal can be weak in the open desert.', 'A local guide helps locate the lesser-known wells and basins, which are not signposted.']
+    },
+    {
+      id: 'afif-heritage-landmarks', name: 'Heritage Landmarks of Afif Town', nativeName: 'معالم عفيف التراثية',
+      region: 'riyadh', city: 'Afif', categories: ['heritage', 'religious'],
+      approx: true, coords: [23.91, 42.9203],
+      tagline: 'A scatter of small historic sites across Afif town, from a royal first flight to an old school.',
+      overview: [
+        'Afif town holds several modest heritage sites that together trace its 20th-century history. Prince Sultan Mosque in the Manfuha area, built in 1978, is one of the town\'s largest and most historic mosques.',
+        'The site of the old Afif airport is remembered locally as the place where King Abdulaziz Al Saud took his first-ever flight within Saudi Arabia — a small but notable moment in the kingdom\'s early aviation history.',
+        'Birkat Zubaydah, a historic water pool in the Al-Saqrah area, and the old Al-Faisaliyah School in Al-Hanabij, an early educational building, round out the town\'s scattered heritage landmarks.',
+      ],
+      history: [
+        'Afif grew from a small well-side settlement into a governorate town through the 20th century, and these sites — a mosque, a school, a water pool and the old airstrip — mark different stages of that growth.',
+        'The old airport\'s connection to King Abdulaziz\'s first flight in the kingdom is its most distinctive claim, tying this small town to a wider moment in Saudi Arabia\'s modern history.',
+      ],
+      religious: null,
+      highlights: ['Prince Sultan Mosque (1978)', 'Site of King Abdulaziz\'s first flight in Saudi Arabia (old Afif airport)', 'Birkat Zubaydah historic pool', 'Old Al-Faisaliyah School'],
+      hours: { summary: 'Viewable from outside; mosque open at prayer times', details: [], note: 'These are small town landmarks rather than staffed attractions — most can only be viewed from outside.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access to view from outside.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 300 km west of Riyadh on the Riyadh–Makkah highway; the sites are spread across Afif town (Manfuha, Al-Saqrah and Al-Hanabij areas).', transport: 'A car is the practical way to get around Afif town.' },
+      bestTime: 'Year-round; cooler November – March', duration: '1–2 hours to see several',
+      dress: 'Modest dress; remove shoes if entering the mosque.',
+      tips: ['Dress respectfully near Prince Sultan Mosque, especially around prayer times.', 'The old airport site and Birkat Zubaydah have no formal markers — ask locally for the exact spot.', 'Combine with the volcanic hills and the historic well on a drive through Afif.']
+    },
+    {
+      id: 'king-abdulaziz-park-afif', name: 'King Abdulaziz Park, Afif', nativeName: 'حديقة الملك عبدالعزيز',
+      region: 'riyadh', city: 'Afif', categories: ['nature'],
+      approx: true, coords: [23.91, 42.9203],
+      tagline: 'Afif\'s main family park, with walking paths and picnic spots.',
+      overview: [
+        'King Abdulaziz Park, on King Abdulaziz Road in Afif, is the town\'s principal public park — a shaded green space with walking paths and picnic areas used by local families, especially in the cooler evening hours.',
+      ],
+      history: [
+        'Like many Saudi municipal parks named for the kingdom\'s founder, it was developed as part of Afif\'s growth as a governorate town, giving residents a managed green space in an otherwise arid setting.',
+      ],
+      religious: null,
+      highlights: ['Walking and jogging paths', 'Shaded picnic areas', 'A popular evening spot for local families'],
+      hours: { summary: 'Daily, daylight to evening', details: ['Busiest in the cooler evening hours, especially after sunset'], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required — open public park.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 300 km west of Riyadh on the Riyadh–Makkah highway, on King Abdulaziz Road in Afif town.', transport: 'A car is the practical way to reach Afif.' },
+      bestTime: 'Evenings, year-round', duration: '1 hour',
+      dress: 'Casual, modest dress.',
+      tips: ['Visit in the evening when temperatures drop and the park is at its liveliest.', 'Bring your own picnic supplies, as facilities are basic.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
