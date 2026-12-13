@@ -6525,6 +6525,48 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Sturdy shoes and casual clothing suitable for scrambling over rocks.',
       tips: ['Bring a torch if you plan to explore beyond the cave mouth.', 'Pack out any picnic rubbish — it is a popular spot and litter accumulates.', 'Combine with Old Al-Rayn and the Black Mountains for a full day in the governorate.']
     },
+    {
+      id: 'al-atwa-tombs-petrified-forest', name: 'Al-Atwa Tombs & Petrified Forest Ruins', nativeName: 'مقابر الأطواء وآثار الغابة الحجرية',
+      region: 'riyadh', city: 'Al-Atwa, Al-Sulayyil', categories: ['archaeology'],
+      approx: true, coords: [20.3, 45.6], wiki: '',
+      tagline: 'Ancient tombs in Al-Sulayyil town and, further south, Neolithic settlement traces beside a petrified forest.',
+      overview: [
+        'Al-Atwa Archaeological Tombs, in the Al-Atwa quarter of Al-Sulayyil, is an ancient burial ground associated with the historic "Bani Al-Asfar" community.',
+        'Further south, the edge of Al-Sulayyil governorate preserves traces of Neolithic human settlement alongside the remains of an ancient petrified forest — fossilised wood left over from a much wetter period in Arabia\'s geological past.',
+      ],
+      history: [
+        'Burial sites like Al-Atwa\'s tombs give researchers insight into the communities that lived along this edge of the Arabian plateau before and into the early Islamic period.',
+        'Petrified forests form when ancient trees are buried and their wood is gradually replaced by minerals over very long timescales, preserving a record of a landscape that looked very different from today\'s desert.',
+      ],
+      religious: null,
+      highlights: ['Al-Atwa\'s ancient "Bani Al-Asfar" tombs', 'Neolithic settlement traces south of Al-Sulayyil', 'Fossilised petrified forest remains'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unmanaged archaeological and geological sites — no facilities or signage.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'Wadi ad-Dawasir (WAE)', road: 'About 300 km south of Riyadh to Al-Sulayyil town for the tombs; the petrified forest site is further south on local desert roads.', transport: 'A car is essential, ideally a 4x4 for the southern site; local guidance is recommended.' },
+      bestTime: 'November – February', duration: '2 hours (tombs); a further trip for the petrified forest',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not remove any fossilised wood or disturb the tombs — both are part of the protected record.', 'The southern site is remote; carry extra water, fuel and tell someone your route.', 'Combine with Qasr Hammam and the heritage villages for a fuller trip through Al-Sulayyil.']
+    },
+    {
+      id: 'qasr-hammam-heritage-villages', name: 'Qasr Hammam & Heritage Villages of Al-Sulayyil', nativeName: 'قصر حمام وقرى تمرة وخيران والحسي',
+      region: 'riyadh', city: 'Al-Sulayyil', categories: ['heritage'],
+      approx: true, coords: [20.46, 45.57], wiki: '',
+      tagline: 'A historic palace and a cluster of traditional oasis villages across the governorate.',
+      overview: [
+        'Qasr Hammam is a historic palace in Al-Sulayyil governorate, standing alongside a group of traditional villages — Tamrah, Khayran and Al-Hisi — that preserve the oasis settlement pattern typical of this edge of the Najd plateau, near the gateway to the Rub\' al Khali.',
+      ],
+      history: [
+        'As the last significant settlements before the vast sands of the Empty Quarter, Al-Sulayyil\'s villages and palaces grew up around reliable water and formed the final waypoints for travellers heading into or out of the desert.',
+      ],
+      religious: null,
+      highlights: ['Qasr Hammam, a historic palace', 'Tamrah village', 'Khayran village', 'Al-Hisi village'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unrestored or lightly restored heritage sites spread across the governorate — no formal visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'Wadi ad-Dawasir (WAE)', road: 'About 300 km south of Riyadh to Al-Sulayyil town; the palace and villages are spread across the governorate, reached by local roads.', transport: 'A car is essential — there is no public transport between these villages.' },
+      bestTime: 'November – February', duration: 'Half a day to visit several',
+      dress: 'Modest, casual dress.',
+      tips: ['Plan a loop through the villages rather than trying to see all of them in one short stop.', 'Ask locally for directions, as these sites have little or no signage.', 'Combine with Al-Sulayyil\'s UNESCO-listed \'Uruq Bani Ma\'arid reserve and Al-Faw archaeological area, both nearby.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
