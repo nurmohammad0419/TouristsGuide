@@ -6567,6 +6567,111 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Modest, casual dress.',
       tips: ['Plan a loop through the villages rather than trying to see all of them in one short stop.', 'Ask locally for directions, as these sites have little or no signage.', 'Combine with Al-Sulayyil\'s UNESCO-listed \'Uruq Bani Ma\'arid reserve and Al-Faw archaeological area, both nearby.']
     },
+    {
+      id: 'qasr-al-fargh', name: 'Qasr Al-Fargh (Qasr Ibn Essa)', nativeName: 'قصر الفرغ (قصر ابن عيسى)',
+      region: 'riyadh', city: 'Dhurma', categories: ['heritage'],
+      approx: true, coords: [24.6173, 46.2256], wiki: '',
+      tagline: 'The 300-year-old palace from which Imam Turki bin Abdullah launched the Second Saudi State.',
+      overview: [
+        'Qasr Al-Fargh, in north-west Old Dhurma, is a mud-and-stone palace built by the Al-Essa family in the 11th Hijri century — over 300 years ago — making it one of the older surviving palaces in the Riyadh region.',
+        'Its greatest claim to fame is historical: it was from this palace that Imam Turki bin Abdullah launched the campaign that re-established Al Saud rule as the Second Saudi State in the early 19th century, after the fall of the First Saudi State.',
+      ],
+      history: [
+        'The Second Saudi State (1824–1891) was founded by Imam Turki bin Abdullah after the Ottoman-Egyptian campaigns destroyed the First Saudi State\'s capital at Diriyah, and Dhurma\'s Qasr Al-Fargh is remembered as a starting point of that revival.',
+        'The palace\'s survival for more than three centuries, through the upheavals of the First and Second Saudi States, makes it a rare physical link to this pivotal chapter of Saudi history.',
+      ],
+      religious: null,
+      highlights: ['A 300+ year old mud-and-stone palace', 'Starting point of Imam Turki bin Abdullah\'s Second Saudi State campaign', 'Traditional Al-Essa family architecture'],
+      hours: { summary: 'Viewable from outside; check locally for interior access', details: [], note: 'As a historically significant site, interior visits may need prior arrangement through the local heritage authority.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket for exterior viewing.', 'Ask locally or through the Heritage Commission about arranging an interior visit.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 60 km west of Riyadh to Dhurma, then into the Old Dhurma quarter.', transport: 'A car is the practical way to reach Dhurma from Riyadh.' },
+      bestTime: 'Year-round; cooler November – March', duration: '30–45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Reading up on the founding of the Second Saudi State adds real weight to a visit here.', 'Combine with Old Dhurma\'s other heritage houses and museums nearby.']
+    },
+    {
+      id: 'dhurma-heritage-houses-museums', name: 'Heritage Houses & Museums of Old Dhurma', nativeName: 'بيوت ومتاحف ضرماء التراثية',
+      region: 'riyadh', city: 'Dhurma', categories: ['heritage'],
+      approx: true, coords: [24.6173, 46.2256], wiki: '',
+      tagline: 'A restored old village, a vintage-car museum and a heritage house preserving Dhurma\'s past.',
+      overview: [
+        'Old Dhurma\'s historical village preserves traditional mud houses built in classic Najdi style, giving a sense of how the town looked before modern development.',
+        'Nearby, the Abdulaziz Al-Rudhayyan Heritage Museum is a private collection notable for its vintage cars alongside rare historical artefacts, while the Al-Juraisi Heritage House, next to a mosque and farm, is a traditional home preserving stories from old Dhurma\'s history.',
+      ],
+      history: [
+        'Dhurma — historically also known as "Karma" — has long been a farming settlement west of Riyadh, and these sites together preserve different layers of that history: its housing, its collectors\' heritage and its everyday family life.',
+      ],
+      religious: null,
+      highlights: ['Old Dhurma\'s traditional mud houses', 'Abdulaziz Al-Rudhayyan Heritage Museum\'s vintage cars and artefacts', 'Al-Juraisi Heritage House'],
+      hours: { summary: 'Village viewable anytime; museum and heritage house by arrangement', details: [], note: 'The museum and heritage house are privately run — contact ahead rather than dropping in.' },
+      tickets: { required: 'partial', price: 'Free or a small donation', how: ['The old village is open access.', 'Arrange a visit to the museum or heritage house in advance through the Dhurma governorate office or a local contact.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 60 km west of Riyadh to Dhurma town.', transport: 'A car is the practical way to reach Dhurma.' },
+      bestTime: 'Year-round; cooler November – March', duration: '2 hours to see all three',
+      dress: 'Modest, casual dress.',
+      tips: ['Contact locally before visiting the museum or heritage house, as they are privately run.', 'Combine with Qasr Al-Fargh, which is in the same Old Dhurma area.']
+    },
+    {
+      id: 'al-manjour-trail', name: 'Al Manjour Trail (Tuwaiq Escarpment)', nativeName: 'درب المنجور',
+      region: 'riyadh', city: 'Dhurma', categories: ['nature', 'heritage'],
+      approx: true, coords: [24.63, 46.18], wiki: '',
+      tagline: 'A historic hiking path climbing the Tuwaiq escarpment above Dhurma valley.',
+      overview: [
+        'Al Manjour Trail is a historic path that climbs the Tuwaiq escarpment overlooking Dhurma\'s valley, long used by local residents moving between the valley floor and the plateau above.',
+      ],
+      history: [
+        'Routes like Al Manjour were the practical way to move people, animals and goods up and down the Tuwaiq escarpment before modern roads, and such paths remain popular today with hikers seeking the same views their ancestors once had.',
+      ],
+      religious: null,
+      highlights: ['A historic escarpment-climbing trail', 'Views over Dhurma valley', 'A link to how the Tuwaiq escarpment was once crossed on foot'],
+      hours: { summary: 'Open trail, daylight hours', details: [], note: 'A steep escarpment path — sturdy footwear and care are needed.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 65 km west of Riyadh to Dhurma, then local roads to the trailhead at the top of the escarpment.', transport: 'A car is essential to reach the trailhead.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy hiking shoes, hat and water.',
+      tips: ['Watch your footing on the steeper, rockier sections of the climb.', 'Time your hike for sunrise or sunset for the best light over the valley.', 'Combine with Dhurma\'s heritage sites for a fuller day.']
+    },
+    {
+      id: 'bihawamih-palace-walls', name: 'Bihawamih Palace & Walls', nativeName: 'قصر بوحواميه وأسواره',
+      region: 'riyadh', city: 'Dhurma', categories: ['heritage'],
+      approx: true, coords: [24.6, 46.2], wiki: '',
+      tagline: 'A 200-year-old mud palace and defensive wall in Dhurma governorate.',
+      overview: [
+        'Bihawamih Palace, together with its surrounding defensive wall, is a mud-brick historic complex in Dhurma governorate that has survived for more than 200 years, a solid example of traditional Najdi fortified residential architecture.',
+      ],
+      history: [
+        'Fortified family palaces with enclosing walls like Bihawamih\'s were common across Najd, built to protect households and livestock from raids before the region\'s unification brought lasting stability.',
+      ],
+      religious: null,
+      highlights: ['A 200+ year old mud palace', 'Surviving defensive walls', 'Traditional Najdi fortified residential architecture'],
+      hours: { summary: 'Viewable from outside, daylight hours', details: [], note: 'An unrestored historic structure — walls may be fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required — view from outside.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 60–70 km west of Riyadh to Dhurma governorate.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'Year-round; cooler November – March', duration: '30 minutes',
+      dress: 'Casual, modest dress.',
+      tips: ['Do not climb on the old walls — they are fragile and unprotected.', 'Combine with Qarqara Ancient Village and Dhurma\'s other heritage sites.']
+    },
+    {
+      id: 'qarqara-village-ghaziz-wells', name: 'Qarqara Ancient Village & Al-Ghaziz Wells', nativeName: 'قرية قرقرى القديمة وآبار الغزيز الأثرية',
+      region: 'riyadh', city: 'Dhurma', categories: ['archaeology', 'heritage'],
+      approx: true, coords: [24.58, 46.22], wiki: '',
+      tagline: 'An Abbasid-era settlement and market, and a set of ancient wells in the Al-Ghaziz quarter.',
+      overview: [
+        'Qarqara Ancient Village, at the southern entrance to Dhurma, preserves the remains of an Abbasid-era settlement and market dating to roughly the 9th century CE (3rd century Hijri), a rare trace of early Islamic commercial life in the area.',
+        'Elsewhere in Dhurma, in the Al-Ghaziz quarter, a set of ancient archaeological wells once supplied water to the surrounding settlement.',
+      ],
+      history: [
+        'The Abbasid Caliphate (750–1258 CE) oversaw extensive trade networks across the Arabian interior, and Qarqara\'s market ruins are a local trace of that wider commercial activity.',
+        'Wells like those at Al-Ghaziz were essential infrastructure for any settlement on the Najd plateau, and their survival offers a window into how Dhurma\'s early communities secured water.',
+      ],
+      religious: null,
+      highlights: ['Qarqara\'s Abbasid-era settlement and market ruins', 'Al-Ghaziz\'s ancient archaeological wells'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unmanaged archaeological sites — no facilities or signage.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 60 km west of Riyadh to Dhurma; Qarqara is at the town\'s southern entrance and Al-Ghaziz is reached by local roads within Dhurma.', transport: 'A car is essential — there is no public transport between these sites.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not disturb the ruins or wells — they are part of the archaeological record.', 'Combine with Bihawamih Palace and Qasr Al-Fargh for a full day in Dhurma.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
