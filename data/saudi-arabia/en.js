@@ -1732,7 +1732,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'riyadh', city: 'Wadi ad-Dawasir, Al-Sulayyil', categories: ['nature'], unesco: true,
       coords: [19.6183, 45.6499], wiki: 'https://en.wikipedia.org/wiki/%27Uruq_Bani_Ma%27arid',
       tagline: 'Towering red dunes of the Rub\' al Khali, a UNESCO natural site.',
-      overview: ['This protected area on the western edge of the Empty Quarter has some of the most spectacular linear dunes on Earth, with red sand rising up to 150 m. Spanning the Wadi ad-Dawasir and Al-Sulayyil governorates, it is a refuge for reintroduced Arabian oryx, sand gazelles and Nubian ibex. UNESCO listed it in 2023 as Saudi Arabia\'s first natural World Heritage Site.'],
+      overview: ['This protected area on the western edge of the Empty Quarter has some of the most spectacular linear dunes on Earth, with red sand rising up to 150 m. Spanning the Wadi ad-Dawasir and Al-Sulayyil governorates and bordering the adjoining Majami\' Al-Hadb reserve, it is a refuge for reintroduced Arabian oryx, sand gazelles and Nubian ibex. UNESCO listed it in 2023 as Saudi Arabia\'s first natural World Heritage Site.'],
       history: ['The Rub\' al Khali is the largest continuous sand desert in the world. Bedouin tribes have crossed it for millennia.'],
       religious: null,
       highlights: ['Giant red dunes up to 150 m', 'Arabian oryx', 'Desert camping'],
@@ -7213,6 +7213,108 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '1–2 hours',
       dress: 'Sturdy shoes, hat and water.',
       tips: ['Do not touch or trace over the inscriptions — they are fragile and easily damaged.', 'Combine with the North Riyadh Geopark, which lies nearby.']
+    },
+    {
+      id: 'qasr-bahjah', name: 'Qasr Bahjah', nativeName: 'قصر بهجة',
+      region: 'riyadh', city: 'Al-Lidam, Wadi ad-Dawasir', categories: ['heritage'],
+      coords: [20.4667, 44.7906], wiki: '',
+      tagline: 'A 71×30-metre, six-towered mud fort-palace with its own well and mosque.',
+      overview: [
+        'Qasr Bahjah, in Al-Lidam, is a substantial mud-brick fort-palace measuring roughly 71 by 30 metres, defended by six corner and wall towers.',
+        'Inside its walls, the complex includes its own well and mosque, making it largely self-sufficient — a design typical of major Najdi family strongholds meant to withstand extended sieges.',
+      ],
+      history: [
+        'Fort-palaces of this scale were built by prominent local families to house an extended household securely, and Qasr Bahjah\'s combination of a well and mosque within its walls reflects a design built for self-reliance.',
+      ],
+      religious: null,
+      highlights: ['A 71×30 m fortified complex', 'Six defensive towers', 'An internal well and mosque'],
+      hours: { summary: 'Viewable from outside, daylight hours', details: [], note: 'A historic structure with no staffed visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required — view from outside.'], links: [] },
+      gettingThere: { airport: 'Wadi ad-Dawasir (WAE)', road: 'In Al-Lidam, within Wadi ad-Dawasir governorate.', transport: 'A car is essential — there is no public transport to Al-Lidam.' },
+      bestTime: 'November – February', duration: '45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with the King Abdulaziz Palace (Qasr Barzan), which lies between Al-Lidam and Al-Khamasin.']
+    },
+    {
+      id: 'qasr-barzan', name: 'King Abdulaziz Palace (Qasr Barzan / Al-Shuyukh)', nativeName: 'قصر الملك عبدالعزيز (قصر برزان)',
+      region: 'riyadh', city: 'Wadi ad-Dawasir', categories: ['heritage'],
+      approx: true, coords: [20.475, 44.779], wiki: '',
+      tagline: 'A four-towered Najdi seat of government built on King Abdulaziz\'s orders (1911–1916).',
+      overview: [
+        'Qasr Barzan, also called Qasr Al-Shuyukh, is a historic four-towered governance centre built between 1911 and 1916 (1329–1334 Hijri) on the orders of King Abdulaziz Al Saud, standing between Al-Khamasin and Al-Lidam.',
+      ],
+      history: [
+        'Built in the early years of Abdulaziz\'s consolidation of Najd, Qasr Barzan reflects the king\'s practice of establishing fortified administrative seats across the territories he brought under Al Saud control, extending governance into the Wadi ad-Dawasir region.',
+      ],
+      religious: null,
+      highlights: ['A four-towered governance palace', 'Built 1911–1916 on King Abdulaziz\'s orders', 'A direct link to early Al Saud administration in the south'],
+      hours: { summary: 'Viewable from outside; check locally for interior access', details: [], note: 'As a historically significant site, interior visits may need prior arrangement through the local heritage authority.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket for exterior viewing.', 'Ask locally or through the Heritage Commission about arranging an interior visit.'], links: [] },
+      gettingThere: { airport: 'Wadi ad-Dawasir (WAE)', road: 'Between Al-Khamasin and Al-Lidam in Wadi ad-Dawasir governorate.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'November – February', duration: '45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Reading about King Abdulaziz\'s consolidation of Najd adds context to a visit here.', 'Combine with Qasr Bahjah and the Historic Palaces of Al-Khamasin nearby.']
+    },
+    {
+      id: 'historic-palaces-alkhamasin', name: 'Historic Palaces of Al-Khamasin', nativeName: 'قصر الحكومة في الخماسين وقصر باطوق',
+      region: 'riyadh', city: 'Al-Khamasin, Wadi ad-Dawasir', categories: ['heritage'],
+      coords: [20.4833, 44.7667], wiki: '',
+      tagline: 'The old government palace and Qasr Batuq in Wadi ad-Dawasir\'s administrative centre.',
+      overview: [
+        'Al-Khamasin, the administrative centre of Wadi ad-Dawasir governorate, is home to Qasr Al-Hukum, the old government palace, along with Qasr Batuq, another historic palace reflecting the town\'s administrative past.',
+      ],
+      history: [
+        'As Wadi ad-Dawasir\'s governorate seat, Al-Khamasin accumulated these administrative and residential palaces as the town grew into its role managing this southern stretch of the Riyadh region.',
+      ],
+      religious: null,
+      highlights: ['Qasr Al-Hukum, the old government palace', 'Qasr Batuq'],
+      hours: { summary: 'Viewable from outside, daylight hours', details: [], note: 'Historic structures with no staffed visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required — view from outside.'], links: [] },
+      gettingThere: { airport: 'Wadi ad-Dawasir (WAE)', road: 'In Al-Khamasin town, Wadi ad-Dawasir governorate.', transport: 'A car is the practical way to reach Al-Khamasin.' },
+      bestTime: 'November – February', duration: '30–45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with Qasr Barzan and Qasr Bahjah, both nearby.']
+    },
+    {
+      id: 'wadi-dawasir-heritage-museums-majlis', name: 'Heritage Museums & Majlis of Wadi ad-Dawasir', nativeName: 'مزرعة آل عبادي ومجالس الودعاني التراثية',
+      region: 'riyadh', city: 'Wadi ad-Dawasir', categories: ['heritage'],
+      approx: true, coords: [20.47, 44.8], wiki: '',
+      tagline: 'A family heritage farm-museum and a traditional Najdi majlis.',
+      overview: [
+        'Al-Abbadi Farm & Museum combines a working heritage farm with a local collection of traditional items, preserving everyday rural life in Wadi ad-Dawasir.',
+        'In the Al-Kawakib area, the Majalis Mohammed Abdullah Al-Wad\'ani are traditional Najdi majlis halls — reception rooms used for hosting guests and community gatherings in the old style.',
+      ],
+      history: [
+        'Family-run heritage farms and preserved majlis halls like these are common ways that Najdi communities keep traditional domestic and social life visible to younger generations and visitors.',
+      ],
+      religious: null,
+      highlights: ['Al-Abbadi Farm & Museum', 'Majalis Mohammed Abdullah Al-Wad\'ani, traditional Najdi reception halls'],
+      hours: { summary: 'By arrangement; check locally for opening times', details: [], note: 'These are family-run sites without widely published fixed hours — contact ahead if possible.' },
+      tickets: { required: 'partial', price: 'Free or a small donation', how: ['Arrange a visit in advance through the Wadi ad-Dawasir governorate office or a local contact.'], links: [] },
+      gettingThere: { airport: 'Wadi ad-Dawasir (WAE)', road: 'In Wadi ad-Dawasir town and the Al-Kawakib area.', transport: 'A car is the practical way to get around the governorate.' },
+      bestTime: 'November – February', duration: '1–2 hours',
+      dress: 'Modest, casual dress.',
+      tips: ['Contact locally before visiting, as both sites are privately run.', 'Combine with Al-Ain Al-Harrah hot spring for a fuller day.']
+    },
+    {
+      id: 'al-ain-al-harrah', name: 'Al-Ain Al-Harrah (Sulfurous Hot Spring)', nativeName: 'العين الحارة',
+      region: 'riyadh', city: 'Wadi ad-Dawasir', categories: ['nature'],
+      approx: true, coords: [20.46, 44.82], wiki: '',
+      tagline: 'A natural hot sulfur spring rising from a 600-metre-deep well.',
+      overview: [
+        'Al-Ain Al-Harrah is a natural hot spring of sulfurous water, emerging from a well roughly 600 metres deep in Wadi ad-Dawasir governorate.',
+      ],
+      history: [
+        'Natural hot springs have long attracted visitors seeking their perceived health benefits, and Al-Ain Al-Harrah\'s considerable depth is a notable feature of the local geology.',
+      ],
+      religious: null,
+      highlights: ['A natural sulfurous hot spring', 'Water rising from a 600 m deep well'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A natural hot spring with no staffed facilities — enter water at your own risk.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'Wadi ad-Dawasir (WAE)', road: 'Within Wadi ad-Dawasir governorate, reached by local roads.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'November – February, when daytime temperatures are cooler', duration: '1 hour',
+      dress: 'Swimwear or clothing suitable for getting wet, plus a change of clothes.',
+      tips: ['Sulfurous water can have a strong smell — this is normal.', 'Take care entering and exiting, as surfaces near hot springs can be slippery.']
     },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
