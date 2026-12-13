@@ -7112,6 +7112,108 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Sturdy shoes, hat and water; bring a torch for the caves.',
       tips: ['Do not remove any fossils or rock samples — they are part of an actively studied scientific record.', 'Combine with Al-Sayahid for a day covering Rimah\'s eastern desert sites.']
     },
+    {
+      id: 'raghbah-watchtower', name: 'Raghbah Historic Watchtower', nativeName: 'برج مرقب رغبة التاريخي',
+      region: 'riyadh', city: 'Raghbah, Thadig', categories: ['heritage'],
+      coords: [25.1604, 45.7952], wiki: '',
+      tagline: 'A 22-metre mud watchtower said to be the tallest historic tower in Najd.',
+      overview: [
+        'Raghbah Historic Watchtower, in Raghbah village about 18 km south-west of Thadig, is a 19th-century mud-brick tower rising 22 metres — reputed to be the tallest historic mud tower in the Najd region.',
+      ],
+      history: [
+        'Watchtowers of this height were built to give the widest possible view over surrounding farmland and approach routes, and Raghbah\'s scale reflects the importance placed on security in 19th-century Najdi villages.',
+      ],
+      religious: null,
+      highlights: ['A 22-metre mud-brick tower', 'Reputedly the tallest historic tower in Najd', 'Sweeping views over Raghbah village'],
+      hours: { summary: 'Viewable from outside, daylight hours', details: [], note: 'A historic tower with no staffed visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required — view from outside.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 75 km north-west of Riyadh to Thadig, then about 18 km further south-west to Raghbah village.', transport: 'A car is essential — there is no public transport to Raghbah.' },
+      bestTime: 'Year-round; cooler November – March', duration: '30 minutes',
+      dress: 'Casual, modest dress.',
+      tips: ['Combine with Thadig\'s old town and the North Riyadh Geopark for a fuller day.']
+    },
+    {
+      id: 'thadig-old-town-heritage', name: 'Old Town & Heritage Houses of Thadig', nativeName: 'البلدة القديمة وبيوت ثادق التراثية',
+      region: 'riyadh', city: 'Thadig', categories: ['heritage'],
+      coords: [25.2961, 45.8648], wiki: '',
+      tagline: 'Mud alleyways, a restored heritage house and an old market at the heart of historic Thadig.',
+      overview: [
+        'Thadig\'s old town preserves narrow mud-brick alleyways and traditional houses, with a dedicated heritage ground used for traditional festivals and events.',
+        'Al-Owaidi Heritage House, a restored two-storey Najdi mud house in the historic Al-Nakheel/Al-Uqdah quarter, now serves as a small cultural collection, while Al-Majid\'s Historic Market was once the town\'s hub for trade and social life.',
+      ],
+      history: [
+        'Thadig was founded in 1079 Hijri and is historically nicknamed "Mother of Guns" (Umm Al-Banadiq), a reference to its role in the region\'s past, making its old town one of the more storied settlements in this part of Riyadh province.',
+      ],
+      religious: null,
+      highlights: ['Narrow historic mud-brick alleyways', 'Al-Owaidi Heritage House and its cultural collection', 'Al-Majid\'s Historic Market', 'A heritage ground used for traditional festivals'],
+      hours: { summary: 'Open site, daylight hours; heritage house by arrangement', details: [], note: 'Check locally for the heritage house\'s current opening times.' },
+      tickets: { required: 'partial', price: 'Free or a small fee for the heritage house', how: ['The old town and market are open access.', 'Check locally for the Al-Owaidi Heritage House\'s opening times.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 75 km north-west of Riyadh to Thadig town.', transport: 'A car is the practical way to reach Thadig.' },
+      bestTime: 'November – March; check for festival dates at the heritage ground', duration: '2 hours',
+      dress: 'Modest, casual dress.',
+      tips: ['Ask locally about any festivals or events at the heritage ground.', 'Combine with Raghbah Watchtower and Al-Jeraisy Castle for a fuller day.']
+    },
+    {
+      id: 'al-jeraisy-castle', name: 'Al-Jeraisy Castle', nativeName: 'قلعة الجريسي',
+      region: 'riyadh', city: 'Thadig', categories: ['heritage'],
+      approx: true, coords: [25.2794, 45.8707], wiki: '',
+      tagline: 'An ancient castle predating the Third Saudi State.',
+      overview: [
+        'Al-Jeraisy Castle, in Thadig governorate, is an old mud fortress dating from before the founding of the Third Saudi State (the modern Kingdom of Saudi Arabia, unified in 1932), making it one of the older surviving structures in the area.',
+      ],
+      history: [
+        'Castles and fortified homes from the pre-unification period like this one give a sense of how local families secured themselves before the stability brought by the modern Saudi state.',
+      ],
+      religious: null,
+      highlights: ['A mud fortress predating the Third Saudi State', 'Traditional Najdi defensive architecture'],
+      hours: { summary: 'Viewable from outside, daylight hours', details: [], note: 'An unrestored historic structure — walls may be fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required — view from outside.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 75 km north-west of Riyadh to Thadig governorate.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'Year-round; cooler November – March', duration: '30 minutes',
+      dress: 'Casual, modest dress.',
+      tips: ['Combine with Thadig\'s old town for a fuller day.']
+    },
+    {
+      id: 'north-riyadh-geopark', name: 'North Riyadh Geopark (Wadi Obaitharan)', nativeName: 'جيوبارك شمال الرياض (وادي عبيثران وخشم الحصان)',
+      region: 'riyadh', city: 'Thadig', categories: ['nature', 'archaeology'],
+      approx: true, coords: [25.35, 45.9], wiki: '',
+      tagline: 'A 3,221 km² geological area promoted for UNESCO Global Geopark recognition, centred on Wadi Obaitharan.',
+      overview: [
+        'The North Riyadh Geopark covers around 3,221 square kilometres of geologically significant terrain in Thadig governorate, with Wadi Obaitharan and the mountain of Khashm Al-Hisan among its standout features.',
+        'Saudi authorities have put the area forward as a candidate for UNESCO Global Geopark status — a designation recognising sites of international geological significance managed for conservation, education and sustainable tourism.',
+      ],
+      history: [
+        'UNESCO Global Geoparks are a separate designation from World Heritage Sites, focused specifically on geological heritage, and this would be among the first such sites proposed in Saudi Arabia if formally recognised.',
+      ],
+      religious: null,
+      highlights: ['Wadi Obaitharan\'s canyon scenery', 'Khashm Al-Hisan mountain', '3,221 km² of geologically significant terrain', 'A candidate UNESCO Global Geopark'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: 'A large natural area with no central visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 80–100 km north of Riyadh into Thadig governorate; the geopark\'s features are spread across the area, reached by local roads.', transport: 'A car with good clearance, ideally a 4x4, is recommended.' },
+      bestTime: 'November – March', duration: 'Half a day to a full day',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Check current access and any guided options, as formal visitor infrastructure is still developing.', 'A local guide helps given the area\'s size.', 'Combine with Thadig\'s heritage sites for a fuller trip.']
+    },
+    {
+      id: 'al-safrat-inscriptions-bilad-wusta', name: 'Al-Safrat Rock Inscriptions & Al-Bilad Al-Wusta Village', nativeName: 'نقوش الصفرات وقرية البلاد الوسطى',
+      region: 'riyadh', city: 'Al-Safrat, Thadig', categories: ['archaeology', 'heritage'],
+      approx: true, coords: [25.25, 45.8], wiki: '',
+      tagline: 'Ancient mountain inscriptions beside a farm-ringed traditional village.',
+      overview: [
+        'Al-Safrat preserves ancient inscriptions carved into the surrounding mountains, while nearby Al-Bilad Al-Wusta is a traditional heritage village surrounded by farms, together offering a picture of both ancient and more recent settlement in this part of Thadig governorate.',
+      ],
+      history: [
+        'Mountain inscriptions like those at Al-Safrat are part of the wider record of rock art and script left by travellers and herders across the Arabian plateau over many centuries.',
+      ],
+      religious: null,
+      highlights: ['Ancient mountain rock inscriptions at Al-Safrat', 'Al-Bilad Al-Wusta\'s farm-surrounded heritage village'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unmanaged heritage and archaeological sites — no facilities or signage.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 85 km north-west of Riyadh to Thadig, then local roads to Al-Safrat.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not touch or trace over the inscriptions — they are fragile and easily damaged.', 'Combine with the North Riyadh Geopark, which lies nearby.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
