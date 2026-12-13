@@ -6312,6 +6312,156 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Modest, casual dress.',
       tips: ['Combine with the Old Town, Wall & Forts of Al-Hariq, which are nearby.', 'Call ahead or ask locally if opening hours are not posted.']
     },
+    {
+      id: 'burj-al-ruqaybah', name: 'Burj Al-Ruqaybah (Watchtower)', nativeName: 'برج الرقيبة',
+      region: 'riyadh', city: 'Al Dirah, Al-Quway\'iyah', categories: ['heritage'],
+      approx: true, coords: [24.07, 45.27], wiki: '',
+      tagline: 'An 11th-Hijri-century stone watchtower that once guarded the old town and its caravan routes.',
+      overview: [
+        'Burj Al-Ruqaybah is an 8-metre stone watchtower built in the 11th Hijri century (roughly the 17th–18th century CE) on a hilltop above Al Dirah, with clear sightlines over the old town of Al-Quway\'iyah and the caravan routes passing through it.',
+      ],
+      history: [
+        'Hilltop watchtowers like this one were a common feature of Najdi settlements, letting communities spot approaching raiders or travellers well before they reached the town.',
+        'Its position overlooking both the settlement and the trade routes underlines Al-Quway\'iyah\'s role as a waypoint on routes crossing this part of central Arabia.',
+      ],
+      religious: null,
+      highlights: ['An 8-metre stone watchtower', 'Hilltop views over the old town', 'A surviving piece of Najdi defensive architecture'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A hilltop ruin with no facilities — take care on the climb.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 190 km west of Riyadh on the Riyadh–Taif highway, in the Al Dirah area of Al-Quway\'iyah.', transport: 'A car is essential — there is no public transport to the tower.' },
+      bestTime: 'November – March', duration: '45 minutes',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Climb carefully — the hilltop path is unmarked and uneven.', 'Combine with Al-Quway\'iyah\'s other heritage sites on the same trip.']
+    },
+    {
+      id: 'quwayiyah-poetic-landmarks', name: 'Jabal Sabha (Yadhbul) & Al-Dakhul wa Hawmal', nativeName: 'جبل صبحا (يذبل) والدخول وحومل',
+      region: 'riyadh', city: 'Al-Quway\'iyah', categories: ['nature', 'heritage'],
+      approx: true, coords: [24.0, 45.1], wiki: '',
+      tagline: 'The mountain and the plain that opened Arabic poetry\'s most famous ode, the Mu\'allaqah of Imru\' al-Qais.',
+      overview: [
+        'Jabal Sabha, also known by its ancient name "Yadhbul", rises more than 1,524 metres — the highest peak in the Riyadh region — and appears under that name in the poetry of Imru\' al-Qais, one of pre-Islamic Arabia\'s most celebrated poets.',
+        'South-west of town, the area of Al-Dakhul and Hawmal is named in the opening lines of Imru\' al-Qais\'s Mu\'allaqah — the most famous of the seven pre-Islamic "Suspended Odes" — making this corner of Al-Quway\'iyah a real-world setting for one of classical Arabic literature\'s best-known poems.',
+      ],
+      history: [
+        'The Mu\'allaqat were a set of outstanding pre-Islamic Arabic poems said to have been displayed ceremonially, and Imru\' al-Qais\'s ode — opening with a call to stop and weep over the traces of a departed beloved at Al-Dakhul and Hawmal — is the most celebrated of them.',
+        'That these places are identifiable on the modern map gives visitors with an interest in classical Arabic literature a rare chance to stand in a landscape named in verse more than 1,400 years ago.',
+      ],
+      religious: null,
+      highlights: ['Jabal Sabha / Yadhbul, the Riyadh region\'s highest peak', 'The Al-Dakhul and Hawmal plain, named in Imru\' al-Qais\'s Mu\'allaqah', 'A tangible setting for classical pre-Islamic Arabic poetry'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'Open desert and mountain terrain — no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 190 km west of Riyadh on the Riyadh–Taif highway to Al-Quway\'iyah; Jabal Sabha and Al-Dakhul/Hawmal lie south-west of town on local roads.', transport: 'A car is essential, ideally a 4x4 for the mountain approach.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Reading the opening lines of Imru\' al-Qais\'s Mu\'allaqah before visiting adds real depth to the trip.', 'Jabal Sabha\'s summit area requires a reasonable level of fitness and sturdy footwear.', 'Local guidance helps, as neither site is formally signposted.']
+    },
+    {
+      id: 'al-amar-mine', name: 'Al-Amar Underground Mine', nativeName: 'منجم الأمار',
+      region: 'riyadh', city: 'Al-Amar, Al-Quway\'iyah', categories: ['heritage', 'modern'],
+      coords: [23.7814, 45.0708], wiki: '',
+      tagline: 'A historic and still-active underground mine for gold, copper and zinc.',
+      overview: [
+        'The Al-Amar mine, south of Al-Quway\'iyah, has long been worked for gold, copper and zinc, and remains a site of both historical and modern industrial significance in the mineral-rich Arabian Shield.',
+      ],
+      history: [
+        'Central Arabia\'s mineral belt has been mined for precious and base metals since antiquity, and Al-Amar is one of the sites where that ancient mining tradition continued into modern, mechanised extraction.',
+      ],
+      religious: null,
+      highlights: ['Historic and modern gold, copper and zinc mining', 'A working example of Arabian Shield mineral extraction', 'Part of a deep regional mining tradition'],
+      hours: { summary: 'Exterior/viewpoint access only — it is an active mining area', details: [], note: 'Respect any access restrictions or signage, as parts of the site may be an active operational mine.' },
+      tickets: { required: false, price: 'Free (viewing from permitted areas)', how: ['No ticket for viewing from outside any restricted zones.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 170 km west of Riyadh to Al-Quway\'iyah, then local roads south to Al-Amar.', transport: 'A car is essential — there is no public transport to the mine area.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Sturdy shoes and sun protection.',
+      tips: ['Respect any fencing, signage or restricted areas, as this may be an active mining site.', 'Treat it as a point of mining history and geology rather than a general tourist attraction.']
+    },
+    {
+      id: 'quwayiyah-rock-art-inscriptions', name: 'Ancient Rock Art & Inscriptions of Al-Quway\'iyah', nativeName: 'نقوش ورسوم صخرية بالقويعية',
+      region: 'riyadh', city: 'Al-Quway\'iyah', categories: ['archaeology'],
+      approx: true, coords: [24.09, 45.3], wiki: '',
+      tagline: 'Thamudic inscriptions and ancient rock art scattered on the plateau and hills around town.',
+      overview: [
+        'East of Al-Quway\'iyah, the Musayqira plateau carries Thamudic and early Arabic inscriptions alongside ancient rock art depicting people and animals — a record of travellers and herders who passed through over many centuries.',
+        'South-west of town, Jabal Umm Sariha holds a further site of ancient rock art, about 2.5 km from the town centre, adding to the governorate\'s scattered record of prehistoric and pre-Islamic engravings.',
+      ],
+      history: [
+        'Thamudic script is an umbrella term for several ancient North Arabian alphabets used by nomadic and semi-nomadic groups in the centuries before and after the turn of the first millennium CE.',
+        'Sites like Musayqira and Jabal Umm Sariha form part of a wider corpus of rock art and inscriptions found across the Arabian plateau, helping researchers trace the movement and culture of its early inhabitants.',
+      ],
+      religious: null,
+      highlights: ['Musayqira\'s Thamudic and Arabic inscriptions', 'Ancient rock art of people and animals', 'Jabal Umm Sariha\'s rock art site'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unmanaged archaeological areas — no facilities, fencing or signage.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 190 km west of Riyadh on the Riyadh–Taif highway to Al-Quway\'iyah; Musayqira lies east of town and Jabal Umm Sariha south-west, both on local roads.', transport: 'A car is essential — there is no public transport to either site.' },
+      bestTime: 'November – March', duration: '2 hours to visit both',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not touch or trace over the inscriptions and rock art — they are fragile and easily damaged.', 'Local guidance helps, as neither site is signposted.']
+    },
+    {
+      id: 'quwayiyah-historic-villages', name: 'Historic Villages of Al-Quway\'iyah', nativeName: 'قرى القويعية التاريخية',
+      region: 'riyadh', city: 'Al-Quway\'iyah', categories: ['heritage'],
+      approx: true, coords: [24.05, 45.25], wiki: '',
+      tagline: 'A heritage village and a settlement tied to one of pre-Islamic Arabia\'s most famous tribal wars.',
+      overview: [
+        'Mizail (Mizal) Heritage Village, near Al-Quway\'iyah, preserves traditional village architecture typical of this part of Najd.',
+        'Dahis Historical Village, elsewhere in the governorate, is linked to the War of Dahis and Al-Ghabra — a famous pre-Islamic conflict between the Abs and Dhubyan tribes, named after two horses whose disputed race is said to have triggered decades of fighting, and still remembered as a byword for conflict sparked by a small dispute.',
+      ],
+      history: [
+        'The War of Dahis and Al-Ghabra is one of the best-known Ayyam al-Arab ("Days of the Arabs") — the pre-Islamic tribal conflicts recorded in early Arabic oral history and poetry — and Dahis village keeps that story alive at one of its traditional settings.',
+      ],
+      religious: null,
+      highlights: ['Mizail Heritage Village\'s traditional architecture', 'Dahis Village\'s link to the War of Dahis and Al-Ghabra', 'A living connection to pre-Islamic Arabian tribal history'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unrestored or lightly restored village sites — no formal visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 190 km west of Riyadh on the Riyadh–Taif highway to Al-Quway\'iyah; both villages are reached by local roads within the governorate.', transport: 'A car is essential — there is no public transport to either village.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest, casual dress.',
+      tips: ['Reading up on the War of Dahis and Al-Ghabra beforehand adds context to a visit to Dahis village.', 'Ask locally for directions, as neither village is signposted.']
+    },
+    {
+      id: 'jabal-shammam-hisn-bin-isam', name: 'Jabal Shammam & Hisn Bin Isam', nativeName: 'جبل شمام وحصن بن عصام',
+      region: 'riyadh', city: 'Al-Quway\'iyah', categories: ['archaeology', 'heritage'],
+      approx: true, coords: [24.1, 45.2], wiki: '',
+      tagline: 'Abbasid-era silver, copper and iron mines that once supplied the famed "Qasasi" swords, beside a historic fort.',
+      overview: [
+        'Jabal Shammam was mined for silver, copper and iron during the Abbasid era, and is remembered as a source of the metal used to forge the renowned "Qasasi" swords, prized across the region for their quality.',
+        'Alongside the old mine workings stands Hisn Bin Isam, a historic fort, together forming a site that combines industrial and military history from the early Islamic centuries.',
+      ],
+      history: [
+        'The Abbasid Caliphate (750–1258 CE) oversaw an extensive mining economy across the Arabian interior, and sites like Jabal Shammam supplied metal that fed regional craft traditions, including bladesmithing.',
+        'Qasasi swords were valued for the quality of their steel, and their association with Jabal Shammam\'s ores links this remote mining site to a wider reputation for Arabian ironwork in the early Islamic period.',
+      ],
+      religious: null,
+      highlights: ['Abbasid-era silver, copper and iron mine workings', 'Historical link to the famed "Qasasi" swords', 'Hisn Bin Isam, a historic fort beside the mines'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A remote mining and fort site with no facilities — footing can be uneven.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 190 km west of Riyadh on the Riyadh–Taif highway to Al-Quway\'iyah, then local roads into the governorate.', transport: 'A car is essential, ideally a 4x4; local guidance is recommended as the site is unsignposted.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not remove any stone, ore or metal fragments — they are part of the historical record.', 'Combine with Al-Quway\'iyah\'s other heritage and archaeological sites for a fuller day.']
+    },
+    {
+      id: 'quwayiyah-civic-landmarks', name: 'Civic Landmarks of Al-Quway\'iyah Town', nativeName: 'معالم القويعية المدنية',
+      region: 'riyadh', city: 'Al-Quway\'iyah', categories: ['heritage', 'religious'],
+      approx: true, coords: [24.07, 45.27], wiki: '',
+      tagline: 'The town\'s main Friday mosque and its principal family park.',
+      overview: [
+        'Emir Hamad bin Suleiman bin Jibreen Mosque, on the Riyadh–Taif highway, is one of Al-Quway\'iyah\'s largest and most prominent Friday mosques, serving as a key community landmark.',
+        'King Abdullah Park, on the eastern side of town, is Al-Quway\'iyah\'s main recreation and rest area, with space for families to walk and relax beside the highway.',
+      ],
+      history: [
+        'Named after a local emir, the mosque reflects the tradition of prominent local families sponsoring major community mosques across Najdi towns.',
+        'Like many Saudi municipal parks named for King Abdullah, it was developed as part of the town\'s growth to give residents a dedicated green and recreational space.',
+      ],
+      religious: null,
+      highlights: ['Emir Hamad bin Suleiman bin Jibreen Mosque', 'King Abdullah Park', 'Everyday community life along the Riyadh–Taif highway'],
+      hours: { summary: 'Mosque open at prayer times; park daily, daylight to evening', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required for either site.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 190 km west of Riyadh on the Riyadh–Taif highway, in Al-Quway\'iyah town.', transport: 'A car is the practical way to get around Al-Quway\'iyah.' },
+      bestTime: 'Year-round; evenings for the park', duration: '1 hour',
+      dress: 'Modest dress; remove shoes if entering the mosque.',
+      tips: ['Dress respectfully near the mosque, especially at prayer times.', 'Visit the park in the evening when temperatures drop.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
