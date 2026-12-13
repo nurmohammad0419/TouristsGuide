@@ -57,7 +57,7 @@
   // variants (Al-/Ad-/Az-/As-), and treats "X, Y" city values as X.
   function normDistrict(s) {
     return String(s || '').toLowerCase().trim()
-      .replace(/^(al|ad|az|as|ar)[-\s]/, '')
+      .replace(/\b(al|ad|az|as|ar)[-\s]/g, '')
       .replace(/[ً-ٟ'’]/g, '');
   }
   function provinceDistricts(data, r) {

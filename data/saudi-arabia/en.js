@@ -1729,16 +1729,16 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'uruq-bani-maarid', name: '\'Uruq Bani Ma\'arid (Empty Quarter)', nativeName: 'عروق بني معارض',
-      region: 'riyadh', city: 'Wadi ad-Dawasir', categories: ['nature'], unesco: true,
+      region: 'riyadh', city: 'Wadi ad-Dawasir, Al-Sulayyil', categories: ['nature'], unesco: true,
       coords: [19.6183, 45.6499], wiki: 'https://en.wikipedia.org/wiki/%27Uruq_Bani_Ma%27arid',
       tagline: 'Towering red dunes of the Rub\' al Khali, a UNESCO natural site.',
-      overview: ['This protected area on the western edge of the Empty Quarter has some of the most spectacular linear dunes on Earth. It is a refuge for reintroduced Arabian oryx, sand gazelles and Nubian ibex. UNESCO listed it in 2023 as Saudi Arabia\'s first natural World Heritage Site.'],
+      overview: ['This protected area on the western edge of the Empty Quarter has some of the most spectacular linear dunes on Earth, with red sand rising up to 150 m. Spanning the Wadi ad-Dawasir and Al-Sulayyil governorates, it is a refuge for reintroduced Arabian oryx, sand gazelles and Nubian ibex. UNESCO listed it in 2023 as Saudi Arabia\'s first natural World Heritage Site.'],
       history: ['The Rub\' al Khali is the largest continuous sand desert in the world. Bedouin tribes have crossed it for millennia.'],
       religious: null,
-      highlights: ['Giant red dunes', 'Arabian oryx', 'Desert camping'],
+      highlights: ['Giant red dunes up to 150 m', 'Arabian oryx', 'Desert camping'],
       hours: { summary: 'Access with authorised operators', details: [], note: 'Protected area — follow ranger rules.' },
       tickets: { required: 'partial', price: 'Tour cost', how: ['Visit with a licensed desert operator.'], links: [] },
-      gettingThere: { airport: 'Wadi ad-Dawasir (WAE)', road: 'South of Wadi ad-Dawasir.', transport: '4x4 convoy only.' },
+      gettingThere: { airport: 'Wadi ad-Dawasir (WAE)', road: 'South of Wadi ad-Dawasir, or via Al-Sulayyil on the reserve\'s eastern side.', transport: '4x4 convoy only.' },
       bestTime: 'November – February', duration: '1–2 days', dress: 'Desert gear, warm layers for night.', tips: ['Never drive into the dunes alone.']
     },
     {
