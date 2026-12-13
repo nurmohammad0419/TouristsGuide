@@ -5724,6 +5724,140 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Take your rubbish home — litter has damaged the site.'
       ]
     },
+    {
+      id: 'jabal-al-tawbad', name: 'Jabal Al-Tawbad (Mount of Qais & Layla)', nativeName: 'جبل التوباد',
+      region: 'riyadh', city: 'Al-Ghayl, Al-Aflaj', categories: ['heritage', 'nature'],
+      coords: [22.5753, 46.5193], wiki: '',
+      tagline: 'The desert hill where the legendary poet-lover Qais (Majnun) is said to have roamed for Layla.',
+      overview: [
+        'Jabal Al-Tawbad rises over the Al-Ghayl area of Al-Aflaj, a rocky desert hill long associated with the 7th-century Arabian poet Qais ibn al-Mulawwah — known as "Majnun Layla" ("mad for Layla") — and his unrequited love for Layla al-Aamiriya.',
+        'Just below the hill is a shallow cave known locally as "Ghar Qais wa Layla" (the cave of Qais and Layla), said in local tradition to be where the two once met. The story later became one of the most retold tragic love tales in Arabic and Persian literature.',
+      ],
+      history: [
+        'Qais ibn al-Mulawwah was a real Udhri poet of the Banu Aamir tribe, remembered for composing verses about a love that was never allowed to be fulfilled; over the centuries his story was embellished into the legend of "Layla and Majnun", retold across Arabic, Persian, Turkish and Urdu poetry.',
+        'Al-Aflaj, in the historic Najd region south of Riyadh, is one of several places in Arabia that popular tradition links to the couple, and the hill and cave have become a modest local landmark for visitors interested in the legend rather than a formally excavated or managed site.',
+      ],
+      religious: null,
+      highlights: ['Jabal Al-Tawbad\'s rocky outcrop', 'Ghar Qais wa Layla (the "cave of Qais and Layla")', 'Desert views over Al-Ghayl', 'A living piece of Arabian literary folklore'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An open desert hill with no facilities, fencing or signage — take care on the rocky slope.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 230 km south of Riyadh via the Riyadh–Al-Kharj–Layla highway, then local roads into Al-Ghayl.', transport: 'A car is essential — there is no public transport to Al-Aflaj\'s outlying areas.' },
+      bestTime: 'November – March, early morning or late afternoon', duration: '1 hour',
+      dress: 'Sturdy shoes, hat and sun protection.',
+      tips: ['Treat it as a folklore/literary curiosity rather than a verified historical site — accounts of the "real" location vary across Arabia.', 'Combine with the Uyun Al-Aflaj springs and Layla\'s old quarters, all within the same oasis.', 'Bring your own water; there are no shops nearby.']
+    },
+    {
+      id: 'uyun-al-aflaj', name: 'Uyun Al-Aflaj (Historic Springs of Al-Aflaj)', nativeName: 'عيون الأفلاج التاريخية',
+      region: 'riyadh', city: 'Al-Rawdah, Al-Aflaj', categories: ['heritage', 'nature', 'archaeology'],
+      coords: [22.1683, 46.7074], wiki: '',
+      tagline: 'Natural springs and ancient underground "qanat" channels that gave Al-Aflaj its name.',
+      overview: [
+        'Al-Aflaj — literally "the channels" — takes its name from a historic network of natural springs and underground irrigation canals known locally as "Al-Qaraz", which for centuries carried groundwater to the oasis\'s palm gardens and settlements.',
+        'The springs around Al-Rawdah and Al-Saih are the clearest surviving example of this system, a reminder of how the string of oasis towns across Al-Aflaj — Layla, Al-Sayh, Al-Ammar and others — sustained farming in an otherwise arid stretch of southern Najd.',
+        'A short distance south-east of the springs lies Qusairat \'Ad, a weathered archaeological site estimated at around 2,800–3,000 years old and broadly contemporary with the Al-Faw civilisation further south — evidence that the oasis has drawn settlers for millennia.',
+      ],
+      history: [
+        'Underground "qanat"-style channels like Al-Qaraz are an old Arabian engineering tradition for tapping shallow groundwater without pumps, letting water flow by gravity to fields and palm groves far from the source.',
+        'Oral and written Najdi tradition ties Al-Aflaj\'s springs to the oasis\'s long settlement history, while Qusairat \'Ad\'s ruins point to occupation here since at least the early first millennium BCE.',
+      ],
+      religious: null,
+      highlights: ['Natural springs and the Al-Qaraz channel network', 'Palm gardens fed by the historic waterways', 'Qusairat \'Ad archaeological ruins nearby', 'A living example of pre-modern Arabian irrigation'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An undeveloped natural/archaeological area — no paths, lighting or facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 240 km south of Riyadh via the Riyadh–Al-Kharj–Layla highway, then local roads to Al-Rawdah/Al-Saih.', transport: 'A car is essential — there is no public transport to Al-Aflaj\'s outlying areas.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not disturb the channel walls — they are a fragile, centuries-old water system still partly in use by local farmers.', 'Qusairat \'Ad\'s exact boundary is unmarked; keep to visible ruins and avoid digging or removing anything.', 'Combine with Jabal Al-Tawbad and Layla\'s old quarters, all within the same oasis.']
+    },
+    {
+      id: 'layla-historic-quarters', name: 'Historic Mud Quarters of Layla', nativeName: 'الأحياء التراثية الطينية بليلى',
+      region: 'riyadh', city: 'Layla, Al-Aflaj', categories: ['heritage'],
+      coords: [22.2833, 46.7333], wiki: '',
+      tagline: 'Collapsing mud-brick quarters and the old town centre of Al-Aflaj\'s main oasis town.',
+      overview: [
+        'Layla, the historic hub of the Al-Aflaj oasis, retains several old mud-brick quarters where traditional Najdi building methods — thick earthen walls, small windows and flat roofs — can still be seen, even though most houses are now in ruins.',
+        'Al-Ammar, a village founded in the Hijri year 1280 (around 1863 CE) on the edge of Layla and centred on the Qasr Al-Fuhaid palace, and Harat Al-Khattam, a weathered quarter of mud houses in the southern Al-Badi area, are among the best-preserved pockets, alongside the old town centre of Layla itself.',
+      ],
+      history: [
+        'Layla and its surrounding villages grew up around Al-Aflaj\'s springs and irrigation channels, forming a chain of oasis settlements that were, for centuries, a stopover and farming centre on the routes linking Najd to the south of the peninsula.',
+        'Like much of rural Najd, most of the oasis\'s old mud architecture was abandoned through the 20th century as residents moved into modern concrete housing, leaving the quarters as atmospheric but fragile ruins.',
+      ],
+      religious: null,
+      highlights: ['Al-Ammar village and Qasr Al-Fuhaid', 'Harat Al-Khattam\'s weathered mud houses', 'The old town centre of Layla', 'Traditional Najdi mud-brick building styles'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'Unrestored ruins — walls are fragile and unfenced. Take care, especially with children.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 240 km south of Riyadh via the Riyadh–Al-Kharj–Layla highway, arriving directly at Layla.', transport: 'A car is essential — there is no public transport to Al-Aflaj.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not climb on the mud walls — they are unstable and part of the heritage.', 'Ask locally before entering any quarter that looks privately tended, as some ruins sit on family land.', 'Combine with the nearby palaces, mosques and museums of Al-Aflaj for a full day exploring the oasis.']
+    },
+    {
+      id: 'al-aflaj-mud-palaces', name: 'Historic Mud Palaces of Al-Aflaj', nativeName: 'قصور الأفلاج الطينية التاريخية',
+      region: 'riyadh', city: 'Al-Aflaj', categories: ['heritage'],
+      coords: [22.1, 46.4], wiki: '',
+      tagline: 'A scattered group of mud-brick palace and fort ruins across Al-Aflaj\'s oasis villages.',
+      overview: [
+        'Beyond its springs and mosques, Al-Aflaj is dotted with the ruins of small mud-brick palaces and fortified houses (qusur) built by local families and rulers, each once the strongest building in its own village.',
+        'Among the best known are Qasr Salma in the northern Al-Badi area, Qasr Al Saqr and Qasr Al-Quraynah near Layla, Qasr Al Afdin in southern Al-Badi, Qasr Al-Na\'ayim in Asilah, Qasr Abu Al-Asfar and the Qusur Al-Dhafir cluster in Al-Ahmar, and Qasr Subha (also called Tafiyah) in Al-Haddar.',
+        'None are individually large or formally restored — each is a modest, roofless mud ruin — but together they trace the old pattern of small fortified households spread across the Al-Aflaj oasis villages before the growth of modern towns.',
+      ],
+      history: [
+        'Like much of rural Najd, these qusur were built from local mud brick (tin) by families or local leaders as both residence and shelter, typically with thick defensive walls and few, small windows.',
+        'Most fell out of use and began to decay through the 20th century as residents moved into modern housing, leaving the scattered ruins seen in Al-Aflaj\'s villages today.',
+      ],
+      religious: null,
+      highlights: ['Qasr Salma (Al-Badi Al-Shamali)', 'Qasr Al Saqr and Qasr Al-Quraynah (near Layla)', 'Qasr Al Afdin (Al-Badi Al-Janubi)', 'Qasr Al-Na\'ayim (Asilah)', 'Qasr Abu Al-Asfar and Qusur Al-Dhafir (Al-Ahmar)', 'Qasr Subha / Tafiyah (Al-Haddar)'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unrestored ruins scattered across several villages — walls are fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — all are open, unmanaged ruins.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 230–250 km south of Riyadh; the palaces are spread across Al-Aflaj\'s villages (Al-Badi, Layla, Asilah, Al-Ahmar and Al-Haddar), reached by local roads from Layla.', transport: 'A car is essential, ideally with offline maps, as the ruins are not signposted.' },
+      bestTime: 'November – March', duration: 'Half a day to visit several',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Treat them as a scattered trail rather than one site — plan a loop through the villages rather than trying to see all of them on foot.', 'Do not climb on or remove material from the walls; they are fragile and unprotected.', 'A local guide or Al-Aflaj resident can help locate the less visible ruins, which have little or no signage.']
+    },
+    {
+      id: 'al-aflaj-heritage-museums', name: 'Heritage Museums of Al-Aflaj', nativeName: 'المتاحف التراثية بالأفلاج',
+      region: 'riyadh', city: 'Al-Aflaj', categories: ['heritage'],
+      coords: [22.296, 46.727], wiki: '',
+      tagline: 'Two small private collections of local antiques and everyday heritage items.',
+      overview: [
+        'Al-Aflaj has a couple of small, privately run museums that collect and display everyday objects, tools and antiques from the oasis\'s past — modest in scale compared to the regional museums in Riyadh, but valued locally for preserving family and community history.',
+        'The best known are a personal collection in Layla and the Al-Tamim Museum in Al-Mubarraz, both run by local families as a way of keeping Al-Aflaj\'s heritage accessible to residents and visitors.',
+      ],
+      history: [
+        'Small private "house museums" like these are common across rural Najd, often started by individual collectors determined to save everyday heritage items — household tools, old coins, weapons, manuscripts and photographs — before they disappear.',
+        'They typically grow informally over years, and visiting usually means arranging ahead with the family rather than finding fixed opening hours.',
+      ],
+      religious: null,
+      highlights: ['Personal heritage collection in Layla', 'Al-Tamim Museum in Al-Mubarraz', 'Everyday tools, antiques and photographs from Al-Aflaj\'s past'],
+      hours: { summary: 'By arrangement with the owners', details: [], note: 'These are small private collections, not staffed public museums — contact ahead rather than dropping in.' },
+      tickets: { required: 'partial', price: 'Usually free or a small donation', how: ['Arrange a visit in advance through the Al-Aflaj Governorate office or a local contact, as these are family-run collections without fixed public hours.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 240 km south of Riyadh via the Riyadh–Al-Kharj–Layla highway, to Layla and Al-Mubarraz.', transport: 'A car is essential — there is no public transport to Al-Aflaj.' },
+      bestTime: 'Year-round, by appointment', duration: '1 hour each',
+      dress: 'Modest, casual dress.',
+      tips: ['Contact locally or via the governorate office before travelling — these are private homes, not ticketed attractions.', 'Ask politely before photographing the owner\'s personal collection.', 'Combine with the nearby mud quarters and palaces for a fuller day in Al-Aflaj.']
+    },
+    {
+      id: 'al-aflaj-mud-mosques', name: 'Historic Mud Mosques of Al-Aflaj', nativeName: 'المساجد الطينية التاريخية بالأفلاج',
+      region: 'riyadh', city: 'Al-Aflaj', categories: ['heritage', 'religious'],
+      coords: [22.29, 46.63], wiki: '',
+      tagline: 'A handful of restored and ruined mud-brick mosques scattered through the oasis villages.',
+      overview: [
+        'Alongside its homes and palaces, Al-Aflaj preserves several small mud-brick mosques built in the same traditional Najdi style, some restored and still used, others left as quiet ruins.',
+        'Al-Sayramani Mosque in Al-Mubarraz and Al-Huzaimi Mosque in Ghusaybah (both near Layla) have been refurbished and give the clearest sense of a working traditional mosque, while Al-Khattam Mosque in southern Al-Badi and Al-Dhafir Mosque in Al-Ahmar survive as weathered ruins alongside their namesake quarters and palaces.',
+      ],
+      history: [
+        'Traditional Najdi mosques were built from the same mud brick as surrounding houses, with thick walls, a simple prayer hall and often a modest minaret, serving small village communities rather than large congregations.',
+        'As with the region\'s houses and palaces, many fell into disrepair through the 20th century, though a few — like Al-Sayramani and Al-Huzaimi — have since been restored as local heritage landmarks.',
+      ],
+      religious: null,
+      highlights: ['Al-Sayramani Mosque (Al-Mubarraz, restored)', 'Al-Huzaimi Mosque (Ghusaybah, restored)', 'Al-Khattam Mosque ruins (Al-Badi Al-Janubi)', 'Al-Dhafir Mosque ruins (Al-Ahmar)'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'The restored mosques may be in occasional local use — be respectful if prayer is taking place.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 230–245 km south of Riyadh; the mosques are spread across Al-Mubarraz, Ghusaybah, Al-Badi Al-Janubi and Al-Ahmar, reached by local roads from Layla.', transport: 'A car is essential — there is no public transport to Al-Aflaj\'s villages.' },
+      bestTime: 'November – March', duration: '2 hours to visit several',
+      dress: 'Modest dress; remove shoes before entering any mosque still in occasional use.',
+      tips: ['Dress and behave respectfully, as some of these mosques are still occasionally used for prayer.', 'The ruined mosques have fragile, unfenced walls — avoid climbing on them.', 'Combine with Al-Aflaj\'s mud palaces and historic quarters, all within the same villages.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
