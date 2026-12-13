@@ -6924,6 +6924,111 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Sturdy shoes, hat and water.',
       tips: ['Reading about the Second Saudi State\'s succession conflicts adds context to a visit here.', 'Do not climb on the old fortified walls — they are fragile and unprotected.', 'Combine with Malham Historic Town for a day exploring Huraymila\'s outlying settlements.']
     },
+    {
+      id: 'old-marat-khalid-bin-walid-well', name: 'Old Marat: Khalid bin Al-Walid Well & Heritage Market', nativeName: 'بلدة مرات التاريخية وبئر الوليدي وسوق المجلس',
+      region: 'riyadh', city: 'Marat', categories: ['heritage'],
+      approx: true, coords: [25.0702, 45.4665], wiki: '',
+      tagline: 'A well said to be dug by the companion Khalid ibn al-Walid, beside Marat\'s old gated town and market.',
+      overview: [
+        'Bi\'r Al-Walidi, a well said to have been dug by the companion Khalid ibn al-Walid in the 11th Hijri year, lies within Marat\'s old mud town, which retains historic gates including Bab Al-Naqib and Al-Hafsiya.',
+        'Nearby, Suq Al-Majlis Marat is the town\'s historic commercial market, where traders once gathered in old Marat.',
+      ],
+      history: [
+        'Khalid ibn al-Walid was one of the most prominent military commanders of early Islam, and a well attributed to him ties Marat directly into the earliest decades of Islamic history in Arabia.',
+        'The old town\'s gated layout, with named gates like Bab Al-Naqib, reflects the defensive planning typical of Najdi settlements before modern expansion.',
+      ],
+      religious: null,
+      highlights: ['Bi\'r Al-Walidi, attributed to Khalid ibn al-Walid', 'Bab Al-Naqib and Al-Hafsiya, the old town gates', 'Suq Al-Majlis, Marat\'s historic market'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored old town — walls and structures may be fragile.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 170 km north-west of Riyadh to Marat town, in the Al-Washm region.', transport: 'A car is essential — there is no public transport to Marat.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest, casual dress.',
+      tips: ['Reading about Khalid ibn al-Walid\'s role in early Islamic history adds context to a visit to the well.', 'Combine with Ghadeer Kumait and King Abdulaziz Palace for a fuller day in Marat.']
+    },
+    {
+      id: 'ghadeer-kumait', name: 'Ghadeer Kumait & Jabal Kumait', nativeName: 'غدير كميت وجبل كميت',
+      region: 'riyadh', city: 'Marat', categories: ['nature', 'heritage'],
+      coords: [25.0716, 45.4736], wiki: '',
+      tagline: 'A pre-Islamic water reservoir beside Marat\'s signature mountain.',
+      overview: [
+        'Ghadeer Kumait is a natural water reservoir known since the pre-Islamic era, sitting beside Jabal Kumait, the mountain that serves as Marat\'s principal landmark and symbol.',
+      ],
+      history: [
+        'Reservoirs like Ghadeer Kumait that have been known and used since before Islam point to Marat\'s long settlement history on the Najd plateau.',
+      ],
+      religious: null,
+      highlights: ['Ghadeer Kumait, a pre-Islamic water reservoir', 'Jabal Kumait, Marat\'s landmark mountain'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A natural site with no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 170 km north-west of Riyadh to Marat, on King Salman Road.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Combine with Old Marat\'s heritage sites, which are close by.', 'The mountain offers good photo opportunities over the town.']
+    },
+    {
+      id: 'king-abdulaziz-palace-marat', name: 'King Abdulaziz Palace in Marat', nativeName: 'قصر الملك عبدالعزيز بمرات',
+      region: 'riyadh', city: 'Marat', categories: ['heritage'],
+      approx: true, coords: [25.07, 45.47], wiki: '',
+      tagline: 'An early rest-stop palace on King Abdulaziz\'s journeys between Riyadh and Makkah.',
+      overview: [
+        'Built in 1930, this historic palace in Marat governorate served as one of King Abdulaziz Al Saud\'s early stopping points on journeys between Riyadh and Makkah, reflecting the town\'s position on that historic route.',
+      ],
+      history: [
+        'Before modern highways, the journey from Riyadh to Makkah required overnight stops at towns along the way, and palaces like this one were built to host the king and his retinue during such travel.',
+      ],
+      religious: null,
+      highlights: ['A 1930 royal rest-stop palace', 'A link to early Riyadh–Makkah royal travel', 'Traditional Najdi palace architecture'],
+      hours: { summary: 'Viewable from outside; check locally for interior access', details: [], note: 'As a historically significant site, interior visits may need prior arrangement through the local heritage authority.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket for exterior viewing.', 'Ask locally or through the Heritage Commission about arranging an interior visit.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 170 km north-west of Riyadh to Marat governorate.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'Year-round; cooler November – March', duration: '30–45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with Marat\'s other heritage sites for a fuller day.']
+    },
+    {
+      id: 'historic-tharmada', name: 'Historic Tharmada: Fort, Old Town & Rawdhat Alqaa', nativeName: 'ثرمداء: قصر العناقر وديرتها التاريخية وروضة القاع',
+      region: 'riyadh', city: 'Tharmda, Marat', categories: ['heritage', 'nature'],
+      coords: [25.1182, 45.4922], wiki: '',
+      tagline: 'A 300-year-old moated fort, an ancient mud town and a plain celebrated in Umayyad poetry.',
+      overview: [
+        'Tharmada is an ancient settlement mentioned in pre-Islamic and Umayyad-era poetry, and today its historic cluster includes Alangari\'s Palace (Qasr Al-Anaqir), a more than 300-year-old fort built in 1136 Hijri by Amir Ibrahim Al-Angari, covering 1,800 square metres and defended by a deep moat on three sides.',
+        'The old mud town of Tharmada (Deirat Tharmada Al-Tarikhiyah) nearby preserves the Hotat Uthman Tower and the Al-Batha and Al-Zarqa mosques.',
+        'South of the old town, Rawdhat Alqaa is a historic plain and garden celebrated by the Umayyad-era poet Jarir in his verse, adding a literary dimension to the site.',
+      ],
+      history: [
+        'Tharmada\'s mention in classical Arabic poetry places it within a tradition of named, storied Najdi landscapes, while Qasr Al-Anaqir\'s scale and moat reflect the defensive needs of a prominent local family in the 18th century.',
+        'Together, the fort, old town and Rawdhat Alqaa trace Tharmada\'s history from pre-Islamic poetry through to its 18th-century fortified settlement.',
+      ],
+      religious: null,
+      highlights: ['Alangari\'s Palace (Qasr Al-Anaqir), 1,800 sqm fort with a triple moat', 'The old mud town\'s Hotat Uthman Tower', 'Al-Batha and Al-Zarqa mosques', 'Rawdhat Alqaa, celebrated in the poetry of Jarir'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unrestored historic structures — walls are fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 175 km north-west of Riyadh to Marat, then local roads to Tharmda.', transport: 'A car is essential — there is no public transport to Tharmda.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not climb on the fort or old town walls — they are fragile and unprotected.', 'Reading some of Jarir\'s poetry beforehand adds depth to a visit to Rawdhat Alqaa.', 'Combine all three sites, as they sit close together.']
+    },
+    {
+      id: 'uthaythiyah-al-halwan-house', name: 'Uthaythiyah & Al-Halwan Heritage House', nativeName: 'أثيثية وبيت الحلوان التراثي',
+      region: 'riyadh', city: 'Uthaythiyah, Marat', categories: ['heritage'],
+      coords: [25.1672, 45.3981], wiki: '',
+      tagline: 'A traditional mud village linked to the childhood of the Umayyad poet Jarir.',
+      overview: [
+        'Uthaythiyah is an old village of traditional Najdi mud houses, including the Al-Halwan Heritage House, and the area carries associations with the childhood of the celebrated Umayyad-era poet Jarir.',
+      ],
+      history: [
+        'Jarir, one of the most prominent poets of the Umayyad period, is remembered for his poetic rivalries with contemporaries like Al-Farazdaq, and places tied to his early life add a literary layer to Marat governorate\'s heritage.',
+      ],
+      religious: null,
+      highlights: ['Traditional Najdi mud houses', 'Al-Halwan Heritage House', 'Associations with the poet Jarir\'s childhood'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage village — walls may be fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 180 km north-west of Riyadh to Marat, then local roads to Uthaythiyah.', transport: 'A car is essential — there is no public transport to Uthaythiyah.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Modest, casual dress.',
+      tips: ['Reading some of Jarir\'s poetry beforehand adds context to a visit.', 'Do not climb on the old mud walls — they are fragile and unprotected.', 'Combine with Historic Tharmada for a fuller day of Marat\'s literary and historic sites.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
