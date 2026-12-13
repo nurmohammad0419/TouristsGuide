@@ -6798,6 +6798,132 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Sturdy shoes, hat and water.',
       tips: ['Plan a loop rather than trying to see every site in one short trip.', 'Do not disturb the inscription or remove anything from the caves or village.', 'Combine with Al-Hulwah Castle and the Ibex Reserve for a full day in Hotat Bani Tamim.']
     },
+    {
+      id: 'imam-ibn-abdulwahhab-huraymila', name: 'Imam Muhammad ibn Abd al-Wahhab\'s House & Mosque', nativeName: 'منزل ومسجد الإمام محمد بن عبدالوهاب',
+      region: 'riyadh', city: 'Al Dirah, Huraymila', categories: ['heritage', 'religious'],
+      coords: [25.1247, 46.1217], wiki: '',
+      tagline: 'The birthplace town of Islamic reformer Muhammad ibn Abd al-Wahhab, with his house and an 18th-century mosque.',
+      overview: [
+        'Huraymila is the birthplace of Sheikh Muhammad ibn Abd al-Wahhab, the 18th-century Islamic scholar whose reform movement, allied with the House of Saud, helped shape the religious and political foundations of the Saudi state.',
+        'His house, in Huraymila\'s old town, is a mud-brick residence of about 275 square metres built in 1738 (1152 Hijri). Nearby, the Sheikh Mohammed bin Abdul Wahab Mosque (also known as Al-Qarasha) in the Al Dirah area is a historic 18th-century mosque associated with him.',
+      ],
+      history: [
+        'Muhammad ibn Abd al-Wahhab left Huraymila to pursue religious study and eventually formed an alliance with Muhammad ibn Saud in Diriyah in 1744, a partnership that laid the religious and political groundwork for the First Saudi State.',
+        'His birthplace and early home in Huraymila remain significant pilgrimage-adjacent heritage sites for understanding the intellectual origins of the Saudi state.',
+      ],
+      religious: null,
+      highlights: ['The house of Muhammad ibn Abd al-Wahhab (built 1738)', 'Sheikh Mohammed bin Abdul Wahab Mosque (Al-Qarasha), 18th century', 'The birthplace of a founding figure of the Saudi state'],
+      hours: { summary: 'Viewable from outside; mosque open at prayer times', details: [], note: 'As historically significant sites, interior visits to the house may need prior arrangement through the local heritage authority.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket for exterior viewing or for the mosque.', 'Ask locally or through the Heritage Commission about arranging an interior visit to the house.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 90 km north-west of Riyadh to Huraymila\'s Al Dirah/old town area.', transport: 'A car is the practical way to reach Huraymila.' },
+      bestTime: 'Year-round; cooler November – March', duration: '1 hour',
+      dress: 'Modest dress; remove shoes if entering the mosque.',
+      tips: ['Reading about the alliance between Muhammad ibn Abd al-Wahhab and Muhammad ibn Saud adds real context to a visit here.', 'Dress and behave respectfully, especially near the mosque at prayer times.', 'Combine with Huraymila\'s other heritage villages for a fuller day.']
+    },
+    {
+      id: 'al-quraina-majlis-alquayd', name: 'Al-Quraina Heritage Village & Majlis Al-Qu\'ayd', nativeName: 'قرية القرينة ومجلس القعيد الأثري',
+      region: 'riyadh', city: 'Al-Quraina, Huraymila', categories: ['heritage'],
+      coords: [25.1391, 46.1645], wiki: '',
+      tagline: 'Old wells, mud houses and a restored mosque, beside a 400-year-old settlement with its own small museum.',
+      overview: [
+        'Al-Quraina Heritage Village preserves ancient wells and traditional mud houses, along with the restored historic Al-Hilla Mosque, giving a clear picture of pre-modern rural life in Huraymila.',
+        'Right beside it, Majlis Al-Qu\'ayd Archaeological Site protects a traditional mud settlement roughly 400 years old, with a small preserved museum on site documenting local heritage.',
+      ],
+      history: [
+        'Villages like Al-Quraina grew up around reliable water sources on the Najd plateau, and the survival of both its wells and its restored mosque offers a relatively complete picture of a single traditional settlement.',
+        'Majlis Al-Qu\'ayd\'s roughly four-century history makes it one of the older continuously recognisable settlement sites in the Huraymila area.',
+      ],
+      religious: null,
+      highlights: ['Al-Quraina\'s ancient wells and mud houses', 'The restored historic Al-Hilla Mosque', 'Majlis Al-Qu\'ayd\'s ~400-year-old settlement remains', 'An on-site heritage museum'],
+      hours: { summary: 'Village open site, daylight hours; museum by arrangement', details: [], note: 'Check locally for the museum\'s current opening times.' },
+      tickets: { required: 'partial', price: 'Free or a small fee for the museum', how: ['The village and settlement are open access.', 'Check locally for museum opening times and any entry fee.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 95 km north-west of Riyadh to Huraymila, then local roads to Al-Quraina.', transport: 'A car is essential — there is no public transport to Al-Quraina.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine both sites in one visit, as they sit right next to each other.', 'Dress respectfully near the restored Al-Hilla Mosque.', 'Check ahead if you specifically want to see inside the museum.']
+    },
+    {
+      id: 'huraymila-national-park', name: 'Huraymila National Park & Arabian Gazelle Sanctuary', nativeName: 'منتزه حريملاء الوطني ومحمية الغزلان العربية',
+      region: 'riyadh', city: 'Huraymila', categories: ['nature'],
+      coords: [25.0664, 46.0517], wiki: '',
+      tagline: 'One of Najd\'s oldest natural parks, with an Arabian gazelle sanctuary inside it.',
+      overview: [
+        'Huraymila National Park is among the older established natural parks in the Najd region, offering hiking trails through its varied terrain.',
+        'Inside the park, the Arabian Gazelle Sanctuary protects a population of native gazelles, giving visitors a chance to see this graceful desert animal in a managed natural setting.',
+      ],
+      history: [
+        'As one of Najd\'s earlier designated natural parks, Huraymila National Park reflects an early stage of Saudi Arabia\'s efforts to formally protect scenic and ecologically valuable desert landscapes.',
+      ],
+      religious: null,
+      highlights: ['Hiking trails through varied terrain', 'The Arabian Gazelle Sanctuary', 'One of Najd\'s oldest designated natural parks'],
+      hours: { summary: 'Daily, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required for general park access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 85 km north-west of Riyadh to Huraymila, then local roads to the park.', transport: 'A car is the practical way to reach the park.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Sturdy hiking shoes, hat and water.',
+      tips: ['Keep a respectful distance from the gazelles and avoid feeding them.', 'Combine with Huraymila\'s heritage sites for a fuller day out from Riyadh.']
+    },
+    {
+      id: 'qattar-alshebah', name: 'Qattar Alshebah (Jabal Al-Qattar)', nativeName: 'قطار الشعبة (جبل القطار)',
+      region: 'riyadh', city: 'Huraymila', categories: ['nature', 'heritage'],
+      approx: true, coords: [25.09, 46.07], wiki: '',
+      tagline: 'A mountain with historic caves and natural water springs.',
+      overview: [
+        'Qattar Alshebah, also known as Jabal Al-Qattar, is a historic and natural landmark in Huraymila featuring mountain caves and natural water springs, making it both a scenic and historically interesting stop.',
+      ],
+      history: [
+        'Mountain caves with reliable water sources like this one often served as shelter and water points for travellers and herders crossing Najd\'s rugged terrain before modern infrastructure existed.',
+      ],
+      religious: null,
+      highlights: ['Mountain caves', 'Natural water springs', 'Scenic rocky terrain'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A natural mountain and cave area with no facilities — take care exploring.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 90 km north-west of Riyadh to Huraymila, then local roads to the mountain.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Bring a torch if exploring the caves.', 'Take care on wet or uneven rock near the springs.', 'Combine with Huraymila National Park for a fuller day of nature sites.']
+    },
+    {
+      id: 'malham-historic-town', name: 'Malham Historic Town', nativeName: 'بلدة ملهم',
+      region: 'riyadh', city: 'Malham, Huraymila', categories: ['heritage', 'nature'],
+      coords: [25.1686, 46.3333], wiki: '',
+      tagline: 'A pre-Islamic-era settlement with a historic dam and a wadi named after it.',
+      overview: [
+        'Malham is an ancient settlement known since the pre-Islamic era, in the eastern part of Huraymila governorate. The historic Malham Dam and Wadi Shuaib Malham, the valley that takes its name from the town, are its main features.',
+      ],
+      history: [
+        'Settlements that trace their roots to the pre-Islamic period, like Malham, are relatively rare to pin down with confidence, making it a site of real interest for those curious about Najd\'s deeper history.',
+        'The dam reflects the long-standing need across Najd to capture seasonal wadi flows for agriculture, a tradition that shaped settlement patterns across the plateau.',
+      ],
+      religious: null,
+      highlights: ['A settlement known since pre-Islamic times', 'The historic Malham Dam', 'Wadi Shuaib Malham'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An open historic settlement and wadi — no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 110 km north-west of Riyadh to Huraymila, then local roads east to Malham.', transport: 'A car is essential — there is no public transport to Malham.' },
+      bestTime: 'November – March; after rain for the wadi', duration: '1–2 hours',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['The dam and wadi are most scenic shortly after rain.', 'Combine with Al-Barrah Historic Village for a day focused on Huraymila\'s outlying historic towns.']
+    },
+    {
+      id: 'al-barrah-historic-village', name: 'Al-Barrah Historic Village', nativeName: 'قرية البرة',
+      region: 'riyadh', city: 'Al-Barrah, Huraymila', categories: ['heritage'],
+      coords: [24.9184, 45.8640], wiki: '',
+      tagline: 'A fortified village and the site of the 1288 Hijri Battle of Al-Barrah.',
+      overview: [
+        'Al-Barrah is a historic fortified village in western Huraymila governorate, remembered as the site of the Battle of Al-Barrah in 1288 Hijri (around 1871 CE), one of the conflicts of the turbulent Second Saudi State period.',
+      ],
+      history: [
+        'The Second Saudi State (1824–1891) was marked by repeated internal succession conflicts within the Al Saud family, and battles like the one at Al-Barrah reflect that unstable period before Riyadh\'s eventual recapture by Abdulaziz Al Saud in 1902.',
+      ],
+      religious: null,
+      highlights: ['The fortified old village of Al-Barrah', 'Site of the 1288 Hijri Battle of Al-Barrah', 'Traditional Najdi defensive architecture'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored historic village — walls may be fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 100 km north-west of Riyadh to Huraymila, then local roads west to Al-Barrah.', transport: 'A car is essential — there is no public transport to Al-Barrah.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Reading about the Second Saudi State\'s succession conflicts adds context to a visit here.', 'Do not climb on the old fortified walls — they are fragile and unprotected.', 'Combine with Malham Historic Town for a day exploring Huraymila\'s outlying settlements.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
