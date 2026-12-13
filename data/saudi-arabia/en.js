@@ -6186,6 +6186,132 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Modest dress; remove shoes if entering the mosque.',
       tips: ['Dress respectfully near Al Ethar Grand Mosque, especially around prayer times.', 'Ask locally for the exact pigeon tower and Jabal Abu Walad locations, as they are not signposted.', 'Combine with the Ad-Dilam Wall and Museum for a full day in Al-Dilam.']
     },
+    {
+      id: 'historic-caravan-trails-naam', name: 'Historic Caravan Trails of Na\'am', nativeName: 'دروب نعام التاريخية',
+      region: 'riyadh', city: 'Na\'am, Al-Hariq', categories: ['heritage'],
+      coords: [23.6191, 46.6476], wiki: '',
+      tagline: 'Three rocky mountain paths once used by Makkah-bound Hajj caravans — and by King Abdulaziz himself.',
+      overview: [
+        'The Na\'am area of Al-Hariq preserves three historic rocky mountain trails once used by pilgrim caravans travelling between Al-Yamamah (the historic Najd region) and Makkah: Darb Ajlaan, Darb Hilal and Darb Al-Mukhassas.',
+        'Darb Ajlaan carries particular significance — it is said to have been used by King Abdulaziz Al Saud himself during the campaigns that unified Saudi Arabia in the early 20th century.',
+      ],
+      history: [
+        'Before modern roads, pilgrims and traders crossing the rugged terrain between Najd and the Hejaz relied on a network of mountain passes like these, chosen for the most practicable route through the rocky terrain.',
+        'Their survival as recognisable paths today offers a tangible link to the pre-motorised Hajj routes and to the final campaigns of Saudi unification.',
+      ],
+      religious: null,
+      highlights: ['Darb Ajlaan, linked to King Abdulaziz\'s campaigns', 'Darb Hilal\'s rocky mountain pass', 'Darb Al-Mukhassas', 'A tangible trace of the old Najd–Hejaz Hajj route'],
+      hours: { summary: 'Open trails, daylight hours', details: [], note: 'Unmarked historic mountain paths — sturdy footwear and local knowledge help.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 110 km south of Riyadh via Al-Kharj to Al-Hariq, then local roads into the Na\'am area.', transport: 'A car is essential; a 4x4 helps on the rougher trail approaches.' },
+      bestTime: 'November – March', duration: '2–3 hours to visit more than one trail',
+      dress: 'Sturdy hiking shoes, hat and water.',
+      tips: ['The three trails are within a few kilometres of each other — plan a loop rather than visiting separately.', 'Combine with the Na\'am Historical Center nearby.', 'Local guidance helps, as the trails are not signposted.']
+    },
+    {
+      id: 'naam-historical-center', name: 'Na\'am Historical Center', nativeName: 'مركز نعام التاريخي',
+      region: 'riyadh', city: 'Na\'am, Al-Hariq', categories: ['heritage'],
+      approx: true, coords: [23.62, 46.65], wiki: '',
+      tagline: 'Ruins, a historic dam, a 200-year-old mosque and a Tuwaiq watchtower in one heritage area.',
+      overview: [
+        'The Na\'am Historical Center groups several heritage features in one part of Al-Hariq: the ruins of Al-Husayniyah, the historic Lasad Dam, the more than 200-year-old Ibn Irar Mosque, and a historic watchtower on the Tuwaiq escarpment.',
+        'Together they give a condensed picture of traditional Najdi life in Na\'am — worship, water management and defence — within walking distance of each other.',
+      ],
+      history: [
+        'Ibn Irar Mosque, built over two centuries ago, is among the older working mosques in the Al-Hariq area, while the Lasad Dam reflects the long Najdi tradition of small-scale water management to support oasis farming.',
+        'The Tuwaiq tower and the Al-Husayniyah ruins point to the area\'s need for defensible lookout points along the escarpment in earlier, less settled times.',
+      ],
+      religious: null,
+      highlights: ['Al-Husayniyah ruins', 'The historic Lasad Dam', 'Ibn Irar Mosque (200+ years old)', 'A Tuwaiq escarpment watchtower'],
+      hours: { summary: 'Open site, daylight hours; mosque open at prayer times', details: [], note: 'An open heritage area with no staffed visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 110 km south of Riyadh via Al-Kharj to Al-Hariq, then local roads into the Na\'am area.', transport: 'A car is essential — there is no public transport within Na\'am.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest dress; remove shoes if entering the mosque.',
+      tips: ['Combine with Na\'am\'s historic caravan trails, which are in the same area.', 'Dress respectfully near Ibn Irar Mosque, especially at prayer times.']
+    },
+    {
+      id: 'al-mufaijer-heritage-village', name: 'Al-Mufaijer Heritage Village', nativeName: 'قرية المفيجر التراثية',
+      region: 'riyadh', city: 'Al-Mufaijer, Al-Hariq', categories: ['heritage'],
+      approx: true, coords: [23.59, 46.74], wiki: '',
+      tagline: 'A restored Najdi village with an old market and a cultural centre.',
+      overview: [
+        'Al-Mufaijer Heritage Village is a restored traditional settlement in Al-Hariq, bringing together mud-brick village architecture, the old Souq Al-Mufaijer market and a small cultural centre showcasing local heritage.',
+      ],
+      history: [
+        'Like other restored Najdi villages across the region, Al-Mufaijer was renovated to preserve a vanishing building tradition and to give visitors and younger generations a tangible sense of pre-oil rural life.',
+      ],
+      religious: null,
+      highlights: ['Restored mud-brick village architecture', 'Souq Al-Mufaijer, the old market', 'A small local cultural centre'],
+      hours: { summary: 'Open site, daylight hours; cultural centre hours vary', details: [], note: 'Check locally for the cultural centre\'s current opening hours.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket for the village itself.', 'Check locally for any cultural-centre programming or fees.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 115 km south of Riyadh via Al-Kharj to Al-Hariq, then local roads to Al-Mufaijer.', transport: 'A car is essential — there is no public transport to Al-Mufaijer.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with the Al-Hariq Dam and the old town\'s heritage sites on the same trip.', 'Ask locally about any events or markets held at the cultural centre.']
+    },
+    {
+      id: 'al-hariq-dam', name: 'Al-Hariq Dam', nativeName: 'سد الحريق',
+      region: 'riyadh', city: 'Al-Hariq', categories: ['heritage', 'modern'],
+      approx: true, coords: [23.58, 46.76], wiki: '',
+      tagline: 'One of the Riyadh region\'s largest historic dams, 1,700 metres long and 13 metres high.',
+      overview: [
+        'Al-Hariq Dam, opened in 1984, stretches about 1,700 metres and stands 13 metres high, making it one of the largest dams in the Riyadh region built to manage seasonal flood water and support local agriculture.',
+      ],
+      history: [
+        'Dams like this one were part of Saudi Arabia\'s broader mid-20th-century investment in water infrastructure, helping oasis towns like Al-Hariq capture seasonal rainfall for farming rather than losing it to flash floods.',
+      ],
+      religious: null,
+      highlights: ['A 1,700-metre dam wall', '13-metre height', 'One of the Riyadh region\'s largest historic dams', 'Water-filled basin after rains'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An open dam and basin area — take care near the water after rain.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 115 km south of Riyadh via Al-Kharj to Al-Hariq.', transport: 'A car is essential — there is no public transport to the dam.' },
+      bestTime: 'Just after winter rains, when the basin holds water', duration: '1 hour',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['The basin is most scenic shortly after rain — dry spells leave a mostly empty reservoir.', 'Combine with Al-Mufaijer Heritage Village and Al-Hariq\'s old town on the same trip.']
+    },
+    {
+      id: 'al-hariq-old-town-forts', name: 'Old Town, Wall & Forts of Al-Hariq', nativeName: 'البلدة القديمة وسور وقصور الحريق',
+      region: 'riyadh', city: 'Al-Hariq', categories: ['heritage'],
+      approx: true, coords: [23.58, 46.76], wiki: '',
+      tagline: 'A 17th-century Najdi town, its 19th-century defensive wall, and two historic forts.',
+      overview: [
+        'Al-Hariq\'s old town was founded in the Hijri year 1040 (around 1630–31 CE) as a traditional Najdi settlement, later protected by a defensive wall — Sur Al-Hariq — built in the Hijri year 1253 (around 1837–38 CE), remains of which still stand.',
+        'Nearby, Qasr Al-Hutaim is a roughly century-old two-storey mud palace, while Khashm Al-Wa\'d (also called Hami Al-Hariq), south-west of the town, is a historic defensive position built by the local leader Amir Turki Al-Hajjani.',
+      ],
+      history: [
+        'Al-Hariq\'s long settlement history — spanning its 17th-century founding, its 19th-century fortification and its 20th-century palace — traces the evolution of a single Najdi oasis town across three centuries.',
+        'Defensive structures like Sur Al-Hariq and Khashm Al-Wa\'d reflect the need for protection from raids that shaped the layout of many Najdi settlements before national unification brought lasting stability.',
+      ],
+      religious: null,
+      highlights: ['The old town, founded Hijri 1040 (c. 1630 CE)', 'Remains of Sur Al-Hariq, the 19th-century defensive wall', 'Qasr Al-Hutaim, a century-old two-storey mud palace', 'Khashm Al-Wa\'d (Hami Al-Hariq) defensive position'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unrestored historic structures — walls are fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 115 km south of Riyadh via Al-Kharj to Al-Hariq town; Khashm Al-Wa\'d is a further short drive south-west.', transport: 'A car is essential — there is no public transport around Al-Hariq.' },
+      bestTime: 'November – March', duration: '2 hours to visit several',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not climb on the old wall or palace structures — they are fragile and unprotected.', 'Combine with the Al-Hariq Dam and Nafahat Al-Madi Museum for a full day.', 'Ask locally for directions to Khashm Al-Wa\'d, which is not signposted.']
+    },
+    {
+      id: 'nafahat-almadi-museum', name: 'Nafahat Al-Madi Museum', nativeName: 'متحف نفحات الماضي',
+      region: 'riyadh', city: 'Al-Hariq', categories: ['heritage'],
+      approx: true, coords: [23.58, 46.76], wiki: '',
+      tagline: '"Breaths of the Past" — a local museum of Al-Hariq\'s heritage and archaeological finds.',
+      overview: [
+        'Nafahat Al-Madi ("breaths of the past") Museum displays a collection of local heritage items and archaeological finds from the Al-Hariq area, preserving everyday objects and history for residents and visitors alike.',
+      ],
+      history: [
+        'Community museums like this one have multiplied across Saudi Arabia\'s governorates as local heritage enthusiasts work to save everyday artefacts before they are lost to modernisation.',
+      ],
+      religious: null,
+      highlights: ['Local archaeological finds', 'Everyday heritage items from Al-Hariq\'s past'],
+      hours: { summary: 'By arrangement; check locally for opening times', details: [], note: 'A small local museum without widely published fixed hours — contact ahead if possible.' },
+      tickets: { required: false, price: 'Free or a small donation', how: ['Usually free; a small donation may be welcomed.', 'Check locally for current opening times.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 115 km south of Riyadh via Al-Kharj to Al-Hariq town.', transport: 'A car is the practical way to reach Al-Hariq.' },
+      bestTime: 'Year-round', duration: '45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with the Old Town, Wall & Forts of Al-Hariq, which are nearby.', 'Call ahead or ask locally if opening hours are not posted.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
