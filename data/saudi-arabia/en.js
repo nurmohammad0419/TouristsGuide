@@ -6462,6 +6462,69 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Modest dress; remove shoes if entering the mosque.',
       tips: ['Dress respectfully near the mosque, especially at prayer times.', 'Visit the park in the evening when temperatures drop.']
     },
+    {
+      id: 'old-al-rayn', name: 'Old Al-Rayn (Al-Rayn Al-Qadim)', nativeName: 'الرين القديم',
+      region: 'riyadh', city: 'Al-Rayn', categories: ['heritage'],
+      coords: [23.5426, 45.5110], wiki: '',
+      tagline: 'The traditional old settlement beside modern Al-Rayn\'s governorate centre.',
+      overview: [
+        'Old Al-Rayn sits right beside the modern centre of Al-Rayn governorate, preserving the traditional mud-brick settlement that the modern town grew up around.',
+      ],
+      history: [
+        'Like many Najdi governorate centres, Al-Rayn developed a modern administrative core next to its historic settlement rather than replacing it outright, leaving the old quarter as a direct physical link to the area\'s past.',
+      ],
+      religious: null,
+      highlights: ['Traditional mud-brick settlement remains', 'Direct proximity to the modern governorate centre', 'A tangible link to pre-modern Al-Rayn'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored old quarter — walls may be fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 150 km south-west of Riyadh via Al-Kharj to Al-Rayn governorate centre.', transport: 'A car is essential — there is no public transport to Al-Rayn.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not climb on the old walls — they are fragile and unprotected.', 'Combine with Al-Rayn\'s mountains and Ghar Al-Shifa Cave for a fuller day.']
+    },
+    {
+      id: 'al-rayn-black-mountains', name: 'The Black Mountains of Al-Rayn', nativeName: 'الجبال السوداء بالرين',
+      region: 'riyadh', city: 'Al-Rayn', categories: ['nature', 'archaeology', 'heritage'],
+      approx: true, coords: [23.45, 45.4], wiki: '',
+      tagline: 'A cluster of dark volcanic peaks carrying ancient inscriptions, old iron mines and primitive mine shafts.',
+      overview: [
+        'South of Al-Rayn, Jibal Irayqiyah is a historic mountain range carrying ancient rock inscriptions and mentioned by name in old Arabic poetry.',
+        'Jabal Dassas — known in antiquity as "Qasas" — is a black mountain long famous for its iron deposits, while nearby Jabal Ash\'al Al-Fawwarah is riddled with ancient caves and deep mine shafts, evidence of mining carried out with primitive tools long ago.',
+        'Jabal Batran, the tallest black mountain in the governorate, stands at the foot of the well-known Wadi Al-Amq, completing a cluster of dark volcanic peaks that together tell a story of ancient mining and travel through this part of Najd.',
+      ],
+      history: [
+        'Iron and other metal mining has a long history on the Arabian plateau, and black volcanic mountains like Jabal Dassas and Jabal Ash\'al Al-Fawwarah were worked by hand long before modern extraction methods existed.',
+        'Jibal Irayqiyah\'s mention in classical Arabic poetry places these mountains within the same tradition of named, storied landscapes found elsewhere in the wider Riyadh region.',
+      ],
+      religious: null,
+      highlights: ['Jibal Irayqiyah\'s ancient inscriptions and poetic associations', 'Jabal Dassas (Qasas), famed for ancient iron mining', 'Jabal Ash\'al Al-Fawwarah\'s caves and primitive mine shafts', 'Jabal Batran, the governorate\'s tallest black mountain, and Wadi Al-Amq'],
+      hours: { summary: 'Open terrain, daylight hours', details: [], note: 'Remote mountain and former mining terrain — old shafts can be unmarked and hazardous; take care.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 150–170 km south-west of Riyadh to Al-Rayn, then local roads and tracks into the mountains, which are spread across the governorate.', transport: 'A car with good clearance, ideally a 4x4, is recommended; local guidance helps locate the sites.' },
+      bestTime: 'November – March', duration: 'Half a day to visit more than one peak',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Stay well clear of old mine shaft openings — they are unmarked and can be deep.', 'Do not touch or disturb the inscriptions on Jibal Irayqiyah.', 'Plan a loop rather than trying to see all four mountains in one short trip.']
+    },
+    {
+      id: 'ghar-al-shifa-cave', name: 'Ghar Al-Shifa Cave', nativeName: 'غار الشفا',
+      region: 'riyadh', city: 'Al-Rayn', categories: ['nature'],
+      approx: true, coords: [23.45, 45.55], wiki: '',
+      tagline: 'A natural rock cave formed from a huge boulder pile, popular for picnics.',
+      overview: [
+        'Ghar Al-Shifa, south of Al-Rayn, is a natural cave formed within a large pile of rock boulders, and has become a popular spot for local families to picnic and escape the heat.',
+      ],
+      history: [
+        'Natural rock formations like this one have long served as informal shelter and gathering points for travellers and herders crossing Najd\'s open terrain, a role that continues today in the form of family outings.',
+      ],
+      religious: null,
+      highlights: ['A natural cave within a large boulder formation', 'Shade for a desert picnic', 'A popular local gathering spot'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A natural cave with no facilities or lighting — bring your own light source if exploring inside.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 160 km south-west of Riyadh to Al-Rayn, then local roads south to the cave.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'November – March, or any cool evening', duration: '1–2 hours',
+      dress: 'Sturdy shoes and casual clothing suitable for scrambling over rocks.',
+      tips: ['Bring a torch if you plan to explore beyond the cave mouth.', 'Pack out any picnic rubbish — it is a popular spot and litter accumulates.', 'Combine with Old Al-Rayn and the Black Mountains for a full day in the governorate.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
