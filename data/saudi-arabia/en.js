@@ -5946,6 +5946,138 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Casual, modest dress.',
       tips: ['Visit in the evening when temperatures drop and the park is at its liveliest.', 'Bring your own picnic supplies, as facilities are basic.']
     },
+    {
+      id: 'dawadmi-abdulaziz-palace', name: 'King Abdulaziz Palace, Al Dawadmi', nativeName: 'قصر الملك عبدالعزيز بالدوادمي',
+      region: 'riyadh', city: 'Al-Dawadmi', categories: ['heritage'],
+      approx: true, coords: [24.4942, 44.3833],
+      tagline: 'The first royal palace King Abdulaziz built outside Riyadh.',
+      overview: [
+        'Built in 1931 in western Al Dawadmi, this mud-brick palace was the first royal residence King Abdulaziz Al Saud built outside the capital, reflecting Al Dawadmi\'s role as a key stop on the route linking Riyadh to the Hejaz.',
+        'The complex covers about 10,000 square metres and is defended by four corner towers in the traditional Najdi fortified style, with thick walls enclosing the royal living quarters and courtyards.',
+      ],
+      history: [
+        'Al Dawadmi sits roughly midway on the historic road between Riyadh and Makkah, and the king\'s decision to build a palace here in the early years of the unified kingdom underlined the town\'s strategic importance.',
+        'The palace is one of relatively few surviving examples of King Abdulaziz-era royal architecture outside Riyadh, built in the same mud-brick, fortified-tower style used across Najd at the time.',
+      ],
+      religious: null,
+      highlights: ['Four corner defence towers', 'Traditional Najdi mud-brick construction', 'Royal courtyards and living quarters', 'One of the earliest surviving royal palaces outside Riyadh'],
+      hours: { summary: 'Viewable from outside; check locally for interior access', details: [], note: 'As a historic royal site, interior visits may need prior arrangement through the local heritage authority.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket for exterior viewing.', 'Ask locally or through the Heritage Commission about arranging an interior visit.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 230 km west of Riyadh on the Riyadh–Makkah highway, in western Al Dawadmi town.', transport: 'A car is the practical way to reach Al Dawadmi.' },
+      bestTime: 'Year-round; cooler November – March', duration: '30–45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with Al Dawadmi\'s other heritage and archaeological sites for a fuller day.', 'Respect the site as a historic royal building — it is not a general public park.']
+    },
+    {
+      id: 'ash-shuara-jabal-thahlan', name: 'Ash Shu\'ara Heritage Village & Jabal Thahlan', nativeName: 'قرية الشعراء وجبل ثهلان',
+      region: 'riyadh', city: 'Al-Dawadmi', categories: ['heritage', 'nature', 'archaeology'],
+      coords: [24.2175, 44.1239], wiki: '',
+      tagline: 'A restored Najdi village beneath a 62 km mountain range carved with ancient rock art.',
+      overview: [
+        'Ash Shu\'ara Heritage Village is a restored settlement built in traditional Najdi mud-brick style, with marked hiking routes threading through and around it — a popular spot for walking and photographing vernacular architecture.',
+        'Rising behind the village, Jabal Thahlan is a striking mountain range stretching roughly 62 km. Its rock faces carry ancient petroglyphs, including figures of people and lions known locally as "Matiaway Dalaah".',
+      ],
+      history: [
+        'The heritage village preserves the look of a pre-oil-era Najdi settlement, restored to show visitors how rural communities once built and lived in this part of central Arabia.',
+        'The rock art on Jabal Thahlan is part of a wider tradition of prehistoric and pre-Islamic engravings found across the mountains of central and northern Arabia, left by generations of hunters, herders and travellers.',
+      ],
+      religious: null,
+      highlights: ['Restored Najdi mud-brick village', 'Marked hiking routes', 'Jabal Thahlan\'s 62 km mountain range', '"Matiaway Dalaah" rock art of humans and lions'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An open village and mountain trail area — no facilities once off the main paths.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 250 km west of Riyadh via the Riyadh–Makkah highway to Al Dawadmi, then local roads into the Ash Shu\'ara area.', transport: 'A car is essential; a 4x4 helps for exploring further into the hills.' },
+      bestTime: 'November – March', duration: 'Half a day (village and a short hike)',
+      dress: 'Sturdy shoes, hat and water for hiking.',
+      tips: ['Stick to marked trails when searching for the rock art — it can be in hard-to-reach spots on the rock face.', 'Do not touch or trace over the petroglyphs; they are fragile and easily damaged.', 'Combine with King Abdulaziz Palace and Al Dawadmi\'s other sites on the same trip.']
+    },
+    {
+      id: 'masel-al-jumh', name: 'Masel al-Jumh (Ancient Sabaean Inscriptions)', nativeName: 'ماسل الجمح',
+      region: 'riyadh', city: 'Al-Dawadmi', categories: ['archaeology', 'heritage'],
+      approx: true, coords: [24.14, 44.38], wiki: '',
+      tagline: 'A rock inscription site carrying dated 6th-century Sabaean script from a Himyarite king.',
+      overview: [
+        'Masel al-Jumh, about 40 km south of Al Dawadmi, is known for a historic rock inscription written in Sabaean (Musnad) script and linked to the Himyarite kings of South Arabia, dated to 516 CE.',
+        'The inscription is a rare physical trace of South Arabian Himyarite influence reaching this far north into central Arabia, making it significant for historians of the pre-Islamic peninsula.',
+      ],
+      history: [
+        'The Himyarite Kingdom, based in what is now Yemen, was one of the dominant South Arabian powers in the centuries before Islam, and its rulers at times extended influence and campaigns deep into the Arabian interior.',
+        'The dated inscription at Masel al-Jumh helps scholars trace the chronology and reach of Himyarite power in the early 6th century CE, shortly before the rise of Islam.',
+      ],
+      religious: null,
+      highlights: ['Dated 516 CE Sabaean (Musnad) rock inscription', 'Evidence of Himyarite reach into central Arabia', 'A site of real interest to epigraphy and pre-Islamic history'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unmanaged rock-art/inscription site with no facilities or signage.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 270 km west of Riyadh to Al Dawadmi, then roughly 40 km further south on local roads.', transport: 'A car is essential; local directions are recommended as the site is not signposted.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['The inscription is easy to miss without local knowledge — consider asking the Heritage Commission or a local guide for the exact rock face.', 'Do not touch or attempt to clean the inscription; oils and abrasion damage ancient script.']
+    },
+    {
+      id: 'safaqah-paleolithic-site', name: 'Safaqah Paleolithic Site', nativeName: 'صفاقة',
+      region: 'riyadh', city: 'Al-Dawadmi', categories: ['archaeology'],
+      approx: true, coords: [24.3, 44.55], wiki: '',
+      tagline: 'A rare Stone Age site where thousands of ancient tools, up to 300,000 years old, have been found.',
+      overview: [
+        'Safaqah, south-east of Al Dawadmi, is one of Saudi Arabia\'s most significant Paleolithic sites, where archaeologists have recovered thousands of stone tools estimated at roughly 250,000–300,000 years old.',
+        'The sheer density of worked stone found here makes Safaqah an important reference point for understanding early human and hominin activity in the Arabian interior, long before the peninsula\'s historic civilisations.',
+      ],
+      history: [
+        'Discoveries like Safaqah have reshaped understanding of how early humans moved through and used the Arabian Peninsula during wetter climatic periods, when its deserts were greener and more habitable.',
+        'The site remains of active interest to archaeologists studying the Arabian Stone Age, and finds from it have been referenced in regional studies of early human dispersal.',
+      ],
+      religious: null,
+      highlights: ['Thousands of recovered Stone Age tools', 'Dated to roughly 250,000–300,000 years ago', 'A key site for Arabian Paleolithic archaeology'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An archaeological area with no facilities, fencing or signage — avoid disturbing the ground.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 230 km west of Riyadh to Al Dawadmi, then local roads south-east into the Safaqah area.', transport: 'A car is essential; local guidance is recommended as the site is unsignposted.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not remove or disturb any stone tools you see — they are part of a protected archaeological record.', 'Treat it as a landscape to walk and observe rather than a dig site to search through.', 'Combine with Masel al-Jumh for a day focused on Al Dawadmi\'s ancient history.']
+    },
+    {
+      id: 'dawadmi-ancient-inscriptions', name: 'Ancient Inscriptions & Mining Sites of Al Dawadmi', nativeName: 'نقوش ومواقع تعدين الدوادمي',
+      region: 'riyadh', city: 'Al-Dawadmi', categories: ['archaeology', 'heritage'],
+      approx: true, coords: [24.494167, 44.383333], wiki: '',
+      tagline: 'Scattered early-Islamic inscriptions and ancient gold and silver mining traces across the governorate.',
+      overview: [
+        'Al Dawadmi governorate holds several lesser-known archaeological sites that together trace long periods of human activity on the plateau. Hulayt, an archaeological site known for early 8th-century Islamic Arabic inscriptions, records some of the region\'s oldest written Arabic.',
+        'Wadi \'Urwah combines early Islamic inscriptions with the traditional Urwah heritage school, while Al-Sadriyah and Ashqar Al-Burraqah, to the north and south-west of Al Dawadmi, preserve traces of ancient gold and silver extraction, old settlements and rock art.',
+      ],
+      history: [
+        'Early Islamic-era inscriptions like those at Hulayt and Wadi \'Urwah are valuable evidence for the spread of Arabic script and Islam through central Arabia in the centuries after the Prophet\'s mission.',
+        'The mining traces at Al-Sadriyah and Ashqar Al-Burraqah point to a much older economic history — central Arabia\'s plateau has yielded gold and silver workings dating back millennia, long predating the modern mining industry.',
+      ],
+      religious: null,
+      highlights: ['Hulayt\'s 8th-century Islamic Arabic inscriptions', 'Wadi \'Urwah inscriptions and the heritage Urwah school', 'Ancient gold and silver mining traces at Al-Sadriyah and Ashqar Al-Burraqah', 'Scattered rock art and old settlement remains'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Remote, unmanaged archaeological sites spread across the governorate — no facilities or signage.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 230 km west of Riyadh to Al Dawadmi; the sites are spread north, south-west and across the governorate, reached by local roads.', transport: 'A car is essential, ideally with local guidance, as these sites are unsignposted and scattered.' },
+      bestTime: 'November – March', duration: 'A full day to visit several',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Plan a loop rather than trying to see every site — they are spread across different parts of the governorate.', 'Do not disturb inscriptions, tools or mining remains; they are part of the archaeological record.', 'A local guide or the Heritage Commission can help pinpoint the less documented sites.']
+    },
+    {
+      id: 'dawadmi-historic-villages-wells', name: 'Historic Villages & Wells of Al Dawadmi', nativeName: 'قرى وآبار الدوادمي التاريخية',
+      region: 'riyadh', city: 'Al-Dawadmi', categories: ['heritage'],
+      approx: true, coords: [24.494167, 44.383333], wiki: '',
+      tagline: 'Old wells on the historic Basrah pilgrim road and the abandoned villages of Nafi and Waddakh.',
+      overview: [
+        'Tukhfah Pools & Wells, a set of historic reservoirs and wells, once served travellers on the old Basrah Hajj road — one of the historic routes pilgrims used to reach Makkah from Iraq.',
+        'Elsewhere in the governorate, the old towns of Nafi and Waddakh preserve the abandoned mud-brick remains of two traditional settlements, offering a glimpse of rural life in Al Dawadmi before residents moved to modern housing.',
+      ],
+      history: [
+        'The Basrah Hajj road was one of several historic pilgrimage routes crisscrossing the Arabian Peninsula, and wayside water sources like Tukhfah\'s pools and wells were essential infrastructure for the pilgrims and caravans who used it.',
+        'Like many small Najdi settlements, Nafi and Waddakh were gradually abandoned through the 20th century, leaving their mud-brick structures as quiet historic ruins.',
+      ],
+      religious: null,
+      highlights: ['Tukhfah\'s historic pools and wells', 'Traces of the old Basrah Hajj pilgrim road', 'The abandoned old towns of Nafi and Waddakh'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unrestored ruins and wells spread across the governorate — no facilities, fencing or signage.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 230 km west of Riyadh to Al Dawadmi; Tukhfah, Nafi and Waddakh are reached by local roads within the governorate.', transport: 'A car is essential — there is no public transport to these outlying sites.' },
+      bestTime: 'November – March', duration: '2–3 hours to visit both areas',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not climb on or remove material from the old walls — they are fragile and unprotected.', 'Ask locally for directions, as these sites have little or no signage.', 'Combine with Al Dawadmi\'s other heritage and archaeological sites for a full day.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
