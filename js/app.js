@@ -37,7 +37,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612122230'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612130700'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -432,6 +432,7 @@
       $('#scrollProgress').style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
       $('#nav').classList.toggle('nav--solid', scrollY > 40);
       $('#toTop').classList.toggle('show', scrollY > 800);
+      document.body.classList.remove('menu-open');
       const bg = $('.hero__img'); if (bg && scrollY < innerHeight) bg.style.transform = `translateY(${scrollY * 0.3}px) scale(1.08)`;
       ticking = false;
     });
