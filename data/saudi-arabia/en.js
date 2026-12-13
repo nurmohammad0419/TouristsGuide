@@ -5589,26 +5589,27 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'rawdat-khuraim', name: 'Rawdat Khuraim (The King\'s Forest)', nativeName: 'روضة خريم',
-      region: 'riyadh', city: 'Rumah', categories: ['nature'],
+      region: 'riyadh', city: 'Al-Muruj, Rimah', categories: ['nature', 'heritage'],
       coords: [25.3631, 47.3020], wiki: 'https://en.wikipedia.org/wiki/Rawdhat_Khuraim',
-      tagline: 'A desert meadow that turns green after the winter rains.',
+      tagline: 'A desert meadow that turns green after the winter rains, with a royal prayer ground since 1945.',
       overview: [
-        'Rawdat Khuraim is the best known of Najd\'s rawdahs — shallow basins where rainwater collects and grass, wildflowers and acacia and sidr trees grow thickly for a few weeks each year.',
-        'In a good spring the floor of the basin is carpeted in green and yellow and the whole of Riyadh seems to drive out to camp, picnic and let children run. In summer it reverts to dry scrub.'
+        'Rawdat Khuraim is the best known of Najd\'s rawdahs — shallow basins where rainwater collects and grass, wildflowers and acacia and sidr trees grow thickly for a few weeks each year. It is also known as "Rawdat Al-Muluk", the "Garden of Kings".',
+        'In a good spring the floor of the basin is carpeted in green and yellow and the whole of Riyadh seems to drive out to camp, picnic and let children run. In summer it reverts to dry scrub.',
+        'Within the rawdah, King Abdulaziz Al Saud\'s historic musalla (open-air prayer ground) and coffee majlis have been preserved since 1945, when the king is said to have used the site during his travels.',
       ],
-      history: ['The area has long been protected royal grazing land, which is why it is also called the King\'s Forest, and its acacia woodland is unusually intact for central Arabia.'],
+      history: ['The area has long been protected royal grazing land, which is why it is also called the King\'s Forest, and its acacia woodland is unusually intact for central Arabia. King Abdulaziz\'s musalla and majlis here, preserved since 1945, add a direct link to the kingdom\'s founder.'],
       religious: null,
-      highlights: ['Spring wildflowers and green grass', 'Acacia and sidr woodland', 'Camping and barbecues', 'Birdwatching on migration', 'Night skies away from the city'],
+      highlights: ['Spring wildflowers and green grass', 'Acacia and sidr woodland', 'King Abdulaziz\'s preserved musalla and coffee majlis (since 1945)', 'Camping and barbecues', 'Birdwatching on migration', 'Night skies away from the city'],
       hours: { summary: 'Open at all times; the season is roughly January to April', details: ['Peak greenery follows good winter rain — some years it barely greens at all', 'Weekends in spring are extremely busy'], note: 'There are no facilities: no water, no toilets, no shops.' },
       tickets: { required: false, price: 'Free', how: ['No ticket. Camping is informal.'], links: [] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 100 km north-east of Riyadh, in Rumah governorate off the Riyadh–Rumah road.', transport: 'A car is essential; a 4x4 helps if you leave the graded tracks.' },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 100 km north-east of Riyadh, in Rimah governorate off the Riyadh–Rimah road.', transport: 'A car is essential; a 4x4 helps if you leave the graded tracks.' },
       bestTime: 'February – March after a wet winter', duration: 'Half a day, or an overnight camp',
       dress: 'Layers — desert nights are cold in winter — plus sun protection.',
       tips: ['Check with locals whether it has actually greened before driving out; dry years are common.', 'Take all your rubbish home; the rawdah suffers badly from litter.', 'Do not drive over the vegetation — park on the tracks.']
     },
     {
       id: 'rawdat-al-tanhat', name: 'Rawdat Al-Tanhat', nativeName: 'روضة التنهاة',
-      region: 'riyadh', city: 'Rumah', categories: ['nature'], approx: true,
+      region: 'riyadh', city: 'Rimah', categories: ['nature'], approx: true,
       coords: [25.2000, 47.1500],
       tagline: 'A quieter rawdah north-east of Riyadh for winter camping.',
       overview: [
@@ -5620,7 +5621,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       highlights: ['Seasonal wildflowers', 'Quiet winter camping', 'Dark skies for stargazing', 'Acacia trees and open desert'],
       hours: { summary: 'Open at all times; the season is roughly January to April', details: [], note: 'No facilities of any kind — bring water, fuel and everything else.' },
       tickets: { required: false, price: 'Free', how: ['No ticket. Camping is informal.'], links: [] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'North-east of Riyadh in the Rumah area; the final approach is on desert tracks.', transport: 'A 4x4 is strongly recommended.' },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'North-east of Riyadh in the Rimah area; the final approach is on desert tracks.', transport: 'A 4x4 is strongly recommended.' },
       bestTime: 'February – March after a wet winter', duration: 'Half a day, or an overnight camp',
       dress: 'Warm layers for the night, sun protection by day.',
       tips: ['The map pin is approximate — confirm the exact spot in a maps app or with a local guide before setting off.', 'Do not rely on phone signal out here; tell someone your plans.', 'Carry out everything you bring in.']
@@ -7028,6 +7029,88 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '1 hour',
       dress: 'Modest, casual dress.',
       tips: ['Reading some of Jarir\'s poetry beforehand adds context to a visit.', 'Do not climb on the old mud walls — they are fragile and unprotected.', 'Combine with Historic Tharmada for a fuller day of Marat\'s literary and historic sites.']
+    },
+    {
+      id: 'imam-abdulaziz-bin-muhammad-reserve', name: 'Imam Abdulaziz bin Muhammad Royal Reserve', nativeName: 'محمية الإمام عبدالعزيز بن محمد الملكية',
+      region: 'riyadh', city: 'Ghaylanah, Rimah', categories: ['nature'],
+      coords: [25.3298, 47.2884], wiki: '',
+      tagline: 'An 11,300 km² royal nature reserve enclosing Rawdat Khuraim and two historic valleys.',
+      overview: [
+        'The Imam Abdulaziz bin Muhammad Royal Reserve protects some 11,300 square kilometres of desert landscape in Rimah governorate, making it one of the larger royal nature reserves on the Najd plateau.',
+        'Within its boundaries lie Rawdat Khuraim, the celebrated spring meadow, along with Shuaib Ghaylanah and Al-Masudi, two valleys that add further variety to the reserve\'s terrain.',
+      ],
+      history: [
+        'Royal reserves like this one continue a long Najdi tradition of protecting grazing land and water sources for sustainable use, now reframed as formal conservation areas for wildlife and vegetation.',
+      ],
+      religious: null,
+      highlights: ['11,300 km² of protected desert landscape', 'Rawdat Khuraim spring meadow', 'Shuaib Ghaylanah valley', 'Al-Masudi valley'],
+      hours: { summary: 'Open reserve, daylight hours', details: [], note: 'A protected area — follow any posted rules and avoid disturbing vegetation or wildlife.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required for general access; some zones may have restrictions.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 100 km north-east of Riyadh to Rimah governorate; the reserve\'s access points are reached by local roads.', transport: 'A car is essential, ideally with good clearance for the reserve\'s tracks.' },
+      bestTime: 'November – March; February–March after good rain for the valleys', duration: 'Half a day to a full day',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Combine a visit with Rawdat Khuraim itself, which sits inside the reserve.', 'Stay on tracks and avoid driving over vegetation.', 'Take all rubbish home — these areas suffer from litter during busy spring weekends.']
+    },
+    {
+      id: 'al-sayahid-rumhiyah', name: 'Al-Sayahid (Al-Rumhiyah)', nativeName: 'الصياهد (الرمحية)',
+      region: 'riyadh', city: 'Ar Rimahiyah, Rimah', categories: ['heritage', 'nature'],
+      coords: [25.6517, 47.8275], wiki: '',
+      tagline: 'The desert heritage site that hosts the King Abdulaziz Camel Festival.',
+      overview: [
+        'Al-Sayahid, in the Ar Rimahiyah area of Rimah governorate, is a major centre for Arabian desert heritage and traditions, best known as a venue connected to the King Abdulaziz Camel Festival.',
+      ],
+      history: [
+        'The King Abdulaziz Camel Festival is one of Saudi Arabia\'s largest cultural events celebrating camel culture, breeding and racing, and sites associated with it like Al-Sayahid highlight the deep connection between Najd and camel heritage.',
+      ],
+      religious: null,
+      highlights: ['A centre of Arabian desert heritage', 'Links to the King Abdulaziz Camel Festival', 'Camel culture and tradition on display'],
+      hours: { summary: 'Varies; festival events are seasonal, check current dates', details: [], note: 'Outside festival dates, the site may be quieter — check locally for current activity.' },
+      tickets: { required: 'partial', price: 'Varies by event', how: ['General site access is usually free; festival events may have their own programme and access arrangements.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 150 km north-east of Riyadh to Ar Rimahiyah in Rimah governorate.', transport: 'A car is essential — there is no public transport to the site.' },
+      bestTime: 'During the King Abdulaziz Camel Festival season; otherwise cooler November – March', duration: '2–3 hours, longer during festival events',
+      dress: 'Casual, modest dress; dress for desert conditions.',
+      tips: ['Check the current King Abdulaziz Camel Festival dates if you want to see it at its liveliest.', 'Expect crowds and traffic during festival periods.']
+    },
+    {
+      id: 'al-ghaylanah-historic-village', name: 'Al-Ghaylanah Historic Village', nativeName: 'الغيلانة',
+      region: 'riyadh', city: 'Al-Ghaylanah, Rimah', categories: ['heritage'],
+      coords: [25.4112, 47.2112], wiki: '',
+      tagline: 'A historic village and centre about 18 km from Rimah town.',
+      overview: [
+        'Al-Ghaylanah is a historic village and local centre about 18 km from Rimah, preserving traces of traditional Najdi settlement in this part of Riyadh province.',
+      ],
+      history: [
+        'Like many small Najdi villages, Al-Ghaylanah grew up as a satellite settlement to the larger governorate centre, reflecting the dispersed pattern of oasis and grazing-land communities across Rimah.',
+      ],
+      religious: null,
+      highlights: ['Traditional village remains', 'A quieter alternative to Rimah\'s main town', 'A link to the wider Ghaylanah area, which also gives its name to a valley in the nearby royal reserve'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored village site — no formal visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 115 km north-east of Riyadh to Rimah, then about 18 km further to Al-Ghaylanah.', transport: 'A car is essential — there is no public transport to Al-Ghaylanah.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with the Imam Abdulaziz bin Muhammad Royal Reserve, which lies nearby.']
+    },
+    {
+      id: 'duhool-al-samman-caves', name: 'Duhool Al-Samman Caves (Shawayyah)', nativeName: 'دحول الصمان (شوية)',
+      region: 'riyadh', city: 'Shawayyah, Rimah', categories: ['nature', 'archaeology'],
+      approx: true, coords: [25.56, 47.6], wiki: '',
+      tagline: 'Desert caves where researchers found evidence of a humid climate and fossils up to 8 million years old.',
+      overview: [
+        'Duhool Al-Samman is a cluster of desert caves near Shawayyah in Rimah governorate, part of the wider Al-Summan plateau that stretches across central and eastern Saudi Arabia.',
+        'The Saudi Heritage Commission has documented evidence here of a far more humid ancient climate and fossil remains estimated at up to 8 million years old, making the caves a significant site for understanding Arabia\'s deep geological and climatic past.',
+      ],
+      history: [
+        'Findings like these fit into a broader picture emerging from Saudi Arabia\'s "Green Arabia" research, which has found repeated wetter periods in the peninsula\'s past when lakes, rivers and richer vegetation supported more varied wildlife than today\'s desert.',
+      ],
+      religious: null,
+      highlights: ['Desert cave system on the Al-Summan plateau', 'Evidence of an ancient humid climate', 'Fossils estimated at up to 8 million years old'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unmanaged cave system — bring your own light and take care underground.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 160 km north-east of Riyadh to Rimah, then local desert roads to Shawayyah.', transport: 'A car is essential, ideally a 4x4; local guidance is recommended as the site is unsignposted.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy shoes, hat and water; bring a torch for the caves.',
+      tips: ['Do not remove any fossils or rock samples — they are part of an actively studied scientific record.', 'Combine with Al-Sayahid for a day covering Rimah\'s eastern desert sites.']
     },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
