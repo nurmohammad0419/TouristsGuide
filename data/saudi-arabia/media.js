@@ -4306,6 +4306,34 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Basheer Olakara",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/34068250@N08/3947435108"
+  },
+  {
+   "src": "assets/photos/al-hada-cable-car/e3.webp",
+   "thumb": "assets/photos/al-hada-cable-car/e3-sm.webp",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-hada-cable-car/e4.webp",
+   "thumb": "assets/photos/al-hada-cable-car/e4-sm.webp",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-hada-cable-car/e5.webp",
+   "thumb": "assets/photos/al-hada-cable-car/e5-sm.webp",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-hada-cable-car/e6.webp",
+   "thumb": "assets/photos/al-hada-cable-car/e6-sm.webp",
+   "credit": "Photo contributed by a TouristsGuide visitor",
+   "license": "Used with permission",
+   "page": ""
   }
  ],
  "masjid-al-suqya": [
