@@ -4588,5 +4588,306 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "Used with permission",
    "page": ""
   }
- ]
+ ],
+ "jeddah-yacht-club-marina": [
+  {
+   "src": "assets/photos/jeddah-yacht-club-marina/1.jpg",
+   "thumb": "assets/photos/jeddah-yacht-club-marina/1-sm.jpg",
+   "credit": "Kolaiel",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeddah_Yacht_Club_1.jpg"
+  },
+  {
+   "src": "assets/photos/jeddah-yacht-club-marina/2.jpg",
+   "thumb": "assets/photos/jeddah-yacht-club-marina/2-sm.jpg",
+   "credit": "Kolaiel",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeddah_Yacht_Club_3.jpg"
+  },
+  {
+   "src": "assets/photos/jeddah-yacht-club-marina/3.jpg",
+   "thumb": "assets/photos/jeddah-yacht-club-marina/3-sm.jpg",
+   "credit": "Kolaiel",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeddah_Yacht_Club_4.jpg"
+  }
+ ],
+ "al-shallal-theme-park": [
+  {
+   "src": "assets/photos/al-shallal-theme-park/1.jpg",
+   "thumb": "assets/photos/al-shallal-theme-park/1-sm.jpg",
+   "credit": "alimkasim",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Shallal_park,_Jeddah_-_panoramio.jpg"
+  }
+ ],
+ "red-sea-museum": [
+  {
+   "src": "assets/photos/red-sea-museum/1.jpg",
+   "thumb": "assets/photos/red-sea-museum/1-sm.jpg",
+   "credit": "Kolaiel",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Sea_Museum_Jeddah_Saudi_Arabia_001.jpg"
+  },
+  {
+   "src": "assets/photos/red-sea-museum/2.jpg",
+   "thumb": "assets/photos/red-sea-museum/2-sm.jpg",
+   "credit": "Kolaiel",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Sea_Museum_Jeddah_Saudi_Arabia_014.jpg"
+  },
+  {
+   "src": "assets/photos/red-sea-museum/3.jpg",
+   "thumb": "assets/photos/red-sea-museum/3-sm.jpg",
+   "credit": "Kolaiel",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Sea_Museum_Jeddah_Saudi_Arabia_020.jpg"
+  }
+ ],
+ "radwa-mountains": [
+  {
+   "src": "assets/photos/radwa-mountains/1.jpg",
+   "thumb": "assets/photos/radwa-mountains/1-sm.jpg",
+   "credit": "Yasser.Bakhsh",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Radwa_Mount.jpg"
+  }
+ ],
+ "thadiq-ghamra": [
+  {
+   "src": "assets/photos/thadiq-ghamra/1.jpg",
+   "thumb": "assets/photos/thadiq-ghamra/1-sm.jpg",
+   "credit": "ثورة القطيف 2025",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A8%D8%A7%D9%84_%D9%85%D9%86%D8%B7%D9%82%D8%A9_%D8%AB%D8%A7%D8%AF%D9%82_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6.jpg"
+  }
+ ],
+ "uyun-al-jiwa": [
+  {
+   "src": "assets/photos/uyun-al-jiwa/1.jpg",
+   "thumb": "assets/photos/uyun-al-jiwa/1-sm.jpg",
+   "credit": "www.oyoonjiwa.com",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B1%D9%82%D8%A8_%D8%B9%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%A1.jpg"
+  },
+  {
+   "src": "assets/photos/uyun-al-jiwa/2.jpg",
+   "thumb": "assets/photos/uyun-al-jiwa/2-sm.jpg",
+   "credit": "AzizRP",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%B5%D8%AE%D8%B1%D8%A9_%D8%B9%D9%86%D8%AA%D8%B1%D8%A9.jpg"
+  }
+ ],
+ "ajdan-walk": [
+  {
+   "src": "assets/photos/ajdan-walk/1.jpg",
+   "thumb": "assets/photos/ajdan-walk/1-sm.jpg",
+   "credit": "Ajdan Holdings",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ajdan_Walk%2C_Saudi_Arabia.png"
+  }
+ ],
+ "souq-al-khamis-qatif": [
+  {
+   "src": "assets/photos/souq-al-khamis-qatif/1.jpg",
+   "thumb": "assets/photos/souq-al-khamis-qatif/1-sm.jpg",
+   "credit": "Abu Hadi Mushtaq AL - Furaij",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Souq_Al-Khamis%2C_Qatif%2C_1980s_01.png"
+  },
+  {
+   "src": "assets/photos/souq-al-khamis-qatif/2.jpg",
+   "thumb": "assets/photos/souq-al-khamis-qatif/2-sm.jpg",
+   "credit": "Abu Hadi Mushtaq AL - Furaij",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Souq_Al-Khamis%2C_Qatif%2C_1980s_02.png"
+  }
+ ],
+ "tuwarin-hatim-altai": [
+  {
+   "src": "assets/photos/tuwarin-hatim-altai/1.jpg",
+   "thumb": "assets/photos/tuwarin-hatim-altai/1-sm.jpg",
+   "credit": "Annurios",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Castle_Of_Hatim_At-tai_2011.jpg"
+  }
+ ],
+ "al-qassar-heritage-village": [
+  {
+   "src": "assets/photos/al-qassar-heritage-village/1.jpg",
+   "thumb": "assets/photos/al-qassar-heritage-village/1-sm.jpg",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:قرية_القصار.jpg"
+  },
+  {
+   "src": "assets/photos/al-qassar-heritage-village/2.jpg",
+   "thumb": "assets/photos/al-qassar-heritage-village/2-sm.jpg",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:قرية_القصار1.jpg"
+  }
+ ],
+ "jazan-archaeology-museum": [
+  {
+   "src": "assets/photos/jazan-archaeology-museum/1.jpg",
+   "thumb": "assets/photos/jazan-archaeology-museum/1-sm.jpg",
+   "credit": "Saudi Press Agency (SPA)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:مقتنيات_من_متحف_العالية_بجازان.jpg"
+  }
+ ],
+ "wadi-baish-dam": [
+  {
+   "src": "assets/photos/wadi-baish-dam/1.jpg",
+   "thumb": "assets/photos/wadi-baish-dam/1-sm.jpg",
+   "credit": "Saudi Press Agency (SPA)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:سد_وادي_بيش.jpg"
+  }
+ ],
+ "al-dayer-khawlani-coffee": [
+  {
+   "src": "assets/photos/al-dayer-khawlani-coffee/2.jpg",
+   "thumb": "assets/photos/al-dayer-khawlani-coffee/2-sm.jpg",
+   "credit": "بندر يحي جابر المالكي",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:محاظة_الداير_بني_مالك_جبل_خاشر.jpg"
+  },
+  {
+   "src": "assets/photos/al-dayer-khawlani-coffee/1.jpg",
+   "thumb": "assets/photos/al-dayer-khawlani-coffee/1-sm.jpg",
+   "credit": "ــــــــ",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aldayer.jpg"
+  }
+ ],
+ "raoum-castle": [
+  {
+   "src": "assets/photos/raoum-castle/1.jpg",
+   "thumb": "assets/photos/raoum-castle/1-sm.jpg",
+   "credit": "Mansour mohsen",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:قلعة_رعوم.jpg"
+  },
+  {
+   "src": "assets/photos/raoum-castle/2.jpg",
+   "thumb": "assets/photos/raoum-castle/2-sm.jpg",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:رعوم.jpg"
+  }
+ ],
+ "qasaba-towers-albaha": [
+  {
+   "src": "assets/photos/qasaba-towers-albaha/1.jpg",
+   "thumb": "assets/photos/qasaba-towers-albaha/1-sm.jpg",
+   "credit": "Fake God20",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Baha-old-architecture.jpg"
+  }
+ ],
+ "granada-mall": [
+  {
+   "src": "assets/photos/granada-mall/1.jpg",
+   "thumb": "assets/photos/granada-mall/1-sm.jpg",
+   "credit": "Sulaiman Al-Kuraishan",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Granada_Centre.jpg"
+  },
+  {
+   "src": "assets/photos/granada-mall/2.jpg",
+   "thumb": "assets/photos/granada-mall/2-sm.jpg",
+   "credit": "Sulaiman Al-Kuraishan",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Granada_Centre_from_inside.jpg"
+  }
+ ],
+ "riyadh-season-pop-ups": [
+  {
+   "src": "assets/photos/riyadh-season-pop-ups/1.jpg",
+   "thumb": "assets/photos/riyadh-season-pop-ups/1-sm.jpg",
+   "credit": "Saudi Press Agency (SPA)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boulevard_World_in_Riyadh_(2023).jpg"
+  },
+  {
+   "src": "assets/photos/riyadh-season-pop-ups/2.jpg",
+   "thumb": "assets/photos/riyadh-season-pop-ups/2-sm.jpg",
+   "credit": "Hamza A. Durrani",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_Boulevard_World.jpg"
+  },
+  {
+   "src": "assets/photos/riyadh-season-pop-ups/3.jpg",
+   "thumb": "assets/photos/riyadh-season-pop-ups/3-sm.jpg",
+   "credit": "Humanized",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boulevard_Riyadh_City.jpg"
+  }
+ ],
+ "via-riyadh": [
+  {
+   "src": "assets/photos/via-riyadh/1.jpg",
+   "thumb": "assets/photos/via-riyadh/1-sm.jpg",
+   "credit": "Saudi Press Agency (SPA)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Via_Riyadh_(2024).jpg"
+  },
+  {
+   "src": "assets/photos/via-riyadh/2.jpg",
+   "thumb": "assets/photos/via-riyadh/2-sm.jpg",
+   "credit": "Hamza A. Durrani",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:VIA_Riyadh_entrance.jpg"
+  },
+  {
+   "src": "assets/photos/via-riyadh/3.jpg",
+   "thumb": "assets/photos/via-riyadh/3-sm.jpg",
+   "credit": "Hamza A. Durrani",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:VIA_Riyadh_back.jpg"
+  }
+ ],
+ "al-nakheel-mall": [
+  {
+   "src": "assets/photos/al-nakheel-mall/1.jpg",
+   "thumb": "assets/photos/al-nakheel-mall/1-sm.jpg",
+   "credit": "نزار المكرمي",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nakheel-Mall3.jpg"
+  }
+ ],
+ "sadus": [
+  {
+   "src": "assets/photos/sadus/1.jpg",
+   "thumb": "assets/photos/sadus/1-sm.jpg",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B1%D9%8A%D8%A9_%D8%B3%D8%AF%D9%88%D8%B3.jpg"
+  },
+  {
+   "src": "assets/photos/sadus/2.jpg",
+   "thumb": "assets/photos/sadus/2-sm.jpg",
+   "credit": "Baptiste Marcel",
+   "license": "Public Domain",
+   "page": "https://commons.wikimedia.org/wiki/File:P-AD20061124-10h13m36s-f.jpg"
+  },
+  {
+   "src": "assets/photos/sadus/3.jpg",
+   "thumb": "assets/photos/sadus/3-sm.jpg",
+   "credit": "Baptiste Marcel",
+   "license": "Public Domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Sadus_Saudi_Arabia.jpg"
+  }
+ ],
+ "rawdat-khuraim": [
+  {
+   "src": "assets/photos/rawdat-khuraim/1.jpg",
+   "thumb": "assets/photos/rawdat-khuraim/1-sm.jpg",
+   "credit": "البلوشي",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%81%D9%8A_%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82_%D8%A7%D9%84%D9%89_%D8%B1%D9%88%D8%B6%D8%A9_%D8%AE%D8%B1%D9%8A%D9%85_-_panoramio.jpg"
+  }
+ ],
 } });
