@@ -6672,6 +6672,132 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Sturdy shoes, hat and water.',
       tips: ['Do not disturb the ruins or wells — they are part of the archaeological record.', 'Combine with Bihawamih Palace and Qasr Al-Fargh for a full day in Dhurma.']
     },
+    {
+      id: 'al-hulwah-castle', name: 'Al-Hulwah Castle (Imam Turki Bin Abdullah Castle)', nativeName: 'قلعة الحلوة (قلعة الإمام تركي بن عبدالله)',
+      region: 'riyadh', city: 'Al Hulwah, Hotat Bani Tamim', categories: ['heritage'],
+      coords: [23.4447, 46.8004], wiki: '',
+      tagline: 'The mud castle where Imam Turki bin Abdullah took refuge after the fall of Diriyah.',
+      overview: [
+        'Al-Hulwah Castle is a mud-brick fortress built in 1821 (1236 Hijri) by Muhammad bin Shaman, standing in the Al Hulwah area of Hotat Bani Tamim.',
+        'It holds a key place in Saudi history: after the Ottoman-Egyptian forces destroyed Diriyah in 1818, ending the First Saudi State, Imam Turki bin Abdullah took refuge here before going on to found the Second Saudi State.',
+      ],
+      history: [
+        'The destruction of Diriyah in 1818 scattered the Al Saud family and their supporters across Najd, and strongholds like Al-Hulwah Castle sheltered the movement that would eventually re-establish Al Saud rule.',
+        'Imam Turki bin Abdullah went on to recapture Riyadh in 1824 and found the Second Saudi State, making castles like this one tangible links to that pivotal period of recovery.',
+      ],
+      religious: null,
+      highlights: ['A mud-brick fortress built in 1821', 'Refuge of Imam Turki bin Abdullah after Diriyah\'s fall', 'A direct link to the founding of the Second Saudi State'],
+      hours: { summary: 'Viewable from outside; check locally for interior access', details: [], note: 'As a historically significant site, interior visits may need prior arrangement through the local heritage authority.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket for exterior viewing.', 'Ask locally or through the Heritage Commission about arranging an interior visit.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 180 km south of Riyadh to Hotat Bani Tamim, then local roads to Al Hulwah.', transport: 'A car is essential — there is no public transport to Al Hulwah.' },
+      bestTime: 'Year-round; cooler November – March', duration: '45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Reading up on the fall of Diriyah and the founding of the Second Saudi State adds real depth to a visit.', 'Combine with Hotat Bani Tamim\'s other heritage sites for a fuller day.']
+    },
+    {
+      id: 'ibex-reserve-hotat', name: 'Ibex Reserve Protected Area (Mahmiyat Al-Wuul)', nativeName: 'محمية الوعول',
+      region: 'riyadh', city: 'Bawdan, Hotat Bani Tamim', categories: ['nature', 'archaeology'],
+      coords: [23.4218, 46.4966], wiki: '',
+      tagline: 'A 2,369 km² Tuwaiq escarpment reserve for Nubian ibex, with more than 420 archaeological sites.',
+      overview: [
+        'The Ibex Reserve Protected Area stretches across 2,369 square kilometres of the Tuwaiq mountain range west of Hotat Bani Tamim, created to protect the Nubian ibex and its escarpment habitat.',
+        'Beyond its wildlife value, the reserve is remarkably rich in archaeology, with more than 420 recorded archaeological sites scattered across its canyons and plateaus — rock art, inscriptions and ancient settlement traces among them.',
+      ],
+      history: [
+        'The Tuwaiq escarpment\'s canyons and water sources have drawn human activity for millennia, which is reflected in the sheer density of archaeological sites found within the reserve\'s boundaries.',
+        'Nubian ibex populations across Arabia have faced pressure from hunting and habitat loss, making protected reserves like this one important to the species\' survival on the peninsula.',
+      ],
+      religious: null,
+      highlights: ['2,369 km² of protected Tuwaiq escarpment', 'Nubian ibex habitat', 'More than 420 recorded archaeological sites', 'Canyon and plateau scenery'],
+      hours: { summary: 'Open reserve, daylight hours', details: [], note: 'A protected area — follow any ranger guidance and avoid disturbing wildlife or archaeological remains.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket required for general access; some zones may need permission.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 180 km south of Riyadh to Hotat Bani Tamim, then local roads west to Bawdan and the reserve.', transport: 'A car with good clearance, ideally a 4x4, is recommended for exploring further into the reserve.' },
+      bestTime: 'November – March', duration: 'Half a day to a full day',
+      dress: 'Sturdy hiking shoes, hat and water.',
+      tips: ['Keep a respectful distance from ibex and other wildlife.', 'Do not disturb or remove anything from the reserve\'s many archaeological sites.', 'A local guide helps, given the reserve\'s size and the scattered nature of its highlights.']
+    },
+    {
+      id: 'hotat-bani-tamim-mud-palaces', name: 'Historic Mud Palaces of Hotat Bani Tamim', nativeName: 'قصور حوطة بني تميم الطينية',
+      region: 'riyadh', city: 'Hotat Bani Tamim', categories: ['heritage'],
+      approx: true, coords: [23.4867, 46.8844], wiki: '',
+      tagline: 'A scattered group of old mud-brick palace ruins across the governorate.',
+      overview: [
+        'Hotat Bani Tamim preserves the ruins of several traditional mud-brick palaces, each once the residence of a prominent local family: Qasr Nasr bin Mohammed Al-Talib, Qasr Sahood (among the governorate\'s oldest palace ruins and a popular local landmark), and the old palace at Al-Sadr (Al-Qasr Al-Qadim bil-Sadr).',
+      ],
+      history: [
+        'Like the better-known Al-Hulwah Castle, these smaller family palaces reflect the same Najdi tradition of fortified mud-brick residences, built by local leaders for protection and prestige before the growth of modern housing.',
+      ],
+      religious: null,
+      highlights: ['Qasr Nasr bin Mohammed Al-Talib', 'Qasr Sahood, among the governorate\'s oldest palace ruins', 'The old palace at Al-Sadr (Al-Qasr Al-Qadim bil-Sadr)'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unrestored ruins scattered across the governorate — walls are fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 180 km south of Riyadh to Hotat Bani Tamim; the palaces are spread across the governorate, reached by local roads.', transport: 'A car is essential — there is no public transport between these sites.' },
+      bestTime: 'November – March', duration: '2 hours to visit several',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Do not climb on the old walls — they are fragile and unprotected.', 'Combine with Al-Hulwah Castle and the governorate\'s other heritage sites for a fuller day.']
+    },
+    {
+      id: 'suq-tuwaiq-alshabi', name: 'Suq Tuwaiq Al-Sha\'bi', nativeName: 'سوق طويق الشعبي',
+      region: 'riyadh', city: 'Hotat Bani Tamim', categories: ['heritage', 'modern'],
+      coords: [23.5069, 46.8649], wiki: '',
+      tagline: 'A traditional-style market and cultural venue built in classic Najdi architecture.',
+      overview: [
+        'Suq Tuwaiq Al-Sha\'bi is a market and cultural venue built in traditional Najdi architectural style, offering local goods and crafts alongside occasional cultural events in Hotat Bani Tamim.',
+      ],
+      history: [
+        'Markets built in this deliberately traditional style have become common across Saudi governorates in recent years, blending modern retail and event space with a nod to Najdi heritage design.',
+      ],
+      religious: null,
+      highlights: ['Traditional Najdi-style market buildings', 'Local goods and crafts', 'Occasional cultural events'],
+      hours: { summary: 'Evenings, especially weekends; check locally for current hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free to browse', how: ['No entry ticket — pay only for what you buy.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 180 km south of Riyadh to Hotat Bani Tamim town.', transport: 'A car is the practical way to reach Hotat Bani Tamim.' },
+      bestTime: 'Evenings, especially weekends', duration: '1 hour',
+      dress: 'Casual, modest dress.',
+      tips: ['Visit in the evening when the market is busiest and coolest.', 'Check locally for any special market days or cultural events.']
+    },
+    {
+      id: 'alshebah-resort-wildlife-reserve', name: 'Alshebah Resort & Wildlife Reserve', nativeName: 'محمية الشعبة',
+      region: 'riyadh', city: 'Al Islamiah, Hotat Bani Tamim', categories: ['nature', 'heritage'],
+      coords: [23.4818, 46.8606], wiki: '',
+      tagline: 'An eco-tourism resort and wildlife reserve beside a traditional mosque.',
+      overview: [
+        'Alshebah Resort & Wildlife Reserve, in the Al Islamiah area of Hotat Bani Tamim, combines an eco-tourism destination rich in local wildlife with a traditional heritage mosque on the same grounds.',
+      ],
+      history: [
+        'Sites that pair a historic mosque with a managed natural area reflect a growing trend in rural Saudi governorates to combine heritage preservation with nature-based tourism.',
+      ],
+      religious: null,
+      highlights: ['Local wildlife and natural scenery', 'A traditional heritage mosque on site', 'Eco-tourism facilities'],
+      hours: { summary: 'Daily, daylight hours; check locally for resort facility hours', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Varies', how: ['General reserve access is usually free; resort facilities may charge.', 'Check locally for current rates and hours.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 180 km south of Riyadh to Hotat Bani Tamim, then local roads to Al Islamiah.', transport: 'A car is essential — there is no public transport to Al Islamiah.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest dress; remove shoes if entering the mosque.',
+      tips: ['Dress respectfully near the mosque, especially at prayer times.', 'Check ahead for which resort facilities are open and whether they charge.']
+    },
+    {
+      id: 'hotat-bani-tamim-heritage-sites', name: 'Heritage Villages, Towers & Caves of Hotat Bani Tamim', nativeName: 'قرى وأبراج وكهوف حوطة بني تميم التراثية',
+      region: 'riyadh', city: 'Hotat Bani Tamim', categories: ['heritage', 'archaeology'],
+      approx: true, coords: [23.4867, 46.8844], wiki: '',
+      tagline: 'A 200-year-old mud village, watchtowers, an ancient inscription and two historic caves.',
+      overview: [
+        'Qusoor Al-Salamiyah, in the Al-Salamiyah district, is a mud village more than 200 years old, complete with palaces, wells and a hilltop watchtower — one of the governorate\'s most complete heritage ensembles.',
+        'Al-Hillah\'s Three Towers are a trio of historic watchtowers, while Naqsh Al-Murtami preserves an ancient rock inscription elsewhere in the governorate.',
+        'Two caves round out the list: Ghar Al-Atrak, a historic cave, and Kahf Al-Quway\', an archaeological cave in the Al-Quway\' area, near the old palace at Al-Sadr.',
+      ],
+      history: [
+        'Together these sites sketch the range of traditional Najdi heritage found across Hotat Bani Tamim — defensive villages and towers, inscribed rock faces and natural caves used or marked by earlier inhabitants.',
+      ],
+      religious: null,
+      highlights: ['Qusoor Al-Salamiyah\'s 200+ year old mud village and hilltop watchtower', 'Al-Hillah\'s Three Towers', 'Naqsh Al-Murtami rock inscription', 'Ghar Al-Atrak and Kahf Al-Quway\' caves'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Unmanaged heritage and archaeological sites spread across the governorate — no facilities or signage.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 180 km south of Riyadh to Hotat Bani Tamim; the sites are spread across the governorate, reached by local roads.', transport: 'A car is essential, ideally with local guidance, as these sites are scattered and mostly unsignposted.' },
+      bestTime: 'November – March', duration: 'Half a day to visit several',
+      dress: 'Sturdy shoes, hat and water.',
+      tips: ['Plan a loop rather than trying to see every site in one short trip.', 'Do not disturb the inscription or remove anything from the caves or village.', 'Combine with Al-Hulwah Castle and the Ibex Reserve for a full day in Hotat Bani Tamim.']
+    },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
