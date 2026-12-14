@@ -100,7 +100,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Jeddah grew from the 7th century onward as the official sea port for pilgrims and goods bound for Makkah, and its old quarter, Al-Balad, still preserves multi-storey coral-stone merchant houses from the Ottoman era. Taif, in the cooler Hijaz highlands above Makkah, has long served as a summer retreat and is associated with early Islamic history, including the Prophet\'s ﷺ visit there before the migration to Madinah.',
         'The province came under Saudi control in 1925 when Abdulaziz Al Saud took the Hejaz from the Hashemite Kingdom, unifying it with the Najd heartland that became Saudi Arabia in 1932.'
       ],
-      governorates: ['Jeddah', 'Taif', 'Al-Qunfudhah', 'Rabigh', 'Bahrah', 'Al-Jumum', 'Al-Lith', 'Al-Ardiyat', 'Khulays', 'Ranyah', 'Turubah', 'Al-Khurmah', 'Adum', 'Al-Muwayh', 'Maysan', 'Al-Kamil'] },
+      governorates: ['Jeddah', 'Taif', 'Al-Qunfudhah', 'Rabigh', 'Bahrah', 'Al-Jumum', 'Al-Lith', 'Al-Ardiyat', 'Khulays', 'Ranyah', 'Turubah', 'Al-Khurmah', 'Adham', 'Al-Muwayh', 'Maysan', 'Al-Kamil'] },
     { id: 'madinah', name: 'Madinah Province', nativeName: 'منطقة المدينة المنورة', capital: 'Madinah', area: 151990, population: 2.1,
       description: 'The City of the Prophet ﷺ and, to the north, AlUla — an open-air museum of Nabataean and Dadanite civilisation.',
       history: [
