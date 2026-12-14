@@ -6336,6 +6336,65 @@ TG.registerCountry('saudi-arabia', 'en', {
       gettingThere: { airport: 'Hail (HAS)', road: 'Al-Shanan Governorate.', transport: 'Car.' },
       bestTime: 'October – April', duration: '1–2 hours', dress: 'Comfortable shoes.', tips: ['Combine with Fayd and Al-Hutaymah Crater for a fuller Al-Shanan Governorate day.']
     },
+    {
+      id: 'shafan-cave', name: "Sha'fan Cave", nativeName: 'كهف شعفان',
+      region: 'hail', city: "Al-Ha'it", categories: ['nature', 'archaeology'], featured: true,
+      approx: true, coords: [26.1800, 39.8800],
+      tagline: "One of Saudi Arabia's largest lava-tube caves, near the Shuwaymis rock art.",
+      overview: ["Sha'fan is a lava-tube cave more than 1,500 metres long near Shuwaymis in Al-Ha'it Governorate, formed when the surface of a flowing lava stream cooled and solidified while molten rock continued draining through the tube beneath — one of the longest known lava-tube caves in Saudi Arabia."],
+      history: ["Part of the same volcanic (harrat) landscape that produced the basalt fields across Hail Province; its formation long predates the nearby Shuwaymis rock art, though the cave and the UNESCO-listed petroglyphs sit in the same general area and are often visited together."],
+      religious: null,
+      highlights: ['1,500+ m lava-tube passage', 'Volcanic basalt geology', 'Near the Shuwaymis UNESCO rock art'],
+      hours: { summary: 'Daylight hours; caving gear and a guide recommended', details: [], note: 'Lava tubes can have unstable footing and low clearance — a local guide and proper lighting are strongly advised.' },
+      tickets: { required: false, price: 'Free', how: ['Arrange a local guide.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: "Near Shuwaymis, Al-Ha'it Governorate.", transport: 'Car; 4x4 for the final approach.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Sturdy shoes, a headlamp.', tips: ['Combine with the Shuwaymis rock-art panels nearby.', 'Never enter without proper lighting and at least one other person.']
+    },
+    {
+      id: 'al-hait-archaeology-cluster', name: "Al-Ha'it Archaeological & Rock Art Sites", nativeName: 'مواقع الحائط الأثرية',
+      region: 'hail', city: "Al-Ha'it", categories: ['archaeology'],
+      approx: true, coords: [26.0500, 40.3000],
+      tagline: "Scattered ruins, rock art and a pre-Islamic battlefield around Al-Ha'it Governorate.",
+      overview: [
+        "Al-Ha'it Governorate holds several smaller archaeological sites beyond its main Al-Hait/Fadak oasis town: Al-Huwayyit (the ancient settlement of Yadi', also called Badi', with Thamudic inscriptions and early Islamic settlement remains), Jutha (Neolithic cattle carvings and stone cairns) and Al-Qawr, near Iblah village (further Thamudic rock art).",
+        "The governorate is also linked to Qa' Al-Sibaq wal-Dhais, a historic plain traditionally identified with the War of Dahis and Al-Ghabra — a famous pre-Islamic intertribal conflict between the Abs and Dhubyan tribes, sparked by a disputed horse race, which became proverbial in Arabic literature and poetry for the destructiveness of tribal feuds."
+      ],
+      history: ["The War of Dahis and Al-Ghabra is one of the best-known Ayyam al-Arab (\"Days of the Arabs\") — pre-Islamic intertribal conflicts — traditionally said to have lasted decades. Whether this exact plain was its setting rests on local tradition rather than firm archaeological proof, but the story remains deeply embedded in Arabic cultural memory."],
+      religious: null,
+      highlights: ["Al-Huwayyit (ancient Yadi'/Badi')", 'Jutha Neolithic rock art & stone cairns', 'Al-Qawr rock art, Iblah village', "Qa' Al-Sibaq wal-Dhais — traditional site of the War of Dahis and Al-Ghabra"],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: "Al-Ha'it Governorate.", transport: 'Car.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Desert gear.', tips: ['Combine with the main Al-Hait/Fadak heritage town and Sha\'fan Cave.']
+    },
+    {
+      id: 'jabal-mahajjah', name: 'Jabal Mahajjah', nativeName: 'جبل محجة',
+      region: 'hail', city: 'Al-Shamli', categories: ['nature', 'archaeology'], featured: true,
+      coords: [27.012639, 39.500569],
+      tagline: 'A natural stone arch near the Tabuk border, ringed by ancient Aramaic and Thamudic inscriptions.',
+      overview: ['Jabal Mahajjah is a well-known natural rock arch and hill near the border between Hail and Tabuk Provinces, carrying ancient Aramaic and Thamudic inscriptions on its sandstone faces. It sits within a wider concentration of rock-art sites in Al-Shamli Governorate, including Al-Dhabiyyah (horse, camel and wildlife carvings on a plateau to the south-east) and further Thamudic, Nabataean and early Islamic inscriptions in a nearby stone cave.'],
+      history: ['The combination of Aramaic and Thamudic scripts at the same site reflects the long span of script traditions and trade contact across this part of northern Arabia in the pre-Islamic period.'],
+      religious: null,
+      highlights: ['Natural sandstone rock arch', 'Aramaic and Thamudic inscriptions', 'Nearby: Al-Dhabiyyah rock art plateau', 'Nearby: Al-Shamli stone cave inscriptions (Thamudic, Nabataean, early Islamic)'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Al-Shamli Governorate, near the Tabuk border.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Comfortable shoes.', tips: ['Al-Dhabiyyah and the Al-Shamli stone cave are both a short drive away — easy to combine in one trip.']
+    },
+    {
+      id: 'al-shamli-historic-sites', name: 'Qasr Al-Haniyah & Historic Wells of Al-Shamli', nativeName: 'قصر الحنية وآبار الشملي التاريخية',
+      region: 'hail', city: 'Al-Shamli', categories: ['heritage', 'archaeology'],
+      approx: true, coords: [26.9500, 39.4500],
+      tagline: 'A black-stone palace ruin and two historic desert watering places.',
+      overview: ['South-west of Al-Shamli town, Qasr Al-Haniyah is a ruined palace built from dark volcanic stone. Nearby, two historic watering points served travellers and herders for generations: Bi\'r Al-Rafdi, a well known for its mineral, sulfurous water, and Janfa, a watering place used in the pre-Islamic period and later, in 231 AH, as an Abbasid military camp.'],
+      history: ['Janfa\'s use as a 231 AH (9th-century CE) Abbasid military staging point connects it to the wider pattern of Abbasid-era activity across northern Najd, alongside the Darb Zubaydah stations documented elsewhere in Hail Province.'],
+      religious: null,
+      highlights: ['Qasr Al-Haniyah (black volcanic stone)', "Bi'r Al-Rafdi sulfur well", 'Janfa historic watering place (Abbasid military camp, 231 AH)'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Al-Shamli Governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Comfortable shoes.', tips: ['Combine with Jabal Mahajjah on an Al-Shamli Governorate day trip.']
+    },
 
     {
       id: 'jazan-archaeology-museum', name: 'Jazan Museum of Archaeology and Heritage', nativeName: 'متحف جازان للآثار والتراث',
