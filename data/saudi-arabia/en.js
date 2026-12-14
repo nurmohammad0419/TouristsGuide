@@ -124,7 +124,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The region was historically part of the wider Yemeni and Hejazi cultural sphere and changed hands between local tribal confederations and the Ottoman and Idrisid administrations before Abdulaziz Al Saud brought it under Saudi control in 1920, following negotiations and military campaigns in the early 1920s.',
         'Its relatively cool, high-altitude climate — unusual for Saudi Arabia, with occasional frost and fog — has long made Abha and the surrounding highlands a traditional summer retreat.'
       ],
-      governorates: ['Khamis Mushait', 'Muhayil', 'Bisha', 'Ahad Rafidah', 'Balqarn', 'Sarat Ubaida', 'Rijal Almaa', 'Al-Majaridah', 'Bariq', 'Al-Namas', 'Tathlith', 'Dhahran Al-Janub', 'Al-Birk', 'Tarib', 'Al-Harjah', 'Tanomah', 'Al-Amwah'] },
+      governorates: ['Khamis Mushait', 'Muhayil', 'Bisha', 'Ahad Rafidah', 'Balqarn', 'Sarat Ubaida', 'Rijal Almaa', 'Al-Majaridah', 'Bareq', 'Al-Namas', 'Tathlith', 'Dhahran Al-Janub', 'Al-Birk', 'Tarib', 'Al-Harajah', 'Tanomah', 'Al-Amoah'] },
     { id: 'qassim', name: 'Al-Qassim Province', nativeName: 'منطقة القصيم', capital: 'Buraidah', area: 58046, population: 1.3,
       description: 'The agricultural breadbasket of Najd, famous for dates, camel markets and traditional mud-brick towns like Unaizah.',
       history: [
