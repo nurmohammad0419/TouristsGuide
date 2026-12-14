@@ -11436,6 +11436,130 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Abha International (AHB)', road: 'Within Balqarn governorate.', transport: 'Car.' },
       bestTime: 'June – September', duration: '1 hour', dress: 'Modest clothes, sturdy shoes.', tips: ['Combine with Sabt Al-Alaya Heritage Village.']
+    },
+    {
+      id: 'al-majaridah-heritage-villages-1', name: 'Heritage Villages of Al-Majaridah I (Rubou\' Biladi, Almadanh & Al-Hashah)', nativeName: 'قرى المجاردة التراثية ١',
+      region: 'asir', city: 'Al-Majaridah', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [18.8700, 41.8300],
+      tagline: 'Three stone villages from this little-documented Asir governorate.',
+      overview: [
+        'Rubou\' Biladi Heritage Village and Almadanh Heritage Village are stone-built settlements preserving the traditional tower-house architecture of Al-Majaridah governorate, a mainly rural district whose villages had little formal heritage documentation until recent survey work by the Saudi Heritage Commission.',
+        'Al-Hashah Archaeological Village retains visible older stonework and is recorded as an archaeological rather than purely historical site, suggesting traces of settlement predating its most recent occupied phase.'
+      ],
+      history: ['Al-Majaridah\'s villages were largely self-sufficient farming settlements built on the Sarawat highlands\' terraced slopes, remaining outside wider documentation until the governorate-wide heritage surveys of recent years brought them to official attention.'],
+      religious: null,
+      highlights: ['Rubou\' Biladi Heritage Village', 'Almadanh Heritage Village', 'Al-Hashah Archaeological Village'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Villages are spread across the governorate, not walkable together.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Al-Majaridah governorate.', transport: 'Car; a local guide helps locate each village.' },
+      bestTime: 'October – April', duration: 'Half a day for several villages', dress: 'Modest clothes, sturdy shoes.', tips: ['Combine with the second group of Al-Majaridah heritage villages (Al-Fuqaha, Al-Khatwah & Khatbah).']
+    },
+    {
+      id: 'al-majaridah-heritage-villages-2', name: 'Heritage Villages of Al-Majaridah II (Al-Fuqaha, Al-Khatwah & Khatbah)', nativeName: 'قرى المجاردة التراثية ٢',
+      region: 'asir', city: 'Al-Majaridah', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [18.8500, 41.8500],
+      tagline: 'A second cluster of stone villages across Al-Majaridah governorate.',
+      overview: [
+        'Al-Fuqaha Heritage Village and Khatbah Heritage Village are further stone-built settlements in Al-Majaridah governorate, sharing the terraced-farming, fortified tower-house pattern found across inland Asir.',
+        'Al-Khatwah Archaeological Village retains notable original stonework, recorded as an archaeological site alongside its better-preserved companion villages, completing the governorate\'s documented cluster of six heritage villages.'
+      ],
+      history: ['Together with the Rubou\' Biladi, Almadanh and Al-Hashah group nearby, these villages represent Al-Majaridah\'s entire documented settlement history before the governorate\'s roads and modern housing reached its scattered hillside communities.'],
+      religious: null,
+      highlights: ['Al-Fuqaha Heritage Village', 'Al-Khatwah Archaeological Village', 'Khatbah Heritage Village'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Villages are spread across the governorate, not walkable together.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Al-Majaridah governorate.', transport: 'Car; a local guide helps locate each village.' },
+      bestTime: 'October – April', duration: 'Half a day for several villages', dress: 'Modest clothes, sturdy shoes.', tips: ['Combine with the first group of Al-Majaridah heritage villages (Rubou\' Biladi, Almadanh & Al-Hashah).']
+    },
+    {
+      id: 'al-abla-historical-site', name: 'Al-Abla Historical Site, Bisha', nativeName: 'موقع العبلة التاريخي',
+      region: 'asir', city: 'Bisha', categories: ['archaeology', 'heritage'], approx: true,
+      coords: [19.9700, 42.5800],
+      tagline: 'A historic site in Bisha\'s long-settled agricultural oasis.',
+      overview: ['Al-Abla is a historical site within Bisha governorate, one of the oldest continuously farmed areas in the Asir–Najd borderlands, where settlement traces reflect the long agricultural history of the Wadi Bisha valley.'],
+      history: ['Bisha\'s valley has supported settled agricultural communities for a very long span of history thanks to reliable groundwater, and Al-Abla is one of several sites across the governorate documenting this continuous settlement.'],
+      religious: null,
+      highlights: ['Historical settlement remains', 'Part of Bisha\'s long-settled oasis history'],
+      hours: { summary: 'Daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Bisha Domestic Airport (BHH)', road: 'Within Bisha governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Combine with Tabalah Historic Center, also in Bisha governorate.']
+    },
+    {
+      id: 'al-rawshan-heritage-district', name: 'Al-Rawshan Heritage District, Bisha', nativeName: 'حي الروشن التراثي',
+      region: 'asir', city: 'Bisha', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [19.9900, 42.6100],
+      tagline: 'A preserved older quarter within the city of Bisha.',
+      overview: ['Al-Rawshan is a historic district of Bisha city, retaining older stone and mud-brick buildings from before the town\'s modern expansion, giving a sense of Bisha\'s appearance as a settled agricultural market town prior to oil-era development.'],
+      history: ['As Bisha grew into a modern administrative and agricultural centre from the later 20th century onward, districts like Al-Rawshan were preserved as a visible link to the city\'s older built fabric.'],
+      religious: null,
+      highlights: ['Historic district streetscape', 'Older stone and mud-brick buildings'],
+      hours: { summary: 'Viewable at any time (exterior)', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Bisha Domestic Airport (BHH)', road: 'Central Bisha city.', transport: 'Car or taxi.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Walk the district rather than drive through — most of its character is at street level.']
+    },
+    {
+      id: 'bisha-historic-forts-palaces', name: 'Historic Forts & Palaces of Bisha (Bin Shakban Fort, Sheikh Shaalan Palace & Bin Hatil Palace)', nativeName: 'حصون وقصور بيشة',
+      region: 'asir', city: 'Bisha', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [19.9800, 42.6000],
+      tagline: 'A defensive fort and two family palaces from Bisha\'s tribal era.',
+      overview: [
+        'Bin Shakban Historic Fort is a defensive stone structure built to watch over Bisha\'s farmland and settlements, part of the wider network of fortified high points that protected the valley\'s agricultural wealth before Saudi unification.',
+        'Sheikh Shaalan Historic Palace and Bin Hatil Palace are fortified family residences of the same era, each serving a leading local family as both home and seat of authority in the tribal period before the 1920s.'
+      ],
+      history: ['Bisha\'s long-settled, agriculturally rich valley made it a prize worth defending and governing, reflected in this combination of a dedicated watch-fort and multiple fortified family palaces rather than a single central stronghold.'],
+      religious: null,
+      highlights: ['Bin Shakban Historic Fort', 'Sheikh Shaalan Historic Palace', 'Bin Hatil Palace'],
+      hours: { summary: 'Exteriors viewable at any time; interiors vary', details: [], note: '' },
+      tickets: { required: false, price: 'Free (exterior)', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Bisha Domestic Airport (BHH)', road: 'Within Bisha governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Combine with the Al-Rawshan Heritage District in Bisha city.']
+    },
+    {
+      id: 'al-kulliyat-heritage-village', name: 'Al-Kulliyat Heritage Village, Bisha', nativeName: 'قرية الكليات التراثية',
+      region: 'asir', city: 'Bisha', categories: ['heritage'], approx: true,
+      coords: [19.9600, 42.5700],
+      tagline: 'A traditional stone village within the Bisha agricultural valley.',
+      overview: ['Al-Kulliyat Heritage Village preserves traditional stone houses from Bisha governorate\'s farming communities, built along the fertile Wadi Bisha valley that has supported settled agriculture for a very long span of history.'],
+      history: ['Villages like Al-Kulliyat grew up alongside Bisha\'s farmland rather than in the defensible highlands typical of much of Asir, reflecting the valley\'s relatively settled, lower-lying agricultural character.'],
+      religious: null,
+      highlights: ['Traditional stone houses', 'Valley farming setting'],
+      hours: { summary: 'Daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Bisha Domestic Airport (BHH)', road: 'Within Bisha governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Combine with Al-Abla Historical Site.']
+    },
+    {
+      id: 'tabalah-historic-center-ruins', name: 'Tabalah Historic Center & Ruins, Bisha', nativeName: 'مركز وآثار تبالة',
+      region: 'asir', city: 'Bisha', categories: ['archaeology', 'heritage'], featured: true, approx: true,
+      coords: [19.8700, 42.5800],
+      tagline: 'The ruins of Tabalah, one of pre-Islamic Arabia\'s best-known market towns.',
+      overview: [
+        'Tabalah was one of the important market towns of pre-Islamic Arabia, recorded in classical Arabic literary and genealogical sources alongside other famous Arabian trading fairs such as Ukaz and Dhul-Majaz, where tribes gathered seasonally for trade, poetry contests and tribal diplomacy.',
+        'The site preserves ruins from this long settlement history in the Bisha area, and Tabalah is also remembered in early Islamic-era accounts for a temple associated with the Khath\'am tribe, reportedly destroyed in the early Islamic period as paganism was suppressed across Arabia.'
+      ],
+      history: ['Tabalah\'s role as a seasonal market and tribal gathering point made it one of the notable named places of pre-Islamic Arabian geography, and its ruins today are among the more historically significant archaeological remains in Bisha governorate.'],
+      religious: ['Tabalah is mentioned in early Islamic-era historical sources in connection with the suppression of pre-Islamic tribal religious practice in the region; approach this history respectfully as part of the area\'s pre-Islamic and early Islamic heritage rather than as an active place of worship.'],
+      highlights: ['Pre-Islamic market-town ruins', 'Early Islamic-era historical significance'],
+      hours: { summary: 'Daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Bisha Domestic Airport (BHH)', road: 'Within Bisha governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes, sturdy shoes.', tips: ['One of Bisha\'s most historically significant sites — worth prioritising over the smaller local museums if time is limited.']
+    },
+    {
+      id: 'bisha-heritage-museums', name: 'Heritage Museums of Bisha (Um Fayez & Maydan Al-Turath)', nativeName: 'متاحف بيشة التراثية',
+      region: 'asir', city: 'Bisha', categories: ['heritage'], approx: true,
+      coords: [19.9850, 42.6050],
+      tagline: 'Two family-run museums of household and craft life in Bisha.',
+      overview: ['Um Fayez Heritage Museum and Maydan Al-Turath Museum are family-founded collections of traditional household items, farming tools and costumes from Bisha governorate, part of the same grassroots heritage-preservation effort found across Asir.'],
+      history: ['Both museums were established by local families in recent decades to document household and agricultural life in the Bisha valley before modern development.'],
+      religious: null,
+      highlights: ['Um Fayez Heritage Museum', 'Maydan Al-Turath Museum'],
+      hours: { summary: 'Visiting hours vary — check or call ahead', details: [], note: '' },
+      tickets: { required: false, price: 'Often free or a small donation', how: ['Contact ahead where possible.'], links: [] },
+      gettingThere: { airport: 'Bisha Domestic Airport (BHH)', road: 'Within Bisha governorate.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes each', dress: 'Modest clothes.', tips: ['Combine with the Al-Rawshan Heritage District.']
     }
   ]
 });
