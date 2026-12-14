@@ -5139,10 +5139,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       notice: 'Sourcing for this spring and its surrounding dam was thin and partly from an unreviewed source — treat details as indicative and confirm locally.',
       coords: [26.7738, 44.2127],
       tagline: 'A historic spring-fed settlement in Al-Asyah Governorate, with a nearby dam.',
-      overview: ['Ain Ibn Fuhayd (also spelled Ayn Ibn Fuhayd) gives its name to a town in Al-Asyah Governorate, northern Qassim, said to be founded around a spring identified by Muhammad bin Fuhaid Al-Asadi Al-Otaibi in the early 19th century. The nearby Marid Dam is reported to draw visitors, though with limited tourist facilities.'],
+      overview: [
+        'Ain Ibn Fuhayd (also spelled Ayn Ibn Fuhayd) gives its name to a town in Al-Asyah Governorate, northern Qassim, said to be founded around a spring identified by Muhammad bin Fuhaid Al-Asadi Al-Otaibi in the early 19th century. The nearby Marid Dam is reported to draw visitors, though with limited tourist facilities.',
+        'Beside the spring stands Qasr Marid, an Abbasid- or Ottoman-era square stone fort measuring about 40 by 40 metres, built next to the Basra pilgrim route. The Marid Dam itself fed an irrigation system supplied by around ten underground springs. Nearby, a stone open-air musalla (prayer ground) and campsite are associated with King Abdulaziz\'s own travels through the area.'
+      ],
       history: ['Local tradition credits Muhammad bin Fuhaid Al-Asadi Al-Otaibi (d. c. 1844) with founding the settlement after securing the land around the spring from Imam Abdulaziz bin Muhammad Al Saud.'],
       religious: null,
-      highlights: ['Historic spring site', 'Marid Dam nearby'],
+      highlights: ['Historic spring site', 'Qasr Marid stone fort (Abbasid/Ottoman era)', 'Marid Dam and its ten springs', "King Abdulaziz's open-air musalla and camp"],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'Facilities for visitors are reportedly limited.' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Asyah Governorate, northern Qassim.', transport: 'Car.' },
@@ -5345,6 +5348,160 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Near Buraidah.', transport: 'Car.' },
       bestTime: 'October – April', duration: '20–30 minutes', dress: 'Casual.', tips: ['A brief stop for those interested in the Saudi unification period.']
+    },
+
+    {
+      id: 'al-shimasiyah-heritage-museum', name: 'Al-Shimasiyah Heritage Museum', nativeName: 'متحف الشماسية التراثي',
+      region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage'], approx: true,
+      coords: [26.1500, 44.5500],
+      tagline: 'A local museum of rare manuscripts, old coinage and genealogical records.',
+      overview: ['Al-Shimasiyah Heritage Museum holds a collection of rare manuscripts, antique coins, traditional tools and genealogical documents tracing local family lineages in the Al-Shimasiyah area of Al-Qassim.'],
+      history: ['Built up as a local heritage collection documenting Al-Shimasiyah\'s families and material culture.'],
+      religious: null,
+      highlights: ['Rare manuscripts', 'Antique coins', 'Genealogical records'],
+      hours: { summary: 'Check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Shimasiyah, Al-Qassim.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '45 minutes', dress: 'Casual.', tips: ['Ask locally about access, as this is a small local collection.']
+    },
+    {
+      id: 'al-shimasiyah-heritage-houses', name: 'Al-Faim & Al-Nuwaisir Heritage Houses, Al-Shimasiyah', nativeName: 'بيت الفايم التراثي وبيت النويصر التراثي',
+      region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage'], approx: true,
+      coords: [26.1450, 44.5450],
+      tagline: 'Two traditional Najdi mud-and-timber family homes.',
+      overview: [
+        'Al-Faim Historical Home is a traditional Najdi residential mud building in Al-Shimasiyah.',
+        'Nearby, Al-Nuwaisir Heritage House, built of mud and wood, also serves as a small collection point for local artefacts.'
+      ],
+      history: ['Both houses represent the vernacular mud-and-timber domestic architecture typical of Al-Qassim\'s smaller towns.'],
+      religious: null,
+      highlights: ['Traditional Najdi mud house', 'Local artefact collection'],
+      hours: { summary: 'Check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Shimasiyah, Al-Qassim.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Casual.', tips: ['Ask locally before entering either house.']
+    },
+    {
+      id: 'al-rabiiyah-heritage-town', name: 'Al-Rabi\'iyah Heritage Town: Al-Zammam, Al-Hawtah & Al-Bazi\'i Palaces', nativeName: 'بلدة الربيعية الأثرية وقصر الزمام وقصر الحوطة وقصر البازعي',
+      region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage','archaeology'], approx: true,
+      coords: [26.1700, 44.5700],
+      tagline: 'A cluster of historic mud palaces and watchtowers at an old oasis on the Basra pilgrim road.',
+      overview: [
+        'Al-Rabi\'iyah is an old oasis town on the historic pilgrim route from Basra, preserving several mud palaces and defensive watchtowers from its time as a staging point for travellers.',
+        'Al-Zammam Archaeological Palace served as Al-Rabi\'iyah\'s administrative centre from 1363 AH (around 1944). The town also keeps the old Al-Hawtah Emirate Palace and the Al-Bazi\'i Palace, along with watchtowers that once guarded the settlement.'
+      ],
+      history: ['Oases like Al-Rabi\'iyah along the Basra–Makkah pilgrim road hosted generations of Hajj caravans and local emirates administering the surrounding countryside before Saudi unification.'],
+      religious: ['Historically served pilgrims travelling the Basra road toward Makkah, though it is not itself a religious site today.'],
+      highlights: ['Al-Zammam administrative palace (1363 AH)', 'Al-Hawtah Old Emirate Palace', 'Al-Bazi\'i Palace', 'Defensive watchtowers'],
+      hours: { summary: 'Open area; check locally for building access', details: [], note: '' },
+      tickets: { required: false, price: 'Likely free', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Rabi\'iyah, Al-Shimasiyah governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Casual.', tips: ['The palaces and watchtowers are close together and can be seen on one walk.']
+    },
+    {
+      id: 'hikar-archaeological-dam', name: 'Hikar Archaeological Dam, Umm Hazm', nativeName: 'سد حكار الأثري بأم حزم',
+      region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage','archaeology'], approx: true,
+      coords: [26.2000, 44.6000],
+      tagline: 'A 229-metre early Islamic-era stone dam.',
+      overview: ['The Hikar Dam at Umm Hazm, in Al-Shimasiyah governorate, is an early Islamic-period stone dam roughly 229 metres long, built to manage seasonal floodwater for agriculture.'],
+      history: ['Represents the water-management engineering of early Islamic-era settlement in Al-Qassim\'s wadis.'],
+      religious: null,
+      highlights: ['229 m early Islamic stone dam'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Umm Hazm, Al-Shimasiyah governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '30 minutes', dress: 'Casual.', tips: ['A brief roadside stop rather than a destination in itself.']
+    },
+    {
+      id: 'rawdat-muhanna-battlefield', name: 'Abraq Al-Madhbah & Rawdat Muhanna Battlefield, Al-Nabqiyah', nativeName: 'موقع أبرق المذبح وروضة مهنا بالنبقية',
+      region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage'], approx: true,
+      coords: [26.1800, 44.6200],
+      tagline: 'The site of the decisive 1906 Battle of Rawdat Muhanna.',
+      overview: ['Abraq Al-Madhbah and Rawdat Muhanna, near Al-Nabqiyah in Al-Shimasiyah governorate, mark the site of the 1906 Battle of Rawdat Muhanna, one of the pivotal clashes of the Al Saud–Al Rashid rivalry during Saudi Arabia\'s unification.'],
+      history: ['The battle was fought on 25 April 1906 between the forces of Abdulaziz Al Saud and Abdulaziz bin Mutaib Al Rashid, the ruler of Ha\'il; Ibn Rashid was killed in the fighting, a major turning point that strengthened Al Saud\'s position in Najd and Qassim.'],
+      religious: null,
+      highlights: ['1906 Battle of Rawdat Muhanna site', 'Key event in the Saudi unification'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Nabqiyah, Al-Shimasiyah governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '20–30 minutes', dress: 'Casual.', tips: ['Best appreciated with some background on the Saudi unification period.']
+    },
+    {
+      id: 'al-shimasiyah-standing-stones', name: 'Al-Shimasiyah Standing Stones', nativeName: 'النصب الحجرية في الشماسية',
+      region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage','archaeology'], approx: true,
+      coords: [26.1600, 44.5300],
+      tagline: 'Prehistoric Neolithic standing-stone monuments.',
+      overview: ['Al-Shimasiyah\'s standing stones are a set of prehistoric Neolithic-period stone pillars erected in the local desert landscape, among the older archaeological traces found in Al-Qassim.'],
+      history: ['Part of a wider pattern of Neolithic stone monuments found across northern and central Arabia.'],
+      religious: null,
+      highlights: ['Neolithic standing stones'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Shimasiyah governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '20–30 minutes', dress: 'Casual.', tips: ['Do not move or climb on the stones.']
+    },
+
+    {
+      id: 'al-barqa-mosque-zubaydah-pool', name: 'Al-Barqa Historic Mosque & Zubaydah Pool', nativeName: 'مسجد البرقاء التاريخي وبركة وعين زبيدة بالبرقاء',
+      region: 'qassim', city: 'Al-Asyah', categories: ['heritage','religious'], approx: true,
+      coords: [26.7900, 44.1900],
+      tagline: 'An old Najdi mosque and a rainwater cistern on the Darb Zubaydah pilgrim road.',
+      overview: [
+        'Al-Barqa Historic Mosque, in Al-Asyah governorate, predates 1323 AH (around 1905) and has since been restored in traditional Najdi style.',
+        'Beside it lies the Zubaydah Pool, a historic rainwater cistern on Darb Zubaydah — the Abbasid-era pilgrim road from Kufa and Basra to Makkah — that once supplied water to travellers passing through Al-Barqa.'
+      ],
+      history: ['Darb Zubaydah, improved in the 8th century and named for Zubaydah, wife of Caliph Harun al-Rashid, ran through this part of Al-Qassim, and settlements like Al-Barqa grew around its wells and cisterns.'],
+      religious: ['A working or formerly working neighbourhood mosque — dress and behave respectfully.'],
+      highlights: ['Pre-1323 AH Najdi mosque', 'Historic Darb Zubaydah rainwater cistern'],
+      hours: { summary: 'Open area; respect mosque prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Barqa, Al-Asyah governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '30 minutes', dress: 'Modest clothes.', tips: ['Ask locally before photographing inside the mosque.']
+    },
+    {
+      id: 'king-abdulaziz-palace-qibah', name: 'King Abdulaziz Historical Palace, Qibah', nativeName: 'قصر الملك عبدالعزيز التاريخي في قبة',
+      region: 'qassim', city: 'Al-Asyah', categories: ['heritage'], approx: true,
+      coords: [26.8100, 44.2300],
+      tagline: 'A 15,000 m² royal Najdi palace built in 1351 AH (1932).',
+      overview: ['The King Abdulaziz Historical Palace in Qibah, Al-Asyah governorate, is a royal Najdi palace covering about 15,000 m², built in 1351 AH (1932) — the same year the Kingdom of Saudi Arabia was proclaimed.'],
+      history: ['Built as a royal residence during the consolidation of the newly unified Saudi state in the early 1930s.'],
+      religious: null,
+      highlights: ['15,000 m² royal Najdi palace (1932)'],
+      hours: { summary: 'Check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Qibah, Al-Asyah governorate.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Casual.', tips: ['Ask locally about current access to the palace grounds.']
+    },
+    {
+      id: 'al-tanumah-heritage-village', name: 'Al-Tanumah Heritage Village', nativeName: 'قرية التنومة التراثية',
+      region: 'qassim', city: 'Al-Asyah', categories: ['heritage'],
+      coords: [26.851737, 44.1629858],
+      tagline: 'A 300–400 year old walled village of more than 20 mud buildings.',
+      overview: ['Al-Tanumah Heritage Village, in Al-Asyah governorate, is an old walled settlement of more than 20 mud-brick buildings dating back 300–400 years, representative of pre-modern rural life in northern Al-Qassim.'],
+      history: ['One of several centuries-old walled village settlements that dotted Al-Asyah\'s farmland before the mid-20th-century shift to modern housing.'],
+      religious: null,
+      highlights: ['300–400 year old walled village', '20+ mud-brick buildings'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Asyah governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Casual.', tips: ['Wear sturdy shoes for walking among the mud ruins.']
+    },
+    {
+      id: 'al-asyah-desert-heritage-sites', name: 'Desert Heritage Sites of Al-Asyah', nativeName: 'قصر خريف بن فواز الطويان وأطلال حلة النباج وآبار البيصية والمذيلات الحجرية',
+      region: 'qassim', city: 'Al-Asyah', categories: ['heritage','archaeology'], approx: true,
+      coords: [26.8300, 44.1500],
+      tagline: 'Scattered ruins, wells and prehistoric stone circles across Al-Asyah\'s desert interior.',
+      overview: [
+        'Several smaller heritage sites lie across Al-Asyah governorate\'s desert hinterland, reachable mainly by car as separate stops rather than one walkable cluster.',
+        'Qasr Khuraif bin Fawaz Al-Tuwayan, at Al-Saih, is a traditional mud palace. At Hallat Al-Nibaj lie the ruins of an old settlement, the Ruins of Bani Amir. The Al-Baisiyah Wells and Al-Naq\' Well are old water sources in the Nufud Al-Asyah desert. The Al-Asyah Neolithic Stone Tails are prehistoric stone circles and enclosures roughly 100–200 metres long.'
+      ],
+      history: ['Together these sites trace a long span of settlement in Al-Asyah\'s desert margins, from Neolithic stone monuments through pre-modern wells and mud palaces.'],
+      religious: null,
+      highlights: ['Qasr Khuraif bin Fawaz Al-Tuwayan', 'Ruins of Bani Amir, Hallat Al-Nibaj', 'Al-Baisiyah & Al-Naq\' Wells', 'Neolithic stone circles'],
+      hours: { summary: 'Open desert sites, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Asyah governorate.', transport: 'Car, 4x4 recommended for desert tracks.' },
+      bestTime: 'October – April', duration: 'Half day to see several sites', dress: 'Casual, sun protection.', tips: ['These sites are spread out — plan a driving route rather than expecting a single walkable stop.']
     },
 
     {
