@@ -6217,6 +6217,78 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'During the festival window (check current dates)', duration: '2–3 hours', dress: 'Casual.', tips: ['Evenings are liveliest — most performances run after sunset.']
     },
 
+    /* ======================= HAIL PROVINCE: GOVERNORATE BATCH ======================= */
+    {
+      id: 'historic-kafar-village', name: 'Historic Kafar Village (Qasr Ghiyadh & Mosque)', nativeName: 'قرية كفار التاريخية',
+      region: 'hail', city: 'Hail', categories: ['heritage', 'archaeology'],
+      approx: true, coords: [27.3500, 41.4500],
+      tagline: 'A fortified village south-west of Hail that held off a 19th-century Ottoman-Egyptian attack.',
+      overview: ['Kafar (also spelled Qafar) is an old settlement south-west of Hail, preserving the ruins of Qasr Ghiyadh — a defensive fort — alongside a historic mosque in mud and stone. The village is remembered locally for repelling an Ottoman-Egyptian military incursion during the 19th century.'],
+      history: ['Qasr Ghiyadh\'s ruins recall the village\'s role resisting 19th-century Ottoman-Egyptian campaigns into Najd. The adjoining mosque was built between 1334 and 1345 AH (roughly 1916–1927 CE) and has since been restored as part of the Prince Mohammed bin Salman heritage-mosque renovation programme.'],
+      religious: ['The historic mosque remains an active place of prayer and has been formally restored under the Kingdom\'s historic-mosques renovation initiative.'],
+      highlights: ['Qasr Ghiyadh fort ruins', 'Historic mud-and-stone mosque (1916–1927, restored)', '19th-century Ottoman-Egyptian siege history'],
+      hours: { summary: 'Open area, daylight hours; mosque open for prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Kafar village, south-west of Hail city.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Modest clothes.', tips: ['A quiet, lesser-visited heritage stop — ask locally for directions to the fort ruins.']
+    },
+    {
+      id: 'lubdah-historic-quarter', name: 'Lubdah Historic Quarter, Hail', nativeName: 'حي لبدة التاريخي',
+      region: 'hail', city: 'Hail', categories: ['heritage'],
+      approx: true, coords: [27.5350, 41.6800],
+      tagline: 'A 200-year-old mud-brick neighbourhood with two private heritage museums.',
+      overview: ['Lubdah is one of Hail city\'s oldest residential quarters, with mud-brick houses and narrow alleyways more than two centuries old. The quarter is also home to Ibn Layla Heritage Palace, a traditional mud palace, and the Laqeet Lil-Madhi Athar Museum, a local heritage museum.'],
+      history: ['The quarter\'s houses and lanes date back over 200 years, making it one of the older residential areas of historic Hail, alongside the Al-Mutlaq and Al-Salam districts.'],
+      religious: null,
+      highlights: ['200+-year-old mud-brick houses and alleys', 'Ibn Layla Heritage Palace', 'Laqeet Lil-Madhi Athar Museum'],
+      hours: { summary: 'Quarter open at all times; museum hours vary — check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Free (quarter); museum entry varies', how: ['Ask locally for museum access.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Lubdah district, Hail city.', transport: 'Taxi.' },
+      bestTime: 'Year-round', duration: '1 hour', dress: 'Casual.', tips: ['Combine with a wider Hail heritage-museums day.']
+    },
+    {
+      id: 'hail-heritage-museums', name: 'Private Heritage Museums of Hail', nativeName: 'متاحف حائل التراثية الخاصة',
+      region: 'hail', city: 'Hail', categories: ['heritage'],
+      approx: true, coords: [27.5250, 41.6900],
+      tagline: 'A cluster of family-run museums of manuscripts, coins, weapons and farm tools across Hail city.',
+      overview: ['Hail city has several small, privately run heritage museums, each built around one family\'s or collector\'s lifetime of gathering local artefacts: Aja and Salma Heritage Museum (antique weapons, manuscripts and household goods), Al-Asalah Museum (rare manuscripts, old coins and agricultural tools, run by collector Ali Bakhuraisah) and Al-Duwaili Heritage Museum in the Al-Salam district (a general Saudi-heritage collection).'],
+      history: ['Part of a wider tradition across Hail Province of local families opening private museums to preserve everyday Najdi heritage that might otherwise be lost — a pattern repeated at Al-Naif Palace and Al-Ayyadah Museum in Jubbah and elsewhere in the province.'],
+      religious: null,
+      highlights: ['Aja and Salma Heritage Museum (weapons, manuscripts)', 'Al-Asalah Museum (rare manuscripts, coins, farm tools)', 'Al-Duwaili Heritage Museum, Al-Salam district'],
+      hours: { summary: 'Check locally — these are small, privately run museums', details: [], note: 'Hours and access are informal; calling ahead is advisable.' },
+      tickets: { required: false, price: 'Usually free or small donation', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Scattered across Hail city.', transport: 'Taxi.' },
+      bestTime: 'Year-round', duration: '1–2 hours for several museums', dress: 'Casual.', tips: ['Combine with Qishlah Palace and Hail Regional Museum for a full heritage day.']
+    },
+    {
+      id: 'jabal-yateeb', name: 'Jabal Yateeb Archaeological Site', nativeName: 'جبل ياطب',
+      region: 'hail', city: 'Hail', categories: ['archaeology'],
+      approx: true, coords: [27.6000, 42.0000],
+      tagline: 'A hill east of Hail carved with prehistoric petroglyphs and Thamudic inscriptions.',
+      overview: ['Jabal Yateeb is a sandstone hill east of Hail city bearing prehistoric rock engravings and Thamudic-script inscriptions, part of the wider constellation of rock-art sites that make Hail Province one of Arabia\'s richest regions for ancient petroglyphs.'],
+      history: ['Attributed broadly to the same prehistoric and Thamudic traditions documented more extensively at Jubbah and Shuwaymis.'],
+      religious: null,
+      highlights: ['Prehistoric petroglyphs', 'Thamudic inscriptions'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'East of Hail city.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '30–45 minutes', dress: 'Comfortable shoes.', tips: ['A quieter alternative to Jubbah for rock-art enthusiasts.']
+    },
+    {
+      id: 'hail-city-mosques-wells', name: 'Historic Mosques & Wells of Hail City', nativeName: 'مساجد وآبار حائل التاريخية',
+      region: 'hail', city: 'Hail', categories: ['heritage', 'religious'],
+      approx: true, coords: [27.5200, 41.6950],
+      tagline: 'Two further historic landmarks scattered through old Hail: a 19th-century mosque and a stone-lined well.',
+      overview: ['Beyond its famous forts and palaces, old Hail preserves smaller historic landmarks: Al-Mughaydah (also known as Al-Jarad) Mosque, built in 1279 AH (1862 CE) and since restored, and Bir Samah, a centuries-old stone-lined sweet-water well in the heart of the city.'],
+      history: ['Al-Mughaydah/Al-Jarad Mosque was built in 1279 AH (1862 CE), making it one of Hail\'s older surviving mosques. Bir Samah has supplied the city with fresh water for generations before modern infrastructure.'],
+      religious: ['Al-Mughaydah/Al-Jarad Mosque remains a historic place of worship in the city.'],
+      highlights: ['Al-Mughaydah/Al-Jarad Mosque (1862 CE)', 'Bir Samah historic stone-lined well'],
+      hours: { summary: 'Mosque open for prayer times; well viewable at any time', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Central Hail city.', transport: 'Taxi.' },
+      bestTime: 'Year-round', duration: '30 minutes', dress: 'Modest clothes.', tips: ['Combine with Qishlah Palace and A\'arif Fort on a central-Hail walking route.']
+    },
+
     {
       id: 'jazan-archaeology-museum', name: 'Jazan Museum of Archaeology and Heritage', nativeName: 'متحف جازان للآثار والتراث',
       region: 'jazan', city: 'Jazan', categories: ['heritage', 'archaeology'],
