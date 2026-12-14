@@ -502,7 +502,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       tagline: 'The mud-brick birthplace of the Saudi state.',
       overview: [
         'At-Turaif is the restored historic district of Diriyah on the edge of Riyadh, built in the Najdi mud-brick style with triangular windows, palm-trunk ceilings and crenellated walls.',
-        'Museums inside the palaces tell the story of the first Saudi state, Arabian horses, daily life and Najdi architecture. Across Wadi Hanifa, Bujairi Terrace offers fine dining with views over the ruins.'
+        'Museums inside the palaces tell the story of the first Saudi state, Arabian horses, daily life and Najdi architecture. Across Wadi Hanifa, Bujairi Terrace offers fine dining with views over the ruins.',
+        'The district is a cluster of restored palaces rather than a single building: Salwa Palace, built over more than 10,000 square metres, was the largest in Diriyah and the seat of government of the first Saudi state, and now houses the Diriyah History Museum. Nearby, Saad bin Saud Palace is a large, restored two-storey Najdi palace with its own historic stables and mosque, and Umar bin Saud Palace sits beside the Imam Mohammad bin Saud Mosque, the district\'s largest historic place of worship. The restored Historic Diriyah Fort guards one of the main approaches into the district.'
       ],
       history: [
         'Diriyah was founded in the 15th century. In 1727 Imam Muhammad bin Saud established the first Saudi state here, and in 1744 he formed an alliance with the scholar Sheikh Muhammad ibn Abd al-Wahhab.',
@@ -511,7 +512,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       religious: [
         'Diriyah was the centre of the 18th-century religious reform movement of Sheikh Muhammad ibn Abd al-Wahhab, which shaped religious life in the Arabian Peninsula. The restored Imam Muhammad bin Saud Mosque is part of the visit.'
       ],
-      highlights: ['Salwa Palace', 'Imam Muhammad bin Saud Mosque', 'Diriyah Museum galleries', 'Bujairi Terrace restaurants', 'Evening light shows'],
+      highlights: ['Salwa Palace (over 10,000 sq m, the largest in Diriyah)', 'Diriyah History Museum, inside Salwa Palace', 'Saad bin Saud Palace and its historic stables', 'Umar bin Saud Palace', 'Imam Muhammad bin Saud Mosque', 'Historic Diriyah Fort', 'Bujairi Terrace restaurants', 'Evening light shows'],
       hours: { summary: 'Typically Sun – Thu ~4:00 PM – midnight; Fri – Sat ~4:00 PM – 1:00 AM', details: ['Hours shift seasonally and during Ramadan'], note: 'Last entry usually 1 hour before closing.' },
       tickets: { required: true, price: 'Paid entry (approx. SAR 100 for adults; reduced for children/residents; prices vary)', how: ['Visit the official Diriyah website.', 'Select At-Turaif, choose date and time slot.', 'Pay online and show the QR code at the gate.'], links: [{ label: 'Diriyah – official tickets', url: 'https://www.diriyah.sa' }] },
       gettingThere: { airport: 'King Khalid International (RUH) — about 40 minutes', road: 'About 20 km north-west of central Riyadh; parking at the Diriyah visitor centre.', transport: 'Taxi or ride-hailing; Riyadh Metro + taxi.' },
@@ -7315,6 +7316,50 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – February, when daytime temperatures are cooler', duration: '1 hour',
       dress: 'Swimwear or clothing suitable for getting wet, plus a change of clothes.',
       tips: ['Sulfurous water can have a strong smell — this is normal.', 'Take care entering and exiting, as surfaces near hot springs can be slippery.']
+    },
+    {
+      id: 'diriyah-watchtower-wall', name: 'Old Diriyah Watchtower & City Wall', nativeName: 'مرقب وسور الدرعية القديم',
+      region: 'riyadh', city: 'Diriyah', categories: ['heritage'],
+      coords: [24.7381, 46.5952], wiki: '',
+      tagline: 'Mud-brick defences that once ringed the Saudi state\'s first capital.',
+      overview: [
+        'Beyond the restored palaces of At-Turaif, older defensive structures survive around Diriyah: a stone-and-mud watchtower in the An-Nakheel area that once stood guard over the oasis, and stretches of the town\'s historic perimeter wall, built of packed earth and stone in the traditional Najdi style.',
+        'Neither is developed for visitors in the way At-Turaif is, so they are a quieter, more weathered contrast to the main restored district.'
+      ],
+      history: [
+        'Watchtowers and perimeter walls were standard features of Najdi towns, including Diriyah before and during its time as capital of the first Saudi state (1727–1818), built to watch the palm groves and approaches along Wadi Hanifa and to defend against raids.',
+        'Much of Diriyah\'s original fortification has eroded or been built over as the town grew, making the surviving tower and wall sections rare physical reminders of the pre-restoration town.'
+      ],
+      religious: null,
+      highlights: ['The old watchtower overlooking the wadi', 'Surviving sections of the historic mud-and-stone town wall', 'A quieter, unrestored contrast to At-Turaif'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'Unrestored structures — walls and the tower are fragile; view from a respectful distance.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH) — about 40 minutes', road: 'In and around the An-Nakheel area of Diriyah, a short drive from At-Turaif.', transport: 'Taxi or ride-hailing; a car makes it easier to find the scattered wall sections.' },
+      bestTime: 'November – March', duration: '30–60 minutes',
+      dress: 'Modest, casual dress; sturdy shoes.',
+      tips: ['Combine with a visit to At-Turaif and Bujairi Terrace — they are a few minutes apart.', 'Do not climb on the wall or tower; the mud-brick is fragile.']
+    },
+    {
+      id: 'al-uyaynah-al-jubaylah', name: 'Al-Uyaynah & Al-Jubaylah', nativeName: 'العيينة والجبيلة',
+      region: 'riyadh', city: 'Diriyah', categories: ['heritage', 'religious'],
+      approx: true, coords: [24.80, 46.58], wiki: 'https://en.wikipedia.org/wiki/Al-Uyaynah',
+      tagline: 'The birthplace of Sheikh Muhammad ibn Abd al-Wahhab, upstream from Diriyah on Wadi Hanifa.',
+      overview: [
+        'Al-Uyaynah and Al-Jubaylah are old oasis settlements on Wadi Hanifa, within Diriyah governorate and a short drive upstream from At-Turaif, with historic mud-brick houses and palm gardens of their own.',
+        'Al-Uyaynah is best known as the birthplace, around 1703, of Sheikh Muhammad ibn Abd al-Wahhab, the religious scholar whose 1744 alliance with Imam Muhammad bin Saud in Diriyah shaped the religious life of the Arabian Peninsula. Al-Jubaylah, nearby, shares the same Wadi Hanifa heritage landscape.'
+      ],
+      history: [
+        'Both settlements belong to the string of old Najdi towns along Wadi Hanifa that predate and surround Diriyah\'s rise as the first Saudi state\'s capital in 1727.',
+        'Al-Uyaynah\'s significance comes chiefly from its connection to Sheikh Muhammad ibn Abd al-Wahhab, who began his early teaching there before moving to Diriyah.'
+      ],
+      religious: ['Al-Uyaynah is widely known as the birthplace of Sheikh Muhammad ibn Abd al-Wahhab, central to the religious history of the Arabian Peninsula.'],
+      highlights: ['Al-Uyaynah, birthplace of Sheikh Muhammad ibn Abd al-Wahhab', 'Al-Jubaylah\'s historic mud-brick houses', 'Old palm gardens along Wadi Hanifa'],
+      hours: { summary: 'Open villages, daylight hours', details: [], note: 'These are lived-in and semi-ruined settlements, not a staffed site — visit respectfully.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH) — about 45 minutes', road: 'Along Wadi Hanifa, within Diriyah governorate, a short drive north-west of At-Turaif.', transport: 'A car is the practical way to reach both settlements.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with At-Turaif and Bujairi Terrace, both within the same governorate.', 'Ask locally before approaching any private houses or gardens.']
     },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
