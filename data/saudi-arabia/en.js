@@ -140,7 +140,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'In the early 20th century Tabuk became a station on the Ottoman Hejaz Railway (opened 1908), built to carry pilgrims from Damascus to Madinah; stretches of track and several station buildings survive along the province\'s old rail corridor, including in Tabuk itself.',
         'Today the province is also the site of NEOM, a large new economic and tourism development project announced in 2017 along its Red Sea coastline, alongside long-standing coastal towns such as Duba, Al-Wajh and Haql.'
       ],
-      governorates: ['Umluj', 'Al-Wajh', 'Duba', 'Tayma', 'Haql', 'Al-Bad\''] },
+      governorates: ['Tabuk', 'Umluj', 'Al-Wajh', 'Duba', 'Tayma', 'Haql', 'Al-Bad\''] },
     { id: 'hail', name: 'Hail Province', nativeName: 'منطقة حائل', capital: 'Hail', area: 103887, population: 0.75,
       description: 'Granite mountains on the edge of the Nafud desert, legendary for generosity (the home of Hatim al-Tai) and world-class prehistoric rock art.',
       history: [
@@ -5124,9 +5124,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'qassim', city: 'Uqlat As Suqur', categories: ['nature'],
       coords: [25.6042, 42.0003],
       tagline: 'A hill in western Qassim, on the Qassim–Madinah highway corridor.',
-      overview: ['Jabal Tamiyah is a hill in Uqlat As Suqur Governorate, western Al-Qassim Province, along the general corridor of the Qassim–Madinah highway.'],
+      overview: ['Jabal Tamiyah is a hill in Uqlat As Suqur Governorate, western Al-Qassim Province, along the general corridor of the Qassim–Madinah highway. The hill carries ancient rock art depicting camels, wild goats and tribal markings.'],
       history: ['Part of the low desert hill country of western Al-Qassim Province.'], religious: null,
-      highlights: ['Roadside desert hill'],
+      highlights: ['Roadside desert hill', 'Ancient rock art: camels, wild goats, tribal marks'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Uqlat As Suqur Governorate, western Qassim.', transport: 'Car.' },
@@ -5947,6 +5947,103 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Nabhaniyah governorate.', transport: 'Car.' },
       bestTime: 'October – April', duration: '30–45 minutes', dress: 'Casual.', tips: ['A quiet stop for those interested in pre-Islamic Arabian poetry and landmarks.']
+    },
+
+    {
+      id: 'dariyah-archaeological-complex', name: 'Dariyah Archaeological Complex: Hima Dariyah, the Historic Dam & Underground Aqueduct', nativeName: 'موقع ضرية الأثري (حمى ضرية) وسد ضرية الأثري (سد كويكب) والسرداب والجروانية',
+      region: 'qassim', city: 'Dariyah', categories: ['heritage','archaeology','religious'], approx: true,
+      coords: [24.7141035, 42.9436708],
+      tagline: 'A 16th Basra-pilgrim-road station, a hima protected by Caliph Umar, and a 3 km underground irrigation tunnel.',
+      overview: [
+        'Dariyah Archaeological Site was the 16th station on the Basra–Makkah Hajj pilgrim road and a hima — a protected grazing reserve designated by Caliph Umar ibn Al-Khattab — making it a site with roots in the earliest decades of Islamic governance. Excavations here have uncovered Abbasid-era structures and a hoard of 43 gold ornaments.',
+        'The Dariyah Historic Dam (Kuwaykib Dam) is a curved ancient stone dam built to hold back floodwater for the settlement\'s irrigation. Nearby, Al-Sirdab (Al-Ghar) and the Al-Jarwaniyah site preserve an ancient underground irrigation tunnel (qanat) extending up to 3 kilometres, a remarkable feat of pre-modern water engineering.'
+      ],
+      history: ['Hima land-protection, as practised at Dariyah, was a system of grazing-reserve management recognised and regulated under early Islamic administration; combined with its role as a Hajj-road station and its Abbasid-era remains, Dariyah is one of the more historically layered sites in Al-Qassim.'],
+      religious: ['A hima site tied to Caliph Umar ibn Al-Khattab and a historic station on the Hajj pilgrim road from Basra to Makkah.'],
+      highlights: ['16th Darb Zubaydah Hajj-road station', 'Hima reserve dating to Caliph Umar', 'Abbasid-era structures, 43 gold ornaments found', 'Curved historic dam', '3 km underground irrigation tunnel'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Dariyah governorate, Al-Qassim.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Casual.', tips: ['Best appreciated with some background on the hima system and Darb Zubaydah.']
+    },
+    {
+      id: 'dariyah-rock-art-mountains', name: 'Rock Art Mountains of Dariyah', nativeName: 'نقوش جبل الأكيثال ونقش جبل القطان ونقوش جبل النجج ونقوش جبل حشاش القنينة ونقوش جبل ليم',
+      region: 'qassim', city: 'Dariyah', categories: ['heritage','archaeology'], approx: true,
+      coords: [24.7300, 42.9600],
+      tagline: 'Five mountains carrying early Islamic and Thamudic rock art across Dariyah governorate.',
+      overview: [
+        'Several mountains in Dariyah governorate carry historic inscriptions and rock art. Jabal Al-Ukaythal has early Islamic inscriptions and animal carvings, while Jabal Al-Qattan carries Thamudic script alongside images of wild goats, camels and ostriches.',
+        'Jabal Al-Najaj shows ancient carvings of camels, horses and human figures. Jabal Hashash Al-Qunainah has carvings of horses, wild goats and tribal marks, and Jabal Leem shows geometric symbols and animal engravings.'
+      ],
+      history: ['Together these five sites form a dense concentration of rock art spanning the pre-Islamic Thamudic tradition through to the early Islamic period, reflecting long human presence in Dariyah\'s mountainous terrain.'],
+      religious: ['Jabal Al-Ukaythal\'s inscriptions have early Islamic significance; treat respectfully.'],
+      highlights: ['Early Islamic inscriptions (Jabal Al-Ukaythal)', 'Thamudic animal carvings (Jabal Al-Qattan)', 'Human and animal figures (Jabal Al-Najaj)', 'Geometric rock art (Jabal Leem)'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Dariyah governorate, Al-Qassim.', transport: 'Car, 4x4 recommended.' },
+      bestTime: 'October – April', duration: '1–2 hours to see several', dress: 'Casual, sun protection.', tips: ['These mountains are spread across the governorate — plan a driving route; do not touch or deface the rock art.']
+    },
+    {
+      id: 'uqalt-al-suqur-mosque', name: 'Uqlat Al-Suqur Historic Mosque', nativeName: 'جامع عقلة الصقور التاريخي',
+      region: 'qassim', city: 'Uqlat Al-Suqur', categories: ['heritage','religious'], approx: true,
+      coords: [25.6100, 42.0100],
+      tagline: 'A 480 m² Najdi mosque built in 1923.',
+      overview: ['Uqlat Al-Suqur Historic Mosque was built in 1341 AH (1923 CE), covering about 480 m² in traditional Najdi mud-brick style.'],
+      history: ['Built in the early years after Saudi control was consolidated over this part of Al-Qassim.'],
+      religious: ['A working or formerly working neighbourhood mosque — dress and behave respectfully, and avoid visiting during active prayer times unless praying.'],
+      highlights: ['480 m² Najdi mosque (built 1923)'],
+      hours: { summary: 'Exterior viewable at most times; respect active prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Uqlat Al-Suqur governorate.', transport: 'Car.' },
+      bestTime: 'Year-round, outside prayer times', duration: '20–30 minutes', dress: 'Modest clothes.', tips: ['Ask locally before photographing inside the mosque.']
+    },
+    {
+      id: 'darb-zubaydah-uqlat-al-suqur', name: 'Darb Zubaydah Stations in Uqlat Al-Suqur: Ma\'din Al-Nuqrah & Birkat Al-Humaymah', nativeName: 'معدن النقرة وبركة الحميمة الجنوبية (بركة الحسنى)',
+      region: 'qassim', city: 'Uqlat Al-Suqur', categories: ['heritage','archaeology'], approx: true,
+      coords: [25.57233383, 41.43533309],
+      tagline: 'An Abbasid-era copper mine and a circular stone reservoir on the great pilgrim road.',
+      overview: [
+        'Ma\'din Al-Nuqrah (the Al-Nuqrah Archaeological Station) was an Abbasid-era copper mine and an important station on Darb Zubaydah, the historic pilgrim road from Kufa to Makkah.',
+        'Birkat Al-Humaymah Al-Janubiyah (also called Birkat Al-Hasni) is a historic circular reservoir, roughly 28.5 metres across, with surrounding ruins, built to water pilgrim caravans along the same road.'
+      ],
+      history: ['Darb Zubaydah, improved and provisioned under the Abbasid Caliphate from the 8th century onward, ran through this part of Al-Qassim; its mining and water stations, like Ma\'din Al-Nuqrah and Birkat Al-Humaymah, kept pilgrim caravans supplied across the arid route to Makkah.'],
+      religious: ['Historic stations on the Hajj pilgrim road from Iraq to Makkah.'],
+      highlights: ['Abbasid-era copper mine', 'Darb Zubaydah pilgrim station', '28.5 m circular historic reservoir'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Uqlat Al-Suqur governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Casual.', tips: ['Best appreciated with some background on the Darb Zubaydah pilgrim road.']
+    },
+    {
+      id: 'jabal-qatan-stone-structures', name: 'Jabal Qatan Prehistoric Stone Structures, Uqlat Al-Suqur', nativeName: 'المنشآت الحجرية في جبال قطن',
+      region: 'qassim', city: 'Uqlat Al-Suqur', categories: ['heritage','archaeology'], approx: true,
+      coords: [26.01775, 42.30011944],
+      tagline: 'Neolithic stone circles and standing pillars.',
+      overview: ['Jabal Qatan preserves prehistoric Neolithic-period stone structures, including stone circles and standing pillars, in Uqlat Al-Suqur governorate.'],
+      history: ['Part of the wider pattern of Neolithic stone monuments documented across northern and central Arabia.'],
+      religious: null,
+      highlights: ['Neolithic stone circles and pillars'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Uqlat Al-Suqur governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '30 minutes', dress: 'Casual.', tips: ['Do not disturb the stone structures.']
+    },
+    {
+      id: 'abanat-ancient-inscriptions', name: 'Abanat\'s Ancient Inscriptions: Al-Dulaymiyah & Jabal Aban Al-Ahmar', nativeName: 'موقع الدليمية الأثري وجبل أبان الأحمر',
+      region: 'qassim', city: 'Abanat', categories: ['heritage','archaeology'], approx: true,
+      coords: [26.036, 43.28],
+      tagline: 'Al-Qassim\'s first known Dadanitic inscriptions, and a mountain named in pre-Islamic poetry.',
+      overview: [
+        'Al-Dulaymiyah Archaeological Site, discovered in 2023, holds the first two Dadanitic inscriptions ever recorded in Al-Qassim Province, alongside a historic well — Dadanitic script was used by the ancient Dadan/Lihyan kingdom centred far to the north-west around present-day AlUla, making this an unusually significant find for the region.',
+        'Jabal Aban Al-Ahmar is a historic mountain referenced in pre-Islamic Arabic poetry and tied to the history of ancient Arab tribes, distinct from the similarly named Jabal Aban Al-Asmar in neighbouring Al-Nabhaniyah governorate.'
+      ],
+      history: ['The 2023 discovery at Al-Dulaymiyah extended the known geographic range of Dadanitic writing further east than previously documented in Al-Qassim.'],
+      religious: null,
+      highlights: ['First Dadanitic inscriptions found in Al-Qassim (2023)', 'Historic well', 'Mountain named in pre-Islamic poetry'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Abanat governorate, Al-Qassim.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Casual.', tips: ['A niche stop for those interested in ancient Arabian scripts.']
     },
 
     {
