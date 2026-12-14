@@ -116,7 +116,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Historically known as Al-Hasa or (more broadly) Bahrain in older Arabic usage, the region passed through Dilmun-era, Islamic Qarmatian and later Ottoman control before being taken by Abdulaziz Al Saud in 1913, well before the unification of the Kingdom in 1932.',
         'In 1938 the discovery of commercial quantities of oil at Dammam Well No. 7 transformed the province: Dhahran grew up around the Saudi Aramco oil company, and Dammam, Khobar and the surrounding coast became the industrial and administrative heart of Saudi Arabia\'s petroleum economy.'
       ],
-      governorates: ['Al-Ahsa', 'Khobar', 'Qatif', 'Jubail', 'Hafar al-Batin', 'Khafji', 'Nariyah', 'Abqaiq', 'Ras Tanura', 'Qaryat al-Ulya', 'Al-Udeid', 'Al-Bayda'] },
+      governorates: ['Al-Ahsa', 'Khobar', 'Qatif', 'Jubail', 'Hafar al-Batin', 'Khafji', 'Nariyah', 'Abqaiq', 'Ras Tanura', 'Qaryat al-Ulya', 'Al-Udayd', 'Al-Bayda'] },
     { id: 'asir', name: 'Asir Province', nativeName: 'منطقة عسير', capital: 'Abha', area: 76693, population: 2.0,
       description: 'Green highlands with the country\'s highest peaks, misty forests, colourful stone villages and the Al-Qatt Al-Asiri art tradition.',
       history: [
