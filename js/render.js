@@ -417,7 +417,7 @@
             <p class="section__sub">${t('province.districtsSub')}</p>
           </div>
           <div class="district-grid reveal">
-            ${districts.map((d) => `<div class="district-card${d.count ? ' district-card--active district-card--clickable' : ''}"${d.count ? ` role="button" tabindex="0" data-district="${esc(d.name)}" data-spot-ids="${esc(d.spots.map((s) => s.id).join(','))}"` : ''}>
+            ${districts.map((d) => `<div class="district-card${d.count ? ' district-card--active district-card--clickable' : ''}"${d.count ? ` role="button" tabindex="0" data-district="${esc(d.name)}"` : ''}>
               <div class="district-card__head">
                 <b>${esc(d.name)}</b>
                 ${d.isCapital ? `<span class="chip chip--capital" title="${t('province.districtCapital')}">★</span>` : ''}

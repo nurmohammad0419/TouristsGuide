@@ -37,7 +37,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612131530'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612142030'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -223,8 +223,15 @@
   function bindProvince(cid, data, r) {
     const cards = $$('.district-card--clickable');
     if (!cards.length) return;
-    const spots = data.spots.filter((s) => s.region === r.id);
     const ctx = makeCtx();
+    // Recompute each district's spot list live from in-memory data rather than
+    // trusting the (potentially very long) data-spot-ids HTML attribute baked
+    // into the page — some mobile carriers' data-compression proxies have been
+    // observed to mangle long attribute values, which silently emptied the
+    // drawer for exactly the highest-count (longest-attribute) district card.
+    const districts = TG_RENDER.provinceDistricts(data, r);
+    const byName = {};
+    districts.forEach((d) => { byName[d.name] = d; });
     let openCard = null;
     let drawer = null;
     function close() {
@@ -236,8 +243,8 @@
         const reopening = card === openCard;
         close();
         if (reopening) return;
-        const ids = (card.dataset.spotIds || '').split(',').filter(Boolean);
-        const list = spots.filter((s) => ids.includes(s.id));
+        const d = byName[card.dataset.district];
+        const list = d ? d.spots : [];
         drawer = document.createElement('div');
         drawer.className = 'district-drawer reveal';
         drawer.innerHTML = `<div class="spot-grid">${list.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, i)).join('')}</div>`;
