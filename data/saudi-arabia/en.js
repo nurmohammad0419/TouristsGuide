@@ -11653,6 +11653,508 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Nearby: Maqna coast, Madyan Shuaib and Ras Alsheikh Hamid.'
       ]
     },
+    {
+      id: 'dhat-al-hajj-waypoint', name: 'Dhat Al-Hajj: Ottoman Castle & Hejaz Railway Station', nativeName: 'قلعة ومحطة ذات الحاج',
+      region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
+      coords: [29.0472, 36.1694],
+      tagline: 'A castle and railway station sharing one waypoint on the old Levant pilgrim road.',
+      overview: [
+        'Dhat Al-Hajj was a single waypoint on the Ottoman pilgrim road north of Tabuk, where a fortified castle and, later, a Hejaz Railway station stood side by side — a pattern repeated at several points along this route, where the railway simply followed the older caravan stops and their water sources.',
+        'The castle has an internal spring and two water reservoirs; the station, about 610 km along the line, sits right beside it.'
+      ],
+      history: [
+        'The castle was built under Sultan Suleiman the Magnificent to guard and water Damascus–Madinah pilgrim caravans; the Hejaz Railway station was added here in 1906–1908 when the line was extended south from Damascus, reusing the site\'s existing water supply.'
+      ],
+      religious: [
+        'Like the other Hajj-route forts and stations in Tabuk Province, this waypoint existed to protect and supply Syrian pilgrims travelling by caravan, and later by train, to Madinah and Makkah.'
+      ],
+      highlights: [
+        'Ottoman castle with internal spring and reservoirs',
+        'Adjacent 1906–1908 Hejaz Railway station',
+        'Walkable as a single combined site'
+      ],
+      hours: { summary: 'Unconfirmed — remote desert site', details: [], note: 'Check locally before planning a visit.' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'North of Tabuk on the old Hejaz Railway corridor, roughly 610 km along the historic line.', transport: 'Car or 4x4; a local guide is recommended.' },
+      bestTime: 'October – April', duration: '30–45 minutes',
+      dress: 'Comfortable clothes, sun protection.',
+      tips: ['The castle and station sit together — visit both in one stop.']
+    },
+    {
+      id: 'al-akhdar-waypoint', name: 'Al-Akhdar: Castle, Railway Station & Bughaz Tunnel', nativeName: 'قلعة ومحطة الأخضر ونفق البغاز',
+      region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
+      coords: [28.8000, 36.3000], approx: true,
+      tagline: 'A pilgrim-road castle, its railway station, and a rock-cut tunnel at the same waypoint.',
+      overview: [
+        'Al-Akhdar Castle, built in 938H (1532 CE) and repaired in 1080H, guarded a caravan-rest point on the Levant Hajj road. When the Hejaz Railway reached the same spot in the early 1900s, engineers added both a station (at the 757 km point) and a tunnel cut through the hillside — Al-Bughaz Tunnel — to carry the line through.'
+      ],
+      history: [
+        'The castle, station and tunnel together illustrate how the 20th-century railway was engineered directly onto the older Ottoman pilgrim road, reusing its waypoints and, where the terrain demanded it, cutting new rock tunnels like this one.'
+      ],
+      religious: [
+        'Part of the chain of forts and stations built to protect and supply the Hajj caravan route from Damascus to the Hijaz.'
+      ],
+      highlights: [
+        '1532 CE Ottoman castle',
+        'Hejaz Railway station at the 757 km point',
+        'Rock-cut Al-Bughaz Tunnel'
+      ],
+      hours: { summary: 'Unconfirmed — remote desert site', details: [], note: 'Check locally before planning a visit.' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Along the old Hejaz Railway corridor north of Tabuk, around the 757 km point.', transport: 'Car or 4x4; a local guide is recommended.' },
+      bestTime: 'October – April', duration: '30–45 minutes',
+      dress: 'Comfortable clothes, sun protection.',
+      tips: ['Combine all three features — castle, station and tunnel — in one stop.']
+    },
+    {
+      id: 'al-muazzam-waypoint', name: 'Al-Muazzam: Ottoman Castle, Railway Station & the Great Reservoir', nativeName: 'قلعة ومحطة المعظم وبركة المعظم',
+      region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
+      coords: [27.7404, 37.5092],
+      tagline: 'A four-towered fort, its railway station, and the largest water reservoir on the Syrian Hajj road.',
+      overview: [
+        'Al-Muazzam Castle is a square stone fort with four towers, built in 1031H (1622 CE) on the order of Ottoman Sultan Osman II. Beside it lies Birkat Al-Muazzam, at roughly 60 × 60 m the largest water reservoir on the historic Syrian pilgrim route, built in 611H (1214 CE) by the Ayyubid ruler Al-Mu\'azzam Isa — centuries before the castle that later took his name. A Hejaz Railway station, at the 830 km point, was added alongside both in the early 1900s.',
+        'The three features together span four centuries of Hajj-route infrastructure at a single waypoint: an Ayyubid reservoir, an Ottoman fort, and an Ottoman-era railway station.'
+      ],
+      history: [
+        'Birkat Al-Muazzam (1214 CE) predates the castle by over 400 years and is named after its Ayyubid builder, Al-Mu\'azzam Isa, nephew of Saladin. The castle (1622 CE) and station (1906–1908) were both built to serve the same caravan and, later, rail route.'
+      ],
+      religious: [
+        'All three structures existed to water and protect Hajj pilgrims travelling the Damascus–Madinah road.'
+      ],
+      highlights: [
+        '1622 CE four-towered Ottoman castle',
+        'Birkat Al-Muazzam — the route\'s largest reservoir (1214 CE)',
+        'Hejaz Railway station at the 830 km point'
+      ],
+      hours: { summary: 'Unconfirmed — remote desert site', details: [], note: 'Check locally before planning a visit.' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Along the old Hejaz Railway corridor, around the 830 km point.', transport: 'Car or 4x4; a local guide is recommended.' },
+      bestTime: 'October – April', duration: '45–60 minutes',
+      dress: 'Comfortable clothes, sun protection.',
+      tips: ['All three features sit together — visit the castle, reservoir and station as one stop.']
+    },
+    {
+      id: 'northern-hejaz-railway-stations', name: 'Northern Hejaz Railway Stations (Bir Ibn Hirmas, Al-Hazm, Al-Muhtatab, Halat Ammar & Al-Dar Al-Hamra)', nativeName: 'محطات السكة الحديد الحجازية الشمالية',
+      region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
+      coords: [28.9000, 36.2000], approx: true,
+      tagline: 'A string of lesser-known Ottoman railway halts along the line north of Tabuk, towards the Jordanian border.',
+      overview: [
+        'North of Tabuk town, the Ottoman Hejaz Railway (built 1906–1908 to carry pilgrims from Damascus to Madinah) passed through a series of small halts whose station buildings still stand in the desert: Bir Ibn Hirmas and Al-Hazm (both around the 654 km point), Al-Muhtatab (667 km), Al-Dar Al-Hamra (885 km, also a historic caravan rest stop before the railway era), and Halat Ammar — the northernmost Hejaz Railway station on Saudi soil, close to the Jordanian border.',
+        'None of these stations is individually a major visitor site, but together they form a continuous trail of the railway\'s engineering along one of its most remote stretches.'
+      ],
+      history: [
+        'All were built as part of the same 1906–1908 Ottoman construction programme that extended the line from Damascus towards Madinah, each station placed at a roughly consistent interval to allow trains to take on water and fuel.'
+      ],
+      religious: [
+        'Built to serve Hajj pilgrims travelling by rail to the Hijaz, continuing the purpose of the older caravan road the railway replaced.'
+      ],
+      highlights: [
+        'Multiple early-1900s Ottoman railway station buildings',
+        'Halat Ammar — Saudi Arabia\'s northernmost Hejaz Railway station',
+        'A continuous stretch of the historic pilgrim rail line'
+      ],
+      hours: { summary: 'Unconfirmed — remote desert sites', details: [], note: 'Check locally before planning a visit; a 4x4 and guide are recommended for this stretch.' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Along the old Hejaz Railway corridor north of Tabuk, between roughly the 650 km and 900+ km points, towards the Jordanian border.', transport: 'Car or 4x4; a local guide is recommended.' },
+      bestTime: 'October – April', duration: 'Half to full day for the whole stretch',
+      dress: 'Comfortable clothes, sun protection.',
+      tips: ['Best combined into a single Hejaz Railway heritage drive rather than visited individually.']
+    },
+    {
+      id: 'tabuk-regional-museum', name: 'Tabuk Regional Museum', nativeName: 'متحف تبوك الإقليمي',
+      region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
+      coords: [28.3878, 36.5619],
+      tagline: 'Tabuk Province\'s official museum, covering prehistory through to the Islamic era.',
+      overview: [
+        'Opened in 2004, Tabuk Regional Museum is the province\'s official archaeology and heritage museum, with collections spanning the prehistoric period through to the Islamic era, including artefacts and inscriptions drawn from sites across the province such as Tayma, Qurayyah and the Hisma Desert.'
+      ],
+      history: [
+        'Established in 2004 as the government regional museum for Tabuk Province, distinct from the smaller private heritage collections in the old town (such as the Mud House Museum).'
+      ],
+      religious: null,
+      highlights: [
+        'Prehistoric to Islamic-era artefacts',
+        'Inscriptions and finds from across Tabuk Province'
+      ],
+      hours: { summary: 'Typically Sun – Thu, daytime hours', details: [], note: 'Check locally for current hours.' },
+      tickets: { required: false, price: 'Free (likely)', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Tabuk city.', transport: 'Taxi.' },
+      bestTime: 'October – April', duration: '45–60 minutes',
+      dress: 'Casual.',
+      tips: ['Combine with Tabuk Castle and the Hejaz Railway Station.']
+    },
+    {
+      id: 'tabuk-private-heritage-museums', name: 'Private Heritage Museums of Tabuk (Al-Ru\'ya & Waqfa Ala Atabat Al-Madi)', nativeName: 'متحف الرؤيا ومتحف وقفة على عتبات الماضي',
+      region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
+      approx: true, coords: [28.3850, 36.5600],
+      tagline: 'Two more private collections of Saudi antiquities and traditional tools in Tabuk town.',
+      overview: [
+        'Alongside the better-known Tabuk Mud House Museum, Tabuk town has at least two further small private heritage museums: Al-Ru\'ya Museum, a personal collection of Saudi antiquities and traditional items, and Waqfa Ala Atabat Al-Madi Museum, a private collection of regional artefacts and historical tools and equipment.'
+      ],
+      history: [
+        'Both are independent, privately run collections rather than government museums, part of a wider pattern of local collectors across Tabuk Province preserving everyday objects from the region\'s older way of life.'
+      ],
+      religious: null,
+      highlights: [
+        'Al-Ru\'ya Museum: Saudi antiquities and heritage items',
+        'Waqfa Ala Atabat Al-Madi Museum: regional tools and equipment'
+      ],
+      hours: { summary: 'Unconfirmed — small private museums', details: [], note: 'Check locally for current opening hours; access may be by arrangement.' },
+      tickets: { required: false, price: 'Likely free or small donation (unconfirmed)', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Tabuk town.', transport: 'Taxi.' },
+      bestTime: 'October – April', duration: '30 minutes each',
+      dress: 'Casual.',
+      tips: ['Combine with the Tabuk Mud House Museum for a short private-museums tour of Tabuk town.']
+    },
+    {
+      id: 'rawafah-qusayr-tamrah-ruins', name: 'Remote Desert Ruins near Tabuk: Rawafah Temple & Qusayr Al-Tamrah', nativeName: 'معبد روافة وموقع قصير التمرة',
+      region: 'tabuk', city: 'Tabuk', categories: ['archaeology'],
+      approx: true, coords: [28.4000, 36.4000],
+      tagline: 'A Roman-Nabataean temple with a bilingual inscription, and a watchtower on an older caravan route.',
+      overview: [
+        'Rawafah Temple is a Roman-Nabataean temple ruin bearing a bilingual Greek–Nabataean inscription dated to 161–169 CE, evidence of the transition period after Rome annexed the Nabataean kingdom. Qusayr Al-Tamrah, in a separate but similarly remote part of the Tabuk desert, preserves the stone ruins of a watchtower that once overlooked the ancient Darb Al-Bakrah trade route.'
+      ],
+      history: [
+        'The Rawafah inscription, naming both Roman and Nabataean authorities, is an important source for understanding how Nabataean elites continued to hold local power after their kingdom became the Roman province of Arabia in 106 CE. Qusayr Al-Tamrah\'s watchtower reflects the older network of caravan routes that crossed this desert before and alongside the Roman-era road network.'
+      ],
+      religious: null,
+      highlights: [
+        'Rawafah: 161–169 CE Greek–Nabataean bilingual inscription',
+        'Qusayr Al-Tamrah: stone watchtower ruins on the Darb Al-Bakrah route'
+      ],
+      hours: { summary: 'Open at all times — remote desert sites', details: [], note: 'No facilities; a 4x4 and local guide are recommended.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Remote desert locations in Tabuk Province; exact routes are best arranged with a local guide.', transport: '4x4 with a local guide.' },
+      bestTime: 'October – April', duration: '1–2 hours each',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Best suited to visitors with a strong interest in archaeology; arrange a guide familiar with both sites.']
+    },
+    {
+      id: 'tayma-ancient-qusur', name: 'Ancient Qusur (Fortified Houses) of Tayma', nativeName: 'قصور تيماء الأثرية',
+      region: 'tabuk', city: 'Tayma', categories: ['archaeology', 'heritage'],
+      approx: true, coords: [27.6280, 38.5500],
+      tagline: 'A cluster of fortified stone qusur spanning from the Iron Age to the early Islamic period.',
+      overview: [
+        'Scattered in and around the Tayma oasis are several ancient qusur (fortified stone houses or small palaces), each with its own story spanning nearly two thousand years of the oasis\'s history. Qasr Al-Muthara\'iyyah (also called the Old Emirate Palace or Qasr Ibn Rumman) is a roughly 6,000 m² fortress-palace with two mosques, built in 1335–1338H (around 1917–1920 CE) as the seat of local government. Al-Shahwan Castle, a mud-and-stone fort near the Haddaj Well, is of uncertain age. Qasr Al-Ablaq (also called Qasr Al-Samawal) is traditionally linked to the 6th-century CE Arab-Jewish poet and warrior Al-Samawal ibn Adiya, famed in Arabic literature for his proverbial loyalty. Qasr Al-Radm is an Iron Age fortified palace and well dating to the first millennium BCE. Qasr Al-Hamra is a 6th-century BCE temple-and-palace complex where Aramaic inscriptions have been found. Qasr Al-Bajidi is the first Abbasid-era Islamic palace discovered at Tayma, with early Kufic inscriptions. Qasr Tulayhan is where, in 1884, the famous Aramaic "Tayma Stone" (now in the Louvre Museum, Paris) was discovered.',
+        'Together these qusur illustrate Tayma\'s unusual depth of continuous settlement — from pre-Islamic Aramaic-speaking communities through the Abbasid period and into the early 20th-century Saudi state.'
+      ],
+      history: [
+        'Tayma is mentioned in Assyrian and Babylonian records, and the Babylonian king Nabonidus is recorded as having lived here for about a decade in the 6th century BCE, making it one of the best-documented ancient oasis towns in Arabia; these qusur span from that Iron Age and Babylonian-era settlement through to the Abbasid period and the early Saudi state.'
+      ],
+      religious: null,
+      highlights: [
+        'Qasr Al-Muthara\'iyyah — 1917–1920 fortress-palace with two mosques',
+        'Qasr Al-Ablaq — linked to the poet Al-Samawal ibn Adiya',
+        'Qasr Al-Radm and Qasr Al-Hamra — Iron Age and 6th-century BCE remains',
+        'Qasr Al-Bajidi — first Abbasid-era palace found at Tayma',
+        'Qasr Tulayhan — 1884 discovery site of the Tayma Stone (now in the Louvre)'
+      ],
+      hours: { summary: 'Open area — daylight visits', details: [], note: 'Several are fenced heritage sites; view from outside unless locally permitted otherwise.' },
+      tickets: { required: false, price: 'Free to view', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Scattered within and around Tayma oasis, about 3 hours south-east of Tabuk.', transport: 'Car; a local guide helps locate the more scattered sites.' },
+      bestTime: 'October – April', duration: 'Half day for the full cluster',
+      dress: 'Comfortable clothes, sun protection.',
+      tips: ['Combine with the main Tayma Oasis & Haddaj Well visit and the Tayma museums.']
+    },
+    {
+      id: 'tayma-museums', name: 'Museums of Tayma (Regional Museum & Al-Fajr Heritage Museum)', nativeName: 'متحف تيماء ومتحف الفجر التراثي',
+      region: 'tabuk', city: 'Tayma', categories: ['heritage'],
+      coords: [27.6281, 38.5417],
+      tagline: 'An official archaeology museum and a private heritage collection, both in Tayma.',
+      overview: [
+        'Tayma Museum of Archaeology and Ethnography opened in 1987 with six galleries covering the prehistoric, pre-Islamic and Islamic eras of the oasis\'s long history. Al-Fajr Heritage Museum is a smaller private collection in the Haddaj district focused on regional antiquities.'
+      ],
+      history: [
+        'The official museum (1987) reflects Tayma\'s significance as one of Arabia\'s most thoroughly documented ancient oasis towns; Al-Fajr is one of several privately run local collections found across Tabuk Province.'
+      ],
+      religious: null,
+      highlights: [
+        'Six galleries of prehistoric-to-Islamic artefacts (Tayma Museum)',
+        'Private regional antiquities collection (Al-Fajr Heritage Museum)'
+      ],
+      hours: { summary: 'Typically Sun – Thu, daytime hours (Tayma Museum); unconfirmed for Al-Fajr', details: [], note: 'Check locally for current hours.' },
+      tickets: { required: false, price: 'Free (likely)', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Tayma town, about 3 hours south-east of Tabuk.', transport: 'Car or taxi.' },
+      bestTime: 'October – April', duration: '45–60 minutes each',
+      dress: 'Casual.',
+      tips: ['Combine with the main Tayma Oasis visit and the Ancient Qusur cluster.']
+    },
+    {
+      id: 'tayma-prehistoric-sites', name: 'Prehistoric & Ancient Sites around Tayma', nativeName: 'مواقع تيماء القديمة والسابقة للتاريخ',
+      region: 'tabuk', city: 'Tayma', categories: ['archaeology'],
+      approx: true, coords: [27.6000, 38.5700],
+      tagline: 'A scatter of ancient ruins and prehistoric finds surrounding the Tayma oasis.',
+      overview: [
+        'Beyond the Tayma oasis\'s famous Haddaj Well and ancient wall, the surrounding desert holds a dense scatter of smaller archaeological sites. Jebel Ghunaim preserves temple ruins and inscriptions in Taymanitic, Aramaic and Nabataean scripts. Rujum Sa\'sa\' is a group of stone burial cairns and a settlement area dated to the third millennium BCE. Al-Sina\'iyyah is an 8,800 m² archaeological field with underground tombs and stone circles. Tal Al-Hadiqah is a pre-Islamic-era settlement mound. The ancient Al-Wusta Lake site has yielded human bones around 120,000 years old and elephant fossils roughly 500,000 years old, making it one of the most significant prehistoric discovery sites in the wider region. A separate pharaonic connection is found nearby at Al-Zaydaniyah, where a hieroglyphic inscription naming the Egyptian pharaoh Ramesses III (12th century BCE) was found — the first Egyptian hieroglyphic inscription discovered in Saudi Arabia, evidence of long-distance pharaonic-era contact reaching this far into Arabia.'
+      ],
+      history: [
+        'These sites, taken together, show that the Tayma area was occupied and significant from deep prehistory (the Al-Wusta Lake finds) through the Bronze Age (Rujum Sa\'sa\') and into the historic Aramaic and Nabataean periods (Jebel Ghunaim), with the Ramesses III inscription pointing to contact with pharaonic Egypt centuries before Tayma\'s better-known Babylonian-era prominence under Nabonidus.'
+      ],
+      religious: null,
+      highlights: [
+        'Jebel Ghunaim — temple ruins and multi-script inscriptions',
+        'Rujum Sa\'sa\' — 3rd-millennium-BCE burial cairns',
+        'Al-Wusta Lake — c. 120,000-year-old human remains and 500,000-year-old elephant fossils',
+        'Al-Zaydaniyah — a 12th-century-BCE Ramesses III hieroglyphic inscription'
+      ],
+      hours: { summary: 'Open area — daylight visits', details: [], note: 'Several sites are fenced and protected; view from outside and do not disturb material.' },
+      tickets: { required: false, price: 'Free to view', how: ['No booking; a local guide is recommended to locate the more scattered sites.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Scattered in the desert around Tayma oasis.', transport: 'Car or 4x4 with a local guide.' },
+      bestTime: 'October – April', duration: 'Half day for several sites',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Best suited to visitors with a strong interest in archaeology; a knowledgeable local guide makes a big difference here.']
+    },
+    {
+      id: 'al-zurayb-castle', name: 'Al-Zurayb Castle', nativeName: 'قلعة الزريب',
+      region: 'tabuk', city: 'Al-Wajh', categories: ['heritage'],
+      coords: [26.2525, 36.5457],
+      tagline: 'An Ottoman fort guarding the Egyptian Hajj route near Al-Wajh.',
+      overview: [
+        'Al-Zurayb Castle is a four-towered Ottoman stone fort built in 1026H (1617 CE) to protect the Egyptian pilgrim route along this stretch of the Red Sea coast, a role shared with the better-known Al-Wajh Castle in the town itself.'
+      ],
+      history: [
+        'Part of the same Ottoman-era chain of coastal forts as Al-Wajh Castle, built to secure the Egyptian Hajj caravan road rather than the Syrian one further inland.'
+      ],
+      religious: ['Built to protect pilgrims travelling the Egyptian Hajj route to the Hijaz.'],
+      highlights: ['Four-towered 1617 CE Ottoman fort', 'Egyptian Hajj-route history'],
+      hours: { summary: 'Unconfirmed — check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Free (likely)', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Al-Wajh (EJH)', road: 'Near Al-Wajh town.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '30 minutes',
+      dress: 'Casual.',
+      tips: ['Combine with Al-Wajh Old Town and Castle.']
+    },
+    {
+      id: 'al-wajh-historic-mosques', name: 'Historic Mosques of Al-Wajh (Al-Ashraf & Al-Badiwi)', nativeName: 'مسجد الأشراف ومسجد البديوي',
+      region: 'tabuk', city: 'Al-Wajh', categories: ['religious', 'heritage'],
+      coords: [26.2261, 36.4586],
+      tagline: 'Two of Al-Wajh\'s oldest surviving mosques, built of coral stone in the 19th century.',
+      overview: [
+        'Al-Ashraf Mosque (also called Al-Ashraf Al Mar\'i Mosque), built in 1261H (1845 CE) of coral stone with a 14 m minaret, is the oldest mosque in Al-Wajh\'s old town. Al-Badiwi Mosque, built in 1295H (1878 CE), is among the next-oldest mosques in the old quarter.'
+      ],
+      history: [
+        'Both mosques were built using the same coral-stone construction found throughout Al-Wajh\'s historic rawashin houses, reflecting the town\'s long history as a Red Sea pilgrim port.'
+      ],
+      religious: [
+        'Working historic mosques in Al-Wajh\'s old town, open for prayer; visitors should dress modestly and visit respectfully outside prayer times.'
+      ],
+      highlights: ['Al-Ashraf Mosque (1845, 14 m minaret)', 'Al-Badiwi Mosque (1878)', 'Coral-stone construction'],
+      hours: { summary: 'Open for prayer times; respectful visits outside prayers', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Al-Wajh (EJH)', road: 'Al-Wajh old town.', transport: 'Taxi.' },
+      bestTime: 'October – April', duration: '30 minutes',
+      dress: 'Modest clothes.',
+      tips: ['Combine with Al-Wajh Old Town and Castle on foot.']
+    },
+    {
+      id: 'al-wajh-pre-islamic-coastal-ruins', name: 'Pre-Islamic Coastal Ruins South of Al-Wajh (Ras Karkamah & Al-Qusayr)', nativeName: 'رأس كركمة وموقع القصير الأثري',
+      region: 'tabuk', city: 'Al-Wajh', categories: ['archaeology'],
+      approx: true, coords: [26.3000, 36.5000],
+      tagline: 'The remains of two ancient Red Sea ports, one named in classical Greek sources.',
+      overview: [
+        'Ras Karkamah preserves the ruins of a pre-Islamic Nabataean port and settlement, identified by some scholars with the classical-era port names Akra Kome or the settlement of Ampelone, recorded in ancient Greek and Roman geographical sources on the Red Sea coast. A short distance away, Al-Qusayr preserves both a wider archaeological site and the ruins of a Hellenistic-Nabataean-style temple.'
+      ],
+      history: [
+        'Both sites reflect the Red Sea\'s role as a Nabataean and later Roman-era trade corridor, with Al-Wajh\'s stretch of coast serving as a waypoint between Egypt and the Arabian interior centuries before it became a Hajj-route town.'
+      ],
+      religious: null,
+      highlights: ['Ras Karkamah — possible classical-era Akra Kome/Ampelone port', 'Al-Qusayr — Hellenistic-Nabataean temple ruins'],
+      hours: { summary: 'Open at all times — remote coastal sites', details: [], note: 'No facilities; a local guide is recommended.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Al-Wajh (EJH)', road: 'South of Al-Wajh town, along the coast.', transport: 'Car or 4x4 with a local guide.' },
+      bestTime: 'October – April', duration: '1–2 hours',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Best suited to visitors with a strong interest in archaeology.']
+    },
+    {
+      id: 'bada-oasis-sites', name: 'Bada Oasis Archaeological Sites & Wadi Antar', nativeName: 'آثار واحة بدا ووادي عنتر',
+      region: 'tabuk', city: 'Al-Wajh', categories: ['archaeology'],
+      approx: true, coords: [27.9000, 36.2000],
+      tagline: 'A prehistoric desert oasis with stone circles and tombs, and a nearby Ottoman Hajj-route station.',
+      overview: [
+        'The Bada Oasis area preserves prehistoric stone circles, burial cairns and rock art across several named locations (Al-Urf, Khashm Al-Wasil and Tur Al-Wikalah). Nearby, Wadi Antar holds the remains of an Ottoman-era Hajj station with two water reservoirs and four wells, a much later addition to the same desert corridor.'
+      ],
+      history: [
+        'The prehistoric stone circles and tombs are undated but consistent with similar Neolithic and Bronze Age sites elsewhere in north-west Arabia; the Wadi Antar wells and reservoirs belong to the Ottoman-era Hajj infrastructure built across this region from the 16th–19th centuries.'
+      ],
+      religious: null,
+      highlights: ['Prehistoric stone circles, cairns and rock art', 'Ottoman-era wells and reservoirs at Wadi Antar'],
+      hours: { summary: 'Open at all times — remote desert sites', details: [], note: 'No facilities; a 4x4 and local guide are recommended.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Al-Wajh (EJH) or Tabuk (TUU)', road: 'Inland desert area east of Al-Wajh.', transport: '4x4 with a local guide.' },
+      bestTime: 'October – April', duration: 'Half day',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Best suited to visitors with a strong interest in archaeology.']
+    },
+    {
+      id: 'qalat-balash', name: 'Qal\'at Balash (Balash Fort Site)', nativeName: 'قلعة بلاش',
+      region: 'tabuk', city: 'Al-Wajh', categories: ['heritage'],
+      status: 'check',
+      notice: 'Sourcing for this site is thin beyond its name and general location — please verify access and condition locally before planning a trip.',
+      approx: true, coords: [26.5000, 36.5000],
+      tagline: 'A little-documented historic fort site in Al-Wajh Governorate.',
+      overview: [
+        'Qal\'at Balash is a historic fort site in Al-Wajh Governorate, in the same family of small coastal/caravan forts as Al-Wajh Castle and Al-Zurayb Castle, though far less documented than either.'
+      ],
+      history: ['Limited information is available on its builder or exact date; treat details as unconfirmed until verified locally.'],
+      religious: null,
+      highlights: ['Historic fort ruins (unconfirmed condition)'],
+      hours: { summary: 'Unknown — no confirmed public source', details: [], note: 'Confirm access with a local guide before visiting.' },
+      tickets: { required: false, price: 'Unknown', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Al-Wajh (EJH)', road: 'Al-Wajh Governorate.', transport: 'Car or 4x4; a local guide is recommended.' },
+      bestTime: 'October – April', duration: 'Unknown',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Confirm this site\'s condition and access with a local guide before planning a special trip.']
+    },
+    {
+      id: 'al-azlam-castle', name: 'Al-Azlam Castle (Aznam Castle)', nativeName: 'قلعة الأزلم (الأزنم)',
+      region: 'tabuk', city: 'Duba', categories: ['heritage'],
+      coords: [27.0397, 36.0194],
+      tagline: 'The only surviving Mamluk-era fort in the region, later rebuilt by the Ottomans.',
+      overview: [
+        'Al-Azlam Castle (also called Aznam Castle) was originally built under Mamluk rule and is identified as the only surviving Mamluk-era fort in this part of Arabia, a rare survival from a period usually overshadowed by the later, more numerous Ottoman forts along the same coast. It was rebuilt in 916H (1510 CE) after the Ottomans took control of the Hajj route.'
+      ],
+      history: [
+        'Its Mamluk origins place it earlier than most of the forts protecting this coastline, which are predominantly Ottoman (16th century onward); its 1510 CE rebuilding came as the Ottomans absorbed the Mamluk Sultanate\'s former territories and took over protection of the pilgrim route.'
+      ],
+      religious: ['Part of the chain of forts protecting the coastal Egyptian Hajj route.'],
+      highlights: ['Only known surviving Mamluk-era fort in the region', '1510 CE Ottoman rebuilding'],
+      hours: { summary: 'Unconfirmed — check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Free (likely)', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Near Duba.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '30 minutes',
+      dress: 'Casual.',
+      tips: ['Combine with Al-Muwaylih Castle and King Abdulaziz Castle, Duba.']
+    },
+    {
+      id: 'duba-historic-area', name: 'Duba Historic Area (Old Town, Souq, Port & Mosque)', nativeName: 'البلدة القديمة بضباء وسوقها وميناؤها ومسجدها',
+      region: 'tabuk', city: 'Duba', categories: ['heritage'],
+      approx: true, coords: [27.3500, 35.6950],
+      tagline: 'Duba\'s old quarter — limestone houses, a historic souq, a Red Sea jetty and a souq-side mosque.',
+      overview: [
+        'Duba\'s historic area (Al-Balad) combines several features of the old pilgrim port in one walkable quarter: traditional limestone houses and the old Al-Balad Souq; Al-Saqalah, the town\'s historic jetty and maritime trade centre from the Ottoman era; and Al-Jami Mosque (also called the Souq Mosque), an old mosque near the port and market, currently under restoration.',
+        'Together these sit below King Abdulaziz Castle, which overlooks the whole quarter from Duba\'s highest point.'
+      ],
+      history: [
+        'Duba was a working Red Sea trade and pilgrim port through the Ottoman period, and this cluster of old town, souq, jetty and mosque formed its commercial and religious centre, with the hilltop castle above providing defence and oversight.'
+      ],
+      religious: ['Al-Jami Mosque is a working historic mosque; visit respectfully and dress modestly.'],
+      highlights: ['Limestone old-town houses', 'Al-Balad Souq', 'Al-Saqalah historic jetty', 'Al-Jami (Souq) Mosque'],
+      hours: { summary: 'Open area; mosque open for prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Duba old town, below King Abdulaziz Castle.', transport: 'Taxi.' },
+      bestTime: 'October – April', duration: '1–2 hours',
+      dress: 'Modest clothes.',
+      tips: ['Walk up to King Abdulaziz Castle afterwards for views over the whole quarter.']
+    },
+    {
+      id: 'duba-sultanic-wells', name: 'Sultanic Wells of Duba Valley (Al-Abar Al-Sultaniyah)', nativeName: 'الآبار السلطانية بوادي ضباء',
+      region: 'tabuk', city: 'Duba', categories: ['heritage'],
+      approx: true, coords: [27.3800, 35.7200],
+      tagline: 'Four 17th-century limestone-lined wells built for the Egyptian Hajj caravan road.',
+      overview: [
+        'Four limestone-lined wells in Duba\'s valley, built in the 17th century to supply Egyptian Hajj caravans travelling the coastal pilgrim route.'
+      ],
+      history: ['Part of the same Ottoman-era infrastructure (forts, wells and reservoirs) built along the Egyptian Hajj route through this stretch of the Red Sea coast.'],
+      religious: ['Built specifically to water Hajj pilgrims on the Egyptian coastal route.'],
+      highlights: ['Four 17th-century limestone-lined wells'],
+      hours: { summary: 'Open at all times', details: [], note: 'Remote site — confirm access locally.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Duba Valley.', transport: 'Car or 4x4.' },
+      bestTime: 'October – April', duration: '30 minutes',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Combine with the Duba Historic Area.']
+    },
+    {
+      id: 'duba-tiryam-stone-circles', name: 'Tiryam Archaeological Site (Stone Circles)', nativeName: 'موقع تريم الأثري (الدوائر الحجرية)',
+      region: 'tabuk', city: 'Duba', categories: ['archaeology'],
+      approx: true, coords: [27.4000, 35.8000],
+      tagline: 'Prehistoric stone circles alongside Hajj-route remains in Duba\'s desert hinterland.',
+      overview: [
+        'The Tiryam site preserves prehistoric stone circles together with features connected to the historic Hajj route through Duba\'s inland desert.'
+      ],
+      history: ['Undated prehistoric stone circles of a type found at several locations across north-west Arabia, here found alongside later Hajj-route infrastructure.'],
+      religious: null,
+      highlights: ['Prehistoric stone circles', 'Associated Hajj-route remains'],
+      hours: { summary: 'Open at all times — remote desert site', details: [], note: 'A 4x4 and local guide are recommended.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Inland desert area near Duba.', transport: '4x4 with a local guide.' },
+      bestTime: 'October – April', duration: '1 hour',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Best suited to visitors with a strong interest in archaeology.']
+    },
+    {
+      id: 'al-hawra-archaeological-site', name: 'Al-Hawra Archaeological Site', nativeName: 'آثار الحوراء',
+      region: 'tabuk', city: 'Umluj', categories: ['archaeology'],
+      approx: true, coords: [25.0000, 37.2000],
+      tagline: 'A medieval Red Sea port and Egyptian Hajj-route station near Umluj.',
+      overview: [
+        'Al-Hawra preserves the remains of an ancient Red Sea port and an important station on the Egyptian Hajj route, dated to the 4th–5th centuries AH (10th–11th centuries CE).'
+      ],
+      history: ['Functioned as both a maritime trade port and a pilgrim-route waystation, reflecting the dual role many Red Sea coastal sites played for both commerce and the Hajj.'],
+      religious: ['An historic waystation on the Egyptian Hajj route to the Hijaz.'],
+      highlights: ['10th–11th-century port ruins', 'Egyptian Hajj-route station remains'],
+      hours: { summary: 'Open at all times — remote coastal site', details: [], note: 'No facilities; a local guide is recommended.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Al-Wajh (EJH) or Red Sea International (RSI)', road: 'Coast near Umluj.', transport: 'Car or 4x4 with a local guide.' },
+      bestTime: 'October – April', duration: '1 hour',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Best suited to visitors with a strong interest in archaeology.']
+    },
+    {
+      id: 'umluj-museums', name: 'Museums of Umluj (Al Manakhah Heritage Museum & Umluj Museum)', nativeName: 'متحف المناخة ومتحف أملج',
+      region: 'tabuk', city: 'Umluj', categories: ['heritage'],
+      approx: true, coords: [25.0540, 37.2680],
+      tagline: 'Two small museums covering Umluj\'s maritime and local heritage.',
+      overview: [
+        'Al Manakhah Heritage Museum is a private collection focused on regional maritime and traditional heritage items. Umluj Museum covers the town\'s local history more broadly, and sits near the restored Souq Amira traditional market in the Al-Balad district.'
+      ],
+      history: ['Both reflect Umluj\'s identity as a small Red Sea fishing and pilgrim-coast town, now also known as a gateway to the Red Sea Project resorts offshore.'],
+      religious: null,
+      highlights: ['Maritime and traditional heritage items (Al Manakhah)', 'Local history exhibits (Umluj Museum)', 'Near Souq Amira market'],
+      hours: { summary: 'Unconfirmed — small museums', details: [], note: 'Check locally for current hours.' },
+      tickets: { required: false, price: 'Likely free or small donation (unconfirmed)', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Al-Wajh (EJH) or Red Sea International (RSI)', road: 'Umluj town, Al-Balad district.', transport: 'Taxi.' },
+      bestTime: 'October – April', duration: '30–45 minutes each',
+      dress: 'Casual.',
+      tips: ['Combine with Souq Amira and the Umluj waterfront.']
+    },
+    {
+      id: 'al-bad-settlement-ruins', name: 'Nabataean & Early Islamic Settlement Ruins near Madyan Shuaib (Al-Malha & Al-Malqata)', nativeName: 'موقع المالحة وموقع الملقطة',
+      region: 'tabuk', city: 'Al-Bad\'', categories: ['archaeology'],
+      approx: true, coords: [28.4800, 35.0100],
+      tagline: 'Two settlement sites near Madyan Shuaib, spanning the Nabataean and early Islamic eras.',
+      overview: [
+        'Al-Malha, just east of Madyan Shuaib, preserves the ruins of a Nabataean-era residential town. Al-Malqata holds settlement and Hajj-route remains from the 7th–11th centuries CE, the early Islamic period.'
+      ],
+      history: ['Both sites extend the story of continuous settlement around Al-Bad\' beyond the famous rock-cut tombs of Madyan Shuaib itself, showing the area remained inhabited from the Nabataean period into the early centuries of Islam.'],
+      religious: null,
+      highlights: ['Al-Malha — Nabataean residential town ruins', 'Al-Malqata — 7th–11th-century settlement and Hajj-route remains'],
+      hours: { summary: 'Open at all times — remote desert sites', details: [], note: 'A local guide is recommended.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)', road: 'Near Madyan Shuaib, Al-Bad\' Governorate.', transport: 'Car or 4x4 with a local guide.' },
+      bestTime: 'October – April', duration: '1 hour',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Combine with Madyan Shuaib (Mughair Shu\'ayb) nearby.']
+    },
+    {
+      id: 'jabal-al-awaysha', name: 'Jabal Al-Awaysha', nativeName: 'جبل العوايشة',
+      region: 'tabuk', city: 'Al-Bad\'', categories: ['archaeology'],
+      approx: true, coords: [28.5000, 35.0200],
+      tagline: 'A scatter of Nabataean-to-early-Islamic pottery and glass near Madyan Shuaib.',
+      overview: [
+        'Jabal Al-Awaysha preserves surface finds of pottery and glass spanning the Nabataean through early Islamic periods, adding to the picture of long settlement around Al-Bad\'.'
+      ],
+      history: ['Finds here align chronologically with the nearby Madyan Shuaib tombs and the Al-Malha/Al-Malqata settlement ruins, together sketching a long span of occupation in this corner of Tabuk Province.'],
+      religious: null,
+      highlights: ['Nabataean-to-early-Islamic pottery and glass finds'],
+      hours: { summary: 'Open at all times — remote desert site', details: [], note: 'A local guide is recommended.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)', road: 'Near Madyan Shuaib, Al-Bad\' Governorate.', transport: 'Car or 4x4 with a local guide.' },
+      bestTime: 'October – April', duration: '30–45 minutes',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Combine with Madyan Shuaib and the Al-Malha/Al-Malqata ruins.']
+    },
 
     /* ======================= ROUND 4: HAIL / QASSIM / AL-JAWF ======================= */
     {
