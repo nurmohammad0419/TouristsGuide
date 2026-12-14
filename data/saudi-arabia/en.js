@@ -2294,11 +2294,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       id: 'al-mithnab', name: 'Al-Mithnab Old Town', nativeName: 'المذنب التراثية',
       region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'], approx: true,
       coords: [25.8600, 44.2200],
-      tagline: 'Traditional Najdi architecture in a Qassim town.',
-      overview: ['Al-Mithnab is a Qassim town known for its traditional Najdi architecture and is a stop on the Northern Route.'],
-      history: ['Detailed history has not yet been added.'],
+      tagline: 'A restored 700-year-old Najdi town with more than 380 historic houses, on the Northern Route.',
+      overview: ['Al-Mithnab\'s Al-Dirah quarter is a restored historic town more than 700 years old, with over 384 traditional mud houses — one of the larger intact old-town cores in Al-Qassim — and is a stop on the Northern Route.'],
+      history: ['Al-Dirah developed over roughly seven centuries as Al-Mithnab\'s original walled settlement before the town expanded beyond it in the 20th century.'],
       religious: null,
-      highlights: ['Najdi architecture', 'Northern Route stop'],
+      highlights: ['700+ year old Al-Dirah quarter', '384+ restored mud houses', 'Northern Route stop'],
       hours: { summary: 'Check locally — hours vary', details: [], note: 'Opening times were not confirmed; confirm with the local municipality or VisitSaudi before travelling.' },
       tickets: { required: false, price: 'Usually free', how: ['No booking is normally needed. Confirm locally.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'In Al-Qassim, west of Buraidah.', transport: 'Car (rental or taxi). Part of the Northern Route.' },
@@ -2837,7 +2837,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'qassim', city: 'Unaizah', categories: ['heritage'],
       coords: [26.0870, 43.9930], wiki: 'https://en.wikipedia.org/wiki/Unaizah',
       tagline: 'Najdi merchant houses in the "Paris of Najd".',
-      overview: ['Unaizah has a restored heritage district and the Al-Bassam Heritage House, a traditional merchant home with carved wooden doors and decorated interiors. The town also hosts a famous dates festival.'],
+      overview: ['Unaizah has a restored heritage district and the Al-Bassam Heritage House (Qasr Al-Bassam), a traditional merchant home built in 1374–1378 AH (1955–1958) with carved wooden doors and decorated interiors. The town also hosts a famous dates festival.'],
       history: ['Unaizah was a prosperous trading town whose merchants traded across Arabia, India and the Levant; 19th-century travellers called it the "Paris of Najd".'],
       religious: null,
       highlights: ['Al-Bassam House', 'Heritage souq', 'Unaizah dates festival'],
@@ -5502,6 +5502,203 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Asyah governorate.', transport: 'Car, 4x4 recommended for desert tracks.' },
       bestTime: 'October – April', duration: 'Half day to see several sites', dress: 'Casual, sun protection.', tips: ['These sites are spread out — plan a driving route rather than expecting a single walkable stop.']
+    },
+
+    {
+      id: 'unaizah-heritage-houses-museums', name: 'Historic Houses & Private Museums of Unaizah', nativeName: 'قصر السبيعي وبيت الحمدان وبيت السلوم وبيت ومتحف الصالحي ومتحف البويطن وكارافان سراي والنعيم والرمز',
+      region: 'qassim', city: 'Unaizah', categories: ['heritage'], approx: true,
+      coords: [26.0900, 43.9850],
+      tagline: 'A circuit of restored Najdi houses and small private museums through old Unaizah.',
+      overview: [
+        'Old Unaizah has an unusually dense cluster of restored heritage houses and small private museums, reflecting the wealth its merchant families built through trade across Arabia, India and the Levant.',
+        'Al-Subaie Heritage Palace is a restored Najdi palace now used as a cultural and crafts centre. Al-Hamdan Heritage House preserves rural Qassim architecture alongside traditional shops, while Al-Sallum Heritage House keeps a traditional mud house and diwaniyah (reception hall).',
+        'Al-Salihi Heritage House & Museum is a three-storey mud house, more than 60 years old, with a private museum. Al-Buwaitan Museum holds Najdi artefacts, manuscripts and antique weapons; the Caravan Serai Museum displays local and international antiques; Al-Naeem Museum focuses on rare vintage cars and Saudi heritage; and the Symbol Museum (Al-Ramz Museum) keeps traditional items and sporting memorabilia.'
+      ],
+      history: ['These houses and collections grew out of Unaizah\'s role as a major Najdi trading centre, 19th-century travellers\' "Paris of Najd", whose merchant families built elaborate homes that many descendants have since restored or opened as small museums.'],
+      religious: null,
+      highlights: ['Al-Subaie Heritage Palace', 'Al-Salihi three-storey mud house & museum', 'Several private heritage/car museums', 'Traditional diwaniyah at Al-Sallum House'],
+      hours: { summary: 'Check locally — private houses and museums, hours vary', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed, likely free or small fee', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Old Unaizah.', transport: 'Taxi or walking.' },
+      bestTime: 'Year-round', duration: '2–3 hours to see several', dress: 'Modest clothes.', tips: ['Many of these houses are close together in the old town and can be combined into one heritage-house walk alongside Al-Bassam House and Al-Musawkaf Market.']
+    },
+    {
+      id: 'unaizah-old-fortifications', name: 'Fortifications of Old Unaizah: Al-Rubai\'i Castle, Harkhan Wall & the Northern Watchtower', nativeName: 'قلعة الربيعي التراثية وسور حركان والمرقب الشمالي',
+      region: 'qassim', city: 'Unaizah', categories: ['heritage'], approx: true,
+      coords: [26.0950, 43.9900],
+      tagline: 'Surviving traces of Unaizah\'s old defensive walls and watchtowers.',
+      overview: [
+        'Al-Rubai\'i Heritage Castle is a historic mud fort with an adjoining residential building in old Unaizah.',
+        'Nearby, the Harkhan Wall is a stretch of the town\'s old defensive wall that also enclosed garden plots, and the Northern Watchtower (Al-Marqab Al-Shamali) stands on a hilltop overlooking the town.'
+      ],
+      history: ['As a wealthy trading town, Unaizah needed fortification against raids; its mud walls, towers and fortified houses were built up over the 18th and 19th centuries before being largely superseded by the town\'s 20th-century growth.'],
+      religious: null,
+      highlights: ['Al-Rubai\'i mud fort', 'Harkhan defensive wall', 'Hilltop Northern Watchtower'],
+      hours: { summary: 'Open at all times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Old Unaizah.', transport: 'Taxi.' },
+      bestTime: 'Year-round', duration: '45 minutes', dress: 'Casual.', tips: ['A short walk around old Unaizah\'s remaining fortifications.']
+    },
+    {
+      id: 'unaizah-historic-mosques', name: 'Historic Mosques of Unaizah: Al-Jawz, Khuraizah & Al-Fakheriyah', nativeName: 'مسجد الجوز ومسجد الخريزة ومسجد الفاخرية القديمة',
+      region: 'qassim', city: 'Unaizah', categories: ['heritage','religious'], approx: true,
+      coords: [26.0880, 43.9970],
+      tagline: 'Three historic Najdi mud mosques, the oldest dating to the late 18th century.',
+      overview: [
+        'Al-Jawz Historic Mosque was built in 1237 AH (1821) in traditional Najdi mud-brick style.',
+        'Khuraizah Historic Mosque is thought to have been founded around 1210 AH (1795), making it one of Unaizah\'s oldest mosques, while Al-Fakheriyah Historic Mosque is a restored old Najdi mud mosque elsewhere in the town.'
+      ],
+      history: ['These mosques served Unaizah\'s historic neighbourhoods during the town\'s rise as a Najdi trading centre in the 18th and 19th centuries.'],
+      religious: ['Working or formerly working neighbourhood mosques — dress and behave respectfully, and avoid visiting during prayer times unless praying.'],
+      highlights: ['Al-Jawz Mosque (1821)', 'Khuraizah Mosque (c. 1795)', 'Al-Fakheriyah restored mosque'],
+      hours: { summary: 'Exterior viewable at most times; respect active prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Unaizah.', transport: 'Taxi.' },
+      bestTime: 'Year-round, outside prayer times', duration: '30–45 minutes', dress: 'Modest clothes.', tips: ['Ask locally before entering; mosques may have restricted visiting hours.']
+    },
+    {
+      id: 'al-ghada-heritage-village', name: 'Al-Ghada Heritage Village, Unaizah', nativeName: 'قرية الغضا التراثية',
+      region: 'qassim', city: 'Unaizah', categories: ['heritage'], approx: true,
+      coords: [26.1000, 44.0100],
+      tagline: 'A roughly 400,000 m² heritage village and market on Unaizah\'s outskirts.',
+      overview: ['Al-Ghada Heritage Village is a large heritage area, covering roughly 400,000 m², combining a traditional Najdi village with an associated market — one of the larger heritage complexes around Unaizah.'],
+      history: ['Represents the scale of Unaizah\'s historic hinterland villages, which supported the main trading town with agriculture and local produce.'],
+      religious: null,
+      highlights: ['Large-scale restored heritage village', 'Associated traditional market'],
+      hours: { summary: 'Check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Likely free', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Near Unaizah.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Casual.', tips: ['Ask locally about current access and any market days.']
+    },
+    {
+      id: 'unaizah-jadidah-souq-falaieh', name: 'Al-Jadidah Souq & Falaieh Orchards, Unaizah', nativeName: 'سوق الجديدة الشعبي وفلايح عنيزة',
+      region: 'qassim', city: 'Unaizah', categories: ['heritage','nature'], approx: true,
+      coords: [26.0850, 44.0000],
+      tagline: 'An old textile and gold souq, and Unaizah\'s historic date-palm orchards and wells.',
+      overview: [
+        'Al-Jadidah Traditional Market is an old Unaizah souq historically selling textiles, gold and local goods.',
+        'On the edge of town, Falaieh Unaizah preserves historic date-palm orchards watered by old irrigation wells, a living trace of the oasis agriculture that sustained Unaizah alongside its caravan trade.'
+      ],
+      history: ['Unaizah\'s wealth rested on both trade and its palm-oasis agriculture; the Falaieh orchards and old wells represent that agricultural side of the town\'s history.'],
+      religious: null,
+      highlights: ['Old textile and gold souq', 'Historic date-palm orchards', 'Traditional irrigation wells'],
+      hours: { summary: 'Souq: daytime and evening; orchards: daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free to browse', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Unaizah.', transport: 'Taxi or car.' },
+      bestTime: 'Year-round', duration: '1 hour', dress: 'Modest clothes.', tips: ['Combine with a visit to Al-Bassam House nearby.']
+    },
+
+    {
+      id: 'souq-al-majlis-al-mithnab', name: 'Souq Al-Majlis, Al-Mithnab', nativeName: 'سوق المجلس الشعبي',
+      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'], approx: true,
+      coords: [25.8620, 44.2220],
+      tagline: 'A historic 33-shop market dating to the 10th century AH.',
+      overview: ['Souq Al-Majlis is a historic market in Al-Mithnab\'s old Al-Dirah quarter, with about 33 traditional mud shops dating back to the 10th century AH (around the 15th–16th century CE).'],
+      history: ['One of Al-Qassim\'s older documented markets, reflecting Al-Mithnab\'s role as a local trading centre over several centuries.'],
+      religious: null,
+      highlights: ['33 historic mud shops', '10th-century AH market'],
+      hours: { summary: 'Daytime and evening', details: [], note: '' },
+      tickets: { required: false, price: 'Free to browse', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Dirah quarter, Al-Mithnab.', transport: 'Car.' },
+      bestTime: 'Evenings, year-round', duration: '30–45 minutes', dress: 'Modest clothes.', tips: ['Combine with a walk through the rest of the Al-Dirah quarter.']
+    },
+    {
+      id: 'bahla-palace-mosque-al-mithnab', name: 'Bahla Palace & Mosque (Qasr Bahla), Al-Mithnab', nativeName: 'قصر باهلة ومسجد قصر باهلة',
+      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage','religious'], approx: true,
+      coords: [25.8580, 44.2180],
+      tagline: 'A fortified 16th-century mud palace with five towers, and its old grand mosque.',
+      overview: [
+        'Bahla Palace (Qasr Bahla), dating to the 16th century, is a fortified mud palace in Al-Mithnab with five towers and three gates.',
+        'Its adjoining mosque, also known as the Old Al-Dirah Grand Mosque, served as the Al-Dirah quarter\'s main Friday mosque.'
+      ],
+      history: ['One of the older fortified palace complexes recorded in Al-Qassim, reflecting the defensive needs of 16th-century Najdi settlements.'],
+      religious: ['A historic mosque — dress and behave respectfully; avoid visiting during active prayer times unless praying.'],
+      highlights: ['16th-century fortified palace, 5 towers, 3 gates', 'Old Al-Dirah Grand Mosque'],
+      hours: { summary: 'Check locally; respect mosque prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Likely free', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Dirah quarter, Al-Mithnab.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Modest clothes.', tips: ['Ask locally before entering the mosque.']
+    },
+    {
+      id: 'al-mithnab-historic-buildings', name: 'Historic Buildings of Al-Mithnab: Al-Saheq Palace, Ibn Dakhil School & Ghailan House', nativeName: 'قصر الساهق ومدرسة ابن دخيل وسجن المدينة القديم وبيت غيلان',
+      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'], approx: true,
+      coords: [25.8610, 44.2250],
+      tagline: 'A historic palace, an 1895 school with its old jail, and an 1812 courthouse-turned-home.',
+      overview: [
+        'Al-Saheq Palace is a historic mud palace in Al-Mithnab.',
+        'Ibn Dakhil School, founded in 1313 AH (1895), stands beside the town\'s old jail, together marking Al-Mithnab\'s early move toward formal education alongside law enforcement.',
+        'Ghailan House, built in 1227 AH (1812), once served as a courthouse before becoming a private residence.'
+      ],
+      history: ['These three buildings trace the civic life of old Al-Mithnab across the 19th century — governance, justice and education.'],
+      religious: null,
+      highlights: ['Al-Saheq Palace', 'Ibn Dakhil School & old jail (1895)', 'Ghailan House, former courthouse (1812)'],
+      hours: { summary: 'Check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Mithnab.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '45 minutes', dress: 'Casual.', tips: ['Ask locally about current access to each building.']
+    },
+    {
+      id: 'al-mithnab-oases-wells', name: 'Historic Oases & Wells of Al-Mithnab', nativeName: 'واحات المذنب وبئر السواني التراثية',
+      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage','nature'], approx: true,
+      coords: [25.8650, 44.2300],
+      tagline: 'About 60 historic date-palm oases, still watered from traditional animal-powered wells.',
+      overview: [
+        'Al-Mithnab\'s historic oases number around 60 date-palm gardens and wells, more than 300 years old, that sustained the town through the agricultural off-season of the caravan-trade era.',
+        'The Al-Sawani Heritage Well preserves the traditional animal-powered pulley method used across Qassim to draw irrigation water before the arrival of mechanical pumps.'
+      ],
+      history: ['Oasis agriculture, alongside trade, was the economic backbone of Najdi towns like Al-Mithnab, and animal-drawn well irrigation (sawani) remained in use well into the 20th century.'],
+      religious: null,
+      highlights: ['~60 historic oases and wells', 'Traditional animal-powered (sawani) well'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Mithnab.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Casual.', tips: ['A quiet stop away from the town\'s busier old quarter.']
+    },
+    {
+      id: 'dar-al-husayani-museum', name: 'Dar Al-Husayani Heritage Museum, Al-Mithnab', nativeName: 'متحف دار الحسياني للتراث',
+      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'], approx: true,
+      coords: [25.8600, 44.2250],
+      tagline: 'A private museum of historic weapons, coinage and vintage cars.',
+      overview: ['Dar Al-Husayani Heritage Museum, in Al-Mithnab, displays historic weapons, old coins, documents and vintage cars as part of a privately built heritage collection.'],
+      history: ['Part of the wider pattern of private family heritage museums found across Al-Qassim\'s towns.'],
+      religious: null,
+      highlights: ['Historic weapons and coinage', 'Vintage cars'],
+      hours: { summary: 'Check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Mithnab.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Casual.', tips: ['Call ahead — private museums may need advance notice.']
+    },
+
+    {
+      id: 'al-shubaibiyah-mosque', name: 'Al-Shubaibiyah Historic Mosque, Al-Badayea', nativeName: 'مسجد الشبيبية التاريخي',
+      region: 'qassim', city: 'Al-Badayea', categories: ['heritage','religious'], approx: true,
+      coords: [26.5800, 43.6700],
+      tagline: 'A 1934 Najdi mud mosque with a conical minaret.',
+      overview: ['Al-Shubaibiyah Historic Mosque, in Al-Badayea governorate, was built in 1353 AH (1934) in traditional mud-brick style, with the conical minaret characteristic of older Najdi mosques.'],
+      history: ['Built in the early years of the unified Saudi state, reflecting the continuing use of traditional Najdi mosque architecture into the 1930s.'],
+      religious: ['A working or formerly working neighbourhood mosque — dress and behave respectfully, and avoid visiting during active prayer times unless praying.'],
+      highlights: ['1934 Najdi mosque with conical minaret'],
+      hours: { summary: 'Exterior viewable at most times; respect active prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Badayea governorate.', transport: 'Car.' },
+      bestTime: 'Year-round, outside prayer times', duration: '20–30 minutes', dress: 'Modest clothes.', tips: ['Ask locally before photographing inside the mosque.']
+    },
+    {
+      id: 'darb-zubaydah-al-badayea', name: 'Darb Zubaydah Stations in Al-Badayea: Qasr Ramah & Al-Kura\'', nativeName: 'قصر رامة (موقع رامة الأثري) وموقع الكراع الأثري',
+      region: 'qassim', city: 'Al-Badayea', categories: ['heritage','archaeology'], approx: true,
+      coords: [26.5900, 43.6500],
+      tagline: 'A fortified pilgrim-road station and a rest stop on the old Basra–Makkah Hajj route.',
+      overview: [
+        'Qasr Ramah marks the site of the ancient Ramatan station on the Basra pilgrim road, a fortified stone palace measuring about 39 by 30 metres with 12 towers, built to protect and shelter Hajj caravans.',
+        'Nearby, Al-Kura\' Historical Site preserves a historic rest stop and military encampment on the same ancient pilgrim route.'
+      ],
+      history: ['Both sites belonged to the chain of stations along Darb Zubaydah, the Abbasid-era pilgrim road linking Iraq to Makkah, improved in the 8th century under Caliph Harun al-Rashid\'s wife Zubaydah and used by pilgrim caravans for centuries afterward.'],
+      religious: ['Historically served Hajj pilgrims travelling toward Makkah.'],
+      highlights: ['Qasr Ramah: 39×30 m fortress with 12 towers', 'Al-Kura\' pilgrim rest stop and military camp', 'Darb Zubaydah pilgrim road'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Badayea governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Casual.', tips: ['Best appreciated with some background on the Darb Zubaydah pilgrim road.']
     },
 
     {
