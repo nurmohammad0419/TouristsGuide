@@ -2309,10 +2309,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'qassim', city: 'Al-Bukayriyah', categories: ['heritage','nature'], approx: true,
       coords: [26.1400, 43.6600],
       tagline: 'Farm experiences and heritage in a Qassim town.',
-      overview: ['Al-Bukayriyah, in Al-Qassim, is on the Northern Route and is known for its farms and for the Al-Suwailem Maqsoura heritage building.'],
-      history: ['Detailed history has not yet been added.'],
+      overview: ['Al-Bukayriyah, in Al-Qassim, is on the Northern Route and is known for its farms and for Maqsourat Al-Suwailem, a two-storey fortress-palace built in 1240 AH (1825) that once hosted Imam Faisal bin Turki and, later, King Abdulaziz.'],
+      history: ['Maqsourat Al-Suwailem\'s hosting of both Imam Faisal bin Turki, a key 19th-century Second Saudi State ruler, and King Abdulaziz ties the building directly to two separate periods of Al Saud rule in Najd.'],
       religious: null,
-      highlights: ['Farm visits', 'Al-Suwailem Maqsoura', 'Northern Route stop'],
+      highlights: ['Farm visits', 'Maqsourat Al-Suwailem (1825), hosted Imam Faisal bin Turki and King Abdulaziz', 'Northern Route stop'],
       hours: { summary: 'Check locally — hours vary', details: [], note: 'Opening times were not confirmed; confirm with the local municipality or VisitSaudi before travelling.' },
       tickets: { required: false, price: 'Usually free', how: ['No booking is normally needed. Confirm locally.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'South-west of Buraidah, in Al-Qassim.', transport: 'Car (rental or taxi). Part of the Northern Route.' },
@@ -2851,10 +2851,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'qassim', city: 'Ar Rass', categories: ['heritage'],
       coords: [25.8341, 43.4398], wiki: 'https://en.wikipedia.org/wiki/Ar_Rass',
       tagline: 'A tall mud watchtower famous from Najdi history.',
-      overview: ['The Al-Shinanah watchtower is a tall slender tower of mud brick rising above the palms near Ar Rass, the most famous of its kind in Qassim.'],
-      history: ['The tower is associated with the battles of the early 20th century in Qassim during the unification of Saudi Arabia.'],
+      overview: ['The Al-Shinanah watchtower is a tall slender tower of mud brick, about 27 metres high, rising above the palms near Ar Rass — the most famous of its kind in Qassim. It was built in 1756 CE.'],
+      history: ['The tower is linked to the 1904 Battle of Al-Shanana and the wider battles of the early 20th century in Qassim during the unification of Saudi Arabia.'],
       religious: null,
-      highlights: ['Watchtower', 'Palm groves'],
+      highlights: ['27 m mud watchtower (built 1756)', 'Linked to the 1904 Battle of Al-Shanana', 'Palm groves'],
       hours: { summary: 'Open at all times', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Near Ar Rass, west of Unaizah.', transport: 'Car.' },
@@ -5069,7 +5069,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'qassim', city: 'Ar Rass', categories: ['heritage'],
       approx: true, coords: [25.8600, 43.5100],
       tagline: 'A private fortress-museum of over 30,000 everyday-life artefacts.',
-      overview: ['The Jad\'iyah Museum (Judaya Fortress) in Ar Rass covers about 6,250 m² and houses more than 30,000 heritage objects gathered by collector Khaled bin Mohammed Al-Jedai, documenting traditional life in Ar Rass and wider Qassim — occupations, clothing and everyday domestic life.'],
+      overview: ['The Jad\'iyah Museum (Judaya Fortress) in Ar Rass covers about 6,250 m² and houses more than 30,000 heritage objects gathered by collector Khaled bin Mohammed Al-Jedai, documenting traditional life in Ar Rass and wider Qassim — occupations, clothing and everyday domestic life. The site also includes traditional mud buildings and a re-created folk market.'],
       history: ['Built up as a private fortress-style collection by Khaled bin Mohammed Al-Jedai.'], religious: null,
       highlights: ['30,000+ heritage artefacts', 'Fortress-style building', 'Traditional Qassim daily-life displays'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -5699,6 +5699,135 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Badayea governorate.', transport: 'Car.' },
       bestTime: 'October – April', duration: '45 minutes', dress: 'Casual.', tips: ['Best appreciated with some background on the Darb Zubaydah pilgrim road.']
+    },
+
+    {
+      id: 'old-emirate-palace-ar-rass', name: 'Old Emirate Palace, Ar Rass', nativeName: 'قصر الإمارة القديم في الرس',
+      region: 'qassim', city: 'Ar Rass', categories: ['heritage'], approx: true,
+      coords: [25.8650, 43.5050],
+      tagline: 'A century-old mud palace where King Abdulaziz stayed after the 1929 Battle of Sabilla.',
+      overview: ['The Old Emirate Palace in Ar Rass is a century-old mud palace that served as King Abdulaziz\'s residence in 1348 AH (1929), in the aftermath of the Battle of Sabilla — the decisive clash in which Abdulaziz Al Saud\'s forces defeated the rebellious Ikhwan militants led by Faisal Al-Duwaish.'],
+      history: ['The Battle of Sabilla (1929) was a turning point in the consolidation of the Saudi state, ending the Ikhwan revolt against Ibn Saud\'s rule; this palace\'s association with the king\'s stay afterward ties it directly to that history.'],
+      religious: null,
+      highlights: ['Century-old mud emirate palace', 'Linked to King Abdulaziz and the 1929 Battle of Sabilla'],
+      hours: { summary: 'Check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Ar Rass.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Casual.', tips: ['Best appreciated with some background on the Battle of Sabilla and the Ikhwan revolt.']
+    },
+    {
+      id: 'qasr-athlah', name: 'Qasr Athlah, Ar Rass', nativeName: 'قصر عذلة',
+      region: 'qassim', city: 'Ar Rass', categories: ['heritage'], approx: true,
+      coords: [25.8500, 43.4900],
+      tagline: 'An 1844 palace of about 1,300 m² on the bank of Wadi Al-Rummah.',
+      overview: ['Qasr Athlah (Athlah Historic Palace) was built in 1260 AH (1844) on the bank of Wadi Al-Rummah, Saudi Arabia\'s longest valley, covering roughly 1,300 m².'],
+      history: ['Represents mid-19th-century Najdi palace construction along the fertile margins of Wadi Al-Rummah.'],
+      religious: null,
+      highlights: ['1844 palace, ~1,300 m²', 'On the bank of Wadi Al-Rummah'],
+      hours: { summary: 'Check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Ar Rass.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30 minutes', dress: 'Casual.', tips: ['Ask locally about current access.']
+    },
+    {
+      id: 'ar-rass-heritage-museums', name: 'Heritage Houses & Private Museums of Ar Rass', nativeName: 'متحف الرس التاريخي وبيت الرس التراثي ومتحف دار الأجداد ومتحف راشد بن صالح الغفيلي ومتحف قصر ابن عقيّل',
+      region: 'qassim', city: 'Ar Rass', categories: ['heritage'], approx: true,
+      coords: [25.8620, 43.5080],
+      tagline: 'Five small heritage houses and private museums scattered through old Ar Rass.',
+      overview: [
+        'Ar Rass has several small, independently run heritage museums. The Ar Rass Historical Museum holds historic documents, Al-Uqailat caravan-trade artefacts and agricultural tools.',
+        'Beit Al-Rass Heritage House is a 1950s mud house with its own museum. Dar Al-Ajdad Museum displays old household items and vintage cars; the Rashid bin Saleh Al-Ghufaili Museum keeps traditional shop fittings and rare artefacts; and Qasr Ibn Aqil Historical Museum holds objects from the town\'s historic settlement.'
+      ],
+      history: ['Like Buraydah and Unaizah, Ar Rass has a strong local tradition of private family heritage museums, each built up from an individual collector\'s holdings.'],
+      religious: null,
+      highlights: ['Al-Uqailat caravan-trade artefacts', '1950s mud house and museum', 'Vintage cars and traditional shop fittings'],
+      hours: { summary: 'Check locally — private museums, hours vary', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Ar Rass.', transport: 'Taxi or car.' },
+      bestTime: 'Year-round', duration: '2 hours to see several', dress: 'Casual.', tips: ['Combine with the Jad\'iyah Museum and the Al-Shinanah watchtower nearby.']
+    },
+    {
+      id: 'ar-rass-1817-siege-sites', name: 'The 1817 Siege of Ar Rass: Al-Amir Gatehouse, Ibrahim Pasha\'s Tunnel & the Martyrs\' Cemetery', nativeName: 'مقصورة باب الأمير ونفق إبراهيم باشا ومقبرة الشهداء وموقع ملح الجريف',
+      region: 'qassim', city: 'Ar Rass', categories: ['heritage','archaeology'], approx: true,
+      coords: [25.8600, 43.5000],
+      tagline: 'Surviving traces of Ar Rass\'s dramatic months-long defence against an Ottoman-Egyptian siege.',
+      overview: [
+        'Maqsourat Bab Al-Amir (the Al-Amir Gatehouse) is the only surviving gate of Ar Rass\'s old defensive wall, built to protect the town during its most severe historical crisis: the siege by Ibrahim Pasha\'s Ottoman-Egyptian army in 1232 AH (1817), part of the campaign that eventually destroyed the First Saudi State.',
+        'Ibrahim Pasha\'s Tunnel (also called the Ar Rass Trench) is a historic trench dug during that siege. The Martyrs\' Cemetery (1232 AH) holds the graves of the First Saudi State\'s defenders who died resisting the siege, and the Milh Al-Juraif Historical Site marks where saltpetre was historically gathered for making gunpowder — vital to the town\'s defence during the months-long blockade.'
+      ],
+      history: ['Ibrahim Pasha\'s 1817–1818 siege of Ar Rass was one of the longest and most dramatic episodes of the broader Ottoman-Egyptian campaign against the First Saudi State, with defenders holding out for months using tunnels, trenches and locally produced gunpowder before the town eventually fell.'],
+      religious: null,
+      highlights: ['Al-Amir Gatehouse, the last surviving wall gate', "Ibrahim Pasha's siege tunnel/trench", "1817 Martyrs' Cemetery", 'Historic saltpetre (gunpowder) site'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Ar Rass.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes, respectful of the cemetery.', tips: ['Best appreciated with some background on the Ottoman-Egyptian campaign against the First Saudi State.']
+    },
+
+    {
+      id: 'al-bukayriyah-maqsouras', name: 'Historic Maqsouras of Al-Bukayriyah: Al-Rajhi & Al-Yousef', nativeName: 'مقصورة الراجحي ومقصورة اليوسف',
+      region: 'qassim', city: 'Al-Bukayriyah', categories: ['heritage'], approx: true,
+      coords: [26.1430, 43.6650],
+      tagline: 'Two family fortress-palaces, one dating to 1776 with its own mosque and deep well.',
+      overview: [
+        'Maqsourat Al-Rajhi is a fortress complex built in 1190 AH (1776), including its own mosque and a historic deep well.',
+        'Maqsourat Al-Yousef is a traditional Najdi palace belonging to the Al-Yousef family.'
+      ],
+      history: ['"Maqsoura" denotes a fortified family residence typical of wealthier Najdi households, combining living quarters with defensive walls; several survive in Al-Bukayriyah, named for the families who built them.'],
+      religious: null,
+      highlights: ['1776 fortress-palace with mosque and well', 'Al-Yousef family palace'],
+      hours: { summary: 'Check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Bukayriyah.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '45 minutes', dress: 'Casual.', tips: ['Combine with Maqsourat Al-Suwailem nearby.']
+    },
+    {
+      id: 'al-hilaliyah-village-mosque', name: 'Al-Hilaliyah Heritage Village & Old Grand Mosque', nativeName: 'قرية الهلالية التراثية وجامع الهلالية القديم',
+      region: 'qassim', city: 'Al-Bukayriyah', categories: ['heritage','religious'], approx: true,
+      coords: [26.1370, 43.6550],
+      tagline: 'An 11th-century-AH mud settlement with its original grand mosque.',
+      overview: [
+        'Al-Hilaliyah Heritage Village is an old mud settlement dating to the 11th century AH (17th century CE), with narrow alleyways and traditional wells.',
+        'Its Old Grand Mosque, built in the early 11th century AH, served as the village\'s main place of worship.'
+      ],
+      history: ['Among the older documented settlements in Al-Bukayriyah governorate, predating the town\'s later growth.'],
+      religious: ['A historic mosque — dress and behave respectfully; avoid visiting during active prayer times unless praying.'],
+      highlights: ['11th-century AH mud village', 'Narrow traditional alleyways and wells', 'Old Grand Mosque'],
+      hours: { summary: 'Open area; respect mosque prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Bukayriyah.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Ask locally before entering the mosque.']
+    },
+    {
+      id: 'al-bukayriyah-historic-core', name: 'Historic Core of Al-Bukayriyah: Al-Tahti Mosque, the Old Wall & Sawaqi Heritage Walk', nativeName: 'المسجد التحتي وسور البكيرية الأثري وجادة السواقي ومنطقة الصوّب الأثرية',
+      region: 'qassim', city: 'Al-Bukayriyah', categories: ['heritage'], approx: true,
+      coords: [26.1410, 43.6620],
+      tagline: 'The town\'s oldest mosque, its 200-year-old defensive wall, and a walk through old irrigation canals.',
+      overview: [
+        'Al-Tahti Mosque is Al-Bukayriyah\'s oldest mosque.',
+        'More than 200 years of the town\'s old mud defensive wall survive in places, and Jaddat Al-Sawaqi (the Sawaqi Heritage Walk) is a historic path running through old irrigation canals and date-palm groves. The Al-Sawwab Archaeological Area nearby preserves further traces of the historic town.'
+      ],
+      history: ['Together these sites trace Al-Bukayriyah\'s old walled core and the irrigation infrastructure that supported its palm groves.'],
+      religious: ['Al-Tahti Mosque is a working or formerly working mosque — dress and behave respectfully.'],
+      highlights: ['Al-Bukayriyah\'s oldest mosque', '200+ year old defensive wall', 'Sawaqi irrigation-canal heritage walk'],
+      hours: { summary: 'Open area; respect mosque prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Bukayriyah.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes.', tips: ['The Sawaqi walk is a pleasant way to see several of these sites on foot.']
+    },
+    {
+      id: 'al-bukayriyah-private-museums', name: 'Private Heritage Museums of Al-Bukayriyah', nativeName: 'متحف عبدالرحمن الراجحي ومتحف عبدالله بن علي الدخيّل ومتحف أبو فهد الخزيم',
+      region: 'qassim', city: 'Al-Bukayriyah', categories: ['heritage'], approx: true,
+      coords: [26.1390, 43.6600],
+      tagline: 'Three private family museums of Najdi handicrafts and local heritage.',
+      overview: ['Al-Bukayriyah has several privately run heritage museums: the Abdulrahman Al-Rajhi Heritage Museum (Najdi handicrafts and artefacts), the Abdullah bin Ali Al-Dukhayyil Heritage Museum (regional artefacts), and the Abu Fahad Al-Khuzaim Museum (a private collection of local heritage).'],
+      history: ['Part of the broader pattern of family-built heritage museums found across Al-Qassim\'s towns.'],
+      religious: null,
+      highlights: ['Najdi handicrafts and artefacts', 'Three separate private collections'],
+      hours: { summary: 'Check locally — private museums, hours vary', details: [], note: '' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Bukayriyah.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '1–1.5 hours to see several', dress: 'Casual.', tips: ['Call ahead — private museums may need advance notice.']
     },
 
     {
