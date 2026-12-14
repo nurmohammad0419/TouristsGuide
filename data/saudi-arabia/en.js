@@ -6452,6 +6452,64 @@ TG.registerCountry('saudi-arabia', 'en', {
       gettingThere: { airport: 'Hail (HAS)', road: 'Sumairah Governorate.', transport: 'Car; 4x4 recommended for some tracks.' },
       bestTime: 'October – April', duration: '2–3 hours for several stations', dress: 'Desert gear.', tips: ["Combine with Fayd and Baqaa's Darb Zubaydah stations for the fuller pilgrim-road picture across Hail Province."]
     },
+    {
+      id: 'al-baayith-village', name: "Old Al-Ba'ayith Village, Darb Zubaydah Station & Mosque", nativeName: 'بلدة البعايث القديمة ومحطتها على درب زبيدة',
+      region: 'hail', city: 'Al-Sulaimi', categories: ['heritage', 'archaeology', 'religious'], featured: true,
+      approx: true, coords: [26.018932, 41.803319],
+      tagline: 'A 36,000 m² Najdi mud village, a Darb Zubaydah waystation and a mosque King Abdulaziz endowed.',
+      overview: [
+        "Old Al-Ba'ayith is a historic settlement in Al-Sulaimi Governorate covering roughly 36,000 m², with more than 50 traditional Najdi mud-brick houses and ancient wells. The village doubled as a Darb Zubaydah waystation — Al-Hajir station — on the Abbasid pilgrim road, with two reservoirs and building foundations surviving on the banks of Wadi Al-Rummah, and a nearby second listed waystation, Hisi (Al-Ajajah).",
+        "The village's old mosque was founded in 1345 AH (1926–27 CE) under the patronage of King Abdulaziz, reflecting the settlement's continued importance into the early Saudi state period."
+      ],
+      history: ["Al-Ba'ayith's dual role — a substantial residential Najdi village and a station on the Kufa–Makkah pilgrim road — mirrors other Darb Zubaydah settlements across Hail Province such as Fayd, though on a smaller scale. Its mosque's 1926–27 founding under King Abdulaziz places it within the early consolidation of the Saudi state."],
+      religious: ["The mosque, endowed under King Abdulaziz in 1345 AH, remains part of the village's religious life; the Darb Zubaydah waystation itself served centuries of Hajj pilgrims passing from Iraq toward Makkah."],
+      highlights: ["50+ traditional Najdi mud houses (36,000 m²)", 'Al-Hajir Darb Zubaydah station (2 reservoirs, Wadi Al-Rummah)', "Old mosque (founded 1926–27, King Abdulaziz)", 'Hisi (Al-Ajajah) — a further listed Darb Zubaydah waystation nearby'],
+      hours: { summary: 'Open area, daylight hours; mosque open for prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Al-Sulaimi Governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Combine with Al-Tuwaiher Castle elsewhere in Al-Sulaimi Governorate.']
+    },
+    {
+      id: 'al-tuwaiher-castle', name: 'Al-Tuwaiher Castle & Museum', nativeName: 'قلعة الطويهر ومتحفها',
+      region: 'hail', city: 'Al-Sulaimi', categories: ['heritage'], featured: true,
+      approx: true, coords: [26.1000, 41.6000],
+      tagline: 'A three-storey defensive fort topped, since 2023, by a manuscript museum.',
+      overview: ['Al-Tuwaiher Castle is a three-storey historic defensive fort and watchtower in Al-Sulaimi Governorate. In 2023 a heritage and manuscript museum was installed on its upper floor, displaying local artefacts and documents alongside the fort itself. A further small private collection, Al-Duhayma Museum, operates nearby in the governorate.'],
+      history: ['The fort\'s exact founding date is not independently confirmed, but it long served as a defensive watchtower for the surrounding settlement before being adapted, in 2023, to also house a museum.'], religious: null,
+      highlights: ['Three-storey defensive fort', 'Watchtower', 'Heritage & manuscript museum (added 2023)', 'Nearby: Al-Duhayma Museum'],
+      hours: { summary: 'Check locally for museum hours; fort exterior viewable at any time', details: [], note: '' },
+      tickets: { required: false, price: 'Free or small fee for the museum', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Al-Sulaimi Governorate.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '45 minutes', dress: 'Casual.', tips: ["Combine with Old Al-Ba'ayith Village on the same Al-Sulaimi Governorate trip."]
+    },
+    {
+      id: 'al-mustajiddah', name: 'Historic Al-Mustajiddah, Al-Ghazalah', nativeName: 'المستجدة التاريخية',
+      region: 'hail', city: 'Al-Ghazalah', categories: ['heritage'], featured: true,
+      approx: true, coords: [26.694786, 41.525564],
+      tagline: 'A walled Second Saudi State-era town built under Imam Turki bin Abdullah.',
+      overview: ['Historic Al-Mustajiddah is a fortified town in Al-Ghazalah Governorate, founded in 1160 AH (1747 CE) and built up under the rule of Imam Turki bin Abdullah, founder of the Second Saudi State, with a defensive wall encircling the settlement and a historic well supplying its residents.'],
+      history: ['Imam Turki bin Abdullah (r. 1824–1834) re-established Saudi rule from Riyadh after the First Saudi State\'s fall, founding the Second Saudi State; Al-Mustajiddah\'s construction under his patronage ties this small Hail Province town directly into that wider 19th-century political history.'],
+      religious: null,
+      highlights: ['Defensive town wall', 'Historic well', 'Second Saudi State-era construction (Imam Turki bin Abdullah)'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Al-Ghazalah Governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Combine with Al-Ghazalah Heritage Town on the same visit.']
+    },
+    {
+      id: 'badai-al-badiyah', name: "Bada'i Al-Badiyah Archaeological Site", nativeName: 'موقع بدائع البادية الأثري',
+      region: 'hail', city: 'Al-Ghazalah', categories: ['archaeology'],
+      approx: true, coords: [26.7500, 41.3000],
+      tagline: 'Eight ancient stone "mustatil" structures and prehistoric stone circles.',
+      overview: ["Bada'i Al-Badiyah is an archaeological site in Al-Ghazalah Governorate with eight prehistoric stone mustatil structures — large rectangular stone monuments found across northern Arabia and generally dated to the Neolithic period — along with further stone circles."],
+      history: ['Mustatil structures, found at numerous sites across northern Saudi Arabia, are among the oldest known large-scale stone monuments in the Arabian Peninsula, generally attributed to Neolithic pastoralist communities and sometimes linked to ritual or funerary practices, though their exact purpose remains debated among archaeologists.'],
+      religious: null,
+      highlights: ['8 Neolithic mustatil stone structures', 'Prehistoric stone circles'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Al-Ghazalah Governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '45 minutes', dress: 'Desert gear.', tips: ['Combine with Historic Al-Mustajiddah and Al-Ghazalah Heritage Town.']
+    },
 
     {
       id: 'jazan-archaeology-museum', name: 'Jazan Museum of Archaeology and Heritage', nativeName: 'متحف جازان للآثار والتراث',
