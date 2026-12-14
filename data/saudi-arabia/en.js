@@ -652,10 +652,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'asir', city: 'Rijal Almaa', categories: ['heritage'], featured: true,
       coords: [18.2125, 42.2734], wiki: 'https://en.wikipedia.org/wiki/Rijal_Almaa',
       tagline: 'Colourful stone tower houses in a green mountain valley.',
-      overview: ['Rijal Almaa is a village of around 60 multi-storey stone houses decorated with white quartz stones and colourful Al-Qatt Al-Asiri paintings. A museum shows local weapons, costumes and manuscripts.'],
+      overview: ['Rijal Almaa is a village of around 60 multi-storey stone houses decorated with white quartz stones and colourful Al-Qatt Al-Asiri paintings. Its museum — housed in the restored Al-Alwan Palace, one of the village\'s grandest tower-houses — shows local weapons, costumes and manuscripts.'],
       history: ['The village stood on an ancient trade route linking Yemen and the Levant and was a centre of commerce. Al-Qatt Al-Asiri, the painted interior art practised by Asiri women, was added to UNESCO\'s Intangible Heritage list in 2017.'],
       religious: null,
-      highlights: ['Rijal Almaa Museum', 'Al-Qatt Al-Asiri art', 'Mountain views'],
+      highlights: ['Rijal Almaa Museum (Al-Alwan Palace)', 'Al-Qatt Al-Asiri art', 'Mountain views'],
       hours: { summary: 'Typically daily ~9:00 AM – 9:00 PM', details: [], note: '' },
       tickets: { required: false, price: 'Small museum fee', how: ['Pay at the entrance.'], links: [] },
       gettingThere: { airport: 'Abha International (AHB)', road: 'About 45 km west of Abha via the steep Al-Soudah pass.', transport: 'Car or tour.' },
@@ -10879,6 +10879,119 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Ask about acidity — good extra-virgin oil is below 0.8–1%.',
         'Combine with Za\'abal Castle, the Rajajil standing stones and Dumat al-Jandal.'
       ]
+    },
+
+    /* ======================= ROUND 4: ASIR PROVINCE (GOVERNORATES BATCH) ======================= */
+    {
+      id: 'khamis-mushait-historic-palaces', name: 'Historic Palaces of Khamis Mushait (Qasr Mishref, Qasr Khazim, Al-Zahran & Shaher Palaces)', nativeName: 'قصور خميس مشيط التاريخية',
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [18.3057, 42.7278],
+      tagline: 'A cluster of fortified stone palaces from Khamis Mushait\'s tribal sheikhdom era.',
+      overview: [
+        'Khamis Mushait, Asir\'s second-largest city after Abha, takes its name from a historic Thursday (khamis) market once held at Mushait. Before the Saudi state extended its administration to the area in the 1920s, local affairs were run by tribal sheikhs of the Qahtan confederation, several of whom built fortified multi-storey stone residences that doubled as seats of authority and defensive strongholds — a handful survive today as protected heritage buildings.',
+        'Qasr Mishref (also recorded as the Al-Mushayt Historic Palace) is among the best known, a tower-house of stacked stone courses typical of Asiri highland architecture, with narrow defensive windows and a flat roof used for lookout and ventilation.',
+        'Nearby, Qasr Khazim, Qasr Al-Zahran and Qasr Shaher are further fortified family residences from the same era, each associated with a different leading local family; together with Qasr Mishref they show how pre-unification Khamis Mushait was governed from a scatter of individually fortified household-palaces rather than one central fort.'
+      ],
+      history: ['These palaces date to the eighteenth and nineteenth centuries, when the Mushait area was controlled by competing local sheikhs; several were later documented and protected as the Saudi Heritage Commission catalogued Asir\'s vernacular stone architecture.'],
+      religious: null,
+      highlights: ['Qasr Mishref (Al-Mushayt Historic Palace)', 'Qasr Khazim', 'Qasr Al-Zahran', 'Qasr Shaher'],
+      hours: { summary: 'Exteriors viewable at any time; interior access varies', details: [], note: 'Some palaces are privately held — check locally before assuming entry.' },
+      tickets: { required: false, price: 'Free (exterior)', how: ['No booking needed for exterior viewing.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Khamis Mushait city, several districts apart.', transport: 'Car; plan short drives between each palace.' },
+      bestTime: 'October – April', duration: 'Half a day for all four', dress: 'Modest clothes.', tips: ['Ask locally for current access, as these are scattered family properties rather than one managed site.']
+    },
+    {
+      id: 'khamis-mushait-heritage-museums', name: 'Heritage Museums of Khamis Mushait (Bin Afisan, Tawaruth Al-Ajdad & Madina Al-Jameel)', nativeName: 'متاحف خميس مشيط التراثية',
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage'], approx: true,
+      coords: [18.3100, 42.7200],
+      tagline: 'Three private heritage museums preserving Asiri household life, crafts and local memory.',
+      overview: [
+        'Bin Afisan Heritage Museum is a family-run collection of traditional Asiri household items, farming tools, weapons and costumes, typical of the small private museums that have multiplied across Khamis Mushait as families work to preserve objects from before the city\'s rapid modernisation from the 1970s oil-era boom onward.',
+        'The Ancient Inheritances Museum (Tawaruth Al-Ajdad, "inheritance of the ancestors") similarly gathers inherited household and craft objects, while Madina Al-Jameel Museum recreates a traditional Asiri town scene, with reconstructed shopfronts and dwellings alongside its artefact collection.'
+      ],
+      history: ['These museums emerged from private family initiatives from the 2000s onward, part of a wider grassroots heritage-preservation movement across Asir as rapid urban growth put older stone houses and household objects at risk of being lost.'],
+      religious: null,
+      highlights: ['Bin Afisan Heritage Museum', 'Ancient Inheritances Museum (Tawaruth Al-Ajdad)', 'Madina Al-Jameel Museum'],
+      hours: { summary: 'Visiting hours vary by museum — check or call ahead', details: [], note: 'These are small, family-run sites without fixed public hours.' },
+      tickets: { required: false, price: 'Often free or a small donation', how: ['Contact the museum in advance where possible.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Khamis Mushait, different districts.', transport: 'Car; call ahead to confirm each is open.' },
+      bestTime: 'Year-round', duration: '1 hour each', dress: 'Modest clothes.', tips: ['A local guide who knows current opening arrangements is useful for these small private museums.']
+    },
+    {
+      id: 'al-farzaa-mosque-museum', name: 'Al-Farzaa Mosque & Museum, Khamis Mushait', nativeName: 'مسجد ومتحف الفرزع',
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage', 'religious'], approx: true,
+      coords: [18.3000, 42.7400],
+      tagline: 'An old neighbourhood mosque paired with a small heritage museum.',
+      overview: ['Al-Farzaa combines one of Khamis Mushait\'s older neighbourhood mosques with an adjoining heritage museum, reflecting the common Asiri pattern of a mosque anchoring a historic quarter around which family homes, a market and now a small museum have grown up.'],
+      history: ['Like many of Khamis Mushait\'s older mosques, Al-Farzaa dates from before the city\'s rapid post-1960s growth and has been kept as both an active place of worship and, through its attached museum, a point of local memory.'],
+      religious: ['An active neighbourhood mosque; dress and behave respectfully, and non-Muslim visitors should limit themselves to the museum rather than entering prayer areas during services.'],
+      highlights: ['Historic neighbourhood mosque', 'Adjoining heritage museum'],
+      hours: { summary: 'Museum hours vary; mosque open for prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Khamis Mushait.', transport: 'Car or taxi.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Modest, conservative clothing (mosque site).', tips: ['Visit outside prayer times to see the museum without disrupting worship.']
+    },
+    {
+      id: 'al-salihiyah-heritage-village', name: 'Al-Salihiyah Heritage Village, Khamis Mushait', nativeName: 'قرية الصالحية التراثية',
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage'], approx: true,
+      coords: [18.2900, 42.7500],
+      tagline: 'A preserved older quarter of stone houses within Khamis Mushait.',
+      overview: ['Al-Salihiyah is one of Khamis Mushait\'s older residential quarters, where a cluster of traditional Asiri stone houses has been kept standing amid the city\'s modern growth, giving a sense of how the wider town looked before mid-20th-century expansion.'],
+      history: ['As Khamis Mushait grew rapidly from the 1970s oil-era boom onward, older quarters like Al-Salihiyah were largely left in place rather than demolished, and are now valued as rare surviving fragments of the pre-modern town.'],
+      religious: null,
+      highlights: ['Traditional stone houses', 'Historic residential quarter'],
+      hours: { summary: 'Viewable at any time (exterior)', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Khamis Mushait city.', transport: 'Car or taxi.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Modest clothes.', tips: ['A good short stop alongside the Khamis Mushait palaces and museums.']
+    },
+    {
+      id: 'khamis-mushait-janbiya-market', name: 'Traditional Weapons & Janbiya Market, Al-Balad (Khamis Mushait)', nativeName: 'سوق الأسلحة والخناجر بالبلد',
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage'], approx: true,
+      coords: [18.3050, 42.7300],
+      tagline: 'A historic market quarter known for Asiri daggers (janbiya) and traditional weaponry.',
+      overview: ['Al-Balad, Khamis Mushait\'s old market quarter, is known for its traditional weapons trade, especially the curved janbiya dagger worn as part of formal Asiri and wider southern Arabian dress. Silversmiths and leatherworkers in the market still make and repair daggers, belts and sheaths by hand.'],
+      history: ['The janbiya trade reflects a tribal tradition across southern Arabia in which the dagger is worn as a mark of status and identity at weddings, festivals and formal occasions; Khamis Mushait\'s market grew into a regional centre for this craft thanks to the city\'s position as a trading hub for the wider Asir highlands.'],
+      religious: null,
+      highlights: ['Handmade janbiya daggers', 'Silver and leatherwork stalls', 'Traditional belts and sheaths'],
+      hours: { summary: 'Typically mornings and evenings', details: [], note: 'Markets are quieter at midday.' },
+      tickets: { required: false, price: 'Free to browse (purchases extra)', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Al-Balad district, central Khamis Mushait.', transport: 'Taxi or car.' },
+      bestTime: 'Year-round, evenings', duration: '1 hour', dress: 'Modest clothes.', tips: ['Bargaining is customary; ask to see how a dagger sheath is made.']
+    },
+    {
+      id: 'ahad-rafidah-historic-palaces', name: 'Historic Palaces of Ahad Rafidah (Al-Qaza\'a Palace & Sheikh Mohammed bin Aedh Abu Hatlah Palace)', nativeName: 'قصور أحد رفيدة التاريخية',
+      region: 'asir', city: 'Ahad Rafidah', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [18.5000, 42.8000],
+      tagline: 'Two fortified stone palaces from Ahad Rafidah\'s pre-unification tribal era.',
+      overview: [
+        'Al-Qaza\'a Heritage Palace is a fortified multi-storey stone residence in Ahad Rafidah governorate, built in the tower-house style characteristic of highland Asir, with thick stone walls, small defensive window slits and a flat roof once used for observation.',
+        'Nearby, the palace associated with Sheikh Mohammed bin Aedh Abu Hatlah is a similarly fortified residence named for the local sheikh whose family it served as both home and seat of authority before Saudi central administration was extended to the area in the 1920s.'
+      ],
+      history: ['Both palaces date from the tribal sheikhdom period before Asir came fully under Saudi control, when leading local families built fortified stone homes that combined residence, storage and defence against raiding or rival clans.'],
+      religious: null,
+      highlights: ['Al-Qaza\'a Heritage Palace', 'Abu Hatlah Palace (Sheikh Mohammed bin Aedh)'],
+      hours: { summary: 'Exteriors viewable at any time; interiors vary', details: [], note: '' },
+      tickets: { required: false, price: 'Free (exterior)', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Ahad Rafidah governorate, a short distance apart.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Combine with the Jurash archaeological site, also in Ahad Rafidah governorate.']
+    },
+    {
+      id: 'ahad-rafidah-heritage-museums', name: 'Heritage Museums of Ahad Rafidah (Al-Qaza\'a Village, Lajwan, Al-Shayeb, Saad Mashhour & Al-Amriyah)', nativeName: 'متاحف أحد رفيدة التراثية',
+      region: 'asir', city: 'Ahad Rafidah', categories: ['heritage'], approx: true,
+      coords: [18.4900, 42.8100],
+      tagline: 'Five small private museums preserving Ahad Rafidah\'s household life, crafts and local education history.',
+      overview: [
+        'Ahad Rafidah governorate has an unusually dense cluster of small, family-run heritage museums. The Al-Qaza\'a Village Heritage Museum and Lajwan Heritage Museum each gather inherited household objects, farming tools and traditional dress from villages across the governorate, in the same grassroots preservation spirit seen elsewhere in Asir.',
+        'The Al-Shayeb Educational Museum focuses on the history of schooling in the area before and after the spread of formal state education from the mid-20th century, while Saad Mashhour Heritage Museum and Al-Amriyah Museum add further private collections of Asiri household and craft items specific to their founding families.'
+      ],
+      history: ['These museums were established mostly from the 2000s onward by local families and community members, part of a broader grassroots effort across Asir to keep household objects, tools and documents from being lost as the region modernised.'],
+      religious: null,
+      highlights: ['Al-Qaza\'a Village Heritage Museum', 'Lajwan Heritage Museum', 'Al-Shayeb Educational Museum', 'Saad Mashhour Heritage Museum', 'Al-Amriyah Museum'],
+      hours: { summary: 'Visiting hours vary by museum — check or call ahead', details: [], note: 'Small, family-run sites without fixed public hours.' },
+      tickets: { required: false, price: 'Often free or a small donation', how: ['Contact ahead where possible.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Scattered across Ahad Rafidah governorate.', transport: 'Car; a local guide helps locate and arrange access.' },
+      bestTime: 'Year-round', duration: '30–45 minutes each', dress: 'Modest clothes.', tips: ['Pick two or three rather than trying to see all five in one visit.']
     }
   ]
 });
