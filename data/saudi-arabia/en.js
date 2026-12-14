@@ -2709,11 +2709,11 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'kaki-palace', name: 'Kaki Palace, Taif', nativeName: 'قصر الكعكي',
-      region: 'makkah', city: 'Taif', categories: ['heritage'], approx: true,
-      coords: [21.2698, 40.4055],
+      region: 'makkah', city: 'Taif', categories: ['heritage'],
+      coords: [21.269813, 40.405484],
       tagline: 'A historic Hejazi-style mansion in central Taif.',
-      overview: ['Kaki Palace is a historic Hejazi-style house in Taif\'s Al-Salamah district, one of several old merchant and notable-family residences that survive from the city\'s pre-oil era alongside Shubra Palace and Al-Kateb Palace.'],
-      history: ['Built as a private residence in the traditional Taif architectural style, it is now one of the heritage buildings that illustrate the city\'s early 20th-century domestic architecture.'],
+      overview: ['Kaki Palace is a historic Hejazi-style house covering about 2,028 m² in Taif\'s Al-Salamah district, one of several old merchant and notable-family residences that survive from the city\'s pre-oil era alongside Shubra Palace and the Qurwa mansions.'],
+      history: ['Built in 1939 (1358 AH) in a blended Hejazi-Ottoman style, it is now one of the heritage buildings that illustrate the city\'s early 20th-century domestic architecture.'],
       religious: null,
       highlights: ['Hejazi-style architecture', 'Historic Taif residential design', 'A quieter alternative to the better-known Shubra Palace'],
       hours: { summary: 'Check current access — may not be regularly open to the public', details: [], note: 'Confirm whether the interior can be visited before travelling.' },
@@ -4944,6 +4944,697 @@ TG.registerCountry('saudi-arabia', 'en', {
       access: 'In Mina — Muslims only.',
       gettingThere: { airport: 'King Abdulaziz International (JED)', road: 'Near the Jamarat bridge in Mina.', transport: 'Taxi or ziyarat tour.' },
       bestTime: 'Outside Hajj season', duration: '30 minutes', dress: 'Modest clothes.', tips: ['Combine with a visit to Mina and Arafat.']
+    },
+
+    /* ======================= ROUND 5: MAKKAH PROVINCE (GOVERNORATES BATCH) ======================= */
+    {
+      id: 'nassif-house-jeddah', name: 'Nassif House (Beit Nassif)', nativeName: 'بيت نصيف',
+      region: 'makkah', city: 'Jeddah', categories: ['heritage'], featured: true,
+      coords: [21.484137, 39.187641],
+      tagline: 'Jeddah\'s grandest coral-stone merchant mansion, where King Abdulaziz once lived.',
+      overview: [
+        'Nassif House is the most celebrated of Al-Balad\'s merchant mansions, a tall tower built from Red Sea coral stone (hajar bahari) around a central light well, with dozens of ornately carved wooden rawasheen bay windows designed to cool the rooms with cross-breezes long before electricity reached Jeddah.',
+        'In front of the house grows one of Jeddah\'s oldest neem trees, said to be the first planted in the city and for decades its only source of street shade; locals still use the tree as a landmark when giving directions in Al-Balad.',
+        'Today the house is a museum and cultural venue preserving Hijazi domestic architecture and furnishings, and it is one of the anchor sites of the UNESCO-listed Historic Jeddah district.'
+      ],
+      history: [
+        'The house was built in 1872 by Sheikh Omar Nassif Effendi, a wealthy and influential Jeddah merchant and later mayor, whose family controlled much of the city\'s trade along the Red Sea shipping routes.',
+        'When King Abdulaziz Al Saud entered Jeddah in 1925 after the fall of the Hijaz to his forces, the Nassif family offered him their home; he lived and governed from it for roughly a decade, using it as both residence and one of the kingdom\'s first administrative offices in the city.',
+        'The house later passed out of daily residential use and was restored as a public heritage museum, becoming a flagship project of the Historic Jeddah preservation programme.'
+      ],
+      highlights: ['Carved wooden rawasheen balconies on every floor', 'Interior rooms furnished in early-20th-century Hijazi style', 'The ancient neem tree outside — one of Jeddah\'s oldest', 'King Abdulaziz\'s former living quarters and office'],
+      hours: { summary: 'Typically open daily, roughly 9:00 AM – 1:00 PM and 4:00 – 9:00 PM', details: ['Hours can shift with Historic Jeddah programme events', 'Closed during prayer times'], note: 'Confirm same-day hours locally — small museums in Al-Balad change hours often.' },
+      tickets: { required: false, price: 'Small entrance fee or free, depending on current management', how: ['Pay at the door if a fee applies.', 'Often included on Al-Balad walking tours.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED) — about 25–30 minutes', road: 'Harat Al-Yemen, Al-Balad, just off Souq Al-Alawi.', transport: 'Taxi or ride-hailing to Al-Balad, then walk — the district is pedestrian-friendly.' },
+      bestTime: 'Late afternoon, combined with an Al-Balad walking tour', duration: '30–45 minutes',
+      dress: 'Modest clothing.',
+      tips: ['Look for the huge neem tree out front — it\'s the easiest landmark to navigate by in Al-Balad\'s alleys.', 'Combine with Beit Al-Matbouli, a short walk away, to compare two styles of merchant house.', 'Photography of the rawasheen from the street is popular at golden hour.']
+    },
+    {
+      id: 'beit-al-matbouli', name: 'Beit Al-Matbouli', nativeName: 'بيت المتبولي',
+      region: 'makkah', city: 'Jeddah', categories: ['heritage'],
+      coords: [21.484938, 39.188812],
+      tagline: 'A roughly 400-year-old coral-stone house preserving everyday Hijazi life.',
+      overview: [
+        'Beit Al-Matbouli is one of the oldest surviving merchant houses in Al-Balad, built from Red Sea coral stone in the traditional Hijazi tower-house style, with carved wooden rawasheen and a central stairwell linking several floors of small family rooms.',
+        'Unlike the grander Nassif House, it was restored specifically as a "living house" museum, with rooms arranged to show how a middle-class Jeddah merchant family actually lived, cooked, stored goods and received guests a century or more ago.'
+      ],
+      history: [
+        'Local tradition places parts of the structure at around 400 years old, among the oldest domestic buildings still standing in Al-Balad, reflecting the district\'s long history as a merchant quarter serving pilgrims and traders arriving by sea.',
+        'The Matbouli family used the house as both home and a base for their trading business, typical of Jeddah\'s merchant class, who combined ground-floor storage and shopfronts with upper-floor family quarters cooled by the rawasheen.',
+        'It was converted into a small heritage museum as part of efforts to preserve Al-Balad\'s residential architecture ahead of the district\'s 2014 UNESCO World Heritage inscription.'
+      ],
+      highlights: ['Room-by-room reconstruction of 19th–20th century Hijazi domestic life', 'Original carved wooden rawasheen and ceilings', 'Traditional kitchen and storage room displays', 'One of the oldest house structures in Al-Balad'],
+      hours: { summary: 'Typically open daily, daytime and evening hours', details: ['Hours vary with Historic Jeddah programme events'], note: 'Confirm same-day hours locally.' },
+      tickets: { required: false, price: 'Small entrance fee or free', how: ['Pay at the door if a fee applies.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED) — about 25–30 minutes', road: 'Al-Alawi Market area, Al-Balad.', transport: 'Taxi or ride-hailing to Al-Balad, then walk.' },
+      bestTime: 'Late afternoon, combined with an Al-Balad walking tour', duration: '20–30 minutes',
+      dress: 'Modest clothing.',
+      tips: ['Combine with Nassif House and Souq Al-Alawi, both a short walk away.']
+    },
+    {
+      id: 'khuzam-palace', name: 'Khuzam Palace (Jeddah Regional Museum)', nativeName: 'قصر خزام',
+      region: 'makkah', city: 'Jeddah', categories: ['heritage'],
+      coords: [21.473737, 39.206734],
+      tagline: 'A former royal palace turned museum of the Hijaz\'s deep past.',
+      overview: [
+        'Khuzam Palace, in the Al-Nazlah Al-Yamaniyah district, is a stately early 20th-century royal residence that now houses the Jeddah Regional Museum of Archaeology and Ethnography, one of the city\'s main collections of pre-Islamic and early Islamic artefacts.',
+        'Its exhibits trace human settlement along Arabia\'s Red Sea coast from prehistoric stone tools through Nabataean, pre-Islamic and early Islamic periods, alongside displays of traditional Hijazi crafts, costumes and daily life.'
+      ],
+      history: [
+        'The palace was built as a residence for King Abdulaziz Al Saud, one of several royal houses he used in and around Jeddah as the kingdom\'s administration grew in the city during the 1920s–30s.',
+        'It was later converted into a public museum, preserving both the building itself — an example of early Saudi-era palace architecture — and a regional archaeological collection drawn largely from sites across Makkah Province.'
+      ],
+      highlights: ['Pre-Islamic and Nabataean artefacts', 'Traditional Hijazi costumes and jewellery', 'Early Saudi-era palace architecture', 'Ethnographic displays on coastal Red Sea life'],
+      hours: { summary: 'Sat – Thu, typically morning and evening sessions', details: ['Closed Friday or open limited hours — check locally'], note: 'Government museum hours can change seasonally.' },
+      tickets: { required: false, price: 'Free or small fee', how: ['Pay at the entrance if a fee applies.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED) — about 20 minutes', road: 'Al-Nazlah Al-Yamaniyah district, Jeddah.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'Morning', duration: '1–1.5 hours',
+      dress: 'Modest clothing.',
+      tips: ['Good rainy-day or midday-heat alternative to the open-air Al-Balad walk.']
+    },
+    {
+      id: 'eve-grave-cemetery-jeddah', name: 'Mother Eve Cemetery (Qabr Hawwa)', nativeName: 'مقبرة أمنا حواء',
+      region: 'makkah', city: 'Jeddah', categories: ['heritage'],
+      coords: [21.491944, 39.19],
+      tagline: 'A vast ancient burial ground tied to a famous — and disputed — local legend.',
+      overview: [
+        'Known locally as Qabr Hawwa ("the Grave of Eve"), this is one of the oldest and largest cemeteries in Jeddah, in the Al-Ammariyah district not far from Al-Balad. Local tradition for centuries held that it contained an extraordinarily long grave attributed to Hawwa (Eve), linking Jeddah\'s own name — popularly explained as derived from "jaddah," grandmother — to the mother of humanity.',
+        'The cemetery has long served as Jeddah\'s main burial ground and contains graves spanning many centuries of the city\'s history, though the specific "Eve\'s grave" tradition is treated by most Islamic scholars as folklore rather than historical fact.'
+      ],
+      history: [
+        'Travellers and pilgrims passing through Jeddah on the way to Makkah recorded the Eve-grave legend for centuries, making the cemetery a well-known curiosity in historical accounts of the city, even as religious authorities long disputed the claim.',
+        'Saudi authorities closed the site to general sightseeing in the 1970s, out of concern that visits encouraged grave-veneration practices inconsistent with mainstream Islamic teaching, and it has remained a working, access-restricted cemetery rather than a tourist attraction since.'
+      ],
+      religious: ['The cemetery is treated with the same respect as any Muslim burial ground; seeking blessings from a specific grave is discouraged in mainstream Islamic teaching, which is part of why public sightseeing access has long been restricted.'],
+      highlights: ['One of Jeddah\'s oldest and largest historic cemeteries', 'Centuries-old local tradition about the city\'s name', 'A window into Jeddah\'s own folk history'],
+      hours: { summary: 'Closed to general sightseeing', details: ['Functions as an active cemetery, not a tourist site'], note: 'Entry is generally limited to those visiting family graves.' },
+      tickets: { required: false, price: 'No ticketed access — exterior view only', how: ['There is no public sightseeing entry; view the perimeter from outside.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED) — about 20–25 minutes', road: 'Al-Ammariyah district, Jeddah.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'Not a sightseeing destination', duration: '10–15 minutes (exterior)',
+      dress: 'Modest clothing.',
+      tips: ['Respect it as an active cemetery — it is not open for tourist entry.', 'The real interest is the story behind Jeddah\'s name, which local guides enjoy explaining nearby in Al-Balad.']
+    },
+    {
+      id: 'al-shafii-uthman-mosques-jeddah', name: 'Al-Shafi\'i & Uthman bin Affan Mosques, Al-Balad', nativeName: 'مسجد الشافعي ومسجد عثمان بن عفان',
+      region: 'makkah', city: 'Jeddah', categories: ['religious', 'heritage'], approx: true,
+      coords: [21.4850, 39.1878],
+      tagline: 'Jeddah\'s two oldest mosques, a few steps apart in the heart of Al-Balad.',
+      overview: [
+        'Tucked a few alleys apart in Harat Al-Mazloum, the oldest quarter of Al-Balad, the Al-Shafi\'i Mosque and the Uthman bin Affan Mosque (also known as Al-Abanous Mosque) are Jeddah\'s two most historic surviving places of worship, both still active congregational mosques today.',
+        'Al-Shafi\'i Mosque is generally considered the oldest surviving mosque in the city, with a minaret dating to the 13th century CE (7th century AH). A short walk away, the Uthman bin Affan Mosque carries a history of some 1,300 years, and travel writers including Ibn Jubayr and Ibn Battuta both described Jeddah\'s mosques of this kind in their medieval accounts of the city.'
+      ],
+      history: [
+        'Jeddah became the official port of entry for pilgrims travelling to Makkah under Caliph Uthman ibn Affan in 647 CE, and mosques were established soon after near the harbour to serve the growing community of merchants, sailors and pilgrims.',
+        'The Uthman bin Affan Mosque\'s alternate name, Al-Abanous ("ebony") Mosque, is said to come from dark ebony wood once used inside, reflecting the long-distance trade in African and Asian hardwoods that passed through Jeddah\'s port.',
+        'Both mosques have been restored as part of the Historic Jeddah preservation programme, which protects the district\'s religious as well as domestic architecture.'
+      ],
+      religious: ['Both mosques remain active places of worship inside the UNESCO-listed Al-Balad district; visitors are welcome to pray there, and sightseeing is best done respectfully around prayer times.'],
+      highlights: ['Al-Shafi\'i Mosque\'s 13th-century minaret', 'Uthman bin Affan (Al-Abanous) Mosque\'s historic features', 'Traditional coral-stone mosque architecture', 'Both mosques remain active, working places of worship'],
+      hours: { summary: 'Open daily outside prayer times', details: ['Closed to visitors briefly during each prayer'], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED) — about 25–30 minutes', road: 'Harat Al-Mazloum, Al-Balad.', transport: 'Taxi or ride-hailing to Al-Balad, then walk.' },
+      bestTime: 'Outside prayer times', duration: '30 minutes for both',
+      dress: 'Modest clothing; women should carry a headscarf to enter.',
+      tips: ['Combine with Souq Al-Alawi and Bab Makkah, both nearby.']
+    },
+    {
+      id: 'bab-makkah-souq-alalawi', name: 'Bab Makkah Gate & Souq Al-Alawi', nativeName: 'باب مكة وسوق العلوي',
+      region: 'makkah', city: 'Jeddah', categories: ['heritage'], approx: true,
+      coords: [21.4852, 39.1865],
+      tagline: 'The old city\'s eastern gate and its oldest bazaar, side by side.',
+      overview: [
+        'Bab Makkah ("Makkah Gate") is the surviving eastern gateway of Al-Balad\'s old city wall, historically the point through which caravans and pilgrims departed Jeddah on the overland road to Makkah. Just inside it lies Souq Al-Alawi, the oldest and busiest traditional market in the district.',
+        'Souq Al-Alawi\'s narrow covered lanes are lined with century-old shopfronts selling spices, incense, perfumes, textiles and gold, much as they have for generations of pilgrims stocking up before or after their journey.'
+      ],
+      history: [
+        'Jeddah\'s city wall, pierced by several named gates including Bab Makkah and the sea gate Bab Al-Bunt, protected the port town for centuries until it was demolished in 1947 as the city outgrew its old boundaries; the gates themselves were later marked and partly reconstructed as heritage landmarks on their original sites.',
+        'Souq Al-Alawi grew up just inside Bab Makkah precisely because of this gate traffic, becoming the commercial heart of Al-Balad, where merchant families — including those who built houses like Nassif House nearby — made their fortunes trading with arriving ships and caravans.'
+      ],
+      highlights: ['Bab Makkah gate marking the old city wall line', 'Centuries-old spice, incense and perfume stalls', 'Gold and textile shops in Souq Al-Alawi', 'Direct link to Al-Balad\'s historic caravan routes'],
+      hours: { summary: 'Shops roughly 9:00 AM – 12:00 PM and 4:30 – 11:00 PM', details: ['Many shops close during prayers'], note: 'Evenings are the liveliest time.' },
+      tickets: { required: false, price: 'Free to walk through', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED) — about 25–30 minutes', road: 'Central Al-Balad, near the Bab Makkah / Al-Dahab Street area.', transport: 'Taxi or ride-hailing, then walk.' },
+      bestTime: 'Evening', duration: '1–1.5 hours',
+      dress: 'Modest clothing.',
+      tips: ['Bargaining is expected and part of the experience.', 'Try local sweets and spices as you browse.']
+    },
+    {
+      id: 'tariq-abdulhakim-museum', name: 'Tariq Abdulhakim Museum', nativeName: 'مركز طارق عبدالحكيم',
+      region: 'makkah', city: 'Jeddah', categories: ['heritage'], approx: true,
+      coords: [21.4856, 39.1870],
+      tagline: 'A small museum honouring the "father" of modern Saudi music.',
+      overview: [
+        'The Tariq Abdulhakim Museum, in a restored historic house in Al-Balad, is dedicated to the life and legacy of Tariq Abdulhakim (1918–2012), one of the most influential composers and musicians in modern Saudi history and a pioneer of Hijazi musical recording.',
+        'Exhibits include instruments, photographs and recordings tracing the development of Saudi music through the 20th century, displayed inside the building\'s own restored Hijazi architectural features.'
+      ],
+      history: [
+        'Abdulhakim composed, arranged and performed across decades of Saudi Arabia\'s cultural development and is closely associated with the enduring musical arrangement of the Saudi national anthem, making him a foundational figure in the country\'s modern musical heritage.',
+        'The museum was established in Al-Balad as part of the wider Historic Jeddah cultural programme, pairing musical heritage with the preserved merchant-house architecture of the surrounding district.'
+      ],
+      highlights: ['Personal instruments and recordings of Tariq Abdulhakim', 'History of 20th-century Saudi and Hijazi music', 'Restored historic Al-Balad house setting'],
+      hours: { summary: 'Typically open daily, daytime and evening', details: [], note: 'Confirm same-day hours locally.' },
+      tickets: { required: false, price: 'Free or small fee', how: ['Pay at the door if a fee applies.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED) — about 25–30 minutes', road: 'Al-Balad district.', transport: 'Taxi or ride-hailing to Al-Balad, then walk.' },
+      bestTime: 'Any time during an Al-Balad walk', duration: '30 minutes',
+      dress: 'Modest clothing.',
+      tips: ['A good quick stop for music lovers combining an Al-Balad walking tour.']
+    },
+    {
+      id: 'abraq-al-raghama', name: 'Abraq Al-Raghama (King Abdulaziz Cultural Center)', nativeName: 'أبرق الرغامة',
+      region: 'makkah', city: 'Jeddah', categories: ['heritage'], approx: true,
+      coords: [21.5200, 39.2700],
+      tagline: 'Where King Abdulaziz camped before his peaceful entry into Jeddah in 1925.',
+      overview: [
+        'Abraq Al-Raghama, on the eastern edge of Jeddah, marks the site where King Abdulaziz Al Saud and his forces camped in December 1925, in the days before Jeddah\'s notables negotiated a peaceful surrender of the city, avoiding a siege and ending Hashemite rule over the Hijaz.',
+        'The site today is commemorated by the King Abdulaziz Cultural Center, which presents the story of the unification of the Hijaz and the founding of modern Saudi Arabia from this political turning point.'
+      ],
+      history: [
+        'After roughly a year of blockade following the fall of Makkah and Taif to his forces, Jeddah\'s merchant and religious leaders negotiated terms with King Abdulaziz rather than face a prolonged siege; his camp at Abraq Al-Raghama is remembered as the staging point for that final negotiation.',
+        'The peaceful transfer of Jeddah in December 1925 effectively completed King Abdulaziz\'s conquest of the Hijaz, setting the stage for the later proclamation of the Kingdom of Saudi Arabia in 1932.'
+      ],
+      highlights: ['Site of King Abdulaziz\'s 1925 camp before entering Jeddah', 'King Abdulaziz Cultural Center exhibits', 'Direct link to the founding history of modern Saudi Arabia'],
+      hours: { summary: 'Typically Sat – Thu, daytime hours', details: [], note: 'Confirm current hours before visiting.' },
+      tickets: { required: false, price: 'Free or small fee', how: ['Confirm current access locally.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED) — about 20–30 minutes', road: 'East Jeddah, Abraq Al-Raghama area.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'Morning', duration: '1 hour',
+      dress: 'Modest, casual clothing.',
+      tips: ['Of most interest to those following the history of Saudi Arabia\'s unification.']
+    },
+    {
+      id: 'qurwa-merchant-palaces-taif', name: 'Qurwa Merchant Palaces (Al-Dahlawi, Al-Bouqari & Al-Sabban)', nativeName: 'قصور الدهلوي والبوقري والصبان',
+      region: 'makkah', city: 'Taif', categories: ['heritage'],
+      coords: [21.272638, 40.400328],
+      tagline: 'Three historic merchant palaces, steps apart in Taif\'s Qurwa quarter.',
+      overview: [
+        'The Qurwa district of central Taif preserves three substantial merchant-family palaces built within a few decades of each other and standing within easy walking distance of one another: Al-Dahlawi Palace, Al-Bouqari Palace and Al-Sabban Palace.',
+        'Each reflects the wealth Taif\'s trading families accumulated as the city\'s role as a summer retreat for Makkah\'s elite, and its position on routes between the Hijaz\'s holy cities, brought business through the late Ottoman and early Saudi periods. Each still displays carved wooden rawasheen, arched windows and stone construction typical of Hijazi urban mansions of the era.'
+      ],
+      history: [
+        'Al-Dahlawi Palace is the oldest of the three, built in 1897 (1315 AH) as a three-storey family residence.',
+        'Al-Bouqari Palace followed in 1929, a two-storey merchant house notable for its wooden rawasheen and arched doorways.',
+        'Al-Sabban Palace, built in 1927 (1345 AH) using iron reinforcement alongside marble, shows the gradual modernisation of construction techniques even within traditional Hijazi design during this period.'
+      ],
+      highlights: ['Al-Dahlawi Palace (1897), the oldest of the three', 'Al-Bouqari Palace (1929) with carved rawasheen', 'Al-Sabban Palace (1927) with early iron-and-marble construction', 'All three within a short walk of each other in Qurwa'],
+      hours: { summary: 'Exteriors viewable anytime; interior access varies', details: ['Some may be open only for special events'], note: 'Confirm interior access locally before a special trip.' },
+      tickets: { required: false, price: 'Free if accessible', how: ['Confirm current access locally.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Qurwa district, central Taif.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'Daytime', duration: '1 hour for all three',
+      dress: 'Modest, casual clothing.',
+      tips: ['Combine with Shubra Palace and Kaki Palace for a full day of Taif\'s historic mansions.']
+    },
+    {
+      id: 'mishrefah-palace', name: 'Mishrefah Palace', nativeName: 'قصر مشرفة الأثري',
+      region: 'makkah', city: 'Taif', categories: ['heritage', 'archaeology'],
+      coords: [21.573938, 40.682141],
+      tagline: 'An Umayyad-era stone palace near the legendary market of Souq Okaz.',
+      overview: [
+        'Mishrefah Palace is an archaeological stone palace complex in Al-Arfa, north-east of Taif, dating to the Umayyad and early Abbasid period (around the 8th century CE) — one of the older built structures surviving in Taif Governorate outside the city\'s famous early Islamic dams.',
+        'Its ruined walls and foundations sit close to the ancient market site of Souq Okaz, suggesting the palace may have served travellers, officials or traders connected to that seasonal gathering in its heyday.'
+      ],
+      history: [
+        'Palaces of this type in the early Islamic Hijaz combined residential, administrative and sometimes agricultural functions, often built by regional governors or landowners who benefited from Taif\'s fertile highland valleys.',
+        'Archaeological surveys of the site have documented stonework techniques typical of the Umayyad-Abbasid transition, helping researchers date the structure.'
+      ],
+      highlights: ['Umayyad-Abbasid era stonework', 'Proximity to the Souq Okaz archaeological site', 'One of Taif\'s oldest non-dam structures'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'No facilities on site — bring water.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Al-Arfa area, north-east Taif, near Souq Okaz.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months, daytime', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Souq Okaz on the same trip.']
+    },
+    {
+      id: 'abdullah-ibn-abbas-mosque', name: 'Abdullah Ibn Abbas Mosque, Taif', nativeName: 'مسجد عبدالله بن عباس',
+      region: 'makkah', city: 'Taif', categories: ['religious', 'heritage'],
+      coords: [21.270087, 40.408234],
+      tagline: 'An Abbasid-era mosque beside the grave of the Prophet\'s cousin and great scholar.',
+      overview: [
+        'This historic mosque in central Taif stands beside the grave of Abdullah ibn Abbas, a cousin of the Prophet Muhammad ﷺ and one of the most important early scholars of Qur\'anic interpretation (tafsir) and Islamic law, who settled and died in Taif.',
+        'The mosque was built in the Abbasid period, traditionally dated to 1195 CE (592 AH), and has remained a site of prayer and remembrance in the city for over eight centuries.'
+      ],
+      history: [
+        'Ibn Abbas, known as "the Ocean" (al-Bahr) for the depth of his knowledge, is one of the most frequently cited narrators of hadith and a foundational figure in the development of Qur\'anic exegesis; his move to Taif and burial there gave the city lasting religious significance beyond its role as a hill retreat.',
+        'The mosque built at his grave became an established stop for scholars and pilgrims visiting Taif, and has been maintained and restored over the centuries while retaining its historic core.'
+      ],
+      religious: ['Visiting the graves of the Prophet\'s companions and family, including Ibn Abbas, is a respected practice of remembrance in Islamic tradition, distinct from worship directed at the grave itself; the adjoining mosque remains active for prayer.'],
+      highlights: ['Grave of Abdullah ibn Abbas, cousin of the Prophet ﷺ', 'Abbasid-era mosque structure (1195 CE)', 'An active mosque in central Taif'],
+      hours: { summary: 'Open daily outside prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Central Taif.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'Outside prayer times', duration: '30 minutes',
+      dress: 'Modest clothing.',
+      tips: ['Combine with Taif Souq Al-Balad and Bab Al-Rea, both nearby.']
+    },
+    {
+      id: 'al-kou-addas-mosques-taif', name: 'Al-Kou\' & Addas Mosques, Taif', nativeName: 'مسجد الكوع ومسجد عداس',
+      region: 'makkah', city: 'Taif', categories: ['religious', 'heritage'],
+      coords: [21.257688, 40.390828],
+      tagline: 'Two small mosques marking the Prophet\'s difficult visit to Taif in 619 CE.',
+      overview: [
+        'Al-Kou\' Mosque and Addas Mosque stand close together in the Al-Mathnah area of Taif, both commemorating the Prophet Muhammad\'s ﷺ journey to the city in 619 CE — one of the hardest episodes of his mission, undertaken not long after the deaths of his wife Khadijah and uncle Abu Talib, in what is remembered as the "Year of Sorrow."',
+        'Al-Kou\' Mosque marks a place where the Prophet ﷺ is said to have rested; Addas Mosque commemorates a moment of kindness during that visit, when a Christian slave named Addas, working in a nearby orchard, brought the Prophet ﷺ a plate of grapes and, moved by what he heard, accepted Islam.'
+      ],
+      history: [
+        'In Taif, the Prophet ﷺ sought the protection of the city\'s leading tribe, the Thaqif, who rejected him and reportedly had him pelted with stones as he left the city; he is said to have taken shelter and rested in an orchard in this area before continuing his journey, where the encounter with Addas took place.',
+        'Both small mosques were built to mark these events and have been maintained as remembrance sites within the Seerah (Prophetic biography) heritage of the Hijaz.'
+      ],
+      religious: ['The story of Addas is often cited as an example of the Prophet\'s ﷺ patience and grace even after being mistreated, and the site is visited by those tracing the Seerah\'s "Year of Sorrow" journey to Taif.'],
+      highlights: ['Addas Mosque — site of the grape-orchard encounter', 'Al-Kou\' Mosque — a resting place during the 619 CE visit', 'Both mosques a short walk apart in Al-Mathnah'],
+      hours: { summary: 'Open daily outside prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Al-Mathnah, Taif.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'Outside prayer times', duration: '30–45 minutes for both',
+      dress: 'Modest clothing.',
+      tips: ['Visit both together — they sit a short walk apart and share the same story.']
+    },
+    {
+      id: 'saysad-dam', name: 'Saysad Dam', nativeName: 'سد سيسد',
+      region: 'makkah', city: 'Taif', categories: ['heritage', 'archaeology'],
+      coords: [21.293288, 40.494359],
+      tagline: 'One of Arabia\'s oldest Islamic-era dams, built under Caliph Mu\'awiyah.',
+      overview: [
+        'Saysad Dam, inside Saysad National Park east of Taif, is one of the oldest surviving Islamic-era dams in Arabia, built in 58 AH (677–678 CE) during the reign of the Umayyad Caliph Mu\'awiyah ibn Abi Sufyan to capture seasonal floodwater for the irrigation of Taif\'s highland orchards and gardens.',
+        'The dam still carries a Kufic inscription recording its construction — among the earliest dated Islamic inscriptions found on a standing structure in the region — giving it major importance for the study of early Islamic engineering and script.'
+      ],
+      history: [
+        'Taif\'s position in the well-watered highlands south-east of Makkah made water management a priority from the earliest Islamic period, when the region\'s fruit and grape orchards were already renowned; dams like Saysad allowed this agriculture to be sustained and expanded.',
+        'The dam\'s survival, together with its inscription, has made it a key reference point for scholars studying the development of Arabic epigraphy and Umayyad-era public works.'
+      ],
+      highlights: ['Kufic inscription dated to 58 AH (677–678 CE)', 'One of the oldest dated Islamic dams in Arabia', 'Set within Saysad National Park\'s forested valley'],
+      hours: { summary: 'Daylight hours, within the national park', details: [], note: 'Park may charge a small entry fee.' },
+      tickets: { required: 'partial', price: 'Free dam site; small park entry fee may apply', how: ['Pay any park entry fee at the gate.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Saysad National Park, east Taif.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '1–2 hours with the park',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with a walk through Saysad National Park itself.']
+    },
+    {
+      id: 'taif-historic-dams-samlagi-thalaba', name: 'Historic Dams of Taif: Al-Samlagi & Thalaba', nativeName: 'سد السملقي وسد ثلبة الأثري',
+      region: 'makkah', city: 'Taif', categories: ['heritage', 'archaeology'],
+      coords: [21.129438, 40.512328],
+      tagline: 'Two more ancient stone dams guarding Taif\'s mountain valleys.',
+      overview: [
+        'Beyond the well-known Saysad Dam, Taif Governorate preserves other early stone dams built to harness seasonal flash floods, including the Al-Samlagi Dam in Wadi Liya, south-west of the city, and the Thalaba Dam along the dramatic Al-Hada mountain road to the west.',
+        'Al-Samlagi is a substantial 212-metre granite dam dated to the pre-Islamic-to-Umayyad period, carrying its own ancient Kufic inscriptions; the smaller Thalaba Dam survives as a ruined Umayyad-era stone structure on the historic Al-Hada route.'
+      ],
+      history: [
+        'Together with Saysad, these dams show how extensively the Taif highlands were engineered for water harvesting from the earliest centuries of Islam onward, taking advantage of valleys that funnel seasonal rains off the Sarawat mountains.',
+        'Al-Samlagi\'s length and inscriptions make it one of the more significant surviving examples of this regional dam-building tradition, while Thalaba\'s position on the historic Al-Hada route made it a landmark for travellers crossing between Taif and the coastal plain.'
+      ],
+      highlights: ['Al-Samlagi Dam — 212 m of granite construction with Kufic inscriptions', 'Thalaba Dam — Umayyad-era ruins on the Al-Hada mountain road', 'Part of a wider network of early Islamic water-harvesting dams around Taif'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'No facilities on site — bring water.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Wadi Liya (Al-Samlagi) south-west of Taif; Al-Hada road (Thalaba) west of Taif.', transport: 'Car recommended for both.' },
+      bestTime: 'Cooler months', duration: '1 hour at each',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Thalaba Dam can be combined with a drive along the scenic Al-Hada escarpment road.']
+    },
+    {
+      id: 'taif-souq-albalad-bab-alrea', name: 'Taif Souq Al-Balad & Bab Al-Rea', nativeName: 'سوق البلد وباب الريع',
+      region: 'makkah', city: 'Taif', categories: ['heritage'],
+      coords: [21.272112, 40.409203],
+      tagline: 'Taif\'s historic old-town market and its surviving gate tower.',
+      overview: [
+        'Souq Al-Balad is the historic commercial heart of old Taif, a dense quarter of traditional shops close to the city\'s palaces and mosques, entered through Bab Al-Rea, a surviving gate tower from the old town\'s defensive wall.',
+        'The souq remains a working market today, selling spices, incense and traditional sweets alongside Taif\'s famous rose products, inside stone and mud-brick buildings that give the old quarter its historic character.'
+      ],
+      history: [
+        'Taif\'s old town grew up around this market as the city\'s role as a trading centre and summer retreat for Makkah\'s elite expanded through the Ottoman and early Saudi periods; Bab Al-Rea was one of several gates controlling access to the walled town.',
+        'As Taif expanded in the later 20th century, the new city grew up around the old quarter, leaving Souq Al-Balad and Bab Al-Rea as a preserved historic core alongside nearby palaces such as Shubra and the Qurwa mansions.'
+      ],
+      highlights: ['Bab Al-Rea, a surviving historic gate tower', 'Traditional shops selling Taif rose products and spices', 'Old-town streets close to Shubra Palace'],
+      hours: { summary: 'Shops roughly 9:00 AM – 12:00 PM and 4:30 – 11:00 PM', details: ['Many shops close during prayers'], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Central Taif.', transport: 'Taxi or ride-hailing, then walk.' },
+      bestTime: 'Evening', duration: '1 hour',
+      dress: 'Modest clothing.',
+      tips: ['Combine with Shubra Palace and the Qurwa palaces for a full old-Taif walk.']
+    },
+
+    {
+      id: 'hudaybiyah-treaty-site', name: 'Al-Hudaybiyah (Treaty Site, Mosque & Well)', nativeName: 'موقع صلح الحديبية ومسجد وبئر الحديبية',
+      region: 'makkah', city: 'Bahrah', categories: ['religious', 'heritage'],
+      coords: [21.442112, 39.625734],
+      tagline: 'Where the Prophet ﷺ signed a treaty that opened the way for Islam\'s peaceful spread.',
+      overview: [
+        'Al-Hudaybiyah, in the Al-Shumaisi area of Bahrah Governorate just outside the boundary of the sacred area around Makkah, is the site of one of the most consequential events in early Islamic history: the Treaty of Hudaybiyyah, signed in 6 AH (628 CE).',
+        'The site preserves a historic mosque and an ancient well associated with the episode, and sits on the edge of the Haram boundary — marked here by one of several boundary mosques around Makkah.'
+      ],
+      history: [
+        'In 628 CE, the Prophet Muhammad ﷺ led some 1,400 companions from Madinah intending to perform Umrah, but was stopped by the Quraysh of Makkah at Hudaybiyyah. After tense negotiations, a ten-year truce was agreed — on terms that initially seemed unfavourable to the Muslims but ultimately allowed Islam to spread rapidly through the Arabian Peninsula over the following two years.',
+        'The companions famously pledged personal loyalty to the Prophet ﷺ at Hudaybiyyah under a tree, an event known as the Pledge of Ridwan, commemorated in the Qur\'an (Surah Al-Fath). The treaty was broken by the Quraysh two years later, providing the pretext for the conquest of Makkah in 630 CE.',
+        'The well at the site is traditionally associated with a reported miracle during the episode, and the mosque built here marks the location where the treaty negotiations and pledge are believed to have taken place.'
+      ],
+      religious: ['The Treaty of Hudaybiyyah and the Pledge of Ridwan are turning points in the Seerah, illustrating patience and strategic restraint; the Qur\'anic chapter Al-Fath ("The Victory") was revealed in connection with this episode, and many pilgrims visit the site to reflect on its significance.'],
+      highlights: ['Historic mosque marking the treaty site', 'Ancient well linked to the episode', 'Direct connection to the Qur\'anic chapter Al-Fath', 'One of the Haram boundary markers around Makkah'],
+      hours: { summary: 'Open daily, outside prayer times for sightseeing', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Al-Shumaisi area, Bahrah Governorate, on the Jeddah–Makkah corridor.', transport: 'Car or taxi; often combined with Haramain ziyarat tours.' },
+      bestTime: 'Morning', duration: '45 minutes',
+      dress: 'Modest clothing.',
+      tips: ['A meaningful stop for pilgrims travelling between Jeddah and Makkah.']
+    },
+    {
+      id: 'al-shuaibah-historic-port', name: 'Historic Al-Shuaibah Port', nativeName: 'ميناء الشعيبة التاريخي',
+      region: 'makkah', city: 'Bahrah', categories: ['heritage', 'archaeology', 'coast'],
+      coords: [21.096838, 39.196891],
+      tagline: 'Makkah\'s main Red Sea port before Jeddah took over the role.',
+      overview: [
+        'Al-Shuaibah, on the Red Sea coast south of Jeddah, was the principal seaport serving Makkah before the 7th century CE, handling pilgrim and trade traffic long before Jeddah assumed that role.',
+        'The archaeological remains of the old port and its associated settlement are scattered along this stretch of coast, offering a rare window into pre-Islamic and early Islamic Red Sea maritime trade.'
+      ],
+      history: [
+        'Before 26 AH (around 647 CE), Al-Shuaibah served as Makkah\'s main gateway for seaborne pilgrims and goods arriving from East Africa, Egypt and further afield across the Red Sea.',
+        'Caliph Uthman ibn Affan transferred this role to Jeddah, closer to the Makkah road and with better natural harbour conditions, after which Al-Shuaibah\'s importance declined and the port gradually fell out of use.',
+        'The site remains significant for understanding the pre-Islamic and early Islamic maritime networks that connected Arabia to the wider Red Sea world.'
+      ],
+      highlights: ['Remains of Makkah\'s original Red Sea port', 'Pre-Islamic and early Islamic maritime trade history', 'Coastal archaeological site'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'No visitor facilities on site.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Al-Shuaibah coast, Bahrah Governorate, south of Jeddah.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Of most interest to those following the history of Makkah\'s pilgrim-port succession to Jeddah.']
+    },
+    {
+      id: 'hadda-historic-village', name: 'Hadda Historic Village', nativeName: 'قرية حداء التاريخية',
+      region: 'makkah', city: 'Bahrah', categories: ['heritage'],
+      coords: [21.440137, 39.522266],
+      tagline: 'An old Wadi Fatimah village on the historic Jeddah–Makkah road.',
+      overview: [
+        'Hadda is an old village roughly 29 km from Makkah in Wadi Fatimah, the long valley that has carried travellers, caravans and pilgrims between the coast and the holy city for centuries.',
+        'Its traditional stone and mud-brick buildings reflect a settlement pattern shaped entirely by the valley\'s water and the steady flow of caravan traffic passing through it.'
+      ],
+      history: [
+        'Villages like Hadda grew up along Wadi Fatimah because the valley reliably held groundwater and seasonal flows, supporting date palms and gardens that could in turn supply travellers on the Jeddah–Makkah route.',
+        'The settlement\'s position made it a natural stopping point for caravans and pilgrims making the overland journey before modern roads bypassed the older route through the valley.'
+      ],
+      highlights: ['Traditional Wadi Fatimah village architecture', 'Historic position on the old Jeddah–Makkah caravan route', 'Date-palm gardens fed by the wadi'],
+      hours: { summary: 'Open village, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Wadi Fatimah, Bahrah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Casual, modest clothing.',
+      tips: ['Combine with Old Bahrah Town, further down the same valley.']
+    },
+    {
+      id: 'old-bahrah-town', name: 'Old Bahrah Town', nativeName: 'بلدة بحرة القديمة',
+      region: 'makkah', city: 'Bahrah', categories: ['heritage'], approx: true,
+      coords: [21.4600, 39.5600],
+      tagline: 'A century-old caravan and pilgrim rest stop on the Jeddah–Makkah road.',
+      overview: [
+        'Old Bahrah, in the lower reaches of Wadi Fatimah between Jeddah and Makkah, grew up as a staging point for caravans and pilgrims making the overland journey between the two cities long before paved highways existed.',
+        'Its old quarter preserves the modest stone and mud-brick architecture typical of a working waystation rather than a wealthy trading centre — a counterpoint to the grander merchant houses of Jeddah and Taif.'
+      ],
+      history: [
+        'Bahrah\'s location, roughly midway along the historic road, made it a natural place to rest animals, resupply water and break the journey, a role it played for generations of hajjis and traders.',
+        'As modern roads and vehicles replaced camel caravans through the 20th century, the old town\'s original function faded, leaving its historic core as a record of how the Jeddah–Makkah journey was once made.'
+      ],
+      highlights: ['Historic caravan rest-stop architecture', 'Position on the old Jeddah–Makkah pilgrim road', 'A contrast to Wadi Fatimah\'s more agricultural villages'],
+      hours: { summary: 'Open town, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Lower Wadi Fatimah, Bahrah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Casual, modest clothing.',
+      tips: ['Combine with Hadda Historic Village and Al-Hudaybiyah on a Wadi Fatimah heritage drive.']
+    },
+    {
+      id: 'asfan-fortress', name: 'Asfan Fortress (Qal\'at Asfan)', nativeName: 'قلعة عسفان',
+      region: 'makkah', city: 'Al-Jumum', categories: ['heritage'], approx: true,
+      coords: [21.8500, 39.6100],
+      tagline: 'A stone fortress that guarded the Makkah–Madinah pilgrim and trade road.',
+      overview: [
+        'Asfan Fortress is a stone fort built to protect the historic road linking Makkah and Madinah, through which Hajj caravans and merchant convoys passed for centuries.',
+        'Dating from roughly the 18th to the early 20th century, the fortress reflects the ongoing need to secure this vital route against raids, especially during the busy Hajj season when large numbers of pilgrims and their wealth moved along it.'
+      ],
+      history: [
+        'Asfan itself is an ancient staging point on the Makkah–Madinah road, mentioned in early Islamic accounts of military and pilgrim movements between the two holy cities.',
+        'The surviving fortress was part of a wider Ottoman-and-later-Saudi-era effort to garrison and protect key points along the pilgrim route, ensuring safe passage for the annual Hajj caravans.'
+      ],
+      highlights: ['Stone fortress architecture', 'Historic position on the Makkah–Madinah pilgrim road', 'Centuries of caravan-protection history'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Asfan, Al-Jumum Governorate, on the Makkah–Madinah road.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['A convenient stop if travelling between Makkah and Madinah by road.']
+    },
+    {
+      id: 'wadi-fatimah-marr-alzahran', name: 'Wadi Fatimah (Marr al-Zahran)', nativeName: 'وادي فاطمة (مر الظهران)',
+      region: 'makkah', city: 'Al-Jumum', categories: ['heritage', 'archaeology', 'nature'], approx: true,
+      coords: [21.5500, 39.5500],
+      tagline: 'The valley where Muslim forces camped before the Conquest of Makkah.',
+      overview: [
+        'Wadi Fatimah, historically known as Marr al-Zahran, is a long, fertile valley running between the coast and Makkah that has been inhabited since prehistoric times, with archaeological finds including ancient Acheulean-era stone tools and later rock inscriptions documenting its long human history.',
+        'Its best-known moment in Islamic history came in 8 AH (630 CE), when the Prophet Muhammad ﷺ and some 10,000 Muslim troops camped here on their approach to Makkah, shortly before the largely peaceful Conquest of Makkah.'
+      ],
+      history: [
+        'Prehistoric stone tools found in the wadi place human activity here among the oldest documented in the wider Makkah region, long predating its Islamic significance.',
+        'The Muslim army\'s camp at Marr al-Zahran before the Conquest of Makkah is one of the pivotal moments of the Seerah, when the Prophet ﷺ ordered his companions to light many fires so the size of the approaching force would be clear to the Quraysh, contributing to the city\'s largely bloodless surrender.'
+      ],
+      religious: ['The camp at Marr al-Zahran is remembered as the final staging point before the Conquest of Makkah, one of the most significant events of the Prophet\'s ﷺ life, after which the Kaaba was cleansed of idols.'],
+      highlights: ['Prehistoric Acheulean stone-tool finds', 'Camp site before the Conquest of Makkah (630 CE)', 'Ancient rock inscriptions along the valley'],
+      hours: { summary: 'Open valley, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Al-Jumum Governorate, along Wadi Fatimah.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Casual, modest clothing.',
+      tips: ['A meaningful stop for those tracing the route of the Conquest of Makkah.']
+    },
+    {
+      id: 'suq-majannah-archaeological-site', name: 'Suq Majannah Archaeological Site', nativeName: 'سوق مجنة الأثري',
+      region: 'makkah', city: 'Al-Jumum', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [21.6500, 39.6500],
+      tagline: 'The ruins of one of pre-Islamic Arabia\'s great seasonal trade fairs.',
+      overview: [
+        'Suq Majannah was one of the famous seasonal markets of pre-Islamic and early Islamic Arabia, ranking alongside Souq Okaz (near Taif) and Dhul-Majaz as a gathering point where tribes came together for trade, poetry and negotiation during the sacred months leading up to Hajj.',
+        'Its remains today are an archaeological site rather than a working market, but they mark a location central to the commercial and cultural life of Arabia before Islam.'
+      ],
+      history: [
+        'Majannah, Okaz and Dhul-Majaz together formed a circuit of seasonal fairs that pilgrims and traders moved between on their way to Makkah, combining commerce with poetry contests and tribal diplomacy in the era before Islam.',
+        'These markets continued for a time into the early Islamic period before declining, and their sites were later identified and studied as part of Saudi Arabia\'s wider effort to document the pre-Islamic cultural landscape around Makkah.'
+      ],
+      highlights: ['One of Arabia\'s three great pre-Islamic seasonal markets', 'Part of the historic Okaz–Majannah–Dhul-Majaz trade and poetry circuit', 'Archaeological remains near the Makkah pilgrim roads'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'No visitor facilities on site.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Al-Jumum Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Pairs well conceptually with Souq Okaz near Taif, part of the same historic market circuit.']
+    },
+    {
+      id: 'al-tahunah-windmill', name: 'Al-Tahunah Archaeological Windmill', nativeName: 'مبنى الطاحونة الأثري',
+      region: 'makkah', city: 'Al-Qunfudhah', categories: ['heritage'],
+      coords: [19.122838, 41.077359],
+      tagline: 'A 7-metre Ottoman-era stone windmill on the Tihamah coast.',
+      overview: [
+        'This circular, roughly 7-metre-tall windmill in Al-Naimyyah, built from sea stone in the 12th century AH (18th century CE), is a distinctive Ottoman-era structure on Saudi Arabia\'s southern Tihamah coastal plain.',
+        'Originally built to grind grain using wind power, it was later repurposed as a fuel storage depot, reflecting the changing economic life of the area over roughly three centuries.'
+      ],
+      history: [
+        'Windmills of this kind were relatively rare in the Hijaz and Tihamah, making this surviving example an unusual piece of Ottoman-period technology adapted to the strong coastal winds of the Red Sea shore.',
+        'Its later conversion to a fuel depot reflects the 20th-century shift in the regional economy, as modern transport and storage needs overtook traditional grain-milling.'
+      ],
+      highlights: ['Rare surviving Ottoman-era windmill', '18th-century sea-stone construction', 'A record of changing coastal industry over three centuries'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Al-Naimyyah, Al-Qunfudhah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '20–30 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with the Al-Qunfudhah General Museum, also in Al-Naimyyah.']
+    },
+    {
+      id: 'suq-hubashah-market', name: 'Suq Hubashah Historical Market', nativeName: 'سوق حباشة التاريخي',
+      region: 'makkah', city: 'Al-Qunfudhah', categories: ['heritage', 'archaeology'],
+      coords: [19.431062, 41.623063],
+      tagline: 'Tihamah\'s largest pre-Islamic market, where the Prophet ﷺ once traded.',
+      overview: [
+        'Suq Hubashah, in the upper reaches of Wadi Qanuna, was the largest pre-Islamic and early Islamic market in the Tihamah region, part of the same tradition of great seasonal Arabian fairs as Okaz and Majannah.',
+        'According to historical accounts, the Prophet Muhammad ﷺ traded here on behalf of Khadijah bint Khuwaylid before his prophethood, giving the site a direct personal connection to his life before Islam.'
+      ],
+      history: [
+        'As one of Tihamah\'s key commercial hubs, Suq Hubashah drew merchants and tribes from across southern Arabia and the Red Sea coast for seasonal trade in goods, livestock and craft products.',
+        'Its decline followed the same broad pattern as other pre-Islamic seasonal markets once trade routes and political structures shifted in the early Islamic centuries, leaving the site as an important archaeological and historical landmark today.'
+      ],
+      religious: ['The tradition that the Prophet ﷺ traded at Suq Hubashah before his mission gives the market a place in the broader story of his early life as a respected merchant known as Al-Amin ("the trustworthy").'],
+      highlights: ['Tihamah\'s largest pre-Islamic market site', 'Traditional link to the Prophet\'s ﷺ pre-prophetic trading journeys', 'Part of Arabia\'s historic seasonal-fair network'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Upper Wadi Qanuna, Al-Qunfudhah Governorate.', transport: 'Car recommended — a longer inland drive.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with the Al-Moaqqas heritage villages, which share the Wadi Qanuna area.']
+    },
+    {
+      id: 'al-qunfudhah-historic-port', name: 'Al-Qunfudhah Historic Port', nativeName: 'ميناء القنفذة التاريخي',
+      region: 'makkah', city: 'Al-Qunfudhah', categories: ['heritage', 'coast'], approx: true,
+      coords: [19.1260, 41.0790],
+      tagline: 'Southern Tihamah\'s historic gateway to Red Sea trade.',
+      overview: [
+        'Al-Qunfudhah\'s historic port made the town the main commercial gateway of the southern Tihamah coast for centuries, linking the Hijaz, Yemen and the East African coast through Red Sea shipping.',
+        'The old port area, alongside the modern town, retains traces of this trading past in its layout and older buildings close to the waterfront.'
+      ],
+      history: [
+        'Al-Qunfudhah\'s sheltered coastal position made it a natural harbour for dhows carrying goods, livestock and travellers between Arabia, the Horn of Africa and Yemen, a role it played from the pre-modern period well into the 20th century.',
+        'As larger modern ports developed elsewhere along the Red Sea, Al-Qunfudhah\'s role as a major trade hub diminished, but the town remains the administrative and commercial centre of its governorate.'
+      ],
+      highlights: ['Centuries-old Red Sea trading port', 'Historic links to Yemen and East Africa', 'Waterfront old-town character'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Al-Qunfudhah coast.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months, evenings', duration: '30–45 minutes',
+      dress: 'Casual, modest clothing.',
+      tips: ['Combine with the Al-Qunfudhah General Museum of Archaeology and Heritage.']
+    },
+    {
+      id: 'al-qunfudhah-museum', name: 'Al-Qunfudhah General Museum of Archaeology and Heritage', nativeName: 'متحف القنفذة العام للآثار والتراث الشعبي',
+      region: 'makkah', city: 'Al-Qunfudhah', categories: ['heritage', 'archaeology'],
+      coords: [19.122838, 41.077359],
+      tagline: 'Rare Kufic inscriptions, tombstones and coins from the southern Tihamah coast.',
+      overview: [
+        'This museum in Al-Naimyyah brings together archaeological finds from across Al-Qunfudhah Governorate, including rare Kufic-script inscriptions, carved tombstones and ancient coins recovered from sites such as Asham and Al-Sirrayn.',
+        'It is the main place to see the governorate\'s scattered archaeological heritage gathered in one accessible collection, alongside displays of local folk heritage.'
+      ],
+      history: [
+        'Many of the museum\'s most significant pieces come from the early Islamic gold-mining settlement at Asham and from the ancient port city of Al-Sirrayn, both important but remote archaeological sites within the governorate.',
+        'The museum was established to preserve and present this material so it would not be lost or scattered, consolidating the region\'s pre-Islamic and early Islamic heritage for both researchers and visitors.'
+      ],
+      highlights: ['Rare Kufic inscriptions from Asham and Al-Sirrayn', 'Ancient coins and carved tombstones', 'Local folk heritage displays'],
+      hours: { summary: 'Typically Sat – Thu, daytime hours', details: [], note: 'Confirm current hours locally.' },
+      tickets: { required: false, price: 'Free or small fee', how: ['Pay at the entrance if a fee applies.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Al-Naimyyah, Al-Qunfudhah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Morning', duration: '45 minutes – 1 hour',
+      dress: 'Casual.',
+      tips: ['The best single stop for understanding Al-Qunfudhah Governorate\'s wider archaeological sites before visiting them.']
+    },
+    {
+      id: 'qalat-al-aynah', name: 'Qal\'at Al-Aynah (Al-Aynah Castle)', nativeName: 'قلعة العينة',
+      region: 'makkah', city: 'Al-Qunfudhah', categories: ['heritage'], approx: true,
+      coords: [19.2500, 41.3000],
+      tagline: 'A stone fort crowning a volcanic hill above Wadi Hali.',
+      overview: [
+        'Qal\'at Al-Aynah is a stone military fort built atop a volcanic hill on the southern bank of Wadi Hali, commanding wide views over the valley below.',
+        'Its elevated, defensible position was chosen to control movement through the wadi, a common pattern for historic forts across this part of the southern Hijaz and Tihamah borderlands.'
+      ],
+      history: [
+        'Forts of this type were built and maintained to secure valley routes and settlements from raids, and their positions on volcanic outcrops made them naturally strong defensive points requiring little additional fortification.',
+        'Al-Aynah\'s construction reflects the broader pattern of tribal and later Ottoman-Saudi-era defensive architecture found throughout Al-Qunfudhah Governorate\'s wadis.'
+      ],
+      highlights: ['Hilltop fort with commanding wadi views', 'Volcanic-rock defensive position', 'Example of regional tribal fort architecture'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A short, steep climb is required.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Wadi Hali, Al-Qunfudhah Governorate.', transport: 'Car recommended, with some walking.' },
+      bestTime: 'Cooler months, morning', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes for the climb.',
+      tips: ['Wear good footwear — reaching the fort involves a scramble up volcanic rock.']
+    },
+    {
+      id: 'asham-archaeological-village', name: 'Asham Archaeological Village', nativeName: 'قرية عشم الأثرية',
+      region: 'makkah', city: 'Al-Qunfudhah', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [19.3000, 41.2000],
+      tagline: 'An early Islamic gold-mining settlement in Wadi Qarma.',
+      overview: [
+        'Asham was an early Islamic settlement built around gold mining in Wadi Qarma, with surviving ruins including a Friday mosque (jami\') and a substantial cemetery carrying dated Kufic-script tombstones.',
+        'The Kufic inscriptions found here, dated between 233 and 449 AH (roughly the 9th to 11th centuries CE), make Asham one of the more precisely dated early Islamic archaeological sites in the southern Hijaz.'
+      ],
+      history: [
+        'Gold mining supported a settled community at Asham for an extended period in the early Islamic centuries, long enough to justify building a congregational mosque and maintaining a large burial ground.',
+        'Many of the finest artefacts recovered from Asham, including its distinctive tombstones, are now displayed at the Al-Qunfudhah General Museum of Archaeology and Heritage.'
+      ],
+      highlights: ['Early Islamic gold-mining settlement', 'Kufic tombstones dated 233–449 AH', 'Ruins of a historic Friday mosque'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'Remote site — plan travel time carefully.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Wadi Qarma, Al-Qunfudhah Governorate.', transport: 'Car recommended — a remote, longer inland drive.' },
+      bestTime: 'Cooler months', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['See the Al-Qunfudhah Museum first — many of Asham\'s best finds are displayed there rather than on site.']
+    },
+    {
+      id: 'al-sirrayn-archaeological-port', name: 'Al-Sirrayn Archaeological Port', nativeName: 'ميناء السرين الأثري',
+      region: 'makkah', city: 'Al-Lith', categories: ['heritage', 'archaeology', 'coast'],
+      coords: [19.900737, 40.557797],
+      tagline: 'A 4-kilometre ancient port city on the Tihamah coast.',
+      overview: [
+        'Al-Sirrayn, in the Al-Shawaq area of Al-Lith Governorate, is the extensive archaeological remains of a pre-Islamic and Abbasid-era port city stretching roughly 4 km along the coast — one of the largest ancient urban sites on this part of the Red Sea shore.',
+        'Excavations have identified six archaeological mounds across the site, along with Kufic-inscribed tombstones dated to 379 and 419 AH, showing the settlement remained active well into the Abbasid period.'
+      ],
+      history: [
+        'Al-Sirrayn\'s scale suggests it was a significant trading settlement connecting the Tihamah coast to Red Sea shipping routes over a long period spanning the pre-Islamic and early Islamic centuries.',
+        'The dated tombstones place continued habitation and burial activity here into the 10th century CE, making Al-Sirrayn an important site for understanding how coastal settlements along this stretch of Arabia evolved through the early Islamic period.'
+      ],
+      highlights: ['4 km of ancient port-city remains', 'Six identified archaeological mounds', 'Kufic tombstones dated 379 and 419 AH'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'No visitor facilities on site.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Jeddah (JED) or a closer domestic airport', road: 'Al-Shawaq, Al-Lith Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes – 1 hour',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['One of the larger archaeological sites on this part of the coast — allow time to walk between the mounds.']
+    },
+    {
+      id: 'miqat-yalamlam', name: 'Miqat Yalamlam', nativeName: 'ميقات يلملم',
+      region: 'makkah', city: 'Al-Lith', categories: ['religious', 'heritage'],
+      coords: [20.517313, 39.871266],
+      tagline: 'One of the five miqat boundaries set by the Prophet ﷺ for pilgrims entering ihram.',
+      overview: [
+        'Miqat Yalamlam is one of the five traditional miqat points established by the Prophet Muhammad ﷺ, marking the boundary beyond which pilgrims travelling to Makkah for Hajj or Umrah from Yemen and the southern regions must enter the sacred state of ihram.',
+        'Today the site includes a mosque and facilities for pilgrims arriving by road to formally begin their rites of pilgrimage.'
+      ],
+      history: [
+        'The five miqat boundaries — including Yalamlam for pilgrims from Yemen and the south, alongside Dhul Hulayfah, Al-Juhfah, Qarn al-Manazil and Dhat Irq for other directions — were designated by the Prophet ﷺ to regulate how pilgrims from every direction entered the sacred state before reaching Makkah.',
+        'Yalamlam\'s continued use today, over 1,400 years later, reflects the enduring and precisely preserved nature of Hajj and Umrah ritual geography.'
+      ],
+      religious: ['Pilgrims travelling from Yemen, parts of southern Saudi Arabia or arriving by routes equivalent to this direction are required to enter ihram at or before this point; doing so correctly is considered an essential condition of a valid Hajj or Umrah.'],
+      highlights: ['One of the five Prophetic miqat boundaries', 'Mosque and ihram facilities for arriving pilgrims', 'Continuously used for over 1,400 years'],
+      hours: { summary: 'Open 24 hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking needed.'], links: [] },
+      gettingThere: { airport: 'Jeddah (JED) or a closer domestic airport', road: 'Yalamlam, Al-Lith Governorate, on the route from the south into Makkah.', transport: 'Car, bus or organised pilgrim transport.' },
+      bestTime: 'Any time, as part of a Hajj/Umrah journey', duration: '30 minutes to enter ihram and pray',
+      dress: 'Ihram for men; modest dress for women.',
+      tips: ['Prepare for ihram (ablution, clothing) before arriving if possible, to minimise time spent at the miqat itself.']
+    },
+    {
+      id: 'al-sadiyah-miqat-ruins', name: 'Old Al-Sa\'diyah Miqat Ruins & Well', nativeName: 'آثار ميقات السعدية القديم وبئر السعدية',
+      region: 'makkah', city: 'Al-Lith', categories: ['heritage', 'archaeology', 'religious'],
+      coords: [20.722562, 39.911562],
+      tagline: 'The ruins of an earlier Yalamlam miqat station, with a 200-year-old restored well.',
+      overview: [
+        'In Wadi Yalamlam, a short distance from the modern Miqat Yalamlam mosque, lie the ruins of Al-Sa\'diyah, an older miqat station that once served the same function of marking the ihram boundary for pilgrims from the south.',
+        'The site\'s historic well, restored in 1211 AH, is over 200 years old and remains a tangible link to the generations of pilgrims who rested and drew water here before continuing to Makkah.'
+      ],
+      history: [
+        'Before modern roads consolidated pilgrim routes, miqat stations like Al-Sa\'diyah served caravans travelling specific paths through Wadi Yalamlam, and such stations sometimes shifted location over time as routes changed.',
+        'The well\'s 1211 AH (around 1796–97 CE) restoration inscription shows continuous use and maintenance of the site across generations of the Hajj season.'
+      ],
+      religious: ['As an earlier station associated with the Yalamlam miqat, the site is a reminder of how pilgrim infrastructure for Hajj and Umrah has been maintained and adapted across many centuries.'],
+      highlights: ['Ruins of an earlier Yalamlam miqat station', 'Historic well restored in 1211 AH (ca. 1796–97 CE)', 'Located in Wadi Yalamlam, near the modern miqat'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Jeddah (JED) or a closer domestic airport', road: 'Al-Sa\'diyah, Wadi Yalamlam, Al-Lith Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Modest clothing.',
+      tips: ['Easily combined with a visit to the modern Miqat Yalamlam mosque nearby.']
+    },
+    {
+      id: 'al-ain-al-harrah-springs', name: 'Al-Ain Al-Harrah (Ghamiqah Hot Springs)', nativeName: 'العين الحارة بغميقة',
+      region: 'makkah', city: 'Al-Lith', categories: ['nature', 'heritage'], approx: true,
+      coords: [20.0000, 40.3000],
+      tagline: 'A historic complex of 19 natural sulphur hot springs in Wadi Al-Lith.',
+      overview: [
+        'Al-Ain Al-Harrah, in the Ghamiqah area of Wadi Al-Lith, is a historic complex of around 19 natural hot sulphur springs, long used by local communities for their believed therapeutic and skin-soothing properties.',
+        'The springs sit in a dramatic valley setting and have functioned for generations as a local wellness destination well before formal spa tourism reached the region.'
+      ],
+      history: [
+        'Natural thermal springs of this kind have been used across the Hijaz and Tihamah for centuries as informal treatment sites for joint pain, skin conditions and general wellbeing, passed down through local tradition rather than formal medical practice.',
+        'Ghamiqah\'s cluster of springs is unusually large for the region, which has helped sustain its reputation as a destination worth the journey into Wadi Al-Lith.'
+      ],
+      highlights: ['About 19 natural hot sulphur springs', 'Long tradition of local therapeutic use', 'Valley setting in Wadi Al-Lith'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'Facilities are basic — bring your own supplies.' },
+      tickets: { required: false, price: 'Free or small local fee', how: ['Confirm current access locally.'], links: [] },
+      gettingThere: { airport: 'Jeddah (JED) or a closer domestic airport', road: 'Ghamiqah, Wadi Al-Lith, Al-Lith Governorate.', transport: 'Car recommended — a remote inland drive.' },
+      bestTime: 'Cooler months', duration: '1–2 hours',
+      dress: 'Modest swimwear/clothing suitable for bathing.',
+      tips: ['Facilities are informal — bring water, towels and anything else you need.']
     },
 
     /* ======================= ROUND 4: MADINAH PROVINCE ======================= */
