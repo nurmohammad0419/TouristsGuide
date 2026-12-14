@@ -10992,6 +10992,113 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Often free or a small donation', how: ['Contact ahead where possible.'], links: [] },
       gettingThere: { airport: 'Abha International (AHB)', road: 'Scattered across Ahad Rafidah governorate.', transport: 'Car; a local guide helps locate and arrange access.' },
       bestTime: 'Year-round', duration: '30–45 minutes each', dress: 'Modest clothes.', tips: ['Pick two or three rather than trying to see all five in one visit.']
+    },
+    {
+      id: 'sarat-ubaida-heritage-villages', name: 'Heritage Villages of Sarat Ubaida (Al-Khalaf, Al-Jahamah, Ahl Al-Hisn & Al-Raye Al-Alwan)', nativeName: 'قرى سراة عبيدة التراثية',
+      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [18.0800, 42.8800],
+      tagline: 'Four stone-built mountain villages from an under-documented corner of Asir.',
+      overview: [
+        'Sarat Ubaida, a highland governorate named for the Ubaida tribal branch of the wider Qahtan confederation, preserves several stone-built villages typical of Asir\'s Sarawat mountain architecture: terraced slopes, narrow stepped lanes and multi-storey tower-houses built for defence as much as shelter.',
+        'Al-Khalaf and Ahl Al-Hisn are both described as "archaeological" villages, meaning they retain substantial original stonework rather than later concrete rebuilding, while Al-Jahamah and Al-Raye Al-Alwan are documented historical settlements of the same type, each tied to a different local family or clan grouping within the governorate.'
+      ],
+      history: ['These villages reflect the pre-unification settlement pattern of inland Asir, when extended families and clans built fortified hillside villages for protection and to make the most of limited arable terraces; most were still inhabited within living memory before residents moved to newer housing from the later 20th century onward.'],
+      religious: null,
+      highlights: ['Al-Khalaf Archaeological Village', 'Al-Jahamah Historical Village', 'Ahl Al-Hisn Archaeological Village', 'Al-Raye Al-Alwan Heritage Village'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Sites are spread across the governorate, not walkable together.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Sarat Ubaida governorate.', transport: 'Car; a local guide helps locate each village.' },
+      bestTime: 'October – April', duration: 'Half a day for several villages', dress: 'Sturdy shoes, modest clothes.', tips: ['Ask locally which villages currently allow visitors to walk through, since several are on private family land.']
+    },
+    {
+      id: 'sarat-ubaida-historic-palaces-fort', name: 'Historic Palaces & Fort of Sarat Ubaida (Al-Rumeih Palace, Saad bin Muaid bin Dajam Palace & Mohammed bin Aboud Al-Hamid Fort)', nativeName: 'قصور وحصن سراة عبيدة',
+      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [18.0700, 42.9000],
+      tagline: 'Two fortified family palaces and a defensive fort from Sarat Ubaida\'s tribal era.',
+      overview: [
+        'Al-Rumeih Heritage Palace is a fortified stone residence built in the tower-house style common across inland Asir, serving its founding family as both home and stronghold.',
+        'The palace attributed to Saad bin Muaid bin Dajam is a similarly fortified family residence named for the local figure it is associated with, while the heritage fort attributed to Mohammed bin Aboud Al-Hamid is a dedicated defensive structure rather than a residence, built to watch over the surrounding settlements and routes.'
+      ],
+      history: ['All three structures date from the period before Saudi central administration reached Sarat Ubaida in the 1920s, when local families maintained their own fortified residences and watch-forts for protection from raiding and rival clans.'],
+      religious: null,
+      highlights: ['Al-Rumeih Heritage Palace', 'Saad bin Muaid bin Dajam Palace', 'Mohammed bin Aboud Al-Hamid Fort'],
+      hours: { summary: 'Exteriors viewable at any time; interiors vary', details: [], note: '' },
+      tickets: { required: false, price: 'Free (exterior)', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Sarat Ubaida governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Combine with the Sarat Ubaida heritage villages nearby.']
+    },
+    {
+      id: 'thursday-market-sarat-ubaida', name: 'Thursday Market, Sarat Ubaida (Suq Al-Khamis / Khamis Ubaida)', nativeName: 'سوق الخميس بسراة عبيدة',
+      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage'], approx: true,
+      coords: [18.0750, 42.8900],
+      tagline: 'A traditional weekly market held on the same day for generations.',
+      overview: ['Suq Al-Khamis (the "Thursday Market"), also known locally as Khamis Ubaida, is a traditional weekly market that has long served as the main trading point for villages across Sarat Ubaida governorate, where farmers, herders and craftspeople gathered to exchange produce, livestock and goods on a fixed weekly day.'],
+      history: ['Fixed-day weekly markets named for their market day — a pattern repeated across Asir and wider Arabia, as in Khamis Mushait itself — were historically central to rural economic and social life, bringing together otherwise scattered mountain villages once a week.'],
+      religious: null,
+      highlights: ['Weekly traditional trading day', 'Local produce and crafts'],
+      hours: { summary: 'Thursdays, daytime', details: [], note: 'Quiet on other days of the week.' },
+      tickets: { required: false, price: 'Free to browse', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Sarat Ubaida governorate.', transport: 'Car.' },
+      bestTime: 'Thursday mornings', duration: '1 hour', dress: 'Modest clothes.', tips: ['Visit on a Thursday — the market is a quiet lot the rest of the week.']
+    },
+    {
+      id: 'sarat-ubaida-heritage-museums', name: 'Heritage Museums of Sarat Ubaida (Bin Mu\'taq & Bin Duhaim)', nativeName: 'متاحف سراة عبيدة التراثية',
+      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage'], approx: true,
+      coords: [18.0900, 42.8700],
+      tagline: 'Two family-run museums of household life and crafts in Sarat Ubaida.',
+      overview: ['Bin Mu\'taq Heritage Museum and Bin Duhaim Heritage Museum are small, family-founded collections of traditional Asiri household items, tools and costumes from villages across Sarat Ubaida, part of the same grassroots heritage-preservation movement seen across the wider governorate and Asir region.'],
+      history: ['Like most of Asir\'s small private museums, these were established in recent decades by local families to prevent household objects and tools from being lost as the governorate modernised.'],
+      religious: null,
+      highlights: ['Bin Mu\'taq Heritage Museum', 'Bin Duhaim Heritage Museum'],
+      hours: { summary: 'Visiting hours vary — check or call ahead', details: [], note: 'Small, family-run sites without fixed public hours.' },
+      tickets: { required: false, price: 'Often free or a small donation', how: ['Contact ahead where possible.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Sarat Ubaida governorate.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes each', dress: 'Modest clothes.', tips: ['Combine with the Thursday Market if visiting on a Thursday.']
+    },
+    {
+      id: 'old-al-harajah-heritage-village', name: 'Old Al-Harajah Heritage Village', nativeName: 'قرية الحرجة القديمة التراثية',
+      region: 'asir', city: 'Al-Harajah', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [18.1500, 42.6000],
+      tagline: 'A stone-built village preserving the pre-modern settlement of Al-Harajah governorate.',
+      overview: ['Old Al-Harajah Heritage Village is a cluster of traditional multi-storey stone houses that made up the original settlement of what is now Al-Harajah governorate, one of Asir\'s smaller administrative districts, built in the tower-house style shared across the Sarawat highlands.'],
+      history: ['As with most of inland Asir, the village\'s stone houses date from the tribal era before Saudi unification reached the area in the 1920s; residents gradually moved to newer housing through the later 20th century, leaving the old village as a preserved historical settlement.'],
+      religious: null,
+      highlights: ['Traditional multi-storey stone houses', 'Original governorate settlement'],
+      hours: { summary: 'Daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Within Al-Harajah governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes, sturdy shoes.', tips: ['One of the few documented heritage sites in this small governorate — worth the detour if passing through.']
+    },
+    {
+      id: 'rijal-almaa-outlying-villages', name: 'Al-Jarf & Al-Daashoush Heritage Villages, Rijal Almaa (with Al-Multaqa Fort)', nativeName: 'قرى الجرف والدعشوش برجال ألمع',
+      region: 'asir', city: 'Rijal Almaa', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [18.2000, 42.2800],
+      tagline: 'Two outlying stone villages near the famous Rijal Almaa heritage village.',
+      overview: [
+        'Al-Jarf Heritage Village sits a short distance from the main Rijal Almaa village and is paired with Al-Multaqa Fort, a defensive watch-point guarding the approach, together illustrating how the wider Rijal Almaa area was once defended by a network of outlying forts rather than a single fortification.',
+        'Al-Daashoush Heritage Village is a further stone-built settlement in the same governorate, sharing the tower-house architecture and white-quartz-trimmed stonework for which Rijal Almaa itself is celebrated.'
+      ],
+      history: ['Rijal Almaa\'s UNESCO-recognised main village was never an isolated settlement but the centre of a wider network of satellite villages and watch-forts across the governorate, of which Al-Jarf, Al-Multaqa and Al-Daashoush are surviving examples.'],
+      religious: null,
+      highlights: ['Al-Jarf Heritage Village', 'Al-Multaqa Fort', 'Al-Daashoush Heritage Village'],
+      hours: { summary: 'Daylight hours', details: [], note: 'A short drive from the main Rijal Almaa village, not within walking distance.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Near Rijal Almaa village.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Modest clothes, sturdy shoes.', tips: ['Combine with the main Rijal Almaa Heritage Village and Honey Cottage (Bees Tower) in the same trip.']
+    },
+    {
+      id: 'rijal-almaa-hifzi-forts', name: 'Historic Forts of Rijal Almaa (Al-Hifzi Family Forts)', nativeName: 'حصون آل الحفظي برجال ألمع',
+      region: 'asir', city: 'Rijal Almaa', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [18.2200, 42.2700],
+      tagline: 'Two family-built defensive forts guarding the approaches to Rijal Almaa.',
+      overview: ['Two forts attributed to the Al-Hifzi family — one built by Sheikh Ahmed bin Al-Hassan Al-Hifzi and the other by Sheikh Ahmed bin Abdulkhaliq Al-Hifzi — stand in the hills around Rijal Almaa, built to watch over the approaches to the village and its agricultural terraces at a time when the wealth of Rijal Almaa\'s trading families made it a target worth defending.'],
+      history: ['Rijal Almaa stood on an ancient trade route linking Yemen and the Levant and grew wealthy from this trade; its leading families, including the Al-Hifzi, built defensive forts in the surrounding hills to protect the village from raiding during the pre-unification tribal era.'],
+      religious: null,
+      highlights: ['Sheikh Ahmed bin Al-Hassan Al-Hifzi Fort', 'Sheikh Ahmed bin Abdulkhaliq Al-Hifzi Fort'],
+      hours: { summary: 'Exteriors viewable at any time', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'Hills around Rijal Almaa village.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes, sturdy shoes.', tips: ['Combine with the main Rijal Almaa Heritage Village visit.']
     }
   ]
 });
