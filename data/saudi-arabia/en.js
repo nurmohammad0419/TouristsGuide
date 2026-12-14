@@ -6395,6 +6395,63 @@ TG.registerCountry('saudi-arabia', 'en', {
       gettingThere: { airport: 'Hail (HAS)', road: 'Al-Shamli Governorate.', transport: 'Car.' },
       bestTime: 'October – April', duration: '1 hour', dress: 'Comfortable shoes.', tips: ['Combine with Jabal Mahajjah on an Al-Shamli Governorate day trip.']
     },
+    {
+      id: 'mawqaq-rock-art', name: 'Rock Art & Ancient Cairns of Mawqaq', nativeName: 'نقوش ورجوم موقق الأثرية',
+      region: 'hail', city: 'Mawqaq', categories: ['archaeology'],
+      approx: true, coords: [27.2700, 41.1500],
+      tagline: 'Stone Age horsemen, prehistoric stone circles and a field of ancient burial cairns.',
+      overview: ['Mawqaq Governorate preserves several Stone Age rock-art sites: Jabal Abraq Ghawth (carvings of horsemen and Thamudic inscriptions), Jabal Jarquq, 15 km west of Mawqaq town (eleven prehistoric stone cairns), and Jabal Hattalah, also spelled Ihtalah (prehistoric stone circles and carvings of spear-carrying horsemen).'],
+      history: ['The stone cairns at Jabal Jarquq and the circles at Jabal Hattalah are typical of the funerary and ritual stone structures found across this part of northern Arabia, often associated with prehistoric pastoralist communities that also left behind the region\'s rock art.'],
+      religious: null,
+      highlights: ['Jabal Abraq Ghawth (horsemen carvings)', 'Jabal Jarquq (11 stone cairns)', 'Jabal Hattalah/Ihtalah (stone circles)'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Mawqaq Governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Desert gear.', tips: ['Combine with the Mawqaq heritage museums on the same trip.']
+    },
+    {
+      id: 'mawqaq-museums-palace', name: 'Heritage Museums & Palace of Mawqaq', nativeName: 'متاحف وديوانية موقق التراثية',
+      region: 'hail', city: 'Mawqaq', categories: ['heritage'],
+      approx: true, coords: [27.2600, 41.0900],
+      tagline: 'Two private museums of rare stones and local heritage, plus a traditional guesthouse palace.',
+      overview: ['Mawqaq town has two small private museums — Al-Mawqaq Stone Museum (a personal collection of rare stones and geological specimens) and Khalda Al-Sunaid Al-Salman Museum in the nearby Al-Hufair centre (a general heritage collection) — alongside Diwaniyat Mawqaq, a traditional mud-brick heritage palace and guesthouse symbolising the area\'s local architectural style.'],
+      history: ['Diwaniyat Mawqaq reflects the Najdi tradition of the diwaniyah — a dedicated reception and guesthouse building attached to a family home — built here in traditional style.'], religious: null,
+      highlights: ['Al-Mawqaq Stone Museum', 'Khalda Al-Sunaid Al-Salman Museum, Al-Hufair', 'Diwaniyat Mawqaq heritage palace'],
+      hours: { summary: 'Check locally — privately run', details: [], note: '' },
+      tickets: { required: false, price: 'Usually free or small donation', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Mawqaq town.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '1 hour', dress: 'Casual.', tips: ['Combine with the Mawqaq rock-art sites on the same trip.']
+    },
+    {
+      id: 'sumairah-mosque', name: "Al-Jul'ud Historic Mosque, Sumairah", nativeName: 'مسجد الجلعود التاريخي',
+      region: 'hail', city: 'Sumairah', categories: ['religious', 'heritage'],
+      approx: true, coords: [26.8700, 42.0200],
+      tagline: 'A restored 18th-century mud mosque in Najdi style.',
+      overview: ["Al-Jul'ud Historic Mosque is a mud-built mosque in Sumairah, constructed in 1175 AH (1761–62 CE) in traditional Najdi style and since restored, remaining a small but significant piece of the governorate's religious heritage."],
+      history: ['Built in 1175 AH (1761–62 CE), reflecting the mud-brick mosque architecture typical of pre-modern Najd.'], religious: ['An active, restored historic place of worship.'],
+      highlights: ['18th-century Najdi mud-brick mosque', 'Restored structure'],
+      hours: { summary: 'Open for prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Sumairah town.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '20 minutes', dress: 'Modest clothes; cover shoulders and knees.', tips: ['Combine with the Sumairah Darb Zubaydah stations nearby.']
+    },
+    {
+      id: 'sumairah-darb-zubaydah', name: 'Darb Zubaydah Stations of Sumairah', nativeName: 'محطات درب زبيدة في سميراء',
+      region: 'hail', city: 'Sumairah', categories: ['archaeology', 'religious'], featured: true,
+      approx: true, coords: [26.9000, 42.1000],
+      tagline: "Four Abbasid-era waypoints on the pilgrim road, with forts, reservoirs and mosque ruins.",
+      overview: [
+        'Sumairah Governorate holds a dense run of Darb Zubaydah waypoints, the Abbasid pilgrim and trade road between Kufa and Makkah: the main Sumairah station itself, with the foundations of a square fort and reservoir ruins; Tawz (also called Al-Makhruqah), a large archaeological zone stretching about 4 km with around 40 structures, including palaces, mosques and reservoirs; Al-Himmah (also called Al-Jufaliyah), a circular reservoir about 25 m across; and Hurayd station, with another circular reservoir (Al-Hasanah Pool) and the ruins of two old mosques.',
+        'An early Islamic inscription dated to the 1st century AH has also been found just south of Sumairah town, and the broader Hisi (Al-Ajajah) site is formally listed among the catalogued stations of the Hajj route.'
+      ],
+      history: ['This concentration of stations in a single governorate reflects how carefully the Abbasid caliphate engineered Darb Zubaydah, placing watering points, forts and rest stations at regular intervals so that pilgrims from Iraq could cross this stretch of the Najd plateau safely.'],
+      religious: ['Each station served Hajj pilgrims journeying from Iraq to Makkah; the mosque ruins at Hurayd and Tawz point to organised religious life maintained along the route itself.'],
+      highlights: ['Sumairah station (fort & reservoir foundations)', 'Tawz/Al-Makhruqah (~40 structures over 4 km)', 'Al-Himmah/Al-Jufaliyah circular reservoir (25 m)', 'Hurayd station & Al-Hasanah Pool (with 2 mosque ruins)', '1st-century AH Islamic inscription south of Sumairah'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Sumairah Governorate.', transport: 'Car; 4x4 recommended for some tracks.' },
+      bestTime: 'October – April', duration: '2–3 hours for several stations', dress: 'Desert gear.', tips: ["Combine with Fayd and Baqaa's Darb Zubaydah stations for the fuller pilgrim-road picture across Hail Province."]
+    },
 
     {
       id: 'jazan-archaeology-museum', name: 'Jazan Museum of Archaeology and Heritage', nativeName: 'متحف جازان للآثار والتراث',
