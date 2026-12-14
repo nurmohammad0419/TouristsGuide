@@ -422,11 +422,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       tagline: 'Saudi Arabia\'s first UNESCO site — 111 monumental Nabataean tombs.',
       overview: [
         'Hegra was the second city of the Nabataean kingdom after Petra in Jordan. Its 111 monumental tombs, carved into golden sandstone outcrops between the 1st century BCE and the 1st century CE, are remarkably well preserved, many with inscriptions above the doors naming their owners.',
-        'The most famous is Qasr al-Farid ("the Lonely Castle"), a four-storey tomb carved from a single free-standing boulder and never finished.'
+        'The most famous is Qasr al-Farid ("the Lonely Castle"), a four-storey tomb carved from a single free-standing boulder and never finished, its grand façade left unfinished partway through carving.',
+        'Jabal Ithlib, a narrow sandstone massif at the site\'s edge, was the Nabataeans\' sacred meeting place; a passage through the rock leads to Al-Diwan, a wide chamber cut into the stone for religious gatherings, and the surrounding walls carry Lihyanite, Thamudic, Nabataean and early Islamic inscriptions.'
       ],
       history: [
         'Hegra controlled the incense and spice caravan route between southern Arabia and the Mediterranean. After the Roman annexation of the Nabataean kingdom in 106 CE, the city declined.',
-        'The site later lay on the Ottoman Hejaz Railway (opened 1908), whose station buildings still stand nearby. In 2008 it became the first site in Saudi Arabia inscribed on the UNESCO World Heritage List, and it opened to the public in 2020.'
+        'The site later lay on the Ottoman Hejaz Railway (opened 1908), whose station near Hegra preserves an old workshop, repair sheds and a German-built 1906 locomotive alongside the original platform buildings. In 2008 the whole site became the first in Saudi Arabia inscribed on the UNESCO World Heritage List, and it opened to the public in 2020.'
       ],
       religious: [
         'In Islamic tradition Al-Hijr is associated with the people of Thamud, to whom Prophet Salih was sent, as mentioned in the Qur\'an (Surah Al-Hijr 15:80–84). The Prophet Muhammad ﷺ passed through the area and advised his companions to hurry past in humility and reflection rather than settle there. Many Muslim visitors therefore view the site as a place of reflection on the fate of past nations.'
@@ -480,14 +481,15 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.6100, 37.9230], wiki: 'https://en.wikipedia.org/wiki/Old_Town,_Al-Ula',
       tagline: 'A 900-year-old mud-brick town beneath a hilltop fortress.',
       overview: [
-        'AlUla Old Town is a labyrinth of more than 900 mud-brick and stone houses, built tightly together for defence and shade. Above it stands AlUla Fort with sweeping views over the oasis.',
+        'AlUla Old Town is a labyrinth of more than 900 mud-brick and stone houses and some 400 former shops, built tightly together along narrow lanes for defence and shade. Above it stands AlUla Fort — known locally as Musa bin Nusayr Castle after the early Umayyad commander — reached by more than 300 rock-cut steps to sweeping views over the oasis.',
+        'At the old town\'s southern edge stands the AlUla Tantora Sundial, a pyramid-shaped stone timepiece that local farmers once used to track the seasons, especially the start of winter and the planting season; it gives its name to the annual "Winter at Tantora" festival.',
         'The restored AlJadidah and Old Town streets now host cafés, craft shops and art galleries.'
       ],
       history: [
         'The town was built from around the 12th century, partly re-using stones from the ancient city of Dadan. It was an important stop on the pilgrim route from Syria to Makkah and was inhabited until the 1980s, when residents moved to modern housing.'
       ],
-      religious: ['The Old Town lay on the Syrian Hajj route; its small mosques, including the historic Al-Izam Mosque, served pilgrims for centuries.'],
-      highlights: ['AlUla Fort viewpoint', 'Old Town alleys at night', 'AlJadidah arts district', 'Oasis heritage trail'],
+      religious: ['The Old Town lay on the Syrian Hajj route; its small mosques, including the historic Al-Izam Mosque beside the fort, served pilgrims for centuries. Tradition holds that Prophet Muhammad ﷺ passed through on the 630 CE expedition to Tabuk and marked the mosque\'s qibla direction using bones laid on the ground, giving it its name ("Masjid Al-Izam", the Mosque of Bones).'],
+      highlights: ['Musa bin Nusayr Castle (AlUla Fort) viewpoint', 'AlUla Tantora Sundial', 'Al-Izam Historic Mosque', 'Old Town alleys at night', 'AlJadidah arts district', 'Oasis heritage trail'],
       hours: { summary: 'Usually open daily, roughly 9:00 AM – 11:00 PM (seasonal)', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['Walk in freely; guided walks are bookable on Experience AlUla.'], links: [{ label: 'Experience AlUla', url: 'https://www.experiencealula.com' }] },
       gettingThere: { airport: 'AlUla International (ULH) — about 25 minutes', road: 'In AlUla town centre.', transport: 'Car, taxi or AlUla shuttle.' },
@@ -1677,11 +1679,18 @@ TG.registerCountry('saudi-arabia', 'en', {
       id: 'khaybar', name: 'Khaybar Oasis & Fortress', nativeName: 'خيبر',
       region: 'madinah', city: 'Khaybar', categories: ['heritage', 'religious', 'nature'],
       coords: [25.6950, 39.2930], wiki: 'https://en.wikipedia.org/wiki/Khaybar',
-      tagline: 'A historic oasis of palm groves, basalt lava fields and fortresses.',
-      overview: ['Khaybar is an oasis about 150 km north of Madinah, ringed by the black lava fields of Harrat Khaybar. Its old town, Marhab fortress and palm groves are being restored for visitors.'],
-      history: ['Khaybar was a fertile, fortified oasis in late antiquity. Archaeologists have found Bronze Age walled settlements and thousands of stone structures in the surrounding volcanic field.'],
+      tagline: 'A historic oasis of palm groves, basalt lava fields and seven Battle-of-Khaybar fortresses.',
+      overview: [
+        'Khaybar is an oasis about 150 km north of Madinah, ringed by the black basalt lava fields of Harrat Khaybar. At its heart, the Al-Natah Bronze Age site preserves the remains of a walled town occupied roughly 2400–1500 BCE and encircled by nearly 15 km of defensive stone walls — one of the oldest fortified settlements yet found in Arabia.',
+        'Khaybar\'s old town of Munifah, built of mud and stone, was lived in until the late 20th century and is now being conserved by the Royal Commission for AlUla, alongside Ain Al-Jammah, a natural spring and palm grove that has watered the oasis since antiquity. The Al-Rawan viewpoint overlooks the oasis, Munifah village and Hisn Al-Nizar fortress together.',
+        'Seven historic hilltop fortresses, all within a few kilometres of each other, mark the oasis\'s two historic quarters, Al-Natah and Al-Katibah: Hisn Al-Qamus (Marhab Fort), Hisn Na\'im, Hisn Al-Nizar, Hisn Al-Watih, Hisn Ubayy, Hisn Qal\'at Al-Zubayr and Hisn Al-Sa\'b bin Mu\'adh, each tied to a distinct episode of the Battle of Khaybar.'
+      ],
+      history: [
+        'Khaybar was a fertile, heavily fortified Jewish agricultural oasis in late antiquity, organised around these seven strongholds. In 628 CE (7 AH), after the Treaty of Hudaybiyyah, the Prophet Muhammad ﷺ led an expedition against Khaybar; Hisn Na\'im, in the Al-Natah quarter, was the first fortress taken, and it was before its gates that Ali ibn Abi Talib is remembered for slaying the Khaybari champion Marhab in single combat. Hisn Al-Nizar\'s fall then broke resistance across Al-Natah.',
+        'Hisn Al-Qamus (Marhab Fort), perched on a basalt outcrop, was the strongest and most famous of the forts and the main stronghold of the Al-Katibah quarter; it was later rebuilt as a local administrative centre under Saudi rule. Hisn Al-Watih, facing the valley, surrendered peacefully after a long siege under a peace agreement, while Hisn Ubayy, west of Hisn Al-Sa\'b bin Mu\'adh, also came under Muslim control during the campaign. Hisn Qal\'at Al-Zubayr, one of three main forts in the Al-Natah quarter, was a key defensive position throughout, and Hisn Al-Sa\'b bin Mu\'adh was renowned for its large stores of food and weapons; its ruins still stand today.'
+      ],
       religious: ['The Battle of Khaybar (628 CE / 7 AH) was a major event in early Islamic history; Ali ibn Abi Talib is remembered for his bravery in capturing the fortress.'],
-      highlights: ['Marhab Fortress', 'Old town', 'Harrat Khaybar volcanic landscape', 'Palm groves'],
+      highlights: ['Hisn Al-Qamus (Marhab Fort)', 'Hisn Na\'im — site of Marhab\'s defeat', 'Hisn Al-Nizar, Hisn Al-Watih, Hisn Ubayy, Hisn Qal\'at Al-Zubayr & Hisn Al-Sa\'b bin Mu\'adh', 'Al-Natah Bronze Age walled town', 'Munifah old town', 'Al-Rawan viewpoint', 'Ain Al-Jammah spring', 'Harrat Khaybar volcanic landscape', 'Palm groves'],
       hours: { summary: 'Daytime', details: [], note: 'Some areas accessible only with a guide.' },
       tickets: { required: false, price: 'Free / guided tours paid', how: ['Arrange guides locally or through tour operators.'], links: [] },
       gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED)', road: 'About 2 hours north of Madinah on the AlUla road.', transport: 'Car.' },
@@ -1692,10 +1701,14 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'madinah', city: 'Yanbu', categories: ['heritage', 'coast'],
       coords: [24.0870, 38.0590], wiki: 'https://en.wikipedia.org/wiki/Yanbu',
       tagline: 'An old port town with coral houses and excellent diving.',
-      overview: ['Yanbu\'s historic district has restored coral-stone houses, including one associated with T.E. Lawrence. Offshore, the reefs of the Red Sea offer some of the country\'s best diving and snorkelling.'],
+      overview: [
+        'Yanbu\'s historic Al-Sour district, on the Red Sea shore, was once the town\'s main trading quarter: about 100 traditional buildings of coral stone and palm-tree wood, known for Hijazi coastal architecture and mashrabiya lattice screens. Narrow lanes connect the Al-Sour Historic District Visitor Center — set in two restored buildings with interactive exhibits on Yanbu\'s history from prehistoric times to the Islamic era and its role as a port and Hajj staging point — to Bait Al-Saegh, a historic house now used as a cultural centre for sculpture, photography and Arabic calligraphy.',
+        'Among the quarter\'s standing landmarks are Al-Shunah, an old watchtower that guarded the port and town, the 19th-century Al-Senussi Mosque, built in traditional Hijazi coastal style, and the stone house associated with T.E. Lawrence, who used Yanbu as a base during the Arab Revolt. Nearby, Souq Al-Lail (the "Night Market") is roughly five centuries old and remains one of the Red Sea coast\'s oldest trading markets, long a meeting point for merchants and caravans.',
+        'Offshore, the reefs of the Red Sea offer some of the country\'s best diving and snorkelling.'
+      ],
       history: ['Yanbu has served as the port of Madinah for centuries and was a supply base during the Arab Revolt (1916–18).'],
       religious: ['Historically, many pilgrims bound for Madinah landed at Yanbu.'],
-      highlights: ['Old town', 'Diving and snorkelling', 'Yanbu Flower Festival (spring)', 'Corniche'],
+      highlights: ['Al-Sour Historic District & Visitor Center', 'Souq Al-Lail (Night Market)', 'Lawrence of Arabia\'s House', 'Al-Senussi Historic Mosque', 'Diving and snorkelling', 'Yanbu Flower Festival (spring)', 'Corniche'],
       hours: { summary: 'Open at all times', details: [], note: '' },
       tickets: { required: false, price: 'Free (dive trips paid)', how: ['Book dives with licensed centres.'], links: [] },
       gettingThere: { airport: 'Yanbu (YNB)', road: 'About 2.5 hours from Madinah.', transport: 'Car.' },
@@ -1706,10 +1719,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'madinah', city: 'Badr', categories: ['religious', 'heritage'],
       muslimSite: true, coords: [23.7800, 38.7900], wiki: 'https://en.wikipedia.org/wiki/Battle_of_Badr',
       tagline: 'Site of the first major battle in Islamic history.',
-      overview: ['The town of Badr lies about 150 km south-west of Madinah. Visitors can see the battlefield plain, the Martyrs of Badr cemetery and Al-Areesh Mosque.'],
+      overview: [
+        'The town of Badr lies about 150 km south-west of Madinah. Visitors can see the battlefield plain, the Martyrs of Badr cemetery and Al-Areesh Mosque, which marks the spot where the Prophet Muhammad ﷺ built a palm-frond shelter (the "areesh") to direct the battle and pray.',
+        'The Qur\'an\'s account of the battle (Surah Al-Anfal 8:42) names the plain\'s two edges: Al-Udwah Al-Dunya, the nearer valley slope toward Madinah where the Muslim army camped, and Al-Udwah Al-Quswa, the farther slope toward Makkah where the Quraysh force made camp before the fighting. North-west of the battlefield, the sandy rise of Jabal Al-Mala\'ikah ("Mount of Angels") is remembered in historical accounts as the place from which angels were described as descending to support the Muslim ranks.'
+      ],
       history: ['In 624 CE (17 Ramadan, 2 AH) about 313 Muslims defeated a much larger Quraysh army here, a turning point for the young Muslim community.'],
       religious: ['The Qur\'an calls the day of Badr Yawm al-Furqan, "the Day of Criterion" (Al-Anfal 8:41). The 14 Muslim martyrs of Badr are honoured, and the companions who fought at Badr hold a special status.'],
-      highlights: ['Martyrs of Badr cemetery', 'Al-Areesh Mosque', 'Battlefield plain'],
+      highlights: ['Martyrs of Badr cemetery', 'Al-Areesh Mosque', 'Al-Udwah Al-Dunya & Al-Udwah Al-Quswa', 'Jabal Al-Mala\'ikah (Mount of Angels)', 'Battlefield plain'],
       hours: { summary: 'Daytime', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED)', road: 'About 2 hours from Madinah.', transport: 'Car or ziyarat tour.' },
