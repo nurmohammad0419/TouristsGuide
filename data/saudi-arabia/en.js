@@ -108,7 +108,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'To the north, the AlUla region sits astride ancient incense-trade routes and was home first to the Dadanite and Lihyanite kingdoms and then, from around the 1st century BCE, to the southern reach of the Nabataean civilisation, whose rock-cut tombs at Hegra (Mada\'in Salih) became Saudi Arabia\'s first UNESCO World Heritage Site in 2008.',
         'Khaybar, an oasis further north, was a Jewish agricultural settlement that came under Muslim control in 628 CE, while Badr, south-west of Madinah, is the site of the first major battle of early Islamic history in 624 CE.'
       ],
-      governorates: ['Yanbu', 'AlUla', 'Badr', 'Mahd adh-Dhahab', 'Khaybar', 'Al-Hunakiyah', 'Wadi al-Fara', 'Al-Ais'] },
+      governorates: ['Yanbu', 'AlUla', 'Badr', 'Mahd adh-Dhahab', 'Khaybar', 'Al-Hinakiyah', 'Wadi al-Fara', 'Al-Ais'] },
     { id: 'eastern', name: 'Eastern Province', nativeName: 'المنطقة الشرقية', capital: 'Dammam', area: 672522, population: 5.1,
       description: 'The largest province: Gulf coastline, the oil industry\'s heartland around Dhahran, and the vast Al-Ahsa palm oasis.',
       history: [
