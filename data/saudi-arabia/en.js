@@ -132,7 +132,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its towns, including Buraidah and Unaizah, were governed in the 19th century by local emirates that were drawn into the rivalry between the Al Saud and Al Rashid dynasties for control of central Arabia, before the region was consolidated into the Saudi state in the early 20th century.',
         'Mud-brick architecture, old souqs and camel markets survive in several Qassim towns, reflecting the province\'s long identity as Najd\'s main agricultural centre.'
       ],
-      governorates: ['Unaizah', 'Ar Rass', 'Al-Bukiryah', 'Al-Badai\'', 'Al-Mithnab', 'Al-Nabhaniyah', 'Asyah', 'Riyadh Al-Khabra', 'Uyun Al-Jiwa', 'Dhariyah', 'Uqlat Al-Suqur', 'Al-Shimasiyah', 'Abanat'] },
+      governorates: ['Buraidah', 'Unaizah', 'Ar Rass', 'Al-Bukayriyah', 'Al-Badayea', 'Al-Mithnab', 'Al-Nabhaniyah', 'Asyah', 'Riyadh Al-Khabra', 'Uyun Al-Jiwa', 'Dariyah', 'Uqlat Al-Suqur', 'Al-Shimasiyah', 'Abanat'] },
     { id: 'tabuk', name: 'Tabuk Province', nativeName: 'منطقة تبوك', capital: 'Tabuk', area: 146072, population: 0.89,
       description: 'The north-west frontier: red-rock canyons, a long Red Sea coast, the Hejaz Railway and the NEOM development area.',
       history: [
