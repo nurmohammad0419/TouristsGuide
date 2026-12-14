@@ -1928,6 +1928,215 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '1 hour', dress: 'Sturdy shoes, sun protection.', tips: ['Combine with Al-Rabadhah and Jabal Al-Uhayn as a Darb Zubaydah heritage day in Al-Hinakiyah governorate.']
     },
 
+    /* ======================= MADINAH PROVINCE: BADR & KHAYBAR ADDITIONS ======================= */
+    {
+      id: 'al-jar-archaeological-port', name: 'Al-Jar Archaeological Port', nativeName: 'ميناء الجار الأثري',
+      region: 'madinah', city: 'Badr', categories: ['archaeology', 'heritage'],
+      coords: [23.650833, 38.519444],
+      tagline: 'Madinah\'s historic Red Sea seaport, in use from the time of Caliph Umar.',
+      overview: ['On the Al-Rais coast of Badr governorate, Al-Jar was the principal Red Sea seaport serving Madinah from the time of Caliph Umar ibn Al-Khattab through the following centuries. Surviving remains include ancient walls, the ruins of a harbour, and Islamic-era pottery recovered from the site.'],
+      history: ['Al-Jar handled goods and travellers bound for Madinah for several centuries after the early Islamic conquests, making it a key link in the city\'s maritime supply chain before its role declined in favour of other Red Sea ports.'],
+      religious: ['As Madinah\'s main port for several centuries, Al-Jar would have received pilgrims and goods supporting the Prophet\'s Mosque and the wider city.'],
+      highlights: ['Ancient harbour walls', 'Harbour ruins', 'Islamic-era pottery finds'],
+      hours: { summary: 'Daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'On the Al-Rais coast of Badr governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Sun protection, sturdy shoes.', tips: ['A quieter coastal counterpart to the Badr battlefield sites inland.']
+    },
+    {
+      id: 'al-hamra-heritage-village-wadi-al-safra', name: 'Al-Hamra Heritage Village, Wadi Al-Safra', nativeName: 'قرية الحمراء بوادي الصفراء',
+      region: 'madinah', city: 'Badr', categories: ['heritage'],
+      coords: [23.936778, 38.874389],
+      tagline: 'The historic market centre of Wadi Al-Safra, on the old Hajj and trade route.',
+      overview: ['Al-Hamra is known as the historic centre of Wadi Al-Safra, a fertile valley north of the Badr battlefield. The village preserves the ruins of an old caravan marketplace and traditional mud-and-stone buildings that once served travellers on the historic Hajj and trade route through the valley.'],
+      history: ['Wadi Al-Safra lay along the route Muslim armies and pilgrim caravans travelled between Madinah and Makkah, and Al-Hamra\'s market served this traffic for generations before giving way to modern roads.'],
+      religious: ['Wadi Al-Safra was crossed by the Prophet Muhammad ﷺ and his companions on their way to Badr in 624 CE, making it part of the wider historical landscape of the Badr campaign.'],
+      highlights: ['Old caravan marketplace ruins', 'Traditional mud-and-stone buildings', 'Wadi Al-Safra valley setting'],
+      hours: { summary: 'Daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'In Wadi Al-Safra, Badr governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Modest clothes.', tips: ['Can be combined with a visit to the Badr battlefield sites on the same day.']
+    },
+    {
+      id: 'ancient-dams-of-khaybar', name: 'Ancient Dams of Khaybar (Sadd Al-Bint & Sadd Al-Hasid)', nativeName: 'سدود خيبر الأثرية',
+      region: 'madinah', city: 'Khaybar', categories: ['archaeology', 'nature'],
+      coords: [25.485011, 39.362883],
+      tagline: 'Two large pre-modern dams on Harrat Khaybar\'s UNESCO tentative list.',
+      overview: [
+        'Sadd Al-Bint (also known as Sadd Qusaybah), in the Wadi Al-Ghars valley within Harrat Khaybar, is an ancient dam built of volcanic stone and lime mortar, roughly 205 m long and 19 m high — one of the largest surviving examples of early Arabian water engineering. Built in the pre-Islamic or early Islamic period, it is included on Saudi Arabia\'s UNESCO World Heritage tentative list as part of the Kingdom\'s historic dams.',
+        'South of Khaybar, Sadd Al-Hasid (the Al-Hasid Dam) is a second ancient dam built of volcanic stone blocks across a tributary of Wadi Al-Ghars; it was restored in the 20th century and remains structurally intact, and it too features on the UNESCO tentative list for Arabia\'s historic dams.'
+      ],
+      history: ['Both dams reflect the sophisticated water-management engineering the oasis communities of Khaybar developed to capture seasonal flood water for irrigation across the volcanic terrain of Harrat Khaybar.'],
+      religious: null,
+      highlights: ['Sadd Al-Bint (Sadd Qusaybah)', 'Sadd Al-Hasid (Al-Hasid Dam)', 'UNESCO World Heritage tentative-list status', 'Harrat Khaybar volcanic terrain'],
+      hours: { summary: 'Daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'South of Khaybar oasis, within Harrat Khaybar.', transport: 'Car (4x4 recommended).' },
+      bestTime: 'November – March', duration: '1–2 hours for both', dress: 'Sturdy shoes, sun protection.', tips: ['Combine with the Khaybar oasis and forts on the same day.']
+    },
+
+    /* ======================= MADINAH PROVINCE: WADI AL-FARA ADDITIONS ======================= */
+    {
+      id: 'al-madheeq-heritage-village', name: 'Al-Madheeq Heritage Village & Prophetic Prayer Sites', nativeName: 'قرية المضيق',
+      region: 'madinah', city: 'Wadi Al-Fara', categories: ['heritage', 'religious'],
+      coords: [23.3214489, 39.6164394],
+      tagline: 'A spring-fed valley village with mosques tied to the Prophet\'s own journeys.',
+      overview: [
+        'Al-Madheeq is remembered as a historic centre of Wadi Al-Fara, known for its traditional mud-and-stone settlement, a natural spring (Ain Al-Madheeq, restored according to tradition by Husayn ibn Zayd ibn Ali and still flowing today) and extensive palm groves.',
+        'Two small mosques nearby mark places associated with the Prophet Muhammad ﷺ: Masjid Al-Burood, also called Masjid Al-Nabi, is said to stand where he once prayed; and on a rise in the Abu Dhiba\'/Al-Madheeq area, Al-Musalla Al-A\'la ("the Higher Prayer Place") is recorded in Seerah literature as a spot where he rested at midday (qaylulah) and prayed.'
+      ],
+      history: ['Wadi Al-Fara formed part of the network of valleys and springs between Makkah and Madinah used by travellers for centuries, and Al-Madheeq\'s mosques preserve a memory of the Prophet\'s own movements through the area.'],
+      religious: ['Masjid Al-Burood and Al-Musalla Al-A\'la are both venerated locally as places where the Prophet Muhammad ﷺ prayed or rested while travelling through Wadi Al-Fara.'],
+      highlights: ['Masjid Al-Burood (Masjid Al-Nabi)', 'Al-Musalla Al-A\'la (Prophetic prayer site)', 'Ain Al-Madheeq spring', 'Traditional village architecture'],
+      hours: { summary: 'Daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'In Wadi Al-Fara governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['A meaningful stop for pilgrims tracing sites from the Seerah, as well as those interested in oasis village life.']
+    },
+    {
+      id: 'al-rayyan-heritage-village', name: 'Al-Rayyan Heritage Village', nativeName: 'قرية الريان',
+      region: 'madinah', city: 'Wadi Al-Fara', categories: ['heritage'],
+      coords: [23.570858, 39.754756],
+      tagline: 'An upper Wadi Al-Fara village famed for its springs and date trade.',
+      overview: ['Al-Rayyan lies in the upper reaches of Wadi Al-Fara and has long been known for its numerous natural springs and its role in the historic date trade along the Makkah–Madinah caravan route.'],
+      history: ['The village\'s springs supported extensive date-palm cultivation for centuries, and its position on the caravan route between the two holy cities made it a trading point for dates and other goods.'],
+      religious: null,
+      highlights: ['Numerous natural springs', 'Historic date trade', 'Makkah–Madinah caravan route setting'],
+      hours: { summary: 'Daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'In the upper part of Wadi Al-Fara governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Modest clothes.', tips: ['Pair with Al-Madheeq Heritage Village for a fuller picture of Wadi Al-Fara\'s oasis villages.']
+    },
+    {
+      id: 'historic-springs-wadi-al-fara', name: 'Historic Springs of Wadi Al-Fara (Ain Umm Al-Iyal, Abu Dhiba\', Al-Faqir & Al-Rabad)', nativeName: 'عيون وادي الفرع',
+      region: 'madinah', city: 'Wadi Al-Fara', categories: ['heritage', 'nature'], approx: true,
+      coords: [23.45, 39.70],
+      tagline: 'A string of ancient irrigation springs along the valley, one tied to Fatimah al-Zahra.',
+      overview: [
+        'Wadi Al-Fara is threaded with historic natural springs that sustained its farms and caravan trade for centuries. Ain Umm Al-Iyal, one of the valley\'s largest, irrigated more than 20,000 palm trees in Umm Al-Iyal village and is remembered historically as a charitable endowment (sadaqah) of Fatimah al-Zahra, daughter of the Prophet Muhammad ﷺ.',
+        'Ain Abu Dhiba\' is one of three main surviving flowing springs in the valley, long used to water palm groves along the old caravan road, while Ain Al-Faqir, in the historic village of Al-Faqir, and Ain Al-Rabad, in the Abu Dhiba\' area, are both recorded in early Islamic and classical Arabic geographical writings as part of the valley\'s longstanding irrigation tradition.'
+      ],
+      history: ['These springs collectively sustained farming communities across Wadi Al-Fara for well over a millennium, and several are mentioned by name in classical Arabic geographers\' accounts of the route between Makkah and Madinah.'],
+      religious: ['Ain Umm Al-Iyal\'s association with Fatimah al-Zahra (RA) gives it particular significance for Muslim visitors interested in the history of the Prophet\'s family.'],
+      highlights: ['Ain Umm Al-Iyal (Fatimah al-Zahra\'s sadaqah)', 'Ain Abu Dhiba\'', 'Ain Al-Faqir', 'Ain Al-Rabad'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Springs are spread along the valley — treat as separate drives, not a single walkable site.' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'Scattered along Wadi Al-Fara governorate.', transport: 'Car; a local guide helps locate each spring.' },
+      bestTime: 'November – March', duration: 'Half day for several springs', dress: 'Modest clothes, sturdy shoes.', tips: ['Ask locally for directions — these are working agricultural sites, not signposted tourist stops.']
+    },
+    {
+      id: 'wadi-laqaf-hijrah-route', name: 'Wadi Laqaf (Prophetic Hijrah Route)', nativeName: 'وادي لقف',
+      region: 'madinah', city: 'Wadi Al-Fara', categories: ['religious', 'heritage'], muslimSite: true, approx: true,
+      coords: [23.40, 39.65],
+      tagline: 'A valley on the route of the Prophet\'s migration from Makkah to Madinah.',
+      overview: ['Wadi Laqaf is an ancient valley forming part of the route that Prophet Muhammad ﷺ and his guide, Abdullah ibn Urayqit, are recorded to have taken during the Hijrah, the migration from Makkah to Madinah in 622 CE.'],
+      history: ['The Hijrah route avoided the main roads to evade Quraysh pursuers, instead threading through valleys such as this one — a detail preserved in early Islamic biographical literature (Seerah) describing the journey.'],
+      religious: ['As part of the historic Hijrah route, Wadi Laqaf holds deep significance for Muslims tracing the Prophet\'s migration, one of the foundational events of Islamic history.'],
+      highlights: ['Section of the historic Hijrah route', 'Associated with the Prophet\'s guide Abdullah ibn Urayqit'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Approximate location; a rural valley, not a developed site.' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'Within Wadi Al-Fara governorate.', transport: 'Car with local guide.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Modest clothes.', tips: ['Best visited with a guide who can point out the Hijrah-route landmarks.']
+    },
+    {
+      id: 'bahran-ancient-mine-ghazwah', name: 'Bahran Ancient Mine & Ghazwat Bahran Site', nativeName: 'بحران',
+      region: 'madinah', city: 'Wadi Al-Fara', categories: ['archaeology', 'religious'], approx: true,
+      coords: [23.40, 39.60],
+      tagline: 'An ancient gold mine and the site of an early expedition led by the Prophet.',
+      overview: ['Bahran, in Wadi Al-Fara, combines an ancient gold-mining site with a place of early Islamic historical significance: it is recorded as the site of Ghazwat Bahran, an expedition led personally by Prophet Muhammad ﷺ in the 3rd year after the Hijrah.'],
+      history: ['The expedition to Bahran was one of several the Prophet undertook from Madinah in its early years to secure the surrounding region and deter threats to the young Muslim community, while the site\'s ancient mine workings point to a long earlier history of mineral extraction in the area.'],
+      religious: ['Ghazwat Bahran is recorded among the military expeditions personally led by the Prophet Muhammad ﷺ, making the site significant to students of early Islamic history.'],
+      highlights: ['Ancient gold-mine workings', 'Site of Ghazwat Bahran'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Approximate location.' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'Within Wadi Al-Fara governorate.', transport: 'Car with local guide.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Sturdy shoes, sun protection.', tips: ['Visit with a local guide who can point out the historical landmarks.']
+    },
+
+    /* ======================= MADINAH PROVINCE: AL-AIS ADDITIONS ======================= */
+    {
+      id: 'al-fara-village-heritage-al-ais', name: 'Al-Fara Village Heritage: Qal\'at Al-Fara, Bir Hadaj & Al-Sanusiyah Mosque', nativeName: 'قرية الفرع بالعيص',
+      region: 'madinah', city: 'Al-Ais', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [23.17, 38.57],
+      tagline: 'A Lihyanite-era fort, a Nabataean-period well and a Sanusi-linked mosque, side by side.',
+      overview: [
+        'In the village of Al-Fara in Al-Ais governorate, three historic sites stand close together. Qal\'at Al-Fara (also called Qasr Al-Bint) is an ancient two-storey fort built of volcanic stone and gypsum, dating back to the Lihyanite period (1st millennium BCE), used to protect trade routes and farmland.',
+        'Right beside it, Bir Hadaj is a huge ancient well about 25 m deep and 45 m in circumference, believed to date from the Nabataean period. Nearby stands Al-Sanusiyah Mosque, a historic mud-brick mosque linked to the Sanusi movement, next to the ruins of an old residential settlement.'
+      ],
+      history: ['The cluster\'s age spans from the pre-Islamic Lihyanite and Nabataean periods through to the more recent Sanusi-era mosque, reflecting the long, continuous use of Al-Fara village as both a defended settlement and a water source for travellers and farmers.'],
+      religious: ['Al-Sanusiyah Mosque reflects the historical presence of the Sanusi religious movement in the area.'],
+      highlights: ['Qal\'at Al-Fara (Qasr Al-Bint)', 'Bir Hadaj ancient well', 'Al-Sanusiyah Mosque'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Approximate location.' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'In Al-Fara village, Al-Ais governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Sturdy shoes, sun protection.', tips: ['All three sites sit close together and can be seen on one short visit.']
+    },
+    {
+      id: 'historic-forts-al-ais', name: 'Historic Forts of Al-Ais (Qasr Al-Qasabah & the Humaymat Watch-Fort Chain)', nativeName: 'قصور وحصون العيص',
+      region: 'madinah', city: 'Al-Ais', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [23.20, 38.60],
+      tagline: 'A hilltop palace and a chain of basalt watch-forts guarding old caravan routes.',
+      overview: [
+        'Qasr Al-Qasabah is a historic palace-fort built on a hilltop in Al-Ais governorate, once home to local rulers or notable families and used as a defensive base.',
+        'A separate chain of smaller watch-forts lies elsewhere in the governorate: Humaymat Al-Ayn, a set of ancient forts on a high rise once used as military quarters and to monitor trade routes; Humaymat Al-Husayn, an old observation fort about 3 km away, built from the volcanic stone of the surrounding harrah; and Himayat Rann, a further fort and defensive structure about 5 km beyond that — together forming part of Al-Ais\'s historic security and lookout network.'
+      ],
+      history: ['These forts reflect the need to protect caravan routes and settled communities across Al-Ais governorate, with the Humaymat chain in particular built at measured intervals to extend lines of sight across the terrain.'],
+      religious: null,
+      highlights: ['Qasr Al-Qasabah hilltop palace', 'Humaymat Al-Ayn forts', 'Humaymat Al-Husayn (3 km from Humaymat Al-Ayn)', 'Himayat Rann (5 km further on)'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Approximate location; sites are several kilometres apart, not walkable together.' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'Within Al-Ais governorate.', transport: 'Car (4x4 recommended); plan as separate short drives between forts.' },
+      bestTime: 'November – March', duration: 'Half day for all sites', dress: 'Sturdy shoes, sun protection.', tips: ['Hire a local guide — the forts are unsignposted and spread across rough terrain.']
+    },
+    {
+      id: 'historic-wells-reservoir-al-ais', name: 'Historic Wells & Reservoir of Al-Ais (Birkat Shu\'ayb & Bir Al-Qarn)', nativeName: 'بركة شعيب وبئر القرن',
+      region: 'madinah', city: 'Al-Ais', categories: ['heritage'], approx: true,
+      coords: [23.15, 38.55],
+      tagline: 'An Abbasid-era pilgrim reservoir and a historic well tied to Arabic poetic tradition.',
+      overview: [
+        'Birkat Shu\'ayb is a historic Abbasid-era reservoir with adjoining basins, built to store drinking water for Hajj pilgrims passing through the area.',
+        'North of Al-Ais town, in the village of Al-Qarasah, Bir Al-Qarn is an old historic well linked to the ancient caravan route and to a tradition of Arabic poetry associated with the area.'
+      ],
+      history: ['Both sites point to the practical need to secure water along the routes crossing Al-Ais governorate, whether for pilgrim caravans (Birkat Shu\'ayb) or for everyday travel and trade (Bir Al-Qarn).'],
+      religious: ['Birkat Shu\'ayb served Hajj pilgrims travelling through the area during the Abbasid period.'],
+      highlights: ['Birkat Shu\'ayb reservoir and basins', 'Bir Al-Qarn historic well'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Approximate location.' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'Within Al-Ais governorate; Bir Al-Qarn is north of Al-Ais town in Al-Qarasah village.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Sturdy shoes, sun protection.', tips: ['Treat as two separate short stops rather than one site.']
+    },
+    {
+      id: 'suq-awrash-jabal-ghayabah-mines', name: 'Suq Awrash & the Ancient Mines of Jabal Al-Ghayabah', nativeName: 'سوق أوراش ومناجم جبل الغيابة',
+      region: 'madinah', city: 'Al-Ais', categories: ['archaeology'], approx: true,
+      coords: [23.25, 38.50],
+      tagline: 'The ruins of an ancient metalworkers\' market and nearby gold, silver and copper mines.',
+      overview: [
+        'Suq Awrash, in the Al-Haradah area of Al-Ais governorate, is the ruin of an ancient marketplace that was once a centre of craftsmanship and trade for blacksmiths and coppersmiths.',
+        'North of Al-Ais, near Jabal Al-Ghayabah, lie the remains of ancient mines that once yielded gold, silver and copper, evidence of the governorate\'s long history of mineral extraction.'
+      ],
+      history: ['Together, the market and the mines point to a regional economy built on metalworking and mineral trade that stretched back many centuries before the modern era.'],
+      religious: null,
+      highlights: ['Suq Awrash marketplace ruins', 'Jabal Al-Ghayabah gold, silver and copper mine ruins'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Approximate location.' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'Within Al-Ais governorate, north of Al-Ais town.', transport: 'Car (4x4 recommended).' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Sturdy shoes, sun protection.', tips: ['A good stop for visitors interested in the region\'s mining and trade history.']
+    },
+    {
+      id: 'al-ayn-heritage-village-al-ais', name: 'Al-Ayn Heritage Village, Al-Ais', nativeName: 'قرية العين',
+      region: 'madinah', city: 'Al-Ais', categories: ['heritage'], approx: true,
+      coords: [23.18, 38.52],
+      tagline: 'A traditional village preserving Al-Ais governorate\'s rural heritage.',
+      overview: ['Al-Ayn is a historic village in Al-Ais governorate that preserves the architecture and rhythms of traditional rural life in this part of the Hejaz, with old stone-and-mud houses reflecting building styles once common across the area.'],
+      history: ['Like the governorate\'s other small villages, Al-Ayn grew up around local farming and herding, its surviving buildings a record of everyday life before the modern development of the region.'],
+      religious: null,
+      highlights: ['Traditional village architecture', 'Rural heritage setting'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Approximate location.' },
+      tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'Within Al-Ais governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Best combined with the other historic sites of Al-Ais governorate on the same trip.']
+    },
+
     /* ======================= MORE: RIYADH PROVINCE ======================= */
     {
       id: 'al-faw', name: 'Al-Faw Archaeological Area', nativeName: 'قرية الفاو الأثرية',
