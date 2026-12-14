@@ -1511,11 +1511,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'Outside peak prayer times', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Go just before sunset for the best view.']
     },
     {
-      id: 'al-wahbah-crater', name: 'Al-Wahbah Crater', nativeName: 'فوهة الوعبة',
-      region: 'makkah', city: 'Near Taif', categories: ['nature'], featured: true,
-      coords: [22.9011, 41.1394], wiki: 'https://en.wikipedia.org/wiki/Al_Wahbah',
-      tagline: 'A 2 km-wide volcanic crater with a white salt floor.',
-      overview: ['Al-Wahbah is a near-perfect volcanic crater about 2 km across and about 250 m deep, with a gleaming white floor of sodium phosphate crystals. A hiking trail leads down to the bottom.'],
+      id: 'al-wahbah-crater', name: 'Al-Wahbah Crater (Maqla Tamiyah)', nativeName: 'فوهة الوعبة (مقلع طمية)',
+      region: 'makkah', city: 'Al-Muwayh', categories: ['nature'], featured: true,
+      coords: [22.901111, 41.138611], wiki: 'https://en.wikipedia.org/wiki/Al_Wahbah',
+      tagline: 'The Middle East\'s largest volcanic crater, with a gleaming white salt floor.',
+      overview: ['Al-Wahbah is a near-perfect volcanic crater roughly 2–3 km across and 250–380 m deep, with a gleaming white floor of sodium phosphate crystals — the largest volcanic crater in the Middle East, sitting at the edge of the Harrat Kishb volcanic field. A hiking trail leads down to the bottom.', 'In 2024, Al-Wahbah was recognised as one of the world\'s top 100 geological heritage sites, formal acknowledgement of its scientific significance alongside its dramatic appearance.'],
       history: ['It is a maar crater, created by a violent steam explosion when rising magma met groundwater within the Harrat Kishb volcanic field. Local legend says it was formed by a meteorite.'],
       religious: null,
       highlights: ['Rim viewpoint', 'Hike to the salt floor', 'Camping under dark skies'],
@@ -6039,6 +6039,452 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'Cooler months', duration: '1–1.5 hours',
       dress: 'Casual, sturdy shoes.',
       tips: ['Visit the museum first for context on the rock art and fort before seeing them in person.']
+    },
+
+    {
+      id: 'bani-saad-heritage-villages', name: 'Heritage Villages of Bani Saad (Al-Kalada, Laghab & Al-Ghadran)', nativeName: 'قرى الكلادة ولغب والغدران التراثية',
+      region: 'makkah', city: 'Maysan', categories: ['heritage'],
+      coords: [20.900113, 40.780203],
+      tagline: 'Three stone-and-juniper mountain villages of the Sarawat highlands.',
+      overview: [
+        'Bani Saad, in Maysan Governorate, preserves a cluster of traditional Sarawat mountain villages built in the distinctive local style: dry-stone walls combined with "arar" (juniper) timber, designed to withstand the steep, damp highland terrain.',
+        'Al-Kalada, around 600 years old and the largest of the three, includes two defensive forts and a mosque; Laghab and Al-Ghadran (in the Jedarah area) are smaller settlements built in the same architectural tradition, together illustrating the layered, terraced village planning typical of this part of the Hijaz highlands.'
+      ],
+      history: [
+        'Villages across the Sarawat range developed a shared architectural response to their environment — steep slopes, seasonal rain and the need for defence — using local stone and juniper wood rather than imported materials, giving the region a visually distinct and highly durable vernacular style.',
+        'Al-Kalada\'s long occupation, continuous enough to require two forts and a mosque, suggests it held a more central role within its cluster of villages than its smaller neighbours.'
+      ],
+      highlights: ['Al-Kalada village — about 600 years old, with two forts and a mosque', 'Laghab archaeological village', 'Al-Ghadran heritage village, Jedarah area', 'Traditional Sarawat stone-and-juniper architecture'],
+      hours: { summary: 'Open villages, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF) or Abha Regional Airport (AHB)', road: 'Bani Saad area, Maysan Governorate.', transport: 'Car recommended, with some walking between villages.' },
+      bestTime: 'Cooler months', duration: '1.5–2 hours for all three',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Start at Al-Kalada, the largest and most complete of the three villages, before visiting the smaller sites.']
+    },
+    {
+      id: 'asfah-archaeological-village', name: 'Asfah Archaeological Village (Jabal Bathrah)', nativeName: 'قرية أصفة الأثرية (جبل بثرة)',
+      region: 'makkah', city: 'Maysan', categories: ['heritage', 'archaeology'],
+      coords: [20.403688, 41.137812],
+      tagline: 'A multi-storey stone village with defensive towers on the slopes of Jabal Bathrah.',
+      overview: [
+        'Asfah, built into the slopes of Jabal Bathrah in the Al-Qari\'ah Bani Malik area, is a cluster of multi-storey stone houses combined with defensive watch towers, a layout typical of settlements that needed both living space and protection in this part of the southern Hijaz highlands.',
+        'Its tiered construction, following the natural contours of the mountainside, is a striking example of how highland communities adapted their building style to difficult terrain rather than flattening or reshaping it.'
+      ],
+      history: [
+        'Multi-storey stone houses in this region typically kept livestock and stores on the ground floor, with family living quarters above — a practical response to limited flat land and the need to secure both people and resources.',
+        'The accompanying watch towers reflect the same security concerns seen throughout the Sarawat highlands, where villages needed to monitor approaches from the surrounding mountains and valleys.'
+      ],
+      highlights: ['Multi-storey stone houses on a mountain slope', 'Defensive watch towers', 'Traditional southern Hijaz highland village layout'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A short climb may be needed to reach parts of the village.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF) or Abha Regional Airport (AHB)', road: 'Al-Qari\'ah Bani Malik, Maysan Governorate.', transport: 'Car recommended, with some walking.' },
+      bestTime: 'Cooler months', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Wear good footwear — the village is built directly into the mountainside.']
+    },
+    {
+      id: 'suq-sayadah-jarir-mosque', name: 'Suq Sayadah Market & Jarir ibn Abdullah Mosque', nativeName: 'سوق صيادة الشعبي ومسجد جرير بن عبدالله البجلي',
+      region: 'makkah', city: 'Maysan', categories: ['religious', 'heritage'],
+      coords: [20.654087, 40.991172],
+      tagline: 'A centuries-old Thursday market beside one of the highlands\' oldest mosques.',
+      overview: [
+        'In Haddad Bani Malik, Suq Sayadah is a centuries-old weekly market held every Thursday, a long-running tradition that still structures the commercial life of the surrounding villages in Bani Malik.',
+        'A short distance away stands the mosque of Jarir ibn Abdullah Al-Bajali, a companion of the Prophet ﷺ, traditionally said to have been established around 10 AH (631–632 CE) — making it one of the oldest mosques in this mountainous region.'
+      ],
+      history: [
+        'Weekly markets named for a fixed day, like Sayadah\'s Thursday gathering, were the backbone of rural trade across the Hijaz and Asir highlands, giving scattered communities a predictable point to exchange livestock, produce and crafts.',
+        'Jarir ibn Abdullah Al-Bajali was a prominent companion known for leading the tribe of Bajila to Islam and for his role in the early Islamic conquests; a mosque bearing his name in this region reflects the reach of the earliest Islamic missionary and military activity into the Sarawat highlands.'
+      ],
+      religious: ['The mosque\'s traditional attribution to the era of companion Jarir ibn Abdullah Al-Bajali makes it a notable, if less widely known, site connected to the earliest generation of Islam reaching this part of Arabia.'],
+      highlights: ['Suq Sayadah — centuries-old weekly Thursday market', 'Jarir ibn Abdullah Al-Bajali Mosque, traditionally founded around 10 AH', 'One of the oldest mosques in the surrounding highlands'],
+      hours: { summary: 'Market busiest on Thursdays; mosque open daily outside prayer', details: [], note: 'Visit on a Thursday to see the market at its liveliest.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF) or Abha Regional Airport (AHB)', road: 'Haddad Bani Malik, Maysan Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Thursday, for the market', duration: '45 minutes – 1 hour',
+      dress: 'Modest clothing.',
+      tips: ['Time your visit for Thursday to see the weekly market in full swing.']
+    },
+    {
+      id: 'hisn-al-ajma-observatory', name: 'Hisn Al-Ajmah & Majardat Thaqif Observatory', nativeName: 'حصن العجمة ومجردة ثقيف الأثرية',
+      region: 'makkah', city: 'Maysan', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [20.7500, 40.9000],
+      tagline: 'A 950-year-old four-storey fort beside an ancient sundial-based farming observatory.',
+      overview: [
+        'In Bilad Thaqif, Hisn Al-Ajmah is a four-storey stone fort estimated to be around 950 years old, one of the more substantial historic fortifications in Maysan Governorate.',
+        'Nearby, the Majardat Thaqif site is an ancient agricultural-astronomical observatory that used stone sundials to track the seasons, helping highland farmers time planting and harvest in an era long before written calendars reached rural communities.'
+      ],
+      history: [
+        'A fort of four storeys represents a significant building investment for a rural highland community, suggesting Hisn Al-Ajmah held real strategic or administrative importance in its time.',
+        'Stone sundial observatories like Majardat Thaqif reflect a sophisticated indigenous tradition of agricultural astronomy across the Hijaz and Asir highlands, where farmers tracked solar and stellar positions to decide planting times with precision passed down through generations.'
+      ],
+      highlights: ['Hisn Al-Ajmah — four-storey fort, about 950 years old', 'Majardat Thaqif — ancient stone sundial farming observatory', 'A rare pairing of defensive and agricultural-astronomical heritage'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF) or Abha Regional Airport (AHB)', road: 'Bilad Thaqif, Maysan Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes – 1 hour',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Ask locally about how the sundial observatory was used — it\'s a uniquely regional piece of agricultural history.']
+    },
+    {
+      id: 'harrat-sabi-habashi-cave', name: 'Harrat Sabi\' & Al-Habashi Lava Cave', nativeName: 'حرة سبيع وكهف غار الحباشي',
+      region: 'makkah', city: 'Ranyah', categories: ['nature', 'heritage'], featured: true,
+      coords: [21.166667, 42.166667],
+      tagline: 'Saudi Arabia\'s second-longest lava-tube cave, inside a historic volcanic field.',
+      overview: [
+        'Harrat Sabi\' (also known as Harrat Bani Hilal or Harrat Najd) is an extensive volcanic lava field in Ranyah Governorate, scattered with ancient wells, stone enclosures and the ruins of old settlements including Al-Salsan and Al-Abl.',
+        'Within it lies Ghar Al-Habashi, a 581-metre lava-tube cave — the second-longest of its kind in Saudi Arabia — formed when the outer surface of a lava flow cooled and solidified while molten rock continued draining through its core, leaving a long hollow tunnel.'
+      ],
+      history: [
+        'Lava fields like Harrat Sabi\' have been used by nomadic and settled communities for centuries despite their harsh terrain, valued for the wells and shelter they could provide, as shown by the stone enclosures and ruined settlements scattered across the field.',
+        'Caves like Ghar Al-Habashi form through a well-understood volcanic process and, once stable, often attracted use as shelter or waypoints by travellers crossing the otherwise exposed harrat landscape.'
+      ],
+      highlights: ['Ghar Al-Habashi — a 581 m lava-tube cave, Saudi Arabia\'s second-longest', 'Ancient wells and stone enclosures across the lava field', 'Ruins of the historic settlements of Al-Salsan and Al-Abl'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'Bring a torch and sturdy shoes for exploring the cave; uneven volcanic terrain throughout.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Abha Regional Airport (AHB) or Taif Regional Airport (TIF)', road: 'Harrat Sabi\', Ranyah Governorate.', transport: 'Car recommended — a 4x4 is useful on the lava-field tracks.' },
+      bestTime: 'Cooler months, daytime', duration: '1.5–2 hours',
+      dress: 'Casual, sturdy closed shoes; bring a torch for the cave.',
+      tips: ['Go with a local guide if possible — the lava field\'s tracks and the cave entrance are not well signposted.']
+    },
+    {
+      id: 'jabal-sali-ranyah', name: 'Jabal Sali (Selly Mountain)', nativeName: 'جبل سلي',
+      region: 'makkah', city: 'Ranyah', categories: ['nature', 'heritage'], approx: true,
+      coords: [21.2000, 42.3000],
+      tagline: 'A volcanic-rock mountain immortalised in pre-Islamic Arabic poetry.',
+      overview: [
+        'Jabal Sali rises above Wadi Ranyah, a volcanic-rock mountain that holds a notable place in the oral and literary heritage of pre-Islamic Arabia, appearing by name in classical Arabic poetry of the period.',
+        'For visitors interested in Arabia\'s literary history, the mountain offers a direct physical link to verses composed centuries before Islam, giving a geographic landscape a cultural depth beyond its natural features.'
+      ],
+      history: [
+        'Pre-Islamic Arabic poetry frequently used real landmarks — mountains, wadis, wells — as anchors for verses about love, loss, tribal pride and travel, and Jabal Sali\'s mention in this tradition places it within that broader poetic landscape of the peninsula.',
+        'Such references are among the ways modern scholars identify and date pre-Islamic geography, since poets tended to name real, known places their audiences would recognise.'
+      ],
+      highlights: ['Volcanic-rock mountain overlooking Wadi Ranyah', 'Named in classical pre-Islamic Arabic poetry', 'A tangible link to Arabia\'s pre-Islamic literary heritage'],
+      hours: { summary: 'Open landmark, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Abha Regional Airport (AHB) or Taif Regional Airport (TIF)', road: 'Wadi Ranyah, Ranyah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Of particular interest to those following pre-Islamic Arabic poetry and its real-world geography.']
+    },
+    {
+      id: 'al-maghra-heritage-village-ranyah', name: 'Al-Maghra Heritage Village, Bir Al-Hijazah & Rock Art', nativeName: 'قرية المغرى وبئر الحجيزة ونقوش رنية',
+      region: 'makkah', city: 'Ranyah', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [21.2500, 42.2000],
+      tagline: 'A Hilali-and-Ottoman-era fortified village with a mountain well and ancient caravan carvings.',
+      overview: [
+        'Al-Maghra is a heritage village combining stone-and-mud fortification from the Hilali and Ottoman periods with Bir Al-Hijazah, a well cut into the mountainside that supplied water to the settlement and passing travellers.',
+        'Rock art scattered across the surrounding area, Ranyah\'s inscriptions, depicts prehistoric camel caravans — a lasting visual record of the trade and travel that moved through this part of the region long before written history.'
+      ],
+      history: [
+        'The Banu Hilal tribal confederation and later Ottoman administration both left their mark on fortification styles across this region, and Al-Maghra\'s mixed stone-and-mud construction reflects that layered history.',
+        'Mountain wells like Bir Al-Hijazah were essential infrastructure for both settled villages and passing caravans in this arid terrain, and their survival alongside nearby rock art ties together the settled and nomadic sides of the region\'s history.'
+      ],
+      highlights: ['Hilali and Ottoman-era fortified village', 'Bir Al-Hijazah — a historic mountain-cut well', 'Prehistoric camel-caravan rock art'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Abha Regional Airport (AHB) or Taif Regional Airport (TIF)', road: 'Ranyah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes – 1 hour',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Harrat Sabi\' and Jabal Sali for a fuller day covering Ranyah\'s heritage sites.']
+    },
+    {
+      id: 'shanqal-fort', name: 'Shanqal Fort', nativeName: 'قلعة شنقل الأثرية',
+      region: 'makkah', city: 'Turubah', categories: ['heritage'],
+      coords: [21.199887, 41.657047],
+      tagline: 'A square hilltop citadel from the early 12th-century AH highlands.',
+      overview: [
+        'Shanqal Fort is a square stone citadel (known locally as Al-Murabba\'ah, "the square one") built on a hilltop in Turubah Governorate, dating to roughly 1105–1150 AH (late 17th to mid-18th century CE).',
+        'Its commanding position and surviving stone ruins reflect the same pattern of defensible hilltop fortification found throughout this part of the southern Hijaz, built to protect the settlements and trade routes below.'
+      ],
+      history: [
+        'Turubah\'s position where routes from Yemen, the Levant, Najd and the Hijaz historically converged made fortification a priority for controlling and protecting the movement of goods and people through the area.',
+        'Shanqal\'s square plan and hilltop siting are typical of regional fort design from this period, built for defence by a relatively small garrison against raiding parties rather than for prolonged sieges.'
+      ],
+      highlights: ['Square hilltop citadel (Al-Murabba\'ah)', 'Dated to roughly 1105–1150 AH', 'Commanding views over Turubah Governorate'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A climb is required to reach the fort.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Turubah Governorate.', transport: 'Car recommended, with some walking.' },
+      bestTime: 'Cooler months', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Al-Muhyi Palaces and Ramadan Market, both nearby in Al-Balad.']
+    },
+    {
+      id: 'al-muhyi-palaces', name: 'Al-Muhyi Palaces (Al-Hazm Palace)', nativeName: 'قصور آل محي',
+      region: 'makkah', city: 'Turubah', categories: ['heritage'],
+      coords: [21.229163, 41.650203],
+      tagline: 'A 43-room red mud-brick fortress-palace complex from the late 18th century.',
+      overview: [
+        'The Al-Muhyi Palaces, in the Al-Balad area of Turubah, form a substantial fortress-palace complex of 43 rooms built from red mud brick in 1200 AH (1785 CE) by the locally prominent Al-Muhyi family.',
+        'Its scale — unusually large for a single-family complex in this region — reflects the family\'s standing and the defensive needs of the period, combining extensive living space with the thick walls and compact layout typical of fortified residences.'
+      ],
+      history: [
+        'Red mud-brick construction, using local earth rather than quarried stone, was a common building technique in parts of the southern Hijaz and Najd borderlands, prized for its insulating properties against the region\'s heat.',
+        'A complex of this size would have housed an extended family along with storage for grain, water and valuables, functioning as both home and stronghold in an era when local families needed to be largely self-reliant for security.'
+      ],
+      highlights: ['43-room red mud-brick palace complex', 'Built in 1200 AH (1785 CE)', 'One of the larger fortified family residences in the region'],
+      hours: { summary: 'Exteriors viewable anytime', details: [], note: 'Confirm interior access locally.' },
+      tickets: { required: false, price: 'Free if accessible', how: ['Confirm current access locally.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Al-Balad, Turubah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Shanqal Fort and Ramadan Market, both close by.']
+    },
+    {
+      id: 'ramadan-market-turubah', name: 'Ramadan Market (Turubah Old Market)', nativeName: 'سوق رمادان',
+      region: 'makkah', city: 'Turubah', categories: ['heritage'],
+      coords: [21.219412, 41.644297],
+      tagline: 'An ancient crossroads market where Yemen, the Hijaz, Najd and the Levant once met.',
+      overview: [
+        'Ramadan Market, in Turubah\'s old quarter, was a historic caravan market positioned at a crossroads where routes from Yemen, the Levant (Shaam), Najd and the Hijaz converged, making Turubah an important commercial stopping point for travellers from across Arabia.',
+        'The market later also served as the seat of the local emirate (administrative seat) established under King Abdulaziz, giving the site both a commercial and an early Saudi-era administrative history.'
+      ],
+      history: [
+        'Turubah\'s position at this four-way route junction made it a natural trading hub long before formal national borders or modern roads existed, with caravans exchanging goods from very different regions of Arabia at this one site.',
+        'The market\'s later role as a local government seat under King Abdulaziz reflects how existing commercial hubs were often reused as administrative centres during the early 20th-century unification of Saudi Arabia.'
+      ],
+      highlights: ['Historic crossroads caravan market', 'Point of convergence for Yemen, Levant, Najd and Hijaz routes', 'Later seat of the local emirate under King Abdulaziz'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Al-Balad, Turubah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Casual.',
+      tips: ['Combine with the Al-Muhyi Palaces and Shanqal Fort nearby.']
+    },
+    {
+      id: 'darb-al-fil', name: 'Darb Al-Fil (Ancient Elephant Trail)', nativeName: 'درب الفيل الأثري',
+      region: 'makkah', city: 'Turubah', categories: ['heritage', 'archaeology'],
+      coords: [21.3500, 41.5500],
+      tagline: 'An ancient paved route tied to the famous "Year of the Elephant" campaign.',
+      overview: [
+        'Darb Al-Fil ("the Elephant Trail") is an ancient stone-paved route through Harrat Al-Buqum in Turubah Governorate, traditionally associated with the movement of Abraha\'s army and its war elephant during his campaign against Makkah, roughly a century before the birth of the Prophet ﷺ.',
+        'This campaign, commemorated in the Qur\'anic chapter Al-Fil ("The Elephant"), ended in the army\'s destruction before it could reach Makkah — an event that became one of the most famous episodes in pre-Islamic Arabian history and gave its name to this stretch of ancient road.'
+      ],
+      history: [
+        'Abraha, the Christian Aksumite viceroy of Yemen, is recorded as having marched on Makkah intending to destroy the Kaaba, in an episode traditionally dated to around 570 CE, the same year often associated with the Prophet\'s ﷺ birth, giving the era its name, the "Year of the Elephant."',
+        'The Qur\'an describes the army\'s destruction by flocks of birds throwing stones of baked clay, an episode of lasting religious and historical significance; the paved trail through Harrat Al-Buqum is identified by local tradition as part of the route this army took.'
+      ],
+      religious: ['Surah Al-Fil in the Qur\'an directly references this campaign, making Darb Al-Fil a tangible link to one of the most dramatic narrative episodes referenced in Islamic scripture, even though the trail itself predates Islam.'],
+      highlights: ['Ancient paved road through Harrat Al-Buqum', 'Traditional route of Abraha\'s "Year of the Elephant" campaign', 'Direct connection to the Qur\'anic chapter Al-Fil'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Harrat Al-Buqum, Turubah Governorate.', transport: 'Car recommended — a 4x4 is useful on the volcanic terrain.' },
+      bestTime: 'Cooler months', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['A meaningful stop for anyone interested in the Qur\'anic account of the Year of the Elephant.']
+    },
+    {
+      id: 'munaif-site-queen-elyasa-palace', name: 'Munaif Archaeological Site & Queen Elyasa Palace', nativeName: 'موقع منيف الأثري وقصر الملكة إلياسة',
+      region: 'makkah', city: 'Turubah', categories: ['heritage'], approx: true,
+      coords: [21.2000, 41.6500],
+      tagline: 'The 1919 Battle of Turubah battlefield, beside a palace on a palm-grove plateau.',
+      overview: [
+        'Munaif is the site of the 1919 Battle of Turubah, a pivotal and bloody clash between the forces of King Abdulaziz Al Saud and those of Sharif Hussein bin Ali of the Hijaz, part of the wider struggle for control of Arabia that eventually led to the founding of Saudi Arabia.',
+        'Nearby, a historic palace known locally as Queen Elyasa\'s Palace stands on an elevated plateau surrounded by date-palm groves, a more peaceful counterpoint to the battlefield\'s history.'
+      ],
+      history: [
+        'The Battle of Turubah was a decisive early victory for Ibn Saud\'s forces against the Hashemite kingdom of the Hijaz, significantly weakening Sharif Hussein\'s military position and accelerating the process that led to the Hijaz\'s eventual incorporation into Ibn Saud\'s expanding state through the 1920s.',
+        'The battle is remembered as one of the turning points in the broader struggle for control of the Arabian Peninsula in the years following the First World War.'
+      ],
+      highlights: ['Site of the decisive 1919 Battle of Turubah', 'Queen Elyasa\'s Palace on a palm-grove plateau', 'A key turning point in the unification of Saudi Arabia'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Turubah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes',
+      dress: 'Casual.',
+      tips: ['Of particular interest to those following the military history of Saudi Arabia\'s unification.']
+    },
+    {
+      id: 'al-musaher-castle', name: 'Al-Musaher Castle', nativeName: 'قلعة المسهر',
+      region: 'makkah', city: 'Al-Khurmah', categories: ['heritage'],
+      coords: [21.581962, 41.872672],
+      tagline: 'A two-storey mud-brick watchtower, over 350 years old.',
+      overview: [
+        'Al-Musaher Castle, in the Al-Ghreef area of Al-Khurmah Governorate, is a two-storey mud-brick watchtower more than 350 years old, built to observe and defend the surrounding farmland and settlement.',
+        'Its survival for well over three centuries, built from earthen material rather than stone, speaks to both the skill of traditional mud-brick construction techniques and the ongoing maintenance such buildings required from their communities.'
+      ],
+      history: [
+        'Watchtowers of this kind were a common feature of settlements across the Najd–Hijaz borderlands, where Al-Khurmah sits, giving villages early warning of approaching raiders across open desert terrain.',
+        'Al-Khurmah itself was the site of significant conflict in the early 20th century during the struggle between Ibn Saud and Sharif Hussein for control of the region, making watchtowers like Al-Musaher part of a landscape that saw real strategic use into modern times.'
+      ],
+      highlights: ['Two-storey mud-brick watchtower', 'Over 350 years old', 'Example of traditional earthen defensive architecture'],
+      hours: { summary: 'Exteriors viewable anytime', details: [], note: 'Confirm interior access locally.' },
+      tickets: { required: false, price: 'Free if accessible', how: ['Confirm current access locally.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Al-Ghreef, Al-Khurmah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Al-Khurmah Old Market nearby.']
+    },
+    {
+      id: 'jabal-tin-gharamil', name: 'Jabal Tin & Al-Gharamil', nativeName: 'جبل تين والغراميل',
+      region: 'makkah', city: 'Al-Khurmah', categories: ['nature', 'heritage'],
+      coords: [22.010163, 41.616078],
+      tagline: 'A 460-metre flat-topped mountain with striking rock pillars.',
+      overview: [
+        'Jabal Tin is a flat-topped (mesa-like) mountain rising about 460 m, one of Al-Khurmah Governorate\'s most recognisable natural landmarks, with Al-Gharamil — distinctive standing rock pillars — nearby adding to the area\'s dramatic desert scenery.',
+        'The formation\'s flat summit and the surrounding eroded pillars make it a notable example of the weathering processes that have shaped much of this part of Arabia\'s sandstone and volcanic terrain over geological time.'
+      ],
+      history: [
+        'Landmarks like Jabal Tin have long served as navigational reference points for travellers crossing this arid region, their distinctive shape visible from a considerable distance across the open landscape.',
+        'Rock pillars such as Al-Gharamil form through the same long-term erosion of softer surrounding rock that leaves harder formations standing, a process repeated at similar sites across the Arabian interior.'
+      ],
+      highlights: ['460 m flat-topped mountain', 'Al-Gharamil standing rock pillars', 'One of Al-Khurmah\'s most recognisable natural landmarks'],
+      hours: { summary: 'Open landmark, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Al-Khurmah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months, for photography at sunrise/sunset', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['A good spot for desert landscape photography, especially around sunset.']
+    },
+    {
+      id: 'jabbar-palace-khurmah', name: 'Jabbar Palace (Qasr Al-Sab\'an)', nativeName: 'قصر جبار (قصر السبعان)',
+      region: 'makkah', city: 'Al-Khurmah', categories: ['heritage'], approx: true,
+      coords: [22.0000, 41.9000],
+      tagline: 'A traditional mud palace preserving local Al-Khurmah architecture.',
+      overview: [
+        'Jabbar Palace, in the Jabbar Al-Salam area, is a traditional mud-built palace that preserves the local architectural style of Al-Khurmah\'s historic buildings, constructed from the region\'s characteristic earthen materials.',
+        'Like other mud palaces across this part of Arabia, its design balanced the practical need for thermal insulation against the desert climate with the status such a residence conferred on its owning family.'
+      ],
+      history: [
+        'Mud-palace construction was the dominant building tradition in Al-Khurmah and the surrounding Najd-Hijaz borderlands before modern materials became widely available, using locally sourced earth reinforced with straw or other binding material.',
+        'Jabbar Palace remains one of the better-preserved examples of this regional style still standing in the governorate.'
+      ],
+      highlights: ['Traditional mud-palace construction', 'Representative of Al-Khurmah\'s local architectural style', 'A well-preserved historic residence'],
+      hours: { summary: 'Exteriors viewable anytime', details: [], note: 'Confirm interior access locally.' },
+      tickets: { required: false, price: 'Free if accessible', how: ['Confirm current access locally.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Jabbar Al-Salam, Al-Khurmah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Buqairan Palace and the other heritage sites of Al-Khurmah.']
+    },
+    {
+      id: 'al-khurmah-old-market', name: 'Al-Khurmah Old Market', nativeName: 'السوق القديم بالخرمة',
+      region: 'makkah', city: 'Al-Khurmah', categories: ['heritage'],
+      coords: [21.9029, 42.0328], approx: true,
+      tagline: 'A centuries-old trading post between Najd and the Hijaz.',
+      overview: [
+        'Al-Khurmah Old Market grew up as a trading post at a crossing point between Najd and the Hijaz, serving both long-distance trade caravans and the pilgrims who rested here on their journeys.',
+        'Its position on this borderland route gave Al-Khurmah commercial importance beyond what its size would otherwise suggest, and the old market remains the historic commercial heart of the town.'
+      ],
+      history: [
+        'Al-Khurmah\'s location on the disputed frontier between the Najd-based Al Saud and the Hijaz-based Hashemite rulers made it strategically important in the early 20th century, and the historic market reflects the town\'s older role as a meeting point of trade routes well before that conflict.',
+        'The market\'s centuries of use as a rest stop for Hajj caravans connects it to the broader network of waystations that supported pilgrim traffic across pre-modern Arabia.'
+      ],
+      highlights: ['Centuries-old trading post market', 'Historic crossing point between Najd and the Hijaz', 'Traditional rest stop for Hajj caravans'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Central Al-Khurmah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Modest clothing.',
+      tips: ['Combine with Al-Musaher Castle, a short drive away.']
+    },
+    {
+      id: 'buqairan-palace-hawqan-castle', name: 'Buqairan Palace, Hawqan & Sharif Bin Lu\'ay Castle', nativeName: 'قصر بقيران وآثار حوقان وقلعة الشريف بن لؤي',
+      region: 'makkah', city: 'Al-Khurmah', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [21.9500, 41.9500],
+      tagline: 'A mud palace, ancient stone tombs and a fort from Saudi Arabia\'s unification era.',
+      overview: [
+        'This cluster of sites brings together three different eras of Al-Khurmah\'s history: Buqairan Palace, a traditional mud residence; the Hawqan ruins, with circular stone tombs and ancient inscriptions; and a castle associated with Sharif Bin Lu\'ay, dating to the period of Saudi Arabia\'s territorial unification.',
+        'Taken together, the sites span from pre-Islamic burial practice through to early 20th-century political history, all within the same corner of the governorate.'
+      ],
+      history: [
+        'The circular stone tombs and inscriptions at Hawqan point to a pre-Islamic funerary tradition in this part of Arabia, adding archaeological depth beneath the area\'s better-documented 20th-century history.',
+        'The castle linked to Sharif Bin Lu\'ay reflects the turbulent period of consolidation as the modern Saudi state took shape, when forts across this contested Najd-Hijaz frontier changed hands or were newly built to secure territory.'
+      ],
+      highlights: ['Buqairan Palace, a traditional mud residence', 'Hawqan ruins — circular stone tombs and inscriptions', 'Castle linked to the Saudi unification era'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Al-Khurmah Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '1 hour',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Jabbar Palace and Al-Musaher Castle for a full Al-Khurmah heritage day.']
+    },
+    {
+      id: 'al-muwayh-king-abdulaziz-palace', name: 'King Abdulaziz Palace, Old Al-Muwayh', nativeName: 'قصر الملك عبدالعزيز بالمويه القديم',
+      region: 'makkah', city: 'Al-Muwayh', categories: ['heritage'], featured: true,
+      coords: [22.74176, 41.589691],
+      tagline: 'A six-towered black-basalt fortress-palace covering nearly 15,000 m².',
+      overview: [
+        'This fortress-palace in Old Al-Muwayh was built in 1357 AH (1938 CE) from black volcanic stone, covering roughly 14,850 m² and defended by six corner towers — one of the larger and more imposing royal structures of the early Saudi period outside the major cities.',
+        'Its scale and defensive design reflect Al-Muwayh\'s strategic position controlling the route between Taif and the interior desert regions, at a time when the newly unified kingdom still needed to project authority and security across its vast, sparsely settled territory.'
+      ],
+      history: [
+        'King Abdulaziz commissioned a network of such palace-forts across the kingdom in the 1930s as both administrative centres and visible symbols of the new state\'s authority in formerly contested or remote regions.',
+        'Al-Muwayh\'s position on the Taif–interior corridor, near both the volcanic Harrat Kishb field and the historic Darb Zubaydah pilgrim road, made it a natural point for such a stronghold.'
+      ],
+      highlights: ['Six-towered black-basalt fortress-palace', 'Built in 1357 AH (1938 CE)', 'Covers approximately 14,850 m²'],
+      hours: { summary: 'Exteriors viewable anytime; interior access varies', details: [], note: 'Confirm current access locally.' },
+      tickets: { required: false, price: 'Free if accessible', how: ['Confirm current access locally.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Old Al-Muwayh, Al-Muwayh Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Harrat Kishb and the Al-Wahbah Crater, both within the same governorate.']
+    },
+    {
+      id: 'harrat-kishb-volcanic-field', name: 'Harrat Kishb Volcanic Field', nativeName: 'حرة كشب',
+      region: 'makkah', city: 'Al-Muwayh', categories: ['nature', 'heritage'],
+      coords: [22.916667, 41.233056],
+      tagline: 'A basalt plateau on the ancient Basra–Makkah pilgrim route, dotted with historic wells.',
+      overview: [
+        'Harrat Kishb is an extensive basalt lava plateau in northern Al-Muwayh Governorate, lying along the historic route that once connected Basra, in modern Iraq, to Makkah — a route used by pilgrims travelling the long overland journey from Mesopotamia.',
+        'Scattered across the harrat are the ancient wells of Hafar Kishb, which supplied water to caravans making this demanding crossing, and the field also contains the geologically remarkable Al-Wahbah Crater at its margin.'
+      ],
+      history: [
+        'The Basra–Makkah route was one of several major pilgrim roads converging on the holy city before modern transport, and water infrastructure like Hafar Kishb\'s wells was essential to making the crossing of this harsh volcanic terrain survivable for large caravans.',
+        'Harrat Kishb\'s volcanic landscape, combined with its documented role in pilgrim history, makes it significant both geologically and as a record of how medieval and early modern Hajj logistics were organised across the Arabian interior.'
+      ],
+      highlights: ['Ancient wells of Hafar Kishb', 'Position on the historic Basra–Makkah pilgrim route', 'Contains the Al-Wahbah Crater at its edge'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A 4x4 is recommended for the volcanic terrain.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'North Al-Muwayh Governorate.', transport: '4x4 recommended.' },
+      bestTime: 'Cooler months', duration: '1–2 hours',
+      dress: 'Casual, sturdy closed shoes.',
+      tips: ['Combine with the Al-Wahbah Crater, which sits within the same volcanic field.']
+    },
+    {
+      id: 'umm-al-doum-museum-darb-zubaydah', name: 'Umm Al-Doum Heritage Museum & Darb Zubaydah', nativeName: 'متحف أم الدوم ودرب زبيدة',
+      region: 'makkah', city: 'Al-Muwayh', categories: ['heritage'],
+      coords: [22.633188, 41.371641],
+      tagline: 'Nearly 400 artefacts beside a historic stop on the great Abbasid pilgrim road.',
+      overview: [
+        'The Umm Al-Doum Heritage Museum displays around 400 traditional artefacts documenting local life, alongside its location at a historic stopping point on Darb Zubaydah, the famous Abbasid-era pilgrim road connecting Kufa, in modern Iraq, to Makkah.',
+        'Darb Zubaydah, commissioned and developed under the patronage of Zubaydah bint Ja\'far — wife of the Abbasid Caliph Harun al-Rashid — was one of the most ambitious infrastructure projects of the early Islamic period, with wells, reservoirs, milestones and rest stations built across hundreds of kilometres of desert.'
+      ],
+      history: [
+        'Zubaydah famously funded extensive water engineering works along the pilgrim road bearing her name, reportedly spending vast sums to ensure safe passage and reliable water for the hundreds of thousands who made the Hajj journey from Iraq each year.',
+        'Umm Al-Doum\'s position as a stop along this route places the governorate within one of the most historically significant pilgrim infrastructure projects of the early Islamic world, alongside the Darb Zubaydah stations found further north and east.'
+      ],
+      religious: ['Darb Zubaydah carried enormous numbers of Hajj pilgrims for centuries, and stations like Umm Al-Doum were a crucial part of the infrastructure that made the pilgrimage survivable for travellers crossing vast desert distances.'],
+      highlights: ['Around 400 traditional artefacts', 'Historic stop on the Abbasid-era Darb Zubaydah pilgrim road', 'Connection to Zubaydah bint Ja\'far\'s famous infrastructure patronage'],
+      hours: { summary: 'Typically Sat – Thu, daytime hours', details: [], note: 'Confirm current hours locally.' },
+      tickets: { required: false, price: 'Free or small fee', how: ['Pay at the entrance if a fee applies.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Umm Al-Doum, Al-Muwayh Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Morning', duration: '45 minutes – 1 hour',
+      dress: 'Casual.',
+      tips: ['Combine with Birkat Wajrah and Birkat Al-Aqiq, both further stations on the same historic pilgrim road.']
+    },
+    {
+      id: 'darb-zubaydah-wadi-alaqiq-stations', name: 'Darb Zubaydah Water Stations of Wadi Al-Aqiq (Birkat Wajrah & Birkat Al-Aqiq)', nativeName: 'بركة الخرابة وبركة العقيق (غمرة)',
+      region: 'makkah', city: 'Al-Muwayh', categories: ['heritage', 'archaeology'],
+      coords: [22.194987, 40.834234],
+      tagline: 'Two Abbasid-era reservoirs engineered for Hajj caravans on the Kufa–Makkah road.',
+      overview: [
+        'In the Wadi Al-Aqiq corridor between Taif and Al-Muwayh, two large circular reservoirs — Birkat Wajrah (also known as Birkat Al-Khurabah) and Birkat Al-Aqiq at Ghamrah — survive as some of the most substantial surviving water infrastructure of Darb Zubaydah, the great Abbasid-era pilgrim road from Kufa to Makkah.',
+        'Birkat Wajrah, dated to the 2nd century AH (8th century CE), combines a reservoir with underground channels and an attached palace; Birkat Al-Aqiq is a 50-metre square reservoir from the same period, built alongside an ancient mosque to serve pilgrims resting at this stage of their journey.'
+      ],
+      history: [
+        'Darb Zubaydah required engineering on an immense scale to support the Hajj caravans travelling overland from Iraq, including reservoirs like these designed to capture and store seasonal floodwater for use by thousands of pilgrims, their animals and accompanying traders.',
+        'The underground channels feeding Birkat Wajrah reflect sophisticated water-management techniques, directing flow from the surrounding wadi into controlled storage rather than relying on unpredictable surface collection alone.'
+      ],
+      religious: ['As stations on the pilgrim road from Kufa to Makkah, these reservoirs supported the physical journey of countless Hajj pilgrims across the early Islamic centuries, making them part of the tangible infrastructure behind one of Islam\'s five pillars.'],
+      highlights: ['Birkat Wajrah — 8th-century reservoir with underground channels and a palace', 'Birkat Al-Aqiq — 50 m square Abbasid-era reservoir with an ancient mosque', 'Major surviving infrastructure of the historic Darb Zubaydah pilgrim road'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Wadi Al-Aqiq, Taif–Al-Muwayh corridor.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes – 1 hour for both',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Umm Al-Doum Heritage Museum to see artefacts from the same Darb Zubaydah route.']
     },
 
     /* ======================= ROUND 4: MADINAH PROVINCE ======================= */
