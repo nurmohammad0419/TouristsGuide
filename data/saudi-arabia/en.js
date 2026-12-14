@@ -587,10 +587,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'riyadh', city: 'Shaqra', categories: ['heritage'],
       coords: [25.3391, 45.1786], wiki: 'https://en.wikipedia.org/wiki/Ushaiger',
       tagline: 'A beautifully preserved Najdi mud-brick village.',
-      overview: ['Ushaiger is a traditional village of mud-brick homes, mosques and palm gardens around 200 km north-west of Riyadh, with a small private museum and family-run guesthouses.'],
+      overview: [
+        'Ushaiger is a traditional village of mud-brick homes, mosques and palm gardens around 200 km north-west of Riyadh, with a small private museum and family-run guesthouses.',
+        'The village\'s main heritage museum, Al Salem Museum, holds a private collection of several thousand rare artefacts and is one of the most visited stops in the village. Ushaiger also has more than three historic mosques, some over 700 years old, around its central souq.'
+      ],
       history: ['Settled for more than 1,500 years, Ushaiger was a centre of learning and trade in Najd and produced many scholars and judges.'],
       religious: ['The village is known for its historic mosques and its tradition of religious scholarship in Najd.'],
-      highlights: ['Old mosques and towers', 'Heritage museum', 'Palm farms', 'Traditional lunch with local families'],
+      highlights: ['Old mosques and towers', 'Al Salem Museum', 'Palm farms', 'Traditional lunch with local families'],
       hours: { summary: 'Daily, daytime', details: [], note: '' },
       tickets: { required: false, price: 'Free (museum small fee)', how: ['No booking needed.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 2.5 hours from Riyadh via Highway 535 towards Shaqra.', transport: 'Car or day tour.' },
@@ -1789,10 +1792,14 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'riyadh', city: 'Shaqra', categories: ['heritage'],
       coords: [25.2480, 45.2500], wiki: 'https://en.wikipedia.org/wiki/Shaqra',
       tagline: 'A restored mud-brick town in the heart of Najd.',
-      overview: ['Shaqra\'s historic quarter has restored mud-brick houses, walls, watchtowers and a heritage souq, with cafés in traditional buildings.'],
+      overview: [
+        'Shaqra\'s historic quarter has restored mud-brick houses, walls, watchtowers and a heritage souq, with cafés in traditional buildings.',
+        'The old town\'s defences include an older wall from 1817 and a newer one from 1901, three main gates and watchtowers to the north, south and at Al-Sayeh. The century-old Souq Hlewa was the region\'s main trading centre and now houses a free museum and traditional shops, while the separate Shaqra Heritage Museum displays old copperware, weapons, coins and Najdi household items.',
+        'In the Al-Husseini quarter, the Al-Husseini Mosque (over 250 years old) and the Sudairah Mosque (built 1358 AH) stand alongside the traditional Al-Jumaih and Al-Isa houses, and the Shaqra Old Mosque, between Souq Al-Majlis and Souq Hlewa, is the town\'s oldest. East of the old town, the historic Al-Humaydiyah Well and the Wadi Al-Rimah Dam (built 1390 AH) supplied the town\'s water.'
+      ],
       history: ['Shaqra was historically the capital of the Al-Washm region and an important stop on the old caravan route across Najd.'],
-      religious: null,
-      highlights: ['Restored houses', 'Watchtowers', 'Heritage souq'],
+      religious: ['The Al-Husseini Mosque and the Sudairah Mosque are historic places of worship within the old town, alongside the Shaqra Old Mosque.'],
+      highlights: ['Restored houses', 'Watchtowers and the 1817/1901 town walls', 'Souq Hlewa heritage market and museum', 'Shaqra Heritage Museum', 'Al-Husseini quarter\'s historic mosques and houses', 'Al-Humaydiyah Well and Wadi Al-Rimah Dam'],
       hours: { summary: 'Daily, daytime and evening', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 2.5 hours north-west of Riyadh.', transport: 'Car.' },
@@ -7360,6 +7367,46 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '1–2 hours',
       dress: 'Modest, casual dress.',
       tips: ['Combine with At-Turaif and Bujairi Terrace, both within the same governorate.', 'Ask locally before approaching any private houses or gardens.']
+    },
+    {
+      id: 'subaie-heritage-house', name: 'Subaie Heritage House (Bayt Al-Mal)', nativeName: 'قصر السبيعي (بيت المال)',
+      region: 'riyadh', city: 'Shaqra', categories: ['heritage'],
+      approx: true, coords: [25.253, 45.253], wiki: '',
+      tagline: 'A two-storey Najdi palace where King Abdulaziz once stayed on the road to Makkah.',
+      overview: [
+        'The Subaie Heritage House, known locally as Bayt Al-Mal, is a restored two-storey mud-brick palace in the An-Nakheel area of Shaqra\'s old town.',
+        'King Abdulaziz Al Saud is said to have stayed at the house during journeys from Riyadh to Makkah that passed through Shaqra, giving it a place in the town\'s royal history alongside its Najdi architecture.'
+      ],
+      history: [
+        'Bayt Al-Mal (literally "the treasury house") served an administrative role in old Shaqra, and its association with King Abdulaziz\'s travels to Makkah dates it firmly to the early 20th century, during the unification of Saudi Arabia.'
+      ],
+      religious: null,
+      highlights: ['Two-storey restored Najdi palace', 'Associated with King Abdulaziz\'s journeys to Makkah', 'Traditional An-Nakheel quarter setting'],
+      hours: { summary: 'Check locally for current opening times', details: [], note: 'A heritage building without widely published fixed hours.' },
+      tickets: { required: 'partial', price: 'Free or a small fee', how: ['Visit as part of a walk through Shaqra\'s old town.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'In the An-Nakheel area of Shaqra old town, about 2.5 hours north-west of Riyadh.', transport: 'Car; walkable from the rest of Shaqra\'s heritage quarter.' },
+      bestTime: 'November – March', duration: '30–45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with Shaqra Old Town and Ushaiger on the same day.']
+    },
+    {
+      id: 'shaqra-overlook', name: 'Shaqra Overlook (Matall Shaqra)', nativeName: 'مطل شقراء',
+      region: 'riyadh', city: 'Shaqra', categories: ['nature'],
+      coords: [25.2364, 45.2609], wiki: '',
+      tagline: 'A panoramic viewpoint over Shaqra town and the surrounding Najdi plateau.',
+      overview: [
+        'Matall Shaqra is a viewpoint on the edge of town giving a panoramic view across Shaqra\'s old mud-brick quarter and the flat plateau landscape of the Al-Washm region beyond it.',
+        'It is a popular spot for photos, especially around sunset when the light picks out the old town\'s walls and towers.'
+      ],
+      history: ['The overlook has no built history of its own, but it looks directly over the historic Shaqra Old Town that it is named for.'],
+      religious: null,
+      highlights: ['Panoramic view over Shaqra\'s old town', 'Sunset photography', 'Views across the Al-Washm plateau'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'Best visited in the late afternoon for light and cooler temperatures.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'On the edge of Shaqra town, about 2.5 hours north-west of Riyadh.', transport: 'Car.' },
+      bestTime: 'November – March, late afternoon', duration: '30 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with Shaqra Old Town — the view works best as a last stop before or after exploring it.']
     },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
