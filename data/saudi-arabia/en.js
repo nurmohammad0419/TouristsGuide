@@ -4629,10 +4629,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'asir', city: 'Al-Namas', categories: ['nature', 'heritage'],
       coords: [19.1200, 42.1300], wiki: 'https://en.wikipedia.org/wiki/Al-Namas',
       tagline: 'A cool mountain town with stone villages and cliff views.',
-      overview: ['Al-Namas sits at about 2,600 m in northern Asir. Traditional stone fortress-houses, juniper forests and cliff-edge viewpoints over the Tihama make it a summer favourite.'],
-      history: ['A historic centre of the Bani Shehr tribes with old fortified villages and a heritage museum.'],
+      overview: ['Al-Namas sits at about 2,600 m in northern Asir. Traditional stone fortress-houses, juniper forests and cliff-edge viewpoints over the Tihama make it a summer favourite. Within the town, the Al-Namas Heritage Village (also known as Al-Zuharah) preserves one of the better-kept clusters of original stone fortress-houses, while the An-Namas Museum displays local costumes, weapons and household items documenting Bani Shehr tribal life.'],
+      history: ['A historic centre of the Bani Shehr tribes with old fortified villages, documented today through the An-Namas Museum and the preserved Al-Zuharah quarter.'],
       religious: null,
-      highlights: ['Al-Namas museum', 'Cliff viewpoints', 'Stone villages'],
+      highlights: ['An-Namas Museum', 'Al-Namas Heritage Village (Al-Zuharah)', 'Cliff viewpoints', 'Stone villages'],
       hours: { summary: 'Open at all times', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Abha (AHB) or Al-Bahah (ABT)', road: 'About 2.5 hours north of Abha.', transport: 'Car.' },
@@ -11259,6 +11259,83 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Abha International (AHB)', road: 'Around Al-Birk town.', transport: 'Car; a local guide helps locate the rock inscriptions.' },
       bestTime: 'October – April', duration: 'Half a day for all three', dress: 'Sturdy shoes, sun protection.', tips: ['Combine with Al-Birk Beaches, the historic wall and the Abu Bakr Al-Siddiq Mosque for a full day in Al-Birk.']
+    },
+    {
+      id: 'an-namas-historic-palaces', name: 'Historic Palaces of An-Namas (Al-Ulayyan, Al-Asabilah, Al-Tharban & Mushrif)', nativeName: 'قصور النماص التاريخية',
+      region: 'asir', city: 'Al-Namas', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [19.1300, 42.1400],
+      tagline: 'Four fortified family palaces from An-Namas\'s pre-unification tribal era.',
+      overview: [
+        'Al-Ulayyan Palace stands at the centre of its own small heritage village, a fortified multi-storey stone residence typical of the Bani Shehr tribal architecture found across the An-Namas highlands.',
+        'Al-Asabilah Palaces (a cluster of related fortified houses) and Al-Tharban Palace are further family residences of the same tower-house style, each built by a leading local family as both home and defensive stronghold.',
+        'Mushrif Palace, named for its elevated, "overlooking" position (mushrif, "one who looks out"), completes the group, standing on high ground with views across the surrounding terraces — a common siting choice for Asiri palaces built for both prestige and observation.'
+      ],
+      history: ['These four palaces date from the period before Saudi central administration reached An-Namas in the 1920s, when the area\'s leading Bani Shehr families each maintained their own fortified stone residence, reflecting a decentralised pattern of local authority typical of highland Asir.'],
+      religious: null,
+      highlights: ['Al-Ulayyan Palace & Heritage Village', 'Al-Asabilah Palaces', 'Al-Tharban Palace', 'Mushrif Palace'],
+      hours: { summary: 'Exteriors viewable at any time; interior access varies', details: [], note: '' },
+      tickets: { required: false, price: 'Free (exterior)', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha (AHB) or Al-Bahah (ABT)', road: 'Within An-Namas governorate.', transport: 'Car; plan short drives between each palace.' },
+      bestTime: 'June – September', duration: 'Half a day for all four', dress: 'Light jacket, modest clothes.', tips: ['Combine with the An-Namas Museum and Al-Namas Heritage Village in the main town.']
+    },
+    {
+      id: 'an-namas-heritage-villages', name: 'Heritage Villages of An-Namas (Al-Jahwah, Al-Niyayh & Rabou\' Al-Sarw)', nativeName: 'قرى النماص التراثية',
+      region: 'asir', city: 'Al-Namas', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [19.1100, 42.1500],
+      tagline: 'Three outlying stone villages in the An-Namas highlands.',
+      overview: [
+        'Al-Jahwah Heritage Village is paired with its own archaeological site, preserving both standing stone houses and earlier traces of settlement in the same location.',
+        'Al-Niyayh Historic Village and Rabou\' Al-Sarw Heritage Village are further stone-built mountain settlements in An-Namas governorate, each reflecting the terraced-farming, tower-house pattern of the wider Sarawat highlands, and together with Al-Jahwah showing how settlement in An-Namas was spread across a number of separate hillside villages rather than concentrated in the main town.'
+      ],
+      history: ['Like the fortified palaces of An-Namas, these villages were largely self-sufficient farming settlements before the mid-20th century, each built on defensible high ground with terraced slopes for cultivation.'],
+      religious: null,
+      highlights: ['Al-Jahwah Heritage Village & Archaeological Site', 'Al-Niyayh Historic Village', 'Rabou\' Al-Sarw Heritage Village'],
+      hours: { summary: 'Daylight hours', details: [], note: 'Villages are spread across the governorate, not walkable together.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha (AHB) or Al-Bahah (ABT)', road: 'Within An-Namas governorate.', transport: 'Car; a local guide helps locate each village.' },
+      bestTime: 'June – September', duration: 'Half a day for several villages', dress: 'Light jacket, sturdy shoes.', tips: ['Combine with the An-Namas historic palaces.']
+    },
+    {
+      id: 'akisah-heritage-mosque', name: 'Akisah Heritage Mosque, An-Namas', nativeName: 'مسجد عكيسة التراثي',
+      region: 'asir', city: 'Al-Namas', categories: ['heritage', 'religious'], approx: true,
+      coords: [19.1250, 42.1250],
+      tagline: 'A historic stone mosque serving An-Namas\'s highland community.',
+      overview: ['Akisah Heritage Mosque is one of An-Namas governorate\'s older mosques, built in the local stone tradition and still serving as an active place of worship for the surrounding community.'],
+      history: ['Like similar historic mosques across Asir, Akisah predates the governorate\'s modern development and has remained in continuous use, anchoring its local village community.'],
+      religious: ['An active mosque; dress and behave respectfully, and visit outside prayer times if you wish to view the building without disrupting worship.'],
+      highlights: ['Historic stone mosque architecture', 'Active place of worship'],
+      hours: { summary: 'Open for prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha (AHB) or Al-Bahah (ABT)', road: 'Within An-Namas governorate.', transport: 'Car.' },
+      bestTime: 'June – September', duration: '30 minutes', dress: 'Modest, conservative clothing.', tips: ['Combine with the nearby An-Namas heritage villages.']
+    },
+    {
+      id: 'mashniyah-fort', name: 'Mashniyah Fort, An-Namas', nativeName: 'حصن مشنية',
+      region: 'asir', city: 'Al-Namas', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [19.1150, 42.1350],
+      tagline: 'A defensive fort watching over An-Namas\'s highland terraces.',
+      overview: ['Mashniyah Fort is a stone defensive structure in An-Namas governorate, built on elevated ground to watch over the surrounding farming terraces and approach routes, in the same tradition as the region\'s fortified palaces.'],
+      history: ['Like the forts found throughout highland Asir, Mashniyah dates from the pre-unification era when local communities needed to defend their land and water sources from raiding.'],
+      religious: null,
+      highlights: ['Hilltop defensive fort', 'Views over the terraces'],
+      hours: { summary: 'Exteriors viewable at any time', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Abha (AHB) or Al-Bahah (ABT)', road: 'Within An-Namas governorate.', transport: 'Car.' },
+      bestTime: 'June – September', duration: '45 minutes', dress: 'Light jacket, sturdy shoes.', tips: ['Combine with the An-Namas historic palaces.']
+    },
+    {
+      id: 'al-yahya-museum-industrial', name: 'Al-Yahya Heritage Museum & Industrial Complex, An-Namas', nativeName: 'متحف ومجمع اليحيى الصناعي التراثي',
+      region: 'asir', city: 'Al-Namas', categories: ['heritage'], approx: true,
+      coords: [19.1350, 42.1150],
+      tagline: 'A family museum paired with early industrial heritage in An-Namas.',
+      overview: ['Al-Yahya Heritage Museum displays household and craft items from An-Namas, alongside an attached complex documenting some of the governorate\'s earlier small-scale industrial activity — an unusual combination among Asir\'s mostly household-focused private museums.'],
+      history: ['The site reflects both the common Asiri tradition of family heritage collections and the more specific history of small industry and workshops that developed in An-Namas as the area modernised through the later 20th century.'],
+      religious: null,
+      highlights: ['Al-Yahya family heritage collection', 'Early industrial complex exhibits'],
+      hours: { summary: 'Visiting hours vary — check or call ahead', details: [], note: '' },
+      tickets: { required: false, price: 'Often free or a small donation', how: ['Contact ahead where possible.'], links: [] },
+      gettingThere: { airport: 'Abha (AHB) or Al-Bahah (ABT)', road: 'Within An-Namas governorate.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Combine with the An-Namas Museum in the main town.']
     }
   ]
 });
