@@ -3266,10 +3266,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'riyadh', city: 'Al-Ghat', categories: ['heritage'],
       coords: [26.0286, 44.9508], wiki: 'https://en.wikipedia.org/wiki/Al-Ghat',
       tagline: 'A beautifully preserved Najdi village under a dramatic escarpment.',
-      overview: ['Al-Ghat\'s old town is a large mud-brick village beneath the cliffs of the Tuwaiq escarpment, with restored houses, a museum, mosques and palm groves.'],
+      overview: [
+        'Al-Ghat\'s old town, also known as "the Old Deira," is a large mud-brick village beneath the cliffs of the Tuwaiq escarpment, with restored houses, a museum, mosques and palm groves.',
+        'Dating from the late 11th century AH, the village stretches about 1.5 km along Wadi Al-Ghat and preserves an old souq and historic wells alongside its houses. In 2011 it won the UNWTO Ulysses Award in recognition of its restoration.'
+      ],
       history: ['A historic town on the routes of northern Najd; the restored village was developed as a heritage destination.'],
       religious: null,
-      highlights: ['Old village alleys', 'Escarpment views', 'Heritage museum'],
+      highlights: ['Old village alleys', 'Escarpment views', 'Heritage museum', 'Historic souq and wells', 'UNWTO Ulysses Award (2011)'],
       hours: { summary: 'Daytime', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 3 hours north-west of Riyadh.', transport: 'Car.' },
@@ -7407,6 +7410,159 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March, late afternoon', duration: '30 minutes',
       dress: 'Modest, casual dress.',
       tips: ['Combine with Shaqra Old Town — the view works best as a last stop before or after exploring it.']
+    },
+    {
+      id: 'al-ghat-museum-emarah-palace', name: 'Al-Ghat Museum (Al-Emarah Palace)', nativeName: 'متحف الغاط / قصر الإمارة التراثي',
+      region: 'riyadh', city: 'Al-Ghat', categories: ['heritage'],
+      coords: [26.0203, 45.0031], wiki: '',
+      tagline: 'A former prince\'s palace turned 50-room museum of Al-Ghat life.',
+      overview: [
+        'Al-Emarah Palace, the former residence of Prince Nasser bin Saad Al-Sudairi, has been converted into the Al-Ghat Museum, a 50-room collection covering the social history and heritage of the town and its people.',
+        'It stands within the Old Deira heritage village, a short walk from Al-Ghat\'s old mosques.'
+      ],
+      history: ['The palace served as the governor\'s residence before its later conversion into a dedicated heritage museum documenting Al-Ghat\'s traditional way of life.'],
+      religious: null,
+      highlights: ['50 rooms of Najdi heritage displays', 'Former residence of Prince Nasser bin Saad Al-Sudairi', 'Within the Old Deira heritage village'],
+      hours: { summary: 'Check locally for current opening times', details: [], note: 'A heritage museum without widely published fixed hours.' },
+      tickets: { required: 'partial', price: 'Free or a small fee', how: ['Visit as part of a walk through the Old Deira heritage village.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'In Al-Ghat\'s Old Deira, about 3 hours north-west of Riyadh.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '45–60 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with Al-Ghat Heritage Village and the nearby old mosques.']
+    },
+    {
+      id: 'al-ghat-historic-mosques', name: 'Al-Oshaza Mosque & Al-Ghat Grand Mosque', nativeName: 'مسجد العوشزة وجامع الغاط القديم',
+      region: 'riyadh', city: 'Al-Ghat', categories: ['religious', 'heritage'],
+      coords: [26.0202, 45.0012], wiki: '',
+      tagline: 'Al-Ghat\'s oldest mosques, standing side by side in the Old Deira.',
+      overview: [
+        'Al-Oshaza Mosque, built in the 15th century CE, is Al-Ghat\'s oldest surviving mosque, standing immediately beside the Old Deira heritage village.',
+        'Next to it stands the old Al-Ghat Grand Mosque, the town\'s historic main congregational mosque, forming a pair of historic places of worship at the heart of the old town.'
+      ],
+      history: ['Both mosques belong to Al-Ghat\'s old town and reflect the long religious life of the settlement alongside its residential mud-brick architecture.'],
+      religious: ['Al-Oshaza Mosque is Al-Ghat\'s oldest mosque, dating to the 15th century CE, and stands beside the town\'s historic Grand Mosque.'],
+      highlights: ['Al-Oshaza Mosque (15th century CE)', 'Al-Ghat\'s historic Grand Mosque', 'Set within the Old Deira heritage village'],
+      hours: { summary: 'Viewable from outside; open to worshippers at prayer times', details: [], note: 'Respect prayer times and dress modestly when visiting.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'In Al-Ghat\'s Old Deira, about 3 hours north-west of Riyadh.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '20–30 minutes',
+      dress: 'Modest clothing — these are active places of worship.',
+      tips: ['Combine with Al-Ghat Heritage Village and Al-Emarah Palace museum, both close by.']
+    },
+    {
+      id: 'al-ghat-historical-trail', name: 'Al-Ghat Historical Trail', nativeName: 'مسار الغاط التاريخي',
+      region: 'riyadh', city: 'Al-Ghat', categories: ['heritage', 'nature'],
+      coords: [26.0198, 45.0045], wiki: '',
+      tagline: 'A walking and hiking trail from the old village up to a hilltop watchtower.',
+      overview: [
+        'The Al-Ghat Historical Trail runs through the Old Deira heritage village and climbs to a watchtower on the hilltop above, combining heritage walking with a short hike and a view over the old town.'
+      ],
+      history: ['Watchtowers on the hills above Najdi villages were traditionally used to watch over the settlement and its approaches; the one at the end of this trail overlooks Al-Ghat\'s old town.'],
+      religious: null,
+      highlights: ['Walk through the Old Deira heritage village', 'Short hike to a hilltop watchtower', 'Views over Al-Ghat\'s old town'],
+      hours: { summary: 'Open daily, daylight hours', details: [], note: 'The hilltop section involves a short, uneven climb.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Starting point in Al-Ghat\'s Old Deira, about 3 hours north-west of Riyadh.', transport: 'Car to the trailhead, then on foot.' },
+      bestTime: 'November – March, morning or late afternoon', duration: '1–1.5 hours',
+      dress: 'Sturdy shoes, modest clothing, sun protection.',
+      tips: ['Combine with the rest of Al-Ghat\'s Old Deira heritage sites.', 'Take water for the hilltop climb.']
+    },
+    {
+      id: 'al-rahmania-library', name: 'Al-Rahmania Public Library', nativeName: 'مكتبة الرحمانية العامة',
+      region: 'riyadh', city: 'Al-Ghat', categories: ['heritage'],
+      coords: [26.0209, 44.9633], wiki: '',
+      tagline: 'A library preserving rare manuscripts nearly 450 years old.',
+      overview: [
+        'Dar Al-Rahmaniah, the Al-Rahmania Public Library, holds a rich collection of rare manuscripts and historic documents relating to Al-Ghat, some dating back roughly 450 years (around 1000 AH).'
+      ],
+      history: ['The library preserves written records of Al-Ghat\'s history and scholarship stretching back centuries, making it a resource for researchers into Najdi local history.'],
+      religious: null,
+      highlights: ['Manuscripts and documents nearly 450 years old', 'Records of Al-Ghat\'s local history'],
+      hours: { summary: 'Check locally for current opening times', details: [], note: 'A cultural library and research resource rather than a staffed tourist site.' },
+      tickets: { required: false, price: 'Free', how: ['Contact locally to arrange a visit.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'In Al-Ghat, about 3 hours north-west of Riyadh.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '30–45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Of most interest to those researching Najdi or Al-Ghat local history.']
+    },
+    {
+      id: 'al-ghat-escarpment-landmarks', name: 'Tal\'at Al-Ghat & the Tuwaiq Peaks', nativeName: 'طلعة الغاط وخشم العرنية والشاش',
+      region: 'riyadh', city: 'Al-Ghat', categories: ['nature', 'heritage'],
+      coords: [26.0286, 44.9444], wiki: '',
+      tagline: 'A historic mountain pass and two Tuwaiq peaks celebrated in Najdi poetry.',
+      overview: [
+        'Tal\'at Al-Ghat (also called Nazlat Al-Ghat) is a historic pass through the Tuwaiq escarpment that has long linked the Riyadh and Al-Qassim regions.',
+        'Nearby rise Khashm Al-Araniyah and Khashm Al-Shash, two well-known Tuwaiq peaks around Al-Ghat that feature by name in traditional Najdi poetry.'
+      ],
+      history: ['Mountain passes like Tal\'at Al-Ghat were the practical routes by which travellers and caravans crossed the Tuwaiq escarpment between Najd\'s regions before modern roads, and the distinctive peaks around them entered local oral tradition and verse.'],
+      religious: null,
+      highlights: ['Tal\'at Al-Ghat historic mountain pass', 'Khashm Al-Araniyah and Khashm Al-Shash peaks', 'Scenery associated with traditional Najdi poetry'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An outdoor escarpment landscape with no staffed facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'On the Tuwaiq escarpment around Al-Ghat, about 3 hours north-west of Riyadh.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Good combined with the Al-Ghat Historical Trail for escarpment views.']
+    },
+    {
+      id: 'al-ghat-national-park', name: 'Al-Ghat National Park', nativeName: 'متنزه الغاط الوطني',
+      region: 'riyadh', city: 'Al-Ghat', categories: ['nature'],
+      coords: [25.9624, 45.0352], wiki: '',
+      tagline: 'A 25 sq km park of hills and valleys with tens of thousands of acacia and sidr trees.',
+      overview: [
+        'Al-Ghat National Park covers about 25 square kilometres of hills and valleys south of the town, home to an estimated 30,000 acacia and sidr trees.',
+        'It is a natural retreat for walking and picnicking within easy reach of Al-Ghat\'s heritage sites.'
+      ],
+      history: ['The park protects a stretch of the natural desert valley landscape around Al-Ghat and its established acacia and sidr woodland.'],
+      religious: null,
+      highlights: ['25 sq km of hills and valleys', 'An estimated 30,000 acacia and sidr trees', 'Walking and picnicking'],
+      hours: { summary: 'Open daily, daylight hours', details: [], note: 'A natural park with limited or no staffed facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'South of Al-Ghat town, about 3 hours north-west of Riyadh.', transport: 'Car.' },
+      bestTime: 'November – March, especially after rain', duration: '1–2 hours',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Bring water and shade, as facilities are limited.', 'Best after winter rain, when the valleys are greenest.']
+    },
+    {
+      id: 'al-quwayrah-bir-al-hutayah', name: 'Al-Quwayrah Thamudic Inscriptions & Bi\'r Al-Hutay\'ah', nativeName: 'آثار القويرة والنقوش الثمودية وبئر الحطيئة',
+      region: 'riyadh', city: 'Al-Ghat', categories: ['archaeology'],
+      approx: true, coords: [25.95, 45.08], wiki: '',
+      tagline: 'Thamudic inscriptions, Paleolithic tools and a well named for a famous Arab poet.',
+      overview: [
+        'On the banks of Wadi Marakh, about 10 km south-east of Old Al-Ghat, the Al-Quwayrah archaeological site preserves Thamudic inscriptions dated from around 900 BCE to 400 CE, Middle Paleolithic stone tools roughly 80,000 years old, and circular stone burial cairns.',
+        'Nearby, on the wadi\'s east bank close to the inscriptions, Bi\'r Al-Hutay\'ah is a roughly 1,400-year-old well and settlement ruin named after Al-Hutay\'ah, a well-known pre-Islamic and early Islamic-era Arab poet.'
+      ],
+      history: [
+        'The Thamudic inscriptions and Paleolithic tools at Al-Quwayrah place human presence in this part of Najd across an immense span of time, from the deep prehistoric past through to the pre-Islamic Thamudic period.',
+        'Bi\'r Al-Hutay\'ah\'s association with the poet Al-Hutay\'ah, active in the 7th century CE, ties the site to the literary history of early Islamic Arabia.'
+      ],
+      religious: null,
+      highlights: ['Thamudic inscriptions (c. 900 BCE – 400 CE)', 'Middle Paleolithic stone tools (c. 80,000 years old)', 'Circular stone burial cairns', 'Bi\'r Al-Hutay\'ah, a well linked to the poet Al-Hutay\'ah'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unstaffed archaeological site — avoid disturbing inscriptions or artefacts.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'In Wadi Marakh, about 10 km south-east of Old Al-Ghat.', transport: 'A car (preferably 4x4) is needed — there is no public transport.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Do not touch or move inscriptions, tools or cairns — they are irreplaceable.', 'A local guide or 4x4 is recommended for the wadi approach.']
+    },
+    {
+      id: 'mughayran-castle', name: 'Mughayran Castle', nativeName: 'قلعة مغيران',
+      region: 'riyadh', city: 'Al-Ghat', categories: ['archaeology', 'heritage'],
+      approx: true, coords: [26.00, 44.93], wiki: '',
+      tagline: 'Fortress ruins over 400 years old, where ancient silver coins have been found.',
+      overview: [
+        'Mughayran Castle is a ruined fortress near Wadi Aba Al-Salabikh, about 3 km south-west of modern Al-Ghat, with remains more than 400 years old.',
+        'Ancient silver coins have been recovered at the site, pointing to its historical use and the trade or wealth once associated with it.'
+      ],
+      history: ['Fortresses like Mughayran Castle served defensive and administrative roles in old Najd, and the silver coins found here are physical evidence of the site\'s long history.'],
+      religious: null,
+      highlights: ['Fortress ruins over 400 years old', 'Ancient silver coins found at the site', 'Near Wadi Aba Al-Salabikh'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'Unrestored ruins — walls are fragile and unfenced.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 3 km south-west of modern Al-Ghat.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '30–45 minutes',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Do not climb on the ruined walls — they are unstable.', 'Combine with Al-Ghat\'s Old Deira heritage sites on the same day.']
     },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
