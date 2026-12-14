@@ -5360,11 +5360,12 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'rawdat-al-khararah', name: 'Rawdat Al-Khararah (Al-Kharrarah National Park)', nativeName: 'روضة الخرارة',
-      region: 'riyadh', city: 'Al-Muzahmiyyah', categories: ['nature'], approx: true,
-      coords: [24.4200, 46.1700],
+      region: 'riyadh', city: 'Al-Muzahmiyyah', categories: ['nature'],
+      coords: [24.4071, 46.2462],
       tagline: 'A rain-fed desert lake among red dunes, west of Riyadh.',
       overview: [
         'Al-Kharrarah National Park, south of Al-Muzahmiyyah governorate, holds a shallow lake that forms when seasonal rain collects among the dunes near the Tuwaiq escarpment. In a wet winter the still water, red sand and green scrub make for some of the most photographed desert scenery near the capital.',
+        'Rawdat Al-Khararah is surrounded on three sides by golden-red dunes and is said to take its name from "kharir," the murmuring sound of water running down from the surrounding hills after rain.',
         'In a dry spell the lake disappears entirely and only the dune landscape remains — so, like Riyadh\'s other rawdahs, a visit depends completely on recent rainfall.'
       ],
       history: ['The lake is a natural, rain-dependent feature rather than a man-made one; local volunteer groups have run clean-up campaigns to protect it from littering as it has become more popular.'],
@@ -7713,6 +7714,95 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '1 hour',
       dress: 'Sturdy shoes, sun protection.',
       tips: ['Of specialist interest to those following Arabia\'s prehistoric archaeology.', 'Leave all stone tools and artefacts in place.']
+    },
+    {
+      id: 'old-al-muzahmiyya-heritage-village', name: 'Old Al-Muzahmiyya & Qasr Al-Amir Abdullah Al-Tamami Mosque', nativeName: 'المزاحمية القديمة ومسجد قصر الأمير عبدالله التمامي',
+      region: 'riyadh', city: 'Al-Muzahmiyya', categories: ['heritage', 'religious'],
+      coords: [24.4878, 46.2911], wiki: '',
+      tagline: 'A Najdi mud village older than the 10th century AH, with its own palace mosque.',
+      overview: [
+        'Old Al-Muzahmiyya, north of King Abdulaziz Road, is a historic Najdi mud village predating the 10th century AH (roughly the 16th century CE), with stone foundations, tamarisk-wood roof beams and traditional "al-hosh" inner courtyards.',
+        'Remains of the village\'s old mosque and market survive alongside its houses, and the Qasr Al-Amir Abdullah Al-Tamami Mosque, attached to the old palace, is a distinctive feature of the site.'
+      ],
+      history: ['The village\'s pre-10th century AH origins and surviving stone-and-tamarisk construction make it one of the older documented Najdi settlements in the Riyadh region west of the capital.'],
+      religious: ['The Qasr Al-Amir Abdullah Al-Tamami Mosque, part of the old palace complex, is a historic place of worship within the village.'],
+      highlights: ['Stone foundations and tamarisk-wood roofing', 'Traditional "al-hosh" courtyards', 'Qasr Al-Amir Abdullah Al-Tamami Mosque', 'Remains of the old market'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage village — walls are fragile.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'North of King Abdulaziz Road, Al-Muzahmiyya governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Modest, casual dress; sturdy shoes.',
+      tips: ['Do not climb on the mud walls — they are fragile and part of the heritage.']
+    },
+    {
+      id: 'al-ghatghat-hijrah', name: 'Al-Ghatghat Historic Hijrah', nativeName: 'الغطغط',
+      region: 'riyadh', city: 'Al-Muzahmiyya', categories: ['heritage'],
+      approx: true, coords: [24.55, 46.10], wiki: '',
+      tagline: 'A 1913 Ikhwan settlement — the Otaibah tribe\'s first hijrah, and the second in the Third Saudi State.',
+      overview: ['Al-Ghatghat is a historic hijrah (settlement) founded in 1913, within Al-Muzahmiyya governorate. It was the first hijrah of the Otaibah tribe and the second hijrah established in the history of the Third Saudi State.'],
+      history: [
+        'Hijrahs were settlements founded in the early 20th century for Bedouin tribes adopting a settled, agricultural way of life under King Abdulaziz, forming the backbone of the Ikhwan movement that supported the unification of Saudi Arabia.',
+        'Al-Ghatghat\'s founding in 1913 and its status as the Otaibah tribe\'s first hijrah give it a specific place in the early organisation of that movement.'
+      ],
+      religious: ['Hijrah settlements like Al-Ghatghat were closely tied to the religious revivalist Ikhwan movement of the early 20th century.'],
+      highlights: ['Founded in 1913', 'The Otaibah tribe\'s first hijrah', 'The second hijrah of the Third Saudi State'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A historic settlement, still inhabited in parts — visit respectfully.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Within Al-Muzahmiyya governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '45–60 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Of particular interest to those following the history of the Ikhwan and the Third Saudi State.']
+    },
+    {
+      id: 'shaib-al-bulaydah', name: 'Sha\'ib Al-Bulaydah', nativeName: 'شعيب البليدة',
+      region: 'riyadh', city: 'Al-Muzahmiyya', categories: ['nature', 'heritage'],
+      approx: true, coords: [24.45, 46.30], wiki: '',
+      tagline: 'A valley with a high hill linked in local tradition to the legendary Zarqa Al-Yamama.',
+      overview: ['Sha\'ib Al-Bulaydah is a valley in Al-Muzahmiyya governorate with a notably high hill that, according to local tradition, was used by the legendary Zarqa Al-Yamama to keep watch over the surrounding country.'],
+      history: ['Zarqa Al-Yamama ("the blue-eyed woman of Al-Yamama") is a figure of pre-Islamic Arabian legend famed for extraordinarily sharp eyesight, said to have been able to spot approaching armies from great distances; local tradition in Al-Muzahmiyya associates this hill with her watch.'],
+      religious: null,
+      highlights: ['A high hill linked to the legend of Zarqa Al-Yamama', 'Valley scenery in Al-Muzahmiyya'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An outdoor valley and hill with no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Within Al-Muzahmiyya governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '45–60 minutes',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['A good stop for those interested in the folklore of pre-Islamic Najd.']
+    },
+    {
+      id: 'red-sand-dunes-muzahmiyya', name: 'Red Sand Dunes (Al-Muzahmiyya)', nativeName: 'الكثبان الرملية الحمراء',
+      region: 'riyadh', city: 'Al-Muzahmiyya', categories: ['nature'],
+      approx: true, coords: [24.35, 46.25], wiki: '',
+      tagline: 'Striking red dunes south of Al-Muzahmiyya, popular for desert camping and safaris.',
+      overview: ['South of Al-Muzahmiyya, a well-known stretch of red sand dunes is a popular destination for desert camping and off-road safaris, part of the same red-dune country that also surrounds nearby Rawdat Al-Khararah.'],
+      history: ['Red-tinted sand dunes are a distinctive feature of this part of Najd, long used by local Bedouin and more recently drawing recreational desert tourism from Riyadh.'],
+      religious: null,
+      highlights: ['Striking red-coloured dunes', 'Desert camping', 'Off-road safari driving'],
+      hours: { summary: 'Open at all times', details: [], note: 'No facilities — bring everything needed for camping or driving.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket — self-drive or join a tour operator.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'South of Al-Muzahmiyya town.', transport: 'A 4x4 is strongly recommended.' },
+      bestTime: 'November – March', duration: 'A few hours, or an overnight camp',
+      dress: 'Warm layers for the night, sun protection by day, shoes suited to sand.',
+      tips: ['Combine with Rawdat Al-Khararah, in the same red-dune area.', 'Travel with at least one other vehicle when off-roading in the dunes.']
+    },
+    {
+      id: 'rawdat-al-mahaliyah-furayshah', name: 'Rawdat Al-Mahaliyah & Muntazah Al-Furayshah', nativeName: 'روضة المحلية ومنتزه الفريشة ومسيعط',
+      region: 'riyadh', city: 'Al-Muzahmiyya', categories: ['nature'],
+      coords: [24.3908, 46.3470], wiki: '',
+      tagline: 'Tree-filled valleys and oases around Al-Muzahmiyya and the Tuwaiq foothills.',
+      overview: [
+        'Rawdat Al-Mahaliyah is a historic natural valley and oasis in Al-Muzahmiyya, with dense vegetation, red dunes and surrounding hills.',
+        'At the foot of the Tuwaiq escarpment, Muntazah Al-Furayshah and the nearby Musay\'it valley form another historic, tree-filled natural valley and park, giving the governorate a second green retreat in a different setting.'
+      ],
+      history: ['Rawdahs and wadi valleys like these have long provided seasonal grazing and greenery in an otherwise arid landscape, making them traditional gathering and resting places across Najd.'],
+      religious: null,
+      highlights: ['Rawdat Al-Mahaliyah\'s dense vegetation and red dunes', 'Muntazah Al-Furayshah at the Tuwaiq foothills', 'Musay\'it valley'],
+      hours: { summary: 'Open daily, daylight hours', details: [], note: 'Greenery and water depend on recent rainfall.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Within Al-Muzahmiyya governorate, including the Tuwaiq foothills area.', transport: 'A car, ideally with good clearance.' },
+      bestTime: 'November – March, especially after rain', duration: '1–2 hours',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Best visited after winter rain, when the valleys are greenest.']
     },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
