@@ -148,7 +148,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The town is closely associated with Hatim al-Tai, a pre-Islamic poet renowned across the Arab world for his generosity, and later became the seat of the Al Rashid dynasty, which ruled much of northern and central Arabia through the 19th century and was a major rival to the Al Saud before its defeat in 1921.',
         'Hail\'s incorporation into the growing Saudi state that year was an important step toward the unification completed in 1932.'
       ],
-      governorates: ['Hait', 'Baqaa', 'Shanan', 'Shamli', 'Sumairah', 'Sulaimi', 'Mawqaq', 'Ghazalah'] },
+      governorates: ['Hail', 'Hait', 'Baqaa', 'Shanan', 'Shamli', 'Sumairah', 'Sulaimi', 'Mawqaq', 'Ghazalah'] },
     { id: 'jazan', name: 'Jazan Province', nativeName: 'منطقة جازان', capital: 'Jazan', area: 11671, population: 1.4,
       description: 'The tropical south-west: coffee-growing Fayfa mountains, mango farms and the pristine Farasan Islands in the Red Sea.',
       history: [
@@ -6091,16 +6091,16 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-hutaymah-crater', name: 'Al-Hutaymah Volcanic Crater', nativeName: 'فوهة الهتيمة البركانية',
-      region: 'hail', city: 'Al-Shinan', categories: ['nature'],
+      region: 'hail', city: 'Al-Shanan', categories: ['nature'],
       coords: [26.9882, 42.2473],
       tagline: 'A huge volcanic crater east of the Salma Mountains, ringed by old lava flows.',
-      overview: ['Al-Hutaymah Crater, part of the Harrat Hutaymah alkali basalt field in Al-Shinan Governorate, is roughly 1.2 km across with reported depths of 110–130 m (sources vary). It sits east of the Salma Mountains, encircled by dark volcanic rock from ancient lava flows, and is promoted as a geological tourism destination with views from its rim.'],
+      overview: ['Al-Hutaymah Crater, part of the Harrat Hutaymah alkali basalt field in Al-Shanan Governorate, is roughly 1.2 km across with reported depths of 110–130 m (sources vary). It sits east of the Salma Mountains, encircled by dark volcanic rock from ancient lava flows, and is promoted as a geological tourism destination with views from its rim.'],
       history: ['Part of a wider volcanic field whose age and composition have been studied by USGS and other geological surveys.'],
       religious: null,
       highlights: ['Large volcanic crater', 'Rim viewpoint over the Salma Mountains', 'Dark basalt lava fields'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'Hail (HAS)', road: 'Al-Shinan Governorate, about 110 km SE of Hail.', transport: 'Car; 4x4 recommended for the final approach.' },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Al-Shanan Governorate, about 110 km SE of Hail.', transport: 'Car; 4x4 recommended for the final approach.' },
       bestTime: 'October – April', duration: '1 hour', dress: 'Sturdy shoes, sun protection.', tips: ['Combine with a wider Hail Province geology/desert trip.']
     },
     {
