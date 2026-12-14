@@ -6288,6 +6288,54 @@ TG.registerCountry('saudi-arabia', 'en', {
       gettingThere: { airport: 'Hail (HAS)', road: 'Central Hail city.', transport: 'Taxi.' },
       bestTime: 'Year-round', duration: '30 minutes', dress: 'Modest clothes.', tips: ['Combine with Qishlah Palace and A\'arif Fort on a central-Hail walking route.']
     },
+    {
+      id: 'baqaa-rock-art', name: 'Baqaa Rock Art Sites', nativeName: 'نقوش بقعاء الصخرية',
+      region: 'hail', city: 'Baqaa', categories: ['archaeology'],
+      approx: true, coords: [27.5000, 42.1000],
+      tagline: 'A scattered cluster of petroglyph hills and painted caves around Baqaa, from the Thamudic era to early Islam.',
+      overview: ['The desert around Baqaa, east of Hail, holds a dense scatter of rock-art and inscription sites, most within easy reach of each other for a combined desert excursion: Jabal Jildiyah (pre-Islamic Thamudic carvings, 26 km south of Baqaa), the Cave of Janin (a roughly 50 m prehistoric cave with hand-prints and human and animal figures alongside Thamudic script), Jibal al-Humaymiyah (camels, mountain goats and hunting scenes), Jabal al-Rumayminat (inscriptions along the old Hail–Baqaa caravan route), Bab al-Hallah (human and animal rock drawings) and Qaltat al-Zarqa al-Fawqa and Ghiran Sa\'dun (clear Thamudic inscriptions, the latter also carrying a 4th-century AH/10th-century CE early Islamic inscription alongside carvings roughly 2,500 years old).'],
+      history: ['Together these sites span from prehistoric and Thamudic rock art (some of it over two millennia old) through to early Islamic-period inscriptions, reflecting Baqaa\'s long use as a waypoint for travellers crossing this stretch of northern Najd.'],
+      religious: null,
+      highlights: ['Jabal Jildiyah', 'Cave of Janin (hand-prints, ~50 m cave)', 'Jibal al-Humaymiyah', 'Jabal al-Rumayminat (caravan-route inscriptions)', 'Bab al-Hallah', 'Qaltat al-Zarqa al-Fawqa & Ghiran Sa\'dun'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Scattered around Baqaa town, east of Hail.', transport: 'Car; a local guide is useful for finding specific panels.' },
+      bestTime: 'October – April', duration: 'Half a day for several sites', dress: 'Desert gear.', tips: ['The small Al-Salmiyah Museum in Baqaa town is worth a stop for local history and artefacts.', 'Do not touch or mark the rock panels.']
+    },
+    {
+      id: 'baqaa-darb-zubaydah', name: 'Zarud & Al-Ajfar — Baqaa\'s Darb Zubaydah Stations', nativeName: 'زرود والأجفر — محطات درب زبيدة في بقعاء',
+      region: 'hail', city: 'Baqaa', categories: ['archaeology', 'religious'], featured: true,
+      approx: true, coords: [27.3000, 42.0000],
+      tagline: 'Two Abbasid-era pilgrim-road stations with wells, a 5 km paved track and fort ruins.',
+      overview: [
+        'Baqaa Governorate holds two notable waypoints of Darb Zubaydah, the Abbasid-era pilgrimage and trade road linking Kufa in Iraq to Makkah. Zarud was a historic watering stop with wells used by caravans and pilgrims, and functioned as an Abbasid-period resting place along the route.',
+        'Al-Ajfar is a richer complex nearby, preserving an Abbasid-era reservoir, roughly 5 km of stone-paved road (rasif) built to ease the pilgrims\' passage through difficult terrain, and the ruins of a protective fort.'
+      ],
+      history: ['Both sites date to the Abbasid Caliphate\'s large-scale investment in the Hajj road infrastructure, the same programme associated with Queen Zubaydah, wife of Caliph Harun al-Rashid, whose name the route carries. Engineering such as the Al-Ajfar paved track reflects the deliberate effort to make the desert crossing safer and faster for pilgrims from Iraq.'],
+      religious: ['Both stations served Hajj pilgrims travelling from Iraq towards Makkah, part of the same charitable road-building tradition documented at Fayd and other Darb Zubaydah stations in Hail Province.'],
+      highlights: ['Zarud historic wells', 'Al-Ajfar Abbasid reservoir', '~5 km stone-paved pilgrim road (rasif)', 'Al-Ajfar fort ruins'],
+      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Baqaa Governorate.', transport: 'Car; 4x4 recommended for some tracks.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Desert gear.', tips: ['Combine with Fayd and other Darb Zubaydah sites elsewhere in Hail Province for a fuller picture of the pilgrim road.']
+    },
+    {
+      id: 'al-shanan-volcanic-villages', name: 'Volcanic Crater Villages of Al-Shanan', nativeName: 'قرى الشنان البركانية',
+      region: 'hail', city: 'Al-Shanan', categories: ['heritage', 'nature'],
+      approx: true, coords: [27.1000, 42.4000],
+      tagline: 'Old villages built inside dormant volcanic craters of the Salma range, plus a spring and a local museum.',
+      overview: [
+        'Al-Shanan Governorate, part of the volcanic Salma mountain range, is home to two historic villages built inside — or on the rim of — dormant volcanic craters: Old Al-Nu\'ay, a pre-Islamic-era mud settlement inside a crater, and Tabah, a similarly ancient mud village in another crater nearby. Al-Nu\'ay also holds Ain Antarah bin Shaddad, a spring and tomb traditionally associated with the pre-Islamic warrior-poet Antarah ibn Shaddad.',
+        'The governorate also has Ain al-Hamra, a historic natural spring at Jabal al-Hamra to the west, and the small Al-Shanan Governorate Museum, displaying regional archaeological and heritage items.'
+      ],
+      history: ['Both crater villages are attributed to the pre-Islamic period, taking advantage of the natural shelter and likely water retention of the old volcanic craters. The Antarah ibn Shaddad association at Al-Nu\'ay reflects the same tradition of linking pre-Islamic poet-warriors to specific springs and landmarks seen elsewhere in Hail Province with Hatim al-Tai.'],
+      religious: null,
+      highlights: ['Old Al-Nu\'ay village (inside a volcanic crater)', 'Tabah heritage village (inside a volcanic crater)', 'Ain Antarah bin Shaddad spring & tomb', 'Ain al-Hamra spring, Jabal al-Hamra', 'Al-Shanan Governorate Museum'],
+      hours: { summary: 'Open area, daylight hours; museum hours vary', details: [], note: '' },
+      tickets: { required: false, price: 'Free (villages); museum unconfirmed', how: ['Ask locally for museum access.'], links: [] },
+      gettingThere: { airport: 'Hail (HAS)', road: 'Al-Shanan Governorate.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Comfortable shoes.', tips: ['Combine with Fayd and Al-Hutaymah Crater for a fuller Al-Shanan Governorate day.']
+    },
 
     {
       id: 'jazan-archaeology-museum', name: 'Jazan Museum of Archaeology and Heritage', nativeName: 'متحف جازان للآثار والتراث',
