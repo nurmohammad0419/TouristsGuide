@@ -5643,15 +5643,15 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.1154, 47.2915],
       tagline: 'The landmark that marks the old farming capital of Najd.',
       overview: [
-        'The steel water tower on King Abdullah Road is Al-Kharj\'s most recognisable landmark, standing over a town that was the Kingdom\'s first large modern farming project.',
-        'Al-Kharj itself is the reason to come: the giant natural water pits (Ain Al-Dhila and the Al-Kharj sinkholes) that fed its agriculture, and the date and dairy farms around it.'
+        'The steel water tower on King Abdullah Road is Al-Kharj\'s most recognisable landmark, standing 105 metres tall over a town that was the Kingdom\'s first large modern farming project, with a rotating restaurant and panoramic viewing deck near its top.',
+        'Al-Kharj itself is the reason to come: the giant natural water pits (Ain Al-Dhila, also called Ain Al-Dila\' or Uyun Al-Saih, and the other Al-Kharj sinkholes) that fed its agriculture, and the date and dairy farms around it. Ain Al-Dhila\' is in fact an ancient karst sinkhole spring, once linked to the oasis by a traditional qanat canal system.'
       ],
       history: [
         'In the 1930s and 1940s King Abdulaziz developed Al-Kharj into the country\'s first mechanised farming scheme, drawing on the deep natural wells that had watered the oasis for centuries.',
         'The town remains one of Saudi Arabia\'s main agricultural centres.'
       ],
       religious: null,
-      highlights: ['The water tower itself', 'Al-Kharj natural water pits (Ain Al-Dhila)', 'Date farms and dairy country', 'Al-Kharj old quarter', 'An easy stop on the road south from Riyadh'],
+      highlights: ['The 105 m water tower with its rotating restaurant', 'Al-Kharj natural water pits (Ain Al-Dhila)', 'The ancient qanat canal system', 'Date farms and dairy country', 'Al-Kharj old quarter', 'An easy stop on the road south from Riyadh'],
       hours: { summary: 'The tower is a roadside landmark, visible at all times', details: [], note: 'The tower is not generally open to climb; the water pits are the real attraction.' },
       tickets: { required: false, price: 'Free', how: ['No ticket.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 80 km south-east of Riyadh on the Al-Kharj highway.', transport: 'Car or intercity bus from Riyadh.' },
@@ -6123,9 +6123,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The Tuwaiq escarpment\'s valleys have long provided water, shelter and defensible high ground for Najdi communities, and Qasr Mawan\'s forts reflect that same pattern of small fortified strongholds guarding a valley\'s approach.',
+        'One of the Qasr Mawan forts sits on a hilltop and preserves a defensive wall with distinctive semi-circular towers, a fortification style found elsewhere in the forts of the Tuwaiq escarpment.',
       ],
       religious: null,
-      highlights: ['Qasr Mawan\'s two historic forts', 'Tuwaiq escarpment valley scenery', 'The Mawan Hidden Canyon near Khubay', 'Marked hiking trails'],
+      highlights: ['Qasr Mawan\'s two historic forts', 'A hilltop fort wall with semi-circular towers', 'Tuwaiq escarpment valley scenery', 'The Mawan Hidden Canyon near Khubay', 'Marked hiking trails'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'An open valley and canyon with no facilities — hike with care on rocky terrain.' },
       tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 110 km south of Riyadh to Al-Dilam, then local roads west into Wadi Mawan.', transport: 'A car is essential, ideally with good ground clearance for the valley tracks.' },
@@ -7563,6 +7564,155 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '30–45 minutes',
       dress: 'Sturdy shoes, sun protection.',
       tips: ['Do not climb on the ruined walls — they are unstable.', 'Combine with Al-Ghat\'s Old Deira heritage sites on the same day.']
+    },
+    {
+      id: 'qasr-mushrif-al-saih', name: 'King Abdulaziz Historical Palace (Qasr Mushrif)', nativeName: 'قصر الملك عبدالعزيز التاريخي بالسيح',
+      region: 'riyadh', city: 'Al-Kharj', categories: ['heritage'],
+      coords: [24.1519, 47.2975], wiki: '',
+      tagline: 'A two-storey Najdi palace built by King Abdulaziz in 1940.',
+      overview: [
+        'Qasr Mushrif is a two-storey palace in Al-Aziziyyah, Al-Saih, built by King Abdulaziz Al Saud in 1940 (1359 AH) in a blend of Najdi and Islamic architectural styles.',
+        'It stands as one of several historic royal residences King Abdulaziz built across Al-Kharj\'s Al-Saih farming district during the kingdom\'s early development.'
+      ],
+      history: ['Built in 1940, the palace reflects the period when King Abdulaziz was developing Al-Kharj\'s Al-Saih area into the country\'s first large mechanised farming project.'],
+      religious: null,
+      highlights: ['Two-storey Najdi and Islamic-style architecture', 'Built by King Abdulaziz in 1940', 'Part of the historic Al-Saih farming district'],
+      hours: { summary: 'Check locally for current opening times', details: [], note: 'A historic palace without widely published fixed hours.' },
+      tickets: { required: 'partial', price: 'Free or a small fee', how: ['Visit as part of a tour of Al-Saih\'s historic sites.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'In Al-Aziziyyah, Al-Saih, within Al-Kharj governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '30–45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with other Al-Saih historic sites and the Al-Kharj water pits.']
+    },
+    {
+      id: 'abu-jifan-fort', name: 'Abu Jifan Fort', nativeName: 'قصر أبو جفان الأثري',
+      region: 'riyadh', city: 'Al-Kharj', categories: ['heritage'],
+      coords: [24.5133, 47.7175], wiki: '',
+      tagline: 'A desert rest-stop and fort built in 1947 for pilgrims and travellers crossing eastern Najd.',
+      overview: [
+        'Abu Jifan Fort is a historic rest house and fort about 80 km east of Al-Saih, built in 1947 (1366 AH) to serve travellers and pilgrims crossing the desert route toward eastern Arabia.',
+        'Isolated desert forts like this one provided water, shelter and security along the long overland routes before modern roads.'
+      ],
+      history: ['Built in 1366 AH (1947), Abu Jifan served travellers and Hajj pilgrims on the eastern route through Najd, part of a wider network of rest-stops maintained for safe passage across the desert.'],
+      religious: ['Abu Jifan was historically used by pilgrims travelling toward and from the Hajj, as part of the network of rest-stops along the eastern desert route.'],
+      highlights: ['Historic desert rest house and fort (built 1947)', 'Used by travellers and Hajj pilgrims', 'About 80 km east of Al-Saih'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An isolated desert site with no facilities — bring water and fuel.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 80 km east of Al-Saih, Al-Kharj governorate.', transport: 'A car is essential — the site is isolated.' },
+      bestTime: 'November – March', duration: '30–45 minutes',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Fill up on fuel and water before heading out — the site is remote.']
+    },
+    {
+      id: 'arish-king-abdulaziz', name: 'Arish King Abdulaziz (Al-Sulamiyah)', nativeName: 'عريش الملك عبدالعزيز بالسلمية',
+      region: 'riyadh', city: 'Al-Kharj', categories: ['heritage'],
+      coords: [24.2012, 47.2860], wiki: '',
+      tagline: 'King Abdulaziz\'s historic rest site and park in Al-Sulamiyah, still used for National Day celebrations.',
+      overview: [
+        'Arish King Abdulaziz is a historic rest site and park in the Al-Sulamiyah centre of Al-Kharj governorate, associated with King Abdulaziz Al Saud.',
+        'The site remains in use today as a gathering place for Saudi National Day celebrations, linking its royal history to present-day civic life.'
+      ],
+      history: ['The site preserves the memory of King Abdulaziz\'s historic presence in the Al-Sulamiyah area and has since become a community park used for national celebrations.'],
+      religious: null,
+      highlights: ['Historic site associated with King Abdulaziz', 'A park within the Al-Sulamiyah centre', 'Used for Saudi National Day celebrations'],
+      hours: { summary: 'Open daily, daylight and evening hours', details: [], note: 'Busiest around Saudi National Day (23 September) and other civic occasions.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'In the Al-Sulamiyah centre, Al-Kharj governorate.', transport: 'Car.' },
+      bestTime: 'Year-round; especially lively around National Day', duration: '30–45 minutes',
+      dress: 'Modest, casual dress.',
+      tips: ['Visit around 23 September for National Day festivities, if timing allows.']
+    },
+    {
+      id: 'al-kharj-burial-mounds', name: 'Prehistoric Burial Mounds of Al-Kharj (Ain Al-Dila\' & Jabal Farzan)', nativeName: 'مدافن عين الضلع وجبل فرزان الركامية',
+      region: 'riyadh', city: 'Al-Kharj', categories: ['archaeology'],
+      coords: [24.1018, 47.2549], wiki: '',
+      tagline: 'Bronze and Iron Age stone cairn necropolises stretching across the Al-Kharj landscape.',
+      overview: [
+        'South of Al-Kharj oasis, the Ain Al-Dila\' Necropolis is a Bronze and Iron Age cemetery of dry-stone burial cairns stretching about 4 km long and 0.5 km wide.',
+        'At the foot of Jabal Farzan, further north near Al-Saih, the Al-Afja (Farzan) burial mounds are circular stone cairns dating to the second millennium BCE, where bronze spearheads have been found, pointing to the same long tradition of cairn burial across the Al-Kharj area.'
+      ],
+      history: ['Dry-stone burial cairns of this kind are found widely across central Arabia and date from the Bronze Age into the Iron Age, reflecting mobile pastoral communities who marked their dead with substantial stone monuments across the landscape.'],
+      religious: null,
+      highlights: ['Ain Al-Dila\' Necropolis (4 km x 0.5 km of stone cairns)', 'Al-Afja (Farzan) burial mounds at Jabal Farzan', 'Bronze spearheads found among the Farzan cairns'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unstaffed archaeological landscape — avoid disturbing or removing stones.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'South of Al-Kharj oasis (Ain Al-Dila\') and near Jabal Farzan, Al-Saih (Farzan mounds).', transport: 'A car, ideally 4x4, is needed for both sites.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Do not move or disturb the stone cairns — they are archaeologically significant.', 'A local guide helps in locating the more remote mounds.']
+    },
+    {
+      id: 'hazm-aqila-thulayma', name: 'Hazm Aqila Settlement & Al-Thulayma Cemetery', nativeName: 'موقع حزم عقيلة الأثري ومقبرة الثليماء القديمة',
+      region: 'riyadh', city: 'Al-Kharj', categories: ['archaeology'],
+      coords: [24.1938, 47.4051], wiki: '',
+      tagline: 'Ancient settlement and canal remains on Wadi Hanifah\'s southern bank, with Al-Kharj\'s old cemetery nearby.',
+      overview: [
+        'The Hazm Aqila archaeological site, on the southern bank of Wadi Hanifah in Al-Kharj, preserves the remains of an ancient settlement along with traces of an old irrigation canal.',
+        'Elsewhere in Al-Kharj, the Old Al-Thulayma Cemetery is the town\'s traditional historic burial ground.'
+      ],
+      history: ['The canal and settlement remains at Hazm Aqila point to Wadi Hanifah having supported organised agricultural communities in the Al-Kharj area over a long period.'],
+      religious: null,
+      highlights: ['Ancient settlement remains at Hazm Aqila', 'Traces of an old irrigation canal', 'Old Al-Thulayma Cemetery, Al-Kharj\'s traditional burial ground'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unstaffed site with no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'On the southern bank of Wadi Hanifah, within Al-Kharj governorate.', transport: 'A car is needed to reach the site.' },
+      bestTime: 'November – March', duration: '45–60 minutes',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Of most interest to those following Al-Kharj\'s archaeological sites.']
+    },
+    {
+      id: 'al-yamamah-ancient-city', name: 'Al-Yamamah Ancient City: Mosque & Al-Binnah Settlement', nativeName: 'جامع اليمامة الأثري والبنة',
+      region: 'riyadh', city: 'Al-Kharj', categories: ['archaeology', 'religious'],
+      approx: true, coords: [24.15, 47.35], wiki: 'https://en.wikipedia.org/wiki/Al-Yamama',
+      tagline: 'The historic mosque and ancient settlement of Al-Yamamah, a city known since pre-Islamic Arabia.',
+      overview: [
+        'Al-Yamamah was one of pre-Islamic and early Islamic Arabia\'s best-known regional centres, and its old town in Al-Kharj governorate preserves the Al-Yamamah Archaeological Mosque, a historic mosque within the site.',
+        'At Al-Binnah, in the north-east corner of Al-Yamamah, an ancient settlement has yielded finds spanning an extraordinary period — from the third millennium BCE through to the 5th century AH — including pottery, ancient coins, and silver and bronze ornaments.'
+      ],
+      history: [
+        'Al-Yamamah gave its name to a wider historical region of central Arabia and was a significant settlement well before and after the advent of Islam, making it one of Najd\'s most historically layered sites.',
+        'The long occupation span found at Al-Binnah, from the Bronze Age to the early Islamic centuries, reflects Al-Yamamah\'s importance as a continuously inhabited centre across millennia.'
+      ],
+      religious: ['The Al-Yamamah Archaeological Mosque is a historic place of worship within the ancient city.'],
+      highlights: ['Al-Yamamah Archaeological Mosque', 'Al-Binnah ancient settlement (3rd millennium BCE – 5th century AH)', 'Pottery, ancient coins and silver-bronze ornaments found at Al-Binnah'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unstaffed historic and archaeological site.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'At the historic site of Al-Yamamah, within Al-Kharj governorate.', transport: 'A car is needed to reach the site.' },
+      bestTime: 'November – March', duration: '1–1.5 hours',
+      dress: 'Modest, casual dress; sturdy shoes.',
+      tips: ['Of particular interest to those following the history of pre-Islamic and early Islamic Najd.']
+    },
+    {
+      id: 'kut-al-jahl-tower', name: 'Kut Al-Jahl Tower', nativeName: 'برج كوت الجهل بالسلمية',
+      region: 'riyadh', city: 'Al-Kharj', categories: ['heritage'],
+      approx: true, coords: [24.21, 47.30], wiki: '',
+      tagline: 'A 28-metre conical mud watchtower east of Al-Sulamiyah.',
+      overview: ['Kut Al-Jahl Tower is a conical, mud-built watchtower about 28 metres tall, standing east of the town of Al-Sulamiyah in Al-Kharj governorate.'],
+      history: ['Tall conical watchtowers of this kind were built in Najd to watch over settlements and surrounding farmland; Kut Al-Jahl\'s height makes it a particularly striking surviving example.'],
+      religious: null,
+      highlights: ['A 28 m conical mud watchtower', 'East of Al-Sulamiyah'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored mud structure — view from a respectful distance.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'East of Al-Sulamiyah, Al-Kharj governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '20–30 minutes',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Combine with Arish King Abdulaziz, also in Al-Sulamiyah.']
+    },
+    {
+      id: 'al-kharj-22-paleolithic', name: 'Al-Kharj 22 Paleolithic Site (AK-22)', nativeName: 'موقع الخرج 22 الأثري',
+      region: 'riyadh', city: 'Al-Kharj', categories: ['archaeology'],
+      approx: true, coords: [24.14, 47.30], wiki: '',
+      tagline: 'A Middle Paleolithic stone-tool site up to 110,000 years old.',
+      overview: ['Al-Kharj 22 (AK-22) is a Middle Paleolithic archaeological site in Al-Kharj where Nubian Levallois stone tool-making techniques have been documented, with material dated to between roughly 110,000 and 42,000 years ago.'],
+      history: ['Nubian Levallois technology is a distinctive prehistoric stone tool-making tradition linked to early human movements across Arabia, and sites like AK-22 provide evidence for a very long span of human presence in the Al-Kharj area, reaching back tens of thousands of years before recorded history.'],
+      religious: null,
+      highlights: ['Nubian Levallois stone tool-making technology', 'Dated to roughly 110,000–42,000 years ago', 'Evidence of deep prehistoric human presence in Al-Kharj'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unstaffed prehistoric site — avoid disturbing or collecting stone artefacts.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Within Al-Kharj governorate.', transport: 'A car, ideally with a local guide, is recommended.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ['Of specialist interest to those following Arabia\'s prehistoric archaeology.', 'Leave all stone tools and artefacts in place.']
     },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
