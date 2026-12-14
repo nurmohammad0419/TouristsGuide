@@ -1840,10 +1840,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'], approx: true,
       coords: [25.9040, 45.3500],
       tagline: "A restored hilltop fort overlooking Al-Majma'ah.",
-      overview: ["Al-Marqab (also written Munikh or Munaikh) is a circular fort on Mount Munaikh, on the western side of Al-Majma'ah, with panoramic views over the town and farms. It now serves as the Al-Munikh Visitor Center, and the town also has a restored heritage village."],
+      overview: [
+        "Al-Marqab (also written Munikh or Munaikh) is a circular fort on Mount Munaikh, on the western side of Al-Majma'ah, with panoramic views over the town and farms. It now serves as the Al-Munikh Visitor Center, and the town also has a restored heritage village.",
+        "The fort's circular watchtower stands roughly 11–13 metres tall, enclosed by a defensive wall, and is thought to date back to around 820 AH (1417 CE)."
+      ],
       history: ['The fort saw sieges and visits by Saudi rulers in the 13th Hijri century. After unification it was used to watch floods and caravans, and it was restored in 1417 AH.'],
       religious: null,
-      highlights: ['Hilltop fort', 'Panoramic views', 'Visitor Center', 'Heritage village'],
+      highlights: ['Hilltop fort', 'An 11–13 m circular watchtower (c. 820 AH / 1417 CE)', 'Panoramic views', 'Visitor Center', 'Heritage village'],
       hours: { summary: 'Check locally — hours vary', details: [], note: 'Opening times were not confirmed; confirm with the local municipality or VisitSaudi before travelling.' },
       tickets: { required: false, price: 'Usually free', how: ['No booking is normally needed. Confirm locally.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: "In Al-Majma'ah, about 180 km north-west of Riyadh.", transport: 'Car (rental or taxi). Part of the Northern Route.' },
@@ -7946,6 +7949,149 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '20–30 minutes',
       dress: 'Sturdy shoes, sun protection.',
       tips: ['Do not climb on the ruined tower — it is unstable.']
+    },
+    {
+      id: 'al-marqab-heritage-houses', name: 'Al-Marqab Heritage Houses (Alaskar, Al-Rabeeah & Al-Jubair)', nativeName: 'قصر العسكر وبيت الربيعة وبيت الجبير',
+      region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
+      coords: [25.9053, 45.3364], wiki: '',
+      tagline: 'Three historic mud houses and palaces in the Al-Marqab neighbourhood below the fort.',
+      overview: [
+        "Al-Marqab, the old quarter below Al-Majma'ah's hilltop fort, holds several well-preserved Najdi mud houses and palaces, grouped close together along and near Munikh Street.",
+        "Alaskar's Historic Palace, about 200 years old, stands on mud and stone foundations in classic Najdi style. Facing the Marqab Munikh fort, the Mohammed Abdul Karim Al-Rabeeah Heritage House is a mud house-museum over 130 years old, holding old manuscripts and artefacts, while the Al-Jubair Heritage House nearby is a decorated historic mud palace and museum of its own."
+      ],
+      history: ["These houses cluster around the base of Al-Majma'ah's Marqab fort, forming a residential heritage quarter that grew up in the shadow of the hilltop stronghold."],
+      religious: null,
+      highlights: ["Alaskar's Historic Palace (c. 200 years old)", 'Al-Rabeeah Heritage House (130+ years, manuscripts and artefacts)', 'Al-Jubair Heritage House'],
+      hours: { summary: 'Check locally for current opening times', details: [], note: 'These are small, privately run heritage houses — hours are not widely published.' },
+      tickets: { required: 'partial', price: 'Free or a small fee', how: ['Arrange a visit locally if any house is closed.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: "In the Al-Marqab area, below the fort, Al-Majma'ah, about 180 km north-west of Riyadh.", transport: 'Car; walkable between the three houses.' },
+      bestTime: 'November – March', duration: '1–1.5 hours for all three',
+      dress: 'Modest, casual dress.',
+      tips: ["Combine with the Al-Marqab (Munaikh) Fort, directly above this quarter."]
+    },
+    {
+      id: 'jalajil-heritage-village', name: 'Jalajil Heritage Village', nativeName: 'قرية جلاجل التراثية',
+      region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
+      coords: [25.6762, 45.4683], wiki: '',
+      tagline: "Sudair's old town, with a palace, an imam's residence, a tower and a 1150 AH mosque.",
+      overview: [
+        'Jalajil is an old town of the Sudair region, within Al-Majma\'ah governorate, preserving several named historic buildings within its heritage core.',
+        'These include Qasr Suwaid bin Ali, the Imarah Palace of Imam Faisal bin Turki, Al-Marqab Tower, and a mosque dating to 1150 AH (mid-18th century CE).'
+      ],
+      history: ["Jalajil's Imarah Palace, associated with Imam Faisal bin Turki of the Second Saudi State, places the town within the wider history of Saudi rule in Sudair during the 19th century."],
+      religious: ["Jalajil's mosque, dating to 1150 AH, is one of the oldest places of worship in the village."],
+      highlights: ['Qasr Suwaid bin Ali', 'Imarah Palace of Imam Faisal bin Turki', 'Al-Marqab Tower', 'A mosque dating to 1150 AH'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage village — walls are fragile.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: "In Jalajil, Al-Majma'ah governorate.", transport: 'Car.' },
+      bestTime: 'November – March', duration: '1–1.5 hours',
+      dress: 'Modest, casual dress; sturdy shoes.',
+      tips: ["Combine with Rawdat Sudair and Audat Sudair heritage villages, elsewhere in the Sudair region."]
+    },
+    {
+      id: 'sudair-heritage-villages', name: 'Rawdat Sudair & Audat Sudair Heritage Villages', nativeName: 'القريتان التراثيتان بروضة سدير وعودة سدير',
+      region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
+      coords: [25.6126, 45.5604], wiki: '',
+      tagline: 'Two of Najd\'s best-preserved mud villages, with houses, palaces, a market and open diwaniyas.',
+      overview: [
+        'Rawdat Sudair Heritage Village preserves old mud houses, palaces and a historic market, with diwaniyas (traditional reception halls) still open to guests.',
+        'Further east, Audat Sudair Heritage Village is considered one of the most beautiful and best-preserved mud-built historic villages of the wider Najd region.'
+      ],
+      history: ['Both villages belong to the Sudair region\'s dense cluster of historic Najdi settlements, preserved today as heritage destinations within Al-Majma\'ah governorate.'],
+      religious: null,
+      highlights: ['Rawdat Sudair\'s old houses, palaces and market', 'Open diwaniyas for guests', 'Audat Sudair\'s well-preserved mud architecture'],
+      hours: { summary: 'Open daily, daylight hours', details: [], note: 'Diwaniyas may be open to visitors by local custom — ask locally.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: "In Rawdat Sudair and Audat Sudair, Al-Majma'ah governorate.", transport: 'Car — the two villages are a short drive apart.' },
+      bestTime: 'November – March', duration: '1.5–2 hours for both',
+      dress: 'Modest, casual dress.',
+      tips: ['Combine with Jalajil, also in the Sudair region.', 'If invited into a diwaniya, accept graciously — Najdi hospitality is a point of local pride.']
+    },
+    {
+      id: 'wadi-al-mashqar', name: 'Wadi Al-Mashqar', nativeName: 'وادي المشقر',
+      region: 'riyadh', city: "Al-Majma'ah", categories: ['nature'],
+      coords: [25.9009, 45.3298], wiki: '',
+      tagline: 'A valley by the Al-Majma\'ah dam that becomes a scenic lake after rain.',
+      overview: ["Wadi Al-Mashqar, in the Al-Marqab area of Al-Majma'ah, is a historic valley bordered by the town's dam and surrounding farms, which fills into a scenic lake during the rainy season."],
+      history: ["The wadi's dam has long supported the farms around Al-Majma'ah, making the valley both a practical water source and a seasonal beauty spot."],
+      religious: null,
+      highlights: ["The Al-Majma'ah dam", 'A seasonal lake after rain', 'Surrounding farmland'],
+      hours: { summary: 'Open at all times', details: [], note: 'The lake depends entirely on recent rainfall.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: "In the Al-Marqab area of Al-Majma'ah.", transport: 'Car.' },
+      bestTime: 'December – February, after rain', duration: '30–45 minutes',
+      dress: 'Sturdy shoes, sun protection.',
+      tips: ["Combine with the Al-Marqab (Munaikh) Fort and heritage houses, close by."]
+    },
+    {
+      id: 'historical-harmah', name: 'Historical Harmah', nativeName: 'بلدة حرمة التاريخية',
+      region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
+      approx: true, coords: [25.95, 45.30], wiki: '',
+      tagline: 'An roughly 800-year-old town with gypsum-decorated houses and its own historic market.',
+      overview: [
+        "Harmah, adjoining Al-Majma'ah, is a historic town roughly 800 years old, with gypsum-decorated mud houses and its own traditional market, Qaysariyah Harmah.",
+        'Its age and decorative house fronts make it one of the older and more distinctive heritage towns in the Al-Majma\'ah area.'
+      ],
+      history: ['Harmah\'s roughly 800-year history places its founding well before the rise of the Saudi state, making it one of the older continuously recognised settlements in Sudair.'],
+      religious: null,
+      highlights: ['Gypsum-decorated Najdi mud houses', 'Qaysariyah Harmah traditional market', 'Roughly 800 years of history'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage town — walls are fragile in places.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: "Adjoining Al-Majma'ah town.", transport: 'Car.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Modest, casual dress; sturdy shoes.',
+      tips: ["Combine with Al-Majma'ah's own fort and heritage village, right next door."]
+    },
+    {
+      id: 'al-tuwaym-heritage-village', name: 'Al-Tuwaym Heritage Village & Al-Dakhlah Mosque', nativeName: 'بلدة التويم التراثية ومسجد الداخلة',
+      region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage', 'religious'],
+      approx: true, coords: [25.65, 45.55], wiki: '',
+      tagline: 'An old Sudair settlement of mud houses and historic mosques, including the century-old Al-Dakhlah Mosque.',
+      overview: [
+        'Al-Tuwaym is an old settlement of the Sudair region, within Al-Majma\'ah governorate, with historic mud houses and more than one historic mosque.',
+        'Among the mosques associated with the wider Al-Majma\'ah/Sudair area is Al-Dakhlah Mosque, a century-old mosque built in traditional Najdi arched style.'
+      ],
+      history: ['Al-Tuwaym belongs to the same dense cluster of old Sudair settlements as Jalajil, Rawdat Sudair and Audat Sudair, each preserving its own mud-brick houses and mosques.'],
+      religious: ['Al-Dakhlah Mosque, built in traditional Najdi arched style, is a century-old place of worship associated with the Al-Majma\'ah/Sudair area.'],
+      highlights: ['Al-Tuwaym\'s old mud houses', 'More than one historic mosque', 'Al-Dakhlah Mosque\'s Najdi arched architecture'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage settlement — walls are fragile.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: "In Al-Tuwaym, Al-Majma'ah governorate (Sudair region).", transport: 'Car.' },
+      bestTime: 'November – March', duration: '45–60 minutes',
+      dress: 'Modest, casual dress; sturdy shoes.',
+      tips: ["Combine with Jalajil and the Rawdat/Audat Sudair heritage villages."]
+    },
+    {
+      id: 'old-hawtat-sudair', name: 'Old Hawtat Sudair', nativeName: 'حوطة سدير القديمة',
+      region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
+      approx: true, coords: [25.55, 45.60], wiki: '',
+      tagline: 'One of the main historic centres of the Sudair region, with an old mud-brick quarter.',
+      overview: ["Old Hawtat Sudair is one of the principal historic centres of the wider Sudair region, preserving an old mud-brick residential quarter."],
+      history: ['As one of Sudair\'s main historic towns, Hawtat Sudair sits alongside Jalajil, Rawdat Sudair and Audat Sudair as part of the region\'s network of old Najdi settlements, within Al-Majma\'ah governorate.'],
+      religious: null,
+      highlights: ['An old mud-brick residential quarter', 'One of Sudair\'s principal historic centres'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage quarter — walls are fragile.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: "In Hawtat Sudair, Al-Majma'ah governorate.", transport: 'Car.' },
+      bestTime: 'November – March', duration: '45–60 minutes',
+      dress: 'Modest, casual dress; sturdy shoes.',
+      tips: ["Combine with the other Sudair heritage villages — Jalajil, Rawdat Sudair and Audat Sudair."]
+    },
+    {
+      id: 'tumair-old-town', name: 'Tumair Old Town', nativeName: 'تمير القديمة',
+      region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
+      approx: true, coords: [25.95, 45.75], wiki: '',
+      tagline: 'An old oasis settlement in the east of Al-Majma\'ah governorate.',
+      overview: ['Tumair is a historic oasis town in the eastern part of Al-Majma\'ah governorate, preserving an old settlement core around its traditional palm oasis.'],
+      history: ["Like other oasis towns of the Sudair and Majma'ah area, Tumair's old settlement grew up around a reliable water source supporting palm cultivation in an otherwise arid landscape."],
+      religious: null,
+      highlights: ['An old oasis settlement core', 'Traditional palm cultivation'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage settlement.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: "In the east of Al-Majma'ah governorate.", transport: 'Car.' },
+      bestTime: 'November – March', duration: '45–60 minutes',
+      dress: 'Modest, casual dress; sturdy shoes.',
+      tips: ["A quieter, less-visited oasis stop in Al-Majma'ah governorate."]
     },
 
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
