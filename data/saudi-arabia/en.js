@@ -5637,6 +5637,410 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Facilities are informal — bring water, towels and anything else you need.']
     },
 
+    {
+      id: 'adham-stone-forts', name: 'Historic Stone Forts of Adham', nativeName: 'حصون أضم الأثرية',
+      region: 'makkah', city: 'Adham', categories: ['heritage'],
+      coords: [20.448962, 40.885047],
+      tagline: 'A network of defensive stone towers guarding Wadi Adham.',
+      overview: [
+        'Adham Governorate preserves an unusually dense network of historic stone forts, built to defend the villages and caravan routes of Wadi Adham: Hisn Al-Qarnayn, Hisn Al-Qarn, Hisn Al-Mashid and Hisn Zarban are among the best-preserved.',
+        'Hisn Al-Qarnayn, in the village of Qurad, is the most striking of the group, a 15-metre multi-storey tower decorated with white-stone geometric patterns and pierced with defensive firing slits. Hisn Al-Qarn and Hisn Al-Mashid, both near central Adham, served as watch and defence points guarding the valley floor, while Hisn Zarban, a three-storey fort, carries an Arabic inscription carved into stone above its entrance.'
+      ],
+      history: [
+        'Stone forts of this kind were built across the Sarawat highlands over several centuries by local tribes and later consolidated under Ottoman and early Saudi-era authority, as a practical response to the need to defend scattered mountain villages, grain stores and water sources from raids.',
+        'Their survival in such numbers across a single governorate makes Wadi Adham an unusually complete record of this vernacular defensive architecture, built from local stone with minimal mortar and designed to be held by a small number of defenders.'
+      ],
+      highlights: ['Hisn Al-Qarnayn — 15 m tower with geometric stone patterns', 'Hisn Al-Qarn — central Adham watch fort', 'Hisn Al-Mashid — fort near Al-Gharat', 'Hisn Zarban — three-storey fort with an Arabic entrance inscription'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: 'Sites are spread across the governorate — a car and some walking are needed.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Scattered across Adham Governorate — Qurad, central Adham and Al-Gharat.', transport: 'Car recommended, with some walking/climbing at each site.' },
+      bestTime: 'Cooler months', duration: '2–3 hours to see several',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Plan a route between the forts in advance — they are spread across the governorate rather than clustered together.']
+    },
+    {
+      id: 'hisn-abithah', name: 'Hisn Abithah & Terraced Village', nativeName: 'حصن عابثة',
+      region: 'makkah', city: 'Adham', categories: ['heritage'],
+      coords: [20.511937, 40.854312],
+      tagline: 'A centuries-old fort above a terraced farming village.',
+      overview: [
+        'Hisn Abithah is a stone fort overlooking the village of Al-Mu\'allah, surrounded by terraced fields cut into the mountainside — a classic pattern of highland agriculture in this part of the Hijaz, where steep slopes were shaped into stepped plots to catch seasonal rain and soil.',
+        'The combination of fort and farming terraces at one site makes Abithah a particularly complete illustration of how defence and agriculture were planned together in Adham\'s mountain villages.'
+      ],
+      history: [
+        'The fort would have protected the village\'s grain stores, livestock and water sources, while the surrounding terraces — built up over generations — allowed cultivation on land that would otherwise be too steep to farm.',
+        'Villages of this kind across the Sarawat escarpment developed broadly similar defensive and agricultural patterns in response to shared geography, making Abithah representative of a wider highland way of life.'
+      ],
+      highlights: ['Historic stone fort', 'Surrounding terraced farmland', 'A complete example of fort-plus-village highland settlement'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Al-Mu\'allah village, Adham Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with the other Adham forts on the same drive.']
+    },
+    {
+      id: 'sakhra-abu-al-nuqur', name: 'Sakhra Abu Al-Nuqur (Rock Inscription Site)', nativeName: 'صخرة أبو النقور',
+      region: 'makkah', city: 'Adham', categories: ['archaeology'],
+      coords: [20.320737, 40.892297],
+      tagline: 'A mountain rock carrying ancient South Arabian script.',
+      overview: [
+        'Near the village of Hilyah, this large rock outcrop is carved with inscriptions in ancient South Arabian Musnad (Himyaritic) script, one of the scripts used across pre-Islamic Arabia alongside Thamudic and Safaitic.',
+        'Finds of this kind are valuable evidence of literate communities moving through or settling in the highlands long before Islam, connecting this corner of Makkah Province to the broader pre-Islamic trade and cultural networks of southern and western Arabia.'
+      ],
+      history: [
+        'Musnad script was used across South Arabia, including the Himyarite and earlier Sabaean kingdoms, and its presence this far north in the Hijaz highlands reflects the long-distance movement of people, trade and ideas across the peninsula in the centuries before Islam.',
+        'Rock inscriptions like this one are usually left exactly where found, making the site itself — rather than a museum case — the way to encounter this piece of Arabia\'s pre-Islamic epigraphic record.'
+      ],
+      highlights: ['Ancient South Arabian Musnad (Himyaritic) inscriptions', 'Evidence of pre-Islamic trade and cultural links to southern Arabia', 'In-situ rock art, not relocated to a museum'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Hilyah village, Adham Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months, good light for photographing the inscriptions', duration: '30 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Bring a zoom lens or binoculars — inscriptions are easier to read without touching the rock surface.']
+    },
+    {
+      id: 'suq-al-thulatha-cave', name: 'Suq Al-Thulatha & Al-Ghar (Market & Judicial Cave)', nativeName: 'سوق الثلاثاء والغار',
+      region: 'makkah', city: 'Adham', categories: ['heritage'],
+      coords: [20.447833, 40.893917],
+      tagline: 'A historic stone-shop market beside a cave once used for tribal justice.',
+      overview: [
+        'Suq Al-Thulatha ("Tuesday Market") in Wadi Adham is a historic market of more than 20 stone shops, where traders and villagers from across the valley once gathered on market day to exchange goods.',
+        'Beside it lies Al-Ghar, a cave traditionally used as a meeting place where tribal judges heard disputes and delivered rulings — an informal but respected seat of customary justice long before the modern Saudi judicial system reached these remote valleys.'
+      ],
+      history: [
+        'Weekly or periodic markets named after their market day — Tuesday in this case — were common across rural Arabia, giving scattered highland communities a fixed point to trade livestock, produce and crafts.',
+        'The use of a cave as a judicial meeting place reflects customary tribal governance structures that operated alongside, and often predated, formal state institutions in these mountain communities.'
+      ],
+      highlights: ['Over 20 historic stone market shops', 'Al-Ghar cave — traditional seat of tribal justice', 'A rare combined trade-and-governance heritage site'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Taif Regional Airport (TIF)', road: 'Wadi Adham, Adham Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Ask locally for background on the tribal-justice tradition — it adds a lot of context to the cave itself.']
+    },
+    {
+      id: 'al-moaqqas-heritage-villages', name: 'Al-Moaqqas Heritage Villages & Upper Wadi Qanuna', nativeName: 'قرى المعقص الأثرية ووادي قنونا',
+      region: 'makkah', city: 'Al-Ardiyat', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [19.509938, 41.668516],
+      tagline: 'Fortified hilltop villages above the valley once home to pre-Islamic Souq Hubashah.',
+      overview: [
+        'Al-Moaqqas, in northern Al-Ardiyat Governorate, is a cluster of fortified heritage villages in the upper reaches of Wadi Qanuna, the same valley long associated with the great pre-Islamic market of Souq Hubashah.',
+        'Among the village ruins, Hisn Al-Rayyan and Al-Muqas stand out as notable fortified settlements, their stone walls built to protect communities who likely benefited from the trade passing along the valley.'
+      ],
+      history: [
+        'Some researchers connect this area with the possible ancient location of Souq Hubashah itself, given its position in the same wadi system, though the precise historical footprint of that market remains a subject of ongoing study.',
+        'Whether or not it marks the exact market site, Al-Moaqqas shows how settlement in this valley was organised defensively, with hilltop forts protecting villages from raids along a route known for drawing wealth and travellers.'
+      ],
+      highlights: ['Hisn Al-Rayyan fortified village ruins', 'Al-Muqas fortified settlement', 'Possible connection to the ancient Souq Hubashah market'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Al-Ardiyah Al-Shamaliyah, Al-Ardiyat Governorate.', transport: 'Car recommended — a remote inland drive.' },
+      bestTime: 'Cooler months', duration: '1 hour',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Suq Hubashah Historical Market, further up the same wadi system.']
+    },
+    {
+      id: 'qusur-al-wahhas', name: 'Qusur Al Wahhas (Historic Mansions)', nativeName: 'قصور آل وهاس',
+      region: 'makkah', city: 'Al-Ardiyat', categories: ['heritage'], approx: true,
+      coords: [19.4500, 41.6000],
+      tagline: 'Fortified stone mansions of the Al Wahhas family in southern Al-Ardiyat.',
+      overview: [
+        'Qusur Al Wahhas, in the Thurayban area of southern Al-Ardiyat Governorate, is a complex of traditional fortified stone mansions built by the locally prominent Al Wahhas family.',
+        'Their defensive design — thick stone walls, small windows and tower-like upper floors — reflects the same security concerns that shaped much of the Sarawat highlands\' domestic architecture, where family wealth and grain stores needed protecting as much as people.'
+      ],
+      history: [
+        'Mansions of this kind combined the functions of family residence, defensible stronghold and store for the harvest, typical of landowning families in the southern Hijaz highlands before the mid-20th century.',
+        'The Al Wahhas mansions remain one of the more intact examples of this fortified-residential building tradition surviving in Al-Ardiyat Governorate.'
+      ],
+      highlights: ['Fortified stone mansion complex', 'Traditional southern Hijaz highland architecture', 'Built by the locally prominent Al Wahhas family'],
+      hours: { summary: 'Exteriors viewable anytime', details: [], note: 'Confirm interior access locally.' },
+      tickets: { required: false, price: 'Free if accessible', how: ['Confirm current access locally.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Thurayban, Al-Ardiyat Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with the Al-Ardiyat Heritage Museum to see artefacts from mansions like these.']
+    },
+    {
+      id: 'al-ardiyat-heritage-museum', name: 'Al-Ardiyat Heritage Museum', nativeName: 'متحف تراث العرضيات بسبت شمران',
+      region: 'makkah', city: 'Al-Ardiyat', categories: ['heritage'], approx: true,
+      coords: [19.4000, 41.5500],
+      tagline: 'Traditional dress, tools and daily life of the Al-Ardiyat highlands.',
+      overview: [
+        'This regional museum in Sabt Shamran collects traditional clothing, agricultural tools and cultural artefacts from across Al-Ardiyat Governorate, offering a focused look at the everyday material culture of its highland farming communities.',
+        'It complements the governorate\'s scattered archaeological and fortified-village sites by showing the domestic and working life that went on inside and around them.'
+      ],
+      history: [
+        'Regional heritage museums like this one were established across rural Saudi Arabia to collect and preserve everyday objects — looms, farming tools, costumes — that were at risk of being lost as lifestyles modernised through the late 20th century.',
+        'The collection focuses specifically on items from Al-Ardiyat\'s own villages, giving it a more local and specific character than larger provincial museums.'
+      ],
+      highlights: ['Traditional regional costumes', 'Agricultural tools and equipment', 'Cultural artefacts specific to Al-Ardiyat Governorate'],
+      hours: { summary: 'Typically Sat – Thu, daytime hours', details: [], note: 'Confirm current hours locally.' },
+      tickets: { required: false, price: 'Free or small fee', how: ['Pay at the entrance if a fee applies.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Sabt Shamran, Al-Ardiyat Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Morning', duration: '30–45 minutes',
+      dress: 'Casual.',
+      tips: ['A good first stop before visiting the governorate\'s fortified villages and mansions.']
+    },
+    {
+      id: 'qalat-al-burhan-alirq-alrusus', name: 'Qal\'at Al-Burhan, Al-Irq & Al-Rusus Graves', nativeName: 'قلعة البرحان وقرية العرق ومقابر الرسوس',
+      region: 'makkah', city: 'Al-Ardiyat', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [19.3500, 41.5000],
+      tagline: 'A fort, a historic village and a hillside carrying four ancient scripts.',
+      overview: [
+        'In Al-Ardiyah Al-Janubiyah, southern Al-Ardiyat Governorate, three linked heritage sites sit close together: the stone fort Qal\'at Al-Burhan, the historic village of Al-Irq, and the Al-Rusus graves and rock-art hillside.',
+        'Al-Rusus is the standout site, with rock faces carrying inscriptions in four different ancient scripts — Thamudic, Safaitic, Nabataean and Musnad — an unusually rich concentration that reflects centuries of different peoples passing through or settling in this valley.'
+      ],
+      history: [
+        'Qal\'at Al-Burhan would have defended the village of Al-Irq and the surrounding farmland, following the same defensive logic seen across the Sarawat highlands.',
+        'The presence of four distinct ancient scripts at Al-Rusus — spanning pre-Islamic Arabian dialects and the Nabataean kingdom\'s own script — makes this one of the more linguistically significant rock-art sites documented in Makkah Province.'
+      ],
+      highlights: ['Qal\'at Al-Burhan stone fort', 'Al-Irq historic village', 'Al-Rusus graves with Thamudic, Safaitic, Nabataean and Musnad inscriptions'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Al-Ardiyah Al-Janubiyah, Al-Ardiyat Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '1–1.5 hours',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Of particular interest to anyone following Arabia\'s pre-Islamic rock-inscription sites.']
+    },
+    {
+      id: 'miqat-al-juhfah', name: 'Miqat Al-Juhfah', nativeName: 'ميقات الجحفة',
+      region: 'makkah', city: 'Rabigh', categories: ['religious', 'heritage', 'archaeology'],
+      coords: [22.704719, 39.146726],
+      tagline: 'The miqat for pilgrims from the Levant, Egypt and North Africa — and a buried basalt city.',
+      overview: [
+        'Al-Juhfah is one of the five traditional miqat boundaries designated by the Prophet Muhammad ﷺ, marking the point beyond which pilgrims arriving from Syria (Shaam), Egypt and the Maghreb must enter the state of ihram before continuing to Makkah.',
+        'Beyond its religious role, Al-Juhfah was once a substantial town; archaeological excavation here has uncovered more than 1,700 artefacts and the remains of a city built largely from black basalt stone, giving the site major historical as well as religious significance.'
+      ],
+      history: [
+        'Historical accounts describe Al-Juhfah as a flourishing settlement on the pilgrim road before being abandoned, reportedly after a devastating flood in the medieval period that destroyed much of the town and scattered its population.',
+        'Modern excavations have recovered pottery, coins, tools and building remains that confirm the town\'s long occupation and its role as a stop for both trade caravans and the annual flow of Hajj pilgrims from the north and west.'
+      ],
+      religious: ['Pilgrims travelling from Syria, Jordan, Lebanon, Egypt, North Africa and parts of Europe who are not passing through one of the other miqat points are required to enter ihram at or before Al-Juhfah; doing so correctly is an essential condition of a valid Hajj or Umrah.'],
+      highlights: ['One of the five Prophetic miqat boundaries', 'Over 1,700 excavated artefacts', 'Ruins of a basalt-stone town abandoned after a historic flood'],
+      hours: { summary: 'Open 24 hours for ihram purposes; archaeological area has set visiting hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket or booking needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah, or Prince Mohammad bin Abdulaziz Airport (MED), Madinah', road: 'Al-Juhfah, Rabigh Governorate, on the Hajj route from the north.', transport: 'Car, bus or organised pilgrim transport.' },
+      bestTime: 'Any time, as part of a Hajj/Umrah journey', duration: '30–45 minutes',
+      dress: 'Ihram for men; modest dress for women.',
+      tips: ['Combine with nearby Qasr Aliya if time allows — it sits just a few kilometres north.']
+    },
+    {
+      id: 'qasr-aliya-juhfah-fort', name: 'Qasr Aliya (Al-Juhfah Archaeological Fort)', nativeName: 'قصر علياء (قلعة الجحفة الأثرية)',
+      region: 'makkah', city: 'Rabigh', categories: ['heritage', 'archaeology'],
+      coords: [22.738889, 39.138333],
+      tagline: 'An Abbasid-era fort guarding the approach to the Al-Juhfah miqat.',
+      overview: [
+        'Qasr Aliya, about 5 km north of the Al-Juhfah miqat, is an Abbasid-era stone fort with a deep ancient well, built to secure this stretch of the pilgrim route from the north as it approached one of Islam\'s five ihram boundaries.',
+        'Its position reflects the strategic importance of protecting both travellers and the miqat site itself along what was a major artery for Hajj caravans arriving from Egypt, the Levant and North Africa.'
+      ],
+      history: [
+        'Forts like Qasr Aliya were part of a broader Abbasid effort to secure and provision the major pilgrim roads into the Hijaz, an investment reflecting the scale and importance of the annual Hajj even in the early Islamic centuries.',
+        'Its roughly 12-metre-deep well would have supplied water to passing caravans as well as the fort\'s own garrison, a crucial resource on this arid coastal route.'
+      ],
+      highlights: ['Abbasid-era stone fort', 'Ancient well approximately 12 m deep', 'Guards the approach to the Al-Juhfah miqat'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'East of Rabigh, Rabigh Governorate, about 5 km north of Al-Juhfah.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Miqat Al-Juhfah on the same trip.']
+    },
+    {
+      id: 'al-abwa-site', name: 'Al-Abwa & Suq Al-Abwa Archaeological Site', nativeName: 'الأبواء وسوق الأبواء الأثري',
+      region: 'makkah', city: 'Rabigh', categories: ['religious', 'heritage', 'archaeology'],
+      coords: [23.109167, 39.094444],
+      tagline: 'A station on the Hijrah route, and the burial place of the Prophet\'s mother.',
+      overview: [
+        'Al-Abwa, a key station on the historic road between Makkah and Madinah, holds deep significance in the Prophet\'s ﷺ life: it is the traditional burial place of his mother, Amina bint Wahb, who died here while returning from a visit to relatives in Madinah when he was a young child.',
+        'The site also preserves the ruins of Suq Al-Abwa, a historic market that once served travellers and caravans passing along this well-used route between the two holy cities.'
+      ],
+      history: [
+        'According to the Seerah, Amina bint Wahb took her young son, the future Prophet ﷺ, to Madinah to visit his father\'s grave and relatives; she fell ill and died at Al-Abwa on the return journey, leaving him an orphan of both parents by around the age of six.',
+        'Al-Abwa\'s market grew from its position on the Makkah–Madinah road, serving the steady flow of travellers, traders and pilgrims moving between the two cities over many centuries.'
+      ],
+      religious: ['The site is visited by those tracing the Seerah and the early life of the Prophet ﷺ, as a place closely tied to the loss of his mother and his childhood as an orphan.'],
+      highlights: ['Traditional burial place of Amina bint Wahb, the Prophet\'s ﷺ mother', 'Ruins of the historic Suq Al-Abwa market', 'A key station on the historic Makkah–Madinah road'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah, or Prince Mohammad bin Abdulaziz Airport (MED), Madinah', road: 'Al-Abwa, Rabigh Governorate, on the Makkah–Madinah road.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Modest clothing.',
+      tips: ['A meaningful stop for those travelling the historic road between Makkah and Madinah.']
+    },
+    {
+      id: 'al-muraishah-rabigh-castle', name: 'Al-Mura\'ishah Village & Rabigh Castle Tower', nativeName: 'قرية المراعشة وبرج قلعة رابغ',
+      region: 'makkah', city: 'Rabigh', categories: ['heritage', 'archaeology'], approx: true,
+      coords: [22.7980, 39.0320],
+      tagline: 'A 16th-century fortification tower and a stone-and-mud village with ancient rock art.',
+      overview: [
+        'Rabigh\'s historic castle tower, dating to the 16th century CE, once formed part of a coastal defensive system protecting this stretch of the Red Sea shore and the pilgrim road running alongside it.',
+        'Nearby, the stone-and-mud village of Al-Mura\'ishah preserves traditional Red Sea coastal architecture, while Wadi Hajar in the surrounding area carries ancient Thamudic rock inscriptions left by travellers many centuries ago.'
+      ],
+      history: [
+        'Coastal towers like Rabigh\'s were built during the Ottoman period to guard against raids from the sea and to protect the steady movement of pilgrims and goods along the coastal route to Makkah and Madinah.',
+        'The Thamudic inscriptions in Wadi Hajar place human activity in this area firmly in the pre-Islamic period, showing that this coastal corridor was already a travelled route long before the castle tower was built.'
+      ],
+      highlights: ['16th-century Rabigh castle tower', 'Al-Mura\'ishah traditional stone-and-mud village', 'Thamudic rock inscriptions in Wadi Hajar'],
+      hours: { summary: 'Open sites, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Rabigh Governorate, Red Sea coast.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes – 1 hour',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with a coastal drive through Rabigh town.']
+    },
+    {
+      id: 'khulays-fortress', name: 'Khulays Fortress', nativeName: 'قلعة خليص',
+      region: 'makkah', city: 'Khulays', categories: ['heritage'],
+      coords: [22.157037, 39.353828],
+      tagline: 'A hilltop fort described by the medieval traveller Ibn Jubayr.',
+      overview: [
+        'Khulays Fortress crowns Jabal Al-Hisn, a hill overlooking the town of Khulays on the historic route between Jeddah and Madinah, with a square stone design from the Abbasid and later Ottoman periods.',
+        'The fort is notable for being mentioned in the travel writings of Ibn Jubayr, the 12th-century Andalusian traveller whose detailed accounts of his pilgrimage through the Hijaz remain a key historical source for understanding the region in that period.'
+      ],
+      history: [
+        'Khulays\'s position on the Jeddah–Madinah road made it an important waystation for pilgrims and traders, and the fortress on Jabal Al-Hisn would have protected this settlement and controlled movement through the surrounding area.',
+        'Its mention by Ibn Jubayr during his 1183–1185 CE pilgrimage journey gives the fort a documented history stretching back more than 800 years, among the better-attested fortifications in the region.'
+      ],
+      highlights: ['Square Abbasid-Ottoman stone fort', 'Hilltop position on Jabal Al-Hisn', 'Described by medieval traveller Ibn Jubayr'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: 'A short climb is required to reach the fort.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Jabal Al-Hisn, Khulays Governorate.', transport: 'Car recommended, with some walking.' },
+      bestTime: 'Cooler months', duration: '45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Combine with Medid Fortress & Khulays Heritage Museum nearby.']
+    },
+    {
+      id: 'jabal-jamdan', name: 'Jabal Jamdan', nativeName: 'جبل جمدان',
+      region: 'makkah', city: 'Khulays', categories: ['religious', 'heritage', 'nature'],
+      coords: [22.132437, 39.291437],
+      tagline: 'A mountain on the Hijrah route, mentioned in the hadith of Sahih Muslim.',
+      overview: [
+        'Jabal Jamdan is a mountain landmark on the route associated with the Hijrah (the Prophet\'s migration from Makkah to Madinah) and the route later travelled during the Farewell Pilgrimage, and it is mentioned by name in a hadith recorded in Sahih Muslim.',
+        'For travellers interested in the Prophetic biography, the mountain is a tangible, named waypoint on journeys whose broad outline is recorded in the earliest and most authoritative hadith collections.'
+      ],
+      history: [
+        'The hadith referencing Jabal Jamdan is cited by scholars discussing the Prophet\'s ﷺ travels through this part of the Hijaz, giving the otherwise unremarkable mountain a lasting place in Islamic textual tradition.',
+        'Its location along routes used during both the Hijrah period and the later Farewell Pilgrimage connects it to two of the most significant journeys in early Islamic history.'
+      ],
+      religious: ['Jabal Jamdan is valued chiefly for its direct mention in an authentic hadith, making a visit a way to connect physically with a specific place named in the Prophetic tradition.'],
+      highlights: ['Named in a hadith recorded in Sahih Muslim', 'Landmark on the historic Hijrah and Farewell Pilgrimage routes', 'A tangible link to early Islamic textual history'],
+      hours: { summary: 'Open landmark, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Khulays Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Casual.',
+      tips: ['Of most interest to those studying the Seerah and hadith literature in detail.']
+    },
+    {
+      id: 'umm-mabad-tent-site', name: 'Site of Umm Ma\'bad\'s Tent, Wadi Qudaid', nativeName: 'موقع خيمة أم معبد (وادي قديد)',
+      region: 'makkah', city: 'Khulays', categories: ['religious', 'heritage'],
+      coords: [22.550178, 39.501019],
+      tagline: 'Where the Prophet ﷺ rested during the Hijrah, and a famous miracle took place.',
+      overview: [
+        'In Wadi Qudaid, this site marks the traditional location of the tent of Umm Ma\'bad, a woman who hosted the Prophet Muhammad ﷺ and Abu Bakr as they rested here during the Hijrah, their migration from Makkah to Madinah in 622 CE.',
+        'The visit is remembered above all for a reported miracle: finding Umm Ma\'bad\'s goat too poor to give milk, the Prophet ﷺ is said to have blessed it, after which it produced milk abundantly enough for the whole party to drink their fill — an episode widely recounted in Seerah literature.'
+      ],
+      history: [
+        'Umm Ma\'bad\'s hospitality toward the small party of travellers, given without knowing who they were, is remembered as an example of the Bedouin hospitality the Prophet ﷺ encountered during his most dangerous journey, undertaken while being pursued by the Quraysh of Makkah.',
+        'Her own later description of the Prophet\'s ﷺ appearance and manner, recorded in early biographical sources, is one of the most detailed physical descriptions of him to survive from someone who met him at this stage of his life.'
+      ],
+      religious: ['The episode of Umm Ma\'bad\'s goat is one of the most frequently retold miracle narratives of the Hijrah, and the site is visited as a tangible connection to this pivotal journey in Islamic history.'],
+      highlights: ['Traditional site of the Hijrah-era milk miracle', 'Associated with Umm Ma\'bad\'s detailed description of the Prophet ﷺ', 'A landmark of the historic Makkah-to-Madinah migration route'],
+      hours: { summary: 'Open site, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Wadi Qudaid, Khulays Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30 minutes',
+      dress: 'Modest clothing.',
+      tips: ['A meaningful stop for those tracing the Hijrah route from Makkah to Madinah.']
+    },
+    {
+      id: 'medid-fortress-khulays-museum', name: 'Medid Fortress & Khulays Heritage Museum', nativeName: 'قلعة مديد ومتحف خليص التراثي',
+      region: 'makkah', city: 'Khulays', categories: ['heritage'], approx: true,
+      coords: [22.1600, 39.3600],
+      tagline: 'A caravan-road fort beside a museum covering over 300 years of local history.',
+      overview: [
+        'Medid Fortress, a 30 x 30 metre stone fort, was built to protect the caravan road passing through Khulays Governorate, part of the same defensive network as Khulays Fortress on Jabal Al-Hisn.',
+        'Beside it, the Khulays Heritage Museum — opened in 2023 — presents more than 300 years of local history through artefacts, photographs and displays covering the governorate\'s caravan-era, agricultural and tribal heritage.'
+      ],
+      history: [
+        'Caravan-road forts like Medid were a practical necessity along routes connecting Jeddah, Makkah and Madinah, protecting goods, livestock and travellers from raiders.',
+        'The newer heritage museum reflects a broader Saudi effort in recent years to formally document and display regional history that had previously been preserved mainly through oral tradition and scattered private collections.'
+      ],
+      highlights: ['Medid Fortress, 30 x 30 m stone caravan-road fort', 'Khulays Heritage Museum (opened 2023)', 'Over 300 years of documented local history'],
+      hours: { summary: 'Fortress open-air; museum typically Sat – Thu daytime hours', details: [], note: 'Confirm museum hours locally.' },
+      tickets: { required: false, price: 'Fortress free; museum free or small fee', how: ['Pay at the museum entrance if a fee applies.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Khulays Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Morning', duration: '1 hour for both',
+      dress: 'Casual.',
+      tips: ['Combine with Khulays Fortress on Jabal Al-Hisn, part of the same defensive network.']
+    },
+    {
+      id: 'jabal-shamnaseer', name: 'Jabal Shamnaseer', nativeName: 'جبل شمنصير',
+      region: 'makkah', city: 'Al-Kamil', categories: ['nature', 'archaeology'],
+      coords: [22.27778, 39.97361],
+      tagline: 'A 1,618-metre landmark mountain of the Banu Sulaym homeland.',
+      overview: [
+        'Jabal Shamnaseer, rising to 1,618 m, is one of the best-known mountains of the Banu Sulaym tribal region, a name that appears repeatedly in early Arabic poetry and tribal history connected to this part of the Hijaz.',
+        'Stone ruins and ancient inscriptions found on and around the mountain show it was more than a scenic landmark — it was a point of activity and passage for the communities who lived in its shadow.'
+      ],
+      history: [
+        'The Banu Sulaym were a major tribal confederation in pre-Islamic and early Islamic Arabia, and mountains like Shamnaseer that bore strong tribal association often appear in the poetry and oral history used to anchor tribal identity to specific territory.',
+        'The combination of natural prominence and archaeological traces makes Shamnaseer a useful site for understanding how this region\'s tribal history is written into its physical landscape.'
+      ],
+      highlights: ['1,618 m landmark mountain', 'Stone ruins and ancient inscriptions', 'Strong historical association with the Banu Sulaym tribe'],
+      hours: { summary: 'Open landmark, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Shamnaseer, Al-Kamil Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '30–45 minutes',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Of interest to those following the tribal history and poetry of pre-Islamic Arabia.']
+    },
+    {
+      id: 'wadi-saya-springs', name: 'Wadi Saya & Historic Springs', nativeName: 'وادي ساية وعيونه التاريخية',
+      region: 'makkah', city: 'Al-Kamil', categories: ['nature', 'heritage'],
+      coords: [22.477963, 39.892516],
+      tagline: 'A valley of over 70 springs between the pilgrim roads of Darb Zubaydah and the Hijrah route.',
+      overview: [
+        'Wadi Saya — Al-Kamil Governorate\'s ancient name, Sayah, survives in local usage — is a valley unusually rich in natural water, with more than 70 identified springs feeding its length, positioned between the historic Darb Zubaydah pilgrim road and the route associated with the Hijrah.',
+        'This abundance of water made the valley an important resting and resupply point for travellers moving along either of these major historic routes through the region.'
+      ],
+      history: [
+        'Darb Zubaydah, the great Abbasid-era pilgrim road linking Kufa to Makkah, depended on reliable water sources at intervals along its length; a valley with as many springs as Wadi Saya would have been a valuable stopping point for caravans on routes feeding into or alongside it.',
+        'The valley\'s continued local name, derived from its ancient name Sayah, reflects a long, unbroken thread of local memory connecting the modern governorate to its historical identity.'
+      ],
+      highlights: ['More than 70 natural springs', 'Position between Darb Zubaydah and the Hijrah route', 'Ancient name "Sayah" preserved in local usage'],
+      hours: { summary: 'Open valley, daylight hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Al-Kamil Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '45 minutes – 1 hour',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['A good stop for travellers interested in the historic pilgrim-road water network.']
+    },
+    {
+      id: 'harrat-mahayi-rockart-forts', name: 'Harrat Mahayi Rock Art & Al-Kamil Historic Forts', nativeName: 'حرة محايي وحصن ابن عمر النجاري ومتحف الكامل',
+      region: 'makkah', city: 'Al-Kamil', categories: ['archaeology', 'heritage'], approx: true,
+      coords: [22.4500, 39.8500],
+      tagline: 'Ancient camel and cattle carvings beside a volcanic fort and a mid-century school museum.',
+      overview: [
+        'Harrat Mahayi, a volcanic lava field in Al-Kamil Governorate, preserves ancient rock art depicting camels and cattle, left by herding communities who passed through or settled on this harsh but passable landscape.',
+        'Nearby, Hisn Ibn Omar Al-Najjari is a historic fort built from the area\'s volcanic stone, while the Al-Kamil Heritage Museum — housed partly in the former Sayah School building, dated to 1375 AH — displays artefacts from across the governorate.'
+      ],
+      history: [
+        'Rock art depicting livestock is common across Arabia\'s lava fields (harrat), left by generations of herders recording the animals central to their way of life; such carvings can be very difficult to date precisely but often span many centuries.',
+        'The historic school building repurposed as part of the Al-Kamil museum reflects how Saudi Arabia\'s early 20th-century educational infrastructure is increasingly being preserved as heritage in its own right, alongside older archaeological material.'
+      ],
+      highlights: ['Ancient camel and cattle rock art', 'Hisn Ibn Omar Al-Najjari volcanic-stone fort', 'Al-Kamil Heritage Museum, housed partly in the 1375 AH Sayah School'],
+      hours: { summary: 'Rock art and fort open-air; museum typically Sat – Thu daytime hours', details: [], note: 'Confirm museum hours locally.' },
+      tickets: { required: false, price: 'Free or small museum fee', how: ['Pay at the museum entrance if a fee applies.'], links: [] },
+      gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Al-Kamil Governorate.', transport: 'Car recommended.' },
+      bestTime: 'Cooler months', duration: '1–1.5 hours',
+      dress: 'Casual, sturdy shoes.',
+      tips: ['Visit the museum first for context on the rock art and fort before seeing them in person.']
+    },
+
     /* ======================= ROUND 4: MADINAH PROVINCE ======================= */
     {
       id: 'masjid-ghamama', name: 'Masjid al-Ghamama', nativeName: 'مسجد الغمامة',
