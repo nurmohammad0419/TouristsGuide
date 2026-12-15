@@ -15,6 +15,26 @@
 window.TG_CONFIG = {
   defaultLang: 'en',
 
+  // Affiliate CTA buttons shown on every spot page. {query} is replaced with
+  // the spot's name + city + country, URL-encoded, so the link lands on a
+  // relevant search results page without needing a deep link per spot.
+  // Fill in a real partner/affiliate id and leave `enabled: true`; set
+  // `enabled: false` to hide a button site-wide until you have an id.
+  affiliates: {
+    tours: {
+      label: 'Book Guided Tour & Tickets',
+      // Sign up at partner.viator.com or partner.getyourguide.com and replace pid/partner_id below.
+      urlTemplate: 'https://www.getyourguide.com/s/?q={query}&partner_id=YOUR_PARTNER_ID',
+      enabled: true
+    },
+    hotels: {
+      label: 'Find Hotels Nearby',
+      // Sign up at admin.booking.com (Booking.com Affiliate Partner Program) and replace aid below.
+      urlTemplate: 'https://www.booking.com/searchresults.html?ss={query}&aid=YOUR_AFFILIATE_ID',
+      enabled: true
+    }
+  },
+
   languages: [
     { code: 'en', label: 'English', short: 'EN', dir: 'ltr' }
     // { code: 'bn', label: 'বাংলা', short: 'BN', dir: 'ltr' },

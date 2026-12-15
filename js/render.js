@@ -43,6 +43,22 @@
     return `<img class="${cls}" src="/${esc(small)}" ${small !== src ? `data-full="/${esc(src)}"` : ''} alt="${esc(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="TG_imgErr(this)" ${attrs}>`;
   }
   const mapsUrl = (c) => `https://www.google.com/maps/search/?api=1&query=${c[0]},${c[1]}`;
+
+  // Affiliate CTA buttons (tour/ticket booking + hotel search) shown on every
+  // spot page. Each one is fully configurable from js/config.js (label, URL
+  // template, enabled flag) so swapping affiliate programs never needs a
+  // code change here.
+  function affiliateCta(ctx, s, r, data) {
+    const aff = ctx.CFG && ctx.CFG.affiliates;
+    if (!aff) return '';
+    const query = encodeURIComponent([s.name, s.city, r.name, data.name].filter(Boolean).join(', '));
+    return ['tours', 'hotels'].map((key) => {
+      const a = aff[key];
+      if (!a || !a.enabled) return '';
+      const href = a.urlTemplate.replace('{query}', query);
+      return `<a class="btn btn--ghost btn--block" href="${esc(href)}" target="_blank" rel="noopener noreferrer sponsored">${esc(a.label)}</a>`;
+    }).join('');
+  }
   function haversine(a, b) {
     const R = 6371, r = Math.PI / 180;
     const h = Math.sin((b[0] - a[0]) * r / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin((b[1] - a[1]) * r / 2) ** 2;
@@ -154,6 +170,27 @@
         </div>
       </section>`;
     return { title: 'About — GoSpotGuide', description: t('about.subtitle'), html };
+  }
+
+  // Privacy Policy / Terms of Service / Affiliate Disclosure / Contact Us —
+  // all share the same simple "heading + sections" layout, with content kept
+  // in i18n (legal.<key>) like every other page so it stays translatable.
+  function renderLegal(ctx, key) {
+    const { t, esc } = ctx;
+    const L = t(`legal.${key}`);
+    const html = `
+      <section class="section" style="padding-top:calc(var(--nav-h, 72px) + 48px)">
+        <div class="container" style="max-width:760px">
+          <span class="eyebrow reveal">${esc(t('legal.eyebrow'))}</span>
+          <h1 class="reveal">${esc(L.title)}</h1>
+          ${L.updated ? `<p class="muted reveal">${esc(L.updated)}</p>` : ''}
+          ${L.intro ? `<p class="hero__sub reveal" style="margin-bottom:2rem">${esc(L.intro)}</p>` : ''}
+          ${(L.sections || []).map(([h, paras]) => `
+            <h2 class="reveal">${esc(h)}</h2>
+            ${paras.map((p) => `<p class="reveal">${esc(p)}</p>`).join('')}`).join('')}
+        </div>
+      </section>`;
+    return { title: `${L.title} — GoSpotGuide`, description: L.intro || L.title, html };
   }
 
   function renderHome(ctx) {
@@ -494,6 +531,7 @@
               <li>${icon.pin}<div><small>${t('spot.location')}</small><b>${esc(s.city)}, ${esc(r.name)}</b>${s.approx ? `<em class="approx">${t('spot.approxLocation')}</em>` : ''}</div></li>
             </ul>
             ${T.links && T.links[0] ? `<a class="btn btn--primary btn--block" href="${esc(T.links[0].url)}" target="_blank" rel="noopener noreferrer sponsored">${icon.ticket} ${T.required ? t('common.bookNow') : esc(T.links[0].label)}</a>` : ''}
+            ${affiliateCta(ctx, s, r, data)}
             <a class="btn btn--ghost btn--block" href="${mapsUrl(s.coords)}" target="_blank" rel="noopener">${icon.pin} ${t('common.openMap')}</a>
             <button class="btn btn--ghost btn--block" data-share>${icon.share} ${t('common.copyLink')}</button>
             <button class="btn btn--ghost btn--block" data-bookmark="${esc(saveKey)}" aria-pressed="false"><span class="bm-ic">${icon.bookmark}</span> ${t('common.saveSpot')}</button>
@@ -555,7 +593,7 @@
 
       ${nearby.length ? `<section class="section section--alt">
         <div class="container">
-          <div class="section__head reveal"><h2>${t('spot.nearby')}</h2></div>
+          <div class="section__head reveal"><h2>${t('spot.nearbyIn', { place: r.name || s.city })}</h2></div>
           <div class="spot-grid">${nearby.map((n, i) => spotCard(ctx, cid, data, n.s, i, n.d)).join('')}</div>
         </div>
       </section>` : ''}`;
@@ -602,5 +640,5 @@
     return { title: `${t('nav.plan')} — ${data.name} — GoSpotGuide`, description: t('plan.subtitle'), html };
   }
 
-  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, renderAbout, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
+  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
 });

@@ -123,6 +123,17 @@ function buildAbout() {
   registerUrl('/about/');
 }
 
+const LEGAL_PAGES = { privacy: 'privacy', terms: 'terms', 'affiliate-disclosure': 'affiliate', contact: 'contact' };
+function buildLegalPages() {
+  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, 'en');
+  Object.entries(LEGAL_PAGES).forEach(([slug, key]) => {
+    const { title, description, html } = TG_RENDER.renderLegal(ctx, key);
+    const canonical = abs(`/${slug}/`);
+    writeFile(`${slug}/index.html`, pageShell({ title, description, canonical, html }));
+    registerUrl(`/${slug}/`);
+  });
+}
+
 const ISO_COUNTRY = { 'saudi-arabia': 'SA', turkey: 'TR' };
 
 function buildCountry(cid, store, dataMtime) {
@@ -214,6 +225,7 @@ function main() {
 
   buildHome();
   buildAbout();
+  buildLegalPages();
 
   CFG.countries.filter((c) => c.status === 'live').forEach((c) => {
     const store = loadCountryData(c.id);

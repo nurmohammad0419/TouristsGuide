@@ -508,6 +508,7 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
 .footer__col a:hover { color: var(--gold); }
 .footer .muted { color: #6c7790; }
 .footer__bottom { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .08); font-size: .85rem; }
+.footer__legal { display: flex; flex-wrap: wrap; gap: 16px; }
 
 /* Reveal animation */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: var(--d, 0ms); }

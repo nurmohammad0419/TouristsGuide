@@ -45,7 +45,7 @@ window.TG_I18N.en = {
     ticketRequired: 'Advance booking', price: 'Price', howToBook: 'How to book', gettingThere: 'How to get there',
     nearestAirport: 'Nearest airport', byRoad: 'By road', publicTransport: 'Public transport', tips: 'Travel tips',
     bestTime: 'Best time to visit', duration: 'Time needed', dressCode: 'Dress code & etiquette', location: 'Location',
-    morePlaces: 'More places in', related: 'You may also like', nearby: 'Nearby spots', quickInfo: 'Quick info', links: 'Useful links',
+    morePlaces: 'More places in', related: 'You may also like', nearby: 'Nearby spots', nearbyIn: 'Nearby spots in {place}', quickInfo: 'Quick info', links: 'Useful links',
     nonMuslimNote: 'Access note', noticeTitle: 'Important notice', approxLocation: 'Map pin shows the approximate area'
   },
   province: {
@@ -117,5 +117,84 @@ window.TG_I18N.en = {
     contactTitle: 'Get in touch',
     contact: 'This is an independent, community-built project. If you have a correction, a location to verify, or your own photos to contribute, the best way to reach the project right now is through its GitHub repository.',
     contactCta: 'View the project on GitHub'
+  },
+  legal: {
+    eyebrow: 'Legal',
+    privacy: {
+      title: 'Privacy Policy',
+      updated: 'Last updated: 15 December 2026',
+      intro: 'This policy explains what information GoSpotGuide collects when you visit the site and how it is used.',
+      sections: [
+        ['Information we collect', [
+          'GoSpotGuide does not require an account and does not collect names, addresses or payment details directly. We use Google Analytics to understand, in aggregate, which pages are visited, which country/device/browser visitors use, and how long pages take to load. This is standard, anonymized web analytics — it is not used to identify you personally.',
+          'If you use the "Save spot" / Tour Plan features, your saved spots and plan choices are stored only in your own browser (localStorage) and are never sent to our servers.'
+        ]],
+        ['Cookies', [
+          'Google Analytics sets cookies to distinguish repeat visits. You can block or delete these at any time from your browser settings without affecting your ability to use the site.'
+        ]],
+        ['Third-party links', [
+          'Spot pages link out to official ticketing sites, Google Maps, and affiliate partners (tour and hotel booking services — see our Affiliate Disclosure). Once you click through, that third party\'s own privacy policy applies, not this one.'
+        ]],
+        ['Your choices', [
+          'You can browse GoSpotGuide anonymously, with cookies disabled, and with JavaScript-based analytics blocked (e.g. via a browser extension) with no loss of core functionality.'
+        ]],
+        ['Contact', [
+          'Questions about this policy can be sent via the Contact Us page.'
+        ]]
+      ]
+    },
+    terms: {
+      title: 'Terms of Service',
+      updated: 'Last updated: 15 December 2026',
+      intro: 'By using GoSpotGuide, you agree to the following terms.',
+      sections: [
+        ['Informational use only', [
+          'GoSpotGuide is an independent travel information resource. Opening hours, ticket prices, entry requirements and site conditions change over time and without notice — always confirm critical details (especially visa/entry rules, religious-access restrictions, and whether a site is temporarily closed) with an official source before you travel.',
+          'We work to keep information accurate and clearly mark anything uncertain, but we make no warranty, express or implied, that any page is complete, current or error-free.'
+        ]],
+        ['No liability', [
+          'GoSpotGuide, its operator and contributors are not liable for any loss, cost, missed booking, travel disruption or other damage arising from reliance on information found on this site.'
+        ]],
+        ['Third-party bookings', [
+          'Ticket links, tour bookings and hotel searches on this site may lead to third-party providers (see our Affiliate Disclosure). Any booking, payment or dispute is strictly between you and that provider — GoSpotGuide is not a party to that transaction.'
+        ]],
+        ['Content and intellectual property', [
+          'Site text, design and original photography are © GoSpotGuide unless marked otherwise. Wikimedia Commons photos are used under their respective open licenses with attribution. Do not reproduce site text wholesale without permission.'
+        ]],
+        ['Changes', [
+          'These terms may be updated as the site grows; continued use after a change means you accept the updated terms.'
+        ]]
+      ]
+    },
+    affiliate: {
+      title: 'Affiliate Disclosure',
+      updated: 'Last updated: 15 December 2026',
+      intro: 'GoSpotGuide is reader-supported. This page explains how that works.',
+      sections: [
+        ['What this means', [
+          'Some links on spot pages — including "Book Guided Tour & Tickets" and "Find Hotels Nearby" buttons, and some official ticket links — are affiliate links. If you book through one of these links, GoSpotGuide may earn a small commission, at no extra cost to you. The price you pay is the same whether or not you use our link.'
+        ]],
+        ['Why we do this', [
+          'This helps fund the research, travel and verification work that keeps every spot\'s information accurate and in depth, without putting the site behind a paywall or relying on intrusive ads.'
+        ]],
+        ['Editorial independence', [
+          'Affiliate relationships never determine which spots we cover or how we describe them. A spot with no affiliate link gets exactly the same depth of research as one that has one.'
+        ]]
+      ]
+    },
+    contact: {
+      title: 'Contact Us',
+      intro: 'Have a correction, a question, a partnership idea, or your own photos to contribute? We would like to hear from you.',
+      sections: [
+        ['Email', [
+          'contact@gospotguide.com'
+        ]],
+        ['What to include', [
+          'For a correction: the page URL and what is wrong.',
+          'For a photo contribution: the spot name and whether you took the photo yourself (we credit all contributors).',
+          'For partnerships or press: a short note on who you are and what you have in mind.'
+        ]]
+      ]
+    }
   }
 };

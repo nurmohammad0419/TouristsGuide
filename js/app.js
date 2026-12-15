@@ -3,6 +3,7 @@
   'use strict';
 
   const CFG = window.TG_CONFIG;
+  const LEGAL_PAGES = { privacy: 'privacy', terms: 'terms', 'affiliate-disclosure': 'affiliate', contact: 'contact' };
   const store = { countries: {}, media: {}, planner: {}, loading: {} };
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
@@ -37,7 +38,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612151900'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612152100'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -169,9 +170,13 @@
         <p>${esc(t('footer.about'))}</p>
       </div>
       <div class="footer__col"><h4>${t('nav.countries')}</h4>${CFG.countries.map((c) => c.status === 'live' ? `<a href="/${c.id}/">${c.flag} ${esc(c.name)}</a>` : `<span class="muted">${c.flag} ${esc(c.name)} · ${t('common.comingSoon')}</span>`).join('')}</div>
-      <div class="footer__col"><h4>${t('footer.more')}</h4><a href="/about/">${t('about.title')}</a></div>
+      <div class="footer__col"><h4>${t('footer.more')}</h4><a href="/about/">${t('about.title')}</a><a href="/contact/">${t('legal.contact.title')}</a></div>
       ${links2.length ? `<div class="footer__col"><h4>${t('footer.useful')}</h4>${links2.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>` : ''}
-      <div class="footer__bottom"><span>© ${new Date().getFullYear()} GoSpotGuide · ${esc(t('footer.made'))}</span><span class="muted">${esc(t('common.photoCredit'))}</span></div>`;
+      <div class="footer__bottom">
+        <span>© ${new Date().getFullYear()} GoSpotGuide · ${esc(t('footer.made'))}</span>
+        <span class="footer__legal"><a href="/privacy/">${t('legal.privacy.title')}</a><a href="/terms/">${t('legal.terms.title')}</a><a href="/affiliate-disclosure/">${t('legal.affiliate.title')}</a></span>
+        <span class="muted">${esc(t('common.photoCredit'))}</span>
+      </div>`;
   }
 
   function filterSpots(data) {
@@ -526,6 +531,10 @@
       if (parts[0] === 'about') {
         renderChrome(null);
         const { title, html } = TG_RENDER.renderAbout(makeCtx());
+        document.title = title; app.innerHTML = html; window.scrollTo(0, 0);
+      } else if (LEGAL_PAGES[parts[0]]) {
+        renderChrome(null);
+        const { title, html } = TG_RENDER.renderLegal(makeCtx(), LEGAL_PAGES[parts[0]]);
         document.title = title; app.innerHTML = html; window.scrollTo(0, 0);
       } else if (parts[0] && CFG.countries.find((c) => c.id === parts[0] && c.status === 'live')) {
         const cid = parts[0];
