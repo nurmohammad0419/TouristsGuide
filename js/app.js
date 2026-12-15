@@ -37,7 +37,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612142030'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612151200'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -221,42 +221,60 @@
 
   /* ---------------- PROVINCE ---------------- */
   function bindProvince(cid, data, r) {
-    const cards = $$('.district-card--clickable');
-    if (!cards.length) return;
     const ctx = makeCtx();
-    // Recompute each district's spot list live from in-memory data rather than
-    // trusting the (potentially very long) data-spot-ids HTML attribute baked
-    // into the page — some mobile carriers' data-compression proxies have been
-    // observed to mangle long attribute values, which silently emptied the
-    // drawer for exactly the highest-count (longest-attribute) district card.
-    const districts = TG_RENDER.provinceDistricts(data, r);
-    const byName = {};
-    districts.forEach((d) => { byName[d.name] = d; });
-    let openCard = null;
-    let drawer = null;
-    function close() {
-      if (drawer) { drawer.remove(); drawer = null; }
-      if (openCard) { openCard.classList.remove('district-card--selected'); openCard = null; }
-    }
-    cards.forEach((card) => {
-      const activate = () => {
-        const reopening = card === openCard;
-        close();
-        if (reopening) return;
-        const d = byName[card.dataset.district];
-        const list = d ? d.spots : [];
-        drawer = document.createElement('div');
-        drawer.className = 'district-drawer reveal';
-        drawer.innerHTML = `<div class="spot-grid">${list.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, i)).join('')}</div>`;
-        card.insertAdjacentElement('afterend', drawer);
-        card.classList.add('district-card--selected');
-        openCard = card;
-        observeReveal();
-        drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    const cards = $$('.district-card--clickable');
+    if (cards.length) {
+      // Recompute each district's spot list live from in-memory data rather than
+      // trusting the (potentially very long) data-spot-ids HTML attribute baked
+      // into the page — some mobile carriers' data-compression proxies have been
+      // observed to mangle long attribute values, which silently emptied the
+      // drawer for exactly the highest-count (longest-attribute) district card.
+      const districts = TG_RENDER.provinceDistricts(data, r);
+      const byName = {};
+      districts.forEach((d) => { byName[d.name] = d; });
+      let openCard = null;
+      let drawer = null;
+      const close = () => {
+        if (drawer) { drawer.remove(); drawer = null; }
+        if (openCard) { openCard.classList.remove('district-card--selected'); openCard = null; }
       };
-      card.addEventListener('click', activate);
-      card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(); } });
-    });
+      cards.forEach((card) => {
+        const activate = () => {
+          const reopening = card === openCard;
+          close();
+          if (reopening) return;
+          const d = byName[card.dataset.district];
+          const list = d ? d.spots : [];
+          drawer = document.createElement('div');
+          drawer.className = 'district-drawer reveal';
+          drawer.innerHTML = `<div class="spot-grid">${list.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, i)).join('')}</div>`;
+          card.insertAdjacentElement('afterend', drawer);
+          card.classList.add('district-card--selected');
+          openCard = card;
+          observeReveal();
+          drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        };
+        card.addEventListener('click', activate);
+        card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(); } });
+      });
+    }
+    // Large provinces render only the first page of spots server-side (see
+    // PROVINCE_SPOT_PAGE in render.js) to keep the initial HTML small enough
+    // that mobile data-compression proxies don't truncate the response. The
+    // rest is appended here from the already-loaded in-memory data, so no
+    // extra network request is needed.
+    const moreBtn = document.getElementById('provinceLoadMore');
+    if (moreBtn) {
+      moreBtn.addEventListener('click', () => {
+        const grid = document.getElementById('provinceSpotGrid');
+        const shown = +moreBtn.dataset.shown || 0;
+        const all = data.spots.filter((s) => s.region === moreBtn.dataset.region);
+        const rest = all.slice(shown);
+        grid.insertAdjacentHTML('beforeend', rest.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, shown + i)).join(''));
+        moreBtn.parentElement.remove();
+        observeReveal();
+      });
+    }
   }
 
   /* ---------------- SPOT ---------------- */

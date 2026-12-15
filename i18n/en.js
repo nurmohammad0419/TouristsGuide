@@ -6,6 +6,7 @@ window.TG_I18N.en = {
     explore: 'Explore', exploreCountry: 'Explore the country', comingSoon: 'Coming soon', readMore: 'Read more',
     viewDetails: 'View details', back: 'Back', allRegions: 'All {regions}', allCategories: 'All categories',
     searchPlaceholder: 'Search spots, cities, regions…', noResults: 'No matches found.', results: 'results',
+    loadMore: 'Load more spots ({n} more)',
     spots: 'spots', spot: 'spot', province: 'Region', city: 'City', category: 'Category', capital: 'Capital',
     area: 'Area', population: 'Population', governorates: 'Governorates', openMap: 'Open in Google Maps',
     official: 'Official website', bookNow: 'Book tickets', free: 'Free', required: 'Required', partly: 'Partly required', closed: 'Temporarily closed', checkStatus: 'Check status before visiting', notRequired: 'Not required',

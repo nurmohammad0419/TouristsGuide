@@ -12,6 +12,13 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
 
+  // Large provinces (100+ spots) were producing HTML pages big enough that some
+  // mobile carriers' data-compression proxies silently truncated the response,
+  // leaving everything below the first district card blank. Rendering only the
+  // first page of spots server-side (the rest is appended client-side from
+  // already-loaded data, no extra fetch) keeps every page well under that size.
+  const PROVINCE_SPOT_PAGE = 24;
+
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 
   function makeT(TG_I18N, lang) {
@@ -433,7 +440,8 @@
           <div class="section__head reveal">
             <h2 id="provinceSpotsTitle">${t('nav.spots')} ${t('common.sortRegion', { region: '' }).split(':')[0]} ${esc(r.name)}</h2>
           </div>
-          <div class="spot-grid" id="provinceSpotGrid">${spots.map((s, i) => spotCard(ctx, cid, data, s, i)).join('') || `<div class="empty">${t('common.noResults')}</div>`}</div>
+          <div class="spot-grid" id="provinceSpotGrid">${spots.slice(0, PROVINCE_SPOT_PAGE).map((s, i) => spotCard(ctx, cid, data, s, i)).join('') || `<div class="empty">${t('common.noResults')}</div>`}</div>
+          ${spots.length > PROVINCE_SPOT_PAGE ? `<div class="load-more-wrap reveal"><button type="button" class="btn btn--ghost" id="provinceLoadMore" data-region="${esc(r.id)}" data-shown="${PROVINCE_SPOT_PAGE}">${t('common.loadMore', { n: spots.length - PROVINCE_SPOT_PAGE })}</button></div>` : ''}
         </div>
       </section>`;
     return { title: `${r.name} — ${data.name} — GoSpotGuide`, description: r.description, html };
