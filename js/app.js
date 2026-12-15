@@ -37,7 +37,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612151200'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612151900'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -246,12 +246,18 @@
           const d = byName[card.dataset.district];
           const list = d ? d.spots : [];
           drawer = document.createElement('div');
-          drawer.className = 'district-drawer reveal';
+          drawer.className = 'district-drawer reveal in';
           drawer.innerHTML = `<div class="spot-grid">${list.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, i)).join('')}</div>`;
           card.insertAdjacentElement('afterend', drawer);
           card.classList.add('district-card--selected');
           openCard = card;
-          observeReveal();
+          // Mark the drawer's own cards visible immediately rather than via
+          // IntersectionObserver — on some WebKit builds (iOS Safari/Chrome)
+          // the observer never delivers its initial callback for an element
+          // that is already in the viewport when observe() is called (no
+          // scroll happens to re-trigger it), which left the top/first
+          // district card's drawer permanently invisible (opacity: 0).
+          drawer.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
           drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         };
         card.addEventListener('click', activate);
@@ -270,9 +276,12 @@
         const shown = +moreBtn.dataset.shown || 0;
         const all = data.spots.filter((s) => s.region === moreBtn.dataset.region);
         const rest = all.slice(shown);
+        const before = grid.children.length;
         grid.insertAdjacentHTML('beforeend', rest.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, shown + i)).join(''));
         moreBtn.parentElement.remove();
-        observeReveal();
+        // See the comment in the district-drawer click handler above: don't
+        // rely on IntersectionObserver for cards appended by a direct click.
+        Array.from(grid.children).slice(before).forEach((el) => el.classList.add('in'));
       });
     }
   }
