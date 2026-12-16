@@ -43,7 +43,7 @@ window.TG_CONFIG = {
   travelpayouts: {
     project: '618212',
     sampleLinks: {
-      tours: '',   // Klook long link
+      tours: 'https://tp.media/r?campaign_id=137&marker=799437&p=4110&trs=618212&u=https%3A%2F%2Fklook.com',   // Klook long link
       hotels: ''   // Booking.com long link (program under review)
     }
   },
