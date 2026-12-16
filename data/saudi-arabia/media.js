@@ -4858,4 +4858,493 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://commons.wikimedia.org/wiki/File:%D9%81%D9%8A_%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82_%D8%A7%D9%84%D9%89_%D8%B1%D9%88%D8%B6%D8%A9_%D8%AE%D8%B1%D9%8A%D9%85_-_panoramio.jpg"
   }
  ],
+ "al-tawbah-mosque": [
+  {
+   "src": "assets/photos/al-tawbah-mosque/1.webp",
+   "thumb": "assets/photos/al-tawbah-mosque/1-sm.webp",
+   "credit": "Ali32liver",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Al_Tawbah_Mosque_Tabuk.JPG"
+  },
+  {
+   "src": "assets/photos/al-tawbah-mosque/2.webp",
+   "thumb": "assets/photos/al-tawbah-mosque/2-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A91.jpg"
+  }
+ ],
+ "tabuk-hejaz-railway-station": [
+  {
+   "src": "assets/photos/tabuk-hejaz-railway-station/1.webp",
+   "thumb": "assets/photos/tabuk-hejaz-railway-station/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D8%B7%D8%A9_%D8%AA%D8%A8%D9%88%D9%83.jpg"
+  }
+ ],
+ "al-muwaylih-castle": [
+  {
+   "src": "assets/photos/al-muwaylih-castle/1.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/1-sm.webp",
+   "credit": "اسماعيل مولوي",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%8A%D9%84%D8%AD.jpg"
+  },
+  {
+   "src": "assets/photos/al-muwaylih-castle/2.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/2-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%8A%D9%84%D8%AD1.jpg"
+  }
+ ],
+ "king-abdulaziz-castle-duba": [
+  {
+   "src": "assets/photos/king-abdulaziz-castle-duba/1.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%E2%80%93_%D8%B6%D8%A8%D8%A7.jpg"
+  }
+ ],
+ "mount-al-rumah": [
+  {
+   "src": "assets/photos/mount-al-rumah/1.webp",
+   "thumb": "assets/photos/mount-al-rumah/1-sm.webp",
+   "credit": "M sh شراونة محمد",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%A9%D8%8C%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A3%D8%AD%D8%AF.jpg"
+  },
+  {
+   "src": "assets/photos/mount-al-rumah/2.webp",
+   "thumb": "assets/photos/mount-al-rumah/2-sm.webp",
+   "credit": "Bjelica",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayneyn_Tepesi_-_Ok%C3%A7ular_Tepesi_(%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%A9).jpg"
+  }
+ ],
+ "red-sea-mall-jeddah": [
+  {
+   "src": "assets/photos/red-sea-mall-jeddah/1.webp",
+   "thumb": "assets/photos/red-sea-mall-jeddah/1-sm.webp",
+   "credit": "Tahir mq",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Sea_Mall_1_Jeddah.jpg"
+  },
+  {
+   "src": "assets/photos/red-sea-mall-jeddah/2.webp",
+   "thumb": "assets/photos/red-sea-mall-jeddah/2-sm.webp",
+   "credit": "Tahir mq",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Sea_Mall_2_Jeddah.jpg"
+  }
+ ],
+ "masjid-abu-bakr-omar": [
+  {
+   "src": "assets/photos/masjid-abu-bakr-omar/1.webp",
+   "thumb": "assets/photos/masjid-abu-bakr-omar/1-sm.webp",
+   "credit": "معتز توفيق اغبارية",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Masjid_Abu_Bakr.jpg"
+  }
+ ],
+ "masjid-al-ijabah": [
+  {
+   "src": "assets/photos/masjid-al-ijabah/1.webp",
+   "thumb": "assets/photos/masjid-al-ijabah/1-sm.webp",
+   "credit": "Imam Khairul Annas",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Masjid_Ijabah_Imam_Khairul_Annas.JPG"
+  }
+ ],
+ "qasr-sahood": [
+  {
+   "src": "assets/photos/qasr-sahood/1.webp",
+   "thumb": "assets/photos/qasr-sahood/1-sm.webp",
+   "credit": "saudipics",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Qasr_sahood.jpg"
+  }
+ ],
+ "souq-al-hob": [
+  {
+   "src": "assets/photos/souq-al-hob/1.webp",
+   "thumb": "assets/photos/souq-al-hob/1-sm.webp",
+   "credit": "علي عدنان الرمضان",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D8%A8.jpg"
+  }
+ ],
+ "jubail-church": [
+  {
+   "src": "assets/photos/jubail-church/1.webp",
+   "thumb": "assets/photos/jubail-church/1-sm.webp",
+   "credit": "Harold Brockwell",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jubail_Church.jpg"
+  }
+ ],
+ "qatif-castle-jishi-house": [
+  {
+   "src": "assets/photos/qatif-castle-jishi-house/1.webp",
+   "thumb": "assets/photos/qatif-castle-jishi-house/1-sm.webp",
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%B1%D8%AC-%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81.jpg"
+  },
+  {
+   "src": "assets/photos/qatif-castle-jishi-house/2.webp",
+   "thumb": "assets/photos/qatif-castle-jishi-house/2-sm.webp",
+   "credit": "Mustafa Al-Elq",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81_05.jpg"
+  }
+ ],
+ "abu-louza-bath": [
+  {
+   "src": "assets/photos/abu-louza-bath/1.webp",
+   "thumb": "assets/photos/abu-louza-bath/1-sm.webp",
+   "credit": "Mustafa Al-Elq",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%AD%D9%85%D8%A7%D9%85-%D8%A3%D8%A8%D9%88-%D9%84%D9%88%D8%B2%D8%A9_01.jpg"
+  }
+ ],
+ "al-khidr-mosque-tarout": [
+  {
+   "src": "assets/photos/al-khidr-mosque-tarout/1.webp",
+   "thumb": "assets/photos/al-khidr-mosque-tarout/1-sm.webp",
+   "credit": "الشيخ هيثم الدخين",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AE%D8%B6%D8%B1.jpg"
+  }
+ ],
+ "nassif-house-jeddah": [
+  {
+   "src": "assets/photos/nassif-house-jeddah/1.webp",
+   "thumb": "assets/photos/nassif-house-jeddah/1-sm.webp",
+   "credit": "Muna al-Mahdi",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Naseef_House_3.jpg"
+  }
+ ],
+ "beit-al-matbouli": [
+  {
+   "src": "assets/photos/beit-al-matbouli/1.webp",
+   "thumb": "assets/photos/beit-al-matbouli/1-sm.webp",
+   "credit": "Tahir mq",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Al_Matbouli_House%2C_Old_Jeddah.jpg"
+  }
+ ],
+ "khuzam-palace": [
+  {
+   "src": "assets/photos/khuzam-palace/1.webp",
+   "thumb": "assets/photos/khuzam-palace/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%AE%D8%B2%D8%A7%D9%85_%D8%AC%D8%AF%D8%A9.jpg"
+  }
+ ],
+ "eve-grave-cemetery-jeddah": [
+  {
+   "src": "assets/photos/eve-grave-cemetery-jeddah/1.webp",
+   "thumb": "assets/photos/eve-grave-cemetery-jeddah/1-sm.webp",
+   "credit": "Richard Mortel from Riyadh, Saudi Arabia",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cemetery_of_Eve%2C_Jeddah%2C_Saudi_Arabia_(50703480686).jpg"
+  }
+ ],
+ "al-shafii-uthman-mosques-jeddah": [
+  {
+   "src": "assets/photos/al-shafii-uthman-mosques-jeddah/1.webp",
+   "thumb": "assets/photos/al-shafii-uthman-mosques-jeddah/1-sm.webp",
+   "credit": "Ashashyou",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Shafei_Mosque-old_Jeddah_IMG_20200304_185146.jpg"
+  }
+ ],
+ "mishrefah-palace": [
+  {
+   "src": "assets/photos/mishrefah-palace/1.webp",
+   "thumb": "assets/photos/mishrefah-palace/1-sm.webp",
+   "credit": "عبدالإله الفارس",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D9%85%D8%B4%D8%B1%D9%81%D8%A9_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81.jpg"
+  }
+ ],
+ "abdullah-ibn-abbas-mosque": [
+  {
+   "src": "assets/photos/abdullah-ibn-abbas-mosque/1.webp",
+   "thumb": "assets/photos/abdullah-ibn-abbas-mosque/1-sm.webp",
+   "credit": "Aboyagop",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%84%D9%87_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3_%D8%A8%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81.jpg"
+  },
+  {
+   "src": "assets/photos/abdullah-ibn-abbas-mosque/2.webp",
+   "thumb": "assets/photos/abdullah-ibn-abbas-mosque/2-sm.webp",
+   "credit": "Indonesiagood",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Masjid_Abdullah_bin_Abbas%2C_Thaif_(Umroh_Ramadhan_2023)-1.jpg"
+  }
+ ],
+ "al-kou-addas-mosques-taif": [
+  {
+   "src": "assets/photos/al-kou-addas-mosques-taif/1.webp",
+   "thumb": "assets/photos/al-kou-addas-mosques-taif/1-sm.webp",
+   "credit": "Dall2611",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D9%80%D8%AF_%D8%B9%D8%AF%D8%A7%D8%B3.jpg"
+  },
+  {
+   "src": "assets/photos/al-kou-addas-mosques-taif/2.webp",
+   "thumb": "assets/photos/al-kou-addas-mosques-taif/2-sm.webp",
+   "credit": "Muhammad Sobri",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D8%AF%D8%A7%D8%B3.jpg"
+  }
+ ],
+ "taif-historic-dams-samlagi-thalaba": [
+  {
+   "src": "assets/photos/taif-historic-dams-samlagi-thalaba/1.webp",
+   "thumb": "assets/photos/taif-historic-dams-samlagi-thalaba/1-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Samallagi_Dam%2C_pre-Islamic_origin%2C_near_al-Taif%2C_Saudi_Arabia_(1).jpg"
+  },
+  {
+   "src": "assets/photos/taif-historic-dams-samlagi-thalaba/2.webp",
+   "thumb": "assets/photos/taif-historic-dams-samlagi-thalaba/2-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Samallagi_Dam%2C_pre-Islamic_origin%2C_near_al-Taif%2C_Saudi_Arabia_(2).jpg"
+  }
+ ],
+ "hudaybiyah-treaty-site": [
+  {
+   "src": "assets/photos/hudaybiyah-treaty-site/1.webp",
+   "thumb": "assets/photos/hudaybiyah-treaty-site/1-sm.webp",
+   "credit": "GusJuned",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hudaibiyah_Mosque_-_panoramio.jpg"
+  }
+ ],
+ "miqat-yalamlam": [
+  {
+   "src": "assets/photos/miqat-yalamlam/1.webp",
+   "thumb": "assets/photos/miqat-yalamlam/1-sm.webp",
+   "credit": "Aiman titi",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yalamlam.jpg"
+  }
+ ],
+ "shanqal-fort": [
+  {
+   "src": "assets/photos/shanqal-fort/1.webp",
+   "thumb": "assets/photos/shanqal-fort/1-sm.webp",
+   "credit": "Immortal 1404",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Stone_wall_at_Castle_Shangil2.jpg"
+  }
+ ],
+ "souq-al-thumairi": [
+  {
+   "src": "assets/photos/souq-al-thumairi/1.webp",
+   "thumb": "assets/photos/souq-al-thumairi/1-sm.webp",
+   "credit": "Hamza A. Durrani",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Al_Thumairi_Gate%2C_2024.jpg"
+  }
+ ],
+ "saqr-aljazirah": [
+  {
+   "src": "assets/photos/saqr-aljazirah/1.webp",
+   "thumb": "assets/photos/saqr-aljazirah/1-sm.webp",
+   "credit": "Mztourist",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:RSAF_Museum_Lockheed_L-1011_Tristar.jpg"
+  }
+ ],
+ "jabal-al-tawbad": [
+  {
+   "src": "assets/photos/jabal-al-tawbad/1.webp",
+   "thumb": "assets/photos/jabal-al-tawbad/1-sm.webp",
+   "credit": "Aldosarim",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A7%D8%AF.jpg"
+  }
+ ],
+ "layla-historic-quarters": [
+  {
+   "src": "assets/photos/layla-historic-quarters/1.webp",
+   "thumb": "assets/photos/layla-historic-quarters/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_%D8%A8%D9%84%D9%8A%D9%84%D9%89.jpg"
+  }
+ ],
+ "qasr-bahjah": [
+  {
+   "src": "assets/photos/qasr-bahjah/1.webp",
+   "thumb": "assets/photos/qasr-bahjah/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A8%D9%87%D8%AC%D8%A9.jpg"
+  }
+ ],
+ "subaie-heritage-house": [
+  {
+   "src": "assets/photos/subaie-heritage-house/1.webp",
+   "thumb": "assets/photos/subaie-heritage-house/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:DSC_0260%D8%A8%D9%8A%D8%AA_%D8%A7%D9%84%D8%B3%D8%A8%D9%8A%D8%B9%D9%8A1.jpg"
+  }
+ ],
+ "al-marqab-heritage-houses": [
+  {
+   "src": "assets/photos/al-marqab-heritage-houses/1.webp",
+   "thumb": "assets/photos/al-marqab-heritage-houses/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B12.jpg"
+  }
+ ],
+ "dhat-al-hajj-waypoint": [
+  {
+   "src": "assets/photos/dhat-al-hajj-waypoint/1.webp",
+   "thumb": "assets/photos/dhat-al-hajj-waypoint/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%B0%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D8%A7%D8%AC_%D8%A8%D8%AA%D8%A8%D9%88%D9%83.jpg"
+  },
+  {
+   "src": "assets/photos/dhat-al-hajj-waypoint/2.webp",
+   "thumb": "assets/photos/dhat-al-hajj-waypoint/2-sm.webp",
+   "credit": "A. Jaussen and R. Savignac (photographers)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Dhat_al-Hajj%2C_1907-2.jpg"
+  }
+ ],
+ "tayma-ancient-qusur": [
+  {
+   "src": "assets/photos/tayma-ancient-qusur/1.webp",
+   "thumb": "assets/photos/tayma-ancient-qusur/1-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_town_of_Tayma_2020.jpg"
+  }
+ ],
+ "al-azlam-castle": [
+  {
+   "src": "assets/photos/al-azlam-castle/1.webp",
+   "thumb": "assets/photos/al-azlam-castle/1-sm.webp",
+   "credit": "Dall2611",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%86%D9%85.jpg"
+  }
+ ],
+ "jabal-maqla": [
+  {
+   "src": "assets/photos/jabal-maqla/1.webp",
+   "thumb": "assets/photos/jabal-maqla/1-sm.webp",
+   "credit": "Wikkiwooki",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:DMXe5u%25hQIShJS24gn7U5w_thumb_11bc6.jpg"
+  }
+ ],
+ "haql-castle": [
+  {
+   "src": "assets/photos/haql-castle/1.webp",
+   "thumb": "assets/photos/haql-castle/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%E2%80%93_%D8%AD%D9%82%D9%84.jpg"
+  }
+ ],
+ "king-fahd-central-park": [
+  {
+   "src": "assets/photos/king-fahd-central-park/1.webp",
+   "thumb": "assets/photos/king-fahd-central-park/1-sm.webp",
+   "credit": "99Abdullah99",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D9%81%D9%87%D8%AF_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9.jpg"
+  }
+ ],
+ "darin-castle": [
+  {
+   "src": "assets/photos/darin-castle/1.webp",
+   "thumb": "assets/photos/darin-castle/1-sm.webp",
+   "credit": "AbuJack",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Darin_Castle_1.jpg"
+  },
+  {
+   "src": "assets/photos/darin-castle/2.webp",
+   "thumb": "assets/photos/darin-castle/2-sm.webp",
+   "credit": "AbuJack",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Darin_Castle_2.jpg"
+  }
+ ],
+ "shamsan-castle": [
+  {
+   "src": "assets/photos/shamsan-castle/1.webp",
+   "thumb": "assets/photos/shamsan-castle/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%B4%D9%85%D8%B3%D8%A7%D9%86.jpg"
+  }
+ ],
+ "buraydah-museum": [
+  {
+   "src": "assets/photos/buraydah-museum/1.webp",
+   "thumb": "assets/photos/buraydah-museum/1-sm.webp",
+   "credit": "اكتشف القصيم",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9.jpg"
+  }
+ ],
+ "jabal-tamiyah": [
+  {
+   "src": "assets/photos/jabal-tamiyah/1.webp",
+   "thumb": "assets/photos/jabal-tamiyah/1-sm.webp",
+   "credit": "Meshari Eqab",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Tamya.jpg"
+  },
+  {
+   "src": "assets/photos/jabal-tamiyah/2.webp",
+   "thumb": "assets/photos/jabal-tamiyah/2-sm.webp",
+   "credit": "Mahmoud Farrag",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A8%D9%84_%D8%B7%D9%85%D9%8A%D8%A9_-_panoramio.jpg"
+  }
+ ],
+ "asfan-fortress": [
+  {
+   "src": "assets/photos/asfan-fortress/1.webp",
+   "thumb": "assets/photos/asfan-fortress/1-sm.webp",
+   "credit": "Ammar shaker",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Qishla_of_Asfan_001.jpg"
+  },
+  {
+   "src": "assets/photos/asfan-fortress/2.webp",
+   "thumb": "assets/photos/asfan-fortress/2-sm.webp",
+   "credit": "Ammar shaker",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Qishla_of_Asfan_002.jpg"
+  }
+ ],
+ "roshn-front": [
+  {
+   "src": "assets/photos/roshn-front/1.webp",
+   "thumb": "assets/photos/roshn-front/1-sm.webp",
+   "credit": "Geektaker",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Front%2C_2023.jpg"
+  }
+ ],
 } });
