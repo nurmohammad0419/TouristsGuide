@@ -10,10 +10,19 @@ Countries live on the site:
 
 | Country | Spots | Divisions | Tour Plan |
 |---|---|---|---|
-| 🇸🇦 Saudi Arabia | 333 | 13 provinces, 139 governorates | yes |
+| 🇸🇦 Saudi Arabia | 889 | 13 provinces, 141 governorates | yes |
 | 🇹🇷 Türkiye | 88 | 7 regions, 81 provinces | yes |
 
 The Tour Plan wizard is per country and needs a `data/<country>/plan.js` file. Countries without one simply do not show the Tour Plan link.
+
+### Saudi Arabia administrative data (verified 16 December 2026)
+- **13 provinces (regions)** and **141 governorates**. Each province is also administered from its regional capital (Riyadh, Makkah, Madinah, Dammam, Abha, Buraidah, Tabuk, Hail, Jazan, Najran, Al-Bahah, Arar, Sakaka), which is not counted as a governorate. Counting the 13 capital areas as well gives 154 administrative units.
+- Per province: Riyadh 22, Makkah 16, Madinah 8, Eastern 12, Asir 18, Qassim 13, Tabuk 6, Hail 8, Jazan 16, Najran 6, Al-Bahah 9, Northern Borders 3, Al-Jawf 4.
+- NEOM is shown on the Tabuk page as an *area*, not a governorate, and is not counted.
+- **Sources**: [Saudipedia — Provinces of Saudi Arabia](https://saudipedia.com/en/provinces-of-saudi-arabia) (per-province lists; the count above follows it), cross-checked with Saudipedia's emirate pages and [Wikipedia's list of governorates](https://en.wikipedia.org/w/index.php?title=List_of_governorates_of_Saudi_Arabia&oldid=1386939074). The full source list is in `admin.sources` in `data/saudi-arabia/en.js`.
+- **Disputed**: sources disagree on three entries, which stay in the lists: Suwayr (Al-Jawf), Abanat (Qassim) and Al-Farshah (Asir). Without them the total would be 138. The details are in `admin.disputed`.
+- The earlier figure of 139 matched no source list: it came from Wikipedia's "Provinces of Saudi Arabia" summary table, which disagrees with that site's own per-governorate list (140).
+- `npm run validate` checks the lists against these stats and this table (see below).
 
 ## Features
 - Dark and light themes, glass styling, parallax heroes, scroll reveal effects and animated counters
@@ -85,7 +94,13 @@ only English exists today.
   ```bash
   node tools/validate.js data/<country>/en.js data/<country>/media.js
   ```
-  It checks ids, regions, categories, coordinates, required fields and UNESCO cross-references.
+  It checks ids, regions, categories, coordinates, required fields and UNESCO cross-references. For administrative data it also checks:
+  - duplicate region ids, and missing region names, native names or capitals;
+  - empty, duplicate (within a region) or repeated (across regions) governorate names, compared ignoring Al-/Ad- prefixes and apostrophes;
+  - the capital rule set by `admin.capitalCounted`: excluded from the list (Saudi Arabia) or required in it;
+  - that the file sits in a folder named after its registered country id;
+  - the `admin` block: `unitLabel`, `verifiedOn` (YYYY-MM-DD), at least one source with a URL, and `disputed` entries pointing at real governorates. A country without an `admin` block gets a warning;
+  - that the region and governorate stats, and this README's summary table, match the actual lists. An out-of-date spot count in the README is only a warning.
 - **Add a language:** copy `i18n/en.js` to `i18n/<code>.js` and translate it. Add the language to `languages` in `js/config.js` and a `<script>` tag in `index.html`. For translated content, create `data/<country>/<code>.js`. If that file is missing, the site falls back to English.
 
 ### Writing a country's plan.js

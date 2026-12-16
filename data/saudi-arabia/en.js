@@ -13,6 +13,28 @@
 TG.registerCountry('saudi-arabia', 'en', {
   meta: { lastReviewed: 'November 2026' },
 
+  // Administrative divisions: 13 provinces; each province's `governorates`
+  // excludes the regional capital (administered separately, not counted).
+  // tools/validate.js checks the lists and the stats against this block.
+  admin: {
+    unitLabel: 'Governorates',
+    capitalCounted: false,
+    verifiedOn: '2026-12-16',
+    sources: [
+      { name: 'Saudipedia — Provinces of Saudi Arabia (per-province governorate lists)', url: 'https://saudipedia.com/en/provinces-of-saudi-arabia' },
+      { name: 'Saudipedia — Emirate of Al-Jawf Province', url: 'https://saudipedia.com/en/article/284/government-and-politics/emirates-of-provinces/emirate-of-al-jawf-province' },
+      { name: 'Saudipedia — Emirate of Qassim Province', url: 'https://saudipedia.com/en/emirate-of-qassim-province' },
+      { name: 'Saudipedia — Qassim Province', url: 'https://saudipedia.com/en/qassim-province' },
+      { name: 'Wikipedia — List of governorates of Saudi Arabia (revision 1386939074)', url: 'https://en.wikipedia.org/w/index.php?title=List_of_governorates_of_Saudi_Arabia&oldid=1386939074' }
+    ],
+    // Kept in the lists (they are in Saudipedia's per-province lists), but sources disagree.
+    disputed: [
+      { region: 'jawf', name: 'Suwayr', note: 'Listed on Saudipedia "Provinces of Saudi Arabia" (4 governorates) and Wikipedia; Saudipedia "Emirate of Al-Jawf Province" says 3 governorates and omits it.' },
+      { region: 'qassim', name: 'Abanat', note: 'Listed on Saudipedia "Provinces of Saudi Arabia" and "Emirate of Qassim Province" (13); Saudipedia "Qassim Province" says 12 and omits it.' },
+      { region: 'asir', name: 'Al-Farshah', note: 'Listed on Saudipedia "Provinces of Saudi Arabia" (18 for Asir); English Wikipedia lists 17 and omits it.' }
+    ]
+  },
+
   name: 'Saudi Arabia',
   officialName: 'Kingdom of Saudi Arabia',
   nativeName: 'المملكة العربية السعودية',

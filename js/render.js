@@ -388,7 +388,7 @@
                 <a class="region__spots" href="${url.province(cid, r.id)}">${countBy(r.id)} ${t('country.inThisProvince', { region: rlabLower(data) })} ${icon.arrow}</a>
               </article>`).join('')}
           </div>
-          <p class="note">Population figures are approximate (2022 census). Each province is also administered from its regional capital, which is not counted as a separate governorate.</p>
+          <p class="note">Population figures are approximate (2022 census).${data.admin && data.admin.capitalCounted === false ? ` Each ${esc(rlabLower(data))} is also administered from its regional capital, which is not counted as a separate ${esc(data.admin.unitLabel.toLowerCase().replace(/s$/, ''))}.` : ''}</p>
         </div>
       </section>
 
