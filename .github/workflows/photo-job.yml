@@ -15,7 +15,7 @@ jobs:
       - name: Run the step named in photojob/STEP
         run: |
           STEP=$(cat photojob/STEP)
-          if [ "$STEP" = "download" ]; then npm install --no-save sharp@0.35.6; fi
+          if [ "$STEP" = "download" ] || [ "$STEP" = "run-both" ]; then npm install --no-save sharp@0.35.6; fi
           node photojob/$STEP.js
       - name: Commit results
         run: |
