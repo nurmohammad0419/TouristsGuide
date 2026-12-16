@@ -1423,18 +1423,34 @@ TG.registerCountry('saudi-arabia', 'en', {
 
     /* ======================= NORTHERN BORDERS ======================= */
     {
-      id: 'darb-zubaydah', name: 'Darb Zubaydah — Zubala', nativeName: 'درب زبيدة',
-      region: 'northern-borders', city: 'Rafha', categories: ['heritage', 'religious', 'archaeology'],
-      coords: [29.5511, 43.6005], 
-      tagline: 'The great Abbasid pilgrim road from Kufa to Makkah.',
-      overview: ['Zubala is one of the best-preserved stations on Darb Zubaydah, with large stone water cisterns and ruins of a fort.'],
-      history: ['The road was improved in the 8th century and named after Zubaydah, wife of Caliph Harun al-Rashid.'],
-      religious: ['For centuries this road carried pilgrims from Iraq to Makkah for Hajj; Zubaydah funded wells and cisterns as a charitable act (sadaqah jariyah).'],
-      highlights: ['Zubala cisterns', 'Fort ruins'],
-      hours: { summary: 'Daytime', details: [], note: 'Remote area.' },
+      id: 'darb-zubaydah', name: 'Darb Zubaydah — Zubala & the Rafha Waystations', nativeName: 'درب زبيدة - قرية زبالا ومحطاتها',
+      region: 'northern-borders', city: 'Rafha', categories: ['heritage', 'religious', 'archaeology'], featured: true,
+      coords: [29.393194, 43.558291],
+      tagline: 'One of the largest Abbasid pilgrim-road stations, with three reservoirs and 350+ rock-cut wells.',
+      overview: [
+        'Zubala (also written Zubalah) is the largest and most important waystation on Darb Zubaydah within the Northern Borders Province — the great pilgrim and trade road the Abbasid Caliphate built up in the 8th–9th centuries CE to carry Hajj pilgrims, merchants and officials from Kufa in Iraq south to Makkah.',
+        'The site preserves the remains of three stone-built reservoirs (birak) fed by a network of more than 350 wells cut into the rock, along with building foundations, a mosque platform and sections of the paved road itself. Its scale reflects Zubala\'s role as a major overnight stop where large caravans could water hundreds of animals at once.',
+        'Zubala sits within a dense cluster of smaller Darb Zubaydah stations scattered across Rafha Governorate, each built roughly a day\'s march apart along the route. The Saudi Heritage Commission has documented and, in places, partly restored these stations as part of the wider Darb Zubaydah World Heritage Tentative List nomination.'
+      ],
+      history: [
+        'Darb Zubaydah was substantially rebuilt and endowed in the late 8th century under the patronage of Zubaydah bint Ja\'far, wife of the Abbasid Caliph Harun al-Rashid, after she personally performed Hajj and saw pilgrims suffering from thirst along the route. She financed wells, reservoirs, milestones and rest stations from Kufa to Makkah at her own expense — one of history\'s best-documented large-scale charitable infrastructure projects.',
+        'Archaeological surveys at Zubala have recorded three main reservoirs of different sizes, the largest capable of storing water for thousands of travelers and animals, together with the stone foundations of a caravanserai, guard posts and a small mosque.',
+        'Other Darb Zubaydah stations recorded in Rafha Governorate include Al-Jumaymah Pool (Birkat Al-Juraysi), a square Abbasid-era reservoir reached by a flight of thirteen stone steps and fitted with sediment filters; Al-Shihiyat Pool (Birkat Al-Shuquq), a 50-metre circular reservoir accompanied by a stone waymarking pillar and the ruins of a small palace; Umm Al-Asafir Pool, a square reservoir that served as a rest stop for caravans; Birkat Al-Ashar, which combines a large reservoir with the remains of a small fort across some thirty architectural units; and the twin stations of Al-Qaa and Al-Haytham, where two reservoirs sit alongside the ruins of a palace, a fort and a mosque. Together these sites form one of the densest concentrations of surviving Darb Zubaydah infrastructure anywhere along the road.'
+      ],
+      religious: ['For more than three centuries this road carried pilgrims from Iraq, Persia and beyond to Makkah for Hajj and Umrah; Zubaydah\'s wells and cisterns were built as an act of sadaqah jariyah (ongoing charity), and her name is still invoked across northern Arabia wherever the road\'s remains survive.'],
+      highlights: [
+        'Zubala — three Abbasid reservoirs and 350+ rock-cut wells',
+        'Mosque platform and caravanserai foundations at Zubala',
+        'Al-Jumaymah Pool — square reservoir with a 13-step stone stair and filters',
+        'Al-Shihiyat Pool — 50 m circular reservoir, waymarking pillar and palace ruins',
+        'Umm Al-Asafir Pool — square rest-stop reservoir',
+        'Birkat Al-Ashar — reservoir and small fort ruins (about 30 structures)',
+        'Al-Qaa & Al-Haytham — twin reservoirs with palace, fort and mosque ruins'
+      ],
+      hours: { summary: 'Daytime', details: [], note: 'Remote desert sites with no facilities; some stations require a 4x4 and local knowledge to reach.' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'Rafha (RAH)', road: 'South of Rafha.', transport: '4x4.' },
-      bestTime: 'November – March', duration: '2 hours', dress: 'Desert gear.', tips: ['Go with a local guide.']
+      gettingThere: { airport: 'Rafha Domestic Airport (RAH)', road: 'Zubala and the other stations lie south and southwest of Rafha across open desert, roughly 29.1°–29.6°N.', transport: '4x4 recommended; a local guide is strongly advised as the sites are unmarked and spread across a wide area.' },
+      bestTime: 'November – March', duration: '2–3 hours per site', dress: 'Desert gear, sun protection.', tips: ['Go with a local guide — the stations are remote and unsigned.', 'Combine a visit with Linah village and the Al-Thulaimah and Al-Shahuf stations for a fuller picture of Darb Zubaydah in Rafha Governorate.']
     },
     /* ======================= MORE: MAKKAH PROVINCE ======================= */
     {
@@ -2902,6 +2918,440 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Do not lean over or throw anything into the old wells.',
         'Combine with Darb Zubaydah sites around Rafha.'
       ]
+    },
+    {
+      id: 'al-thulaimah-pool', name: 'Al-Thulaimah Pool (Darb Zubaydah)', nativeName: 'بركة الثليمة',
+      region: 'northern-borders', city: 'Rafha', categories: ['heritage', 'archaeology', 'religious'],
+      coords: [29.625, 43.612778],
+      tagline: 'A 32-metre circular Abbasid reservoir on the pilgrim road south of Rafha.',
+      overview: [
+        'Al-Thulaimah (also recorded as Al-Haytham) is a circular stone reservoir roughly 32 metres across, built along Darb Zubaydah to store rainwater and spring water for Hajj caravans travelling between Kufa and Makkah.',
+        'Around the reservoir, archaeologists have recorded the stone foundations of several buildings, likely a small rest station or guard post serving pilgrims and merchants who stopped here between the larger stations of Zubala and Al-Shihiyat.'
+      ],
+      history: [
+        'The pool dates to the Abbasid development of Darb Zubaydah in the 8th–9th centuries CE, when the road was equipped with a dense chain of reservoirs roughly a day\'s travel apart so caravans never went far without water.',
+        'Its circular form and substantial diameter place it among the larger engineered reservoirs recorded along the Rafha stretch of the route, alongside Zubala and Birkat Al-Ashar.'
+      ],
+      religious: ['Like the other Darb Zubaydah stations, Al-Thulaimah existed to serve Hajj pilgrims; it is part of the charitable infrastructure associated with Zubaydah bint Ja\'far, wife of Caliph Harun al-Rashid.'],
+      highlights: ['32 m circular stone reservoir', 'Foundations of an associated rest station', 'Part of the Zubala–Al-Shihiyat chain of stations'],
+      hours: { summary: 'Daytime', details: [], note: 'Remote desert site, no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Rafha Domestic Airport (RAH)', road: 'South of Rafha, near the other Darb Zubaydah stations.', transport: '4x4 with a local guide.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Desert gear.', tips: ['Visit together with Zubala and Al-Shahuf for a fuller sense of the route.']
+    },
+    {
+      id: 'al-shahuf-station', name: 'Al-Shahuf Station (Darb Zubaydah)', nativeName: 'محطة الشاحوف',
+      region: 'northern-borders', city: 'Rafha', categories: ['heritage', 'archaeology', 'religious'],
+      coords: [29.264264, 43.535861],
+      tagline: 'Eleven building foundations and a circular pool mark this Abbasid waystation.',
+      overview: [
+        'Al-Shahuf Station preserves the stone foundations of eleven separate architectural units together with a circular reservoir (Birkat Al-Shahuf), making it one of the more substantial waystation complexes surveyed along the Rafha section of Darb Zubaydah.',
+        'The layout — multiple small buildings clustered around a shared water source — reflects how these stations functioned as complete rest stops, with lodging, storage and animal-watering areas rather than a single structure.'
+      ],
+      history: ['Like the neighbouring stations of Zubala and Al-Thulaimah, Al-Shahuf was built up during the Abbasid-era expansion of Darb Zubaydah to guarantee water and shelter for Hajj caravans at roughly day-long intervals along the Kufa–Makkah road.'],
+      religious: ['Part of the same pilgrim infrastructure endowed through Zubaydah bint Ja\'far\'s charitable works for travelers performing Hajj.'],
+      highlights: ['Eleven recorded architectural units', 'Circular reservoir (Birkat Al-Shahuf)'],
+      hours: { summary: 'Daytime', details: [], note: 'Remote desert site, no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Rafha Domestic Airport (RAH)', road: 'South of Rafha among the other Darb Zubaydah stations.', transport: '4x4 with a local guide.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Desert gear.', tips: ['Best combined with the Zubala and Al-Thulaimah visits in the same trip.']
+    },
+    {
+      id: 'lawqah-historic-village', name: 'Lawqah Historic Village & Old Telegraph Center', nativeName: 'قرية لوقة التاريخية ومركز البرق القديم',
+      region: 'northern-borders', city: 'Rafha', categories: ['heritage', 'archaeology'],
+      approx: true, coords: [29.6214, 43.4917],
+      tagline: 'A desert village that once hosted one of northern Arabia\'s early telegraph stations.',
+      overview: [
+        'Lawqah is a historic village in Rafha Governorate that preserves the ruins of an early telegraph center — part of the Ottoman-era Hejaz telegraph network extended through northern Arabia in the early 20th century — alongside ancient wells and the remains of a local emirate (administrative) palace.',
+        'The combination of communications infrastructure, water sources and local government ruins at one site makes Lawqah a useful window into how desert settlements functioned as both practical waystations and administrative outposts in the early-to-mid 20th century.'
+      ],
+      history: ['The telegraph center at Lawqah reflects the extension of long-distance telegraph lines across northern Arabia in the final Ottoman decades and the early Saudi state period, connecting remote desert communities to wider regional administration; the adjoining wells and emirate palace ruins point to a settlement that combined water access with local government functions.'],
+      religious: null,
+      highlights: ['Old telegraph center ruins', 'Historic wells', 'Emirate palace ruins'],
+      hours: { summary: 'Daytime', details: [], note: 'No visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Rafha Domestic Airport (RAH)', road: 'Within Rafha Governorate; ask locally for directions.', transport: 'Car; a local guide is useful.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Modest, desert-appropriate.', tips: ["Ask locally in Rafha for directions \u2014 the site is unsigned."]
+    },
+    {
+      id: 'umm-radmah-village-wells', name: 'Umm Radmah Historic Village & Wells', nativeName: 'قرية وآبار أم رضمة التاريخية',
+      region: 'northern-borders', city: 'Rafha', categories: ['heritage', 'archaeology'],
+      approx: true, coords: [29.6214, 43.4917],
+      tagline: 'Deep stone-lined wells beside the site of a 1929 desert battle.',
+      overview: [
+        'Umm Radmah combines a cluster of deep, stone-lined wells with the site of a historic battlefield from 1929 (1348 AH) — part of the turbulent final years of King Abdulaziz\'s consolidation of the Arabian Peninsula, when clashes between the nascent Saudi state and the Ikhwan rebels (and related tribal forces) played out across the northern desert.',
+        'The wells themselves, cut deep into the rock to reach groundwater in an otherwise arid landscape, would have made Umm Radmah a strategically important point of control over water in this stretch of the Northern Borders desert, explaining why it became contested ground.'
+      ],
+      history: ['The 1929 engagement at Umm Radmah falls within the wider 1927–1930 Ikhwan revolt against King Abdulaziz, a conflict that ended Ikhwan military independence and consolidated the unified Saudi state; the site\'s wells made it a logical staging point for forces moving across the northern frontier.'],
+      religious: null,
+      highlights: ['Deep stone-lined wells', '1929 battlefield site'],
+      hours: { summary: 'Daytime', details: [], note: 'Remote site, no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Rafha Domestic Airport (RAH)', road: 'Within Rafha Governorate; ask locally for directions.', transport: '4x4 recommended.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Desert gear.', tips: ["Bring your own water and fuel — this is a remote desert site with no services."]
+    },
+    {
+      id: 'rafha-tapline-station', name: 'Rafha Tapline Pumping Station', nativeName: 'محطة التابلاين برفحاء',
+      region: 'northern-borders', city: 'Rafha', categories: ['heritage', 'modern'],
+      approx: true, coords: [29.6214, 43.4917],
+      tagline: 'One of the Trans-Arabian Pipeline\'s pumping stations that put Rafha on the map.',
+      overview: [
+        'Built around 1369–1370 AH (1950 CE), the Rafha pumping station was one of a chain built along the route of Tapline — the Trans-Arabian Pipeline that carried Saudi crude oil overland from the Eastern Province across the kingdom to the Mediterranean coast of Lebanon between 1950 and the mid-1970s.',
+        'As with Arar and Turaif further along the line, the arrival of Tapline brought roads, housing, a workforce and services that transformed Rafha from a small desert settlement into a growing town; the station is officially recognized as part of Saudi Arabia\'s registered industrial heritage.'
+      ],
+      history: ['Tapline (the Trans-Arabian Pipeline Company) was built by Aramco and US partners starting in the late 1940s to move oil from the Eastern Province to the Mediterranean, bypassing a long sea route around the Arabian Peninsula; its pumping stations across the north — including Rafha, Badnah near Arar, and Turaif — became the nuclei of several modern Northern Borders towns.'],
+      religious: null,
+      highlights: ['Tapline pumping station buildings (c. 1950)', 'Registered industrial heritage site'],
+      hours: { summary: 'Exterior viewing', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Rafha Domestic Airport (RAH)', road: 'In Rafha town.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '30–60 minutes', dress: 'Casual.', tips: ["Pair with the Lil-Madi Athar Heritage Museum for a fuller picture of Rafha\u2019s Tapline-era growth."]
+    },
+    {
+      id: 'lil-madi-athar-museum', name: 'Lil-Madi Athar Heritage Museum', nativeName: 'متحف للماضي أثر التراثي',
+      region: 'northern-borders', city: 'Rafha', categories: ['heritage'],
+      approx: true, coords: [29.6214, 43.4917],
+      tagline: 'A private museum of more than 10,000 artifacts, from coins to vintage cars.',
+      overview: [
+        'Lil-Madi Athar is a large private heritage museum in Rafha holding more than 10,000 artifacts spanning daily life, trade and transport in the Northern Borders region — from coins and household tools to vintage automobiles, assembled over years by a local collector.',
+        'Rafha\'s other notable private collection, Al-Jawhara Heritage Museum, focuses more narrowly on old coins, historic maps and items of traditional Arab hospitality such as coffee-serving sets; together the two museums give visitors a sense of the private heritage-collecting tradition common across the Northern Borders\' small towns.'
+      ],
+      history: ["Private heritage museums like Lil-Madi Athar reflect a strong local tradition across the Northern Borders Province of individual collectors preserving everyday objects, vehicles and tools from the region\u2019s Tapline-era and pre-oil past before they could be lost."],
+      religious: null,
+      highlights: ['10,000+ cataloged artifacts', 'Vintage car collection', 'Al-Jawhara Heritage Museum (coins, maps, hospitality items) as a nearby second stop'],
+      hours: { summary: 'By arrangement — private museum', details: [], note: 'Call ahead or ask locally for visiting hours.' },
+      tickets: { required: false, price: 'Free or small donation', how: ['Contact the museum locally to arrange a visit.'], links: [] },
+      gettingThere: { airport: 'Rafha Domestic Airport (RAH)', road: 'In Rafha town.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '1 hour', dress: 'Casual.', tips: ["Call ahead to confirm the museum is open before making the trip."]
+    },
+    {
+      id: 'old-rafha-market', name: 'Old Rafha Market', nativeName: 'السوق القديم برفحاء',
+      region: 'northern-borders', city: 'Rafha', categories: ['heritage'],
+      approx: true, coords: [29.6214, 43.4917],
+      tagline: 'Rafha\'s first commercial center, more than 70 years old.',
+      overview: ['The Old Rafha Market was the town\'s first organized commercial center, in operation for more than 70 years, and remains a reference point for the town\'s early 20th-century growth around the Tapline pumping station and the surrounding desert trade routes.'],
+      history: ['Rafha grew rapidly through the mid-20th century as Tapline construction and the Darb Zubaydah trade routes brought settled population to the area; its old market reflects that early commercial growth before the town\'s modern expansion.'],
+      religious: null,
+      highlights: ['Historic shopfronts', 'Still-active local trade'],
+      hours: { summary: 'Daytime, market hours vary', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Rafha Domestic Airport (RAH)', road: 'Central Rafha.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–60 minutes', dress: 'Modest.', tips: ["Visit in the cooler morning hours."]
+    },
+    {
+      id: 'al-emarah-palace-arar', name: 'Old Al-Emarah Palace (King Saud Palace), Arar', nativeName: 'قصر الإمارة القديم في عرعر',
+      region: 'northern-borders', city: 'Arar', categories: ['heritage'], featured: true,
+      approx: true, coords: [30.9753, 41.0381],
+      tagline: 'A cut-stone administrative palace built in the first years of King Saud\'s reign.',
+      overview: [
+        'The Old Al-Emarah Palace, also known as King Saud Palace, is Arar\'s historic seat of local government, built of cut stone in 1373 AH (1953–1954 CE) — right at the start of the reign of King Saud bin Abdulaziz, who succeeded his father King Abdulaziz (the founder of modern Saudi Arabia) in November 1953.',
+        'As an emirate (emarah) building, it housed the regional governor\'s administration for Arar and the surrounding frontier district at a time when the town was still taking shape around the new Tapline pumping station a few years earlier.'
+      ],
+      history: ['The palace\'s construction in 1953–54 coincides almost exactly with the transition from King Abdulaziz to King Saud, making it a physical marker of how quickly the Saudi state extended formal administration to its remote northern frontier region as road and pipeline infrastructure made the area more accessible.'],
+      religious: null,
+      highlights: ['Cut-stone 1950s administrative palace', 'Named for King Saud bin Abdulaziz'],
+      hours: { summary: 'Exterior viewing; interior access may require permission', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking for exterior.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'In central Arar.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Modest.', tips: ["Combine with the Northern Borders Regional Museum nearby."]
+    },
+    {
+      id: 'northern-borders-museum', name: 'Northern Borders Regional Museum', nativeName: 'متحف الحدود الشمالية الإقليمي',
+      region: 'northern-borders', city: 'Arar', categories: ['heritage', 'archaeology'], featured: true,
+      coords: [30.9315419, 41.0107789],
+      tagline: 'The province\'s official museum, from prehistoric tools to Islamic-era artifacts.',
+      overview: [
+        'Established in 2007, the Northern Borders Regional Museum is the official government museum for the province, displaying artifacts that trace human presence in the region from the prehistoric Stone Age through the Thamudic and Safaitic inscription periods to the Islamic era, including finds from the many rock-art and rock-circle sites scattered across Wadi Arar and Wadi Badnah.',
+        'The museum gives visitors essential context for the open-air archaeological sites around Arar — the stone circles, tombs and inscriptions are easier to appreciate once seen alongside the museum\'s interpretive displays and recovered artifacts.'
+      ],
+      history: ["Regional government museums such as this one were established across Saudi Arabia\u2019s provinces from the 2000s onward as part of a national effort to formally document and display each region\u2019s archaeological and cultural heritage, moving artifacts that had often been in private hands into accessible public collections."],
+      religious: null,
+      highlights: ['Prehistoric stone tools', 'Safaitic and Thamudic inscriptions', 'Islamic-era artifacts'],
+      hours: { summary: 'Government museum hours, typically daytime except Fridays', details: [], note: 'Check locally for current hours.' },
+      tickets: { required: false, price: 'Free', how: ['Walk in.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'In Arar.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '1 hour', dress: 'Modest.', tips: ['A good first stop before visiting the Wadi Arar and Wadi Badnah rock-art sites.']
+    },
+    {
+      id: 'hazm-al-jalamid', name: 'Hazm Al-Jalamid', nativeName: 'حزم الجلاميد',
+      region: 'northern-borders', city: 'Arar', categories: ['heritage', 'archaeology'],
+      coords: [31.280278, 40.104167],
+      tagline: 'An old village and Tapline station about 100 km west of Arar.',
+      overview: ['Hazm Al-Jalamid is a historic village roughly 100 km west of Arar that served both as a traditional desert settlement and, in the 20th century, as a station on the Tapline route — a role shared with several other points along the pipeline corridor. Travelers and caravans used it as a waystation long before the pipeline era.'],
+      history: ['The village\'s dual role — traditional rest stop and later Tapline station — mirrors the pattern across the Northern Borders, where the mid-20th-century pipeline often followed or paralleled much older desert travel routes.'],
+      religious: null,
+      highlights: ['Historic village remains', 'Former Tapline station'],
+      hours: { summary: 'Daytime', details: [], note: 'Remote site.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'About 100 km west of Arar.', transport: 'Car; 4x4 recommended off paved roads.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Desert gear.', tips: ["A 4x4 and a local guide are recommended for the drive west of Arar."]
+    },
+    {
+      id: 'tapline-station-badnah', name: 'Tapline Pumping Station, Badnah (Arar)', nativeName: 'محطة التابلاين في بدنة (عرعر)',
+      region: 'northern-borders', city: 'Arar', categories: ['heritage', 'modern'], featured: true,
+      approx: true, coords: [30.9753, 41.0381],
+      tagline: 'Saudi Arabia\'s first officially registered industrial heritage site.',
+      overview: [
+        'Built in the early 1950s, the Tapline pumping station at Badnah, just outside Arar, is recognized as Saudi Arabia\'s first officially registered industrial heritage site — a landmark recognition of the Trans-Arabian Pipeline\'s role in the kingdom\'s modern development.',
+        'The station is credited with sparking the growth of modern Arar itself: the workforce, housing, roads and services that came with the pipeline operation transformed what had been a modest desert location into the provincial capital it is today.'
+      ],
+      history: ['Tapline (the Trans-Arabian Pipeline), completed in 1950, carried crude oil overland from Saudi Arabia\'s Eastern Province oilfields to the Mediterranean coast at Sidon, Lebanon, cutting the shipping distance to European markets dramatically compared with the sea route around Arabia; its pumping stations across northern Saudi Arabia, including Badnah, Rafha and Turaif, became focal points for new towns.'],
+      religious: null,
+      highlights: ['1950s Tapline pumping station buildings', 'Saudi Arabia\'s first registered industrial heritage site', 'Credited with founding modern Arar'],
+      hours: { summary: 'Exterior viewing', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'Badnah district, Arar.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Casual.', tips: ["Pair with the Northern Borders Regional Museum to learn more about Arar\u2019s Tapline-era origins."]
+    },
+    {
+      id: 'wadi-arar-sites', name: 'Wadi Arar Archaeological Sites', nativeName: 'المواقع الأثرية في وادي عرعر',
+      region: 'northern-borders', city: 'Arar', categories: ['archaeology', 'nature'],
+      approx: true, coords: [30.9753, 41.0381],
+      tagline: 'Stone circles, tombs and nearly 200 Safaitic-Thamudic inscriptions in one desert valley.',
+      overview: [
+        'Wadi Arar preserves a long sequence of human activity, from Stone Age stone circles and tombs through to the Islamic period, concentrated along the valley that gives Arar its name.',
+        'Around 200 Safaitic and Thamudic inscriptions — pre-Islamic North Arabian scripts used by nomadic tribes — have been documented here, making the wadi one of the richer open-air epigraphic sites in the Northern Borders Province, alongside the related finds at Wadi Badnah nearby.'
+      ],
+      history: ['Safaitic and Thamudic inscriptions date broadly from the 1st millennium BCE into the early centuries CE and were carved by nomadic Arabian tribes recording names, prayers, and records of daily life and herding — these inscriptions, along with the stone circles and tombs, are now a key source for understanding pre-Islamic society in northern Arabia.'],
+      religious: null,
+      highlights: ['Stone circles and tombs', '~200 Safaitic-Thamudic inscriptions', 'Stone Age to Islamic-era finds'],
+      hours: { summary: 'Daytime', details: [], note: 'Open desert site, no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'Along Wadi Arar near the city.', transport: 'Car; local guide recommended to locate the inscriptions.' },
+      bestTime: 'November – March', duration: '1–2 hours', dress: 'Desert gear.', tips: ['Visit the Northern Borders Regional Museum first for context.']
+    },
+    {
+      id: 'wadi-badnah-sites', name: 'Wadi Badnah Archaeological Sites', nativeName: 'المواقع الأثرية في وادي بدنة',
+      region: 'northern-borders', city: 'Arar', categories: ['archaeology', 'nature'],
+      approx: true, coords: [30.9753, 41.0381],
+      tagline: 'Stone structures and burial remains dated to roughly 5500 BCE.',
+      overview: ['Wadi Badnah has yielded stone structures and burial remains dated to around 5,500 BCE, placing some of the finds among the oldest documented archaeological evidence in the Northern Borders Province — well predating the Thamudic and Safaitic inscriptions found nearby in Wadi Arar.'],
+      history: ['Finds of this age fall within the Neolithic period in Arabia, when increasingly settled and pastoral communities left durable stone structures across the peninsula\'s wadis; Badnah\'s evidence contributes to the broader regional picture of prehistoric northern Arabian life.'],
+      religious: null,
+      highlights: ['Stone structures (c. 5500 BCE)', 'Burial remains'],
+      hours: { summary: 'Daytime', details: [], note: 'Open desert site, no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'Along Wadi Badnah near Arar.', transport: 'Car; local guide recommended.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Desert gear.', tips: ["Go with a local guide \u2014 the finds are scattered and unmarked."]
+    },
+    {
+      id: 'arar-rock-art-sites', name: 'Arar Desert Rock Art & Inscription Sites (Al-Shathi & Al-Gharabah)', nativeName: 'موقع وادي الشاظي الأثري وحزوم الغرابة',
+      region: 'northern-borders', city: 'Arar', categories: ['archaeology', 'nature'],
+      approx: true, coords: [30.9753, 41.0381],
+      tagline: 'Thamudic-Safaitic inscriptions and prehistoric animal rock art in two desert wadis.',
+      overview: [
+        'Wadi Al-Shathi preserves Thamudic-Safaitic rock inscriptions alongside a circular stone structure about 10 metres in diameter, typical of the prehistoric-to-pre-Islamic stone circles found across the Northern Borders desert.',
+        'A short distance away, Huzum Al-Gharabah (Wadi Al-Gharabah) is a tributary valley with prehistoric stone circles, rock art depicting animals, and further Safaitic inscriptions extending into the Islamic period — together the two sites round out the picture of ancient desert life already visible at Wadi Arar and Wadi Badnah.'
+      ],
+      history: ['These two sites form part of the same dense network of rock art and inscriptions documented across Arar\'s surrounding wadis, left by nomadic herding communities over several millennia, from prehistoric stone-circle builders through Thamudic and Safaitic script users into the early Islamic period.'],
+      religious: null,
+      highlights: ['Thamudic-Safaitic inscriptions', '~10 m diameter stone circle (Wadi Al-Shathi)', 'Animal rock art (Huzum Al-Gharabah)'],
+      hours: { summary: 'Daytime', details: [], note: 'Open desert sites, no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'In the wadis surrounding Arar.', transport: 'Car; local guide recommended.' },
+      bestTime: 'November – March', duration: '1–2 hours', dress: 'Desert gear.', tips: ["Go with a local guide \u2014 both sites are unmarked desert locations."]
+    },
+    {
+      id: 'umm-khinsir-village', name: 'Umm Khinsir Heritage Village', nativeName: 'قرية أم خنصر التراثية',
+      region: 'northern-borders', city: 'Arar', categories: ['heritage'],
+      approx: true, coords: [30.98, 41.73],
+      tagline: 'A registered historic village 66 km east of Arar.',
+      overview: ['Umm Khinsir is an officially registered heritage village about 66 km east of Arar, preserving the traditional desert-settlement architecture of the Northern Borders region. Its registration reflects the growing national effort to formally document and protect smaller historic villages across the province, alongside better-known sites like Linah and Hazm Al-Jalamid.'],
+      history: ["The formal registration of smaller desert villages like Umm Khinsir reflects Saudi Arabia\u2019s growing national effort, led by the Heritage Commission, to document and protect historic settlements beyond the handful of well-known sites such as Linah."],
+      religious: null,
+      highlights: ['Registered heritage village', 'Traditional desert architecture'],
+      hours: { summary: 'Daytime', details: [], note: 'No visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'About 66 km east of Arar.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '45–60 minutes', dress: 'Modest.', tips: ["Ask locally in Arar for current access and directions."]
+    },
+    {
+      id: 'arar-town-landmarks', name: 'Historic Landmarks of Arar Town (Water Tower, Old Market & Prince Abdullah Mosque)', nativeName: 'برج المياه بعرعر وسوق عرعر القديم وجامع الأمير عبدالله',
+      region: 'northern-borders', city: 'Arar', categories: ['heritage', 'religious'],
+      approx: true, coords: [30.9753, 41.0381],
+      tagline: 'Three landmarks that trace Arar\'s growth from desert outpost to provincial capital.',
+      overview: [
+        'Arar\'s town centre holds several recognizable historic landmarks that, together, trace the town\'s growth over the 20th century. The Arar Water Tower in Al-Khalij district is a familiar silhouette and one of the town\'s oldest surviving pieces of municipal infrastructure, dating from the early decades of Arar\'s expansion around the Tapline pumping station.',
+        'Nearby, Souq Al-Harim (also known as Al-Jaddah Market), in Al-Aziziyah district, is a traditional market that historically catered especially to women shoppers — a distinct feature of Gulf and Arabian market culture — and remains a point of reference for the town\'s older commercial life.',
+        'The Prince Abdullah bin Abdulaziz bin Musaed Mosque, built in 1417 AH (around 1996–97 CE), is one of Arar\'s principal pieces of Islamic architecture and a major congregational mosque for the town.'
+      ],
+      history: ["Arar\u2019s growth from a small Tapline-era outpost into the Northern Borders Province\u2019s capital is reflected in these layered landmarks: a mid-20th-century water tower and traditional market from the town\u2019s early years, followed decades later by a major mosque built as the town\u2019s population and administrative importance grew."],
+      religious: ['The Prince Abdullah bin Abdulaziz bin Musaed Mosque continues to serve as one of Arar\'s main mosques for daily prayers and Friday congregational prayer.'],
+      highlights: ['Arar Water Tower, Al-Khalij district', 'Souq Al-Harim / Al-Jaddah traditional market', 'Prince Abdullah bin Abdulaziz bin Musaed Mosque (1417 AH)'],
+      hours: { summary: 'Exterior viewing any time; mosque open for prayer times; market hours vary', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'Central Arar.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '1 hour', dress: 'Modest, especially near the mosque.', tips: ["Dress modestly, especially near the mosque."]
+    },
+    {
+      id: 'arar-private-museums', name: 'Private Heritage Museums of Arar', nativeName: 'المتاحف التراثية الخاصة بعرعر',
+      region: 'northern-borders', city: 'Arar', categories: ['heritage'],
+      approx: true, coords: [30.9753, 41.0381],
+      tagline: 'Four private collections preserving Tapline-era tools, rare books, weapons and women\'s dress.',
+      overview: [
+        'Arar is home to several small private heritage museums, each built around one collector\'s lifetime of gathering local artifacts — a tradition common across Saudi Arabia\'s smaller towns, where families have stepped in to preserve everyday objects that might otherwise be lost.',
+        'Al-Sultani Museum (also called the North Heritage Museum) focuses on Tapline-era tools and equipment alongside brass coffee dallahs and traditional sadu weaving. Al-Obaid Heritage Museum holds rare books, antique weapons, old coins and jewelry. Lil-Madi Makan Museum (Al-Dahamshi Museum) displays roughly 6,000 traditional artifacts spanning daily Northern Borders life. Zahiyah Al-Anazi Heritage Museum specializes in the traditional clothing and material culture of northern Saudi women, a theme less commonly covered by the region\'s other collections.'
+      ],
+      history: ["The proliferation of small private museums in a single town like Arar is typical of the Northern Borders Province, where individual families have taken on the preservation of artifacts \u2014 from Tapline-era tools to traditional dress \u2014 that might otherwise have been dispersed or lost as the region modernized."],
+      religious: null,
+      highlights: ['Al-Sultani Museum — Tapline tools, brass dallahs, sadu weaving', 'Al-Obaid Heritage Museum — rare books, weapons, coins, jewelry', 'Lil-Madi Makan Museum — ~6,000 traditional artifacts', 'Zahiyah Al-Anazi Heritage Museum — northern women\'s traditional dress and culture'],
+      hours: { summary: 'By arrangement — private museums', details: [], note: 'Contact locally to arrange visits.' },
+      tickets: { required: false, price: 'Free or small donation', how: ['Arrange visits locally.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'Within Arar.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '1–2 hours for all four', dress: 'Modest.', tips: ["Call ahead to arrange visits, as these are small private collections."]
+    },
+    {
+      id: 'qasr-duqrah', name: 'Qasr Duqrah Archaeological Site', nativeName: 'قصر دوقرة الأثري',
+      region: 'northern-borders', city: 'Turaif', categories: ['archaeology', 'heritage'],
+      approx: true, coords: [31.6927, 38.6583],
+      tagline: 'A ruined fort-palace of volcanic stone with a rainwater cistern, dated to the Roman/Ghassanid and Umayyad periods.',
+      overview: [
+        'Qasr Duqrah is a ruined fort-palace built of dark volcanic (basalt) stone, with finds and construction style placing its earliest phases in the Roman/Ghassanid period and continued use into the Umayyad era (7th–8th centuries CE) — a long occupation span that reflects the strategic value of this part of the northern desert across several successive powers.',
+        'Alongside the fortified structure, archaeologists have recorded a rainwater harvesting cistern, underscoring how water management was as important to the site\'s builders as defense.'
+      ],
+      history: ['The Ghassanids were a Christian Arab client kingdom allied with the Byzantine Empire that controlled much of the Syrian and northern Arabian frontier before the Islamic conquests; sites like Qasr Duqrah, continuing in use into the early Umayyad period, illustrate the gradual transition of this frontier zone from Byzantine-aligned Arab rule to the new Islamic caliphate.'],
+      religious: null,
+      highlights: ['Volcanic-stone fort-palace ruins', 'Rainwater cistern', 'Roman/Ghassanid to Umayyad occupation'],
+      hours: { summary: 'Daytime', details: [], note: 'Remote site, no facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Turaif Domestic Airport (TUI)', road: 'Within Turaif Governorate; ask locally.', transport: '4x4 recommended.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Desert gear.', tips: ["A 4x4 and local guide are recommended \u2014 the site is remote and unsigned."]
+    },
+    {
+      id: 'jabal-aqran', name: 'Jabal Aqran (Jabal Duqrah)', nativeName: 'جبل أقرن (جبل دوقرة)',
+      region: 'northern-borders', city: 'Turaif', categories: ['nature', 'archaeology'],
+      coords: [31.53524, 38.30833],
+      tagline: 'A twin-peaked mountain with prehistoric stone tools and early human settlement traces.',
+      overview: ['Jabal Aqran, also called Jabal Duqrah, is a distinctive twin-peaked mountain near Qasr Duqrah that has yielded prehistoric stone tools and other evidence of early human settlement, adding a Stone Age layer to a landscape otherwise dominated by the nearby Roman/Ghassanid-Umayyad fort.'],
+      history: ['Finds of worked stone tools at sites like Jabal Aqran across northern Arabia are part of a wider pattern of Paleolithic and Neolithic human presence that long predates the historic Darb Zubaydah and Ghassanid-era remains found elsewhere in the province.'],
+      religious: null,
+      highlights: ['Twin-peaked mountain landmark', 'Prehistoric stone tools'],
+      hours: { summary: 'Daytime', details: [], note: 'Open desert/mountain terrain.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Turaif Domestic Airport (TUI)', road: 'Near Qasr Duqrah, Turaif Governorate.', transport: '4x4 recommended.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Desert gear, sturdy shoes.', tips: ["Wear sturdy shoes for the rocky terrain."]
+    },
+    {
+      id: 'turaif-tapline-station-museum', name: 'Turaif Tapline Station & Tapline Museum', nativeName: 'محطة التابلاين ومتحف التابلاين بطريف',
+      region: 'northern-borders', city: 'Turaif', categories: ['heritage', 'modern'], featured: true,
+      approx: true, coords: [31.6927, 38.6583],
+      tagline: 'An active pipeline-era pumping station paired with a modern digital museum.',
+      overview: [
+        'Turaif\'s Tapline pumping station operated from 1950 to 1976, part of the Trans-Arabian Pipeline chain that carried Saudi crude overland to the Mediterranean and that first put Turaif on the map as a modern town, much as it did for Arar and Rafha.',
+        'Today the site pairs the historic station with a modern Tapline Museum featuring digital and interactive displays that explain the pipeline\'s engineering, its role in Saudi Arabia\'s economic development, and daily life in the pipeline-era company towns that grew up alongside it.'
+      ],
+      history: ['Tapline operated from 1950 until 1976, when changing economics and regional politics (including pipeline disruptions linked to Middle East conflicts) led to its closure; its former stations across the Northern Borders Province, including Turaif, remain as key physical markers of mid-20th-century Saudi industrial history.'],
+      religious: null,
+      highlights: ['1950–1976 Tapline pumping station', 'Digital/interactive Tapline Museum'],
+      hours: { summary: 'Museum open daytime hours, check locally', details: [], note: '' },
+      tickets: { required: false, price: 'Free or small fee', how: ['Check locally for current museum access.'], links: [] },
+      gettingThere: { airport: 'Turaif Domestic Airport (TUI)', road: 'In Turaif.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '1 hour', dress: 'Casual.', tips: ["Check locally for current museum opening hours."]
+    },
+    {
+      id: 'old-turaif-airport-customs', name: 'Old Turaif Airport & Old Customs', nativeName: 'مطار طريف القديم وجمرك طريف',
+      region: 'northern-borders', city: 'Turaif', categories: ['heritage', 'modern'],
+      coords: [31.693611, 38.65],
+      tagline: 'A 1952 Tapline-built airport and the town\'s historic customs post.',
+      overview: ['Built by the Tapline company in 1952, Turaif\'s old airport served the pipeline operation and the growing town before civil aviation infrastructure modernized; alongside it, the old customs building reflects Turaif\'s position as a border town near the frontiers with Jordan and Iraq, where goods and travelers were historically checked and taxed.'],
+      history: ['Border customs posts like Turaif\'s were a standard feature of Saudi Arabia\'s frontier administration through the 20th century, regulating trade and travel across the kingdom\'s land borders — a role that mattered particularly in the Northern Borders Province given its long shared frontiers with both Jordan and Iraq.'],
+      religious: null,
+      highlights: ['1952 Tapline-built airport', 'Historic customs building'],
+      hours: { summary: 'Exterior viewing', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Turaif Domestic Airport (TUI)', road: 'In Turaif town.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Casual.', tips: ["Best viewed from outside; the airfield is disused."]
+    },
+    {
+      id: 'hittin-tapline-school', name: 'Hittin School (Tapline School), Turaif', nativeName: 'مدرسة حطين',
+      region: 'northern-borders', city: 'Turaif', categories: ['heritage'],
+      approx: true, coords: [31.6927, 38.6583],
+      tagline: 'One of the province\'s oldest schools, founded in 1951.',
+      overview: ['Hittin School, also remembered as the Tapline School, was founded in 1371 AH (1951 CE) and is counted among the oldest schools in the Northern Borders Province — established in the same wave of Tapline-driven development that brought roads, housing and services to Turaif alongside the pipeline\'s pumping station.'],
+      history: ['Early schools built in company towns like Turaif during the Tapline era were often among the first formal educational institutions in their districts, helping extend Saudi Arabia\'s expanding national education system into the kingdom\'s remote northern frontier through the 1950s.'],
+      religious: null,
+      highlights: ['Founded 1371 AH / 1951 CE', 'One of the province\'s oldest schools'],
+      hours: { summary: 'Historic building, exterior viewing', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Turaif Domestic Airport (TUI)', road: 'In Turaif.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30 minutes', dress: 'Casual.', tips: ["Ask locally for access, as the building is a historic site rather than an active school today."]
+    },
+    {
+      id: 'turaif-other-heritage', name: 'Other Heritage Sites of Turaif (Emirate Palace, Qaru Water Source, Al-Hazmi Museum & Rock Art)', nativeName: 'قصر الإمارة بطريف وقرو طريف ومتحف الحازمي ونقوش طريف',
+      region: 'northern-borders', city: 'Turaif', categories: ['heritage', 'archaeology'],
+      approx: true, coords: [31.6927, 38.6583],
+      tagline: 'Four smaller sites rounding out Turaif\'s heritage beyond the Tapline landmarks.',
+      overview: [
+        'Beyond its well-known Tapline-era sites, Turaif holds several smaller heritage locations. The Old Turaif Emirate Palace was the town\'s historic administrative seat, housing the local governor\'s office in the pre-modern period before purpose-built government buildings replaced it.',
+        'Qaru Turaif is a historic water source built by Tapline in the 1950s specifically to serve the Bedouin communities of the surrounding desert — a reminder that the pipeline company\'s infrastructure investments extended beyond its own operations to benefit local tribes.',
+        'The Abdulmajeed Al-Hazmi Heritage Museum is a private collection of more than 2,000 historic artifacts assembled by a local collector, while scattered rock art and Thamudic inscriptions around Turaif add a prehistoric and pre-Islamic layer — carved animal figures and early North Arabian script — to the town\'s historical record.'
+      ],
+      history: ["These smaller Turaif sites \u2014 an administrative palace, a Bedouin water source, a private museum and scattered rock art \u2014 together show how the town combined formal government functions, community infrastructure and much older prehistoric and pre-Islamic human presence well before Tapline\u2019s 1950s arrival put Turaif on the map."],
+      religious: null,
+      highlights: ['Old Turaif Emirate Palace', 'Qaru Turaif water source (1950s, built for local Bedouin)', 'Abdulmajeed Al-Hazmi Heritage Museum (2,000+ artifacts)', 'Turaif rock art & Thamudic inscriptions'],
+      hours: { summary: 'Exterior/open-air viewing; museum by arrangement', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking; contact locally for the private museum.'], links: [] },
+      gettingThere: { airport: 'Turaif Domestic Airport (TUI)', road: 'Around Turaif town.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '1–2 hours for all four', dress: 'Modest.', tips: ["Contact the Al-Hazmi museum locally in advance to arrange a visit."]
+    },
+    {
+      id: 'al-duwayd-mosque', name: 'Al-Duwayd Historic Mosque', nativeName: 'مسجد قرية الدويد التاريخي',
+      region: 'northern-borders', city: 'Al-Uwayqilah', categories: ['heritage', 'religious'],
+      coords: [30.227778, 42.294722],
+      tagline: 'A 70–80-year-old Najdi-style mosque of clay and black pebble stone.',
+      overview: ['Al-Duwayd Historic Mosque, in the village of Al-Duwayd within Al-Uwayqilah Governorate, is a 70–80-year-old mosque built in traditional Najdi architectural style from clay and black pebble stone — materials and techniques characteristic of central and northern Arabian mosque-building before the introduction of modern concrete construction.'],
+      history: ['Najdi mosque architecture, with its thick mud-brick walls, simple rectangular prayer halls and minimal ornamentation, was the dominant building tradition across much of inland Arabia until well into the 20th century; surviving examples like Al-Duwayd\'s mosque are increasingly valued as heritage once modern mosques replaced most of the originals.'],
+      religious: ['The mosque remains an active place of prayer for the village of Al-Duwayd and the surrounding community.'],
+      highlights: ['70–80-year-old Najdi-style mosque', 'Clay and black pebble stone construction'],
+      hours: { summary: 'Open for daily prayer', details: [], note: 'Visitors should time visits outside prayer or ask locally.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'Al-Duwayd village, Al-Uwayqilah Governorate.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30 minutes', dress: 'Modest; required near the mosque.', tips: ["Visit outside prayer times or ask locally before entering."]
+    },
+    {
+      id: 'al-duwayd-old-airport', name: 'Old Al-Duwayd Airport (Tapline)', nativeName: 'مطار الدويد القديم (التابلاين)',
+      region: 'northern-borders', city: 'Al-Uwayqilah', categories: ['heritage', 'modern'],
+      coords: [30.220278, 42.302089],
+      tagline: 'The province\'s oldest civil airport, with a distinctive Y-shaped runway.',
+      overview: ['Built by Tapline roughly 70 years ago, the old Al-Duwayd airport is considered the Northern Borders Province\'s oldest civil airport, notable for its unusual Y-shaped runway layout — a design that allowed aircraft to take off and land along whichever leg best matched the prevailing desert wind direction.'],
+      history: ['Like the pipeline\'s pumping stations, Tapline\'s aviation infrastructure in the Northern Borders — including this airport near Al-Duwayd — supported the company\'s own logistics while also opening up air access to a remote frontier region that had previously relied almost entirely on overland desert travel.'],
+      religious: null,
+      highlights: ['Y-shaped runway', 'Province\'s oldest civil airport'],
+      hours: { summary: 'Exterior viewing', details: [], note: 'Disused airfield.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'Near Al-Duwayd village, Al-Uwayqilah Governorate.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '30 minutes', dress: 'Casual.', tips: ["Best viewed from outside; the runway is disused."]
+    },
+    {
+      id: 'al-uwayqilah-caravan-areas', name: 'Al-Uwayqilah, Zahwah & Al-Sahn Historic Caravan Areas', nativeName: 'العويقيلة وزهوة والصحن',
+      region: 'northern-borders', city: 'Al-Uwayqilah', categories: ['archaeology', 'heritage'],
+      coords: [30.360556, 42.231944],
+      tagline: 'Desert wells and caravan-route remains linking Najd with Iraq.',
+      overview: ['Al-Uwayqilah town and the nearby areas of Zahwah and Al-Sahn preserve the remains of an historic caravan route and its desert wells, part of the wider network of overland trade paths that connected Najd in central Arabia with southern Iraq for centuries before modern roads replaced camel caravans.'],
+      history: ['Caravan routes like this one carried goods, travelers and seasonal migration between Najd and Iraq long before the 20th-century discovery of oil and the construction of modern infrastructure (including Tapline) reshaped transport across the Northern Borders region.'],
+      religious: null,
+      highlights: ['Historic caravan route remains', 'Desert wells at Zahwah and Al-Sahn'],
+      hours: { summary: 'Daytime', details: [], note: 'Open desert area.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'Al-Uwayqilah town and surrounding desert.', transport: 'Car; 4x4 for the wells.' },
+      bestTime: 'November – March', duration: '1 hour', dress: 'Desert gear.', tips: ["A 4x4 is useful for reaching the well sites off the paved road."]
+    },
+    {
+      id: 'al-duwayd-market-wells', name: 'Heritage Market & Wells of Al-Duwayd (Souq Al-Mushahadah)', nativeName: 'سوق المشاهدة وآبار الدويد',
+      region: 'northern-borders', city: 'Al-Uwayqilah', categories: ['heritage'],
+      approx: true, coords: [30.227778, 42.294722],
+      tagline: 'A historic trading market and a cluster of more than 200 wells.',
+      overview: [
+        'Souq Al-Mushahadah, the old market of Al-Duwayd village, was a historic trading point where merchants from Iraq and Najd met to exchange goods along the region\'s overland routes, playing a role similar to the larger market at Linah further north in Rafha Governorate.',
+        'Nearby, more than 200 historic wells have been documented at Al-Duwayd — a striking concentration that underlines how water access, more than any single building, determined where travelers and settlers could stop in this arid frontier landscape.'
+      ],
+      history: ['The scale of Al-Duwayd\'s well network — over 200 wells — reflects a desert settlement pattern common across the Northern Borders Province, where communities invested heavily in rock-cut water sources (as also seen at Linah\'s roughly 300 wells) to support both local life and passing caravans.'],
+      religious: null,
+      highlights: ['Souq Al-Mushahadah historic market', '200+ historic wells'],
+      hours: { summary: 'Daytime', details: [], note: 'No visitor facilities.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Arar – Prince Naif bin Abdulaziz Domestic Airport (RAE)', road: 'Al-Duwayd village, Al-Uwayqilah Governorate.', transport: 'Car.' },
+      bestTime: 'November – March', duration: '45–60 minutes', dress: 'Modest.', tips: ["Ask locally in Al-Duwayd village for directions to the wells."]
     },
 
     /* ======================= MORE: AL-JAWF ======================= */
