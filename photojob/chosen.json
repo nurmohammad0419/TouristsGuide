@@ -1,40 +1,32 @@
 {
- "al-tawbah-mosque": ["File:Al Tawbah Mosque Tabuk.JPG", "File:مسجد التوبة1.jpg"],
- "tabuk-hejaz-railway-station": ["File:محطة تبوك.jpg"],
- "al-muwaylih-castle": ["File:قلعة المويلح.jpg", "File:قلعة المويلح1.jpg"],
- "king-abdulaziz-castle-duba": ["File:قصر الملك عبدالعزيز – ضبا.jpg"],
- "mount-al-rumah": ["File:جبل الرماة،معركة أحد.jpg", "File:Ayneyn Tepesi - Okçular Tepesi (جبل الرماة).jpg"],
- "red-sea-mall-jeddah": ["File:Red Sea Mall 1 Jeddah.jpg", "File:Red Sea Mall 2 Jeddah.jpg"],
- "masjid-abu-bakr-omar": ["File:Masjid Abu Bakr.jpg"],
- "masjid-al-ijabah": ["File:Masjid Ijabah Imam Khairul Annas.JPG"],
- "qasr-sahood": ["File:Qasr sahood.jpg"],
- "souq-al-hob": ["File:سوق الحب.jpg"],
- "jubail-church": ["File:Jubail Church.jpg"],
- "qatif-castle-jishi-house": ["File:برج-قلعة-القطيف.jpg", "File:منازل-قلعة-القطيف 05.jpg"],
- "abu-louza-bath": ["File:حمام-أبو-لوزة 01.jpg"],
- "al-khidr-mosque-tarout": ["File:مسجد الخضر.jpg"],
- "al-khafji-battle-site": ["File:Khafji.jpg"],
- "al-hait-fadak": ["File:Alhayit.JPG"],
- "nassif-house-jeddah": ["File:Naseef House 3.jpg"],
- "beit-al-matbouli": ["File:Al Matbouli House, Old Jeddah.jpg"],
- "khuzam-palace": ["File:قصر خزام جدة.jpg"],
- "eve-grave-cemetery-jeddah": ["File:Cemetery of Eve, Jeddah, Saudi Arabia (50703480686).jpg"],
- "al-shafii-uthman-mosques-jeddah": ["File:Al-Shafei Mosque-old Jeddah IMG 20200304 185146.jpg"],
- "mishrefah-palace": ["File:قصر مشرفة التاريخي في الطائف.jpg"],
- "abdullah-ibn-abbas-mosque": ["File:مسجد عبد الله بن العباس بالطائف.jpg", "File:Masjid Abdullah bin Abbas, Thaif (Umroh Ramadhan 2023)-1.jpg"],
- "al-kou-addas-mosques-taif": ["File:مسجـد عداس.jpg", "File:مسجد عداس.jpg"],
- "taif-historic-dams-samlagi-thalaba": ["File:Samallagi Dam, pre-Islamic origin, near al-Taif, Saudi Arabia (1).jpg", "File:Samallagi Dam, pre-Islamic origin, near al-Taif, Saudi Arabia (2).jpg"],
- "hudaybiyah-treaty-site": ["File:Hudaibiyah Mosque - panoramio.jpg"],
- "miqat-yalamlam": ["File:Yalamlam.jpg"],
- "shanqal-fort": ["File:Stone wall at Castle Shangil2.jpg"],
- "souq-al-thumairi": ["File:Al Thumairi Gate, 2024.jpg"],
- "saqr-aljazirah": ["File:RSAF Museum Lockheed L-1011 Tristar.jpg"],
- "jabal-al-tawbad": ["File:جبل التوباد.jpg"],
- "layla-historic-quarters": ["File:البلدة القديمة بليلى.jpg"],
- "qasr-bahjah": ["File:قصر بهجة.jpg"],
- "subaie-heritage-house": ["File:DSC 0260بيت السبيعي1.jpg"],
- "al-marqab-heritage-houses": ["File:قصر العسكر2.jpg"],
- "dhat-al-hajj-waypoint": ["File:قلعة ذات الحاج بتبوك.jpg", "File:Dhat al-Hajj, 1907-2.jpg"],
- "tayma-ancient-qusur": ["File:Old town of Tayma 2020.jpg"],
- "al-azlam-castle": ["File:قلعة الأزنم.jpg"]
+ "jabal-maqla": [
+  "File:DMXe5u%hQIShJS24gn7U5w thumb 11bc6.jpg"
+ ],
+ "haql-castle": [
+  "File:قصر الملك عبدالعزيز – حقل.jpg"
+ ],
+ "king-fahd-central-park": [
+  "File:حديقة الملك فهد المركزية.jpg"
+ ],
+ "darin-castle": [
+  "File:Darin Castle 1.jpg",
+  "File:Darin Castle 2.jpg"
+ ],
+ "shamsan-castle": [
+  "File:قلعة شمسان.jpg"
+ ],
+ "buraydah-museum": [
+  "File:متحف بريدة.jpg"
+ ],
+ "jabal-tamiyah": [
+  "File:Mount Tamya.jpg",
+  "File:جبل طمية - panoramio.jpg"
+ ],
+ "asfan-fortress": [
+  "File:The Qishla of Asfan 001.jpg",
+  "File:The Qishla of Asfan 002.jpg"
+ ],
+ "roshn-front": [
+  "File:Riyadh Front, 2023.jpg"
+ ]
 }
