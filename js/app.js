@@ -38,7 +38,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612162010'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612162030'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -389,9 +389,26 @@
     $('#lbCap').innerHTML = `<span>${lb.i + 1} / ${lb.list.length}</span> ${g.credit ? esc(g.credit) + ' · ' : ''}${g.license ? esc(g.license) + ' · ' : ''}${g.page ? `<a href="${esc(g.page)}" target="_blank" rel="noopener">Source</a>` : ''}`;
   }
   function closeLb() { $('#lightbox').hidden = true; document.body.classList.remove('locked'); }
+  function lbPrev() { lb.i = (lb.i - 1 + lb.list.length) % lb.list.length; showLb(); }
+  function lbNext() { lb.i = (lb.i + 1) % lb.list.length; showLb(); }
+  (function () {
+    let sx = 0, sy = 0, tracking = false;
+    const fig = $('.lightbox__figure');
+    if (!fig) return;
+    fig.addEventListener('touchstart', (e) => {
+      if (e.touches.length !== 1) return;
+      sx = e.touches[0].clientX; sy = e.touches[0].clientY; tracking = true;
+    }, { passive: true });
+    fig.addEventListener('touchend', (e) => {
+      if (!tracking) return; tracking = false;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) { dx < 0 ? lbNext() : lbPrev(); }
+    }, { passive: true });
+  })();
   $('#lightbox').addEventListener('click', (e) => {
     const a = e.target.closest('[data-lb]');
-    if (a) { const k = a.dataset.lb; if (k === 'close') closeLb(); if (k === 'prev') { lb.i = (lb.i - 1 + lb.list.length) % lb.list.length; showLb(); } if (k === 'next') { lb.i = (lb.i + 1) % lb.list.length; showLb(); } }
+    if (a) { const k = a.dataset.lb; if (k === 'close') closeLb(); if (k === 'prev') lbPrev(); if (k === 'next') lbNext(); }
     else if (e.target.id === 'lightbox') closeLb();
   });
 
