@@ -116,7 +116,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Historically known as Al-Hasa or (more broadly) Bahrain in older Arabic usage, the region passed through Dilmun-era, Islamic Qarmatian and later Ottoman control before being taken by Abdulaziz Al Saud in 1913, well before the unification of the Kingdom in 1932.',
         'In 1938 the discovery of commercial quantities of oil at Dammam Well No. 7 transformed the province: Dhahran grew up around the Saudi Aramco oil company, and Dammam, Khobar and the surrounding coast became the industrial and administrative heart of Saudi Arabia\'s petroleum economy.'
       ],
-      governorates: ['Al-Ahsa', 'Khobar', 'Qatif', 'Jubail', 'Hafar al-Batin', 'Khafji', 'Nariyah', 'Abqaiq', 'Ras Tanura', 'Qaryat al-Ulya', 'Al-Udayd', 'Al-Bayda'] },
+      governorates: ['Al-Ahsa', 'Khobar', 'Qatif', 'Jubail', 'Hafar al-Batin', 'Khafji', 'Nariyah', 'Abqaiq', 'Ras Tanura', 'Qaryat al-Ulya', 'Al-Udayd', 'Al-Bayda', 'Dhahran'] },
     { id: 'asir', name: 'Asir Province', nativeName: 'منطقة عسير', capital: 'Abha', area: 76693, population: 2.0,
       description: 'Green highlands with the country\'s highest peaks, misty forests, colourful stone villages and the Al-Qatt Al-Asiri art tradition.',
       history: [
@@ -140,7 +140,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'In the early 20th century Tabuk became a station on the Ottoman Hejaz Railway (opened 1908), built to carry pilgrims from Damascus to Madinah; stretches of track and several station buildings survive along the province\'s old rail corridor, including in Tabuk itself.',
         'Today the province is also the site of NEOM, a large new economic and tourism development project announced in 2017 along its Red Sea coastline, alongside long-standing coastal towns such as Duba, Al-Wajh and Haql.'
       ],
-      governorates: ['Umluj', 'Al-Wajh', 'Duba', 'Tayma', 'Haql', 'Al-Bad\''] },
+      governorates: ['Umluj', 'Al-Wajh', 'Duba', 'Tayma', 'Haql', 'Al-Bad\'', 'NEOM'] },
     { id: 'hail', name: 'Hail Province', nativeName: 'منطقة حائل', capital: 'Hail', area: 103887, population: 0.75,
       description: 'Granite mountains on the edge of the Nafud desert, legendary for generosity (the home of Hatim al-Tai) and world-class prehistoric rock art.',
       history: [
@@ -695,7 +695,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     /* ======================= HAIL PROVINCE ======================= */
     {
       id: 'hail-rock-art', name: 'Jubbah & Shuwaymis Rock Art', nativeName: 'النقوش الصخرية في جبة والشويمس',
-      region: 'hail', city: 'Jubbah', categories: ['archaeology'], unesco: true,
+      region: 'hail', city: 'Hail, Jubbah', categories: ['archaeology'], unesco: true,
       coords: [28.0169, 40.953], wiki: 'https://en.wikipedia.org/wiki/Rock_Art_of_Hail_Province',
       tagline: '10,000 years of human history carved in stone.',
       overview: ['Jubbah and Shuwaymis hold thousands of petroglyphs showing humans, camels, horses, ibex and inscriptions — one of the richest rock-art sites in the world, inscribed by UNESCO in 2015. At Jubbah, the carvings are concentrated on Jabal Umm Sinman and the nearby Jabal Ghouta, both sandstone hills overlooking what was once a Neolithic lake; at Shuwaymis, about 100 km south, they cover Jabal Al-Manjor and Jabal Raat.'],
@@ -755,7 +755,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'wadi-disah', name: 'Wadi Al-Disah', nativeName: 'وادي الديسة',
-      region: 'tabuk', city: 'Al-Disah', categories: ['nature', 'archaeology'], featured: true,
+      region: 'tabuk', city: "Al-Bad', Al-Disah", categories: ['nature', 'archaeology'], featured: true,
       coords: [27.6319, 36.5506], wiki: 'https://en.wikipedia.org/wiki/Wadi_Al_Disah',
       tagline: '"Valley of Palm Trees" — a red sandstone canyon with springs, palms and Nabataean tombs.',
       overview: [
@@ -950,7 +950,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'alqan-heritage-village', name: 'Alqan Heritage Village', nativeName: 'قرية علقان الأثرية',
-      region: 'tabuk', city: 'Alqan', categories: ['heritage', 'archaeology', 'nature'], featured: true,
+      region: 'tabuk', city: 'Haql, Alqan', categories: ['heritage', 'archaeology', 'nature'], featured: true,
       coords: [29.1504, 35.4021],
       tagline: 'A remote stone-and-mud heritage village in Haql governorate, home to a rare bilingual 5th-century inscription and a winter snow destination.',
       overview: [
@@ -982,7 +982,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-muwaylih-castle', name: 'Al-Muwaylih Castle', nativeName: 'قلعة المويلح',
-      region: 'tabuk', city: 'Al-Muwaylih', categories: ['heritage'],
+      region: 'tabuk', city: 'Duba, Al-Muwaylih', categories: ['heritage'],
       coords: [27.6821, 35.4761],
       tagline: 'An Ottoman-era fort on the old coastal pilgrimage route.',
       overview: ['Al-Muwaylih Castle is a historic fort near the village it is named after, on Tabuk Province\'s Red Sea coast. Four large circular towers stand at its corners, with two smaller towers on one facade, built of sedimentary stone around a wide central courtyard.'],
@@ -1023,7 +1023,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'sharma-beach-neom', name: 'Sharma Beach & NEOM Bay', nativeName: 'شاطئ شرما – نيوم',
-      region: 'tabuk', city: 'Sharma', categories: ['coast', 'modern'],
+      region: 'tabuk', city: 'NEOM, Sharma', categories: ['coast', 'modern'],
       approx: true, coords: [28.1074, 35.1110],
       tagline: 'A Red Sea coastal community within the NEOM megaproject.',
       overview: ['Sharma is a coastal town and growing residential/tourism community within the NEOM region, on the Gulf of Aqaba coast, with beaches and new developments tied to NEOM\'s broader construction.'],
@@ -1148,7 +1148,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'kilwa-archaeological-site', name: 'Kilwa Archaeological Site', nativeName: 'موقع كلوة الأثري',
-      region: 'tabuk', city: 'Kilwa', categories: ['archaeology', 'religious', 'heritage'],
+      region: 'tabuk', city: 'Tabuk, Kilwa', categories: ['archaeology', 'religious', 'heritage'],
       status: 'check',
       notice: 'Coordinates are approximate — sources disagree on the exact distance/direction from Tabuk city, and this site is deep within a protected desert reserve with no confirmed public access route. Confirm access with the King Salman Reserve authority before planning a visit.',
       approx: true, coords: [29.6980, 37.5461], wiki: 'https://en.wikipedia.org/wiki/Kilwa_(Saudi_Arabia)',
@@ -1237,7 +1237,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'bajdah-wildlife-reserve', name: 'Bajdah Wildlife Reserve (NEOM Nature Reserve)', nativeName: 'محمية بجدة للحياة الفطرية',
-      region: 'tabuk', city: 'Bajdah', categories: ['nature'], featured: true,
+      region: 'tabuk', city: 'NEOM, Bajdah', categories: ['nature'], featured: true,
       coords: [28.5903, 35.6968],
       tagline: 'A NEOM rewilding reserve where Arabian oryx roam again, anchored by the dramatic "Secret Garden" canyon.',
       overview: [
@@ -1282,7 +1282,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'desert-rock-resort', name: 'Desert Rock Resort, The Red Sea', nativeName: 'ديزرت روك',
-      region: 'tabuk', city: 'Hanak', categories: ['modern'],
+      region: 'tabuk', city: 'Umluj, Hanak', categories: ['modern'],
       approx: true, coords: [25.5266, 37.0152],
       tagline: 'A 64-key resort carved into the Hijaz mountains, with rooms set into the cliff face.',
       overview: ['Desert Rock is a mountain resort built into the Hijaz Mountains near Hanak, part of The Red Sea destination. It is the fifth resort to open there and Red Sea Global\'s third self-operated property, with 64 rooms set directly into the rock.'],
@@ -2262,7 +2262,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-qasab', name: 'Al-Qasab Historic Village', nativeName: 'قرية القصب التاريخية',
-      region: 'riyadh', city: 'Al-Qasab', categories: ['heritage'], approx: true,
+      region: 'riyadh', city: 'Majmaah, Al-Qasab', categories: ['heritage'], approx: true,
       coords: [25.3500, 45.6000],
       tagline: 'A historic Najdi village about 150 km from Riyadh.',
       overview: ['Al-Qasab is a historic village roughly 150 km from Riyadh and one of the 16 stops of the Northern Route.'],
@@ -2655,7 +2655,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'maqna', name: 'Wells & Springs of Moses, Maqna (Ayn Musa)', nativeName: 'عيون موسى وبئر السعيداني — مقنا',
-      region: 'tabuk', city: 'Maqna', categories: ['religious', 'coast', 'nature'], featured: true,
+      region: 'tabuk', city: 'Haql, Maqna', categories: ['religious', 'coast', 'nature'], featured: true,
       status: 'closed',
       notice: 'This site is currently closed to visitors. We will update this page as soon as it reopens — please check the latest status locally before travelling.',
       coords: [28.4024, 34.7447],
@@ -2815,7 +2815,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'fayd', name: 'Fayd Archaeological Site & Faid Fort', nativeName: 'مدينة فيد الأثرية',
-      region: 'hail', city: 'Fayd', categories: ['archaeology', 'heritage', 'religious'], featured: true,
+      region: 'hail', city: 'Hail, Fayd', categories: ['archaeology', 'heritage', 'religious'], featured: true,
       coords: [27.1132, 42.5188],
       tagline: '"Capital of the Route" — the great midpoint station of the Darb Zubaydah pilgrim road.',
       overview: [
@@ -4324,7 +4324,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'darin-castle', name: 'Darin Castle, Tarout Island', nativeName: 'قلعة الدارين',
-      region: 'eastern', city: 'Darin, Tarout Island', categories: ['heritage', 'archaeology'], approx: true,
+      region: 'eastern', city: 'Qatif, Darin, Tarout Island', categories: ['heritage', 'archaeology'], approx: true,
       coords: [26.5450, 50.0700],
       tagline: 'A fort at the old pearl-trading port on the southern tip of Tarout Island.',
       overview: ['Darin Castle, also known as the Palace of Muhammad bin Abdulwahhab Al-Faihani, stands on the southern coast of Darin at the southern end of Tarout Island, once a busy port for the Gulf pearl trade, alongside the Darin archaeological excavation site that has revealed layers of settlement going back thousands of years. Nearby lie the ruins of Darin Airport (also called Al-Rafiea Airport), one of the Gulf\'s earliest airfields.'],
@@ -5279,7 +5279,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'jabal-khalaqah', name: 'Jabal Khalaqah, Billasmar', nativeName: 'جبل خلقة',
-      region: 'asir', city: 'Billasmar', categories: ['nature'],
+      region: 'asir', city: 'Al-Majaridah, Billasmar', categories: ['nature'],
       coords: [18.7825, 42.2281],
       tagline: 'A 2,850 m peak in the Sarawat range, on the Abha–Taif mountain road.',
       overview: ['Jabal Khalaqah ("Mount Creation") is a mountain in the Sarawat range near Billasmar, on the route between Abha and Taif, rising to about 2,850 m.'],
@@ -5292,7 +5292,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'ibn-adwan-village', name: 'Ibn Adwan Village, Billahmar', nativeName: 'قرية ابن عدوان',
-      region: 'asir', city: 'Billahmar', categories: ['heritage'],
+      region: 'asir', city: 'Al-Majaridah, Billahmar', categories: ['heritage'],
       approx: true, coords: [18.6338, 42.3241],
       tagline: 'A restored heritage village turned rural arts and festival hub.',
       overview: ['Ibn Adwan (Bin Adwan) Village, in the Billahmar area north of Abha, has been developed into a cultural hub hosting art shows and festivals, with the Mohammed bin Adwan Al-Ahmari Museum on site.'],
@@ -5318,7 +5318,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'kadambal-island', name: 'Kadambal Island, Al-Qahma', nativeName: 'جزيرة كدمبل',
-      region: 'asir', city: 'Al-Qahma', categories: ['coast', 'nature'],
+      region: 'asir', city: 'Al-Birk, Al-Qahma', categories: ['coast', 'nature'],
       approx: true, coords: [17.9000, 41.5500],
       tagline: 'A small Red Sea island off Al-Qahma, known for migratory birds.',
       overview: ['Kadambal (Kadmbal) Island is a roughly 3 km² island off Asir\'s Al-Qahma coast, about a 30-minute boat ride from shore, within the wider Asir Marine Park area. It attracts migratory birds, with promotional sources mentioning flamingos and falcons, though detailed scientific bird-survey data for the island itself is limited.'],
@@ -6480,7 +6480,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-naif-museum', name: 'Al-Naif Palace Archaeological Museum, Jubbah', nativeName: 'متحف قصر النايف الأثري',
-      region: 'hail', city: 'Jubbah', categories: ['heritage'],
+      region: 'hail', city: 'Hail, Jubbah', categories: ['heritage'],
       approx: true, coords: [28.0169, 40.9560],
       tagline: 'A palm-grove private museum of over 2,000 everyday artefacts, near the Jubbah rock art.',
       overview: ['Al-Naif Palace Archaeological Museum sits among Jubbah\'s palm groves, housed in a historic mud palace built in 1171 AH (1758 CE). Founded by Saud bin Nayef Al-Ramali Al-Shammari, its single-level building is divided into seven sections holding roughly 2,165 items, including bagpipes, sewing machines, copper tools and weaponry, set alongside gardens and the owner\'s residence.'],
@@ -6551,7 +6551,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'tuwarin-hatim-altai', name: 'Tuwarin — Hatim Al-Tai\'s Palace', nativeName: 'توارن — قصر حاتم الطائي',
-      region: 'hail', city: 'Tuwarin', categories: ['heritage'], featured: true,
+      region: 'hail', city: 'Hail, Tuwarin', categories: ['heritage'], featured: true,
       approx: true, coords: [27.7200, 41.5300],
       tagline: 'The Aja Mountains village tied to Arabia\'s legendary paragon of generosity.',
       overview: ['Tuwarin (also spelled Touran/Turan) is a village deep in the Aja Mountains north of Hail, traditionally held as the home, tomb and palace site of Hatim al-Tai, a 6th-century Tayy-tribe poet renowned across the Arab world as the ultimate symbol of generosity — the proverb "more generous than Hatim" is still used today. Local tradition identifies three separate sites here: the ruins of his house and palace in the valley, his hearth (a fireplace on a hilltop of Jabal Al-Samra where he reportedly kept a fire burning at night to guide travellers to a meal), and his grave, where he and members of his family are said to be buried.'],
@@ -7784,7 +7784,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'masjid-al-bayah', name: 'Masjid al-Bay\'ah (Mosque of the Pledge)', nativeName: 'مسجد البيعة',
-      region: 'makkah', city: 'Mina', categories: ['religious', 'heritage'], muslimsOnly: true,
+      region: 'makkah', city: 'Makkah, Mina', categories: ['religious', 'heritage'], muslimsOnly: true,
       coords: [21.4205, 39.8733], wiki: 'https://en.wikipedia.org/wiki/Mosque_of_the_Pledge',
       tagline: 'Marks the Pledges of Aqabah that opened the way to the Hijrah.',
       overview: ['A small, open-roofed historic mosque near the Jamarat in Mina, preserved as a heritage site.'],
@@ -9543,7 +9543,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     /* ======================= ROUND 6: RIYADH PROVINCE ======================= */
     {
       id: 'qiddiya-six-flags', name: 'Qiddiya City & Six Flags Qiddiya', nativeName: 'مدينة القدية وسكس فلاجز القدية',
-      region: 'riyadh', city: 'Qiddiya', categories: ['modern'], featured: true,
+      region: 'riyadh', city: 'Riyadh, Qiddiya', categories: ['modern'], featured: true,
       coords: [24.5903, 46.3337], wiki: 'https://en.wikipedia.org/wiki/Six_Flags_Qiddiya',
       tagline: 'Saudi Arabia\'s giant new theme-park city, with the world\'s tallest and fastest coaster.',
       overview: [
@@ -13241,7 +13241,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'tayeb-ism', name: 'Wadi Tayyib Ism (Tayeb Al-Ism) Canyon', nativeName: 'وادي طيب اسم',
-      region: 'tabuk', city: 'Maqna', categories: ['nature', 'religious'], featured: true,
+      region: 'tabuk', city: 'Haql, Maqna', categories: ['nature', 'religious'], featured: true,
       status: 'closed',
       notice: 'This site is currently closed to visitors. We will update this page as soon as it reopens — please check the latest status locally before travelling.',
       approx: true, coords: [28.5500, 34.8000],
