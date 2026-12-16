@@ -220,6 +220,36 @@ function copyStaticDirs() {
   });
 }
 
+/* ---------------- Lighter country data for the live site ----------------
+ * The country file holds the long text of every spot, but only the spot page
+ * uses it. On the live site we keep that text in one small file per spot
+ * (data/<country>/<lang>/spots/<id>.json) and leave it out of the country file,
+ * which every country, province and spot page has to download first.
+ * The source files in data/ stay complete; only dist/ changes. */
+const SPOT_DETAIL_FIELDS = ['overview', 'history', 'gettingThere', 'tips', 'religious', 'dress'];
+function writeLiteCountryData(cid) {
+  const dir = path.join(ROOT, 'data', cid);
+  fs.readdirSync(dir).filter((f) => /^[a-z]{2}\.js$/.test(f)).forEach((f) => {
+    const lang = f.slice(0, 2);
+    let captured = null;
+    global.TG = { registerCountry: (id, l, data) => { captured = { id, l, data }; }, registerMedia() {}, registerPlanner() {} };
+    loadScriptIntoGlobal(path.join(dir, f));
+    if (!captured) return;
+    const data = JSON.parse(JSON.stringify(captured.data));
+    const spotDir = path.join(DIST, 'data', cid, lang, 'spots');
+    mkdirp(spotDir);
+    (data.spots || []).forEach((s) => {
+      const detail = {};
+      SPOT_DETAIL_FIELDS.forEach((k) => { if (k in s) { detail[k] = s[k]; delete s[k]; } });
+      if (!Object.keys(detail).length) return;
+      s._lite = 1;
+      fs.writeFileSync(path.join(spotDir, s.id + '.json'), JSON.stringify(detail));
+    });
+    fs.writeFileSync(path.join(DIST, 'data', cid, f),
+      `TG.registerCountry(${JSON.stringify(captured.id)},${JSON.stringify(captured.l)},${JSON.stringify(data)});\n`);
+  });
+}
+
 function main() {
   fs.rmSync(DIST, { recursive: true, force: true });
   mkdirp(DIST);
@@ -237,6 +267,7 @@ function main() {
   buildSitemap();
   buildRobots();
   copyStaticDirs();
+  CFG.countries.filter((c) => c.status === 'live').forEach((c) => writeLiteCountryData(c.id));
 
   console.log(`\nBuilt ${urls.length} pages into dist/`);
 }
