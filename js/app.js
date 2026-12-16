@@ -38,7 +38,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612161900'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612162010'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -383,8 +383,9 @@
   function openLightbox(list, i, title) { Object.assign(lb, { list, i, title }); $('#lightbox').hidden = false; document.body.classList.add('locked'); showLb(); }
   function showLb() {
     const g = lb.list[lb.i]; if (!g) return;
-    $('#lbImg').src = g.src; $('#lbImg').alt = lb.title;
-    $('#lbImg').onerror = function () { this.onerror = null; this.src = g.src; };
+    const full = /^(https?:)?\//.test(g.src) ? g.src : '/' + g.src;
+    $('#lbImg').src = full; $('#lbImg').alt = lb.title;
+    $('#lbImg').onerror = function () { this.onerror = null; this.src = full; };
     $('#lbCap').innerHTML = `<span>${lb.i + 1} / ${lb.list.length}</span> ${g.credit ? esc(g.credit) + ' · ' : ''}${g.license ? esc(g.license) + ' · ' : ''}${g.page ? `<a href="${esc(g.page)}" target="_blank" rel="noopener">Source</a>` : ''}`;
   }
   function closeLb() { $('#lightbox').hidden = true; document.body.classList.remove('locked'); }
