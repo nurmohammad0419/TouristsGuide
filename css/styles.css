@@ -182,6 +182,7 @@ svg { flex-shrink: 0; }
 .hero__title { font-family: var(--font-serif); font-size: clamp(2.6rem, 7vw, 5.6rem); line-height: 1.02; letter-spacing: -.02em; max-width: 15ch; margin-bottom: 20px; text-shadow: 0 4px 30px rgba(0, 0, 0, .35); }
 .hero__title em { font-style: italic; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero__sub { font-size: clamp(1.05rem, 1.6vw, 1.3rem); max-width: 56ch; color: rgba(255, 255, 255, .86); }
+.hero__sub.page-sub { color: var(--text-2); }
 .hero__native { font-size: 1.5rem; opacity: .85; margin: -8px 0 12px; }
 .hero__loc { display: flex; align-items: center; gap: 6px; opacity: .85; }
 .hero__loc svg { width: 18px; height: 18px; }

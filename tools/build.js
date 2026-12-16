@@ -89,6 +89,7 @@ function pageShell({ title, description, canonical, html, ogImage, jsonLd, hrefl
 
   out = out.replace('<!--SEO_HEAD-->', headExtras.join('\n  '));
   out = out.replace(/<!--APP_CONTENT-->[\s\S]*?<!--\/APP_CONTENT-->/, html);
+  if (!/class="hero[\s"]/.test(html)) out = out.replace('<header class="nav" id="nav">', '<header class="nav nav--solid" id="nav">');
   return out;
 }
 

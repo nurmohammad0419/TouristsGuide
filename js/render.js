@@ -161,7 +161,7 @@
         <div class="container" style="max-width:760px">
           <span class="eyebrow reveal">${esc(t('about.eyebrow'))}</span>
           <h1 class="reveal">${esc(t('about.title'))}</h1>
-          <p class="hero__sub reveal" style="margin-bottom:2rem">${esc(t('about.subtitle'))}</p>
+          <p class="hero__sub page-sub reveal" style="margin-bottom:2rem">${esc(t('about.subtitle'))}</p>
 
           <h2 class="reveal">${esc(t('about.missionTitle'))}</h2>
           <p class="reveal">${esc(t('about.mission'))}</p>
@@ -192,7 +192,7 @@
           <span class="eyebrow reveal">${esc(t('legal.eyebrow'))}</span>
           <h1 class="reveal">${esc(L.title)}</h1>
           ${L.updated ? `<p class="muted reveal">${esc(L.updated)}</p>` : ''}
-          ${L.intro ? `<p class="hero__sub reveal" style="margin-bottom:2rem">${esc(L.intro)}</p>` : ''}
+          ${L.intro ? `<p class="hero__sub page-sub reveal" style="margin-bottom:2rem">${esc(L.intro)}</p>` : ''}
           ${(L.sections || []).map(([h, paras]) => `
             <h2 class="reveal">${esc(h)}</h2>
             ${paras.map((p) => `<p class="reveal">${esc(p)}</p>`).join('')}`).join('')}
