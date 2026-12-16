@@ -62,7 +62,8 @@
     return ['tours', 'hotels'].map((key) => {
       const a = aff[key];
       if (!a || !a.enabled) return '';
-      const href = a.urlTemplate.replace('{query}', query);
+      const raw = a.urlTemplate.replace('{query}', query);
+      const href = typeof ctx.CFG.affLink === 'function' ? ctx.CFG.affLink(key, raw) : raw;
       return `<a class="btn btn--ghost btn--block" href="${esc(href)}" target="_blank" rel="noopener noreferrer sponsored">${esc(a.label)}</a>`;
     }).join('');
   }
