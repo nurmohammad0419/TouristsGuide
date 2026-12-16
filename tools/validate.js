@@ -66,7 +66,8 @@ DATA.regions.forEach((r, i) => {
     const k = norm(g);
     if (local.has(k)) errs.push(`${at}: duplicate governorate '${g}'`);
     local.add(k);
-    if (govSeen.has(k) && govSeen.get(k) !== r.id) errs.push(`${at}: governorate '${g}' also listed under region '${govSeen.get(k)}'`);
+    // Same name in two regions can be legitimate (reused district names), so only warn.
+    if (govSeen.has(k) && govSeen.get(k) !== r.id) warn.push(`${at}: governorate '${g}' also listed under region '${govSeen.get(k)}' (check it is not a copy)`);
     else govSeen.set(k, r.id);
   });
   (r.areas || []).forEach((a) => { if (local.has(norm(a))) errs.push(`${at}: '${a}' is listed as both an area and a governorate`); });

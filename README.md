@@ -16,11 +16,15 @@ Countries live on the site:
 The Tour Plan wizard is per country and needs a `data/<country>/plan.js` file. Countries without one simply do not show the Tour Plan link.
 
 ### Saudi Arabia administrative data (verified 16 December 2026)
-- **13 provinces (regions)** and **141 governorates**. Each province is also administered from its regional capital (Riyadh, Makkah, Madinah, Dammam, Abha, Buraidah, Tabuk, Hail, Jazan, Najran, Al-Bahah, Arar, Sakaka), which is not counted as a governorate. Counting the 13 capital areas as well gives 154 administrative units.
+- **13 provinces (regions)** and **141 governorates (including 3 disputed entries; not all independently confirmed by an authoritative source).** Each province is also administered from its regional capital (Riyadh, Makkah, Madinah, Dammam, Abha, Buraidah, Tabuk, Hail, Jazan, Najran, Al-Bahah, Arar, Sakaka), which is not counted as a governorate. Counting the 13 capital areas as well gives 154 administrative units.
 - Per province: Riyadh 22, Makkah 16, Madinah 8, Eastern 12, Asir 18, Qassim 13, Tabuk 6, Hail 8, Jazan 16, Najran 6, Al-Bahah 9, Northern Borders 3, Al-Jawf 4.
 - NEOM is shown on the Tabuk page as an *area*, not a governorate, and is not counted.
 - **Sources**: [Saudipedia — Provinces of Saudi Arabia](https://saudipedia.com/en/provinces-of-saudi-arabia) (per-province lists; the count above follows it), cross-checked with Saudipedia's emirate pages and [Wikipedia's list of governorates](https://en.wikipedia.org/w/index.php?title=List_of_governorates_of_Saudi_Arabia&oldid=1386939074). The full source list is in `admin.sources` in `data/saudi-arabia/en.js`.
-- **Disputed**: sources disagree on three entries, which stay in the lists: Suwayr (Al-Jawf), Abanat (Qassim) and Al-Farshah (Asir). Without them the total would be 138. The details are in `admin.disputed`.
+- **Disputed entries**: these three stay in the lists because Saudipedia's per-province page includes them, but other sources disagree. They are not confirmed:
+  - **Suwayr (Al-Jawf):** Saudipedia's "Provinces of Saudi Arabia" says Al-Jawf has four governorates including Suwayr, and Wikipedia lists it. Saudipedia's "Emirate of Al-Jawf Province" says three governorates and does not mention it.
+  - **Abanat (Qassim):** Saudipedia's "Provinces of Saudi Arabia" and "Emirate of Qassim Province" pages list 13 governorates including Abanat. Saudipedia's "Qassim Province" page says twelve and leaves it out.
+  - **Al-Farshah (Asir):** Saudipedia's "Provinces of Saudi Arabia" lists it among Asir's eighteen governorates. English Wikipedia's list gives 17 and leaves it out.
+  - Without these three the total would be 138. The same notes are in `admin.disputed` in `data/saudi-arabia/en.js`. The Ministry of Interior or the Umm al-Qura gazette would settle them.
 - The earlier figure of 139 matched no source list: it came from Wikipedia's "Provinces of Saudi Arabia" summary table, which disagrees with that site's own per-governorate list (140).
 - `npm run validate` checks the lists against these stats and this table (see below).
 
@@ -96,7 +100,7 @@ only English exists today.
   ```
   It checks ids, regions, categories, coordinates, required fields and UNESCO cross-references. For administrative data it also checks:
   - duplicate region ids, and missing region names, native names or capitals;
-  - empty, duplicate (within a region) or repeated (across regions) governorate names, compared ignoring Al-/Ad- prefixes and apostrophes;
+  - empty or duplicate (within a region) governorate names, compared ignoring Al-/Ad- prefixes and apostrophes. The same name in two different regions is only a warning, because some countries reuse district names;
   - the capital rule set by `admin.capitalCounted`: excluded from the list (Saudi Arabia) or required in it;
   - that the file sits in a folder named after its registered country id;
   - the `admin` block: `unitLabel`, `verifiedOn` (YYYY-MM-DD), at least one source with a URL, and `disputed` entries pointing at real governorates. A country without an `admin` block gets a warning;
