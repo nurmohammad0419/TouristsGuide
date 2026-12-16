@@ -3418,22 +3418,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Weekdays are far quieter than Thursday–Saturday.', 'Combine with other Obhur-area beaches in the same trip.']
     },
     {
-      id: 'red-sea-mall-jeddah', name: 'Red Sea Mall', nativeName: 'مول البحر الأحمر',
-      region: 'makkah', city: 'Jeddah', categories: ['modern'],
-      coords: [21.6278, 39.1113],
-      tagline: 'One of north Jeddah\'s largest shopping and entertainment malls.',
-      overview: ['Red Sea Mall on King Abdulaziz Road is a major shopping centre with international and local retail brands, a large food court, a cinema and indoor family entertainment.'],
-      history: ['One of the established large-format malls serving the fast-growing northern districts of Jeddah.'],
-      religious: null,
-      highlights: ['Retail brands and food court', 'Cinema', 'Indoor family entertainment', 'Easy parking'],
-      hours: { summary: 'Daily, roughly 10:00 until midnight', details: [], note: 'Shops pause briefly at prayer times.' },
-      tickets: { required: false, price: 'Free to enter', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'King Abdulaziz International (JED)', road: 'King Abdulaziz Road, Al-Shate\' district, north Jeddah.', transport: 'Taxi or ride-hailing.' },
-      bestTime: 'Any time', duration: '1–2 hours',
-      dress: 'Modest casual.',
-      tips: ['Combine with a walk on the nearby Corniche.']
-    },
-    {
       id: 'al-hada-cable-car', name: 'Al-Hada Cable Car', nativeName: 'تلفريك الهدا',
       region: 'makkah', city: 'Taif', categories: ['nature', 'modern'], featured: true,
       coords: [21.3603, 40.2484],
@@ -3849,22 +3833,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'Evenings, year-round', duration: '1 hour',
       dress: 'Casual.',
       tips: ['A pleasant break from the busier religious sites in the city centre.']
-    },
-    {
-      id: 'al-noor-mall-madinah', name: 'Al Noor Mall, Madinah', nativeName: 'النور مول',
-      region: 'madinah', city: 'Madinah', categories: ['modern'],
-      coords: [24.4960, 39.5954],
-      tagline: 'One of Madinah\'s main shopping and dining malls.',
-      overview: ['Al Noor Mall is a large shopping centre in Madinah with retail brands, restaurants and a food court, serving both residents and visiting pilgrims looking for shopping and dining away from the Haram area.'],
-      history: ['Part of Madinah\'s expansion of modern retail to serve the city\'s growing population and millions of annual pilgrim visitors.'],
-      religious: null,
-      highlights: ['Retail shops and brands', 'Food court and restaurants', 'Family-friendly indoor space'],
-      hours: { summary: 'Daily, roughly 10:00 until midnight', details: [], note: 'Shops pause briefly at prayer times.' },
-      tickets: { required: false, price: 'Free to enter', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz International (MED)', road: 'Al-Raya district, Madinah.', transport: 'Taxi or ride-hailing.' },
-      bestTime: 'Any time', duration: '1–2 hours',
-      dress: 'Modest casual.',
-      tips: ['A convenient stop for shopping away from the Haram crowds.']
     },
     {
       id: 'alula-oasis-trail', name: 'AlUla Oasis Heritage Trail', nativeName: 'مسار واحة العلا التراثي',
@@ -4305,22 +4273,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'Any time, subject to opening hours', duration: '45 minutes',
       dress: 'Casual.',
       tips: ['A fun, nostalgic stop — especially memorable for Saudi visitors who grew up with these objects.']
-    },
-    {
-      id: 'al-rashid-mall-khobar', name: 'Al Rashid Mall, Khobar (and Mall of Dhahran)', nativeName: 'الراشد مول',
-      region: 'eastern', city: 'Khobar', categories: ['modern'],
-      coords: [26.2909, 50.1809],
-      tagline: 'One of the Eastern Province\'s largest shopping and entertainment malls.',
-      overview: ['Al Rashid Mall in Khobar is one of the biggest shopping centres in the Eastern Province, with international and local retail brands, a large food court, a cinema and family entertainment. The Mall of Dhahran, a short drive away, offers similar large-format shopping for the Dhahran side of the metropolitan area.'],
-      history: ['Part of the Eastern Province\'s growth of large-format retail serving Khobar, Dhahran and Dammam together as one urban area.'],
-      religious: null,
-      highlights: ['Retail brands and food court', 'Cinema', 'Family entertainment', 'Easy access from Khobar and Dhahran'],
-      hours: { summary: 'Daily, roughly 10:00 until midnight', details: [], note: 'Shops pause briefly at prayer times.' },
-      tickets: { required: false, price: 'Free to enter', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'King Fahd International (DMM)', road: 'Al-Ulaya district, Khobar.', transport: 'Taxi or ride-hailing.' },
-      bestTime: 'Any time', duration: '1–2 hours',
-      dress: 'Modest casual.',
-      tips: ['Mall of Dhahran is a separate mall a short drive away if you want a second stop.']
     },
     {
       id: 'iskan-park-khobar', name: 'Iskan Park, Khobar', nativeName: 'حديقة الإسكان',
@@ -9676,54 +9628,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Easy to combine with an airport arrival or departure given its location.', 'Check what has opened — the development is still growing.']
     },
     {
-      id: 'the-view-mall', name: 'The View Mall', nativeName: 'ذا فيو مول',
-      region: 'riyadh', city: 'Riyadh', categories: ['modern'],
-      coords: [24.6960, 46.7285],
-      tagline: 'A family mall beside King Salman Park with a large cinema.',
-      overview: ['The View Mall sits on the Makkah road extension near King Salman Park, with mainstream retail brands, a food court and a multi-screen cinema.'],
-      history: ['One of the newer malls serving the growing southern and central districts of Riyadh.'],
-      religious: null,
-      highlights: ['Cinema', 'Food court', 'Retail brands', 'Near King Salman Park'],
-      hours: { summary: 'Daily, roughly 10:00 until midnight', details: [], note: 'Shops pause briefly at prayer times.' },
-      tickets: { required: false, price: 'Free to enter', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Near King Salman Park, central Riyadh.', transport: 'Taxi or ride-hailing.' },
-      bestTime: 'Any time', duration: '1–2 hours',
-      dress: 'Modest casual.',
-      tips: ['Combine with a visit to King Salman Park.']
-    },
-    {
-      id: 'granada-mall', name: 'Granada Mall', nativeName: 'غرناطة مول',
-      region: 'riyadh', city: 'Riyadh', categories: ['modern'],
-      coords: [24.7818, 46.7312],
-      tagline: 'One of east Riyadh\'s largest family shopping and entertainment malls.',
-      overview: ['Granada Mall in eastern Riyadh is a large shopping and entertainment complex with department stores, a hypermarket, restaurants and indoor family entertainment.'],
-      history: ['Developed as part of the Granada Business Park area, it has grown into one of the main malls serving eastern Riyadh.'],
-      religious: null,
-      highlights: ['Department stores and hypermarket', 'Food court', 'Indoor entertainment for children', 'Cinema'],
-      hours: { summary: 'Daily, roughly 10:00 until midnight', details: [], note: 'Shops pause briefly at prayer times.' },
-      tickets: { required: false, price: 'Free to enter', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Eastern Ring Road, Granada district.', transport: 'Taxi or ride-hailing.' },
-      bestTime: 'Any time', duration: '1–2 hours',
-      dress: 'Modest casual.',
-      tips: ['A useful stop between the airport and eastern Riyadh.']
-    },
-    {
-      id: 'al-hamra-mall', name: 'Al Hamra Mall', nativeName: 'مول الحمراء',
-      region: 'riyadh', city: 'Riyadh', categories: ['modern'],
-      coords: [24.7665, 46.7546],
-      tagline: 'A popular family mall in eastern Riyadh.',
-      overview: ['Al Hamra Mall serves the eastern districts of Riyadh with mainstream shops, a food court and family entertainment, and is a well-known local landmark rather than a tourist destination.'],
-      history: ['Part of the wave of district-level malls built as Riyadh expanded eastward.'],
-      religious: null,
-      highlights: ['Retail shops', 'Food court', 'Family entertainment area'],
-      hours: { summary: 'Daily, roughly 10:00 until midnight', details: [], note: 'Shops pause briefly at prayer times.' },
-      tickets: { required: false, price: 'Free to enter', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Eastern Riyadh.', transport: 'Taxi or ride-hailing.' },
-      bestTime: 'Any time', duration: '1 hour',
-      dress: 'Modest casual.',
-      tips: ['More than one "Al Hamra" shopping centre exists in this part of the city — confirm the exact address before you go.']
-    },
-    {
       id: 'snow-city-othaim', name: 'Snow City (Al Othaim Mall)', nativeName: 'سنو سيتي - مجمع العثيم مول',
       region: 'riyadh', city: 'Riyadh', categories: ['modern'],
       coords: [24.6844, 46.7753],
@@ -10004,25 +9908,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'Any time; a useful refuge in summer', duration: '2 hours',
       dress: 'Modest casual.',
       tips: ['Combine with KAFD, which is a short drive away.', 'Weekday afternoons are the quietest.', 'Cinema tickets are cheaper before the evening shows.']
-    },
-    {
-      id: 'al-nakheel-mall', name: 'Al Nakheel Mall', nativeName: 'النخيل مول',
-      region: 'riyadh', city: 'Riyadh', categories: ['modern'],
-      coords: [24.7668, 46.7158],
-      tagline: 'A family shopping centre in north Riyadh.',
-      overview: [
-        'Al Nakheel Mall on Othman bin Affan Road is a long-established family mall with department stores, a hypermarket, a food court and children\'s entertainment.',
-        'It is less glossy than the newer developments but busy, central to the northern suburbs and easy to reach.'
-      ],
-      history: ['One of the larger malls built during Riyadh\'s northward expansion in the 2000s.'],
-      religious: null,
-      highlights: ['Department stores and hypermarket', 'Food court', 'Children\'s entertainment area', 'Electronics and perfume shops'],
-      hours: { summary: 'Daily, roughly 10:00 until midnight', details: [], note: 'Shops pause briefly at prayer times.' },
-      tickets: { required: false, price: 'Free to enter', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Al-Mughrizat, north Riyadh, on Othman bin Affan Road.', transport: 'Taxi or ride-hailing.' },
-      bestTime: 'Any time', duration: '1–2 hours',
-      dress: 'Modest casual.',
-      tips: ['More practical than scenic — useful for everyday shopping.', 'Quieter than Riyadh Park on weekend evenings.', 'Good for a cheap meal in the food court.']
     },
     {
       id: 'sadus', name: 'Sadus Heritage Village', nativeName: 'قرية سدوس التراثية',

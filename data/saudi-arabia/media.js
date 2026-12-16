@@ -4755,22 +4755,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://commons.wikimedia.org/wiki/File:Baha-old-architecture.jpg"
   }
  ],
- "granada-mall": [
-  {
-   "src": "assets/photos/granada-mall/1.jpg",
-   "thumb": "assets/photos/granada-mall/1-sm.jpg",
-   "credit": "Sulaiman Al-Kuraishan",
-   "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Granada_Centre.jpg"
-  },
-  {
-   "src": "assets/photos/granada-mall/2.jpg",
-   "thumb": "assets/photos/granada-mall/2-sm.jpg",
-   "credit": "Sulaiman Al-Kuraishan",
-   "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Granada_Centre_from_inside.jpg"
-  }
- ],
  "riyadh-season-pop-ups": [
   {
    "src": "assets/photos/riyadh-season-pop-ups/1.jpg",
@@ -4815,15 +4799,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Hamza A. Durrani",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:VIA_Riyadh_back.jpg"
-  }
- ],
- "al-nakheel-mall": [
-  {
-   "src": "assets/photos/al-nakheel-mall/1.jpg",
-   "thumb": "assets/photos/al-nakheel-mall/1-sm.jpg",
-   "credit": "نزار المكرمي",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Nakheel-Mall3.jpg"
   }
  ],
  "sadus": [
@@ -4922,22 +4897,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Bjelica",
    "license": "CC0",
    "page": "https://commons.wikimedia.org/wiki/File:Ayneyn_Tepesi_-_Ok%C3%A7ular_Tepesi_(%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%A9).jpg"
-  }
- ],
- "red-sea-mall-jeddah": [
-  {
-   "src": "assets/photos/red-sea-mall-jeddah/1.webp",
-   "thumb": "assets/photos/red-sea-mall-jeddah/1-sm.webp",
-   "credit": "Tahir mq",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Red_Sea_Mall_1_Jeddah.jpg"
-  },
-  {
-   "src": "assets/photos/red-sea-mall-jeddah/2.webp",
-   "thumb": "assets/photos/red-sea-mall-jeddah/2-sm.webp",
-   "credit": "Tahir mq",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Red_Sea_Mall_2_Jeddah.jpg"
   }
  ],
  "masjid-abu-bakr-omar": [
