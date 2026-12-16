@@ -174,7 +174,7 @@
 
           <h2 class="reveal">${esc(t('about.contactTitle'))}</h2>
           <p class="reveal">${esc(t('about.contact'))}</p>
-          <p class="reveal"><a class="btn btn--primary" href="https://github.com/nurmohammad0419/TouristsGuide" target="_blank" rel="noopener">${esc(t('about.contactCta'))} ${icon.arrow}</a></p>
+          <p class="reveal"><a class="btn btn--primary" href="/contact/">${esc(t('about.contactCta'))} ${icon.arrow}</a></p>
         </div>
       </section>`;
     return { title: 'About — GoSpotGuide', description: t('about.subtitle'), html };

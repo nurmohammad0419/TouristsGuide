@@ -33,7 +33,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     { value: 139, label: 'Governorates' },
     { value: 8, label: 'UNESCO sites' },
     { value: 2149690, label: 'Area (km²)', format: 'compact' },
-    { value: 35.3, label: 'Population (million)', decimals: 1 }
+    { value: 32.2, label: 'Population (million)', decimals: 1 }
   ],
 
   facts: [
