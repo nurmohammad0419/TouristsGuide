@@ -6775,18 +6775,18 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '1–2 hours', dress: 'Casual.', tips: ['A popular evening spot, especially in summer.']
     },
     {
-      id: 'al-midmar-tower', name: 'Kasbat Al-Midmar, Badr Al-Janoub', nativeName: 'قصبة المضمار',
-      region: 'najran', city: 'Badr Al-Janoub', categories: ['heritage'],
+      id: 'al-midmar-tower', name: 'Kasbat Al-Midmar, Badr Al-Janub', nativeName: 'قصبة المضمار',
+      region: 'najran', city: 'Badr Al-Janub', categories: ['heritage'],
       approx: true, coords: [17.3300, 43.9300],
       tagline: 'A restored seven-storey, 300-year-old mud watchtower.',
-      overview: ['Kasbat Al-Midmar is a seven-storey mud-brick tower in the old quarter of Badr Al-Janoub, north of Najran, dating back more than three centuries. Originally built to safeguard nearby farmland, it was once known as part of "Badr Palaces" and stands near the ruins of Al-Qasabah.'],
+      overview: ['Kasbat Al-Midmar is a seven-storey mud-brick tower in the old quarter of Badr Al-Janub, north of Najran, dating back more than three centuries. Originally built to safeguard nearby farmland, it was once known as part of "Badr Palaces" and stands near the ruins of Al-Qasabah.'],
       history: ['Restored and now maintained under Saudi Arabia\'s Heritage Commission (reported July 2025).'],
       religious: null,
       highlights: ['Seven-storey mud-brick tower', 'Historic farmland watchtower', 'Nearby Al-Qasabah ruins'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'Najran (EAM)', road: 'Badr Al-Janoub Governorate, north of Najran.', transport: 'Car.' },
-      bestTime: 'October – April', duration: '30–45 minutes', dress: 'Casual.', tips: ['Combine with a wider Badr Al-Janoub nature/heritage day trip.']
+      gettingThere: { airport: 'Najran (EAM)', road: 'Badr Al-Janub Governorate, north of Najran.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '30–45 minutes', dress: 'Casual.', tips: ['Combine with a wider Badr Al-Janub nature/heritage day trip.']
     },
 
     {
