@@ -38,7 +38,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612162030'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612162100'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -514,13 +514,16 @@
     if (!$('#lightbox').hidden) { if (e.key === 'ArrowRight') $('[data-lb="next"]').click(); if (e.key === 'ArrowLeft') $('[data-lb="prev"]').click(); }
     if ((e.key === '/' || (e.key === 'k' && (e.ctrlKey || e.metaKey))) && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); }
   });
+  // Pages with no photo hero (About, Contact, legal pages, 404) sit on a light
+  // background, so the menu needs its solid style there from the start.
+  const setNav = () => $('#nav').classList.toggle('nav--solid', scrollY > 40 || !document.querySelector('#app .hero'));
   let ticking = false;
   window.addEventListener('scroll', () => {
     if (ticking) return; ticking = true;
     requestAnimationFrame(() => {
       const h = document.documentElement.scrollHeight - innerHeight;
       $('#scrollProgress').style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
-      $('#nav').classList.toggle('nav--solid', scrollY > 40);
+      setNav();
       $('#toTop').classList.toggle('show', scrollY > 800);
       document.body.classList.remove('menu-open');
       const bg = $('.hero__img'); if (bg && scrollY < innerHeight) bg.style.transform = `translateY(${scrollY * 0.3}px) scale(1.08)`;
@@ -593,6 +596,7 @@
     }
     $$('#navLinks a').forEach((a) => a.classList.toggle('active', !a.dataset.jump && (location.pathname + '/').startsWith(a.getAttribute('href')) && (a.getAttribute('href') !== '/' || parts.length === 0)));
     observeReveal();
+    setNav();
     if (typeof gtag === 'function') {
       gtag('event', 'page_view', { page_title: document.title, page_location: location.href, page_path: location.pathname + location.search });
     }

@@ -30,10 +30,10 @@ TG.registerCountry('saudi-arabia', 'en', {
 
   stats: [
     { value: 13, label: 'Provinces' },
-    { value: 139, label: 'Governorates' },
+    { value: 141, label: 'Governorates' },
     { value: 8, label: 'UNESCO sites' },
     { value: 2149690, label: 'Area (km²)', format: 'compact' },
-    { value: 35.3, label: 'Population (million)', decimals: 1 }
+    { value: 32.2, label: 'Population (million)', decimals: 1 }
   ],
 
   facts: [
@@ -124,7 +124,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The region was historically part of the wider Yemeni and Hejazi cultural sphere and changed hands between local tribal confederations and the Ottoman and Idrisid administrations before Abdulaziz Al Saud brought it under Saudi control in 1920, following negotiations and military campaigns in the early 1920s.',
         'Its relatively cool, high-altitude climate — unusual for Saudi Arabia, with occasional frost and fog — has long made Abha and the surrounding highlands a traditional summer retreat.'
       ],
-      governorates: ['Khamis Mushait', 'Muhayil', 'Bisha', 'Ahad Rafidah', 'Balqarn', 'Sarat Ubaida', 'Rijal Almaa', 'Al-Majaridah', 'Bareq', 'Al-Namas', 'Tathlith', 'Dhahran Al-Janub', 'Al-Birk', 'Tarib', 'Al-Harajah', 'Tanomah', 'Al-Amoah'] },
+      governorates: ['Khamis Mushait', 'Muhayil', 'Bisha', 'Ahad Rafidah', 'Balqarn', 'Sarat Ubaida', 'Rijal Almaa', 'Al-Majaridah', 'Bareq', 'Al-Namas', 'Tathlith', 'Dhahran Al-Janub', 'Al-Birk', 'Tarib', 'Al-Harajah', 'Tanomah', 'Al-Amoah', 'Al-Farshah'] },
     { id: 'qassim', name: 'Al-Qassim Province', nativeName: 'منطقة القصيم', capital: 'Buraidah', area: 58046, population: 1.3,
       description: 'The agricultural breadbasket of Najd, famous for dates, camel markets and traditional mud-brick towns like Unaizah.',
       history: [
@@ -132,7 +132,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its towns, including Buraidah and Unaizah, were governed in the 19th century by local emirates that were drawn into the rivalry between the Al Saud and Al Rashid dynasties for control of central Arabia, before the region was consolidated into the Saudi state in the early 20th century.',
         'Mud-brick architecture, old souqs and camel markets survive in several Qassim towns, reflecting the province\'s long identity as Najd\'s main agricultural centre.'
       ],
-      governorates: ['Buraidah', 'Unaizah', 'Ar Rass', 'Al-Bukayriyah', 'Al-Badayea', 'Al-Mithnab', 'Al-Nabhaniyah', 'Asyah', 'Riyadh Al-Khabra', 'Uyun Al-Jiwa', 'Dariyah', 'Uqlat Al-Suqur', 'Al-Shimasiyah', 'Abanat'] },
+      governorates: ['Unaizah', 'Ar Rass', 'Al-Bukayriyah', 'Al-Badayea', 'Al-Mithnab', 'Al-Nabhaniyah', 'Asyah', 'Riyadh Al-Khabra', 'Uyun Al-Jiwa', 'Dariyah', 'Uqlat Al-Suqur', 'Al-Shimasiyah', 'Abanat'] },
     { id: 'tabuk', name: 'Tabuk Province', nativeName: 'منطقة تبوك', capital: 'Tabuk', area: 146072, population: 0.89,
       description: 'The north-west frontier: red-rock canyons, a long Red Sea coast, the Hejaz Railway and the NEOM development area.',
       history: [
@@ -140,7 +140,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'In the early 20th century Tabuk became a station on the Ottoman Hejaz Railway (opened 1908), built to carry pilgrims from Damascus to Madinah; stretches of track and several station buildings survive along the province\'s old rail corridor, including in Tabuk itself.',
         'Today the province is also the site of NEOM, a large new economic and tourism development project announced in 2017 along its Red Sea coastline, alongside long-standing coastal towns such as Duba, Al-Wajh and Haql.'
       ],
-      governorates: ['Tabuk', 'Umluj', 'Al-Wajh', 'Duba', 'Tayma', 'Haql', 'Al-Bad\''] },
+      governorates: ['Umluj', 'Al-Wajh', 'Duba', 'Tayma', 'Haql', 'Al-Bad\''] },
     { id: 'hail', name: 'Hail Province', nativeName: 'منطقة حائل', capital: 'Hail', area: 103887, population: 0.75,
       description: 'Granite mountains on the edge of the Nafud desert, legendary for generosity (the home of Hatim al-Tai) and world-class prehistoric rock art.',
       history: [
@@ -148,7 +148,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The town is closely associated with Hatim al-Tai, a pre-Islamic poet renowned across the Arab world for his generosity, and later became the seat of the Al Rashid dynasty, which ruled much of northern and central Arabia through the 19th century and was a major rival to the Al Saud before its defeat in 1921.',
         'Hail\'s incorporation into the growing Saudi state that year was an important step toward the unification completed in 1932.'
       ],
-      governorates: ['Hail', 'Hait', 'Baqaa', 'Shanan', 'Shamli', 'Sumairah', 'Sulaimi', 'Mawqaq', 'Ghazalah'] },
+      governorates: ['Hait', 'Baqaa', 'Shanan', 'Shamli', 'Sumairah', 'Sulaimi', 'Mawqaq', 'Ghazalah'] },
     { id: 'jazan', name: 'Jazan Province', nativeName: 'منطقة جازان', capital: 'Jazan', area: 11671, population: 1.4,
       description: 'The tropical south-west: coffee-growing Fayfa mountains, mango farms and the pristine Farasan Islands in the Red Sea.',
       history: [
@@ -156,7 +156,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Inland, the cool Fayfa and Al-Dayer highlands have long been known for terraced agriculture and for growing Khawlani coffee, a variety tied to the Arabian coffee tradition shared with neighbouring Yemen.',
         'The province came under Saudi rule in stages during the first half of the 20th century, completing the Kingdom\'s control of the south-western border region.'
       ],
-      governorates: ['Sabya', 'Abu \'Arish', 'Samtah', 'Ahad Al-Masarihah', 'Baish', 'Al-Aridhah', 'Al-Darb', 'Damad', 'Al-Dayer', 'Al-Tuwal', 'Al-Aydabi', 'Harub', 'Fayfa', 'Ar Rayth', 'Farasan Islands', 'Al-Harth', 'Al-Shuqaiq'] },
+      governorates: ['Sabya', 'Abu \'Arish', 'Samtah', 'Ahad Al-Masarihah', 'Baish', 'Al-Aridhah', 'Al-Darb', 'Damad', 'Al-Dayer', 'Al-Tuwal', 'Al-Aydabi', 'Harub', 'Fayfa', 'Ar Rayth', 'Farasan Islands', 'Al-Harth'] },
     { id: 'najran', name: 'Najran Province', nativeName: 'منطقة نجران', capital: 'Najran', area: 149511, population: 0.59,
       description: 'A fertile valley on the Yemeni border with tall mud towers, ancient Al-Ukhdood and the Hima rock-art landscape.',
       history: [
@@ -7028,7 +7028,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-shuqaiq-beach', name: 'Al-Shuqaiq Beach & Corniche', nativeName: 'شاطئ وكورنيش الشقيق',
-      region: 'jazan', city: 'Al-Shuqaiq', categories: ['coast'], featured: true,
+      region: 'jazan', city: 'Al-Shuqaiq, Al-Darb', categories: ['coast'], featured: true,
       coords: [17.7218, 42.0260],
       tagline: 'A long Red Sea beach and promenade, about 150 km north of Jazan city.',
       overview: ['Al-Shuqaiq is a coastal town in Al-Darb Governorate, about 150 km north of Jazan city, with a popular beach stretching a reported 20–30 km and a corniche promenade with play areas for children. It draws visitors for swimming, fishing, picnics and sunset views, with cooler months (October–April) recommended.'],
