@@ -11,6 +11,8 @@
   const faithOf = (P) => P.faith || null;            // null = no religion step for this country
   const money = (P) => (P.currency || 'SAR');
   // The booking partner is only used while plan.js has it switched on.
+  // Booking.com hotel searches go through the Travelpayouts link when set.
+  const bookingLink = (url) => { const C = window.TG_CONFIG; return C && typeof C.affLink === 'function' ? C.affLink('hotels', url) : url; };
   const partnerOf = (P) => (P.partner && P.partner.enabled !== false && P.partner.name ? P.partner : null);
   const rlabel = (d, plural) => (plural ? (d && d.regionLabelPlural) || 'Provinces' : (d && d.regionLabel) || 'Province');
   const PACE = { solo: 3, couple: 3, family: 2, friends: 3 };
@@ -601,7 +603,7 @@
           <p>${esc(P.stay[st.city] || P.stay.default)}</p>
           <div class="pstay__foot"><span class="pill pill--info">≈ ${sar(st.rate[0])} – ${sar(st.rate[1])} ${t('plan.perRoomNight')}</span>
           ${(() => { if (!PT || !PT.hotels) return ''; const cc = (PT.cityCodes || {})[st.city] || (P.hubs[st.prov] || {}).airport || ''; return cc ? `<a class="btn btn--sm btn--primary" href="${esc(fillUrl(PT.hotels, { citycode: cc, checkin: fmtShort(st.from), checkout: fmtShort(st.to), adults: bud.ppl, rooms: st.rooms }))}" target="_blank" rel="noopener noreferrer sponsored">${t('plan.bookOn')} ${esc(PT.name)} ${icon.ext}</a>` : ''; })()}
-          <a class="btn btn--sm btn--ghost" href="https://www.booking.com/searchresults.html?ss=${encodeURIComponent(st.city + ', ' + data.name)}&checkin=${fmtShort(st.from)}&checkout=${fmtShort(st.to)}&group_adults=${bud.ppl}&no_rooms=${st.rooms}" target="_blank" rel="noopener noreferrer sponsored">${t('plan.searchHotels')} ${icon.ext}</a>
+          <a class="btn btn--sm btn--ghost" href="${esc(bookingLink(`https://www.booking.com/searchresults.html?ss=${encodeURIComponent(st.city + ', ' + data.name)}&checkin=${fmtShort(st.from)}&checkout=${fmtShort(st.to)}&group_adults=${bud.ppl}&no_rooms=${st.rooms}`))}" target="_blank" rel="noopener noreferrer sponsored">${t('plan.searchHotels')} ${icon.ext}</a>
           <a class="link" href="https://www.google.com/maps/search/hotels+in+${encodeURIComponent(st.city + ' ' + data.name)}" target="_blank" rel="noopener">${icon.pin} ${t('common.openMap')}</a></div></div>`).join('')}
         ${PT ? `<p class="note">✈️ ${t('plan.partnerNote').replace('{name}', esc(PT.name))}</p>` : ''}
       </section>` : '';

@@ -18,20 +18,33 @@ window.TG_CONFIG = {
   // Affiliate CTA buttons shown on every spot page. {query} is replaced with
   // the spot's name + city + country, URL-encoded, so the link lands on a
   // relevant search results page without needing a deep link per spot.
-  // Fill in a real partner/affiliate id and leave `enabled: true`; set
-  // `enabled: false` to hide a button site-wide until you have an id.
+  // Set `enabled: false` to hide a button site-wide.
   affiliates: {
     tours: {
       label: 'Book Guided Tour & Tickets',
-      // Sign up at partner.viator.com or partner.getyourguide.com and replace pid/partner_id below.
-      urlTemplate: 'https://www.getyourguide.com/s/?q={query}&partner_id=YOUR_PARTNER_ID',
+      // Klook search: works for Saudi Arabia and Türkiye spots (checked Dec 2026).
+      urlTemplate: 'https://www.klook.com/search/result/?query={query}',
       enabled: true
     },
     hotels: {
       label: 'Find Hotels Nearby',
-      // Sign up at admin.booking.com (Booking.com Affiliate Partner Program) and replace aid below.
-      urlTemplate: 'https://www.booking.com/searchresults.html?ss={query}&aid=YOUR_AFFILIATE_ID',
+      urlTemplate: 'https://www.booking.com/searchresults.html?ss={query}',
       enabled: true
+    }
+  },
+
+  // Travelpayouts (app.travelpayouts.com) tracks the clicks so bookings earn
+  // commission. For each program, join it under the "Gospotguide" project
+  // (ID 618212), then on the Links page make one link to any page of that
+  // brand with the short-link option OFF and paste the whole long link
+  // below. The site keeps that link's partner ID, project and program, and
+  // only swaps the page it opens. While a sample link is empty, the button
+  // opens the brand's page directly (works for visitors, earns nothing).
+  travelpayouts: {
+    project: '618212',
+    sampleLinks: {
+      tours: 'https://tp.media/r?campaign_id=137&marker=799437&p=4110&trs=618212&u=https%3A%2F%2Fklook.com',   // Klook long link
+      hotels: ''   // Booking.com long link (program under review)
     }
   },
 
@@ -65,4 +78,19 @@ window.TG_CONFIG = {
     { id: 'bangladesh', name: 'Bangladesh', flag: '🇧🇩', region: 'South Asia', status: 'soon', tagline: 'Rivers, mangroves and the longest beach.' },
     { id: 'uae', name: 'United Arab Emirates', flag: '🇦🇪', region: 'Middle East', status: 'soon', tagline: 'Desert meets the future.' }
   ]
+};
+
+// Wraps a brand URL in the Travelpayouts tracking link for that program
+// (see TG_CONFIG.travelpayouts). Returns the plain URL when no sample link
+// is set, or the sample link doesn't carry its target in a `u` parameter.
+window.TG_CONFIG.affLink = function (key, url) {
+  const tp = this.travelpayouts || {};
+  const sample = ((tp.sampleLinks || {})[key] || '').trim();
+  if (!sample) return url;
+  try {
+    const u = new URL(sample);
+    if (!u.searchParams.has('u')) return url;
+    u.searchParams.set('u', url);
+    return u.toString();
+  } catch (e) { return url; }
 };
