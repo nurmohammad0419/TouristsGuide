@@ -1,0 +1,8104 @@
+[
+ {
+  "id": "as-safiyyah-museum-park",
+  "name": "As-Safiyyah Museum & Park, Madinah",
+  "nativeName": "متحف وحديقة الصفية",
+  "city": "Madinah",
+  "region": "madinah",
+  "coords": [
+   24.4638,
+   39.611
+  ],
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "tabuk-hejaz-railway-station",
+  "name": "Hejaz Railway Station & Museum, Tabuk",
+  "nativeName": "محطة سكة حديد الحجاز ومتحف تبوك",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.388,
+   36.5608
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "souq-twaheen",
+  "name": "Souq Twaheen (\"Windmill Souq\"), Tabuk",
+  "nativeName": "سوق الطواحين",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.3828,
+   36.5535
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-tawbah-mosque",
+  "name": "Al-Tawbah Mosque, Tabuk",
+  "nativeName": "مسجد التوبة",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.384,
+   36.5577
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "prince-fahd-sultan-park",
+  "name": "Prince Fahd bin Sultan Park, Tabuk",
+  "nativeName": "منتزه الأمير فهد بن سلطان",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.4331,
+   36.5719
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "astra-farms-tabuk",
+  "name": "Astra Farms (Tabuk Rose & Citrus Farms)",
+  "nativeName": "مزارع أسترا – تبوك",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.28,
+   36.72
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "tabuk-mud-house-museum",
+  "name": "Tabuk Mud House Museum",
+  "nativeName": "بيت الطين – تبوك",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.3834,
+   36.5548
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-maqla",
+  "name": "Jabal Maqla",
+  "nativeName": "جبل مقلة",
+  "city": "Al-Bad'",
+  "region": "tabuk",
+  "coords": [
+   28.5956,
+   35.3342
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "moses-altar",
+  "name": "Moses Altar (Altar of Moses)",
+  "nativeName": "مذبح موسى",
+  "city": "Al-Bad'",
+  "region": "tabuk",
+  "coords": [
+   28.5847,
+   35.3786
+  ],
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "golden-calf-altar",
+  "name": "Altar of the Golden Calf",
+  "nativeName": "مذبح العجل الذهبي",
+  "city": "Al-Bad'",
+  "region": "tabuk",
+  "coords": [
+   28.5814,
+   35.3961
+  ],
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-shaq-canyon",
+  "name": "Al-Shaq Canyon (Shaq Al-Ajuz)",
+  "nativeName": "الشق",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.0645,
+   35.9117
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "haql-castle",
+  "name": "King Abdulaziz Castle, Haql",
+  "nativeName": "قلعة حقل (قلعة الملك عبدالعزيز)",
+  "city": "Haql",
+  "region": "tabuk",
+  "coords": [
+   29.286,
+   34.945
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-muwaylih-castle",
+  "name": "Al-Muwaylih Castle",
+  "nativeName": "قلعة المويلح",
+  "city": "Al-Muwaylih",
+  "region": "tabuk",
+  "coords": [
+   27.6821,
+   35.4761
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "king-abdulaziz-castle-duba",
+  "name": "King Abdulaziz Castle, Duba",
+  "nativeName": "قلعة الملك عبدالعزيز – ضباء",
+  "city": "Duba",
+  "region": "tabuk",
+  "coords": [
+   27.3521,
+   35.6921
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "sharma-beach-neom",
+  "name": "Sharma Beach & NEOM Bay",
+  "nativeName": "شاطئ شرما – نيوم",
+  "city": "Sharma",
+  "region": "tabuk",
+  "coords": [
+   28.1074,
+   35.111
+  ],
+  "cats": [
+   "coast",
+   "modern"
+  ]
+ },
+ {
+  "id": "sindalah-island",
+  "name": "Sindalah Island, NEOM",
+  "nativeName": "جزيرة سندالة – نيوم",
+  "city": "NEOM",
+  "region": "tabuk",
+  "coords": [
+   28.0469,
+   34.714
+  ],
+  "cats": [
+   "coast",
+   "modern"
+  ]
+ },
+ {
+  "id": "al-wajh-old-town",
+  "name": "Al-Wajh Old Town (Al-Balad)",
+  "nativeName": "البلد القديم – الوجه",
+  "city": "Al-Wajh",
+  "region": "tabuk",
+  "coords": [
+   26.6271,
+   36.6653
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "amaala-triple-bay",
+  "name": "AMAALA — Triple Bay",
+  "nativeName": "أمالا – الخليج الثلاثي",
+  "city": "Al-Wajh area",
+  "region": "tabuk",
+  "coords": [
+   27.95,
+   34.95
+  ],
+  "cats": [
+   "coast",
+   "modern"
+  ]
+ },
+ {
+  "id": "tarasia-fortress",
+  "name": "Tarasia Fortress",
+  "nativeName": "قلعة طرسية",
+  "city": "Al-Bad'",
+  "region": "tabuk",
+  "coords": [
+   28.4658,
+   35.9936
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-ukhaydir-fort",
+  "name": "Al-Ukhaydir Fort",
+  "nativeName": "قلعة الأخيضر",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.0916,
+   37.1259
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Al-Ukhaydir,_Tabuk_Province",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "kilwa-archaeological-site",
+  "name": "Kilwa Archaeological Site",
+  "nativeName": "موقع كلوة الأثري",
+  "city": "Kilwa",
+  "region": "tabuk",
+  "coords": [
+   29.698,
+   37.5461
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Kilwa_(Saudi_Arabia)",
+  "cats": [
+   "archaeology",
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-nakheel-park-haql",
+  "name": "Al-Nakheel Park, Haql",
+  "nativeName": "حديقة النخيل",
+  "city": "Haql",
+  "region": "tabuk",
+  "coords": [
+   29.299,
+   34.9488
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "qurayyah-archaeological-site",
+  "name": "Qurayyah Archaeological Site",
+  "nativeName": "موقع القريّة الأثري",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.7833,
+   36.0167
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "masyoun-archaeological-site",
+  "name": "Masyoun Archaeological Site",
+  "nativeName": "موقع مصيون الأثري",
+  "city": "Al-Bad'",
+  "region": "tabuk",
+  "coords": [
+   28.6319,
+   35.3795
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "ship-rock-bajdah",
+  "name": "Ship Rock (Bajdah Desert)",
+  "nativeName": "صخرة السفينة",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.3427,
+   35.8104
+  ],
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "desert-rock-resort",
+  "name": "Desert Rock Resort, The Red Sea",
+  "nativeName": "ديزرت روك",
+  "city": "Hanak",
+  "region": "tabuk",
+  "coords": [
+   25.5266,
+   37.0152
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "mount-al-rumah",
+  "name": "Mount Al-Rumah (The Archers' Mount)",
+  "nativeName": "جبل الرماة (جبل عينين)",
+  "city": "Madinah",
+  "region": "madinah",
+  "coords": [
+   24.5,
+   39.615
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "mount-ayr",
+  "name": "Mount Ayr (Jabal Ayr)",
+  "nativeName": "جبل عير",
+  "city": "Madinah",
+  "region": "madinah",
+  "coords": [
+   24.4,
+   39.57
+  ],
+  "cats": [
+   "religious",
+   "nature"
+  ]
+ },
+ {
+  "id": "wadi-al-aqiq-madinah",
+  "name": "Wadi Al-Aqiq, Madinah",
+  "nativeName": "وادي العقيق",
+  "city": "Madinah",
+  "region": "madinah",
+  "coords": [
+   24.43,
+   39.58
+  ],
+  "cats": [
+   "religious",
+   "nature"
+  ]
+ },
+ {
+  "id": "thaniyat-al-wada",
+  "name": "Thaniyat Al-Wada' (The Farewell Pass)",
+  "nativeName": "ثنية الوداع",
+  "city": "Madinah",
+  "region": "madinah",
+  "coords": [
+   24.48,
+   39.605
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "radhwa-museum",
+  "name": "Radhwa Museum",
+  "nativeName": "متحف رضوى",
+  "city": "Yanbu",
+  "region": "madinah",
+  "coords": [
+   24.08057,
+   38.06142
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "yanbu-al-nakhl-oasis-forts",
+  "name": "Yanbu Al-Nakhl Historic Oasis & Forts",
+  "nativeName": "ينبع النخل",
+  "city": "Yanbu",
+  "region": "madinah",
+  "coords": [
+   24.3168123,
+   38.4325713
+  ],
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "al-mabiyat-ancient-qarh",
+  "name": "Al-Mabiyat (Ancient Qarh)",
+  "nativeName": "المابيات (قرح القديمة)",
+  "city": "AlUla",
+  "region": "madinah",
+  "coords": [
+   26.5038,
+   38.053158
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-manshiyah-hejaz-railway-station",
+  "name": "Al Manshiyah Hejaz Railway Station, AlUla",
+  "nativeName": "محطة سكة حديد الحجاز بالمنشية",
+  "city": "AlUla",
+  "region": "madinah",
+  "coords": [
+   26.600556,
+   37.941111
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Hejaz_railway",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "mahd-al-dhahab-ancient-mine",
+  "name": "Mahd Al-Dhahab Ancient Gold Mine",
+  "nativeName": "منجم مهد الذهب",
+  "city": "Mahd Al-Dhahab",
+  "region": "madinah",
+  "coords": [
+   23.5036,
+   40.8597
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "sufaynah-heritage-village",
+  "name": "Sufaynah Heritage Village & Qasr Sufaynah (Al-Khansa Palace)",
+  "nativeName": "قرية سفينة وقصر سفينة",
+  "city": "Mahd Al-Dhahab",
+  "region": "madinah",
+  "coords": [
+   23.1403,
+   40.5519
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "darb-zubaydah-al-umaq-stations",
+  "name": "Darb Zubaydah Stations of Al-Umaq (Al-Umayq, Birkat Al-Sulaylah & Ghar Zubaydah)",
+  "nativeName": "محطات درب زبيدة بالعمق",
+  "city": "Mahd Al-Dhahab",
+  "region": "madinah",
+  "coords": [
+   23.65,
+   40.75
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-suwayriqiyah-heritage-village",
+  "name": "Al-Suwayriqiyah Heritage Village & Qasr Al-Awarid",
+  "nativeName": "قرية السويرقية وقصر العوارض",
+  "city": "Mahd Al-Dhahab",
+  "region": "madinah",
+  "coords": [
+   23.35,
+   40.3167
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-rabadhah-archaeological-site",
+  "name": "Al-Rabadhah Archaeological Site",
+  "nativeName": "الربذة",
+  "city": "Al-Hinakiyah",
+  "region": "madinah",
+  "coords": [
+   24.6319,
+   41.2906
+  ],
+  "cats": [
+   "archaeology",
+   "religious"
+  ]
+ },
+ {
+  "id": "jabal-al-uhayn-rock-art",
+  "name": "Jabal Al-Uhayn Rock Art & Inscriptions",
+  "nativeName": "جبل العهن",
+  "city": "Al-Hinakiyah",
+  "region": "madinah",
+  "coords": [
+   24.9892,
+   40.6411
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "historic-al-nakheel-batn-nakhl",
+  "name": "Historic Al-Nakheel (Batn Nakhl): Al-Qal'ah Mosque, Dharah Tunnel & Old Antiquities",
+  "nativeName": "النخيل التاريخية (بطن نخل)",
+  "city": "Al-Hinakiyah",
+  "region": "madinah",
+  "coords": [
+   24.87,
+   40.28
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "sudud-zubaydah-qusayba",
+  "name": "Sudud Zubaydah Dams, Qusayba Village",
+  "nativeName": "سدود زبيدة بقرية قصيبة",
+  "city": "Al-Hinakiyah",
+  "region": "madinah",
+  "coords": [
+   25.05,
+   40.2
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-jar-archaeological-port",
+  "name": "Al-Jar Archaeological Port",
+  "nativeName": "ميناء الجار الأثري",
+  "city": "Badr",
+  "region": "madinah",
+  "coords": [
+   23.650833,
+   38.519444
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-hamra-heritage-village-wadi-al-safra",
+  "name": "Al-Hamra Heritage Village, Wadi Al-Safra",
+  "nativeName": "قرية الحمراء بوادي الصفراء",
+  "city": "Badr",
+  "region": "madinah",
+  "coords": [
+   23.936778,
+   38.874389
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ancient-dams-of-khaybar",
+  "name": "Ancient Dams of Khaybar (Sadd Al-Bint & Sadd Al-Hasid)",
+  "nativeName": "سدود خيبر الأثرية",
+  "city": "Khaybar",
+  "region": "madinah",
+  "coords": [
+   25.485011,
+   39.362883
+  ],
+  "cats": [
+   "archaeology",
+   "nature"
+  ]
+ },
+ {
+  "id": "al-madheeq-heritage-village",
+  "name": "Al-Madheeq Heritage Village & Prophetic Prayer Sites",
+  "nativeName": "قرية المضيق",
+  "city": "Wadi Al-Fara",
+  "region": "madinah",
+  "coords": [
+   23.3214489,
+   39.6164394
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-rayyan-heritage-village",
+  "name": "Al-Rayyan Heritage Village",
+  "nativeName": "قرية الريان",
+  "city": "Wadi Al-Fara",
+  "region": "madinah",
+  "coords": [
+   23.570858,
+   39.754756
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "historic-springs-wadi-al-fara",
+  "name": "Historic Springs of Wadi Al-Fara (Ain Umm Al-Iyal, Abu Dhiba', Al-Faqir & Al-Rabad)",
+  "nativeName": "عيون وادي الفرع",
+  "city": "Wadi Al-Fara",
+  "region": "madinah",
+  "coords": [
+   23.45,
+   39.7
+  ],
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "wadi-laqaf-hijrah-route",
+  "name": "Wadi Laqaf (Prophetic Hijrah Route)",
+  "nativeName": "وادي لقف",
+  "city": "Wadi Al-Fara",
+  "region": "madinah",
+  "coords": [
+   23.4,
+   39.65
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "bahran-ancient-mine-ghazwah",
+  "name": "Bahran Ancient Mine & Ghazwat Bahran Site",
+  "nativeName": "بحران",
+  "city": "Wadi Al-Fara",
+  "region": "madinah",
+  "coords": [
+   23.4,
+   39.6
+  ],
+  "cats": [
+   "archaeology",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-fara-village-heritage-al-ais",
+  "name": "Al-Fara Village Heritage: Qal'at Al-Fara, Bir Hadaj & Al-Sanusiyah Mosque",
+  "nativeName": "قرية الفرع بالعيص",
+  "city": "Al-Ais",
+  "region": "madinah",
+  "coords": [
+   23.17,
+   38.57
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "historic-forts-al-ais",
+  "name": "Historic Forts of Al-Ais (Qasr Al-Qasabah & the Humaymat Watch-Fort Chain)",
+  "nativeName": "قصور وحصون العيص",
+  "city": "Al-Ais",
+  "region": "madinah",
+  "coords": [
+   23.2,
+   38.6
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "historic-wells-reservoir-al-ais",
+  "name": "Historic Wells & Reservoir of Al-Ais (Birkat Shu'ayb & Bir Al-Qarn)",
+  "nativeName": "بركة شعيب وبئر القرن",
+  "city": "Al-Ais",
+  "region": "madinah",
+  "coords": [
+   23.15,
+   38.55
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "suq-awrash-jabal-ghayabah-mines",
+  "name": "Suq Awrash & the Ancient Mines of Jabal Al-Ghayabah",
+  "nativeName": "سوق أوراش ومناجم جبل الغيابة",
+  "city": "Al-Ais",
+  "region": "madinah",
+  "coords": [
+   23.25,
+   38.5
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-ayn-heritage-village-al-ais",
+  "name": "Al-Ayn Heritage Village, Al-Ais",
+  "nativeName": "قرية العين",
+  "city": "Al-Ais",
+  "region": "madinah",
+  "coords": [
+   23.18,
+   38.52
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-mithnab",
+  "name": "Al-Mithnab Old Town",
+  "nativeName": "المذنب التراثية",
+  "city": "Al-Mithnab",
+  "region": "qassim",
+  "coords": [
+   25.86,
+   44.22
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "mecca-museum",
+  "name": "Mecca Museum (Al-Zahir Palace)",
+  "nativeName": "متحف مكة (قصر الزاهر)",
+  "city": "Makkah",
+  "region": "makkah",
+  "coords": [
+   21.4461,
+   39.8081
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "silver-sands-jeddah",
+  "name": "Silver Sands Beach Resort",
+  "nativeName": "منتجع الرمال الفضية",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.7731,
+   39.0526
+  ],
+  "cats": [
+   "coast"
+  ]
+ },
+ {
+  "id": "red-sea-mall-jeddah",
+  "name": "Red Sea Mall",
+  "nativeName": "مول البحر الأحمر",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.6278,
+   39.1113
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "taif-rose-factory",
+  "name": "Taif Rose & Perfume Factories",
+  "nativeName": "مصانع الورد الطائفي",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.35,
+   40.3
+  ],
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "king-abdullah-park-taif",
+  "name": "King Abdullah Park, Taif",
+  "nativeName": "منتزه الملك عبدالله بالطائف",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.2731,
+   40.4557
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "prince-majid-park",
+  "name": "Prince Majid Park, Jeddah",
+  "nativeName": "حديقة الأمير ماجد",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.5914,
+   39.1838
+  ],
+  "cats": [
+   "nature",
+   "coast"
+  ]
+ },
+ {
+  "id": "fayhaa-park-jeddah",
+  "name": "Fayhaa Park, Jeddah",
+  "nativeName": "حديقة الفيحاء",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.5003,
+   39.215
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "house-of-islamic-arts",
+  "name": "House of Islamic Arts",
+  "nativeName": "دار الفنون الإسلامية",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.5562,
+   39.185
+  ],
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "al-shareef-museum",
+  "name": "Al-Shareef Museum, Taif",
+  "nativeName": "متحف الشريف بالطائف",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.2432,
+   40.4475
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "kaki-palace",
+  "name": "Kaki Palace, Taif",
+  "nativeName": "قصر الكعكي",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.269813,
+   40.405484
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "daka-mountain",
+  "name": "Daka Mountain, Taif",
+  "nativeName": "جبل دكاء",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.0937,
+   40.2873
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "masjid-abu-bakr-omar",
+  "name": "Masjid Abu Bakr & Masjid Omar",
+  "nativeName": "مسجد أبو بكر ومسجد عمر",
+  "city": "Madinah",
+  "region": "madinah",
+  "coords": [
+   24.4652,
+   39.6065
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "masjid-al-ijabah",
+  "name": "Masjid Al-Ijabah",
+  "nativeName": "مسجد الإجابة",
+  "city": "Madinah",
+  "region": "madinah",
+  "coords": [
+   24.4719,
+   39.6185
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "king-fahd-central-park",
+  "name": "King Fahd Central Park, Madinah",
+  "nativeName": "حديقة الملك فهد المركزية",
+  "city": "Madinah",
+  "region": "madinah",
+  "coords": [
+   24.4158,
+   39.608
+  ],
+  "cats": [
+   "nature",
+   "modern"
+  ]
+ },
+ {
+  "id": "al-noor-mall-madinah",
+  "name": "Al Noor Mall, Madinah",
+  "nativeName": "النور مول",
+  "city": "Madinah",
+  "region": "madinah",
+  "coords": [
+   24.496,
+   39.5954
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "jar-rock",
+  "name": "Jar Rock (Jabal Jarrah)",
+  "nativeName": "صخرة الجرة",
+  "city": "AlUla",
+  "region": "madinah",
+  "coords": [
+   26.689,
+   37.982
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "yanbu-lake-park",
+  "name": "Yanbu Lake Park",
+  "nativeName": "حديقة بحيرة ينبع",
+  "city": "Yanbu",
+  "region": "madinah",
+  "coords": [
+   24.0085,
+   38.2308
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "oyster-island-yanbu",
+  "name": "Oyster Island, Yanbu",
+  "nativeName": "جزيرة المحار",
+  "city": "Yanbu",
+  "region": "madinah",
+  "coords": [
+   23.9988,
+   38.2028
+  ],
+  "cats": [
+   "coast"
+  ]
+ },
+ {
+  "id": "qasr-sahood",
+  "name": "Qasr Sahood, Al-Mubarraz",
+  "nativeName": "قصر صاهود",
+  "city": "Al-Mubarraz, Al-Ahsa",
+  "region": "eastern",
+  "coords": [
+   25.4142,
+   49.5833
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "qasr-khuzam",
+  "name": "Qasr Khuzam, Hofuf",
+  "nativeName": "قصر خزام",
+  "city": "Hofuf, Al-Ahsa",
+  "region": "eastern",
+  "coords": [
+   25.3681,
+   49.5769
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "king-abdullah-park-ahsa",
+  "name": "King Abdullah Environmental Park, Al-Ahsa",
+  "nativeName": "منتزه الملك عبدالله البيئي",
+  "city": "Hofuf, Al-Ahsa",
+  "region": "eastern",
+  "coords": [
+   25.3207,
+   49.5565
+  ],
+  "cats": [
+   "nature",
+   "modern"
+  ]
+ },
+ {
+  "id": "king-fahd-park-dammam",
+  "name": "King Fahd Park, Dammam",
+  "nativeName": "منتزه الملك فهد",
+  "city": "Dammam",
+  "region": "eastern",
+  "coords": [
+   26.3936,
+   50.1252
+  ],
+  "cats": [
+   "nature",
+   "modern"
+  ]
+ },
+ {
+  "id": "dammam-regional-museum",
+  "name": "Dammam Regional Museum",
+  "nativeName": "متحف المنطقة الشرقية",
+  "city": "Dammam",
+  "region": "eastern",
+  "coords": [
+   26.45,
+   50.1
+  ],
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "souq-al-hob",
+  "name": "Souq Al-Hob, Dammam",
+  "nativeName": "سوق الحب",
+  "city": "Dammam",
+  "region": "eastern",
+  "coords": [
+   26.4471,
+   50.1024
+  ],
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "scitech-khobar",
+  "name": "SciTech (Sultan bin Abdulaziz Science & Technology Center)",
+  "nativeName": "مركز سلطان بن عبدالعزيز للعلوم والتقنية",
+  "city": "Khobar",
+  "region": "eastern",
+  "coords": [
+   26.3192,
+   50.228
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "taybeen-museum",
+  "name": "Taybeen Museum, Khobar",
+  "nativeName": "متحف طيبين",
+  "city": "Khobar",
+  "region": "eastern",
+  "coords": [
+   26.1671,
+   50.1452
+  ],
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "al-rashid-mall-khobar",
+  "name": "Al Rashid Mall, Khobar (and Mall of Dhahran)",
+  "nativeName": "الراشد مول",
+  "city": "Khobar",
+  "region": "eastern",
+  "coords": [
+   26.2909,
+   50.1809
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "iskan-park-khobar",
+  "name": "Iskan Park, Khobar",
+  "nativeName": "حديقة الإسكان",
+  "city": "Khobar",
+  "region": "eastern",
+  "coords": [
+   26.264,
+   50.2101
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "darin-castle",
+  "name": "Darin Castle, Tarout Island",
+  "nativeName": "قلعة الدارين",
+  "city": "Darin, Tarout Island",
+  "region": "eastern",
+  "coords": [
+   26.545,
+   50.07
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "jubail-church",
+  "name": "Jubail Church",
+  "nativeName": "كنيسة الجبيل",
+  "city": "Jubail",
+  "region": "eastern",
+  "coords": [
+   26.9374,
+   49.6565
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Jubail_Church",
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-ahsa-heritage-village",
+  "name": "Al-Ahsa Heritage Village",
+  "nativeName": "قرية الأحساء التراثية",
+  "city": "Hofuf, Al-Ahsa",
+  "region": "eastern",
+  "coords": [
+   25.3864,
+   49.6094
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-ahsa-national-museum",
+  "name": "Al-Ahsa National Museum",
+  "nativeName": "متحف الأحساء الوطني",
+  "city": "Hofuf, Al-Ahsa",
+  "region": "eastern",
+  "coords": [
+   25.36,
+   49.599
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-amiriya-school",
+  "name": "Al-Amiriya School (House of Culture), Hofuf",
+  "nativeName": "المدرسة الأميرية",
+  "city": "Hofuf, Al-Ahsa",
+  "region": "eastern",
+  "coords": [
+   25.38,
+   49.59
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "muhaires-palace",
+  "name": "Muhaires Palace, Al-Mubarraz",
+  "nativeName": "قصر محيرس",
+  "city": "Al-Mubarraz, Al-Ahsa",
+  "region": "eastern",
+  "coords": [
+   25.43,
+   49.59
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-waziyah-palace",
+  "name": "Al-Waziyah Palace, Al-Ahsa",
+  "nativeName": "قصر الوزية",
+  "city": "Al-Ahsa",
+  "region": "eastern",
+  "coords": [
+   25.5133,
+   49.5588
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-qout-hofuf",
+  "name": "Historic Al-Qout Quarter, Hofuf (House of Allegiance & Al-Jabri Mosque)",
+  "nativeName": "بيت البيعة وجامع الجبري",
+  "city": "Hofuf, Al-Ahsa",
+  "region": "eastern",
+  "coords": [
+   25.377,
+   49.585
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-rakah-ain-al-saih",
+  "name": "Al-Rakah & Ain Al-Saih Archaeological Sites, Khobar",
+  "nativeName": "موقع الراكة وعين السيح الأثريان",
+  "city": "Khobar",
+  "region": "eastern",
+  "coords": [
+   26.36,
+   50.19
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-suwaiket-market",
+  "name": "Al-Suwaiket Traditional Market, Khobar",
+  "nativeName": "سوق السويكت",
+  "city": "Khobar",
+  "region": "eastern",
+  "coords": [
+   26.28,
+   50.2
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "abqaiq-burial-sites",
+  "name": "Abqaiq Archaeological Burial Sites",
+  "nativeName": "مدافن بقيق الأثرية",
+  "city": "Abqaiq",
+  "region": "eastern",
+  "coords": [
+   25.95,
+   49.66
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "ras-qarayyah-port",
+  "name": "Ras Qarayyah Archaeological Port Site",
+  "nativeName": "موقع ميناء رأس قرية الأثري",
+  "city": "Abqaiq",
+  "region": "eastern",
+  "coords": [
+   26.05,
+   49.95
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "old-ain-dar",
+  "name": "Old Ain Dar",
+  "nativeName": "عين دار القديمة",
+  "city": "Abqaiq",
+  "region": "eastern",
+  "coords": [
+   26,
+   49.55
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "abqaiq-oil-field",
+  "name": "Abqaiq Oil Field & Plants",
+  "nativeName": "حقل بقيق - معامل بقيق",
+  "city": "Abqaiq",
+  "region": "eastern",
+  "coords": [
+   25.936,
+   49.6709
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "qatif-castle-jishi-house",
+  "name": "Qatif Castle (Qal'at al-Qatif) & Al-Jishi House",
+  "nativeName": "قلعة القطيف وبيت الجشي",
+  "city": "Qatif",
+  "region": "eastern",
+  "coords": [
+   26.559,
+   50.006
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "abu-louza-bath",
+  "name": "Abu Louza Historical Bath, Qatif",
+  "nativeName": "حمام أبو لوزة الأثري",
+  "city": "Qatif",
+  "region": "eastern",
+  "coords": [
+   26.561,
+   49.993
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-khidr-mosque-tarout",
+  "name": "Al-Khidr Mosque, Tarout Island",
+  "nativeName": "مسجد الخضر",
+  "city": "Qatif",
+  "region": "eastern",
+  "coords": [
+   26.5647,
+   50.0761
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "jawan-chamber-tomb",
+  "name": "Jawan Chamber Tomb (Ain Jawan)",
+  "nativeName": "مدفن جاوان الأثري",
+  "city": "Qatif",
+  "region": "eastern",
+  "coords": [
+   26.7108,
+   49.9614
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-khot-civilization-museum",
+  "name": "Al-Khot Civilization Museum (Qatif Civilization Museum)",
+  "nativeName": "متحف الخط الحضاري",
+  "city": "Qatif",
+  "region": "eastern",
+  "coords": [
+   26.557,
+   49.998
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-dirah-asalah-museum",
+  "name": "Al-Dirah Asalah Museum, Tarout",
+  "nativeName": "متحف أصالة الديرة",
+  "city": "Qatif",
+  "region": "eastern",
+  "coords": [
+   26.57,
+   50.059
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "fathi-al-binali-museum",
+  "name": "Fathi Al-Binali Heritage Museum, Darin",
+  "nativeName": "متحف فتحي البنعلي التراثي",
+  "city": "Qatif",
+  "region": "eastern",
+  "coords": [
+   26.544,
+   50.076
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "abu-al-leaf-fortress",
+  "name": "Abu Al-Leaf Fortress, Qatif",
+  "nativeName": "قلعة / برج أبو الليف",
+  "city": "Qatif",
+  "region": "eastern",
+  "coords": [
+   26.575,
+   50.015
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-tuwayyah-tower",
+  "name": "Al-Tuwayyah Archaeological Tower, Jubail",
+  "nativeName": "برج الطوية الأثري",
+  "city": "Jubail",
+  "region": "eastern",
+  "coords": [
+   27.005,
+   49.66
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-dosariyah-site",
+  "name": "Al-Dosariyah Archaeological Site, Jubail",
+  "nativeName": "موقع الدوسرية الأثري",
+  "city": "Jubail",
+  "region": "eastern",
+  "coords": [
+   26.877,
+   49.818
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-dafi-site",
+  "name": "Al-Dafi Archaeological Site, Jubail",
+  "nativeName": "موقع الدفي الأثري",
+  "city": "Jubail",
+  "region": "eastern",
+  "coords": [
+   27.02,
+   49.59
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "mardumah-site",
+  "name": "Mardumah Archaeological Site, Jubail",
+  "nativeName": "موقع مردومة الأثري",
+  "city": "Jubail",
+  "region": "eastern",
+  "coords": [
+   27.03,
+   49.65
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "ras-tanura-heritage",
+  "name": "Historic Ras Tanura: Ottoman Port, Ain Rahimah Spring & Oil Refinery",
+  "nativeName": "الميناء العثماني وعين رحيمة ومصفاة رأس تنورة",
+  "city": "Ras Tanura",
+  "region": "eastern",
+  "coords": [
+   26.643,
+   50.166
+  ],
+  "cats": [
+   "heritage",
+   "modern",
+   "coast"
+  ]
+ },
+ {
+  "id": "al-qaisumah-tapline-town",
+  "name": "Al-Qaisumah Historic Tapline Town",
+  "nativeName": "القيصومة التاريخية (محطة التابلاين)",
+  "city": "Hafar Al-Batin",
+  "region": "eastern",
+  "coords": [
+   28.3097,
+   46.1275
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "old-souq-hafar-al-batin",
+  "name": "Old Souq of Hafar Al-Batin",
+  "nativeName": "السوق القديم بحفر الباطن",
+  "city": "Hafar Al-Batin",
+  "region": "eastern",
+  "coords": [
+   28.435,
+   45.97
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-suayrah-museum",
+  "name": "Al-Su'ayrah Heritage Museum, Hafar Al-Batin",
+  "nativeName": "متحف السعيرة التراثي",
+  "city": "Hafar Al-Batin",
+  "region": "eastern",
+  "coords": [
+   28.4,
+   45.95
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "thaj-archaeological-city",
+  "name": "Thaj Archaeological City",
+  "nativeName": "مدينة ثاج الأثرية",
+  "city": "Al-Nariyah",
+  "region": "eastern",
+  "coords": [
+   26.8716,
+   48.7203
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "nita-palace-village",
+  "name": "Nita': King Abdulaziz Palace & Heritage Village",
+  "nativeName": "قصر الملك عبدالعزيز بنطاع وقرية نطاع التراثية",
+  "city": "Al-Nariyah",
+  "region": "eastern",
+  "coords": [
+   27.2,
+   48.48
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-nariyah-market",
+  "name": "Al-Nariyah Traditional Market",
+  "nativeName": "سوق النعيرية الشعبي",
+  "city": "Al-Nariyah",
+  "region": "eastern",
+  "coords": [
+   27.4567,
+   48.4844
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "qasr-al-ali-qaryat-al-ulya",
+  "name": "Qaryat Al-Ulya Historic District & Qasr Al-Ali",
+  "nativeName": "قرية العليا التراثية وقصر عالي التاريخي",
+  "city": "Qaryat Al-Ulya",
+  "region": "eastern",
+  "coords": [
+   27.5596,
+   47.7015
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "qaryat-al-janubiyah-village",
+  "name": "Qaryat Al-Janubiyah Heritage Village",
+  "nativeName": "قرية الجنوبية التراثية",
+  "city": "Qaryat Al-Ulya",
+  "region": "eastern",
+  "coords": [
+   27.48,
+   47.75
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-qaraa-museum",
+  "name": "Al-Qar'aa Heritage Museum",
+  "nativeName": "متحف القرعاء",
+  "city": "Qaryat Al-Ulya",
+  "region": "eastern",
+  "coords": [
+   27.6,
+   47.6
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-almai-museum",
+  "name": "Al-Alma'i Heritage Museum (Safeer Al-Janoub Museum), Khafji",
+  "nativeName": "متحف الألمعي التراثي",
+  "city": "Al-Khafji",
+  "region": "eastern",
+  "coords": [
+   28.43,
+   48.49
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ras-mishab-port",
+  "name": "Ras Mishab Historic Port, Khafji",
+  "nativeName": "ميناء رأس مشعاب التاريخي",
+  "city": "Al-Khafji",
+  "region": "eastern",
+  "coords": [
+   28.1,
+   48.62
+  ],
+  "cats": [
+   "heritage",
+   "coast"
+  ]
+ },
+ {
+  "id": "abraq-al-kibrit",
+  "name": "Abraq Al-Kibrit Historic Well and Border Station",
+  "nativeName": "بئر ومركز أبرق الكبريت التاريخي",
+  "city": "Al-Khafji",
+  "region": "eastern",
+  "coords": [
+   28.1063,
+   47.8719
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-saffaniyah-oil-field",
+  "name": "Al-Saffaniyah Oil Field, Khafji",
+  "nativeName": "حقل السفانية التاريخي",
+  "city": "Al-Khafji",
+  "region": "eastern",
+  "coords": [
+   28.2833,
+   48.75
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "al-khafji-battle-site",
+  "name": "Al-Khafji Historic Town and Battle of Khafji Site",
+  "nativeName": "مدينة الخفجي وموقع معركة الخفجي",
+  "city": "Al-Khafji",
+  "region": "eastern",
+  "coords": [
+   28.4211,
+   48.4956
+  ],
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "khor-al-udayd",
+  "name": "Khor Al-Udayd (Inland Sea): Well, Ras Abu Qamis & Jabal Al-Udayd",
+  "nativeName": "خور العديد وبئر العديد ورأس أبو قميص وجبل العديد",
+  "city": "Al-Udayd",
+  "region": "eastern",
+  "coords": [
+   24.63,
+   51.2961
+  ],
+  "cats": [
+   "nature",
+   "heritage",
+   "coast"
+  ]
+ },
+ {
+  "id": "salwa-border-crossing",
+  "name": "Salwa Border Crossing, Al-Udayd",
+  "nativeName": "سلوى ومنفذ سلوى الحدودي",
+  "city": "Al-Udayd",
+  "region": "eastern",
+  "coords": [
+   24.7412,
+   50.7571
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-batha-border-crossing",
+  "name": "Al-Batha Border Crossing, Al-Udayd",
+  "nativeName": "منفذ البطحاء",
+  "city": "Al-Udayd",
+  "region": "eastern",
+  "coords": [
+   24.1307,
+   51.57
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "abu-kheyal-park",
+  "name": "Abu Kheyal Park, Abha",
+  "nativeName": "حديقة أبو خيال",
+  "city": "Abha",
+  "region": "asir",
+  "coords": [
+   18.225,
+   42.497
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "shamsan-castle",
+  "name": "Shamsan Castle, Abha",
+  "nativeName": "قلعة شمسان",
+  "city": "Abha",
+  "region": "asir",
+  "coords": [
+   18.2252,
+   42.5036
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-raqdi-museum",
+  "name": "Al-Raqdi Museum, Abha",
+  "nativeName": "متحف الراقدي",
+  "city": "Abha",
+  "region": "asir",
+  "coords": [
+   18.218,
+   42.506
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "fog-walkway-abha",
+  "name": "The Fog Walkway (Mamsha Al-Dabab)",
+  "nativeName": "ممشى الضباب",
+  "city": "Abha",
+  "region": "asir",
+  "coords": [
+   18.15,
+   42.45
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-maqar-palace",
+  "name": "Al-Maqar Palace (Heritage Civilization Palace Museum), Al-Namas",
+  "nativeName": "قصر المقر — متحف قصر الحضارات",
+  "city": "Al-Namas",
+  "region": "asir",
+  "coords": [
+   19.12,
+   42.13
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jurash-archaeological-site",
+  "name": "Jurash Archaeological Site",
+  "nativeName": "موقع جرش الأثري",
+  "city": "Ahad Rafidah",
+  "region": "asir",
+  "coords": [
+   18.17,
+   42.73
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "sky-village-abha",
+  "name": "Sky Village, Abha",
+  "nativeName": "قرية السكاي",
+  "city": "Abha",
+  "region": "asir",
+  "coords": [
+   18.22,
+   42.505
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "bees-tower-honey-cottage",
+  "name": "Honey Cottage (Bees Tower), Rijal Almaa",
+  "nativeName": "كوخ العسل",
+  "city": "Rijal Almaa",
+  "region": "asir",
+  "coords": [
+   18.2125,
+   42.2734
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "bin-hamsan-heritage-village",
+  "name": "Bin Hamsan Heritage Village, Khamis Mushait",
+  "nativeName": "قرية بن حمسان التراثية",
+  "city": "Khamis Mushait",
+  "region": "asir",
+  "coords": [
+   18.3,
+   42.7333
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "tandaha-dam",
+  "name": "Tandaha Dam",
+  "nativeName": "سد تنضحي",
+  "city": "Khamis Mushait",
+  "region": "asir",
+  "coords": [
+   18.3,
+   42.9
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "dalagan-park",
+  "name": "Dalagan (Dalaghan) Park",
+  "nativeName": "متنزه ضلغان",
+  "city": "Abha area",
+  "region": "asir",
+  "coords": [
+   18.05,
+   42.6
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-dahna-waterfall",
+  "name": "Al-Dahna Waterfall (Shallal ad-Dahna), Tanomah",
+  "nativeName": "شلال الدحنا",
+  "city": "Tanomah",
+  "region": "asir",
+  "coords": [
+   18.908,
+   42.227
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "fatimah-aseeri-museum",
+  "name": "Fatimah's Museum of Aseeri Women's Heritage",
+  "nativeName": "متحف فاطمة لتراث المرأة العسيرية",
+  "city": "Abha",
+  "region": "asir",
+  "coords": [
+   18.26,
+   42.47
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ottoman-bridge-abha",
+  "name": "Ottoman Bridge, Abha",
+  "nativeName": "الجسر العثماني",
+  "city": "Abha",
+  "region": "asir",
+  "coords": [
+   18.224,
+   42.509
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "liwan-farm",
+  "name": "Liwan Farm, Abha",
+  "nativeName": "مزرعة ليوان",
+  "city": "Abha",
+  "region": "asir",
+  "coords": [
+   18.2,
+   42.45
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "jabal-khalaqah",
+  "name": "Jabal Khalaqah, Billasmar",
+  "nativeName": "جبل خلقة",
+  "city": "Billasmar",
+  "region": "asir",
+  "coords": [
+   18.7825,
+   42.2281
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "ibn-adwan-village",
+  "name": "Ibn Adwan Village, Billahmar",
+  "nativeName": "قرية ابن عدوان",
+  "city": "Billahmar",
+  "region": "asir",
+  "coords": [
+   18.6338,
+   42.3241
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "shabana-park",
+  "name": "Shabana Park, Balqarn",
+  "nativeName": "متنزه شبانة",
+  "city": "Balqarn",
+  "region": "asir",
+  "coords": [
+   19.7,
+   42
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "kadambal-island",
+  "name": "Kadambal Island, Al-Qahma",
+  "nativeName": "جزيرة كدمبل",
+  "city": "Al-Qahma",
+  "region": "asir",
+  "coords": [
+   17.9,
+   41.55
+  ],
+  "cats": [
+   "coast",
+   "nature"
+  ]
+ },
+ {
+  "id": "king-fahad-dam-bisha",
+  "name": "King Fahad Dam, Bisha",
+  "nativeName": "سد الملك فهد — بيشة",
+  "city": "Bisha",
+  "region": "asir",
+  "coords": [
+   19.65,
+   42.6
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "beni-omer-nimran-market",
+  "name": "Beni Omer Village & Nimran Market, Bisha",
+  "nativeName": "قرية بني عمر وسوق نمران",
+  "city": "Bisha",
+  "region": "asir",
+  "coords": [
+   19.9742,
+   42.6054
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-moanis-village",
+  "name": "Al-Moanis Village, Dhahran Al-Janoub",
+  "nativeName": "قرية المعانس",
+  "city": "Dhahran Al-Janoub",
+  "region": "asir",
+  "coords": [
+   17.6208,
+   43.4571
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "buraydah-water-tower",
+  "name": "Buraydah Water Tower",
+  "nativeName": "خزان مياه بريدة",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.355,
+   43.98
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "al-oqilat-museum",
+  "name": "Al-Oqilat Museum, Buraidah",
+  "nativeName": "متحف العقيلات",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.33,
+   43.97
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "buraydah-museum",
+  "name": "Buraydah Museum",
+  "nativeName": "متحف بريدة",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.329,
+   43.985
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-dubaikhi-heritage-palace",
+  "name": "Al-Dubaikhi Heritage Palace, Buraidah",
+  "nativeName": "قصر الدبيخي التراثي",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.31,
+   43.93
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-musawkaf-market",
+  "name": "Al-Musawkaf Market, Unaizah",
+  "nativeName": "سوق المسوكف",
+  "city": "Unaizah",
+  "region": "qassim",
+  "coords": [
+   26.095,
+   44.005
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jadiyah-museum",
+  "name": "Jad'iyah Museum (Judaya Fortress), Ar Rass",
+  "nativeName": "متحف الجادعية — قلعة الجادعية",
+  "city": "Ar Rass",
+  "region": "qassim",
+  "coords": [
+   25.86,
+   43.51
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "sakhrat-antarah",
+  "name": "Sakhrat Antarah (Antarah's Rock / Lover's Rock)",
+  "nativeName": "صخرة عنترة",
+  "city": "Uyun Al-Jiwa",
+  "region": "qassim",
+  "coords": [
+   26.35,
+   43.57
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-awshaziyah-salt-lake",
+  "name": "Al-Awshaziyah Salt Lake",
+  "nativeName": "سبخة الأوشزية",
+  "city": "Unaizah",
+  "region": "qassim",
+  "coords": [
+   26.09,
+   44.11
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "wadi-al-rummah",
+  "name": "Wadi Al-Rummah",
+  "nativeName": "وادي الرمة",
+  "city": "Buraidah / Unaizah",
+  "region": "qassim",
+  "coords": [
+   26.2,
+   43.95
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "jabal-tamiyah",
+  "name": "Jabal Tamiyah",
+  "nativeName": "جبل طمية",
+  "city": "Uqlat As Suqur",
+  "region": "qassim",
+  "coords": [
+   25.6042,
+   42.0003
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "ain-ibn-fuhayd",
+  "name": "Ain Ibn Fuhayd, Al-Asyah",
+  "nativeName": "عين بن فهيد",
+  "city": "Al-Asyah",
+  "region": "qassim",
+  "coords": [
+   26.7738,
+   44.2127
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "king-abdullah-park-buraydah",
+  "name": "King Abdullah National Park, Buraidah",
+  "nativeName": "متنزه الملك عبدالله الوطني — بريدة",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.36,
+   43.99
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "an-nabhaniyah-park",
+  "name": "An-Nabhaniyah",
+  "nativeName": "النبهانية",
+  "city": "An Nabhaniyah",
+  "region": "qassim",
+  "coords": [
+   25.8556,
+   43.0813
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "qasr-buraydah-al-jarda",
+  "name": "Qasr Buraydah & Al-Eidan Heritage House, Al-Jarda",
+  "nativeName": "قلعة بريدة (قصر مهنا) وبيت العيدان التراثي",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.323,
+   43.979
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-qassim-regional-museum",
+  "name": "Al-Qassim Regional Museum",
+  "nativeName": "متحف القصيم الإقليمي",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.34,
+   43.99
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "buraydah-private-car-museums",
+  "name": "Private Heritage & Classic Car Museums of Buraydah",
+  "nativeName": "متحف المجحدي ومتحف حمد بن ناصر للسيارات الكلاسيكية",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.335,
+   43.975
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "buraydah-heritage-village",
+  "name": "Buraydah Heritage Village, Al-Sabbakh",
+  "nativeName": "قرية بريدة التراثية",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.315,
+   43.96
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-subaie-heritage-palace-buraydah",
+  "name": "Sulaiman Hassan Al-Subaie Heritage Palace",
+  "nativeName": "قصر سليمان حسن السبيعي التراثي",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.33,
+   43.965
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "buraydah-historic-mosques",
+  "name": "Historic Mosques of Buraydah: Al-Ajlan & Al-Muqbil",
+  "nativeName": "مسجد العجلان التاريخي ومسجد محمد المقبل (المنسي)",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.328,
+   43.978
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "buraydah-historic-markets",
+  "name": "Historic Markets of Old Buraydah: Qubbat Rasheed, Al-Jardah & the Artisans' Souq",
+  "nativeName": "سوق قبة رشيد وسوق الجردة وسوق الحرفيين",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.331,
+   43.982
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "buraydah-watchtowers-gates",
+  "name": "Watchtowers & Gates of Old Buraydah",
+  "nativeName": "مرقب الشماس ومرقب الصنقر وباب القصر والباب القبلي",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.326,
+   43.97
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "king-abdulaziz-watchtower-al-basr",
+  "name": "King Abdulaziz Watchtower & Umm Al-Hasa, Al-Basr",
+  "nativeName": "مرقاب الملك عبدالعزيز وأم الحصاء بالبصر",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.31,
+   43.95
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-muraydisiyah-ruins",
+  "name": "Al-Muraydisiyah Old Palace Ruins & Mud Houses",
+  "nativeName": "آثار المريدسية - القصر القديم والبيوت الطينية",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.345,
+   43.945
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-tarafiyah-battle-site",
+  "name": "Al-Tarafiyah Battle Site",
+  "nativeName": "موقع معركة الطرفية",
+  "city": "Buraidah",
+  "region": "qassim",
+  "coords": [
+   26.35,
+   44.01
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-shimasiyah-heritage-museum",
+  "name": "Al-Shimasiyah Heritage Museum",
+  "nativeName": "متحف الشماسية التراثي",
+  "city": "Al-Shimasiyah",
+  "region": "qassim",
+  "coords": [
+   26.15,
+   44.55
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-shimasiyah-heritage-houses",
+  "name": "Al-Faim & Al-Nuwaisir Heritage Houses, Al-Shimasiyah",
+  "nativeName": "بيت الفايم التراثي وبيت النويصر التراثي",
+  "city": "Al-Shimasiyah",
+  "region": "qassim",
+  "coords": [
+   26.145,
+   44.545
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-rabiiyah-heritage-town",
+  "name": "Al-Rabi'iyah Heritage Town: Al-Zammam, Al-Hawtah & Al-Bazi'i Palaces",
+  "nativeName": "بلدة الربيعية الأثرية وقصر الزمام وقصر الحوطة وقصر البازعي",
+  "city": "Al-Shimasiyah",
+  "region": "qassim",
+  "coords": [
+   26.17,
+   44.57
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "hikar-archaeological-dam",
+  "name": "Hikar Archaeological Dam, Umm Hazm",
+  "nativeName": "سد حكار الأثري بأم حزم",
+  "city": "Al-Shimasiyah",
+  "region": "qassim",
+  "coords": [
+   26.2,
+   44.6
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "rawdat-muhanna-battlefield",
+  "name": "Abraq Al-Madhbah & Rawdat Muhanna Battlefield, Al-Nabqiyah",
+  "nativeName": "موقع أبرق المذبح وروضة مهنا بالنبقية",
+  "city": "Al-Shimasiyah",
+  "region": "qassim",
+  "coords": [
+   26.18,
+   44.62
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-shimasiyah-standing-stones",
+  "name": "Al-Shimasiyah Standing Stones",
+  "nativeName": "النصب الحجرية في الشماسية",
+  "city": "Al-Shimasiyah",
+  "region": "qassim",
+  "coords": [
+   26.16,
+   44.53
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-barqa-mosque-zubaydah-pool",
+  "name": "Al-Barqa Historic Mosque & Zubaydah Pool",
+  "nativeName": "مسجد البرقاء التاريخي وبركة وعين زبيدة بالبرقاء",
+  "city": "Al-Asyah",
+  "region": "qassim",
+  "coords": [
+   26.79,
+   44.19
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "king-abdulaziz-palace-qibah",
+  "name": "King Abdulaziz Historical Palace, Qibah",
+  "nativeName": "قصر الملك عبدالعزيز التاريخي في قبة",
+  "city": "Al-Asyah",
+  "region": "qassim",
+  "coords": [
+   26.81,
+   44.23
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-tanumah-heritage-village",
+  "name": "Al-Tanumah Heritage Village",
+  "nativeName": "قرية التنومة التراثية",
+  "city": "Al-Asyah",
+  "region": "qassim",
+  "coords": [
+   26.851737,
+   44.1629858
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-asyah-desert-heritage-sites",
+  "name": "Desert Heritage Sites of Al-Asyah",
+  "nativeName": "قصر خريف بن فواز الطويان وأطلال حلة النباج وآبار البيصية والمذيلات الحجرية",
+  "city": "Al-Asyah",
+  "region": "qassim",
+  "coords": [
+   26.83,
+   44.15
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "unaizah-heritage-houses-museums",
+  "name": "Historic Houses & Private Museums of Unaizah",
+  "nativeName": "قصر السبيعي وبيت الحمدان وبيت السلوم وبيت ومتحف الصالحي ومتحف البويطن وكارافان سراي والنعيم والرمز",
+  "city": "Unaizah",
+  "region": "qassim",
+  "coords": [
+   26.09,
+   43.985
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "unaizah-old-fortifications",
+  "name": "Fortifications of Old Unaizah: Al-Rubai'i Castle, Harkhan Wall & the Northern Watchtower",
+  "nativeName": "قلعة الربيعي التراثية وسور حركان والمرقب الشمالي",
+  "city": "Unaizah",
+  "region": "qassim",
+  "coords": [
+   26.095,
+   43.99
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "unaizah-historic-mosques",
+  "name": "Historic Mosques of Unaizah: Al-Jawz, Khuraizah & Al-Fakheriyah",
+  "nativeName": "مسجد الجوز ومسجد الخريزة ومسجد الفاخرية القديمة",
+  "city": "Unaizah",
+  "region": "qassim",
+  "coords": [
+   26.088,
+   43.997
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-ghada-heritage-village",
+  "name": "Al-Ghada Heritage Village, Unaizah",
+  "nativeName": "قرية الغضا التراثية",
+  "city": "Unaizah",
+  "region": "qassim",
+  "coords": [
+   26.1,
+   44.01
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "unaizah-jadidah-souq-falaieh",
+  "name": "Al-Jadidah Souq & Falaieh Orchards, Unaizah",
+  "nativeName": "سوق الجديدة الشعبي وفلايح عنيزة",
+  "city": "Unaizah",
+  "region": "qassim",
+  "coords": [
+   26.085,
+   44
+  ],
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "souq-al-majlis-al-mithnab",
+  "name": "Souq Al-Majlis, Al-Mithnab",
+  "nativeName": "سوق المجلس الشعبي",
+  "city": "Al-Mithnab",
+  "region": "qassim",
+  "coords": [
+   25.862,
+   44.222
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "bahla-palace-mosque-al-mithnab",
+  "name": "Bahla Palace & Mosque (Qasr Bahla), Al-Mithnab",
+  "nativeName": "قصر باهلة ومسجد قصر باهلة",
+  "city": "Al-Mithnab",
+  "region": "qassim",
+  "coords": [
+   25.858,
+   44.218
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-mithnab-historic-buildings",
+  "name": "Historic Buildings of Al-Mithnab: Al-Saheq Palace, Ibn Dakhil School & Ghailan House",
+  "nativeName": "قصر الساهق ومدرسة ابن دخيل وسجن المدينة القديم وبيت غيلان",
+  "city": "Al-Mithnab",
+  "region": "qassim",
+  "coords": [
+   25.861,
+   44.225
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-mithnab-oases-wells",
+  "name": "Historic Oases & Wells of Al-Mithnab",
+  "nativeName": "واحات المذنب وبئر السواني التراثية",
+  "city": "Al-Mithnab",
+  "region": "qassim",
+  "coords": [
+   25.865,
+   44.23
+  ],
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "dar-al-husayani-museum",
+  "name": "Dar Al-Husayani Heritage Museum, Al-Mithnab",
+  "nativeName": "متحف دار الحسياني للتراث",
+  "city": "Al-Mithnab",
+  "region": "qassim",
+  "coords": [
+   25.86,
+   44.225
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-shubaibiyah-mosque",
+  "name": "Al-Shubaibiyah Historic Mosque, Al-Badayea",
+  "nativeName": "مسجد الشبيبية التاريخي",
+  "city": "Al-Badayea",
+  "region": "qassim",
+  "coords": [
+   26.58,
+   43.67
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "darb-zubaydah-al-badayea",
+  "name": "Darb Zubaydah Stations in Al-Badayea: Qasr Ramah & Al-Kura'",
+  "nativeName": "قصر رامة (موقع رامة الأثري) وموقع الكراع الأثري",
+  "city": "Al-Badayea",
+  "region": "qassim",
+  "coords": [
+   26.59,
+   43.65
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "old-emirate-palace-ar-rass",
+  "name": "Old Emirate Palace, Ar Rass",
+  "nativeName": "قصر الإمارة القديم في الرس",
+  "city": "Ar Rass",
+  "region": "qassim",
+  "coords": [
+   25.865,
+   43.505
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "qasr-athlah",
+  "name": "Qasr Athlah, Ar Rass",
+  "nativeName": "قصر عذلة",
+  "city": "Ar Rass",
+  "region": "qassim",
+  "coords": [
+   25.85,
+   43.49
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ar-rass-heritage-museums",
+  "name": "Heritage Houses & Private Museums of Ar Rass",
+  "nativeName": "متحف الرس التاريخي وبيت الرس التراثي ومتحف دار الأجداد ومتحف راشد بن صالح الغفيلي ومتحف قصر ابن عقيّل",
+  "city": "Ar Rass",
+  "region": "qassim",
+  "coords": [
+   25.862,
+   43.508
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ar-rass-1817-siege-sites",
+  "name": "The 1817 Siege of Ar Rass: Al-Amir Gatehouse, Ibrahim Pasha's Tunnel & the Martyrs' Cemetery",
+  "nativeName": "مقصورة باب الأمير ونفق إبراهيم باشا ومقبرة الشهداء وموقع ملح الجريف",
+  "city": "Ar Rass",
+  "region": "qassim",
+  "coords": [
+   25.86,
+   43.5
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-bukayriyah-maqsouras",
+  "name": "Historic Maqsouras of Al-Bukayriyah: Al-Rajhi & Al-Yousef",
+  "nativeName": "مقصورة الراجحي ومقصورة اليوسف",
+  "city": "Al-Bukayriyah",
+  "region": "qassim",
+  "coords": [
+   26.143,
+   43.665
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-hilaliyah-village-mosque",
+  "name": "Al-Hilaliyah Heritage Village & Old Grand Mosque",
+  "nativeName": "قرية الهلالية التراثية وجامع الهلالية القديم",
+  "city": "Al-Bukayriyah",
+  "region": "qassim",
+  "coords": [
+   26.137,
+   43.655
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-bukayriyah-historic-core",
+  "name": "Historic Core of Al-Bukayriyah: Al-Tahti Mosque, the Old Wall & Sawaqi Heritage Walk",
+  "nativeName": "المسجد التحتي وسور البكيرية الأثري وجادة السواقي ومنطقة الصوّب الأثرية",
+  "city": "Al-Bukayriyah",
+  "region": "qassim",
+  "coords": [
+   26.141,
+   43.662
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-bukayriyah-private-museums",
+  "name": "Private Heritage Museums of Al-Bukayriyah",
+  "nativeName": "متحف عبدالرحمن الراجحي ومتحف عبدالله بن علي الدخيّل ومتحف أبو فهد الخزيم",
+  "city": "Al-Bukayriyah",
+  "region": "qassim",
+  "coords": [
+   26.139,
+   43.66
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-nufayed-heritage-village",
+  "name": "Al-Nufayed Heritage Village, Riyadh Al-Khabra",
+  "nativeName": "قرية النفيّد التراثية",
+  "city": "Riyadh Al-Khabra",
+  "region": "qassim",
+  "coords": [
+   26.33,
+   42.33
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-abri-museum",
+  "name": "Al-Abri Museum for Heritage and Classic Cars, Riyadh Al-Khabra",
+  "nativeName": "متحف العبري للتراث والسيارات القديمة",
+  "city": "Riyadh Al-Khabra",
+  "region": "qassim",
+  "coords": [
+   26.335,
+   42.325
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-furaih-palace-marqab",
+  "name": "Al-Furaih Heritage Palace (Mushrif Palace), Uyun Al-Jiwa",
+  "nativeName": "قصر الفريح التراثي / قصر المشرف",
+  "city": "Uyun Al-Jiwa",
+  "region": "qassim",
+  "coords": [
+   26.328,
+   43.575
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "uyun-al-jiwa-rock-art",
+  "name": "Rock Art of Uyun Al-Jiwa: Al-Hanadir & Al-Usudah Al-Shamali",
+  "nativeName": "موقع الحنادر وموقع العصودة الشمالي",
+  "city": "Uyun Al-Jiwa",
+  "region": "qassim",
+  "coords": [
+   26.36,
+   43.56
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-ukhdood-mashaqiq-uthal",
+  "name": "Al-Ukhdood / Al-Mashaqiq Water Channels, Uthal",
+  "nativeName": "الأخدود / المشاقيق في أوثال",
+  "city": "Uyun Al-Jiwa",
+  "region": "qassim",
+  "coords": [
+   26.31,
+   43.59
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-nabhaniyah-rock-art",
+  "name": "Rock Art & Inscriptions of Al-Nabhaniyah",
+  "nativeName": "نقوش جبل كويفر ونقش وغار الشيخ قرناس والفن الصخري بمنتزه السليل",
+  "city": "An Nabhaniyah",
+  "region": "qassim",
+  "coords": [
+   26,
+   43.1
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-ghanim-palace-nabhaniyah",
+  "name": "Saleh bin Sulaiman Al-Ghanim Historic Palace, Al-Nabhaniyah",
+  "nativeName": "قصر صالح بن سليمان الغانم التاريخي",
+  "city": "An Nabhaniyah",
+  "region": "qassim",
+  "coords": [
+   25.9,
+   43.05
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-aban-al-asmar",
+  "name": "Jabal Aban Al-Asmar, Al-Nabhaniyah",
+  "nativeName": "جبل أبان الأسمر",
+  "city": "An Nabhaniyah",
+  "region": "qassim",
+  "coords": [
+   25.88,
+   43.02
+  ],
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "dariyah-archaeological-complex",
+  "name": "Dariyah Archaeological Complex: Hima Dariyah, the Historic Dam & Underground Aqueduct",
+  "nativeName": "موقع ضرية الأثري (حمى ضرية) وسد ضرية الأثري (سد كويكب) والسرداب والجروانية",
+  "city": "Dariyah",
+  "region": "qassim",
+  "coords": [
+   24.7141035,
+   42.9436708
+  ],
+  "cats": [
+   "heritage",
+   "archaeology",
+   "religious"
+  ]
+ },
+ {
+  "id": "dariyah-rock-art-mountains",
+  "name": "Rock Art Mountains of Dariyah",
+  "nativeName": "نقوش جبل الأكيثال ونقش جبل القطان ونقوش جبل النجج ونقوش جبل حشاش القنينة ونقوش جبل ليم",
+  "city": "Dariyah",
+  "region": "qassim",
+  "coords": [
+   24.73,
+   42.96
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "uqalt-al-suqur-mosque",
+  "name": "Uqlat Al-Suqur Historic Mosque",
+  "nativeName": "جامع عقلة الصقور التاريخي",
+  "city": "Uqlat Al-Suqur",
+  "region": "qassim",
+  "coords": [
+   25.61,
+   42.01
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "darb-zubaydah-uqlat-al-suqur",
+  "name": "Darb Zubaydah Stations in Uqlat Al-Suqur: Ma'din Al-Nuqrah & Birkat Al-Humaymah",
+  "nativeName": "معدن النقرة وبركة الحميمة الجنوبية (بركة الحسنى)",
+  "city": "Uqlat Al-Suqur",
+  "region": "qassim",
+  "coords": [
+   25.57233383,
+   41.43533309
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "jabal-qatan-stone-structures",
+  "name": "Jabal Qatan Prehistoric Stone Structures, Uqlat Al-Suqur",
+  "nativeName": "المنشآت الحجرية في جبال قطن",
+  "city": "Uqlat Al-Suqur",
+  "region": "qassim",
+  "coords": [
+   26.01775,
+   42.30011944
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "abanat-ancient-inscriptions",
+  "name": "Abanat's Ancient Inscriptions: Al-Dulaymiyah & Jabal Aban Al-Ahmar",
+  "nativeName": "موقع الدليمية الأثري وجبل أبان الأحمر",
+  "city": "Abanat",
+  "region": "qassim",
+  "coords": [
+   26.036,
+   43.28
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "hail-regional-museum",
+  "name": "Hail Regional Museum",
+  "nativeName": "متحف حائل الإقليمي",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.51,
+   41.695
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-mutlaq-heritage-mosque",
+  "name": "Al-Mutlaq Heritage Mosque, Hail",
+  "nativeName": "مسجد المطلق التراثي",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.53,
+   41.695
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-naif-museum",
+  "name": "Al-Naif Palace Archaeological Museum, Jubbah",
+  "nativeName": "متحف قصر النايف الأثري",
+  "city": "Jubbah",
+  "region": "hail",
+  "coords": [
+   28.0169,
+   40.956
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-hutaymah-crater",
+  "name": "Al-Hutaymah Volcanic Crater",
+  "nativeName": "فوهة الهتيمة البركانية",
+  "city": "Al-Shanan",
+  "region": "hail",
+  "coords": [
+   26.9882,
+   42.2473
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-hait-fadak",
+  "name": "Al-Hait Heritage Town (Ancient Fadak)",
+  "nativeName": "بلدة الحائط التراثية — فدك القديمة",
+  "city": "Al-Hait",
+  "region": "hail",
+  "coords": [
+   25.986,
+   40.472
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-ghazalah-heritage-town",
+  "name": "Al-Ghazalah Heritage Town",
+  "nativeName": "بلدة الغزالة التراثية",
+  "city": "Al-Ghazalah",
+  "region": "hail",
+  "coords": [
+   26.7837,
+   41.2185
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "aqdah-valley",
+  "name": "Wadi Al-Uqdah (Aqdah Valley)",
+  "nativeName": "وادي العقدة",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.55,
+   41.35
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-samra-park",
+  "name": "Al-Samra Park, Hail",
+  "nativeName": "منتزه السمراء",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.53,
+   41.76
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-maghwa-park",
+  "name": "Al-Maghwa State Park",
+  "nativeName": "منتزه المغوى",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.62,
+   41.5
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "beit-hail-festival",
+  "name": "Beit Hail Festival",
+  "nativeName": "مهرجان بيت حائل",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.62,
+   41.5
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "historic-kafar-village",
+  "name": "Historic Kafar Village (Qasr Ghiyadh & Mosque)",
+  "nativeName": "قرية كفار التاريخية",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.35,
+   41.45
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "lubdah-historic-quarter",
+  "name": "Lubdah Historic Quarter, Hail",
+  "nativeName": "حي لبدة التاريخي",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.535,
+   41.68
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "hail-heritage-museums",
+  "name": "Private Heritage Museums of Hail",
+  "nativeName": "متاحف حائل التراثية الخاصة",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.525,
+   41.69
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-yateeb",
+  "name": "Jabal Yateeb Archaeological Site",
+  "nativeName": "جبل ياطب",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.6,
+   42
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "hail-city-mosques-wells",
+  "name": "Historic Mosques & Wells of Hail City",
+  "nativeName": "مساجد وآبار حائل التاريخية",
+  "city": "Hail",
+  "region": "hail",
+  "coords": [
+   27.52,
+   41.695
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "baqaa-rock-art",
+  "name": "Baqaa Rock Art Sites",
+  "nativeName": "نقوش بقعاء الصخرية",
+  "city": "Baqaa",
+  "region": "hail",
+  "coords": [
+   27.5,
+   42.1
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "baqaa-darb-zubaydah",
+  "name": "Zarud & Al-Ajfar — Baqaa's Darb Zubaydah Stations",
+  "nativeName": "زرود والأجفر — محطات درب زبيدة في بقعاء",
+  "city": "Baqaa",
+  "region": "hail",
+  "coords": [
+   27.3,
+   42
+  ],
+  "cats": [
+   "archaeology",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-shanan-volcanic-villages",
+  "name": "Volcanic Crater Villages of Al-Shanan",
+  "nativeName": "قرى الشنان البركانية",
+  "city": "Al-Shanan",
+  "region": "hail",
+  "coords": [
+   27.1,
+   42.4
+  ],
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "shafan-cave",
+  "name": "Sha'fan Cave",
+  "nativeName": "كهف شعفان",
+  "city": "Al-Ha'it",
+  "region": "hail",
+  "coords": [
+   26.18,
+   39.88
+  ],
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-hait-archaeology-cluster",
+  "name": "Al-Ha'it Archaeological & Rock Art Sites",
+  "nativeName": "مواقع الحائط الأثرية",
+  "city": "Al-Ha'it",
+  "region": "hail",
+  "coords": [
+   26.05,
+   40.3
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "jabal-mahajjah",
+  "name": "Jabal Mahajjah",
+  "nativeName": "جبل محجة",
+  "city": "Al-Shamli",
+  "region": "hail",
+  "coords": [
+   27.012639,
+   39.500569
+  ],
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-shamli-historic-sites",
+  "name": "Qasr Al-Haniyah & Historic Wells of Al-Shamli",
+  "nativeName": "قصر الحنية وآبار الشملي التاريخية",
+  "city": "Al-Shamli",
+  "region": "hail",
+  "coords": [
+   26.95,
+   39.45
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "mawqaq-rock-art",
+  "name": "Rock Art & Ancient Cairns of Mawqaq",
+  "nativeName": "نقوش ورجوم موقق الأثرية",
+  "city": "Mawqaq",
+  "region": "hail",
+  "coords": [
+   27.27,
+   41.15
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "mawqaq-museums-palace",
+  "name": "Heritage Museums & Palace of Mawqaq",
+  "nativeName": "متاحف وديوانية موقق التراثية",
+  "city": "Mawqaq",
+  "region": "hail",
+  "coords": [
+   27.26,
+   41.09
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "sumairah-mosque",
+  "name": "Al-Jul'ud Historic Mosque, Sumairah",
+  "nativeName": "مسجد الجلعود التاريخي",
+  "city": "Sumairah",
+  "region": "hail",
+  "coords": [
+   26.87,
+   42.02
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "sumairah-darb-zubaydah",
+  "name": "Darb Zubaydah Stations of Sumairah",
+  "nativeName": "محطات درب زبيدة في سميراء",
+  "city": "Sumairah",
+  "region": "hail",
+  "coords": [
+   26.9,
+   42.1
+  ],
+  "cats": [
+   "archaeology",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-baayith-village",
+  "name": "Old Al-Ba'ayith Village, Darb Zubaydah Station & Mosque",
+  "nativeName": "بلدة البعايث القديمة ومحطتها على درب زبيدة",
+  "city": "Al-Sulaimi",
+  "region": "hail",
+  "coords": [
+   26.018932,
+   41.803319
+  ],
+  "cats": [
+   "heritage",
+   "archaeology",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-tuwaiher-castle",
+  "name": "Al-Tuwaiher Castle & Museum",
+  "nativeName": "قلعة الطويهر ومتحفها",
+  "city": "Al-Sulaimi",
+  "region": "hail",
+  "coords": [
+   26.1,
+   41.6
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-mustajiddah",
+  "name": "Historic Al-Mustajiddah, Al-Ghazalah",
+  "nativeName": "المستجدة التاريخية",
+  "city": "Al-Ghazalah",
+  "region": "hail",
+  "coords": [
+   26.694786,
+   41.525564
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "badai-al-badiyah",
+  "name": "Bada'i Al-Badiyah Archaeological Site",
+  "nativeName": "موقع بدائع البادية الأثري",
+  "city": "Al-Ghazalah",
+  "region": "hail",
+  "coords": [
+   26.75,
+   41.3
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "zaylai-maritime-museum",
+  "name": "Zayla'i Maritime Museum, Farasan Island",
+  "nativeName": "متحف الزيلعي البحري",
+  "city": "Farasan",
+  "region": "jazan",
+  "coords": [
+   16.705,
+   42.12
+  ],
+  "cats": [
+   "heritage",
+   "coast"
+  ]
+ },
+ {
+  "id": "al-khoubah-hot-springs",
+  "name": "Al-Khoubah Hot Springs",
+  "nativeName": "عيون الخوبة الحارة",
+  "city": "Al-Harth",
+  "region": "jazan",
+  "coords": [
+   16.7842,
+   43.1529
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-shuqaiq-beach",
+  "name": "Al-Shuqaiq Beach & Corniche",
+  "nativeName": "شاطئ وكورنيش الشقيق",
+  "city": "Al-Shuqaiq",
+  "region": "jazan",
+  "coords": [
+   17.7218,
+   42.026
+  ],
+  "cats": [
+   "coast"
+  ]
+ },
+ {
+  "id": "sabya-al-manarah-site",
+  "name": "Al-Manarah & Al-Rayan Archaeological Sites, Sabya",
+  "nativeName": "موقعا المنارة والريان الأثريان",
+  "city": "Sabya",
+  "region": "jazan",
+  "coords": [
+   17.1319,
+   42.5073
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-al-qahar",
+  "name": "Jabal Al-Qahar",
+  "nativeName": "جبال القهر",
+  "city": "Ar Rayth",
+  "region": "jazan",
+  "coords": [
+   17.6292,
+   42.9129
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "ras-tarfah-site",
+  "name": "Ras Tarfah Archaeological Site",
+  "nativeName": "موقع رأس طرفة الأثري",
+  "city": "Sabya",
+  "region": "jazan",
+  "coords": [
+   17,
+   42.1
+  ],
+  "cats": [
+   "archaeology",
+   "coast"
+  ]
+ },
+ {
+  "id": "najran-regional-museum",
+  "name": "Najran Regional Museum",
+  "nativeName": "متحف نجران الإقليمي",
+  "city": "Najran",
+  "region": "najran",
+  "coords": [
+   17.48,
+   44.12
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-qabil-village",
+  "name": "Al-Qabil Village, Najran",
+  "nativeName": "قرية القابل",
+  "city": "Najran",
+  "region": "najran",
+  "coords": [
+   17.5,
+   44.15
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-lijam-village",
+  "name": "Al-Lijam Village, Najran",
+  "nativeName": "قرية اللجام",
+  "city": "Najran",
+  "region": "najran",
+  "coords": [
+   17.49,
+   44.16
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "souq-al-janabi",
+  "name": "Souq Al-Janabi, Najran",
+  "nativeName": "سوق الجنابي",
+  "city": "Najran",
+  "region": "najran",
+  "coords": [
+   17.495,
+   44.13
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "uruq-al-mundafin",
+  "name": "Uruq Al-Mundafin",
+  "nativeName": "عروق المنضفن",
+  "city": "Najran",
+  "region": "najran",
+  "coords": [
+   18,
+   45.5
+  ],
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "king-fahd-park-najran",
+  "name": "King Fahd Park, Najran (Saqam Forest)",
+  "nativeName": "منتزه الملك فهد — غابة سقام",
+  "city": "Najran",
+  "region": "najran",
+  "coords": [
+   17.45,
+   44.13
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-midmar-tower",
+  "name": "Kasbat Al-Midmar, Badr Al-Janoub",
+  "nativeName": "قصبة المضمار",
+  "city": "Badr Al-Janoub",
+  "region": "najran",
+  "coords": [
+   17.33,
+   43.93
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "prince-hussam-park",
+  "name": "Prince Hussam Park, Al-Bahah",
+  "nativeName": "منتزه الأمير حسام",
+  "city": "Al-Bahah",
+  "region": "bahah",
+  "coords": [
+   20.015,
+   41.465
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "khairah-jadar-waterfall-park",
+  "name": "Khairah Forest Park & Jadar Waterfall",
+  "nativeName": "غابة خيرة وشلالات جادر",
+  "city": "Al-Bahah",
+  "region": "bahah",
+  "coords": [
+   19.8,
+   41.35
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "bin-raqoush-palace",
+  "name": "Bin Raqoush Palace, Al-Bahah",
+  "nativeName": "قصر بن رقوش",
+  "city": "Al-Bahah",
+  "region": "bahah",
+  "coords": [
+   20.05,
+   41.46
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-baha-regional-museum",
+  "name": "Al-Bahah Regional Museum",
+  "nativeName": "متحف الباحة الإقليمي للآثار والتراث",
+  "city": "Al-Bahah",
+  "region": "bahah",
+  "coords": [
+   20.02,
+   41.45
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-malad-twin-fortresses",
+  "name": "Al-Malad Twin Fortresses (Al-Akhawain Castle)",
+  "nativeName": "قلعتا الأخوين — قرية الملد",
+  "city": "Al-Bahah",
+  "region": "bahah",
+  "coords": [
+   19.98,
+   41.47
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "wadi-al-janabeen-dam-park",
+  "name": "Wadi Al-Janabeen Dam & Park, Baljurashi",
+  "nativeName": "سد ومنتزه وادي الجنابين",
+  "city": "Baljurashi",
+  "region": "bahah",
+  "coords": [
+   19.87,
+   41.57
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "souq-al-sabt-baljurashi",
+  "name": "Saturday Market (Souq Al-Sabt), Baljurashi",
+  "nativeName": "سوق السبت",
+  "city": "Baljurashi",
+  "region": "bahah",
+  "coords": [
+   19.865,
+   41.565
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "bani-hasan-villages",
+  "name": "Bani Hasan Heritage Villages",
+  "nativeName": "قرى بني حسن التراثية",
+  "city": "Al-Bahah",
+  "region": "bahah",
+  "coords": [
+   20.2,
+   41.3
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-ayed-heritage-houses",
+  "name": "Al-Ayed Heritage Houses, Bani Kabir",
+  "nativeName": "بيوت العايد التراثية — بني كبير",
+  "city": "Baljurashi",
+  "region": "bahah",
+  "coords": [
+   19.87,
+   41.56
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-mandaq-viewpoint-parks",
+  "name": "Al-Mandaq Viewpoint Parks",
+  "nativeName": "منتزهات المندق ذات الإطلالات",
+  "city": "Al-Mandaq",
+  "region": "bahah",
+  "coords": [
+   20.18,
+   41.22
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "nassif-house-jeddah",
+  "name": "Nassif House (Beit Nassif)",
+  "nativeName": "بيت نصيف",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.484137,
+   39.187641
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "beit-al-matbouli",
+  "name": "Beit Al-Matbouli",
+  "nativeName": "بيت المتبولي",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.484938,
+   39.188812
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "khuzam-palace",
+  "name": "Khuzam Palace (Jeddah Regional Museum)",
+  "nativeName": "قصر خزام",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.473737,
+   39.206734
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "eve-grave-cemetery-jeddah",
+  "name": "Mother Eve Cemetery (Qabr Hawwa)",
+  "nativeName": "مقبرة أمنا حواء",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.491944,
+   39.19
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-shafii-uthman-mosques-jeddah",
+  "name": "Al-Shafi'i & Uthman bin Affan Mosques, Al-Balad",
+  "nativeName": "مسجد الشافعي ومسجد عثمان بن عفان",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.485,
+   39.1878
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "bab-makkah-souq-alalawi",
+  "name": "Bab Makkah Gate & Souq Al-Alawi",
+  "nativeName": "باب مكة وسوق العلوي",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.4852,
+   39.1865
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "tariq-abdulhakim-museum",
+  "name": "Tariq Abdulhakim Museum",
+  "nativeName": "مركز طارق عبدالحكيم",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.4856,
+   39.187
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "abraq-al-raghama",
+  "name": "Abraq Al-Raghama (King Abdulaziz Cultural Center)",
+  "nativeName": "أبرق الرغامة",
+  "city": "Jeddah",
+  "region": "makkah",
+  "coords": [
+   21.52,
+   39.27
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "qurwa-merchant-palaces-taif",
+  "name": "Qurwa Merchant Palaces (Al-Dahlawi, Al-Bouqari & Al-Sabban)",
+  "nativeName": "قصور الدهلوي والبوقري والصبان",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.272638,
+   40.400328
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "mishrefah-palace",
+  "name": "Mishrefah Palace",
+  "nativeName": "قصر مشرفة الأثري",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.573938,
+   40.682141
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "abdullah-ibn-abbas-mosque",
+  "name": "Abdullah Ibn Abbas Mosque, Taif",
+  "nativeName": "مسجد عبدالله بن عباس",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.270087,
+   40.408234
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-kou-addas-mosques-taif",
+  "name": "Al-Kou' & Addas Mosques, Taif",
+  "nativeName": "مسجد الكوع ومسجد عداس",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.257688,
+   40.390828
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "saysad-dam",
+  "name": "Saysad Dam",
+  "nativeName": "سد سيسد",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.293288,
+   40.494359
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "taif-historic-dams-samlagi-thalaba",
+  "name": "Historic Dams of Taif: Al-Samlagi & Thalaba",
+  "nativeName": "سد السملقي وسد ثلبة الأثري",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.129438,
+   40.512328
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "taif-souq-albalad-bab-alrea",
+  "name": "Taif Souq Al-Balad & Bab Al-Rea",
+  "nativeName": "سوق البلد وباب الريع",
+  "city": "Taif",
+  "region": "makkah",
+  "coords": [
+   21.272112,
+   40.409203
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "hudaybiyah-treaty-site",
+  "name": "Al-Hudaybiyah (Treaty Site, Mosque & Well)",
+  "nativeName": "موقع صلح الحديبية ومسجد وبئر الحديبية",
+  "city": "Bahrah",
+  "region": "makkah",
+  "coords": [
+   21.442112,
+   39.625734
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-shuaibah-historic-port",
+  "name": "Historic Al-Shuaibah Port",
+  "nativeName": "ميناء الشعيبة التاريخي",
+  "city": "Bahrah",
+  "region": "makkah",
+  "coords": [
+   21.096838,
+   39.196891
+  ],
+  "cats": [
+   "heritage",
+   "archaeology",
+   "coast"
+  ]
+ },
+ {
+  "id": "hadda-historic-village",
+  "name": "Hadda Historic Village",
+  "nativeName": "قرية حداء التاريخية",
+  "city": "Bahrah",
+  "region": "makkah",
+  "coords": [
+   21.440137,
+   39.522266
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "old-bahrah-town",
+  "name": "Old Bahrah Town",
+  "nativeName": "بلدة بحرة القديمة",
+  "city": "Bahrah",
+  "region": "makkah",
+  "coords": [
+   21.46,
+   39.56
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "asfan-fortress",
+  "name": "Asfan Fortress (Qal'at Asfan)",
+  "nativeName": "قلعة عسفان",
+  "city": "Al-Jumum",
+  "region": "makkah",
+  "coords": [
+   21.85,
+   39.61
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "wadi-fatimah-marr-alzahran",
+  "name": "Wadi Fatimah (Marr al-Zahran)",
+  "nativeName": "وادي فاطمة (مر الظهران)",
+  "city": "Al-Jumum",
+  "region": "makkah",
+  "coords": [
+   21.55,
+   39.55
+  ],
+  "cats": [
+   "heritage",
+   "archaeology",
+   "nature"
+  ]
+ },
+ {
+  "id": "suq-majannah-archaeological-site",
+  "name": "Suq Majannah Archaeological Site",
+  "nativeName": "سوق مجنة الأثري",
+  "city": "Al-Jumum",
+  "region": "makkah",
+  "coords": [
+   21.65,
+   39.65
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-tahunah-windmill",
+  "name": "Al-Tahunah Archaeological Windmill",
+  "nativeName": "مبنى الطاحونة الأثري",
+  "city": "Al-Qunfudhah",
+  "region": "makkah",
+  "coords": [
+   19.122838,
+   41.077359
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "suq-hubashah-market",
+  "name": "Suq Hubashah Historical Market",
+  "nativeName": "سوق حباشة التاريخي",
+  "city": "Al-Qunfudhah",
+  "region": "makkah",
+  "coords": [
+   19.431062,
+   41.623063
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-qunfudhah-historic-port",
+  "name": "Al-Qunfudhah Historic Port",
+  "nativeName": "ميناء القنفذة التاريخي",
+  "city": "Al-Qunfudhah",
+  "region": "makkah",
+  "coords": [
+   19.126,
+   41.079
+  ],
+  "cats": [
+   "heritage",
+   "coast"
+  ]
+ },
+ {
+  "id": "al-qunfudhah-museum",
+  "name": "Al-Qunfudhah General Museum of Archaeology and Heritage",
+  "nativeName": "متحف القنفذة العام للآثار والتراث الشعبي",
+  "city": "Al-Qunfudhah",
+  "region": "makkah",
+  "coords": [
+   19.122838,
+   41.077359
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "qalat-al-aynah",
+  "name": "Qal'at Al-Aynah (Al-Aynah Castle)",
+  "nativeName": "قلعة العينة",
+  "city": "Al-Qunfudhah",
+  "region": "makkah",
+  "coords": [
+   19.25,
+   41.3
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "asham-archaeological-village",
+  "name": "Asham Archaeological Village",
+  "nativeName": "قرية عشم الأثرية",
+  "city": "Al-Qunfudhah",
+  "region": "makkah",
+  "coords": [
+   19.3,
+   41.2
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-sirrayn-archaeological-port",
+  "name": "Al-Sirrayn Archaeological Port",
+  "nativeName": "ميناء السرين الأثري",
+  "city": "Al-Lith",
+  "region": "makkah",
+  "coords": [
+   19.900737,
+   40.557797
+  ],
+  "cats": [
+   "heritage",
+   "archaeology",
+   "coast"
+  ]
+ },
+ {
+  "id": "miqat-yalamlam",
+  "name": "Miqat Yalamlam",
+  "nativeName": "ميقات يلملم",
+  "city": "Al-Lith",
+  "region": "makkah",
+  "coords": [
+   20.517313,
+   39.871266
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-sadiyah-miqat-ruins",
+  "name": "Old Al-Sa'diyah Miqat Ruins & Well",
+  "nativeName": "آثار ميقات السعدية القديم وبئر السعدية",
+  "city": "Al-Lith",
+  "region": "makkah",
+  "coords": [
+   20.722562,
+   39.911562
+  ],
+  "cats": [
+   "heritage",
+   "archaeology",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-ain-al-harrah-springs",
+  "name": "Al-Ain Al-Harrah (Ghamiqah Hot Springs)",
+  "nativeName": "العين الحارة بغميقة",
+  "city": "Al-Lith",
+  "region": "makkah",
+  "coords": [
+   20,
+   40.3
+  ],
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "adham-stone-forts",
+  "name": "Historic Stone Forts of Adham",
+  "nativeName": "حصون أضم الأثرية",
+  "city": "Adham",
+  "region": "makkah",
+  "coords": [
+   20.448962,
+   40.885047
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "hisn-abithah",
+  "name": "Hisn Abithah & Terraced Village",
+  "nativeName": "حصن عابثة",
+  "city": "Adham",
+  "region": "makkah",
+  "coords": [
+   20.511937,
+   40.854312
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "sakhra-abu-al-nuqur",
+  "name": "Sakhra Abu Al-Nuqur (Rock Inscription Site)",
+  "nativeName": "صخرة أبو النقور",
+  "city": "Adham",
+  "region": "makkah",
+  "coords": [
+   20.320737,
+   40.892297
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "suq-al-thulatha-cave",
+  "name": "Suq Al-Thulatha & Al-Ghar (Market & Judicial Cave)",
+  "nativeName": "سوق الثلاثاء والغار",
+  "city": "Adham",
+  "region": "makkah",
+  "coords": [
+   20.447833,
+   40.893917
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-moaqqas-heritage-villages",
+  "name": "Al-Moaqqas Heritage Villages & Upper Wadi Qanuna",
+  "nativeName": "قرى المعقص الأثرية ووادي قنونا",
+  "city": "Al-Ardiyat",
+  "region": "makkah",
+  "coords": [
+   19.509938,
+   41.668516
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "qusur-al-wahhas",
+  "name": "Qusur Al Wahhas (Historic Mansions)",
+  "nativeName": "قصور آل وهاس",
+  "city": "Al-Ardiyat",
+  "region": "makkah",
+  "coords": [
+   19.45,
+   41.6
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-ardiyat-heritage-museum",
+  "name": "Al-Ardiyat Heritage Museum",
+  "nativeName": "متحف تراث العرضيات بسبت شمران",
+  "city": "Al-Ardiyat",
+  "region": "makkah",
+  "coords": [
+   19.4,
+   41.55
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "qalat-al-burhan-alirq-alrusus",
+  "name": "Qal'at Al-Burhan, Al-Irq & Al-Rusus Graves",
+  "nativeName": "قلعة البرحان وقرية العرق ومقابر الرسوس",
+  "city": "Al-Ardiyat",
+  "region": "makkah",
+  "coords": [
+   19.35,
+   41.5
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "miqat-al-juhfah",
+  "name": "Miqat Al-Juhfah",
+  "nativeName": "ميقات الجحفة",
+  "city": "Rabigh",
+  "region": "makkah",
+  "coords": [
+   22.704719,
+   39.146726
+  ],
+  "cats": [
+   "religious",
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "qasr-aliya-juhfah-fort",
+  "name": "Qasr Aliya (Al-Juhfah Archaeological Fort)",
+  "nativeName": "قصر علياء (قلعة الجحفة الأثرية)",
+  "city": "Rabigh",
+  "region": "makkah",
+  "coords": [
+   22.738889,
+   39.138333
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-abwa-site",
+  "name": "Al-Abwa & Suq Al-Abwa Archaeological Site",
+  "nativeName": "الأبواء وسوق الأبواء الأثري",
+  "city": "Rabigh",
+  "region": "makkah",
+  "coords": [
+   23.109167,
+   39.094444
+  ],
+  "cats": [
+   "religious",
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-muraishah-rabigh-castle",
+  "name": "Al-Mura'ishah Village & Rabigh Castle Tower",
+  "nativeName": "قرية المراعشة وبرج قلعة رابغ",
+  "city": "Rabigh",
+  "region": "makkah",
+  "coords": [
+   22.798,
+   39.032
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "khulays-fortress",
+  "name": "Khulays Fortress",
+  "nativeName": "قلعة خليص",
+  "city": "Khulays",
+  "region": "makkah",
+  "coords": [
+   22.157037,
+   39.353828
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-jamdan",
+  "name": "Jabal Jamdan",
+  "nativeName": "جبل جمدان",
+  "city": "Khulays",
+  "region": "makkah",
+  "coords": [
+   22.132437,
+   39.291437
+  ],
+  "cats": [
+   "religious",
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "umm-mabad-tent-site",
+  "name": "Site of Umm Ma'bad's Tent, Wadi Qudaid",
+  "nativeName": "موقع خيمة أم معبد (وادي قديد)",
+  "city": "Khulays",
+  "region": "makkah",
+  "coords": [
+   22.550178,
+   39.501019
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "medid-fortress-khulays-museum",
+  "name": "Medid Fortress & Khulays Heritage Museum",
+  "nativeName": "قلعة مديد ومتحف خليص التراثي",
+  "city": "Khulays",
+  "region": "makkah",
+  "coords": [
+   22.16,
+   39.36
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-shamnaseer",
+  "name": "Jabal Shamnaseer",
+  "nativeName": "جبل شمنصير",
+  "city": "Al-Kamil",
+  "region": "makkah",
+  "coords": [
+   22.27778,
+   39.97361
+  ],
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "wadi-saya-springs",
+  "name": "Wadi Saya & Historic Springs",
+  "nativeName": "وادي ساية وعيونه التاريخية",
+  "city": "Al-Kamil",
+  "region": "makkah",
+  "coords": [
+   22.477963,
+   39.892516
+  ],
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "harrat-mahayi-rockart-forts",
+  "name": "Harrat Mahayi Rock Art & Al-Kamil Historic Forts",
+  "nativeName": "حرة محايي وحصن ابن عمر النجاري ومتحف الكامل",
+  "city": "Al-Kamil",
+  "region": "makkah",
+  "coords": [
+   22.45,
+   39.85
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "bani-saad-heritage-villages",
+  "name": "Heritage Villages of Bani Saad (Al-Kalada, Laghab & Al-Ghadran)",
+  "nativeName": "قرى الكلادة ولغب والغدران التراثية",
+  "city": "Maysan",
+  "region": "makkah",
+  "coords": [
+   20.900113,
+   40.780203
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "asfah-archaeological-village",
+  "name": "Asfah Archaeological Village (Jabal Bathrah)",
+  "nativeName": "قرية أصفة الأثرية (جبل بثرة)",
+  "city": "Maysan",
+  "region": "makkah",
+  "coords": [
+   20.403688,
+   41.137812
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "suq-sayadah-jarir-mosque",
+  "name": "Suq Sayadah Market & Jarir ibn Abdullah Mosque",
+  "nativeName": "سوق صيادة الشعبي ومسجد جرير بن عبدالله البجلي",
+  "city": "Maysan",
+  "region": "makkah",
+  "coords": [
+   20.654087,
+   40.991172
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "hisn-al-ajma-observatory",
+  "name": "Hisn Al-Ajmah & Majardat Thaqif Observatory",
+  "nativeName": "حصن العجمة ومجردة ثقيف الأثرية",
+  "city": "Maysan",
+  "region": "makkah",
+  "coords": [
+   20.75,
+   40.9
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "harrat-sabi-habashi-cave",
+  "name": "Harrat Sabi' & Al-Habashi Lava Cave",
+  "nativeName": "حرة سبيع وكهف غار الحباشي",
+  "city": "Ranyah",
+  "region": "makkah",
+  "coords": [
+   21.166667,
+   42.166667
+  ],
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-sali-ranyah",
+  "name": "Jabal Sali (Selly Mountain)",
+  "nativeName": "جبل سلي",
+  "city": "Ranyah",
+  "region": "makkah",
+  "coords": [
+   21.2,
+   42.3
+  ],
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-maghra-heritage-village-ranyah",
+  "name": "Al-Maghra Heritage Village, Bir Al-Hijazah & Rock Art",
+  "nativeName": "قرية المغرى وبئر الحجيزة ونقوش رنية",
+  "city": "Ranyah",
+  "region": "makkah",
+  "coords": [
+   21.25,
+   42.2
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "shanqal-fort",
+  "name": "Shanqal Fort",
+  "nativeName": "قلعة شنقل الأثرية",
+  "city": "Turubah",
+  "region": "makkah",
+  "coords": [
+   21.199887,
+   41.657047
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-muhyi-palaces",
+  "name": "Al-Muhyi Palaces (Al-Hazm Palace)",
+  "nativeName": "قصور آل محي",
+  "city": "Turubah",
+  "region": "makkah",
+  "coords": [
+   21.229163,
+   41.650203
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ramadan-market-turubah",
+  "name": "Ramadan Market (Turubah Old Market)",
+  "nativeName": "سوق رمادان",
+  "city": "Turubah",
+  "region": "makkah",
+  "coords": [
+   21.219412,
+   41.644297
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "darb-al-fil",
+  "name": "Darb Al-Fil (Ancient Elephant Trail)",
+  "nativeName": "درب الفيل الأثري",
+  "city": "Turubah",
+  "region": "makkah",
+  "coords": [
+   21.35,
+   41.55
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "munaif-site-queen-elyasa-palace",
+  "name": "Munaif Archaeological Site & Queen Elyasa Palace",
+  "nativeName": "موقع منيف الأثري وقصر الملكة إلياسة",
+  "city": "Turubah",
+  "region": "makkah",
+  "coords": [
+   21.2,
+   41.65
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-musaher-castle",
+  "name": "Al-Musaher Castle",
+  "nativeName": "قلعة المسهر",
+  "city": "Al-Khurmah",
+  "region": "makkah",
+  "coords": [
+   21.581962,
+   41.872672
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-tin-gharamil",
+  "name": "Jabal Tin & Al-Gharamil",
+  "nativeName": "جبل تين والغراميل",
+  "city": "Al-Khurmah",
+  "region": "makkah",
+  "coords": [
+   22.010163,
+   41.616078
+  ],
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabbar-palace-khurmah",
+  "name": "Jabbar Palace (Qasr Al-Sab'an)",
+  "nativeName": "قصر جبار (قصر السبعان)",
+  "city": "Al-Khurmah",
+  "region": "makkah",
+  "coords": [
+   22,
+   41.9
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-khurmah-old-market",
+  "name": "Al-Khurmah Old Market",
+  "nativeName": "السوق القديم بالخرمة",
+  "city": "Al-Khurmah",
+  "region": "makkah",
+  "coords": [
+   21.9029,
+   42.0328
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "buqairan-palace-hawqan-castle",
+  "name": "Buqairan Palace, Hawqan & Sharif Bin Lu'ay Castle",
+  "nativeName": "قصر بقيران وآثار حوقان وقلعة الشريف بن لؤي",
+  "city": "Al-Khurmah",
+  "region": "makkah",
+  "coords": [
+   21.95,
+   41.95
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-muwayh-king-abdulaziz-palace",
+  "name": "King Abdulaziz Palace, Old Al-Muwayh",
+  "nativeName": "قصر الملك عبدالعزيز بالمويه القديم",
+  "city": "Al-Muwayh",
+  "region": "makkah",
+  "coords": [
+   22.74176,
+   41.589691
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "harrat-kishb-volcanic-field",
+  "name": "Harrat Kishb Volcanic Field",
+  "nativeName": "حرة كشب",
+  "city": "Al-Muwayh",
+  "region": "makkah",
+  "coords": [
+   22.916667,
+   41.233056
+  ],
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "umm-al-doum-museum-darb-zubaydah",
+  "name": "Umm Al-Doum Heritage Museum & Darb Zubaydah",
+  "nativeName": "متحف أم الدوم ودرب زبيدة",
+  "city": "Al-Muwayh",
+  "region": "makkah",
+  "coords": [
+   22.633188,
+   41.371641
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "darb-zubaydah-wadi-alaqiq-stations",
+  "name": "Darb Zubaydah Water Stations of Wadi Al-Aqiq (Birkat Wajrah & Birkat Al-Aqiq)",
+  "nativeName": "بركة الخرابة وبركة العقيق (غمرة)",
+  "city": "Al-Muwayh",
+  "region": "makkah",
+  "coords": [
+   22.194987,
+   40.834234
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-gharabah-mountain-trail",
+  "name": "Al-Gharabah Mountain Trail",
+  "nativeName": "مسار جبل الغرابة",
+  "city": "Al-Thadiq",
+  "region": "riyadh",
+  "coords": [
+   25.2512,
+   45.8122
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "shuaib-umm-qasr",
+  "name": "Shuaib Umm Qasr (Wadi Umm Al-Qasr) Walkway",
+  "nativeName": "شعيب أم قصر",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.6051,
+   46.6368
+  ],
+  "cats": [
+   "nature",
+   "modern"
+  ]
+ },
+ {
+  "id": "souq-al-thumairi",
+  "name": "Souq Al-Thumairi",
+  "nativeName": "سوق الثميري",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.6316,
+   46.7132
+  ],
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "souq-taibah",
+  "name": "Souq Taibah & Souq Al-Owais",
+  "nativeName": "سوق طيبة وسوق العويس",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.7345,
+   46.6629
+  ],
+  "cats": [
+   "modern",
+   "heritage"
+  ]
+ },
+ {
+  "id": "roshn-front",
+  "name": "Roshn Front",
+  "nativeName": "واجهة روشن",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.8414,
+   46.7334
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "the-view-mall",
+  "name": "The View Mall",
+  "nativeName": "ذا فيو مول",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.696,
+   46.7285
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "al-hamra-mall",
+  "name": "Al Hamra Mall",
+  "nativeName": "مول الحمراء",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.7665,
+   46.7546
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "snow-city-othaim",
+  "name": "Snow City (Al Othaim Mall)",
+  "nativeName": "سنو سيتي - مجمع العثيم مول",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.6844,
+   46.7753
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "al-watan-park",
+  "name": "Al Watan Park",
+  "nativeName": "حديقة الوطن",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.6446,
+   46.7105
+  ],
+  "cats": [
+   "nature",
+   "modern"
+  ]
+ },
+ {
+  "id": "king-salman-science-oasis",
+  "name": "King Salman Science Oasis",
+  "nativeName": "واحة الملك سلمان للعلوم",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.5995,
+   46.695
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "naila-art-gallery",
+  "name": "Naila Art Gallery",
+  "nativeName": "معرض نائلة للفنون",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.7136,
+   46.665
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "rawdat-al-khararah",
+  "name": "Rawdat Al-Khararah (Al-Kharrarah National Park)",
+  "nativeName": "روضة الخرارة",
+  "city": "Al-Muzahmiyyah",
+  "region": "riyadh",
+  "coords": [
+   24.4071,
+   46.2462
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "bujairi-terrace",
+  "name": "Bujairi Terrace",
+  "nativeName": "البجيري تراس",
+  "city": "Diriyah",
+  "region": "riyadh",
+  "coords": [
+   24.7358,
+   46.5759
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Diriyah",
+  "cats": [
+   "modern",
+   "heritage"
+  ]
+ },
+ {
+  "id": "saqr-aljazirah",
+  "name": "Saqr Aljazirah Aviation Museum",
+  "nativeName": "متحف صقر الجزيرة للطيران",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.7528,
+   46.7371
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Saqr_Aljazirah_Aviation_Museum",
+  "cats": [
+   "modern",
+   "heritage"
+  ]
+ },
+ {
+  "id": "riyadh-park-mall",
+  "name": "Riyadh Park",
+  "nativeName": "الرياض بارك",
+  "city": "Riyadh",
+  "region": "riyadh",
+  "coords": [
+   24.7569,
+   46.6301
+  ],
+  "cats": [
+   "modern"
+  ]
+ },
+ {
+  "id": "rawdat-al-tanhat",
+  "name": "Rawdat Al-Tanhat",
+  "nativeName": "روضة التنهاة",
+  "city": "Rimah",
+  "region": "riyadh",
+  "coords": [
+   25.2,
+   47.15
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "jabal-al-tawbad",
+  "name": "Jabal Al-Tawbad (Mount of Qais & Layla)",
+  "nativeName": "جبل التوباد",
+  "city": "Al-Ghayl, Al-Aflaj",
+  "region": "riyadh",
+  "coords": [
+   22.5753,
+   46.5193
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "uyun-al-aflaj",
+  "name": "Uyun Al-Aflaj (Historic Springs of Al-Aflaj)",
+  "nativeName": "عيون الأفلاج التاريخية",
+  "city": "Al-Rawdah, Al-Aflaj",
+  "region": "riyadh",
+  "coords": [
+   22.1683,
+   46.7074
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "layla-historic-quarters",
+  "name": "Historic Mud Quarters of Layla",
+  "nativeName": "الأحياء التراثية الطينية بليلى",
+  "city": "Layla, Al-Aflaj",
+  "region": "riyadh",
+  "coords": [
+   22.2833,
+   46.7333
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-aflaj-mud-palaces",
+  "name": "Historic Mud Palaces of Al-Aflaj",
+  "nativeName": "قصور الأفلاج الطينية التاريخية",
+  "city": "Al-Aflaj",
+  "region": "riyadh",
+  "coords": [
+   22.1,
+   46.4
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-aflaj-heritage-museums",
+  "name": "Heritage Museums of Al-Aflaj",
+  "nativeName": "المتاحف التراثية بالأفلاج",
+  "city": "Al-Aflaj",
+  "region": "riyadh",
+  "coords": [
+   22.296,
+   46.727
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-aflaj-mud-mosques",
+  "name": "Historic Mud Mosques of Al-Aflaj",
+  "nativeName": "المساجد الطينية التاريخية بالأفلاج",
+  "city": "Al-Aflaj",
+  "region": "riyadh",
+  "coords": [
+   22.29,
+   46.63
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "bir-afif-al-oud",
+  "name": "Bi'r Afif Al-Oud (The Well That Named a City)",
+  "nativeName": "بئر عفيف العود",
+  "city": "Afif",
+  "region": "riyadh",
+  "coords": [
+   23.91,
+   42.9203
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "afif-volcanic-hills",
+  "name": "Volcanic Hills of Afif",
+  "nativeName": "جبال عفيف البركانية",
+  "city": "Afif",
+  "region": "riyadh",
+  "coords": [
+   23.7008,
+   43.14
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "afif-heritage-landmarks",
+  "name": "Heritage Landmarks of Afif Town",
+  "nativeName": "معالم عفيف التراثية",
+  "city": "Afif",
+  "region": "riyadh",
+  "coords": [
+   23.91,
+   42.9203
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "king-abdulaziz-park-afif",
+  "name": "King Abdulaziz Park, Afif",
+  "nativeName": "حديقة الملك عبدالعزيز",
+  "city": "Afif",
+  "region": "riyadh",
+  "coords": [
+   23.91,
+   42.9203
+  ],
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "dawadmi-abdulaziz-palace",
+  "name": "King Abdulaziz Palace, Al Dawadmi",
+  "nativeName": "قصر الملك عبدالعزيز بالدوادمي",
+  "city": "Al-Dawadmi",
+  "region": "riyadh",
+  "coords": [
+   24.4942,
+   44.3833
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ash-shuara-jabal-thahlan",
+  "name": "Ash Shu'ara Heritage Village & Jabal Thahlan",
+  "nativeName": "قرية الشعراء وجبل ثهلان",
+  "city": "Al-Dawadmi",
+  "region": "riyadh",
+  "coords": [
+   24.2175,
+   44.1239
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "masel-al-jumh",
+  "name": "Masel al-Jumh (Ancient Sabaean Inscriptions)",
+  "nativeName": "ماسل الجمح",
+  "city": "Al-Dawadmi",
+  "region": "riyadh",
+  "coords": [
+   24.14,
+   44.38
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "safaqah-paleolithic-site",
+  "name": "Safaqah Paleolithic Site",
+  "nativeName": "صفاقة",
+  "city": "Al-Dawadmi",
+  "region": "riyadh",
+  "coords": [
+   24.3,
+   44.55
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "dawadmi-ancient-inscriptions",
+  "name": "Ancient Inscriptions & Mining Sites of Al Dawadmi",
+  "nativeName": "نقوش ومواقع تعدين الدوادمي",
+  "city": "Al-Dawadmi",
+  "region": "riyadh",
+  "coords": [
+   24.494167,
+   44.383333
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "dawadmi-historic-villages-wells",
+  "name": "Historic Villages & Wells of Al Dawadmi",
+  "nativeName": "قرى وآبار الدوادمي التاريخية",
+  "city": "Al-Dawadmi",
+  "region": "riyadh",
+  "coords": [
+   24.494167,
+   44.383333
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "dilam-wall",
+  "name": "Ad-Dilam Wall (1796 Fortress & Battle Site)",
+  "nativeName": "سور الدلم",
+  "city": "Al-Dilam",
+  "region": "riyadh",
+  "coords": [
+   23.9903,
+   47.2094
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "wadi-mawan-canyon",
+  "name": "Wadi Mawan, Qasr Mawan & Hidden Canyon",
+  "nativeName": "وادي ماوان وقصوره والوادي المخفي",
+  "city": "Al-Dilam",
+  "region": "riyadh",
+  "coords": [
+   23.95,
+   47.05
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "khafs-daghrah",
+  "name": "Khafs Daghrah Ruins and Springs",
+  "nativeName": "خفس دغرة",
+  "city": "Al-Dilam",
+  "region": "riyadh",
+  "coords": [
+   23.8345,
+   47.1925
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology",
+   "nature"
+  ]
+ },
+ {
+  "id": "dilam-museum",
+  "name": "Ad-Dilam Museum (Abaq Al-Tareekh)",
+  "nativeName": "متحف الدلم عبق التاريخ",
+  "city": "Al-Dilam",
+  "region": "riyadh",
+  "coords": [
+   23.9903,
+   47.2094
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "dilam-town-heritage-landmarks",
+  "name": "Heritage Landmarks of Al-Dilam Town",
+  "nativeName": "معالم الدلم التراثية",
+  "city": "Al-Dilam",
+  "region": "riyadh",
+  "coords": [
+   23.9903,
+   47.2094
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "historic-caravan-trails-naam",
+  "name": "Historic Caravan Trails of Na'am",
+  "nativeName": "دروب نعام التاريخية",
+  "city": "Na'am, Al-Hariq",
+  "region": "riyadh",
+  "coords": [
+   23.6191,
+   46.6476
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "naam-historical-center",
+  "name": "Na'am Historical Center",
+  "nativeName": "مركز نعام التاريخي",
+  "city": "Na'am, Al-Hariq",
+  "region": "riyadh",
+  "coords": [
+   23.62,
+   46.65
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-mufaijer-heritage-village",
+  "name": "Al-Mufaijer Heritage Village",
+  "nativeName": "قرية المفيجر التراثية",
+  "city": "Al-Mufaijer, Al-Hariq",
+  "region": "riyadh",
+  "coords": [
+   23.59,
+   46.74
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-hariq-dam",
+  "name": "Al-Hariq Dam",
+  "nativeName": "سد الحريق",
+  "city": "Al-Hariq",
+  "region": "riyadh",
+  "coords": [
+   23.58,
+   46.76
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "al-hariq-old-town-forts",
+  "name": "Old Town, Wall & Forts of Al-Hariq",
+  "nativeName": "البلدة القديمة وسور وقصور الحريق",
+  "city": "Al-Hariq",
+  "region": "riyadh",
+  "coords": [
+   23.58,
+   46.76
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "nafahat-almadi-museum",
+  "name": "Nafahat Al-Madi Museum",
+  "nativeName": "متحف نفحات الماضي",
+  "city": "Al-Hariq",
+  "region": "riyadh",
+  "coords": [
+   23.58,
+   46.76
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "burj-al-ruqaybah",
+  "name": "Burj Al-Ruqaybah (Watchtower)",
+  "nativeName": "برج الرقيبة",
+  "city": "Al Dirah, Al-Quway'iyah",
+  "region": "riyadh",
+  "coords": [
+   24.07,
+   45.27
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "quwayiyah-poetic-landmarks",
+  "name": "Jabal Sabha (Yadhbul) & Al-Dakhul wa Hawmal",
+  "nativeName": "جبل صبحا (يذبل) والدخول وحومل",
+  "city": "Al-Quway'iyah",
+  "region": "riyadh",
+  "coords": [
+   24,
+   45.1
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-amar-mine",
+  "name": "Al-Amar Underground Mine",
+  "nativeName": "منجم الأمار",
+  "city": "Al-Amar, Al-Quway'iyah",
+  "region": "riyadh",
+  "coords": [
+   23.7814,
+   45.0708
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "quwayiyah-rock-art-inscriptions",
+  "name": "Ancient Rock Art & Inscriptions of Al-Quway'iyah",
+  "nativeName": "نقوش ورسوم صخرية بالقويعية",
+  "city": "Al-Quway'iyah",
+  "region": "riyadh",
+  "coords": [
+   24.09,
+   45.3
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "quwayiyah-historic-villages",
+  "name": "Historic Villages of Al-Quway'iyah",
+  "nativeName": "قرى القويعية التاريخية",
+  "city": "Al-Quway'iyah",
+  "region": "riyadh",
+  "coords": [
+   24.05,
+   45.25
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-shammam-hisn-bin-isam",
+  "name": "Jabal Shammam & Hisn Bin Isam",
+  "nativeName": "جبل شمام وحصن بن عصام",
+  "city": "Al-Quway'iyah",
+  "region": "riyadh",
+  "coords": [
+   24.1,
+   45.2
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "quwayiyah-civic-landmarks",
+  "name": "Civic Landmarks of Al-Quway'iyah Town",
+  "nativeName": "معالم القويعية المدنية",
+  "city": "Al-Quway'iyah",
+  "region": "riyadh",
+  "coords": [
+   24.07,
+   45.27
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "old-al-rayn",
+  "name": "Old Al-Rayn (Al-Rayn Al-Qadim)",
+  "nativeName": "الرين القديم",
+  "city": "Al-Rayn",
+  "region": "riyadh",
+  "coords": [
+   23.5426,
+   45.511
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-rayn-black-mountains",
+  "name": "The Black Mountains of Al-Rayn",
+  "nativeName": "الجبال السوداء بالرين",
+  "city": "Al-Rayn",
+  "region": "riyadh",
+  "coords": [
+   23.45,
+   45.4
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "ghar-al-shifa-cave",
+  "name": "Ghar Al-Shifa Cave",
+  "nativeName": "غار الشفا",
+  "city": "Al-Rayn",
+  "region": "riyadh",
+  "coords": [
+   23.45,
+   45.55
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-atwa-tombs-petrified-forest",
+  "name": "Al-Atwa Tombs & Petrified Forest Ruins",
+  "nativeName": "مقابر الأطواء وآثار الغابة الحجرية",
+  "city": "Al-Atwa, Al-Sulayyil",
+  "region": "riyadh",
+  "coords": [
+   20.3,
+   45.6
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "qasr-hammam-heritage-villages",
+  "name": "Qasr Hammam & Heritage Villages of Al-Sulayyil",
+  "nativeName": "قصر حمام وقرى تمرة وخيران والحسي",
+  "city": "Al-Sulayyil",
+  "region": "riyadh",
+  "coords": [
+   20.46,
+   45.57
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "qasr-al-fargh",
+  "name": "Qasr Al-Fargh (Qasr Ibn Essa)",
+  "nativeName": "قصر الفرغ (قصر ابن عيسى)",
+  "city": "Dhurma",
+  "region": "riyadh",
+  "coords": [
+   24.6173,
+   46.2256
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "dhurma-heritage-houses-museums",
+  "name": "Heritage Houses & Museums of Old Dhurma",
+  "nativeName": "بيوت ومتاحف ضرماء التراثية",
+  "city": "Dhurma",
+  "region": "riyadh",
+  "coords": [
+   24.6173,
+   46.2256
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-manjour-trail",
+  "name": "Al Manjour Trail (Tuwaiq Escarpment)",
+  "nativeName": "درب المنجور",
+  "city": "Dhurma",
+  "region": "riyadh",
+  "coords": [
+   24.63,
+   46.18
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "bihawamih-palace-walls",
+  "name": "Bihawamih Palace & Walls",
+  "nativeName": "قصر بوحواميه وأسواره",
+  "city": "Dhurma",
+  "region": "riyadh",
+  "coords": [
+   24.6,
+   46.2
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "qarqara-village-ghaziz-wells",
+  "name": "Qarqara Ancient Village & Al-Ghaziz Wells",
+  "nativeName": "قرية قرقرى القديمة وآبار الغزيز الأثرية",
+  "city": "Dhurma",
+  "region": "riyadh",
+  "coords": [
+   24.58,
+   46.22
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-hulwah-castle",
+  "name": "Al-Hulwah Castle (Imam Turki Bin Abdullah Castle)",
+  "nativeName": "قلعة الحلوة (قلعة الإمام تركي بن عبدالله)",
+  "city": "Al Hulwah, Hotat Bani Tamim",
+  "region": "riyadh",
+  "coords": [
+   23.4447,
+   46.8004
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ibex-reserve-hotat",
+  "name": "Ibex Reserve Protected Area (Mahmiyat Al-Wuul)",
+  "nativeName": "محمية الوعول",
+  "city": "Bawdan, Hotat Bani Tamim",
+  "region": "riyadh",
+  "coords": [
+   23.4218,
+   46.4966
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "hotat-bani-tamim-mud-palaces",
+  "name": "Historic Mud Palaces of Hotat Bani Tamim",
+  "nativeName": "قصور حوطة بني تميم الطينية",
+  "city": "Hotat Bani Tamim",
+  "region": "riyadh",
+  "coords": [
+   23.4867,
+   46.8844
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "suq-tuwaiq-alshabi",
+  "name": "Suq Tuwaiq Al-Sha'bi",
+  "nativeName": "سوق طويق الشعبي",
+  "city": "Hotat Bani Tamim",
+  "region": "riyadh",
+  "coords": [
+   23.5069,
+   46.8649
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "modern"
+  ]
+ },
+ {
+  "id": "alshebah-resort-wildlife-reserve",
+  "name": "Alshebah Resort & Wildlife Reserve",
+  "nativeName": "محمية الشعبة",
+  "city": "Al Islamiah, Hotat Bani Tamim",
+  "region": "riyadh",
+  "coords": [
+   23.4818,
+   46.8606
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "hotat-bani-tamim-heritage-sites",
+  "name": "Heritage Villages, Towers & Caves of Hotat Bani Tamim",
+  "nativeName": "قرى وأبراج وكهوف حوطة بني تميم التراثية",
+  "city": "Hotat Bani Tamim",
+  "region": "riyadh",
+  "coords": [
+   23.4867,
+   46.8844
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "imam-ibn-abdulwahhab-huraymila",
+  "name": "Imam Muhammad ibn Abd al-Wahhab's House & Mosque",
+  "nativeName": "منزل ومسجد الإمام محمد بن عبدالوهاب",
+  "city": "Al Dirah, Huraymila",
+  "region": "riyadh",
+  "coords": [
+   25.1247,
+   46.1217
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-quraina-majlis-alquayd",
+  "name": "Al-Quraina Heritage Village & Majlis Al-Qu'ayd",
+  "nativeName": "قرية القرينة ومجلس القعيد الأثري",
+  "city": "Al-Quraina, Huraymila",
+  "region": "riyadh",
+  "coords": [
+   25.1391,
+   46.1645
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "huraymila-national-park",
+  "name": "Huraymila National Park & Arabian Gazelle Sanctuary",
+  "nativeName": "منتزه حريملاء الوطني ومحمية الغزلان العربية",
+  "city": "Huraymila",
+  "region": "riyadh",
+  "coords": [
+   25.0664,
+   46.0517
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "qattar-alshebah",
+  "name": "Qattar Alshebah (Jabal Al-Qattar)",
+  "nativeName": "قطار الشعبة (جبل القطار)",
+  "city": "Huraymila",
+  "region": "riyadh",
+  "coords": [
+   25.09,
+   46.07
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "malham-historic-town",
+  "name": "Malham Historic Town",
+  "nativeName": "بلدة ملهم",
+  "city": "Malham, Huraymila",
+  "region": "riyadh",
+  "coords": [
+   25.1686,
+   46.3333
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "al-barrah-historic-village",
+  "name": "Al-Barrah Historic Village",
+  "nativeName": "قرية البرة",
+  "city": "Al-Barrah, Huraymila",
+  "region": "riyadh",
+  "coords": [
+   24.9184,
+   45.864
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "old-marat-khalid-bin-walid-well",
+  "name": "Old Marat: Khalid bin Al-Walid Well & Heritage Market",
+  "nativeName": "بلدة مرات التاريخية وبئر الوليدي وسوق المجلس",
+  "city": "Marat",
+  "region": "riyadh",
+  "coords": [
+   25.0702,
+   45.4665
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ghadeer-kumait",
+  "name": "Ghadeer Kumait & Jabal Kumait",
+  "nativeName": "غدير كميت وجبل كميت",
+  "city": "Marat",
+  "region": "riyadh",
+  "coords": [
+   25.0716,
+   45.4736
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "king-abdulaziz-palace-marat",
+  "name": "King Abdulaziz Palace in Marat",
+  "nativeName": "قصر الملك عبدالعزيز بمرات",
+  "city": "Marat",
+  "region": "riyadh",
+  "coords": [
+   25.07,
+   45.47
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "historic-tharmada",
+  "name": "Historic Tharmada: Fort, Old Town & Rawdhat Alqaa",
+  "nativeName": "ثرمداء: قصر العناقر وديرتها التاريخية وروضة القاع",
+  "city": "Tharmda, Marat",
+  "region": "riyadh",
+  "coords": [
+   25.1182,
+   45.4922
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "uthaythiyah-al-halwan-house",
+  "name": "Uthaythiyah & Al-Halwan Heritage House",
+  "nativeName": "أثيثية وبيت الحلوان التراثي",
+  "city": "Uthaythiyah, Marat",
+  "region": "riyadh",
+  "coords": [
+   25.1672,
+   45.3981
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "imam-abdulaziz-bin-muhammad-reserve",
+  "name": "Imam Abdulaziz bin Muhammad Royal Reserve",
+  "nativeName": "محمية الإمام عبدالعزيز بن محمد الملكية",
+  "city": "Ghaylanah, Rimah",
+  "region": "riyadh",
+  "coords": [
+   25.3298,
+   47.2884
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-sayahid-rumhiyah",
+  "name": "Al-Sayahid (Al-Rumhiyah)",
+  "nativeName": "الصياهد (الرمحية)",
+  "city": "Ar Rimahiyah, Rimah",
+  "region": "riyadh",
+  "coords": [
+   25.6517,
+   47.8275
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "al-ghaylanah-historic-village",
+  "name": "Al-Ghaylanah Historic Village",
+  "nativeName": "الغيلانة",
+  "city": "Al-Ghaylanah, Rimah",
+  "region": "riyadh",
+  "coords": [
+   25.4112,
+   47.2112
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "duhool-al-samman-caves",
+  "name": "Duhool Al-Samman Caves (Shawayyah)",
+  "nativeName": "دحول الصمان (شوية)",
+  "city": "Shawayyah, Rimah",
+  "region": "riyadh",
+  "coords": [
+   25.56,
+   47.6
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "raghbah-watchtower",
+  "name": "Raghbah Historic Watchtower",
+  "nativeName": "برج مرقب رغبة التاريخي",
+  "city": "Raghbah, Thadig",
+  "region": "riyadh",
+  "coords": [
+   25.1604,
+   45.7952
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "thadig-old-town-heritage",
+  "name": "Old Town & Heritage Houses of Thadig",
+  "nativeName": "البلدة القديمة وبيوت ثادق التراثية",
+  "city": "Thadig",
+  "region": "riyadh",
+  "coords": [
+   25.2961,
+   45.8648
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-jeraisy-castle",
+  "name": "Al-Jeraisy Castle",
+  "nativeName": "قلعة الجريسي",
+  "city": "Thadig",
+  "region": "riyadh",
+  "coords": [
+   25.2794,
+   45.8707
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "north-riyadh-geopark",
+  "name": "North Riyadh Geopark (Wadi Obaitharan)",
+  "nativeName": "جيوبارك شمال الرياض (وادي عبيثران وخشم الحصان)",
+  "city": "Thadig",
+  "region": "riyadh",
+  "coords": [
+   25.35,
+   45.9
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-safrat-inscriptions-bilad-wusta",
+  "name": "Al-Safrat Rock Inscriptions & Al-Bilad Al-Wusta Village",
+  "nativeName": "نقوش الصفرات وقرية البلاد الوسطى",
+  "city": "Al-Safrat, Thadig",
+  "region": "riyadh",
+  "coords": [
+   25.25,
+   45.8
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "qasr-bahjah",
+  "name": "Qasr Bahjah",
+  "nativeName": "قصر بهجة",
+  "city": "Al-Lidam, Wadi ad-Dawasir",
+  "region": "riyadh",
+  "coords": [
+   20.4667,
+   44.7906
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "qasr-barzan",
+  "name": "King Abdulaziz Palace (Qasr Barzan / Al-Shuyukh)",
+  "nativeName": "قصر الملك عبدالعزيز (قصر برزان)",
+  "city": "Wadi ad-Dawasir",
+  "region": "riyadh",
+  "coords": [
+   20.475,
+   44.779
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "historic-palaces-alkhamasin",
+  "name": "Historic Palaces of Al-Khamasin",
+  "nativeName": "قصر الحكومة في الخماسين وقصر باطوق",
+  "city": "Al-Khamasin, Wadi ad-Dawasir",
+  "region": "riyadh",
+  "coords": [
+   20.4833,
+   44.7667
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "wadi-dawasir-heritage-museums-majlis",
+  "name": "Heritage Museums & Majlis of Wadi ad-Dawasir",
+  "nativeName": "مزرعة آل عبادي ومجالس الودعاني التراثية",
+  "city": "Wadi ad-Dawasir",
+  "region": "riyadh",
+  "coords": [
+   20.47,
+   44.8
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-ain-al-harrah",
+  "name": "Al-Ain Al-Harrah (Sulfurous Hot Spring)",
+  "nativeName": "العين الحارة",
+  "city": "Wadi ad-Dawasir",
+  "region": "riyadh",
+  "coords": [
+   20.46,
+   44.82
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "diriyah-watchtower-wall",
+  "name": "Old Diriyah Watchtower & City Wall",
+  "nativeName": "مرقب وسور الدرعية القديم",
+  "city": "Diriyah",
+  "region": "riyadh",
+  "coords": [
+   24.7381,
+   46.5952
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-uyaynah-al-jubaylah",
+  "name": "Al-Uyaynah & Al-Jubaylah",
+  "nativeName": "العيينة والجبيلة",
+  "city": "Diriyah",
+  "region": "riyadh",
+  "coords": [
+   24.8,
+   46.58
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Al-Uyaynah",
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "subaie-heritage-house",
+  "name": "Subaie Heritage House (Bayt Al-Mal)",
+  "nativeName": "قصر السبيعي (بيت المال)",
+  "city": "Shaqra",
+  "region": "riyadh",
+  "coords": [
+   25.253,
+   45.253
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "shaqra-overlook",
+  "name": "Shaqra Overlook (Matall Shaqra)",
+  "nativeName": "مطل شقراء",
+  "city": "Shaqra",
+  "region": "riyadh",
+  "coords": [
+   25.2364,
+   45.2609
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-ghat-museum-emarah-palace",
+  "name": "Al-Ghat Museum (Al-Emarah Palace)",
+  "nativeName": "متحف الغاط / قصر الإمارة التراثي",
+  "city": "Al-Ghat",
+  "region": "riyadh",
+  "coords": [
+   26.0203,
+   45.0031
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-ghat-historic-mosques",
+  "name": "Al-Oshaza Mosque & Al-Ghat Grand Mosque",
+  "nativeName": "مسجد العوشزة وجامع الغاط القديم",
+  "city": "Al-Ghat",
+  "region": "riyadh",
+  "coords": [
+   26.0202,
+   45.0012
+  ],
+  "wiki": "",
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-ghat-historical-trail",
+  "name": "Al-Ghat Historical Trail",
+  "nativeName": "مسار الغاط التاريخي",
+  "city": "Al-Ghat",
+  "region": "riyadh",
+  "coords": [
+   26.0198,
+   45.0045
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "al-rahmania-library",
+  "name": "Al-Rahmania Public Library",
+  "nativeName": "مكتبة الرحمانية العامة",
+  "city": "Al-Ghat",
+  "region": "riyadh",
+  "coords": [
+   26.0209,
+   44.9633
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-ghat-escarpment-landmarks",
+  "name": "Tal'at Al-Ghat & the Tuwaiq Peaks",
+  "nativeName": "طلعة الغاط وخشم العرنية والشاش",
+  "city": "Al-Ghat",
+  "region": "riyadh",
+  "coords": [
+   26.0286,
+   44.9444
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-ghat-national-park",
+  "name": "Al-Ghat National Park",
+  "nativeName": "متنزه الغاط الوطني",
+  "city": "Al-Ghat",
+  "region": "riyadh",
+  "coords": [
+   25.9624,
+   45.0352
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-quwayrah-bir-al-hutayah",
+  "name": "Al-Quwayrah Thamudic Inscriptions & Bi'r Al-Hutay'ah",
+  "nativeName": "آثار القويرة والنقوش الثمودية وبئر الحطيئة",
+  "city": "Al-Ghat",
+  "region": "riyadh",
+  "coords": [
+   25.95,
+   45.08
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "mughayran-castle",
+  "name": "Mughayran Castle",
+  "nativeName": "قلعة مغيران",
+  "city": "Al-Ghat",
+  "region": "riyadh",
+  "coords": [
+   26,
+   44.93
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "qasr-mushrif-al-saih",
+  "name": "King Abdulaziz Historical Palace (Qasr Mushrif)",
+  "nativeName": "قصر الملك عبدالعزيز التاريخي بالسيح",
+  "city": "Al-Kharj",
+  "region": "riyadh",
+  "coords": [
+   24.1519,
+   47.2975
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "abu-jifan-fort",
+  "name": "Abu Jifan Fort",
+  "nativeName": "قصر أبو جفان الأثري",
+  "city": "Al-Kharj",
+  "region": "riyadh",
+  "coords": [
+   24.5133,
+   47.7175
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "arish-king-abdulaziz",
+  "name": "Arish King Abdulaziz (Al-Sulamiyah)",
+  "nativeName": "عريش الملك عبدالعزيز بالسلمية",
+  "city": "Al-Kharj",
+  "region": "riyadh",
+  "coords": [
+   24.2012,
+   47.286
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-kharj-burial-mounds",
+  "name": "Prehistoric Burial Mounds of Al-Kharj (Ain Al-Dila' & Jabal Farzan)",
+  "nativeName": "مدافن عين الضلع وجبل فرزان الركامية",
+  "city": "Al-Kharj",
+  "region": "riyadh",
+  "coords": [
+   24.1018,
+   47.2549
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "hazm-aqila-thulayma",
+  "name": "Hazm Aqila Settlement & Al-Thulayma Cemetery",
+  "nativeName": "موقع حزم عقيلة الأثري ومقبرة الثليماء القديمة",
+  "city": "Al-Kharj",
+  "region": "riyadh",
+  "coords": [
+   24.1938,
+   47.4051
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-yamamah-ancient-city",
+  "name": "Al-Yamamah Ancient City: Mosque & Al-Binnah Settlement",
+  "nativeName": "جامع اليمامة الأثري والبنة",
+  "city": "Al-Kharj",
+  "region": "riyadh",
+  "coords": [
+   24.15,
+   47.35
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Al-Yamama",
+  "cats": [
+   "archaeology",
+   "religious"
+  ]
+ },
+ {
+  "id": "kut-al-jahl-tower",
+  "name": "Kut Al-Jahl Tower",
+  "nativeName": "برج كوت الجهل بالسلمية",
+  "city": "Al-Kharj",
+  "region": "riyadh",
+  "coords": [
+   24.21,
+   47.3
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-kharj-22-paleolithic",
+  "name": "Al-Kharj 22 Paleolithic Site (AK-22)",
+  "nativeName": "موقع الخرج 22 الأثري",
+  "city": "Al-Kharj",
+  "region": "riyadh",
+  "coords": [
+   24.14,
+   47.3
+  ],
+  "wiki": "",
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "old-al-muzahmiyya-heritage-village",
+  "name": "Old Al-Muzahmiyya & Qasr Al-Amir Abdullah Al-Tamami Mosque",
+  "nativeName": "المزاحمية القديمة ومسجد قصر الأمير عبدالله التمامي",
+  "city": "Al-Muzahmiyya",
+  "region": "riyadh",
+  "coords": [
+   24.4878,
+   46.2911
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-ghatghat-hijrah",
+  "name": "Al-Ghatghat Historic Hijrah",
+  "nativeName": "الغطغط",
+  "city": "Al-Muzahmiyya",
+  "region": "riyadh",
+  "coords": [
+   24.55,
+   46.1
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "shaib-al-bulaydah",
+  "name": "Sha'ib Al-Bulaydah",
+  "nativeName": "شعيب البليدة",
+  "city": "Al-Muzahmiyya",
+  "region": "riyadh",
+  "coords": [
+   24.45,
+   46.3
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "red-sand-dunes-muzahmiyya",
+  "name": "Red Sand Dunes (Al-Muzahmiyya)",
+  "nativeName": "الكثبان الرملية الحمراء",
+  "city": "Al-Muzahmiyya",
+  "region": "riyadh",
+  "coords": [
+   24.35,
+   46.25
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "rawdat-al-mahaliyah-furayshah",
+  "name": "Rawdat Al-Mahaliyah & Muntazah Al-Furayshah",
+  "nativeName": "روضة المحلية ومنتزه الفريشة ومسيعط",
+  "city": "Al-Muzahmiyya",
+  "region": "riyadh",
+  "coords": [
+   24.3908,
+   46.347
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "alqah-heritage-village",
+  "name": "Alqah Heritage Village & Al-Duwaihi Museum",
+  "nativeName": "قرية علقة التراثية ومتحف الضويحي",
+  "city": "Al-Zulfi",
+  "region": "riyadh",
+  "coords": [
+   26.3365,
+   44.7786
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-zulfi-outlying-villages",
+  "name": "Al-Duraysiyyah & As Sieh Heritage Village",
+  "nativeName": "الدريسية وقرية السيح التراثية",
+  "city": "Al-Zulfi",
+  "region": "riyadh",
+  "coords": [
+   26.358,
+   44.78
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "nature"
+  ]
+ },
+ {
+  "id": "zulfi-viewpoints",
+  "name": "Zulfi City View Park & Al-Matall Al-Gharbi",
+  "nativeName": "مطل الزلفي والمطل الغربي",
+  "city": "Al-Zulfi",
+  "region": "riyadh",
+  "coords": [
+   26.3027,
+   44.8402
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "al-zulfi-museums",
+  "name": "Antiquities Museum & Fahad Al-Mutair Heritage Museum",
+  "nativeName": "متحف الآثار ومتحف فهد المطير التراثي",
+  "city": "Al-Zulfi",
+  "region": "riyadh",
+  "coords": [
+   26.2992,
+   44.7935
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "ain-jazrah",
+  "name": "Ain Jazrah",
+  "nativeName": "عين جزرة",
+  "city": "Al-Zulfi",
+  "region": "riyadh",
+  "coords": [
+   26.4937,
+   44.7649
+  ],
+  "wiki": "",
+  "cats": [
+   "nature",
+   "heritage"
+  ]
+ },
+ {
+  "id": "qasr-saud-zulfi",
+  "name": "Qasr Saud (Al-Zulfi)",
+  "nativeName": "قصر سعود (الزلفي)",
+  "city": "Al-Zulfi",
+  "region": "riyadh",
+  "coords": [
+   26.27,
+   44.8
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "zulfi-historic-mosques",
+  "name": "Abu Atiq Mosque & Al-Rawda Mosque",
+  "nativeName": "مسجد أبو عتيق ومسجد الروضة",
+  "city": "Al-Zulfi",
+  "region": "riyadh",
+  "coords": [
+   26.3,
+   44.81
+  ],
+  "wiki": "",
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-marqiyyah-tower",
+  "name": "Al-Marqiyyah Tower",
+  "nativeName": "برج المرقية",
+  "city": "Al-Zulfi",
+  "region": "riyadh",
+  "coords": [
+   26.31,
+   44.79
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-marqab-heritage-houses",
+  "name": "Al-Marqab Heritage Houses (Alaskar, Al-Rabeeah & Al-Jubair)",
+  "nativeName": "قصر العسكر وبيت الربيعة وبيت الجبير",
+  "city": "Al-Majma'ah",
+  "region": "riyadh",
+  "coords": [
+   25.9053,
+   45.3364
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jalajil-heritage-village",
+  "name": "Jalajil Heritage Village",
+  "nativeName": "قرية جلاجل التراثية",
+  "city": "Al-Majma'ah",
+  "region": "riyadh",
+  "coords": [
+   25.6762,
+   45.4683
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "sudair-heritage-villages",
+  "name": "Rawdat Sudair & Audat Sudair Heritage Villages",
+  "nativeName": "القريتان التراثيتان بروضة سدير وعودة سدير",
+  "city": "Al-Majma'ah",
+  "region": "riyadh",
+  "coords": [
+   25.6126,
+   45.5604
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "wadi-al-mashqar",
+  "name": "Wadi Al-Mashqar",
+  "nativeName": "وادي المشقر",
+  "city": "Al-Majma'ah",
+  "region": "riyadh",
+  "coords": [
+   25.9009,
+   45.3298
+  ],
+  "wiki": "",
+  "cats": [
+   "nature"
+  ]
+ },
+ {
+  "id": "historical-harmah",
+  "name": "Historical Harmah",
+  "nativeName": "بلدة حرمة التاريخية",
+  "city": "Al-Majma'ah",
+  "region": "riyadh",
+  "coords": [
+   25.95,
+   45.3
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-tuwaym-heritage-village",
+  "name": "Al-Tuwaym Heritage Village & Al-Dakhlah Mosque",
+  "nativeName": "بلدة التويم التراثية ومسجد الداخلة",
+  "city": "Al-Majma'ah",
+  "region": "riyadh",
+  "coords": [
+   25.65,
+   45.55
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "old-hawtat-sudair",
+  "name": "Old Hawtat Sudair",
+  "nativeName": "حوطة سدير القديمة",
+  "city": "Al-Majma'ah",
+  "region": "riyadh",
+  "coords": [
+   25.55,
+   45.6
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "tumair-old-town",
+  "name": "Tumair Old Town",
+  "nativeName": "تمير القديمة",
+  "city": "Al-Majma'ah",
+  "region": "riyadh",
+  "coords": [
+   25.95,
+   45.75
+  ],
+  "wiki": "",
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "dhat-al-hajj-waypoint",
+  "name": "Dhat Al-Hajj: Ottoman Castle & Hejaz Railway Station",
+  "nativeName": "قلعة ومحطة ذات الحاج",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   29.0472,
+   36.1694
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-akhdar-waypoint",
+  "name": "Al-Akhdar: Castle, Railway Station & Bughaz Tunnel",
+  "nativeName": "قلعة ومحطة الأخضر ونفق البغاز",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.8,
+   36.3
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-muazzam-waypoint",
+  "name": "Al-Muazzam: Ottoman Castle, Railway Station & the Great Reservoir",
+  "nativeName": "قلعة ومحطة المعظم وبركة المعظم",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   27.7404,
+   37.5092
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "northern-hejaz-railway-stations",
+  "name": "Northern Hejaz Railway Stations (Bir Ibn Hirmas, Al-Hazm, Al-Muhtatab, Halat Ammar & Al-Dar Al-Hamra)",
+  "nativeName": "محطات السكة الحديد الحجازية الشمالية",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.9,
+   36.2
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "tabuk-regional-museum",
+  "name": "Tabuk Regional Museum",
+  "nativeName": "متحف تبوك الإقليمي",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.3878,
+   36.5619
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "tabuk-private-heritage-museums",
+  "name": "Private Heritage Museums of Tabuk (Al-Ru'ya & Waqfa Ala Atabat Al-Madi)",
+  "nativeName": "متحف الرؤيا ومتحف وقفة على عتبات الماضي",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.385,
+   36.56
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "rawafah-qusayr-tamrah-ruins",
+  "name": "Remote Desert Ruins near Tabuk: Rawafah Temple & Qusayr Al-Tamrah",
+  "nativeName": "معبد روافة وموقع قصير التمرة",
+  "city": "Tabuk",
+  "region": "tabuk",
+  "coords": [
+   28.4,
+   36.4
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "tayma-ancient-qusur",
+  "name": "Ancient Qusur (Fortified Houses) of Tayma",
+  "nativeName": "قصور تيماء الأثرية",
+  "city": "Tayma",
+  "region": "tabuk",
+  "coords": [
+   27.628,
+   38.55
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "tayma-museums",
+  "name": "Museums of Tayma (Regional Museum & Al-Fajr Heritage Museum)",
+  "nativeName": "متحف تيماء ومتحف الفجر التراثي",
+  "city": "Tayma",
+  "region": "tabuk",
+  "coords": [
+   27.6281,
+   38.5417
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "tayma-prehistoric-sites",
+  "name": "Prehistoric & Ancient Sites around Tayma",
+  "nativeName": "مواقع تيماء القديمة والسابقة للتاريخ",
+  "city": "Tayma",
+  "region": "tabuk",
+  "coords": [
+   27.6,
+   38.57
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-zurayb-castle",
+  "name": "Al-Zurayb Castle",
+  "nativeName": "قلعة الزريب",
+  "city": "Al-Wajh",
+  "region": "tabuk",
+  "coords": [
+   26.2525,
+   36.5457
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-wajh-historic-mosques",
+  "name": "Historic Mosques of Al-Wajh (Al-Ashraf & Al-Badiwi)",
+  "nativeName": "مسجد الأشراف ومسجد البديوي",
+  "city": "Al-Wajh",
+  "region": "tabuk",
+  "coords": [
+   26.2261,
+   36.4586
+  ],
+  "cats": [
+   "religious",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-wajh-pre-islamic-coastal-ruins",
+  "name": "Pre-Islamic Coastal Ruins South of Al-Wajh (Ras Karkamah & Al-Qusayr)",
+  "nativeName": "رأس كركمة وموقع القصير الأثري",
+  "city": "Al-Wajh",
+  "region": "tabuk",
+  "coords": [
+   26.3,
+   36.5
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "bada-oasis-sites",
+  "name": "Bada Oasis Archaeological Sites & Wadi Antar",
+  "nativeName": "آثار واحة بدا ووادي عنتر",
+  "city": "Al-Wajh",
+  "region": "tabuk",
+  "coords": [
+   27.9,
+   36.2
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "qalat-balash",
+  "name": "Qal'at Balash (Balash Fort Site)",
+  "nativeName": "قلعة بلاش",
+  "city": "Al-Wajh",
+  "region": "tabuk",
+  "coords": [
+   26.5,
+   36.5
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-azlam-castle",
+  "name": "Al-Azlam Castle (Aznam Castle)",
+  "nativeName": "قلعة الأزلم (الأزنم)",
+  "city": "Duba",
+  "region": "tabuk",
+  "coords": [
+   27.0397,
+   36.0194
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "duba-historic-area",
+  "name": "Duba Historic Area (Old Town, Souq, Port & Mosque)",
+  "nativeName": "البلدة القديمة بضباء وسوقها وميناؤها ومسجدها",
+  "city": "Duba",
+  "region": "tabuk",
+  "coords": [
+   27.35,
+   35.695
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "duba-sultanic-wells",
+  "name": "Sultanic Wells of Duba Valley (Al-Abar Al-Sultaniyah)",
+  "nativeName": "الآبار السلطانية بوادي ضباء",
+  "city": "Duba",
+  "region": "tabuk",
+  "coords": [
+   27.38,
+   35.72
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "duba-tiryam-stone-circles",
+  "name": "Tiryam Archaeological Site (Stone Circles)",
+  "nativeName": "موقع تريم الأثري (الدوائر الحجرية)",
+  "city": "Duba",
+  "region": "tabuk",
+  "coords": [
+   27.4,
+   35.8
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-hawra-archaeological-site",
+  "name": "Al-Hawra Archaeological Site",
+  "nativeName": "آثار الحوراء",
+  "city": "Umluj",
+  "region": "tabuk",
+  "coords": [
+   25,
+   37.2
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "umluj-museums",
+  "name": "Museums of Umluj (Al Manakhah Heritage Museum & Umluj Museum)",
+  "nativeName": "متحف المناخة ومتحف أملج",
+  "city": "Umluj",
+  "region": "tabuk",
+  "coords": [
+   25.054,
+   37.268
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-bad-settlement-ruins",
+  "name": "Nabataean & Early Islamic Settlement Ruins near Madyan Shuaib (Al-Malha & Al-Malqata)",
+  "nativeName": "موقع المالحة وموقع الملقطة",
+  "city": "Al-Bad'",
+  "region": "tabuk",
+  "coords": [
+   28.48,
+   35.01
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "jabal-al-awaysha",
+  "name": "Jabal Al-Awaysha",
+  "nativeName": "جبل العوايشة",
+  "city": "Al-Bad'",
+  "region": "tabuk",
+  "coords": [
+   28.5,
+   35.02
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "khamis-mushait-historic-palaces",
+  "name": "Historic Palaces of Khamis Mushait (Qasr Mishref, Qasr Khazim, Al-Zahran & Shaher Palaces)",
+  "nativeName": "قصور خميس مشيط التاريخية",
+  "city": "Khamis Mushait",
+  "region": "asir",
+  "coords": [
+   18.3057,
+   42.7278
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "khamis-mushait-heritage-museums",
+  "name": "Heritage Museums of Khamis Mushait (Bin Afisan, Tawaruth Al-Ajdad & Madina Al-Jameel)",
+  "nativeName": "متاحف خميس مشيط التراثية",
+  "city": "Khamis Mushait",
+  "region": "asir",
+  "coords": [
+   18.31,
+   42.72
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-farzaa-mosque-museum",
+  "name": "Al-Farzaa Mosque & Museum, Khamis Mushait",
+  "nativeName": "مسجد ومتحف الفرزع",
+  "city": "Khamis Mushait",
+  "region": "asir",
+  "coords": [
+   18.3,
+   42.74
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-salihiyah-heritage-village",
+  "name": "Al-Salihiyah Heritage Village, Khamis Mushait",
+  "nativeName": "قرية الصالحية التراثية",
+  "city": "Khamis Mushait",
+  "region": "asir",
+  "coords": [
+   18.29,
+   42.75
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "khamis-mushait-janbiya-market",
+  "name": "Traditional Weapons & Janbiya Market, Al-Balad (Khamis Mushait)",
+  "nativeName": "سوق الأسلحة والخناجر بالبلد",
+  "city": "Khamis Mushait",
+  "region": "asir",
+  "coords": [
+   18.305,
+   42.73
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "ahad-rafidah-historic-palaces",
+  "name": "Historic Palaces of Ahad Rafidah (Al-Qaza'a Palace & Sheikh Mohammed bin Aedh Abu Hatlah Palace)",
+  "nativeName": "قصور أحد رفيدة التاريخية",
+  "city": "Ahad Rafidah",
+  "region": "asir",
+  "coords": [
+   18.5,
+   42.8
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "ahad-rafidah-heritage-museums",
+  "name": "Heritage Museums of Ahad Rafidah (Al-Qaza'a Village, Lajwan, Al-Shayeb, Saad Mashhour & Al-Amriyah)",
+  "nativeName": "متاحف أحد رفيدة التراثية",
+  "city": "Ahad Rafidah",
+  "region": "asir",
+  "coords": [
+   18.49,
+   42.81
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "sarat-ubaida-heritage-villages",
+  "name": "Heritage Villages of Sarat Ubaida (Al-Khalaf, Al-Jahamah, Ahl Al-Hisn & Al-Raye Al-Alwan)",
+  "nativeName": "قرى سراة عبيدة التراثية",
+  "city": "Sarat Ubaida",
+  "region": "asir",
+  "coords": [
+   18.08,
+   42.88
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "sarat-ubaida-historic-palaces-fort",
+  "name": "Historic Palaces & Fort of Sarat Ubaida (Al-Rumeih Palace, Saad bin Muaid bin Dajam Palace & Mohammed bin Aboud Al-Hamid Fort)",
+  "nativeName": "قصور وحصن سراة عبيدة",
+  "city": "Sarat Ubaida",
+  "region": "asir",
+  "coords": [
+   18.07,
+   42.9
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "thursday-market-sarat-ubaida",
+  "name": "Thursday Market, Sarat Ubaida (Suq Al-Khamis / Khamis Ubaida)",
+  "nativeName": "سوق الخميس بسراة عبيدة",
+  "city": "Sarat Ubaida",
+  "region": "asir",
+  "coords": [
+   18.075,
+   42.89
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "sarat-ubaida-heritage-museums",
+  "name": "Heritage Museums of Sarat Ubaida (Bin Mu'taq & Bin Duhaim)",
+  "nativeName": "متاحف سراة عبيدة التراثية",
+  "city": "Sarat Ubaida",
+  "region": "asir",
+  "coords": [
+   18.09,
+   42.87
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "old-al-harajah-heritage-village",
+  "name": "Old Al-Harajah Heritage Village",
+  "nativeName": "قرية الحرجة القديمة التراثية",
+  "city": "Al-Harajah",
+  "region": "asir",
+  "coords": [
+   18.15,
+   42.6
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "rijal-almaa-outlying-villages",
+  "name": "Al-Jarf & Al-Daashoush Heritage Villages, Rijal Almaa (with Al-Multaqa Fort)",
+  "nativeName": "قرى الجرف والدعشوش برجال ألمع",
+  "city": "Rijal Almaa",
+  "region": "asir",
+  "coords": [
+   18.2,
+   42.28
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "rijal-almaa-hifzi-forts",
+  "name": "Historic Forts of Rijal Almaa (Al-Hifzi Family Forts)",
+  "nativeName": "حصون آل الحفظي برجال ألمع",
+  "city": "Rijal Almaa",
+  "region": "asir",
+  "coords": [
+   18.22,
+   42.27
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-muqaysirah-castle",
+  "name": "Al-Muqaysirah Castle, Muhayil Asir",
+  "nativeName": "قصر المقيصرة",
+  "city": "Muhayil Asir",
+  "region": "asir",
+  "coords": [
+   18.55,
+   42.05
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "muhayil-traditional-market",
+  "name": "Muhayil Traditional Market",
+  "nativeName": "سوق محايل التقليدي",
+  "city": "Muhayil Asir",
+  "region": "asir",
+  "coords": [
+   18.55,
+   42.04
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "muhayil-heritage-museums",
+  "name": "Heritage Museums of Muhayil Asir (Idris Al-Shaeri & Al-Sunbuqi)",
+  "nativeName": "متاحف محايل التراثية",
+  "city": "Muhayil Asir",
+  "region": "asir",
+  "coords": [
+   18.56,
+   42.06
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "muhayil-well-rock-inscriptions",
+  "name": "Al-Ghaleelah Historic Well & Wadi Nakhlain Rock Inscriptions, Muhayil Asir",
+  "nativeName": "بئر الغليلة ونقوش وادي نخلين",
+  "city": "Muhayil Asir",
+  "region": "asir",
+  "coords": [
+   18.53,
+   42.07
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-qazah-minsab-forts",
+  "name": "Al-Qaz'ah & Minsab Historic Forts, Muhayil Asir",
+  "nativeName": "حصنا القزعة ومنسب",
+  "city": "Muhayil Asir",
+  "region": "asir",
+  "coords": [
+   18.57,
+   42.02
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "bareq-heritage-villages",
+  "name": "Heritage Villages of Bareq (Sahil & Al-Mifa'a)",
+  "nativeName": "قرى بارق التراثية",
+  "city": "Bareq",
+  "region": "asir",
+  "coords": [
+   17.98,
+   42.13
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "bariq-heritage-museum",
+  "name": "Bariq Heritage Museum",
+  "nativeName": "متحف بارق التراثي",
+  "city": "Bareq",
+  "region": "asir",
+  "coords": [
+   17.97,
+   42.12
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "suq-al-arbiaa-bareq",
+  "name": "Suq Al-Arbia'a Traditional Market, Bareq",
+  "nativeName": "سوق الأربعاء ببارق",
+  "city": "Bareq",
+  "region": "asir",
+  "coords": [
+   17.99,
+   42.11
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "abu-bakr-mosque-al-birk",
+  "name": "Abu Bakr Al-Siddiq Historic Mosque, Al-Birk",
+  "nativeName": "مسجد أبو بكر الصديق بالبرك",
+  "city": "Al-Birk",
+  "region": "asir",
+  "coords": [
+   18.18,
+   41.53
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-birk-historic-wall",
+  "name": "Al-Birk Historic Wall (Birk Al-Ghimad)",
+  "nativeName": "سور البرك (برك الغماد)",
+  "city": "Al-Birk",
+  "region": "asir",
+  "coords": [
+   18.175,
+   41.535
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-birk-well-fort-rock-art",
+  "name": "Historic Well, Fort & Rock Inscriptions of Al-Birk (Al-Majdour, Dhahban & Jabal Al-Ush)",
+  "nativeName": "بئر المجدور وحصن ظهبان ونقوش جبل العش",
+  "city": "Al-Birk",
+  "region": "asir",
+  "coords": [
+   18.19,
+   41.52
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "an-namas-historic-palaces",
+  "name": "Historic Palaces of An-Namas (Al-Ulayyan, Al-Asabilah, Al-Tharban & Mushrif)",
+  "nativeName": "قصور النماص التاريخية",
+  "city": "Al-Namas",
+  "region": "asir",
+  "coords": [
+   19.13,
+   42.14
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "an-namas-heritage-villages",
+  "name": "Heritage Villages of An-Namas (Al-Jahwah, Al-Niyayh & Rabou' Al-Sarw)",
+  "nativeName": "قرى النماص التراثية",
+  "city": "Al-Namas",
+  "region": "asir",
+  "coords": [
+   19.11,
+   42.15
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "akisah-heritage-mosque",
+  "name": "Akisah Heritage Mosque, An-Namas",
+  "nativeName": "مسجد عكيسة التراثي",
+  "city": "Al-Namas",
+  "region": "asir",
+  "coords": [
+   19.125,
+   42.125
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "mashniyah-fort",
+  "name": "Mashniyah Fort, An-Namas",
+  "nativeName": "حصن مشنية",
+  "city": "Al-Namas",
+  "region": "asir",
+  "coords": [
+   19.115,
+   42.135
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-yahya-museum-industrial",
+  "name": "Al-Yahya Heritage Museum & Industrial Complex, An-Namas",
+  "nativeName": "متحف ومجمع اليحيى الصناعي التراثي",
+  "city": "Al-Namas",
+  "region": "asir",
+  "coords": [
+   19.135,
+   42.115
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "jabal-akran-site-mosque-rock-art",
+  "name": "Jabal Akran Archaeological Site, Mosque & Rock Inscriptions, Tanomah",
+  "nativeName": "موقع جبل أكران ومسجده ونقوشه",
+  "city": "Tanomah",
+  "region": "asir",
+  "coords": [
+   18.97,
+   42.15
+  ],
+  "cats": [
+   "archaeology",
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "tanomah-heritage-villages",
+  "name": "Heritage Villages of Tanomah (Al-Qaryah, Al-Hawdal & Al Hiyay)",
+  "nativeName": "قرى تنومة التراثية",
+  "city": "Tanomah",
+  "region": "asir",
+  "coords": [
+   18.94,
+   42.19
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "tanomah-historic-forts",
+  "name": "Historic Forts of Tanomah (Al Manfar, Mariq & Al Halal)",
+  "nativeName": "حصون تنومة (المنفر ومارق والحلال)",
+  "city": "Tanomah",
+  "region": "asir",
+  "coords": [
+   18.96,
+   42.16
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "sabt-al-alaya-heritage-village",
+  "name": "Sabt Al-Alaya Heritage Village, Balqarn",
+  "nativeName": "قرية سبت العلايا التراثية",
+  "city": "Balqarn",
+  "region": "asir",
+  "coords": [
+   19.69,
+   42.01
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "balqarn-heritage-museum",
+  "name": "Balqarn Heritage Museum",
+  "nativeName": "متحف بلقرن التراثي",
+  "city": "Balqarn",
+  "region": "asir",
+  "coords": [
+   19.71,
+   41.99
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-sidrah-mosque-balqarn",
+  "name": "Al-Sidrah Historic Mosque, Balqarn",
+  "nativeName": "مسجد السدرة التاريخي",
+  "city": "Balqarn",
+  "region": "asir",
+  "coords": [
+   19.7,
+   42.02
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-arq-fort-al-touf-village",
+  "name": "Al-Arq Fort & Al-Touf Heritage Village, Balqarn",
+  "nativeName": "حصن العرق وقرية الطوف",
+  "city": "Balqarn",
+  "region": "asir",
+  "coords": [
+   19.72,
+   42.03
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-majaridah-heritage-villages-1",
+  "name": "Heritage Villages of Al-Majaridah I (Rubou' Biladi, Almadanh & Al-Hashah)",
+  "nativeName": "قرى المجاردة التراثية ١",
+  "city": "Al-Majaridah",
+  "region": "asir",
+  "coords": [
+   18.87,
+   41.83
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-majaridah-heritage-villages-2",
+  "name": "Heritage Villages of Al-Majaridah II (Al-Fuqaha, Al-Khatwah & Khatbah)",
+  "nativeName": "قرى المجاردة التراثية ٢",
+  "city": "Al-Majaridah",
+  "region": "asir",
+  "coords": [
+   18.85,
+   41.85
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-abla-historical-site",
+  "name": "Al-Abla Historical Site, Bisha",
+  "nativeName": "موقع العبلة التاريخي",
+  "city": "Bisha",
+  "region": "asir",
+  "coords": [
+   19.97,
+   42.58
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-rawshan-heritage-district",
+  "name": "Al-Rawshan Heritage District, Bisha",
+  "nativeName": "حي الروشن التراثي",
+  "city": "Bisha",
+  "region": "asir",
+  "coords": [
+   19.99,
+   42.61
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "bisha-historic-forts-palaces",
+  "name": "Historic Forts & Palaces of Bisha (Bin Shakban Fort, Sheikh Shaalan Palace & Bin Hatil Palace)",
+  "nativeName": "حصون وقصور بيشة",
+  "city": "Bisha",
+  "region": "asir",
+  "coords": [
+   19.98,
+   42.6
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-kulliyat-heritage-village",
+  "name": "Al-Kulliyat Heritage Village, Bisha",
+  "nativeName": "قرية الكليات التراثية",
+  "city": "Bisha",
+  "region": "asir",
+  "coords": [
+   19.96,
+   42.57
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "tabalah-historic-center-ruins",
+  "name": "Tabalah Historic Center & Ruins, Bisha",
+  "nativeName": "مركز وآثار تبالة",
+  "city": "Bisha",
+  "region": "asir",
+  "coords": [
+   19.87,
+   42.58
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "bisha-heritage-museums",
+  "name": "Heritage Museums of Bisha (Um Fayez & Maydan Al-Turath)",
+  "nativeName": "متاحف بيشة التراثية",
+  "city": "Bisha",
+  "region": "asir",
+  "coords": [
+   19.985,
+   42.605
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "bir-muraighan-abraha-inscription",
+  "name": "Bir Muraighan & the Abraha Inscription (Ry 506), Tathlith",
+  "nativeName": "بئر مريغان ونقش أبرهة",
+  "city": "Tathlith",
+  "region": "asir",
+  "coords": [
+   19.6,
+   43.6
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "tathlith-rock-art-sites",
+  "name": "Rock Art Sites of Tathlith (Wadi Tathlith & Na'am Village)",
+  "nativeName": "نقوش وادي تثليث وقرية نعام",
+  "city": "Tathlith",
+  "region": "asir",
+  "coords": [
+   19.56,
+   43.5
+  ],
+  "cats": [
+   "archaeology",
+   "heritage"
+  ]
+ },
+ {
+  "id": "jash-antiquities-abu-diyam-mosque",
+  "name": "Jash Antiquities & Abu Diyam Rock Mosque, Tathlith",
+  "nativeName": "آثار جش ومسجد أبو ديام الصخري",
+  "city": "Tathlith",
+  "region": "asir",
+  "coords": [
+   19.54,
+   43.55
+  ],
+  "cats": [
+   "archaeology",
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-juaifirah-castle",
+  "name": "Al-Ju'aifirah Castle, Tathlith",
+  "nativeName": "قصر الجعيفرة",
+  "city": "Tathlith",
+  "region": "asir",
+  "coords": [
+   19.58,
+   43.52
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-hawzah-village-mosque",
+  "name": "Al-Hawzah Heritage Village & Historic Mosque, Dhahran Al-Janub",
+  "nativeName": "قرية ومسجد الحوزة التراثي",
+  "city": "Dhahran Al-Janub",
+  "region": "asir",
+  "coords": [
+   17.66,
+   43.72
+  ],
+  "cats": [
+   "heritage",
+   "religious"
+  ]
+ },
+ {
+  "id": "al-muannis-historical-village",
+  "name": "Al-Mu'annis Historical Village, Dhahran Al-Janub",
+  "nativeName": "قرية المعانس التاريخية",
+  "city": "Dhahran Al-Janub",
+  "region": "asir",
+  "coords": [
+   17.64,
+   43.7
+  ],
+  "cats": [
+   "heritage",
+   "archaeology"
+  ]
+ },
+ {
+  "id": "al-subaykhah-paleolithic-site",
+  "name": "Al-Subaykhah Lower Paleolithic Site, Tarib",
+  "nativeName": "موقع السبيخة من العصر الحجري القديم",
+  "city": "Tarib",
+  "region": "asir",
+  "coords": [
+   19.05,
+   41.9
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ },
+ {
+  "id": "tarib-cultural-center",
+  "name": "Tarib Cultural Center",
+  "nativeName": "مركز طريب الثقافي",
+  "city": "Tarib",
+  "region": "asir",
+  "coords": [
+   19.06,
+   41.89
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "al-rashada-heritage-museum",
+  "name": "Al-Rashada Comprehensive Heritage Museum, Al-Amoah",
+  "nativeName": "متحف الرشادة الشامل التراثي",
+  "city": "Al-Amoah",
+  "region": "asir",
+  "coords": [
+   18.4,
+   41.52
+  ],
+  "cats": [
+   "heritage"
+  ]
+ },
+ {
+  "id": "wadi-isaf-archaeological-site",
+  "name": "Wadi Isaf Archaeological Site, Al-Amoah",
+  "nativeName": "موقع وادي عساف الأثري",
+  "city": "Al-Amoah",
+  "region": "asir",
+  "coords": [
+   18.39,
+   41.54
+  ],
+  "cats": [
+   "archaeology"
+  ]
+ }
+]

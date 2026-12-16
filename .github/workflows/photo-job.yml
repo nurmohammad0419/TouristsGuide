@@ -1,0 +1,26 @@
+name: Photo job (does not deploy)
+on:
+  push:
+    branches: [claude/photo-job]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run the step named in photojob/STEP
+        run: |
+          STEP=$(cat photojob/STEP)
+          if [ "$STEP" = "download" ]; then npm install --no-save sharp@0.35.6; fi
+          node photojob/$STEP.js
+      - name: Commit results
+        run: |
+          git config user.name "photo-job"
+          git config user.email "photo-job@users.noreply.github.com"
+          git add -A photojob assets data
+          git commit -m "Photo job results [skip ci]" || echo nothing
+          git push
