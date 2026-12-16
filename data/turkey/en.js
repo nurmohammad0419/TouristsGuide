@@ -23,6 +23,8 @@ TG.registerCountry('turkey', 'en', {
   nativeLang: 'tr',
   regionLabel: 'Region',
   regionLabelPlural: 'Regions',
+  subdivisionLabel: 'Province',
+  subdivisionLabelPlural: 'Provinces',
   flag: '🇹🇷',
   tagline: 'Two continents, ten thousand years of cities, and a coastline that never ends.',
   heroImage: 'assets/photos/cappadocia-goreme/e1.webp',

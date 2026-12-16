@@ -8,7 +8,7 @@ window.TG_I18N.en = {
     searchPlaceholder: 'Search spots, cities, regions…', noResults: 'No matches found.', results: 'results',
     loadMore: 'Load more spots ({n} more)',
     spots: 'spots', spot: 'spot', province: 'Region', city: 'City', category: 'Category', capital: 'Capital',
-    area: 'Area', population: 'Population', governorates: 'Governorates', openMap: 'Open in Google Maps',
+    area: 'Area', population: 'Population', governorates: 'Governorates', disputed: 'Disputed', openMap: 'Open in Google Maps',
     official: 'Official website', bookNow: 'Book tickets', free: 'Free', required: 'Required', partly: 'Partly required', closed: 'Temporarily closed', checkStatus: 'Check status before visiting', notRequired: 'Not required',
     sortBy: 'Sort', sortFeatured: 'Featured', sortAZ: 'A – Z', sortRegion: 'By {region}', unesco: 'UNESCO',
     muslimsOnly: 'Muslims only', muslimSite: 'Muslim sacred site', photos: 'photos', photoCredit: 'Photos are openly licensed — open any photo to see its author, licence and source',
@@ -34,10 +34,12 @@ window.TG_I18N.en = {
   },
   country: {
     atAGlance: 'At a glance', overviewTitle: 'Country overview', factsTitle: 'Key facts',
-    divisionsTitle: 'Administrative divisions', divisionsSub: 'Provinces (regions) and their governorates',
+    divisionsTitle: 'Administrative divisions', divisionsSub: '{regions} and their {units}',
     provinces: 'Regions', governoratesTotal: 'Governorates', spotsTitle: 'Tourist spots', spotsSub: 'Every spot we cover, with full details',
     mapTitle: 'Spots on the map', travelTitle: 'Before you go', unescoTitle: 'UNESCO World Heritage Sites', inThisProvince: 'tourist spots in this {region}',
-    seeGovernorates: 'Show governorates', hideGovernorates: 'Hide governorates', regionalCapital: 'Regional capital'
+    seeGovernorates: 'Show {units}', hideGovernorates: 'Hide {units}', regionalCapital: 'Regional capital',
+    inclDisputed: 'incl. {n} disputed', nDisputed: '{n} disputed', adminSources: 'Sources',
+    disputedNote: 'The total of {total} {units} includes {n} disputed entries ({names}) that some official Saudi sources list and others omit; they are kept and marked “Disputed” until verified.'
   },
   spot: {
     overview: 'Overview', history: 'History', religious: 'Religious significance', highlights: 'Highlights',
@@ -49,7 +51,7 @@ window.TG_I18N.en = {
     nonMuslimNote: 'Access note', noticeTitle: 'Important notice', approxLocation: 'Map pin shows the approximate area'
   },
   province: {
-    history: 'History', districts: 'Districts & governorates', districtsSub: 'Districts with at least one tourist spot are highlighted below.',
+    history: 'History', districts: 'Districts & {units}', districtsSub: 'Districts with at least one tourist spot are highlighted below.',
     districtSpots: '{n} spots', districtCapital: 'Regional capital',
     area: 'Area', areaNote: 'A development area, not an official governorate'
   },

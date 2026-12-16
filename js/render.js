@@ -33,6 +33,11 @@
 
   const rlab = (d, plural) => (plural ? (d && d.regionLabelPlural) || 'Provinces' : (d && d.regionLabel) || 'Province');
   const rlabLower = (d, plural) => rlab(d, plural).toLowerCase();
+  // Name of the units inside a region (Saudi governorates, Turkish provinces).
+  const ulab = (d, plural) => (plural ? (d && d.subdivisionLabelPlural) || 'Governorates' : (d && d.subdivisionLabel) || 'Governorate');
+  // admin.disputed entries, optionally for one region: Map of name -> note.
+  const disputedMap = (d, rid) => new Map(((d && d.admin && d.admin.disputed) || [])
+    .filter((x) => !rid || x.region === rid).map((x) => [x.name, x.note]));
 
   // Shorten card text at a word boundary and show that it was shortened.
   function clip(str, n) {
@@ -295,7 +300,10 @@
     const { t, esc, img, icon, fmt, rlab, rlabLower, cover, url } = ctx;
     const govTotal = data.regions.reduce((a, r) => a + r.governorates.length, 0);
     const countBy = (rid) => data.spots.filter((s) => s.region === rid).length;
-    const stats = data.stats.map((s) => (s.label === 'Governorates' ? { ...s, value: govTotal } : s));
+    const units = ulab(data, true);
+    const disputed = disputedMap(data);
+    const inclDisputed = disputed.size ? t('country.inclDisputed', { n: disputed.size }) : '';
+    const stats = data.stats.map((s) => (s.label === units ? { ...s, value: govTotal, label: inclDisputed ? `${s.label} (${inclDisputed})` : s.label } : s));
     const heroImg = data.heroImage || cover(cid, data.spots[0].id);
     const featured = data.spots.filter((s) => s.featured);
 
@@ -361,15 +369,15 @@
         <div class="container">
           <div class="section__head reveal">
             <h2>${t('country.divisionsTitle')}</h2>
-            <p>${t('country.divisionsSub')}</p>
+            <p>${t('country.divisionsSub', { regions: esc(rlab(data, true)), units: esc(units.toLowerCase()) })}</p>
           </div>
           <div class="div-summary reveal">
             <div><b>${data.regions.length}</b><span>${rlab(data, true)}</span></div>
-            <div><b>${govTotal}</b><span>${t('country.governoratesTotal')}</span></div>
+            <div><b>${govTotal}</b><span>${esc(units)}${inclDisputed ? ` <small>(${inclDisputed})</small>` : ''}</span></div>
             <div><b>${data.spots.length}</b><span>${t('nav.spots')}</span></div>
           </div>
           <div class="region-grid">
-            ${data.regions.map((r, i) => `
+            ${data.regions.map((r, i) => { const rd = disputedMap(data, r.id); return `
               <article class="region reveal" style="--d:${(i % 6) * 50}ms">
                 <header>
                   <span class="region__num">${String(i + 1).padStart(2, '0')}</span>
@@ -380,15 +388,17 @@
                   <div><dt>${t('common.capital')}</dt><dd>${esc(r.capital)}</dd></div>
                   <div><dt>${t('common.area')}</dt><dd>${fmt(r.area)} ${t('common.km2')}</dd></div>
                   <div><dt>${t('common.population')}</dt><dd>≈ ${fmt(r.population, r.population < 1 ? 2 : 1)} M</dd></div>
-                  <div><dt>${t('common.governorates')}</dt><dd>${r.governorates.length}</dd></div>
+                  <div><dt>${esc(units)}</dt><dd>${r.governorates.length}${rd.size ? ` <small>(${t('country.nDisputed', { n: rd.size })})</small>` : ''}</dd></div>
                 </dl>
-                <details class="region__govs"><summary>${t('country.seeGovernorates')} (${r.governorates.length})</summary>
-                  <div class="chips"><span class="chip chip--capital" title="${t('country.regionalCapital')}">★ ${esc(r.capital)}</span>${r.governorates.map((g) => `<span class="chip">${esc(g)}</span>`).join('')}</div>
+                <details class="region__govs"><summary>${t('country.seeGovernorates', { units: esc(units.toLowerCase()) })} (${r.governorates.length})</summary>
+                  <div class="chips"><span class="chip chip--capital" title="${t('country.regionalCapital')}">★ ${esc(r.capital)}</span>${r.governorates.map((g) => (rd.has(g)
+                    ? `<span class="chip chip--disputed" title="${esc(t('common.disputed') + ': ' + rd.get(g))}">${esc(g)} <em>${t('common.disputed')}</em></span>`
+                    : `<span class="chip">${esc(g)}</span>`)).join('')}</div>
                 </details>
                 <a class="region__spots" href="${url.province(cid, r.id)}">${countBy(r.id)} ${t('country.inThisProvince', { region: rlabLower(data) })} ${icon.arrow}</a>
-              </article>`).join('')}
+              </article>`; }).join('')}
           </div>
-          <p class="note">Population figures are approximate (2022 census).${data.admin && data.admin.capitalCounted === false ? ` Each ${esc(rlabLower(data))} is also administered from its regional capital, which is not counted as a separate ${esc(data.admin.unitLabel.toLowerCase().replace(/s$/, ''))}.` : ''}</p>
+          <p class="note">Population figures are approximate (2022 census).${data.admin && data.admin.capitalCounted === false ? ` Each ${esc(rlabLower(data))} is also administered from its regional capital, which is not counted as a separate ${esc(units.toLowerCase().replace(/s$/, ''))}.` : ''}${disputed.size ? ` ${t('country.disputedNote', { total: govTotal, units: esc(units.toLowerCase()), n: disputed.size, names: [...disputed.keys()].map(esc).join(', ') })}` : ''}${data.admin && (data.admin.sources || []).length ? ` ${t('country.adminSources')}: ${data.admin.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a>`).join('; ')}.` : ''}</p>
         </div>
       </section>
 
@@ -453,7 +463,7 @@
         <div class="stats container">
           <div class="stat reveal"><b>${fmt(r.population, r.population < 1 ? 2 : 1)}</b><span>${t('common.population')} (M)</span></div>
           <div class="stat reveal"><b>${fmt(r.area)}</b><span>${t('common.area')}</span></div>
-          <div class="stat reveal"><b>${r.governorates.length}</b><span>${t('common.governorates')}</span></div>
+          <div class="stat reveal"><b>${r.governorates.length}</b><span>${esc(ulab(data, true))}${disputedMap(data, r.id).size ? ` (${t('country.nDisputed', { n: disputedMap(data, r.id).size })})` : ''}</span></div>
           <div class="stat reveal"><b>${spots.length}</b><span>${t('nav.spots')}</span></div>
         </div>
       </section>
@@ -466,7 +476,7 @@
       ${districts.length ? `<section class="section">
         <div class="container">
           <div class="section__head reveal">
-            <h2>${t('province.districts')}</h2>
+            <h2>${t('province.districts', { units: esc(ulab(data, true).toLowerCase()) })}</h2>
             <p class="section__sub">${t('province.districtsSub')}</p>
           </div>
           <div class="district-grid reveal">
@@ -475,6 +485,7 @@
                 <b>${esc(d.name)}</b>
                 ${d.isCapital ? `<span class="chip chip--capital" title="${t('province.districtCapital')}">★</span>` : ''}
                 ${d.isArea ? `<span class="chip" title="${t('province.areaNote')}">${t('province.area')}</span>` : ''}
+                ${disputedMap(data, r.id).has(d.name) ? `<span class="chip chip--disputed" title="${esc(t('common.disputed') + ': ' + disputedMap(data, r.id).get(d.name))}"><em>${t('common.disputed')}</em></span>` : ''}
               </div>
               ${d.count ? `<span class="district-card__count">${t('province.districtSpots', { n: d.count })}</span>` : ''}
               ${d.history ? `<p class="district-card__note">${esc(d.history)}</p>` : ''}

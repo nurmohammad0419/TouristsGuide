@@ -41,6 +41,8 @@ TG.registerCountry('saudi-arabia', 'en', {
   nativeLang: 'ar',
   regionLabel: 'Province',
   regionLabelPlural: 'Provinces',
+  subdivisionLabel: 'Governorate',
+  subdivisionLabelPlural: 'Governorates',
   flag: '🇸🇦',
   tagline: 'From the two holiest sites in Islam to Nabataean tombs, coral reefs and the Empty Quarter.',
   heroImage: 'assets/photos/hegra/1.webp',
