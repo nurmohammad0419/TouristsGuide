@@ -605,7 +605,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     /* ======================= EASTERN PROVINCE ======================= */
     {
       id: 'al-ahsa-oasis', name: 'Al-Ahsa Oasis', nativeName: 'واحة الأحساء',
-      region: 'eastern', city: 'Hofuf', categories: ['nature', 'heritage'], unesco: true, featured: true,
+      region: 'eastern', city: 'Al-Ahsa, Hofuf', categories: ['nature', 'heritage'], unesco: true, featured: true,
       coords: [25.3833, 49.5833], wiki: 'https://en.wikipedia.org/wiki/Al-Ahsa_Oasis',
       tagline: 'One of the world\'s largest palm oases — 2.5 million date palms.',
       overview: ['Al-Ahsa is a vast oasis of gardens, canals, springs and historic buildings, with roughly 2.5 million date palms. It was inscribed by UNESCO in 2018 as an evolving cultural landscape.'],
@@ -2248,7 +2248,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     /* ======================= NORTHERN ROUTE (Riyadh–Qassim–Hail) ======================= */
     {
       id: 'thadiq-ghamra', name: 'Thadiq & Ghamra Tourist Village', nativeName: 'ثادق وقرية غمرة السياحية',
-      region: 'riyadh', city: 'Thadiq', categories: ['heritage'], approx: true,
+      region: 'riyadh', city: 'Thadig', categories: ['heritage'], approx: true,
       coords: [25.2830, 45.8670],
       tagline: 'A Najdi-style tourist village on the Northern Route.',
       overview: ['Thadiq is a town north-west of Riyadh. The Ghamra tourist village there is built in traditional Najdi style with mud-style buildings, and it is one of the stops on the Northern Route.'],
@@ -2396,7 +2396,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'ibrahim-palace', name: 'Ibrahim Palace, Hofuf', nativeName: 'قصر إبراهيم',
-      region: 'eastern', city: 'Hofuf', categories: ['heritage'],
+      region: 'eastern', city: 'Al-Ahsa, Hofuf', categories: ['heritage'],
       coords: [25.3800, 49.5870], 
       tagline: 'An Ottoman fortress-palace with a domed mosque.',
       overview: ['Ibrahim Palace (Qasr Ibrahim) is a walled fortress in central Hofuf with a large domed mosque, towers and barracks.'],
@@ -4394,7 +4394,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     /* ======================= ROUND 3: EASTERN PROVINCE ======================= */
     {
       id: 'qaisariya-souq', name: 'Al-Qaisariya Souq, Hofuf', nativeName: 'سوق القيصرية',
-      region: 'eastern', city: 'Hofuf', categories: ['heritage'], unesco: true, featured: true,
+      region: 'eastern', city: 'Al-Ahsa, Hofuf', categories: ['heritage'], unesco: true, featured: true,
       coords: [25.3797, 49.5867],
       tagline: 'One of the oldest covered markets in the Gulf — bishts, dates, spices and oud.',
       overview: [
@@ -5374,7 +5374,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-moanis-village', name: 'Al-Moanis Village, Dhahran Al-Janoub', nativeName: 'قرية المعانس',
-      region: 'asir', city: 'Dhahran Al-Janoub', categories: ['heritage'],
+      region: 'asir', city: 'Dhahran Al-Janub', categories: ['heritage'],
       approx: true, coords: [17.6208, 43.4571],
       tagline: 'A traditional multi-storey stone village on the edge of Wadi Al-Areen.',
       overview: ['Al-Moanis is a traditional village in Dhahran Al-Janoub Governorate, about 150 km south-east of Abha, known for its stone castles and forts — some up to six storeys high. It has an upper section called Haydan and a lower section called Dar Al-Arak, both on the edge of Wadi Al-Areen.'],
@@ -9497,7 +9497,7 @@ TG.registerCountry('saudi-arabia', 'en', {
 
     {
       id: 'al-gharabah-mountain-trail', name: 'Al-Gharabah Mountain Trail', nativeName: 'مسار جبل الغرابة',
-      region: 'riyadh', city: 'Al-Thadiq', categories: ['nature'], featured: true,
+      region: 'riyadh', city: 'Thadig', categories: ['nature'], featured: true,
       coords: [25.2512, 45.8122], status: 'check',
       notice: 'This trail opened to the public on 14 November 2026. It is brand new, undeveloped and run informally — there are no official facilities yet, so details here may change quickly. Confirm current access before travelling.',
       tagline: 'A newly opened desert hiking trail up a standalone hill near Thadiq.',
