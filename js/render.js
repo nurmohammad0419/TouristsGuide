@@ -34,13 +34,20 @@
   const rlab = (d, plural) => (plural ? (d && d.regionLabelPlural) || 'Provinces' : (d && d.regionLabel) || 'Province');
   const rlabLower = (d, plural) => rlab(d, plural).toLowerCase();
 
+  // Shorten card text at a word boundary and show that it was shortened.
+  function clip(str, n) {
+    if (!str || str.length <= n) return str;
+    const cut = str.slice(0, n + 1).replace(/\s+\S*$/, '').replace(/[\s,;:–—-]+$/, '');
+    return (cut || str.slice(0, n)) + '…';
+  }
+
   function img(src, alt, cls, attrs, width) {
     cls = cls || ''; attrs = attrs || '';
     if (!src) return `<div class="ph ${cls}" aria-hidden="true"></div>`;
     // Local photos have a small version: name.<ext> -> name-sm.<ext> (used for cards, popups, search).
     const m = width && width <= 960 && /^assets\/photos\/.+\.(jpe?g|webp)$/i.exec(src);
     const small = m && !/-sm\.(jpe?g|webp)$/i.test(src) ? src.replace(/\.(jpe?g|webp)$/i, (e) => `-sm${e}`) : src;
-    return `<img class="${cls}" src="/${esc(small)}" ${small !== src ? `data-full="/${esc(src)}"` : ''} alt="${esc(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="TG_imgErr(this)" ${attrs}>`;
+    return `<img class="${cls}" src="/${esc(small)}" ${small !== src ? `data-full="/${esc(src)}"` : ''} alt="${esc(alt)}" ${/\bloading=/.test(attrs || '') ? '' : 'loading="lazy" '}decoding="async" referrerpolicy="no-referrer" onerror="TG_imgErr(this)" ${attrs}>`;
   }
   const mapsUrl = (c) => `https://www.google.com/maps/search/?api=1&query=${c[0]},${c[1]}`;
 
@@ -274,8 +281,8 @@
             <h3>${esc(s.name)}</h3>
             <p>${esc(s.tagline)}</p>
             <div class="spot-card__meta">
-              <span title="${t('spot.hours')}">${icon.clock} ${esc(s.hours.summary.split(';')[0].split('(')[0].trim().slice(0, 34))}</span>
-              ${typeof distKm === 'number' ? `<span class="pill pill--info">${icon.pin} ${distKm < 1 ? Math.round(distKm * 1000) + ' m' : distKm.toFixed(distKm < 10 ? 1 : 0) + ' km'}</span>` : `<span class="pill pill--${ticketClass(s.tickets.required)}">${icon.ticket} ${esc(s.tickets.price.split('(')[0].split('·')[0].trim().slice(0, 22))}</span>`}
+              <span title="${t('spot.hours')}">${icon.clock} ${esc(clip(s.hours.summary.split(';')[0].split('(')[0].trim(), 34))}</span>
+              ${typeof distKm === 'number' ? `<span class="pill pill--info">${icon.pin} ${distKm < 1 ? Math.round(distKm * 1000) + ' m' : distKm.toFixed(distKm < 10 ? 1 : 0) + ' km'}</span>` : `<span class="pill pill--${ticketClass(s.tickets.required)}">${icon.ticket} ${esc(clip(s.tickets.price.split('(')[0].split(';')[0].split('·')[0].trim(), 24))}</span>`}
             </div>
           </div>
         </a>
