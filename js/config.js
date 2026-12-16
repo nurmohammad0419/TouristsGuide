@@ -22,7 +22,8 @@ window.TG_CONFIG = {
   affiliates: {
     tours: {
       label: 'Book Guided Tour & Tickets',
-      urlTemplate: 'https://www.getyourguide.com/s/?q={query}',
+      // Klook search: works for Saudi Arabia and Türkiye spots (checked Dec 2026).
+      urlTemplate: 'https://www.klook.com/search/result/?query={query}',
       enabled: true
     },
     hotels: {
@@ -42,8 +43,8 @@ window.TG_CONFIG = {
   travelpayouts: {
     project: '618212',
     sampleLinks: {
-      tours: '',   // GetYourGuide long link
-      hotels: ''   // Booking.com long link
+      tours: '',   // Klook long link
+      hotels: ''   // Booking.com long link (program under review)
     }
   },
 
