@@ -156,7 +156,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Inland, the cool Fayfa and Al-Dayer highlands have long been known for terraced agriculture and for growing Khawlani coffee, a variety tied to the Arabian coffee tradition shared with neighbouring Yemen.',
         'The province came under Saudi rule in stages during the first half of the 20th century, completing the Kingdom\'s control of the south-western border region.'
       ],
-      governorates: ['Sabya', 'Abu \'Arish', 'Samtah', 'Ahad Al-Masarihah', 'Baish', 'Al-Ardah', 'Al-Darb', 'Damad', 'Al-Dayer', 'Al-Tuwal', 'Al-Eidabi', 'Harub', 'Fayfa', 'Ar Rayth', 'Farasan Islands', 'Al-Harth'] },
+      governorates: ['Sabya', 'Abu \'Arish', 'Samtah', 'Ahad Al-Masarihah', 'Baish', 'Al-Aridhah', 'Al-Darb', 'Damad', 'Al-Dayer', 'Al-Tuwal', 'Al-Aydabi', 'Harub', 'Fayfa', 'Ar Rayth', 'Farasan Islands', 'Al-Harth', 'Al-Shuqaiq'] },
     { id: 'najran', name: 'Najran Province', nativeName: 'منطقة نجران', capital: 'Najran', area: 149511, population: 0.59,
       description: 'A fertile valley on the Yemeni border with tall mud towers, ancient Al-Ukhdood and the Hima rock-art landscape.',
       history: [
