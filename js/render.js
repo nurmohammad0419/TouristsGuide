@@ -94,7 +94,8 @@
   function provinceDistricts(data, r) {
     const names = [];
     const seen = new Set();
-    [r.capital, ...r.governorates].forEach((n) => {
+    const areas = new Set((r.areas || []).map(normDistrict));
+    [r.capital, ...r.governorates, ...(r.areas || [])].forEach((n) => {
       const key = normDistrict(n);
       if (seen.has(key)) return;
       seen.add(key);
@@ -106,7 +107,7 @@
       const key = normDistrict(name);
       const matches = cities.filter((c) => c.norms.some((n) => n === key || n.includes(key) || key.includes(n)));
       const history = r.districtNotes && (r.districtNotes[name] || r.districtNotes[key]);
-      return { name, isCapital: name === r.capital, count: matches.length, spots: matches.map((m) => m.s), history };
+      return { name, isCapital: name === r.capital, isArea: areas.has(key), count: matches.length, spots: matches.map((m) => m.s), history };
     }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
   }
   const ticketLabel = (r, t) => r === true ? t('common.required') : r === 'partial' ? t('common.partly') : t('common.notRequired');
@@ -473,6 +474,7 @@
               <div class="district-card__head">
                 <b>${esc(d.name)}</b>
                 ${d.isCapital ? `<span class="chip chip--capital" title="${t('province.districtCapital')}">★</span>` : ''}
+                ${d.isArea ? `<span class="chip" title="${t('province.areaNote')}">${t('province.area')}</span>` : ''}
               </div>
               ${d.count ? `<span class="district-card__count">${t('province.districtSpots', { n: d.count })}</span>` : ''}
               ${d.history ? `<p class="district-card__note">${esc(d.history)}</p>` : ''}

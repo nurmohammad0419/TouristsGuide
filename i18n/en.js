@@ -50,7 +50,8 @@ window.TG_I18N.en = {
   },
   province: {
     history: 'History', districts: 'Districts & governorates', districtsSub: 'Districts with at least one tourist spot are highlighted below.',
-    districtSpots: '{n} spots', districtCapital: 'Regional capital'
+    districtSpots: '{n} spots', districtCapital: 'Regional capital',
+    area: 'Area', areaNote: 'A development area, not an official governorate'
   },
   plan: {
     title: 'Plan your trip, step by step',

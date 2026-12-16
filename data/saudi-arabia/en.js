@@ -116,7 +116,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Historically known as Al-Hasa or (more broadly) Bahrain in older Arabic usage, the region passed through Dilmun-era, Islamic Qarmatian and later Ottoman control before being taken by Abdulaziz Al Saud in 1913, well before the unification of the Kingdom in 1932.',
         'In 1938 the discovery of commercial quantities of oil at Dammam Well No. 7 transformed the province: Dhahran grew up around the Saudi Aramco oil company, and Dammam, Khobar and the surrounding coast became the industrial and administrative heart of Saudi Arabia\'s petroleum economy.'
       ],
-      governorates: ['Al-Ahsa', 'Khobar', 'Qatif', 'Jubail', 'Hafar al-Batin', 'Khafji', 'Nariyah', 'Abqaiq', 'Ras Tanura', 'Qaryat al-Ulya', 'Al-Udayd', 'Al-Bayda', 'Dhahran'] },
+      governorates: ['Al-Ahsa', 'Khobar', 'Qatif', 'Jubail', 'Hafar al-Batin', 'Khafji', 'Nariyah', 'Abqaiq', 'Ras Tanura', 'Qaryat al-Ulya', 'Al-Udayd', 'Al-Bayda'] },
     { id: 'asir', name: 'Asir Province', nativeName: 'منطقة عسير', capital: 'Abha', area: 76693, population: 2.0,
       description: 'Green highlands with the country\'s highest peaks, misty forests, colourful stone villages and the Al-Qatt Al-Asiri art tradition.',
       history: [
@@ -140,7 +140,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'In the early 20th century Tabuk became a station on the Ottoman Hejaz Railway (opened 1908), built to carry pilgrims from Damascus to Madinah; stretches of track and several station buildings survive along the province\'s old rail corridor, including in Tabuk itself.',
         'Today the province is also the site of NEOM, a large new economic and tourism development project announced in 2017 along its Red Sea coastline, alongside long-standing coastal towns such as Duba, Al-Wajh and Haql.'
       ],
-      governorates: ['Umluj', 'Al-Wajh', 'Duba', 'Tayma', 'Haql', 'Al-Bad\'', 'NEOM'] },
+      governorates: ['Umluj', 'Al-Wajh', 'Duba', 'Tayma', 'Haql', 'Al-Bad\''],
+      // NEOM is a development zone, not a governorate: shown as an area card, not counted.
+      areas: ['NEOM'] },
     { id: 'hail', name: 'Hail Province', nativeName: 'منطقة حائل', capital: 'Hail', area: 103887, population: 0.75,
       description: 'Granite mountains on the edge of the Nafud desert, legendary for generosity (the home of Hatim al-Tai) and world-class prehistoric rock art.',
       history: [
@@ -633,7 +635,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'ithra', name: 'Ithra — King Abdulaziz Center for World Culture', nativeName: 'إثراء',
-      region: 'eastern', city: 'Dhahran', categories: ['modern'],
+      region: 'eastern', city: 'Dhahran, Khobar', categories: ['modern'],
       coords: [26.335, 50.122], wiki: 'https://en.wikipedia.org/wiki/King_Abdulaziz_Center_for_World_Culture',
       tagline: 'Award-winning cultural centre shaped like stacked river stones.',
       overview: ['Ithra is an architectural landmark housing a museum, library, theatre, cinema, children\'s museum and exhibition halls. It stands near the site of Prosperity Well (Dammam Well No. 7), where commercial oil was first found in Saudi Arabia.'],
@@ -1023,7 +1025,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'sharma-beach-neom', name: 'Sharma Beach & NEOM Bay', nativeName: 'شاطئ شرما – نيوم',
-      region: 'tabuk', city: 'NEOM, Sharma', categories: ['coast', 'modern'],
+      region: 'tabuk', city: 'NEOM, Sharma, Duba', categories: ['coast', 'modern'],
       approx: true, coords: [28.1074, 35.1110],
       tagline: 'A Red Sea coastal community within the NEOM megaproject.',
       overview: ['Sharma is a coastal town and growing residential/tourism community within the NEOM region, on the Gulf of Aqaba coast, with beaches and new developments tied to NEOM\'s broader construction.'],
