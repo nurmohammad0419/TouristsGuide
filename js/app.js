@@ -4,7 +4,7 @@
 
   const CFG = window.TG_CONFIG;
   const LEGAL_PAGES = { privacy: 'privacy', terms: 'terms', 'affiliate-disclosure': 'affiliate', contact: 'contact' };
-  const store = { countries: {}, media: {}, planner: {}, loading: {} };
+  const store = { countries: {}, media: {}, planner: {}, umrah: {}, loading: {} };
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -32,13 +32,15 @@
   window.TG = {
     registerCountry(id, lang, data) { store.countries[id + ':' + lang] = data; },
     registerMedia(id, data) { store.media[id] = data; },
-    registerPlanner(id, data) { store.planner[id] = data; }
+    registerPlanner(id, data) { store.planner[id] = data; },
+    registerUmrahCore(id, data) { (store.umrah[id] = store.umrah[id] || { langs: {} }).core = data; },
+    registerUmrahLang(id, lang, data) { (store.umrah[id] = store.umrah[id] || { langs: {} }).langs[lang] = data; }
   };
 
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612172350'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612180015'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -149,6 +151,7 @@
       links.push(`<a href="/${country}/" data-jump="spots">${t('nav.spots')}</a>`);
       links.push(`<a href="/${country}/" data-jump="map">${t('nav.map')}</a>`);
       if (store.planner[country]) links.push(`<a href="/${country}/plan/" class="nav__cta">🗓️ ${t('nav.plan')}</a>`);
+      if ((CFG.countries.find((c) => c.id === country) || {}).umrah) links.push(`<a href="/${country}/umrah/" class="nav__cta nav__cta--umrah">🕋 ${t('nav.umrah')}</a>`);
     }
     $('#navLinks').innerHTML = links.join('');
 
@@ -328,6 +331,31 @@
     const ctx = plannerCtx(cid, data);
     ctx.onRender = observeReveal;
     root.innerHTML = TG_PLANNER.render(ctx); TG_PLANNER.bind(ctx, root); observeReveal();
+  }
+
+  /* ---------------- Umrah Planner ---------------- */
+  // Guide + planner in five languages: /<country>/umrah/ and /<country>/umrah/<lang>/.
+  async function renderUmrah(app, ctx, cid, data, langPart) {
+    const U = store.umrah[cid] || {};
+    const jobs = [];
+    if (!window.TG_UMRAH) jobs.push(loadScript('/js/umrah.js'));
+    if (!U.core) jobs.push(loadScript(`/data/${cid}/umrah/core.js`));
+    await Promise.all(jobs);
+    const C = (store.umrah[cid] || {}).core;
+    if (!C || !window.TG_UMRAH) throw new Error('notfound');
+    const lang = langPart || 'en';
+    if (!C.langs.some((l) => l.code === lang)) throw new Error('notfound');
+    if (!store.umrah[cid].langs[lang]) await loadScript(`/data/${cid}/umrah/${lang}.js`);
+    const L = store.umrah[cid].langs[lang];
+    if (!L) throw new Error('notfound');
+    const { title, html } = TG_UMRAH.renderPage(ctx, cid, data, C, L);
+    mount(app, title, html);
+    document.documentElement.lang = lang;
+    const root = document.getElementById('umrahRoot');
+    const uctx = Object.assign({}, ctx, { C, L, data, cid, toast, onRender: observeReveal });
+    if (root) { root.innerHTML = TG_UMRAH.render(uctx); TG_UMRAH.bind(uctx, root); }
+    TG_UMRAH.bindCounters(app);
+    if (location.hash && !restoring) { const el = document.getElementById(location.hash.slice(1)); if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 50); }
   }
 
   /* ---------------- Map (Leaflet) ---------------- */
@@ -658,6 +686,13 @@
       document.body.classList.remove('menu-open');
     } else {
       const a = e.target.closest('a[href]');
+      // In-page links (#section): scroll there without a history entry, because
+      // a fragment change fires popstate, which would redraw the page.
+      if (a && /^#[\w-]+$/.test(a.getAttribute('href'))) {
+        const el = document.getElementById(a.getAttribute('href').slice(1));
+        if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+        return;
+      }
       if (a && a.target !== '_blank' && !a.hasAttribute('download') && a.origin === location.origin && !/^#/.test(a.getAttribute('href'))) {
         e.preventDefault();
         navigateTo(a.pathname + a.search, !!a.closest('.crumbs'));
@@ -740,7 +775,7 @@
     if (!s._lite) return;
     try {
       const lang = store.countries[cid + ':' + state.lang] ? state.lang : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612172350`);
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612180015`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {
@@ -780,7 +815,9 @@
         if (cid !== lastCountry && !pendingJump) state.filters = { q: '', region: 'all', cat: 'all', sort: 'featured', view: 'grid' };
         lastCountry = cid;
         const ctx = makeCtx();
-        if (parts[1] === 'plan') {
+        if (parts[1] === 'umrah' && (CFG.countries.find((c) => c.id === cid) || {}).umrah) {
+          await renderUmrah(app, ctx, cid, data, parts[2]);
+        } else if (parts[1] === 'plan') {
           const { title, html } = TG_RENDER.renderPlanPage(ctx, cid, data, false);
           mount(app, title, html); bindPlanPage(cid, data);
         } else if (parts[1] && data.regions.some((r) => r.id === parts[1])) {

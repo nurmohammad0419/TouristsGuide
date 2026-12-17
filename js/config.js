@@ -62,6 +62,7 @@ window.TG_CONFIG = {
       region: 'Middle East',
       status: 'live',
       tagline: 'Holy cities, Nabataean tombs, coral seas and endless dunes.',
+      umrah: true, // Umrah Planner at /saudi-arabia/umrah/ (data/saudi-arabia/umrah/)
       cover: 'assets/photos/hegra/1.webp'
     },
     {

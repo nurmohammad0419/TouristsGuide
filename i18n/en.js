@@ -1,7 +1,7 @@
 /* UI strings — English. Copy this file to add a new language. */
 window.TG_I18N = window.TG_I18N || {};
 window.TG_I18N.en = {
-  nav: { home: 'Home', countries: 'Countries', overview: 'Overview', divisions: 'Regions', spots: 'Tourist Spots', map: 'Map', travel: 'Travel Info', plan: 'Trip Planner' },
+  nav: { home: 'Home', countries: 'Countries', overview: 'Overview', divisions: 'Regions', spots: 'Tourist Spots', map: 'Map', travel: 'Travel Info', plan: 'Trip Planner', umrah: 'Umrah Planner' },
   common: {
     explore: 'Explore', exploreCountry: 'Explore the country', comingSoon: 'Coming soon', readMore: 'Read more',
     viewDetails: 'View details', back: 'Back', allRegions: 'All {regions}', allCategories: 'All categories',
@@ -70,6 +70,7 @@ window.TG_I18N.en = {
     area: 'Area', areaNote: 'A development area, not an official governorate'
   },
   plan: {
+    umrahCta: 'Planning Umrah? The Umrah Planner shows your miqat, a day-by-day plan for Makkah and Madinah, duas and a budget.', umrahBtn: 'Open the Umrah Planner',
     title: 'Plan your trip, step by step',
     metaDescription: 'Build a day-by-day {country} itinerary: a visa check for your nationality, where to land, how to travel between {regions} and what to book in advance.',
     subtitle: 'Answer a few questions and get a complete day-by-day itinerary: visa check, where to land, how to move around, what to book in advance and which spots fit your dates.',

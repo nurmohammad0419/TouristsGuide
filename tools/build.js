@@ -36,11 +36,13 @@ const CFG = global.TG_CONFIG;
 const TG_I18N = global.TG_I18N;
 
 function loadCountryData(cid) {
-  const store = { countries: {}, media: {}, planner: {} };
+  const store = { countries: {}, media: {}, planner: {}, umrah: {} };
   global.TG = {
     registerCountry: (id, lang, data) => { store.countries[id + ':' + lang] = data; },
     registerMedia: (id, data) => { store.media[id] = data; },
-    registerPlanner: (id, data) => { store.planner[id] = data; }
+    registerPlanner: (id, data) => { store.planner[id] = data; },
+    registerUmrahCore: (id, data) => { (store.umrah[id] = store.umrah[id] || { langs: {} }).core = data; },
+    registerUmrahLang: (id, lang, data) => { (store.umrah[id] = store.umrah[id] || { langs: {} }).langs[lang] = data; }
   };
   const dir = path.join(ROOT, 'data', cid);
   loadScriptIntoGlobal(path.join(dir, 'en.js'));
@@ -48,6 +50,12 @@ function loadCountryData(cid) {
   if (fs.existsSync(mediaPath)) loadScriptIntoGlobal(mediaPath);
   const planPath = path.join(dir, 'plan.js');
   if (fs.existsSync(planPath)) loadScriptIntoGlobal(planPath);
+  // Umrah Planner: core data plus one file per language.
+  const umrahDir = path.join(dir, 'umrah');
+  if (fs.existsSync(path.join(umrahDir, 'core.js'))) {
+    loadScriptIntoGlobal(path.join(umrahDir, 'core.js'));
+    store.umrah[cid].core.langs.forEach((l) => { const f = path.join(umrahDir, l.code + '.js'); if (fs.existsSync(f)) loadScriptIntoGlobal(f); });
+  }
   return store;
 }
 
@@ -248,6 +256,28 @@ function buildCountry(cid, store, dataMtime) {
       jsonLd: breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: 'Trip Planner', url: planCanonical }])
     }));
     registerUrl(`/${cid}/plan/`, dataMtime);
+  }
+
+  // Umrah Planner: the guide is static and crawlable; the planner hydrates in the browser.
+  const U = store.umrah[cid];
+  if (U && U.core && (CFG.countries.find((c) => c.id === cid) || {}).umrah) {
+    const TG_UMRAH = require(path.join(ROOT, 'js/umrah.js'));
+    const langs = U.core.langs.filter((l) => U.langs[l.code]);
+    const alt = langs.map((l) => ({ lang: l.code, href: abs(TG_UMRAH.pageUrl(cid, l.code)) })).concat([{ lang: 'x-default', href: abs(TG_UMRAH.pageUrl(cid, 'en')) }]);
+    const umrahImg = socialImage(ctx.cover(cid, 'masjid-al-haram'), 'Masjid al-Haram, Makkah') || countryImg;
+    langs.forEach((l) => {
+      const L = U.langs[l.code];
+      const { title: ut, description: ud, html: uh } = TG_UMRAH.renderPage(ctx, cid, data, U.core, L);
+      const rel = TG_UMRAH.pageUrl(cid, l.code);
+      let page = pageShell({
+        title: ut, description: ud, canonical: abs(rel), html: uh, social: umrahImg, hreflang: alt,
+        jsonLd: breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: L.meta.crumb, url: abs(rel) }])
+      });
+      // The page's own language (the menu and footer stay English).
+      page = page.replace(/<html lang="[^"]*"/, `<html lang="${l.code}"`);
+      writeFile(rel.slice(1) + 'index.html', page);
+      registerUrl(rel, dataMtime);
+    });
   }
 
   // Every province/region page.
