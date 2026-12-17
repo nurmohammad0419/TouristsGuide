@@ -765,6 +765,23 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
 .pstay__row p { margin: 8px 0 10px; color: var(--text-2); font-size: .92rem; }
 .pstay__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 @media print { .pitem__ctrl { display: none !important; } }
+.pprint-help { flex-basis: 100%; margin: 8px 0 0; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--info-bg); color: var(--text); font-size: .88rem; }
+.pprint-help[hidden] { display: none; }
+/* Print always uses light colours: the site defaults to dark theme, and light text on white paper looked blank. */
+@media print {
+  :root, :root[data-theme="dark"], :root[data-theme="light"] {
+    --bg: #fff; --bg-2: #f2f2f2; --surface: #fff; --surface-2: #fff; --glass: #fff; --border: #ccc;
+    --text: #000; --text-2: #222; --muted: #555; --shadow: none; --shadow-lg: none;
+    --ok: #157a52; --ok-bg: #fff; --warn: #a8441c; --warn-bg: #fff; --info: #1d5fa8; --info-bg: #fff;
+    color-scheme: light;
+  }
+  :root body[data-country] { --accent: #0e6e45 !important; }
+  html, body { background: #fff !important; color: #000 !important; }
+  .presult__side { position: static; }
+  .pday__hero, .pday__hero.has-img { background: #eee !important; min-height: 0; }
+  .pday__hero, .pday__hero * { color: #000 !important; }
+  .pprint-help { display: none !important; }
+}
 
 /* Muslim sacred site badge (open to visit; prayer areas are for Muslims) */
 .badge--site { background: rgba(14, 116, 144, .88); }
