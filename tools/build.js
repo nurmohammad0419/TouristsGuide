@@ -60,29 +60,96 @@ function writeFile(relPath, content) {
 }
 function abs(url) { return SITE_URL + url; }
 function escAttr(s) { return String(s == null ? '' : s).replace(/"/g, '&quot;'); }
-function imgAbs(src) { return src ? abs('/' + src.replace(/^\/+/, '')) : abs('/assets/favicon.png'); }
+
+/* ---------------- Social images (og:image, twitter:image, JSON-LD image) ----------------
+ * Only local photos that exist in the repo and are referenced by the site
+ * (so the deploy cleanup keeps them) are used. The favicon is never used.
+ * Pages pick an image in this order:
+ *   spot      own first photo -> its province image -> country image
+ *   province  its hero image (the first spot's photo, as rendered) -> country image
+ *   country   data.heroImage (the existing cover) ; plan pages use the same
+ *   home and static pages: the live country cover shown on the homepage */
+const sizeCache = new Map();
+// Real pixel size from the file header (WebP, PNG, JPEG). Null when unreadable, so sizes are never guessed.
+function imageSize(rel) {
+  if (sizeCache.has(rel)) return sizeCache.get(rel);
+  let size = null;
+  try {
+    const b = fs.readFileSync(path.join(ROOT, rel));
+    if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const t = b.toString('ascii', 12, 16);
+      if (t === 'VP8 ') size = [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+      else if (t === 'VP8L') { const n = b.readUInt32LE(21); size = [(n & 0x3fff) + 1, ((n >>> 14) & 0x3fff) + 1]; }
+      else if (t === 'VP8X') size = [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+    } else if (b.length > 24 && b.readUInt32BE(0) === 0x89504e47) {
+      size = [b.readUInt32BE(16), b.readUInt32BE(20)];
+    } else if (b[0] === 0xff && b[1] === 0xd8) {
+      for (let i = 2; i + 9 < b.length;) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const m = b[i + 1];
+        if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) { size = [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; break; }
+        i += 2 + b.readUInt16BE(i + 2);
+      }
+    }
+  } catch (e) { size = null; }
+  if (size && !(size[0] > 0 && size[1] > 0)) size = null;
+  sizeCache.set(rel, size);
+  return size;
+}
+// { src, alt } for a usable local photo, or null (missing file, remote URL or favicon).
+function socialImage(src, alt) {
+  if (!src || /^https?:/i.test(src)) return null;
+  const rel = String(src).replace(/^\/+/, '');
+  if (/favicon/i.test(rel) || !fs.existsSync(path.join(ROOT, rel))) return null;
+  return { src: rel, alt };
+}
+// Alt text that describes what the photo actually shows: the spot it belongs to.
+function photoAlt(data, media, src, fallback) {
+  const owner = data && data.spots.find((s) => ((media && media.spots && media.spots[s.id]) || []).some((m) => m.src === src));
+  if (!owner) return fallback;
+  const r = data.regions.find((x) => x.id === owner.region);
+  return [owner.name, r && r.name, data.name].filter(Boolean).join(', ');
+}
+// Homepage/static image: the cover of the first live country (the one the homepage hero shows).
+let siteImageCache;
+function siteImage() {
+  if (siteImageCache !== undefined) return siteImageCache;
+  const c = CFG.countries.find((x) => x.status === 'live' && x.cover);
+  let img = null;
+  if (c) {
+    const st = loadCountryData(c.id);
+    img = socialImage(c.cover, photoAlt(st.countries[c.id + ':en'], st.media[c.id], c.cover, c.name));
+  }
+  siteImageCache = img;
+  return img;
+}
 
 const SHELL = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 
 /* Assemble a full page from the shell template: swap <title>, inject SEO
  * head tags where <!--SEO_HEAD--> is, and drop the rendered body between the
  * <!--APP_CONTENT--> markers. */
-function pageShell({ title, description, canonical, html, ogImage, jsonLd, hreflang }) {
+function pageShell({ title, description, canonical, html, social, jsonLd, hreflang }) {
   let out = SHELL.replace(/<title>.*?<\/title>/, `<title>${title.replace(/</g, '&lt;')}</title>`);
   out = out.replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${escAttr(description || '')}">`);
   out = out.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${canonical}">`);
 
+  const img = social || siteImage();
+  const imgUrl = img ? abs('/' + img.src) : null;
+  const size = img ? imageSize(img.src) : null;
   const headExtras = [
     `<meta property="og:type" content="website">`,
     `<meta property="og:title" content="${escAttr(title)}">`,
     `<meta property="og:description" content="${escAttr(description || '')}">`,
     `<meta property="og:url" content="${canonical}">`,
-    `<meta property="og:image" content="${ogImage || abs('/assets/favicon.png')}">`,
+    ...(img ? [`<meta property="og:image" content="${imgUrl}">`] : []),
+    ...(size ? [`<meta property="og:image:width" content="${size[0]}">`, `<meta property="og:image:height" content="${size[1]}">`] : []),
+    ...(img && img.alt ? [`<meta property="og:image:alt" content="${escAttr(img.alt)}">`] : []),
     `<meta property="og:site_name" content="GoSpotGuide">`,
     `<meta name="twitter:card" content="summary_large_image">`,
     `<meta name="twitter:title" content="${escAttr(title)}">`,
     `<meta name="twitter:description" content="${escAttr(description || '')}">`,
-    `<meta name="twitter:image" content="${ogImage || abs('/assets/favicon.png')}">`
+    ...(img ? [`<meta name="twitter:image" content="${imgUrl}">`] : [])
   ];
   (hreflang || []).forEach((h) => headExtras.push(`<link rel="alternate" hreflang="${h.lang}" href="${h.href}">`));
   if (jsonLd) headExtras.push(`<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`);
@@ -110,7 +177,7 @@ function buildHome() {
   const canonical = abs('/');
   writeFile('index.html', pageShell({
     title, description, canonical, html,
-    ogImage: imgAbs(CFG.countries.find((c) => c.status === 'live').cover),
+    social: siteImage(),
     jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GoSpotGuide', url: SITE_URL }
   }));
   registerUrl('/');
@@ -143,10 +210,20 @@ function buildCountry(cid, store, dataMtime) {
   const { title, description, html } = TG_RENDER.renderCountry(ctx, cid, data);
   const canonical = abs(`/${cid}/`);
   const heroImg = data.heroImage || ctx.cover(cid, data.spots[0].id);
+  const media = store.media[cid];
+  // Country image: the existing cover (also the last fallback for provinces and spots).
+  const countryImg = socialImage(heroImg, photoAlt(data, media, heroImg, data.name)) || siteImage();
+  // Province image: the hero its page shows (the first spot's photo), else the country image.
+  const provinceImg = (r) => {
+    const first = data.spots.find((s) => s.region === r.id);
+    const src = first && ctx.cover(cid, first.id);
+    return socialImage(src, photoAlt(data, media, src, r.name)) || countryImg;
+  };
+  const imgUrl = (img) => (img ? abs('/' + img.src) : undefined);
   writeFile(`${cid}/index.html`, pageShell({
-    title, description, canonical, html, ogImage: imgAbs(heroImg),
+    title, description, canonical, html, social: countryImg,
     jsonLd: [
-      { '@context': 'https://schema.org', '@type': 'TouristDestination', name: data.name, description: data.tagline, url: canonical, image: imgAbs(heroImg), containedInPlace: { '@type': 'Country', name: data.name } },
+      { '@context': 'https://schema.org', '@type': 'TouristDestination', name: data.name, description: data.tagline, url: canonical, image: imgUrl(countryImg), containedInPlace: { '@type': 'Country', name: data.name } },
       breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }])
     ]
   }));
@@ -158,7 +235,7 @@ function buildCountry(cid, store, dataMtime) {
     const { title: pt, description: pd, html: ph } = TG_RENDER.renderPlanPage(ctx, cid, data, true);
     const planCanonical = abs(`/${cid}/plan/`);
     writeFile(`${cid}/plan/index.html`, pageShell({
-      title: pt, description: pd, canonical: planCanonical, html: ph, ogImage: imgAbs(heroImg),
+      title: pt, description: pd, canonical: planCanonical, html: ph, social: countryImg,
       jsonLd: breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: 'Tour Plan', url: planCanonical }])
     }));
     registerUrl(`/${cid}/plan/`, dataMtime);
@@ -169,7 +246,7 @@ function buildCountry(cid, store, dataMtime) {
     const { title: rt, description: rd, html: rh } = TG_RENDER.renderProvince(ctx, cid, data, r);
     const rCanonical = abs(`/${cid}/${r.id}/`);
     writeFile(`${cid}/${r.id}/index.html`, pageShell({
-      title: rt, description: rd, canonical: rCanonical, html: rh, ogImage: imgAbs(heroImg),
+      title: rt, description: rd, canonical: rCanonical, html: rh, social: provinceImg(r),
       jsonLd: [
         { '@context': 'https://schema.org', '@type': 'Place', name: r.name, description: r.description, url: rCanonical },
         breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: r.name, url: rCanonical }])
@@ -183,9 +260,12 @@ function buildCountry(cid, store, dataMtime) {
     const r = data.regions.find((x) => x.id === s.region) || {};
     const { title: st, description: sd, html: sh } = TG_RENDER.renderSpot(ctx, cid, data, s);
     const spotCanonical = abs(`/${cid}/${s.id}/`);
-    const spotImg = imgAbs((ctx.media(cid, s.id)[0] || {}).src);
+    // Spot image: its own first photo, else its province image, else the country image.
+    const own = socialImage((ctx.media(cid, s.id)[0] || {}).src, [s.name, r.name, data.name].filter(Boolean).join(', '));
+    const social = own || (r.id ? provinceImg(r) : countryImg);
+    const spotImg = imgUrl(social);
     writeFile(`${cid}/${s.id}/index.html`, pageShell({
-      title: st, description: sd, canonical: spotCanonical, html: sh, ogImage: spotImg,
+      title: st, description: sd, canonical: spotCanonical, html: sh, social,
       jsonLd: [
         {
           '@context': 'https://schema.org', '@type': 'TouristAttraction',
