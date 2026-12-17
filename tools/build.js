@@ -178,7 +178,7 @@ function buildHome() {
   writeFile('index.html', pageShell({
     title, description, canonical, html,
     social: siteImage(),
-    jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GoSpotGuide', url: SITE_URL }
+    jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GoSpotGuide', url: canonical }
   }));
   registerUrl('/');
 }
@@ -203,6 +203,9 @@ function buildLegalPages() {
 }
 
 const ISO_COUNTRY = { 'saudi-arabia': 'SA', turkey: 'TR' };
+// Countries whose regions are administrative units (Saudi provinces). Türkiye's
+// seven regions are geographical, not administrative, so they stay a plain Place.
+const ADMIN_AREAS = new Set(['saudi-arabia']);
 
 function buildCountry(cid, store, dataMtime) {
   const data = store.countries[cid + ':en'];
@@ -223,7 +226,7 @@ function buildCountry(cid, store, dataMtime) {
   writeFile(`${cid}/index.html`, pageShell({
     title, description, canonical, html, social: countryImg,
     jsonLd: [
-      { '@context': 'https://schema.org', '@type': 'TouristDestination', name: data.name, description: data.tagline, url: canonical, image: imgUrl(countryImg), containedInPlace: { '@type': 'Country', name: data.name } },
+      { '@context': 'https://schema.org', '@type': 'TouristDestination', name: data.name, description: data.tagline, url: canonical, image: imgUrl(countryImg) },
       breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }])
     ]
   }));
@@ -248,7 +251,7 @@ function buildCountry(cid, store, dataMtime) {
     writeFile(`${cid}/${r.id}/index.html`, pageShell({
       title: rt, description: rd, canonical: rCanonical, html: rh, social: provinceImg(r),
       jsonLd: [
-        { '@context': 'https://schema.org', '@type': 'Place', name: r.name, description: r.description, url: rCanonical },
+        { '@context': 'https://schema.org', '@type': ADMIN_AREAS.has(cid) ? 'AdministrativeArea' : 'Place', name: r.name, description: r.description, url: rCanonical, containedInPlace: { '@type': 'Country', name: data.name, url: canonical } },
         breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: r.name, url: rCanonical }])
       ]
     }));
