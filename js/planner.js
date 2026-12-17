@@ -589,12 +589,23 @@
       });
       if (show.length === 1) map.setView(show[0].ll, 12); else map.fitBounds(L.latLngBounds(show.map((p) => p.ll)), { padding: [28, 28], maxZoom: 13 });
     };
+    let curDay = 0;
     draw(0);
     setTimeout(() => map.invalidateSize(), 50);
     root.querySelectorAll('[data-mapday]').forEach((b) => b.addEventListener('click', () => {
       root.querySelectorAll('[data-mapday]').forEach((x) => x.classList.toggle('on', x === b));
-      draw(parseInt(b.dataset.mapday, 10));
+      curDay = parseInt(b.dataset.mapday, 10); draw(curDay);
     }));
+    // Refit when the box changes width (phone turned sideways, window resized).
+    if (window.ResizeObserver) {
+      let w = el.clientWidth; let tid = 0;
+      const ro = new ResizeObserver(() => {
+        if (ctx.map !== map || !el.isConnected) { ro.disconnect(); return; }
+        if (Math.abs(el.clientWidth - w) < 2) return; w = el.clientWidth;
+        clearTimeout(tid); tid = setTimeout(() => { map.invalidateSize(); draw(curDay); }, 150);
+      });
+      ro.observe(el);
+    }
   }
 
   // Saved plans live only in this browser (no login). Each is the plan's own link.
