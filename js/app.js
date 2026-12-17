@@ -828,11 +828,37 @@
   let hydrating = false;
   let popped = false;
   let restoring = null;
+  // On that first English render the new markup is normally identical to the
+  // pre-rendered page, so the page already on screen is kept (only handlers
+  // are bound to it) instead of being rebuilt. Anything else (another
+  // language, a page whose markup differs, later in-app navigation) is
+  // rendered from scratch as before.
+  let prerendered = null; // #app markup as the page was served, set once below
+  function keepPrerendered(app, html) {
+    const pre = prerendered; prerendered = null;
+    if (state.lang !== 'en' || pre === null) return false;
+    const tpl = document.createElement('template');
+    tpl.innerHTML = html; // same parser and serializer as the snapshot
+    if (tpl.innerHTML.trim() !== pre) return false;
+    // Form fields start empty in a fresh render; match that here.
+    app.querySelectorAll('input, textarea').forEach((el) => {
+      if (el.type === 'checkbox' || el.type === 'radio') el.checked = el.defaultChecked; else el.value = el.defaultValue;
+    });
+    app.querySelectorAll('option').forEach((o) => { o.selected = o.defaultSelected; });
+    return true;
+  }
   function mount(app, title, html) {
     document.title = title;
-    app.innerHTML = html;
-    if (hydrating || restoring) $$('#app .reveal').forEach((el) => el.classList.add('in'));
-    else window.scrollTo(0, 0);
+    const kept = hydrating && keepPrerendered(app, html);
+    if (hydrating) window.TG_HYDRATE = kept ? 'kept' : 'replaced'; // for testing
+    if (!kept) app.innerHTML = html;
+    if (hydrating || restoring) {
+      const els = $$('#app .reveal');
+      // A fresh render shows these at once; a kept page must not fade them in instead.
+      if (kept) els.forEach((el) => { el.style.transition = 'none'; });
+      els.forEach((el) => el.classList.add('in'));
+      if (kept) { void app.offsetHeight; els.forEach((el) => { el.style.removeProperty('transition'); }); }
+    } else window.scrollTo(0, 0);
   }
   // Long text for one spot (overview, history, how to get there, tips) lives
   // in its own small file on the live site, so the country file stays light.
@@ -926,6 +952,7 @@
   }
 
   window.addEventListener('popstate', () => { clearTimeout(scrollSaveTimer); popped = true; route(); });
+  { const app = $('#app'); if (app && app.firstElementChild && !app.querySelector(':scope > .loader')) prerendered = app.innerHTML.trim(); }
   observeReveal(); // show the pre-rendered page straight away
   route();
 })();
