@@ -46,6 +46,42 @@
     return (cut || str.slice(0, n)) + '…';
   }
 
+  // Meta descriptions (search snippets), at most META_MAX characters. Built only
+  // from existing text: whole sentences are kept or dropped, never reworded.
+  const META_MAX = 160;
+  const ABBR = /\b(c|ca|St|Dr|Mt|Mr|Mrs|No|approx|e\.g|i\.e|vs|Jr)\.$/;
+  function sentences(text) {
+    return String(text || '').trim().split(/(?<=[.!?])\s+(?=[A-Z0-9"“‘(ÇŞÖÜİĞ])/).reduce((acc, p) => {
+      if (acc.length && ABBR.test(acc[acc.length - 1])) acc[acc.length - 1] += ' ' + p; else if (p) acc.push(p);
+      return acc;
+    }, []);
+  }
+  // Fit text into META_MAX: whole sentences first; a single long sentence is cut at its last clause break.
+  function fitMeta(text) {
+    const s = String(text || '').trim();
+    if (s.length <= META_MAX) return s;
+    let out = '';
+    for (const sen of sentences(s)) { const next = out ? `${out} ${sen}` : sen; if (next.length > META_MAX) break; out = next; }
+    if (out) return out;
+    const head = s.slice(0, META_MAX - 1);
+    let i = Math.max(head.lastIndexOf(', '), head.lastIndexOf('; '), head.lastIndexOf(': '));
+    // In a list ending "…, X and Y", cut before " and Y" rather than dropping X too (not after an Oxford ", and").
+    const j = head.lastIndexOf(' and ');
+    if (j > i && !head.startsWith('and ', i + 2)) i = j;
+    return i >= META_MAX * 0.6 ? head.slice(0, i) + '…' : clip(s, META_MAX - 1);
+  }
+  // Spot: the tagline, then whole sentences of the first overview paragraph, then the location, while they fit.
+  function spotMeta(data, s, r) {
+    // A first overview paragraph that already fits (70–160 characters) stays as it was.
+    const ov0 = String((s.overview && s.overview[0]) || '').trim();
+    if (ov0.length >= 70 && ov0.length <= META_MAX) return ov0;
+    let d = String(s.tagline || '').trim();
+    for (const sen of sentences((s.overview || [])[0])) { if (`${d} ${sen}`.length > META_MAX) break; d = d ? `${d} ${sen}` : sen; }
+    const place = [...new Set([s.city, r && r.name, data.name].filter(Boolean).map((x) => String(x).trim()))].join(', ') + '.';
+    if (d && `${d} ${place}`.length <= META_MAX) d = `${d} ${place}`;
+    return fitMeta(d || (s.overview && s.overview[0]));
+  }
+
   function img(src, alt, cls, attrs, width) {
     cls = cls || ''; attrs = attrs || '';
     if (!src) return `<div class="ph ${cls}" aria-hidden="true"></div>`;
@@ -502,7 +538,7 @@
           ${spots.length > PROVINCE_SPOT_PAGE ? `<div class="load-more-wrap reveal"><button type="button" class="btn btn--ghost" id="provinceLoadMore" data-region="${esc(r.id)}" data-shown="${PROVINCE_SPOT_PAGE}">${t('common.loadMore', { n: spots.length - PROVINCE_SPOT_PAGE })}</button></div>` : ''}
         </div>
       </section>`;
-    return { title: `${r.name} — ${data.name} — GoSpotGuide`, description: r.description, html };
+    return { title: `${r.name} — ${data.name} — GoSpotGuide`, description: fitMeta(r.description), html };
   }
 
   function renderSpot(ctx, cid, data, s) {
@@ -618,8 +654,7 @@
           <div class="spot-grid">${nearby.map((n, i) => spotCard(ctx, cid, data, n.s, i, n.d)).join('')}</div>
         </div>
       </section>` : ''}`;
-    const descSrc = (s.overview && s.overview[0]) || s.tagline;
-    return { title: `${s.name} — ${data.name} — GoSpotGuide`, description: descSrc, html };
+    return { title: `${s.name} — ${data.name} — GoSpotGuide`, description: spotMeta(data, s, r), html };
   }
 
   // Tour Plan page: the wizard itself is inherently interactive (user picks
@@ -658,7 +693,7 @@
         </div>
       </section>
       <section class="section"><div class="container" id="plannerRoot">${fallback}</div></section>`;
-    return { title: `${t('nav.plan')} — ${data.name} — GoSpotGuide`, description: t('plan.subtitle'), html };
+    return { title: `${t('nav.plan')} — ${data.name} — GoSpotGuide`, description: fitMeta(t('plan.metaDescription', { country: data.name, regions: rlabLower(data, true) })), html };
   }
 
   return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };

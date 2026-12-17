@@ -57,6 +57,7 @@ window.TG_I18N.en = {
   },
   plan: {
     title: 'Plan your trip, step by step',
+    metaDescription: 'Build a day-by-day {country} itinerary: a visa check for your nationality, where to land, how to travel between {regions} and what to book in advance.',
     subtitle: 'Answer a few questions and get a complete day-by-day itinerary: visa check, where to land, how to move around, what to book in advance and which spots fit your dates.',
     q: { origin: 'Where will your trip start?', visa: 'Nationality & residence (visa check)', religion: 'Religious status', current: 'Where are you now?', dest: 'Where do you want to go?', dates: 'Travel dates', group: 'Who is travelling?', style: 'Choose your plan style', from: 'Which airport will you fly from?', budget: 'Budget level & travellers', transport: 'How will you get around?', airport: 'Arrival airport', extras: 'Also include', car: 'Do you have a car?' },
     outside: 'Coming from outside {country}', outsideSub: 'Visa check, arrival airport and a full itinerary',
