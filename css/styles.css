@@ -1012,8 +1012,8 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
 .pdocform summary small { display: block; color: var(--muted); font-size: .85rem; margin: 4px 0 0 1.2em; }
 .pdocform__body { margin-top: 14px; }
 .pdocform__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
-.pdocform .field { display: grid; gap: 4px; }
-.pdocform .field span { font-size: .8rem; color: var(--text-2); }
+.pdocform .pdocf { display: grid; gap: 4px; }
+.pdocform .pdocf span { font-size: .8rem; color: var(--text-2); }
 .pdocform input, .pdocform textarea { width: 100%; font: inherit; font-size: .92rem; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); resize: vertical; }
 .pdocform .btn-row { margin-top: 12px; flex-wrap: wrap; }
 .presult > .pdocform { margin-bottom: 18px; }

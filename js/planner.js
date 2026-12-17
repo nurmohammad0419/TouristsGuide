@@ -573,13 +573,13 @@
       <summary><b>📄 Travel itinerary for visa or immigration</b><small>Add names, flights and hotels (optional). They print at the top of your PDF.</small></summary>
       <div class="pdocform__body">
         <div class="pdocform__grid">
-          <label class="field field--area"><span>Traveller name(s), one per line, as in the passport</span><textarea rows="2" data-doc="names" autocomplete="off">${esc(D.names || '')}</textarea></label>
-          <label class="field field--area"><span>Passport number(s), same order (optional)</span><textarea rows="2" data-doc="passports" autocomplete="off">${esc(D.passports || '')}</textarea></label>
-          <label class="field"><span>Arrival flight (optional), e.g. SV 106, 14:30</span><input type="text" data-doc="inFlight" value="${esc(D.inFlight || '')}" autocomplete="off"></label>
-          <label class="field"><span>Departure flight (optional)</span><input type="text" data-doc="outFlight" value="${esc(D.outFlight || '')}" autocomplete="off"></label>
-          <label class="field"><span>Phone or email (optional)</span><input type="text" data-doc="contact" value="${esc(D.contact || '')}" autocomplete="off"></label>
+          <label class="pdocf"><span>Traveller name(s), one per line, as in the passport</span><textarea rows="2" data-doc="names" autocomplete="off">${esc(D.names || '')}</textarea></label>
+          <label class="pdocf"><span>Passport number(s), same order (optional)</span><textarea rows="2" data-doc="passports" autocomplete="off">${esc(D.passports || '')}</textarea></label>
+          <label class="pdocf"><span>Arrival flight (optional), e.g. SV 106, 14:30</span><input type="text" data-doc="inFlight" value="${esc(D.inFlight || '')}" autocomplete="off"></label>
+          <label class="pdocf"><span>Departure flight (optional)</span><input type="text" data-doc="outFlight" value="${esc(D.outFlight || '')}" autocomplete="off"></label>
+          <label class="pdocf"><span>Phone or email (optional)</span><input type="text" data-doc="contact" value="${esc(D.contact || '')}" autocomplete="off"></label>
         </div>
-        ${cities.length ? `<p class="psub">🏨 Where you will stay (optional: only if you have booked)</p><div class="pdocform__grid">${cities.map((c) => `<label class="field"><span>Hotel name and address in ${esc(c)}</span><input type="text" data-doc-hotel="${esc(c)}" value="${esc(H[c] || '')}" autocomplete="off"></label>`).join('')}</div>` : ''}
+        ${cities.length ? `<p class="psub">🏨 Where you will stay (optional: only if you have booked)</p><div class="pdocform__grid">${cities.map((c) => `<label class="pdocf"><span>Hotel name and address in ${esc(c)}</span><input type="text" data-doc-hotel="${esc(c)}" value="${esc(H[c] || '')}" autocomplete="off"></label>`).join('')}</div>` : ''}
         <p class="note">🔒 These details stay on this device only. They are not added to the share link and are not sent to us.</p>
         <div class="btn-row"><button class="btn btn--primary btn--sm" data-plan-print-doc>📄 Print itinerary only</button><button class="btn btn--ghost btn--sm" data-plan-print-full>🖨️ Print itinerary + full plan</button><button class="btn btn--ghost btn--sm" data-doc-preview>👁 Preview</button><button class="btn btn--ghost btn--sm" data-doc-clear>Clear details</button></div>
       </div>
