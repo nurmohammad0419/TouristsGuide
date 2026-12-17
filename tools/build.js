@@ -263,7 +263,9 @@ function buildCountry(cid, store, dataMtime) {
     // Spot image: its own first photo, else its province image, else the country image.
     const own = socialImage((ctx.media(cid, s.id)[0] || {}).src, [s.name, r.name, data.name].filter(Boolean).join(', '));
     const social = own || (r.id ? provinceImg(r) : countryImg);
-    const spotImg = imgUrl(social);
+    // JSON-LD image: only the spot's own photo. The fallback above suits a share
+    // preview but would claim another place's photo shows this one, so leave it out.
+    const spotImg = imgUrl(own);
     writeFile(`${cid}/${s.id}/index.html`, pageShell({
       title: st, description: sd, canonical: spotCanonical, html: sh, social,
       jsonLd: [
