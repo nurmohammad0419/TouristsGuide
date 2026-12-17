@@ -73,6 +73,7 @@ TG.registerUmrahLang('saudi-arabia', 'en', {
         'Carry your valid iqama. In the Hajj season Makkah is closed to residents without a Hajj permit or a Makkah work or residence permit (in 2026 this began on 13 Apr).',
         'Umrah permits stop before Hajj every year (in 2026 from 18 Apr to 31 May). Expect the same around April–May 2027.'
       ] },
+      { note: '**About the permit for residents:** officially, residents book their Umrah permit in the Nusuk app. Some residents say the permit is not checked for Umrah from inside the country outside busy seasons. But rules can change, and checks are stricter in Ramadan and before Hajj, so booking the free permit in Nusuk is the safe choice.' },
       { h: '💉 Health rules (Ministry of Health)' },
       { ul: [
         '**Meningitis vaccine (ACYW)** for every Umrah traveller from abroad: at least 10 days before arrival (conjugate vaccine within 5 years, or polysaccharide within 3 years).',
