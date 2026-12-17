@@ -294,7 +294,8 @@
   /* ---------------- SPOT ---------------- */
   function bindSpot(cid, data, s) {
     initMap('spotMap', cid, data, [s], 9);
-    const gal = media(cid, s.id);
+    const gal = media(cid, s.id).slice();
+    bindSendPhoto(cid, s, gal);
     $$('[data-lb-index]').forEach((b) => b.addEventListener('click', () => openLightbox(gal, +b.dataset.lbIndex, s.name)));
     $$('.toc [data-to]').forEach((b) => b.addEventListener('click', () => {
       const el = document.getElementById(b.dataset.to); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' });
@@ -380,6 +381,158 @@
 
   /* ---------------- Lightbox ---------------- */
   const lb = { list: [], i: 0, title: '' };
+  // ---- Visitor photos: show approved ones, and the "Send your photo" form ----
+  function bindSendPhoto(cid, s, gal) {
+    const cfg = window.TG_CONFIG.sendPhoto || {};
+    if (!cfg.enabled) { $$('[data-send-photo]').forEach((b) => { const sec = b.closest('#b-gallery'); (sec && !sec.querySelector('.gallery') ? sec : b).remove(); }); return; }
+    $$('[data-send-photo]').forEach((b) => b.addEventListener('click', () => openSendPhoto(cid, s)));
+    const page = location.pathname;
+    fetch(`${cfg.api}/approved?country=${encodeURIComponent(cid)}&spot=${encodeURIComponent(s.id)}`)
+      .then((r) => (r.ok ? r.json() : { photos: [] }))
+      .then((res) => {
+        const list = (res && res.photos) || [];
+        if (!list.length || location.pathname !== page) return;
+        const start = gal.length;
+        list.forEach((p) => gal.push(p));
+        const imgTag = (p, i) => `<button class="gallery__item ${i === 0 ? 'gallery__item--wide' : ''}" data-lb-index="${i}" aria-label="Open photo ${i + 1}"><img src="/${esc(i === 0 ? p.src : p.thumb)}" alt="${esc(s.name)}" loading="lazy" decoding="async"></button>`;
+        let grid = $('#b-gallery .gallery');
+        if (!grid) {
+          // Spot had no photo: use the first visitor photo as the page photo too.
+          const bg = $('.hero--spot .hero__bg');
+          if (bg) bg.innerHTML = `<img class="hero__img" src="/${esc(list[0].src)}" alt="${esc(s.name)}" decoding="async">`;
+          const box = $('#visitorGallery');
+          if (box) {
+            const h2 = box.parentElement && box.parentElement.querySelector('h2');
+            if (h2) h2.innerHTML = `${esc(t('spot.gallery'))} <small class="muted">${gal.length} ${esc(t('common.photos'))}</small>`;
+            box.outerHTML = `<div class="gallery"></div><p class="send-photo-line"><button class="link" type="button" data-send-photo>📷 ${esc(t('send.small'))}</button></p>`;
+            $$('#b-gallery [data-send-photo]').forEach((b) => b.addEventListener('click', () => openSendPhoto(cid, s)));
+          }
+          grid = $('#b-gallery .gallery');
+        }
+        if (!grid) return;
+        grid.insertAdjacentHTML('beforeend', list.map((p, k) => imgTag(p, start + k)).join(''));
+        $$('#b-gallery [data-lb-index]').forEach((b, k) => { if (k >= start) b.addEventListener('click', () => openLightbox(gal, +b.dataset.lbIndex, s.name)); });
+      })
+      .catch(() => {});
+  }
+
+  let tsLoading = null;
+  function loadTurnstile() {
+    if (window.turnstile) return Promise.resolve();
+    if (!tsLoading) tsLoading = new Promise((res, rej) => {
+      const sc = document.createElement('script');
+      sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      sc.async = true; sc.onload = () => res(); sc.onerror = () => { tsLoading = null; rej(new Error('turnstile')); };
+      document.head.appendChild(sc);
+    });
+    return tsLoading;
+  }
+
+  // Shrinks the photo in the browser to a JPEG. Drawing it on a canvas also
+  // drops EXIF data such as the GPS location of the phone.
+  function shrinkPhoto(file, max, quality) {
+    return new Promise((res, rej) => {
+      const u = URL.createObjectURL(file);
+      const im = new Image();
+      im.onload = () => {
+        const k = Math.min(1, max / Math.max(im.naturalWidth, im.naturalHeight));
+        const w = Math.round(im.naturalWidth * k), h = Math.round(im.naturalHeight * k);
+        const c = document.createElement('canvas'); c.width = w; c.height = h;
+        const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); g.drawImage(im, 0, 0, w, h);
+        URL.revokeObjectURL(u);
+        c.toBlob((b) => (b ? res({ blob: b, w, h, srcW: im.naturalWidth, srcH: im.naturalHeight }) : rej(new Error('encode'))), 'image/jpeg', quality);
+      };
+      im.onerror = () => { URL.revokeObjectURL(u); rej(new Error('type')); };
+      im.src = u;
+    });
+  }
+
+  function openSendPhoto(cid, s) {
+    const cfg = window.TG_CONFIG.sendPhoto || {};
+    const old = $('#sendPhotoModal'); if (old) old.remove();
+    document.body.insertAdjacentHTML('beforeend', `
+      <div class="sp-modal" id="sendPhotoModal" role="dialog" aria-modal="true" aria-labelledby="spTitle">
+        <div class="sp-modal__box glass-card">
+          <button class="sp-modal__x" type="button" data-sp-close aria-label="${esc(t('send.close'))}">×</button>
+          <h3 id="spTitle">📷 ${esc(t('send.title'))}</h3>
+          <p class="muted small">${esc(t('send.of', { place: s.name }))}</p>
+          <form class="sp-form" novalidate>
+            <label class="sp-file"><input type="file" name="photo" accept="image/jpeg,image/png,image/webp" hidden>
+              <span class="sp-file__btn btn btn--ghost btn--block">${esc(t('send.pick'))}</span>
+              <img class="sp-file__preview" alt="" hidden>
+            </label>
+            <p class="muted small">${esc(t('send.pickHint'))}</p>
+            <label class="sp-field"><span>${esc(t('send.name'))}</span><input type="text" name="credit" maxlength="60" placeholder="${esc(t('send.namePh'))}" autocomplete="name"></label>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" class="sp-hp" aria-hidden="true">
+            <label class="sp-check"><input type="checkbox" name="consent" value="yes"> <span>${esc(t('send.consent'))}</span></label>
+            <p class="muted small">${esc(t('send.note'))}</p>
+            <div class="sp-ts"></div>
+            <p class="sp-msg" role="status" aria-live="polite"></p>
+            <div class="btn-row">
+              <button class="btn btn--primary" type="submit">${esc(t('send.submit'))}</button>
+              <button class="btn btn--ghost" type="button" data-sp-close>${esc(t('send.cancel'))}</button>
+            </div>
+          </form>
+        </div>
+      </div>`);
+    const modal = $('#sendPhotoModal');
+    const form = modal.querySelector('form');
+    const msg = modal.querySelector('.sp-msg');
+    const fileIn = form.querySelector('input[type=file]');
+    const prev = form.querySelector('.sp-file__preview');
+    const close = () => { modal.remove(); document.body.classList.remove('locked'); document.removeEventListener('keydown', onKey); };
+    const onKey = (e) => { if (e.key === 'Escape') close(); };
+    document.addEventListener('keydown', onKey);
+    document.body.classList.add('locked');
+    modal.addEventListener('click', (e) => { if (e.target === modal || e.target.closest('[data-sp-close]')) close(); });
+    const say = (k, ok) => { msg.textContent = t(k); msg.classList.toggle('sp-msg--ok', !!ok); };
+    let widget = null;
+    loadTurnstile().then(() => {
+      if (!document.body.contains(modal)) return;
+      widget = window.turnstile.render(modal.querySelector('.sp-ts'), { sitekey: cfg.turnstileSiteKey, action: 'send-photo', theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light' });
+    }).catch(() => say('send.errGeneric'));
+    fileIn.addEventListener('change', () => {
+      const f = fileIn.files[0]; msg.textContent = '';
+      if (!f) { prev.hidden = true; return; }
+      const u = URL.createObjectURL(f); prev.onload = () => URL.revokeObjectURL(u); prev.src = u; prev.hidden = false;
+    });
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = fileIn.files[0];
+      if (!f) return say('send.errPick');
+      if (!/^image\/(jpeg|png|webp)$/.test(f.type)) return say('send.errType');
+      if (f.size > 20 * 1024 * 1024) return say('send.errBig');
+      if (!form.consent.checked) return say('send.errConsent');
+      const token = widget != null && window.turnstile ? window.turnstile.getResponse(widget) : '';
+      if (!token) return say('send.errBot');
+      const btn = form.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = t('send.sending'); msg.textContent = '';
+      try {
+        const full = await shrinkPhoto(f, 1600, 0.82);
+        if (Math.max(full.srcW, full.srcH) < 500) throw new Error('small');
+        const thumb = await shrinkPhoto(f, 640, 0.78);
+        const fd = new FormData();
+        fd.append('country', cid); fd.append('spot', s.id); fd.append('spotName', s.name);
+        fd.append('credit', form.credit.value.trim()); fd.append('consent', 'yes'); fd.append('website', form.website.value);
+        fd.append('cf-turnstile-response', token);
+        fd.append('full', full.blob, 'photo.jpg'); fd.append('thumb', thumb.blob, 'thumb.jpg');
+        const r = await fetch(`${cfg.api}/submit`, { method: 'POST', body: fd });
+        const out = await r.json().catch(() => ({}));
+        if (r.ok && out.ok) {
+          form.innerHTML = `<p class="sp-msg sp-msg--ok">✅ ${esc(t('send.thanks'))}</p><div class="btn-row"><button class="btn btn--primary" type="button" data-sp-close>${esc(t('send.close'))}</button></div>`;
+          return;
+        }
+        const map = { bot_check: 'send.errBot', limit: 'send.errLimit', too_big: 'send.errBig', not_photo: 'send.errType', size: 'send.errSmall', consent: 'send.errConsent' };
+        say(map[out.error] || 'send.errGeneric');
+      } catch (err) {
+        say(err && err.message === 'small' ? 'send.errSmall' : err && err.message === 'type' ? 'send.errType' : 'send.errGeneric');
+      }
+      if (document.body.contains(form)) {
+        btn.disabled = false; btn.textContent = t('send.submit');
+        if (widget != null && window.turnstile) window.turnstile.reset(widget);
+      }
+    });
+  }
+
   function openLightbox(list, i, title) { Object.assign(lb, { list, i, title }); $('#lightbox').hidden = false; document.body.classList.add('locked'); showLb(); }
   function showLb() {
     const g = lb.list[lb.i]; if (!g) return;

@@ -77,7 +77,16 @@ window.TG_CONFIG = {
     { id: 'malaysia', name: 'Malaysia', flag: '🇲🇾', region: 'Southeast Asia', status: 'soon', tagline: 'Rainforests, islands and skylines.' },
     { id: 'bangladesh', name: 'Bangladesh', flag: '🇧🇩', region: 'South Asia', status: 'soon', tagline: 'Rivers, mangroves and the longest beach.' },
     { id: 'uae', name: 'United Arab Emirates', flag: '🇦🇪', region: 'Middle East', status: 'soon', tagline: 'Desert meets the future.' }
-  ]
+  ],
+
+  // "Send your photo" on spot pages. Photos go to the gospotguide-photos
+  // Cloudflare Worker, wait there until the owner approves them by email,
+  // and only approved photos are shown. Set enabled: false to hide it.
+  sendPhoto: {
+    enabled: true,
+    api: '/api/photos',
+    turnstileSiteKey: '0x4AAAAAAG0hMDFNfZgMcY-L'
+  }
 };
 
 // Wraps a brand URL in the Travelpayouts tracking link for that program

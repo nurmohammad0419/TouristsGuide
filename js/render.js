@@ -628,7 +628,12 @@
           ${sec('highlights', t('spot.highlights'), `<ul class="ticks">${(s.highlights || []).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>`)}
           ${gal.length ? sec('gallery', `${t('spot.gallery')} <small class="muted">${gal.length} ${t('common.photos')}</small>`, `
             <div class="gallery">${gal.map((g, i) => `<button class="gallery__item ${i === 0 ? 'gallery__item--wide' : ''}" data-lb-index="${i}" aria-label="Open photo ${i + 1}">${img(g.src, s.name, '', '', i === 0 ? 1280 : 500)}</button>`).join('')}</div>
-            <p class="note">${esc(t('common.photoCredit'))}</p>`) : ''}
+            <p class="note">${esc(t('common.photoCredit'))}</p>
+            <p class="send-photo-line"><button class="link" type="button" data-send-photo>📷 ${esc(t('send.small'))}</button></p>`) : sec('gallery', `📷 ${t('send.noPhotoTitle')}`, `
+            <div class="send-photo" id="visitorGallery">
+              <p>${esc(t('send.noPhotoText', { place: s.name }))}</p>
+              <button class="btn btn--primary" type="button" data-send-photo>📷 ${esc(t('send.button'))}</button>
+            </div>`)}
 
           ${sec('visiting', t('spot.visiting'), `
             <div class="visit">
