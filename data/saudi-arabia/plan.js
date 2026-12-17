@@ -11,6 +11,8 @@
  */
 TG.registerPlanner('saudi-arabia', {
   reviewed: 'November 2026',
+  // Extra trip guide (weather, prayer times, events, packing, driving, food, SIM...) in plan-guide.js
+  guide: true,
 
   // Travel partner: flight search + hotel booking.
   // TURNED OFF until the partner site fully supports ticket and hotel booking.
@@ -292,6 +294,7 @@ TG.registerPlanner('saudi-arabia', {
     rentalPerDay: [[130, 220], [200, 380], [450, 900]], // car hire per day by tier (excl. fuel)
     legs: { train: [120, 320], flight: [250, 750], bus: [80, 190] }, // per person per leg
     fuelPerKm: [0.2, 0.3],
+    sim: [35, 60],                                      // visitor SIM with data, per phone (mid-2026 prices)
     tickets: { required: [60, 260], partial: [0, 110] } // per person per spot
   },
 
@@ -307,6 +310,18 @@ TG.registerPlanner('saudi-arabia', {
     Hofuf: 'Stay in central Hofuf near Qaisariya Souq, or in an oasis guesthouse for a quieter feel.',
     Abha: 'Near Abha Dam Lake or Al-Soudah for scenery; the city centre for convenience. Summer is the peak season.',
     Umluj: 'Beachfront resorts and guesthouses face the islands; luxury resorts on Shura Island are booked directly.',
+    Tabuk: 'Central Tabuk near the castle and Souq Twaheen is handy for sights and restaurants; it is the base for trips to Hisma and Wadi Disah.',
+    Hail: 'Stay in central Hail near Al-Qishlah Palace and the markets; it is the base for Jubbah rock art and the Nafud desert.',
+    Jazan: 'The Corniche area of Jazan city is lively in the evening; for Farasan, book the ferry and a hotel on the island ahead.',
+    Najran: 'Central Najran near the King Fahd road has most hotels; Al-Ukhdood is a short drive away.',
+    'Al-Bahah': 'Hotels in Al-Bahah city and near Raghadan Forest stay cool in summer; book early for June – August.',
+    Buraidah: 'Central Buraidah is close to the dates market; Unaizah has a quieter, heritage feel.',
+    Sakaka: 'Central Sakaka has a few business hotels and is the base for Zaabal Castle and Dumat Al-Jandal.',
+    'Al-Wajh': 'Small hotels and beach resorts along the coast; good for Red Sea trips and Umluj.',
+    'Al-Bad\'': 'There are few hotels on the Gulf of Aqaba coast; Haql and Tabuk have more choice. Book ahead.',
+    Sharma: 'NEOM coast stays are limited and mostly resorts; check what is open before you plan.',
+    'Hafar Al-Batin': 'Business hotels in the city centre; it is usually a stop on the way to Kuwait or the north.',
+    Rafha: 'A few simple hotels in town; plan this as a road-trip stop.',
     default: 'Choose a hotel near the main sights you will visit most, and check reviews and free-cancellation terms on the booking site.'
   },
 

@@ -3,13 +3,14 @@ const { execFileSync } = require('child_process');
 function render(cid, query) {
   global.window = global; global.history = { replaceState(){} };
   global.document = { getElementById: () => null, createElement: () => ({ style:{} }) };
-  const store = { countries:{}, planner:{} };
-  global.TG = { registerCountry:(id,l,d)=>{store.countries[id]=d;}, registerMedia:()=>{}, registerPlanner:(id,p)=>{store.planner[id]=p;} };
+  const store = { countries:{}, planner:{}, guide:{} };
+  global.TG = { registerCountry:(id,l,d)=>{store.countries[id]=d;}, registerMedia:()=>{}, registerPlanner:(id,p)=>{store.planner[id]=p;}, registerPlanGuide:(id,g)=>{store.guide[id]=g;} };
   new Function(fs.readFileSync(`data/${cid}/en.js`,'utf8'))();
   new Function(fs.readFileSync(`data/${cid}/plan.js`,'utf8'))();
+  if (store.planner[cid].guide) new Function(fs.readFileSync(`data/${cid}/plan-guide.js`,'utf8'))();
   global.location = { pathname: `/${cid}/plan/`, search: `?${query}`, hash: '' };
   new Function(fs.readFileSync('js/planner.js','utf8'))();
-  const ctx = { cid, data: store.countries[cid], P: store.planner[cid], t:(k)=>k, esc:(x)=>String(x==null?'':x),
+  const ctx = { cid, data: store.countries[cid], P: store.planner[cid], G: store.guide[cid] || null, L: null, t:(k)=>k, esc:(x)=>String(x==null?'':x),
     icon: new Proxy({}, { get: () => '' }), img: () => '', cover: () => '', coverThumb: () => '', toast(){} };
   return global.TG_PLANNER.render(ctx);
 }
@@ -97,6 +98,37 @@ check('SA: Bangladeshi resident in the UAE qualifies online', 'saudi-arabia',
 check('SA: Mexico is on the eVisa list after the Nov 2026 addition', 'saudi-arabia',
   'o=outside&n=MX&f=other&from=2027-04-10&to=2027-04-18&g=solo&st=balanced&tr=taxi&a=JED&bl=comfort', {
   'eVisa': has(/Eligible for the tourist eVisa/),
+});
+
+// Trip guide extras (Saudi Arabia only; Turkey has no guide file)
+check('TR: no guide extras without a guide file', 'turkey',
+  'o=outside&n=GB&from=2027-04-10&to=2027-04-20&g=couple&st=balanced&tr=train&a=IST&x=cappadocia&bl=comfort', {
+  'no prayer row': no(/Prayer (times|breaks)/), 'no packing list': no(/Packing list/), 'no events card': no(/Events on your dates/),
+  'no save button': no(/data-plan-save/), 'no SIM row': no(/SIM card &amp; data|SIM card & data/), 'has result': has(/planResult/),
+});
+check('SA: guide extras appear for a winter Riyadh/AlUla trip', 'saudi-arabia',
+  'o=outside&n=GB&f=other&from=2027-01-04&to=2027-01-12&g=solo&st=balanced&tr=car&idp=1&a=RUH&x=riyadh_day,alula&bl=comfort', {
+  'weather card': has(/Weather on your dates/), 'cold tip for AlUla nights': has(/Desert and mountain nights can be cold/),
+  'prayer breaks row': has(/Prayer breaks/), 'Friday note': has(/Jumu'ah prayer is around midday/),
+  'events card': has(/Events on your dates/), 'AlUla winter event': has(/Winter at Tantora/),
+  'packing list': has(/Packing list/), 'warm jacket packed': has(/Warm jacket/), 'driving rules open': has(/<details class="pguide__item" open><summary>🚗/),
+  'fuel price dated': has(/SAR 2\.18/), 'SIM section for visitors': has(/SIM card and internet/), 'SIM budget row': has(/SIM card & data/),
+  'per-day pill': has(/pday__bar/), 'save button': has(/data-plan-save/), 'no Nusuk app': no(/Nusuk/),
+  'food per city': has(/Najdi dishes/), 'manners': has(/Local rules and manners/),
+});
+check('SA: Ramadan dates show the Ramadan badge and notes', 'saudi-arabia',
+  'o=outside&n=BD&f=muslim&from=2027-02-20&to=2027-03-02&g=couple&st=balanced&tr=taxi&a=JED&bl=comfort', {
+  'Ramadan badge': has(/badge--moon/), 'Ramadan daily note': has(/eating, drinking and smoking in public in daylight/),
+  'prayer times (muslim)': has(/Prayer times/), 'Founding Day': has(/Founding Day/), 'Nusuk app': has(/<b>Nusuk<\/b>/),
+});
+check('SA: residents get no SIM section or SIM cost', 'saudi-arabia',
+  'o=inside&cp=riyadh&dp=qassim&f=muslim&from=2027-02-01&to=2027-02-06&g=friends&st=balanced&car=yes&bl=eco', {
+  'no SIM section': no(/SIM card and internet/), 'no SIM row': no(/SIM card & data/), 'Absher app': has(/<b>Absher<\/b>/), 'has result': has(/planResult/),
+});
+check('SA: older travellers skip strenuous spots and get tips', 'saudi-arabia',
+  'o=outside&n=GB&f=other&from=2027-02-01&to=2027-02-10&g=couple&st=balanced&tr=taxi&a=RUH&x=riyadh_day,alula&bl=comfort&tt=elderly,woman', {
+  'needs step shown': has(/plan\.g\.needsQ/), 'elderly tips': has(/We left out steep climbs/), 'woman tips': has(/no male guardian is needed/),
+  'no Edge of the World hike': no(/Edge of the World/),
 });
 // The booking partner is switched off for now: no mention of it anywhere in a plan.
 for (const [cid, q] of [

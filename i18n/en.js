@@ -70,6 +70,7 @@ window.TG_I18N.en = {
     area: 'Area', areaNote: 'A development area, not an official governorate'
   },
   plan: {
+    g: { needsQ: 'Anyone who needs extra care? (optional)', needsHint: 'Tick any that fit. We will skip hard climbs, slow the pace where needed and add tips for your group.', perDay: 'Per day', save: 'Save plan', savedToast: 'Plan saved in this browser', saveFailed: 'Could not save here. Use Copy link instead.', deletedToast: 'Saved plan deleted' },
     umrahCta: 'Planning Umrah? The Umrah Planner shows your miqat, a day-by-day plan for Makkah and Madinah, duas and a budget.', umrahBtn: 'Open the Umrah Planner',
     title: 'Plan your trip, step by step',
     metaDescription: 'Build a day-by-day {country} itinerary: a visa check for your nationality, where to land, how to travel between {regions} and what to book in advance.',

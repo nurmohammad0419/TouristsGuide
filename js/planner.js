@@ -17,7 +17,7 @@
   const rlabel = (d, plural) => (plural ? (d && d.regionLabelPlural) || 'Provinces' : (d && d.regionLabel) || 'Province');
   const PACE = { solo: 3, couple: 3, family: 2, friends: 3 };
   const STYLE_ADJ = { relaxed: -1, balanced: 0, packed: 1 };
-  const paceFor = (s) => Math.max(1, Math.min(4, (PACE[s.group] || 3) + (STYLE_ADJ[s.style] || 0)));
+  const paceFor = (s) => Math.max(1, Math.min(4, (PACE[s.group] || 3) + (STYLE_ADJ[s.style] || 0) - ((s.tt || []).includes('elderly') ? 1 : 0)));
 
   function haversine(a, b) {
     const R = 6371, r = Math.PI / 180;
@@ -34,7 +34,8 @@
       transport: p.get('tr') || '', idp: p.get('idp') === '1', airport: p.get('a') || '', style: p.get('st') || '', ex: (p.get('ex') || '').split(',').filter(Boolean), bl: p.get('bl') || '', fr: p.get('fr') || '', ppl: p.get('ppl') || '', ord: (p.get('ord') || '').split(',').filter(Boolean),
       mv: Object.fromEntries((p.get('mv') || '').split(',').filter(Boolean).map((x) => { const i = x.lastIndexOf(':'); return [x.slice(0, i), parseInt(x.slice(i + 1), 10)]; })), ad: (p.get('ad') || '').split(',').filter(Boolean),
       extras: (p.get('x') || '').split(',').filter(Boolean),
-      curProv: p.get('cp') || '', dest: (p.get('dp') || '').split(',').filter(Boolean), car: p.get('car') || ''
+      curProv: p.get('cp') || '', dest: (p.get('dp') || '').split(',').filter(Boolean), car: p.get('car') || '',
+      tt: (p.get('tt') || '').split(',').filter(Boolean)
     };
     return s;
   }
@@ -43,7 +44,7 @@
     const put = (k, v) => { if (v) p.set(k, v); };
     put('o', s.origin); put('n', s.nat); put('r', s.res); if (s.visaHolder) p.set('vh', '1');
     put('f', s.religion); put('from', s.from); put('to', s.to); put('g', s.group); put('tr', s.transport); if (s.idp) p.set('idp', '1');
-    put('a', s.airport); put('st', s.style); put('ex', s.ex.join(',')); put('bl', s.bl); put('fr', s.fr); put('ppl', s.ppl); put('ord', s.ord.join(',')); put('mv', Object.entries(s.mv).map(([k, v]) => k + ':' + v).join(',')); put('ad', s.ad.join(',')); put('x', s.extras.join(',')); put('cp', s.curProv); put('dp', s.dest.join(',')); put('car', s.car);
+    put('a', s.airport); put('st', s.style); put('ex', s.ex.join(',')); put('bl', s.bl); put('fr', s.fr); put('ppl', s.ppl); put('ord', s.ord.join(',')); put('mv', Object.entries(s.mv).map(([k, v]) => k + ':' + v).join(',')); put('ad', s.ad.join(',')); put('x', s.extras.join(',')); put('cp', s.curProv); put('dp', s.dest.join(',')); put('car', s.car); put('tt', (s.tt || []).join(','));
     history.replaceState(null, '', location.pathname + '?' + p.toString());
   }
 
@@ -115,7 +116,7 @@
       const sp = data.spots.find((x) => x.id === id);
       if (!sp) return false;
       if (!muslim && sp.muslimsOnly) return false;
-      if (s.group === 'family' && hard.has(id)) return false;
+      if ((s.group === 'family' || easyTrip(s)) && hard.has(id)) return false;
       if (sp.status === 'closed') return false;
       return true;
     };
@@ -362,6 +363,7 @@
     // tickets
     const sp = days.flatMap((d) => d.items.filter((i) => i.type === 'spot').map((i) => data.spots.find((x) => x.id === i.id))).filter(Boolean);
     const req = sp.filter((x) => x.tickets && x.tickets.required === true).length, par = sp.filter((x) => x.tickets && x.tickets.required === 'partial').length;
+    if (C.sim && s.origin === 'outside') { const sims = s.group === 'family' ? Math.min(ppl, 2) : ppl; add('SIM card & data', C.sim[0] * sims, C.sim[1] * sims, `${sims} visitor SIM(s) with data`); }
     add('Tickets & activities', (req * C.tickets.required[0] + par * C.tickets.partial[0]) * ppl, (req * C.tickets.required[1] + par * C.tickets.partial[1]) * ppl, `${req} ticketed + ${par} partly ticketed spots`);
     const totLo = rows.reduce((a, r) => a + r.lo, 0), totHi = rows.reduce((a, r) => a + r.hi, 0);
     return { rows, totLo, totHi, ppl };
@@ -380,6 +382,230 @@
     if (typeof a === 'string') return a;
     if (s.umrah && a.pilgrim) return car ? (a.pilgrimCar || a.pilgrim) : a.pilgrim;
     return (car ? a.car : a.public) || a.public || a.car || '';
+  }
+
+  /* ---------------- Trip guide extras (data/<country>/plan-guide.js, optional) ---------------- */
+  // Everything here is skipped when a country has no guide file (ctx.G is null).
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const SAVED_PLANS = (cid) => 'tg-plans-' + cid;
+  const DAY_COLORS = ['#0e9f6e', '#2563eb', '#d97706', '#db2777', '#7c3aed', '#0891b2', '#dc2626', '#65a30d'];
+  const needs = (s) => s.tt || [];
+  const easyTrip = (s) => needs(s).includes('kids') || needs(s).includes('elderly');
+
+  function cityCoords(P, data, d) {
+    const first = d.items.find((i) => i.type === 'spot');
+    const sp = first && data.spots.find((x) => x.id === first.id);
+    if (sp && sp.coords) return sp.coords;
+    const any = data.spots.find((x) => x.city === d.city && x.coords);
+    if (any) return any.coords;
+    return ((P.hubs || {})[d.prov] || {}).coords || null;
+  }
+  function climateOf(G, city) {
+    const C = G.climate || {};
+    return C[city] || C[(G.climateAlias || {})[city]] || null;
+  }
+
+  // Prayer times (Umm al-Qura style): standard sun-position formulas, accurate to a minute or two
+  function prayerTimes(date, lat, lng, tz, cfg, ramadan) {
+    const r = Math.PI / 180, dsin = (x) => Math.sin(x * r), dcos = (x) => Math.cos(x * r);
+    const fix = (a, b) => { a -= b * Math.floor(a / b); return a < 0 ? a + b : a; };
+    const y = date.getFullYear(), m = date.getMonth() + 1, dd = date.getDate();
+    const Y = m <= 2 ? y - 1 : y, M = m <= 2 ? m + 12 : m;
+    const A = Math.floor(Y / 100), B = 2 - A + Math.floor(A / 4);
+    const jd = Math.floor(365.25 * (Y + 4716)) + Math.floor(30.6001 * (M + 1)) + dd + B - 1524.5;
+    const D = jd - 2451545.0 + 0.5;
+    const g = fix(357.529 + 0.98560028 * D, 360), q = fix(280.459 + 0.98564736 * D, 360);
+    const L = fix(q + 1.915 * dsin(g) + 0.020 * dsin(2 * g), 360);
+    const e = 23.439 - 0.00000036 * D;
+    const RA = fix(Math.atan2(dcos(e) * dsin(L), dcos(L)) / r / 15, 24);
+    const decl = Math.asin(dsin(e) * dsin(L)) / r;
+    const eqt = q / 15 - RA;
+    const noon = fix(12 - eqt, 24) + tz - lng / 15;
+    const T = (angle) => Math.acos((-dsin(angle) - dsin(decl) * dsin(lat)) / (dcos(decl) * dcos(lat))) / r / 15;
+    const asrAngle = -Math.atan(1 / (1 + Math.tan(Math.abs(lat - decl) * r))) / r; // shadow factor 1
+    const sunset = noon + T(0.833);
+    return {
+      fajr: noon - T(cfg.fajrAngle || 18.5), sunrise: noon - T(0.833), dhuhr: noon + 2 / 60,
+      asr: noon + T(asrAngle), maghrib: sunset + 1 / 60,
+      isha: sunset + ((ramadan ? cfg.ishaMinutesRamadan : cfg.ishaMinutes) || 90) / 60
+    };
+  }
+  const clock = (h) => {
+    if (!isFinite(h)) return '–';
+    let mins = Math.round(h * 60); mins = ((mins % 1440) + 1440) % 1440;
+    const H = Math.floor(mins / 60), Mi = mins % 60;
+    return `${((H + 11) % 12) + 1}:${String(Mi).padStart(2, '0')} ${H < 12 ? 'am' : 'pm'}`;
+  };
+
+  // Events that touch the trip dates in one of the plan's cities
+  function eventsFor(G, s, cities) {
+    const from = s.fromDate, to = s.toDate;
+    const inCity = (ev) => ev.cities === '*' || (ev.cities || []).some((c) => cities.includes(c));
+    const out = [];
+    (G.events || []).forEach((ev) => {
+      if (!inCity(ev)) return;
+      let hit = false, when = '';
+      if (ev.from) {
+        const a = new Date(ev.from + 'T00:00:00'), b = new Date((ev.to || ev.from) + 'T00:00:00');
+        hit = a <= to && b >= from;
+        when = a.getTime() === b.getTime() ? a.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+          : `${a.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })} – ${b.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`;
+      } else if (ev.md) {
+        for (let y = from.getFullYear(); y <= to.getFullYear(); y++) { const d = new Date(`${y}-${ev.md}T00:00:00`); if (d >= from && d <= to) hit = true; }
+        when = new Date(`2000-${ev.md}T00:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' }) + ' (every year)';
+      } else if (ev.months) {
+        const months = new Set(); for (let d = new Date(from); d <= to; d = new Date(d.getTime() + DAY)) months.add(d.getMonth() + 1);
+        hit = ev.months.some((mo) => months.has(mo));
+        when = 'Usually ' + ev.months.map((mo) => MONTHS[mo - 1]).join(' – ');
+      }
+      if (hit) out.push({ ...ev, when });
+    });
+    return out;
+  }
+  // Notes for one day: dated events with a `daily` line (Ramadan, Eid, Hajj season...)
+  function dayNotes(G, d) {
+    const out = [];
+    (G.events || []).forEach((ev) => {
+      if (!ev.daily || !ev.from) return;
+      if (ev.cities !== '*' && !(ev.cities || []).includes(d.city)) return;
+      const a = new Date(ev.from + 'T00:00:00'), b = new Date((ev.to || ev.from) + 'T00:00:00');
+      if (d.date >= a && d.date <= b) out.push(ev);
+    });
+    return out;
+  }
+  const inRamadan = (G, date) => (G.events || []).some((ev) => /ramadan/i.test(ev.name) && ev.from && date >= new Date(ev.from + 'T00:00:00') && date <= new Date(ev.to + 'T00:00:00'));
+
+  function tripMonths(s) {
+    const set = []; for (let d = new Date(s.fromDate); d <= s.toDate; d = new Date(d.getTime() + DAY)) { const m = d.getMonth(); if (!set.includes(m)) set.push(m); }
+    return set;
+  }
+  function feel(hi) { return hi >= 40 ? ['Very hot', 'warn'] : hi >= 34 ? ['Hot', 'warn'] : hi >= 27 ? ['Warm', 'info'] : hi >= 18 ? ['Pleasant', 'ok'] : ['Cool', 'info']; }
+
+  function weatherHtml(ctx, s, cities) {
+    const { G, esc } = ctx; if (!G || !G.climate) return '';
+    const months = tripMonths(s);
+    let hot = false, cold = false, humid = false;
+    const rows = cities.map((c) => {
+      const C = climateOf(G, c); if (!C) return '';
+      const hi = Math.max(...months.map((m) => C.hi[m])), lo = Math.min(...months.map((m) => C.lo[m]));
+      if (hi >= 35) hot = true; if (lo <= 10) cold = true; if (C.humid && hi >= 32) humid = true;
+      const best = C.hi.map((h, i) => (h >= 18 && h <= 32 ? MONTHS[i] : null)).filter(Boolean);
+      const [lab, tone] = feel(hi);
+      return `<li><span><b>${esc(c)}</b><small>Best months: ${best.length ? best.join(', ') : 'Oct – Mar (cooler)'}</small></span><em><span class="pill pill--${tone}">${lab}</span> ${hi}° / ${lo}°C</em></li>`;
+    }).filter(Boolean);
+    if (!rows.length) return '';
+    const tips = [hot && G.heatTip, cold && G.coldTip, humid && G.humidTip].filter(Boolean);
+    return `<div class="glass-card pweather"><h3>🌤️ Weather on your dates</h3><p class="muted small">Average day high / night low in ${months.map((m) => MONTHS[m]).join(' – ')}.</p>
+      <ul class="pbudget__rows">${rows.join('')}</ul>${tips.map((x) => `<p class="note">${esc(x)}</p>`).join('')}</div>`;
+  }
+
+  function eventsHtml(ctx, s, cities) {
+    const { G, esc } = ctx; if (!G || !G.events) return '';
+    const list = eventsFor(G, s, cities);
+    return `<div class="glass-card pevents"><h3>🎉 Events on your dates</h3>${list.length
+      ? `<ul class="pevents__list">${list.map((ev) => `<li><b>${esc(ev.name)}</b><small>${esc(ev.when)}${ev.approx ? ' · dates may move' : ''}${ev.cities !== '*' ? ' · ' + esc(ev.cities.join(', ')) : ''}</small><p>${esc(ev.note)}</p></li>`).join('')}</ul>`
+      : '<p class="muted">No big festivals or holidays found on your dates in these cities.</p>'}
+      <small class="muted">Event dates change every year; check the organiser before you book. (${esc(G.reviewed)})</small></div>`;
+  }
+
+  function travellersHtml(ctx, s) {
+    const { G, esc } = ctx; if (!G || !G.travellers || !needs(s).length) return '';
+    const items = needs(s).map((k) => G.travellers[k]).filter(Boolean);
+    return items.length ? `<div class="glass-card"><h3>👪 For your group</h3>${items.map((x) => `<h4 class="psub">${x.icon} ${esc(x.label)}</h4><ul class="plist">${x.tips.map((tip) => `<li>${esc(tip)}</li>`).join('')}</ul>`).join('')}</div>` : '';
+  }
+
+  function packingHtml(ctx, s, cities, allSpots, ownCar, muslim) {
+    const { G, esc } = ctx; if (!G || !G.packing) return '';
+    const K = G.packing, months = tripMonths(s);
+    let hot = false, cold = false;
+    cities.forEach((c) => { const C = climateOf(G, c); if (!C) return; if (Math.max(...months.map((m) => C.hi[m])) >= 30) hot = true; if (Math.min(...months.map((m) => C.lo[m])) <= 12) cold = true; });
+    const cats = new Set(allSpots.flatMap((x) => x.categories || []));
+    const list = [...(K.always || [])];
+    if (hot) list.push(...(K.hot || [])); if (cold) list.push(...(K.cold || []));
+    if ((K.desertCats || []).some((c) => cats.has(c))) list.push(...(K.desert || []));
+    if ((K.beachCats || []).some((c) => cats.has(c))) list.push(...(K.beach || []));
+    if (needs(s).includes('kids') || s.group === 'family') list.push(...(K.kids || []));
+    if (needs(s).includes('elderly')) list.push(...(K.elderly || []));
+    if (needs(s).includes('woman')) list.push(...(K.woman || []));
+    if (muslim) list.push(...(K.muslim || []));
+    if (ownCar) list.push(...(K.car || []));
+    const uniq = [...new Set(list)];
+    const events = eventsFor(G, s, cities).length > 0;
+    const train = (ctx.days || []).some((d) => d.items.some((i) => i.type === 'travel' && /train|haramain|rail/i.test(i.text)));
+    const apps = (G.apps || []).filter((a) => ({ all: true, muslim, outside: s.origin === 'outside', inside: s.origin === 'inside', car: ownCar, noCar: !ownCar, riyadh: cities.includes('Riyadh'), train, events: events || cities.includes('Riyadh') })[a.when || 'all']);
+    return `<div class="glass-card ppack"><h3>🎒 Packing list</h3><ul class="ppack__list">${uniq.map((x, i) => `<li><label><input type="checkbox" data-pack="${i}"> <span>${esc(x)}</span></label></li>`).join('')}</ul>
+      <h4 class="psub">📱 Useful apps</h4><ul class="plist">${apps.map((a) => `<li><b>${esc(a.name)}</b>: ${esc(a.for)}</li>`).join('')}</ul></div>`;
+  }
+
+  function goodToKnowHtml(ctx, s, cities, ownCar) {
+    const { G, esc } = ctx; if (!G) return '';
+    const sec = (icon, title, body, open) => `<details class="pguide__item" ${open ? 'open' : ''}><summary>${icon} ${title}</summary><div class="pguide__body">${body}</div></details>`;
+    const out = [];
+    if (G.food) {
+      const per = cities.filter((c) => G.food.cities[c]).map((c) => `<li><b>${esc(c)}:</b> ${esc(G.food.cities[c])}</li>`).join('');
+      out.push(sec('🍽️', 'Food to try', `<p>${esc(G.food.intro)}</p><ul class="plist">${G.food.national.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${per ? `<h4 class="psub">In your cities</h4><ul class="plist">${per}</ul>` : ''}`));
+    }
+    if (G.shopping) {
+      const per = cities.filter((c) => G.shopping.cities[c]).map((c) => `<li><b>${esc(c)}:</b> ${esc(G.shopping.cities[c])}</li>`).join('');
+      out.push(sec('🛍️', 'Shopping and souvenirs', `<p>${esc(G.shopping.intro)}</p>${per ? `<ul class="plist">${per}</ul>` : ''}<h4 class="psub">Good souvenirs</h4><p>${G.shopping.souvenirs.map(esc).join(' · ')}</p>`));
+    }
+    if (G.sim && s.origin === 'outside') out.push(sec('📶', 'SIM card and internet', `<p>${esc(G.sim.text)}</p><ul class="plist">${G.sim.plans.map(([op, txt]) => `<li><b>${esc(op)}:</b> ${esc(txt)}</li>`).join('')}</ul><p>${esc(G.sim.esim)}</p><small class="muted">${esc(G.sim.checked)}</small>`));
+    if (G.driving) out.push(sec('🚗', 'Car hire and driving', `<ul class="plist">${G.driving.rules.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><small class="muted">${esc(G.driving.checked)}</small>`, ownCar));
+    if (G.manners) out.push(sec('🤝', 'Local rules and manners', `<ul class="plist">${G.manners.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`));
+    return out.length ? `<section class="pguide glass-card reveal"><h3>📖 Good to know</h3>${out.join('')}</section>` : '';
+  }
+
+  function mapHtml(ctx, days) {
+    if (!ctx.L) return '';
+    const n = days.filter((d) => d.items.some((i) => i.type === 'spot')).length;
+    if (!n) return '';
+    return `<section class="pmap glass-card reveal"><div class="pmap__head"><h3>🗺️ Your route on the map</h3>
+      <div class="chips pmap__days"><button class="chip on" data-mapday="0">All days</button>${days.filter((d) => d.items.some((i) => i.type === 'spot')).map((d) => `<button class="chip" data-mapday="${d.n}"><i style="background:${DAY_COLORS[(d.n - 1) % DAY_COLORS.length]}"></i>Day ${d.n}</button>`).join('')}</div></div>
+      <div class="pmap__map" id="planMap" role="region" aria-label="Route map"></div><small class="muted">Numbers show the visit order. Tap a pin for the place name.</small></section>`;
+  }
+  function bindMap(ctx, root) {
+    const el = root.querySelector('#planMap'); const L = ctx.L;
+    if (ctx.map) { try { ctx.map.remove(); } catch (_) { /* already gone */ } ctx.map = null; }
+    if (!el || !L) return;
+    const { data, esc } = ctx;
+    const map = L.map(el, { scrollWheelZoom: false, attributionControl: true });
+    ctx.map = map;
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap' }).addTo(map);
+    const pts = []; let k = 0;
+    (ctx.days || []).forEach((d) => d.items.forEach((it) => {
+      if (it.type !== 'spot') return; const x = data.spots.find((z) => z.id === it.id); if (!x || !x.coords) return;
+      k++; pts.push({ day: d.n, ll: x.coords, n: k, name: x.name, city: x.city, id: x.id });
+    }));
+    const layer = L.layerGroup().addTo(map);
+    const draw = (day) => {
+      layer.clearLayers();
+      const show = pts.filter((p) => !day || p.day === day);
+      if (!show.length) return;
+      L.polyline(show.map((p) => p.ll), { color: day ? DAY_COLORS[(day - 1) % DAY_COLORS.length] : '#64748b', weight: 3, opacity: 0.7, dashArray: day ? null : '6 6' }).addTo(layer);
+      show.forEach((p) => {
+        const c = DAY_COLORS[(p.day - 1) % DAY_COLORS.length];
+        const icon = L.divIcon({ className: 'pmap__pin', html: `<span style="background:${c}">${p.n}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] });
+        L.marker(p.ll, { icon }).addTo(layer).bindPopup(`<b>Day ${p.day} · ${p.n}.</b> <a href="/${ctx.cid}/${p.id}/">${esc(p.name)}</a><br><small>${esc(p.city)}</small>`);
+      });
+      if (show.length === 1) map.setView(show[0].ll, 12); else map.fitBounds(L.latLngBounds(show.map((p) => p.ll)), { padding: [28, 28], maxZoom: 13 });
+    };
+    draw(0);
+    setTimeout(() => map.invalidateSize(), 50);
+    root.querySelectorAll('[data-mapday]').forEach((b) => b.addEventListener('click', () => {
+      root.querySelectorAll('[data-mapday]').forEach((x) => x.classList.toggle('on', x === b));
+      draw(parseInt(b.dataset.mapday, 10));
+    }));
+  }
+
+  // Saved plans live only in this browser (no login). Each is the plan's own link.
+  function getPlans(cid) { try { return JSON.parse(localStorage.getItem(SAVED_PLANS(cid)) || '[]'); } catch (_) { return []; } }
+  function setPlans(cid, arr) { try { localStorage.setItem(SAVED_PLANS(cid), JSON.stringify(arr.slice(0, 12))); return true; } catch (_) { return false; } }
+  function savedPlansHtml(ctx) {
+    const { esc } = ctx; const list = getPlans(ctx.cid); if (!list.length) return '';
+    const cur = location.search;
+    return `<section class="psaved glass-card"><h3>⭐ Your saved plans</h3><ul class="psaved__list">${list.map((p, i) => `<li class="${p.q === cur ? 'on' : ''}"><span><b>${esc(p.title)}</b><small>${esc(p.sub)} · saved ${esc(p.at)}</small></span>
+      <span class="psaved__btns">${p.q === cur ? '<em>Open now</em>' : `<button class="btn btn--sm btn--ghost" data-plan-open="${i}">Open</button>`}<button class="btn btn--sm btn--ghost" data-plan-del="${i}" aria-label="Delete saved plan">✕</button></span></li>`).join('')}</ul>
+      <small class="muted">Saved in this browser only. To keep a plan on another phone, use Copy link or WhatsApp.</small></section>`;
   }
 
   /* ---------------- Rendering ---------------- */
@@ -442,6 +668,8 @@
         ${choice('group', 'couple', t('plan.couple'), '👫', s.group)}
         ${choice('group', 'family', t('plan.family'), '👨‍👩‍👧‍👦', s.group, t('plan.familySub'))}
         ${choice('group', 'friends', t('plan.friends'), '🧑‍🤝‍🧑', s.group)}</div>`, !!s.group));
+      // Optional: anyone who needs extra care (not counted in the progress bar)
+      if (s.group && ctx.G && ctx.G.travellers) out.push(`<section class="pstep pstep--opt"><div class="pstep__num">＋</div><div class="pstep__body"><h3>${t('plan.g.needsQ')}</h3><p class="muted small">${t('plan.g.needsHint')}</p><div class="choices choices--wrap">${Object.entries(ctx.G.travellers).map(([k, x]) => check('tt', k, x.icon + ' ' + x.label, (s.tt || []).includes(k))).join('')}</div></div></section>`);
     }
     if (ready1 && s.days && s.group) {
       out.push(step(n++, t('plan.q.style'), `<div class="choices">
@@ -507,7 +735,7 @@
     const total = s.origin === 'outside' ? 9 + faithStep + (partnerOf(P) && partnerOf(P).flights ? 1 : 0) : s.origin === 'inside' ? 8 + faithStep : 1;
     const pct = Math.min(100, Math.round((doneCount / total) * 100));
     const prog = s.origin ? `<div class="pprog"><div class="pprog__bar"><i style="width:${pct}%"></i></div><span>${pct >= 100 ? '🎉 ' + t('plan.planReady') : Math.min(doneCount, total) + ' / ' + total}</span></div>` : '';
-    return `<div class="planner">${prog}${out.join('')}</div>${result}`;
+    return `${ctx.G ? savedPlansHtml(ctx) : ''}<div class="planner">${prog}${out.join('')}</div>${result}`;
   }
 
   // Star the extras that comfortably fit the trip length the traveller picked.
@@ -579,6 +807,18 @@
     const stayList = stays(P, s, days);
     const bud = budget(P, data, s, days, stayList);
     const sar = (n) => money(P) + ' ' + n.toLocaleString('en-US');
+    // Rough cost of each day: tonight's room + food + local transport + that day's tickets (travel between cities not included)
+    const ownCar = s.origin === 'inside' ? s.car === 'yes' : (s.transport === 'car' && s.idp);
+    const C = P.costs, ti = tierIdx(s), rooms = stayList[0] ? stayList[0].rooms : 1;
+    const dayCost = (d, i) => {
+      const night = i < days.length - 1 ? lodgingRate(P, d.city, ti) : [0, 0];
+      const local = ownCar ? (s.origin === 'outside' ? C.rentalPerDay[ti] : [40, 110]) : C.taxiPerDay.map((v) => v * Math.ceil(bud.ppl / 4));
+      let tLo = 0, tHi = 0;
+      d.items.forEach((it) => { if (it.type !== 'spot') return; const x = spot(it.id); const r = x && x.tickets && x.tickets.required; const T = r === true ? C.tickets.required : r === 'partial' ? C.tickets.partial : null; if (T) { tLo += T[0] * bud.ppl; tHi += T[1] * bud.ppl; } });
+      return [Math.round(night[0] * rooms + C.food[ti][0] * bud.ppl + local[0] + tLo), Math.round(night[1] * rooms + C.food[ti][1] * bud.ppl + local[1] + tHi)];
+    };
+    const G = ctx.G;
+    const ramadanOn = (date) => !!G && inRamadan(G, date);
     const range = (lo, hi) => `${sar(lo)} – ${sar(hi)}`;
     const ctrl = (id, d) => {
       const ids = d.items.filter((i) => i.type === 'spot').map((i) => i.id); const k = ids.indexOf(id);
@@ -588,8 +828,21 @@
     const thumbOf = (id) => (ctx.coverThumb ? ctx.coverThumb(cid, id) : cover(cid, id));
     const cities = []; days.forEach((d) => { if (!cities.length || cities[cities.length - 1] !== d.city) cities.push(d.city); });
     const travelDays = days.filter((d) => d.items.some((i) => i.type === 'travel' && d.note === 'travel')).length;
-    const dayHtml = days.map((d) => {
+    const dayHtml = days.map((d, di) => {
       const first = d.items.find((i) => i.type === 'spot');
+      const dc = dayCost(d, di);
+      let extra = '';
+      if (G) {
+        const ll = cityCoords(P, data, d);
+        const notes = dayNotes(G, d).map((ev) => `<p class="pday__note">🌙 ${esc(ev.daily)}</p>`).join('');
+        const fri = d.date.getDay() === 5 && G.prayer ? `<p class="pday__note">🕌 ${esc(muslim ? G.prayer.fridayMuslim : G.prayer.friday)}</p>` : '';
+        let pr = '';
+        if (ll && G.prayer) {
+          const T = prayerTimes(d.date, ll[0], ll[1], G.utcOffset || 0, G.prayer, ramadanOn(d.date));
+          pr = `<div class="pday__prayer" title="${esc(G.prayer.note)}"><b>${muslim ? '🕌 Prayer times' : '🕌 Prayer breaks'}</b> <span>Fajr ${clock(T.fajr)}</span><span>Dhuhr ${clock(T.dhuhr)}</span><span>Asr ${clock(T.asr)}</span><span>Maghrib ${clock(T.maghrib)}</span><span>Isha ${clock(T.isha)}</span>${muslim ? '' : '<small>Some small shops close for a short time at each prayer.</small>'}</div>`;
+        }
+        extra = notes + fri + pr;
+      }
       const bgRaw = first ? thumbOf(first.id) : '';
       const bg = bgRaw ? new URL(bgRaw, location.href.split('#')[0]).href : '';
       return `
@@ -598,7 +851,10 @@
           <div class="pday__num"><small>${t('plan.day')}</small><b>${d.n}</b></div>
           <div class="pday__info"><b>${fmtDate(d.date)}</b><span>${icon.pin} ${esc(d.city)}</span></div>
           ${d.note === 'arrival' ? `<span class="badge">✈️ ${t('plan.arrival')}</span>` : d.note === 'travel' ? `<span class="badge">🧭 ${t('plan.travelDay')}</span>` : d.note === 'free' ? `<span class="badge">🌴 ${t('plan.freeDay')}</span>` : ''}
+          ${G && ramadanOn(d.date) ? '<span class="badge badge--moon">🌙 Ramadan</span>' : ''}
         </header>
+        <div class="pday__bar"><span class="pill pill--info" title="Room, food, local transport and tickets for this day. Travel between cities is in the trip budget.">💰 ≈ ${range(dc[0], dc[1])}</span></div>
+        ${extra}
         <ol class="pday__items">${d.items.map((it) => {
           if (it.type === 'spot') {
             const x = spot(it.id); const r = data.regions.find((z) => z.id === x.region) || {};
@@ -631,7 +887,8 @@
     const budgetHtml = `
       <div class="glass-card pbudget"><h3>💰 ${t('plan.budgetTitle')}</h3>
         <div class="pbudget__total"><b>${range(bud.totLo, bud.totHi)}</b><small>≈ $${Math.round(bud.totLo / P.costs.usd).toLocaleString('en-US')} – $${Math.round(bud.totHi / P.costs.usd).toLocaleString('en-US')} · ${bud.ppl} ${t('plan.travellersLower')}</small>
-          <small>${t('plan.perPerson')}: ${range(Math.round(bud.totLo / bud.ppl), Math.round(bud.totHi / bud.ppl))}</small></div>
+          <small>${t('plan.perPerson')}: ${range(Math.round(bud.totLo / bud.ppl), Math.round(bud.totHi / bud.ppl))}</small>
+          <small>${t('plan.g.perDay')}: ${range(Math.round(bud.totLo / s.days), Math.round(bud.totHi / s.days))}</small></div>
         <ul class="pbudget__rows">${bud.rows.map((r) => `<li><span><b>${esc(r.label)}</b><small>${esc(r.note)}</small></span><em>${range(r.lo, r.hi)}</em></li>`).join('')}</ul>
         <small class="muted">${esc(P.budgetNote || t('plan.budgetNote'))}</small>
       </div>`;
@@ -640,7 +897,7 @@
     const inPlan = new Set(allSpots.map((x) => x.id));
     const planProvs = new Set(allSpots.map((x) => x.region));
     const ex = new Set(s.ex);
-    const candidates = data.spots.filter((x) => !inPlan.has(x.id) && !ex.has(x.id) && x.status !== 'closed' && (muslim || !x.muslimsOnly) && !(s.group === 'family' && strenuousSet(P).has(x.id)))
+    const candidates = data.spots.filter((x) => !inPlan.has(x.id) && !ex.has(x.id) && x.status !== 'closed' && (muslim || !x.muslimsOnly) && !((s.group === 'family' || easyTrip(s)) && strenuousSet(P).has(x.id)))
       .sort((a, b) => (planProvs.has(b.region) ? 1 : 0) - (planProvs.has(a.region) ? 1 : 0) || a.name.localeCompare(b.name));
     const addPanel = `
       <section class="padd glass-card reveal" id="planAdd">
@@ -669,20 +926,25 @@
         <div class="presult__head reveal">
           <div><span class="eyebrow">${t('plan.yourPlan')}</span><h2>${s.days} ${t('plan.daysIn')} ${esc(data.name)}</h2>
             <p class="muted">${fmtDate(s.fromDate)} → ${fmtDate(s.toDate)} · ${t('plan.' + s.group)} · ${t('plan.' + s.style)} · ${allSpots.length} ${t('common.spots')}</p></div>
-          <div class="btn-row"><button class="btn btn--ghost btn--sm" data-plan-copy>${icon.share} ${t('common.copyLink')}</button><a class="btn btn--ghost btn--sm" data-plan-whatsapp href="#" target="_blank" rel="noopener">💬 ${t('plan.whatsapp')}</a><button class="btn btn--primary btn--sm" data-plan-print>🖨️ ${t('plan.print')}</button></div><p class="pprint-help" data-plan-print-help hidden>${t('plan.printHelp')}</p>
+          <div class="btn-row">${G ? `<button class="btn btn--ghost btn--sm" data-plan-save>⭐ ${t('plan.g.save')}</button>` : ''}<button class="btn btn--ghost btn--sm" data-plan-copy>${icon.share} ${t('common.copyLink')}</button><a class="btn btn--ghost btn--sm" data-plan-whatsapp href="#" target="_blank" rel="noopener">💬 ${t('plan.whatsapp')}</a><button class="btn btn--primary btn--sm" data-plan-print>🖨️ ${t('plan.print')}</button></div><p class="pprint-help" data-plan-print-help hidden>${t('plan.printHelp')}</p>
         </div>
         <div class="pstats reveal">
           <div><b>${s.days}</b><span>${t('plan.statDays')}</span></div><div><b>${allSpots.length}</b><span>${t('plan.statSpots')}</span></div><div><b>${cities.length}</b><span>${t('plan.statCities')}</span></div><div><b>${bookings.length}</b><span>${t('plan.statBookings')}</span></div>
         </div>
         <div class="proute reveal">${cities.map((c, i) => `<span class="proute__stop"><i>${i + 1}</i>${esc(c)}</span>`).join('<span class="proute__arrow">→</span>')}</div>
+        ${G ? mapHtml(ctx, days) : ''}
         <p class="pnote reveal">💡 ${t('plan.editHint')}</p>
         <div class="presult__grid">
-          <div class="presult__days">${dayHtml}${stayHtml}${addPanel}</div>
+          <div class="presult__days">${dayHtml}${stayHtml}${goodToKnowHtml(ctx, s, cities, ownCar)}${addPanel}</div>
           <aside class="presult__side">
             ${verdict ? `<div class="glass-card verdict verdict--${verdict.level}"><h3>${t('plan.visaStatus')}</h3><b>${verdict.level === 'ok' ? '✅' : '⚠️'} ${esc(verdict.title)}</b></div>` : ''}
             ${budgetHtml}
+            ${weatherHtml(ctx, s, [...new Set(cities)])}
+            ${eventsHtml(ctx, s, [...new Set(cities)])}
             <div class="glass-card"><h3>📋 ${t('plan.bookings')}</h3>${bookings.length ? `<ul class="plist">${bookings.map((b) => `<li><a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer sponsored">${esc(b.label)} ${icon.ext}</a></li>`).join('')}</ul>` : `<p class="muted">${t('plan.noBookings')}</p>`}</div>
             <div class="glass-card"><h3>🧳 ${t('plan.documents')}</h3><ul class="plist plist--check">${docs.map((d) => `<li>${esc(d)}</li>`).join('')}</ul></div>
+            ${travellersHtml(ctx, s)}
+            ${packingHtml(ctx, s, [...new Set(cities)], allSpots, ownCar, muslim)}
             <div class="glass-card"><h3>💡 ${t('plan.tips')}</h3><ul class="plist">${tips.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
             <p class="note">⚠️ ${esc(t('common.disclaimer'))}</p>
           </aside>
@@ -692,7 +954,7 @@
 
   function bind(ctx, root) {
     const s = ctx.state;
-    const rerender = () => { writeState(s); root.innerHTML = render(ctx); bind(ctx, root); if (ctx.onRender) ctx.onRender(); };
+    const rerender = () => { writeState(s); if (ctx.map) { try { ctx.map.remove(); } catch (_) { /* gone */ } ctx.map = null; } root.innerHTML = render(ctx); bind(ctx, root); if (ctx.onRender) ctx.onRender(); };
     root.querySelectorAll('input[type=radio]').forEach((el) => el.addEventListener('change', () => {
       const k = el.name; s[k] = el.value;
       if (k === 'origin') { s.religion = s.group = s.style = s.transport = s.airport = s.car = ''; s.extras = []; s.dest = []; s.ex = []; s.ad = []; s.mv = {}; s.ord = []; s.bl = s.ppl = s.fr = ''; }
@@ -706,7 +968,7 @@
       if (el.name === 'from' && s.to && s.to < s.from) s.to = '';
       const keepY = scrollY; rerender(); scrollTo(0, keepY);
     }));
-    root.querySelectorAll('input[type=checkbox]').forEach((el) => el.addEventListener('change', () => {
+    root.querySelectorAll('input[type=checkbox][name]').forEach((el) => el.addEventListener('change', () => {
       if (el.name === 'visaHolder' || el.name === 'idp') s[el.name] = el.checked;
       else { const arr = s[el.name]; const i = arr.indexOf(el.value); if (el.checked && i < 0) arr.push(el.value); if (!el.checked && i >= 0) arr.splice(i, 1); }
       const keepY = scrollY; rerender(); scrollTo(0, keepY);
@@ -736,8 +998,34 @@
     if (q) q.addEventListener('input', filt); if (pv) pv.addEventListener('change', filt);
     const copy = root.querySelector('[data-plan-copy]');
     if (copy) copy.addEventListener('click', () => { const u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.resolve()).then(() => ctx.toast(ctx.t('common.copied'))); });
+    // Saved plans (this browser only)
+    const sv = root.querySelector('[data-plan-save]');
+    if (sv) sv.addEventListener('click', () => {
+      const days = ctx.days || [], cities = [];
+      days.forEach((d) => { if (!cities.includes(d.city)) cities.push(d.city); });
+      const list = getPlans(ctx.cid).filter((p) => p.q !== location.search);
+      const sub = s.fromDate ? `${s.fromDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })} – ${s.toDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}` : '';
+      list.unshift({ q: location.search, title: `${s.days} days: ${cities.slice(0, 4).join(', ')}${cities.length > 4 ? '…' : ''}`, sub, at: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) });
+      const ok = setPlans(ctx.cid, list);
+      const keepY = scrollY; rerender(); scrollTo(0, keepY);
+      ctx.toast(ok ? ctx.t('plan.g.savedToast') : ctx.t('plan.g.saveFailed'));
+    });
+    root.querySelectorAll('[data-plan-open]').forEach((b) => b.addEventListener('click', () => {
+      const p = getPlans(ctx.cid)[parseInt(b.dataset.planOpen, 10)]; if (!p) return;
+      history.replaceState(null, '', location.pathname + p.q);
+      if (ctx.map) { try { ctx.map.remove(); } catch (_) { /* gone */ } ctx.map = null; }
+      root.innerHTML = render(ctx); bind(ctx, root); if (ctx.onRender) ctx.onRender();
+      const r = document.getElementById('planResult'); if (r) setTimeout(() => r.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
+    }));
+    root.querySelectorAll('[data-plan-del]').forEach((b) => b.addEventListener('click', () => {
+      const list = getPlans(ctx.cid); list.splice(parseInt(b.dataset.planDel, 10), 1); setPlans(ctx.cid, list);
+      const keepY = scrollY; rerender(); scrollTo(0, keepY); ctx.toast(ctx.t('plan.g.deletedToast'));
+    }));
+    // A map problem must never break the plan itself
+    try { bindMap(ctx, root); } catch (e) { const m = root.querySelector('.pmap'); if (m) m.hidden = true; ctx.map = null; }
     const pr = root.querySelector('[data-plan-print]');
     if (pr) pr.addEventListener('click', () => {
+      root.querySelectorAll('.pguide details').forEach((x) => { x.open = true; });
       // Built-in browsers inside apps (WhatsApp, Facebook, Gmail...) ignore window.print().
       // If no print dialog starts, show how to print from Safari or Chrome instead.
       let started = false; const mark = () => { started = true; };
@@ -759,6 +1047,9 @@
       window.open(wa.href, '_blank', 'noopener');
     });
   }
+
+  // Ctrl+P / the browser's own Print: open the "Good to know" sections so they appear on paper
+  if (typeof window !== 'undefined' && window.addEventListener) window.addEventListener('beforeprint', () => document.querySelectorAll('.pguide details').forEach((x) => { x.open = true; }));
 
   window.TG_PLANNER = { render, bind };
 })();

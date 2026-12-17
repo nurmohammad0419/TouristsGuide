@@ -929,3 +929,58 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
   body.print-umrah .usec { border: 0; padding: 0; }
   .uspots--sm { display: none !important; }
 }
+
+/* ===== Trip Planner: guide extras (map, weather, prayer, events, packing, saved plans) ===== */
+.presult__side { position: static; } /* the side column is now long; sticky would hide its lower cards */
+.pstep--opt { border-style: dashed; }
+.pstep--opt .pstep__num { background: var(--bg-2); color: var(--text-2); }
+.psub { font-size: .9rem; margin: 14px 0 8px; }
+.psaved { margin-bottom: 18px; }
+.psaved h3 { font-size: 1rem; margin-bottom: 10px; }
+.psaved__list { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+.psaved__list li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); }
+.psaved__list li.on { border-color: var(--accent); }
+.psaved__list li > span:first-child { display: grid; min-width: 0; }
+.psaved__list b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.psaved__list small { color: var(--muted); font-size: .78rem; }
+.psaved__btns { display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
+.psaved__btns em { font-style: normal; font-size: .78rem; color: var(--ok); font-weight: 600; }
+.pmap { margin: 0 0 18px; }
+.pmap__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.pmap__head h3 { font-size: 1rem; margin: 0; }
+.pmap__days { padding-top: 0; }
+.pmap__days .chip { cursor: pointer; font: inherit; font-size: .78rem; }
+.pmap__days .chip.on { background: var(--accent); color: #fff; border-color: transparent; }
+.pmap__days .chip i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.pmap__map { height: 380px; border-radius: 14px; overflow: hidden; margin: 12px 0 8px; border: 1px solid var(--border); z-index: 0; }
+.pmap .leaflet-popup-content { padding: 10px 12px; font-size: .85rem; }
+.pmap .leaflet-popup-content a { color: var(--accent); font-weight: 600; }
+.pmap__pin span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: #fff; font-weight: 700; font-size: 13px; border: 2px solid #fff; box-shadow: 0 3px 10px rgba(0, 0, 0, .35); }
+.pday__bar { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 14px 0; }
+.pday__note { margin: 8px 14px 0; padding: 8px 12px; border-radius: 10px; background: var(--info-bg); color: var(--text); font-size: .85rem; }
+.pday__prayer { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 8px 14px 0; font-size: .8rem; color: var(--text-2); }
+.pday__prayer b { color: var(--text); font-size: .82rem; }
+.pday__prayer small { flex-basis: 100%; color: var(--muted); }
+.badge--moon { background: rgba(90, 60, 160, .85); }
+.pevents__list { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 12px; font-size: .88rem; }
+.pevents__list small { display: block; color: var(--accent); font-weight: 600; margin: 2px 0 4px; }
+.pevents__list p { margin: 0; color: var(--text-2); }
+.pweather .note { margin-top: 10px; }
+.ppack__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: .88rem; }
+.ppack__list label { display: flex; gap: 8px; align-items: flex-start; cursor: pointer; }
+.ppack__list input { margin-top: 3px; accent-color: var(--accent); }
+.pguide { margin-top: 18px; }
+.pguide h3 { margin-bottom: 10px; }
+.pguide__item { border-top: 1px solid var(--border); }
+.pguide__item summary { cursor: pointer; padding: 12px 2px; font-weight: 600; list-style-position: inside; }
+.pguide__body { padding: 0 2px 14px; font-size: .9rem; }
+.pguide__body p { margin: 0 0 10px; }
+@media (max-width: 640px) {
+  .pmap__map { height: 300px; }
+  .psaved__list li { flex-wrap: wrap; }
+}
+@media print {
+  .pmap, .psaved, .ppack input { display: none !important; }
+  .pguide__item summary { list-style: none; }
+  .pday__note, .pday__prayer { break-inside: avoid; }
+}

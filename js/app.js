@@ -4,7 +4,7 @@
 
   const CFG = window.TG_CONFIG;
   const LEGAL_PAGES = { privacy: 'privacy', terms: 'terms', 'affiliate-disclosure': 'affiliate', contact: 'contact' };
-  const store = { countries: {}, media: {}, planner: {}, umrah: {}, loading: {} };
+  const store = { countries: {}, media: {}, planner: {}, planGuide: {}, umrah: {}, loading: {} };
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -33,6 +33,7 @@
     registerCountry(id, lang, data) { store.countries[id + ':' + lang] = data; },
     registerMedia(id, data) { store.media[id] = data; },
     registerPlanner(id, data) { store.planner[id] = data; },
+    registerPlanGuide(id, data) { store.planGuide[id] = data; },
     registerUmrahCore(id, data) { (store.umrah[id] = store.umrah[id] || { langs: {} }).core = data; },
     registerUmrahLang(id, lang, data) { (store.umrah[id] = store.umrah[id] || { langs: {} }).langs[lang] = data; }
   };
@@ -40,7 +41,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612180105'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612180600'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -324,10 +325,16 @@
 
   /* ---------------- Tour planner page ---------------- */
   function plannerCtx(cid, data) {
-    return { cid, data, P: store.planner[cid], t, esc, cover, img, icon, toast, coverThumb: (c, id) => (media(c, id)[0] || {}).thumb || cover(c, id) };
+    return { cid, data, P: store.planner[cid], G: store.planGuide[cid] || null, L: window.L || null, t, esc, cover, img, icon, toast, coverThumb: (c, id) => (media(c, id)[0] || {}).thumb || cover(c, id) };
   }
-  function bindPlanPage(cid, data) {
+  async function bindPlanPage(cid, data) {
     const root = document.getElementById('plannerRoot'); if (!root || !window.TG_PLANNER) return;
+    // The extra travel guide (weather, events, packing, driving...) loads only on this page
+    const P = store.planner[cid];
+    if (P && P.guide && !store.planGuide[cid]) {
+      await loadScript(`/data/${cid}/plan-guide.js`);
+      if (document.getElementById('plannerRoot') !== root) return; // user navigated away meanwhile
+    }
     const ctx = plannerCtx(cid, data);
     ctx.onRender = observeReveal;
     root.innerHTML = TG_PLANNER.render(ctx); TG_PLANNER.bind(ctx, root); observeReveal();
@@ -775,7 +782,7 @@
     if (!s._lite) return;
     try {
       const lang = store.countries[cid + ':' + state.lang] ? state.lang : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612180105`);
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612180600`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {
