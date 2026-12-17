@@ -171,6 +171,8 @@ function breadcrumbLd(items) {
 const urls = []; // { loc, lastmod }
 function registerUrl(loc, lastmod) { urls.push({ loc, lastmod: lastmod || new Date().toISOString().slice(0, 10) }); }
 
+const ORG_ID = abs('/#organization');
+
 function buildHome() {
   const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, 'en');
   const { title, description, html } = TG_RENDER.renderHome(ctx);
@@ -178,7 +180,11 @@ function buildHome() {
   writeFile('index.html', pageShell({
     title, description, canonical, html,
     social: siteImage(),
-    jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GoSpotGuide', url: canonical }
+    // The site's publisher, with only facts the site itself shows: name, home page, logo.
+    jsonLd: [
+      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GoSpotGuide', url: canonical, publisher: { '@id': ORG_ID } },
+      { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: 'GoSpotGuide', url: canonical, logo: abs('/assets/icon-512.png') }
+    ]
   }));
   registerUrl('/');
 }
