@@ -8,12 +8,12 @@ A travel guide website that covers a country spot by spot. Each country page has
 
 Countries live on the site:
 
-| Country | Spots | Divisions | Tour Plan |
+| Country | Spots | Divisions | Trip Planner |
 |---|---|---|---|
 | 🇸🇦 Saudi Arabia | 889 | 13 provinces, 141 governorates | yes |
 | 🇹🇷 Türkiye | 88 | 7 regions, 81 provinces | yes |
 
-The Tour Plan wizard is per country and needs a `data/<country>/plan.js` file. Countries without one simply do not show the Tour Plan link.
+The Trip Planner wizard is per country and needs a `data/<country>/plan.js` file. Countries without one simply do not show the Trip Planner link.
 
 ### Saudi Arabia administrative data (verified 16 December 2026)
 - **13 provinces (regions)** and **141 governorates (including 3 disputed entries; not all independently confirmed by an authoritative source).** Each province is also administered from its regional capital (Riyadh, Makkah, Madinah, Dammam, Abha, Buraidah, Tabuk, Hail, Jazan, Najran, Al-Bahah, Arar, Sakaka), which is not counted as a governorate. Counting the 13 capital areas as well gives 154 administrative units.
@@ -33,7 +33,7 @@ The Tour Plan wizard is per country and needs a `data/<country>/plan.js` file. C
 - Instant search (press `/` or `Ctrl+K`), filters by province and category, and sorting
 - Interactive Leaflet/OpenStreetMap maps for each country and spot
 - Layouts for phone, tablet and desktop, with RTL support ready for Arabic or Urdu
-- **Tour Plan** wizard (`#/c/<country>/plan`): visa check by nationality/residence, dates, group type, transport and arrival airport → a day-by-day itinerary with bookings, documents, lodging areas and a budget. Generic logic lives in `js/planner.js`; every country-specific rule is in `data/<country>/plan.js`.
+- **Trip Planner** wizard (`#/c/<country>/plan`): visa check by nationality/residence, dates, group type, transport and arrival airport → a day-by-day itinerary with bookings, documents, lodging areas and a budget. Generic logic lives in `js/planner.js`; every country-specific rule is in `data/<country>/plan.js`.
 - Plain HTML, CSS and JS with no build step. It runs from any static host (GitHub Pages, Netlify) or straight from `index.html`.
 
 ## Run locally
@@ -57,7 +57,7 @@ js/app.js               router (History API, clean paths), search, maps, lightbo
 i18n/en.js              interface text (English)
 data/<country>/en.js    all content for that country (English)
 data/<country>/media.js photos for each spot (Wikimedia Commons)
-data/<country>/plan.js  Tour Plan rules (optional)
+data/<country>/plan.js  Trip Planner rules (optional)
 assets/photos/<spot-id>/  downloaded photos + -sm thumbnails
 tools/build.js          SSG build: generates dist/ (every page as real static HTML)
 ```
@@ -87,7 +87,7 @@ files stay in the repo but are not deployed; every other file is copied as
 before. **If you add a photo, reference it in `media.js` (or another source
 file), or it won't be on the live site.**
 
-The Tour Plan wizard itself is inherently interactive (dates, group type,
+The Trip Planner wizard itself is inherently interactive (dates, group type,
 budget), so its static page pre-renders the hero plus a plain list of the
 country's itinerary clusters/spots for crawlers; the step-by-step wizard
 still only runs once `js/planner.js` loads in the browser.
@@ -102,7 +102,7 @@ only English exists today.
 ## Adding content
 - **Add or edit a spot:** add or edit an object in `spots` in `data/<country>/en.js`. The template comment at the top of that file lists the fields.
 - **Add photos:** add `{ src, credit, license, page }` entries under the spot id in `data/<country>/media.js`.
-- **Add a country:** create `data/<new-country>/en.js` (copy an existing file as a template) and `media.js`. Then set the country's `status: 'live'` in `js/config.js` and give it a `cover` image. Set `nativeLang` in the data file so native-script names are tagged with the right language. Add `plan.js` only if you want the Tour Plan for that country.
+- **Add a country:** create `data/<new-country>/en.js` (copy an existing file as a template) and `media.js`. Then set the country's `status: 'live'` in `js/config.js` and give it a `cover` image. Set `nativeLang` in the data file so native-script names are tagged with the right language. Add `plan.js` only if you want the Trip Planner for that country.
 - **Check a data file** before committing:
   ```bash
   node tools/validate.js data/<country>/en.js data/<country>/media.js

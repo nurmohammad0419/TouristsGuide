@@ -1,7 +1,7 @@
 /* UI strings — English. Copy this file to add a new language. */
 window.TG_I18N = window.TG_I18N || {};
 window.TG_I18N.en = {
-  nav: { home: 'Home', countries: 'Countries', overview: 'Overview', divisions: 'Regions', spots: 'Tourist Spots', map: 'Map', travel: 'Travel Info', plan: 'Tour Plan' },
+  nav: { home: 'Home', countries: 'Countries', overview: 'Overview', divisions: 'Regions', spots: 'Tourist Spots', map: 'Map', travel: 'Travel Info', plan: 'Trip Planner' },
   common: {
     explore: 'Explore', exploreCountry: 'Explore the country', comingSoon: 'Coming soon', readMore: 'Read more',
     viewDetails: 'View details', back: 'Back', allRegions: 'All {regions}', allCategories: 'All categories',
@@ -100,7 +100,7 @@ window.TG_I18N.en = {
     remove: 'Skip', removeHint: 'Already visited or not interested? Skip it — the plan re-arranges itself.', removedToast: 'Spot removed — plan updated', addedToast: 'Spot added to your plan', restoredToast: 'Spot restored', undo: 'Undo',
     addedByYou: 'Added by you', addTitle: 'Add a spot to your plan', addSub: 'Pick any place you want to include. Spots near your route are listed first; the days will be re-planned.', add: 'Add', searchSpots: 'Search spots, cities…', removedList: 'Skipped spots — tap to bring back',
     statDays: 'Days', statSpots: 'Spots', statCities: 'Cities', statBookings: 'To book', editHint: 'Tap “✕ Skip” on any spot you have already visited or don’t want; use “Add a spot” below to include more. Everything is saved in the link, so you can share it.',
-    yourPlan: 'Your tour plan', daysIn: 'days in', day: 'Day', arrival: 'Arrival', travelDay: 'Travel day', freeDay: 'Free day', print: 'Print / Save PDF', whatsapp: 'Share on WhatsApp',
+    yourPlan: 'Your trip plan', daysIn: 'days in', day: 'Day', arrival: 'Arrival', travelDay: 'Travel day', freeDay: 'Free day', print: 'Print / Save PDF', whatsapp: 'Share on WhatsApp',
     bookTransport: 'Book transport', alternatives: 'Alternatives', visaStatus: 'Visa status', bookings: 'Book in advance', noBookings: 'Nothing needs advance booking.', documents: 'Documents & packing', tips: 'Tips for your trip',
     tip: {
       umrahFirst: 'For Umrah, book your free permit in Nusuk first and enter ihram before the miqat. Ihram is only for Umrah or Hajj in Makkah — not for visiting other places.',
@@ -131,7 +131,7 @@ window.TG_I18N.en = {
       'The site is under continuous expansion — new spots, corrected locations and fresh photos are added as they are verified.'
     ],
     scopeTitle: 'What\'s covered today',
-    scope: 'Saudi Arabia (all 13 provinces and their governorates) and Türkiye, with an interactive Tour Plan wizard for building a visa-aware itinerary. More countries are planned.',
+    scope: 'Saudi Arabia (all 13 provinces and their governorates) and Türkiye, with an interactive Trip Planner for building a visa-aware itinerary. More countries are planned.',
     contactTitle: 'Get in touch',
     contact: 'This is an independent, community-built project. If you have a correction, a location to verify, or your own photos to contribute, you can reach us by email at contact@gospotguide.com.',
     contactCta: 'Contact us'
@@ -145,7 +145,7 @@ window.TG_I18N.en = {
       sections: [
         ['Information we collect', [
           'GoSpotGuide does not require an account and does not collect names, addresses or payment details directly. We use Google Analytics to understand, in aggregate, which pages are visited, which country/device/browser visitors use, and how long pages take to load. This is standard, anonymized web analytics — it is not used to identify you personally.',
-          'If you use the "Save spot" / Tour Plan features, your saved spots and plan choices are stored only in your own browser (localStorage) and are never sent to our servers.'
+          'If you use the "Save spot" / Trip Planner features, your saved spots and plan choices are stored only in your own browser (localStorage) and are never sent to our servers.'
         ]],
         ['Cookies', [
           'Google Analytics sets cookies to distinguish repeat visits. You can block or delete these at any time from your browser settings without affecting your ability to use the site.'

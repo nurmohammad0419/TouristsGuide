@@ -747,7 +747,7 @@
       const top = names.slice(0, 5);
       const extra = names.length > top.length ? ` +${names.length - top.length} more` : '';
       const dateLine = s.fromDate && s.toDate ? `📅 ${s.fromDate.toLocaleDateString(undefined, { day: 'numeric', month: 'short' })} → ${s.toDate.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}\n` : '';
-      const lines = [`🗺️ My ${s.days}-day ${data.name} tour plan`, dateLine + `📍 ${top.join(', ')}${extra}`, location.href];
+      const lines = [`🗺️ My ${s.days}-day ${data.name} trip plan`, dateLine + `📍 ${top.join(', ')}${extra}`, location.href];
       wa.href = 'https://wa.me/?text=' + encodeURIComponent(lines.join('\n\n'));
       window.open(wa.href, '_blank', 'noopener');
     });

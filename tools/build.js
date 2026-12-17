@@ -245,7 +245,7 @@ function buildCountry(cid, store, dataMtime) {
     const planCanonical = abs(`/${cid}/plan/`);
     writeFile(`${cid}/plan/index.html`, pageShell({
       title: pt, description: pd, canonical: planCanonical, html: ph, social: countryImg,
-      jsonLd: breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: 'Tour Plan', url: planCanonical }])
+      jsonLd: breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: 'Trip Planner', url: planCanonical }])
     }));
     registerUrl(`/${cid}/plan/`, dataMtime);
   }
