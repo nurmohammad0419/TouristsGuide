@@ -451,6 +451,7 @@
   function observeReveal() {
     if (!revealIO) revealIO = new IntersectionObserver((ents) => ents.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); } }), { threshold: 0.08 });
     $$('.reveal:not(.in)').forEach((el) => revealIO.observe(el));
+    window.TG_REVEAL_READY = true; // reveal works, so the head script keeps the 'js' class (see index.html)
     paintSaved();
   }
 
