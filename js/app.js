@@ -41,7 +41,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612180700'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612180800'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -325,7 +325,7 @@
 
   /* ---------------- Tour planner page ---------------- */
   function plannerCtx(cid, data) {
-    return { cid, data, P: store.planner[cid], G: store.planGuide[cid] || null, L: window.L || null, t, esc, cover, img, icon, toast, coverThumb: (c, id) => (media(c, id)[0] || {}).thumb || cover(c, id) };
+    return { cid, data, P: store.planner[cid], G: store.planGuide[cid] || null, L: window.L || null, base: addBaseLayer, t, esc, cover, img, icon, toast, coverThumb: (c, id) => (media(c, id)[0] || {}).thumb || cover(c, id) };
   }
   async function bindPlanPage(cid, data) {
     const root = document.getElementById('plannerRoot'); if (!root || !window.TG_PLANNER) return;
@@ -366,16 +366,71 @@
   }
 
   /* ---------------- Map (Leaflet) ---------------- */
+  // Base map: OpenFreeMap vector tiles drawn with MapLibre, labels in English
+  // (free, commercial use allowed, no key). Falls back to the standard OSM
+  // tiles if WebGL or the scripts are not available.
+  const ML_JS = 'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js';
+  const ML_CSS = 'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css';
+  const MLL_JS = 'https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js';
+  const GL_STYLE = 'https://tiles.openfreemap.org/styles/liberty';
+  const GL_ATTR = '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+  const OSM_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
+  const EN_LABEL = ['coalesce', ['get', 'name:en'], ['get', 'name:latin'], ['get', 'name']];
+  let glReady = null;
+  function loadExt(src) {
+    return new Promise((resolve) => {
+      const s = document.createElement('script');
+      s.src = src; s.crossOrigin = ''; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      document.head.appendChild(s);
+    });
+  }
+  function webglOk() { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (_) { return false; } }
+  function loadGL() {
+    if (glReady) return glReady;
+    if (!webglOk()) return (glReady = Promise.resolve(false));
+    glReady = (async () => {
+      if (!document.querySelector('link[data-mlcss]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = ML_CSS; l.crossOrigin = ''; l.dataset.mlcss = '1'; document.head.appendChild(l); }
+      if (!window.maplibregl && !(await loadExt(ML_JS))) return false;
+      if (!(window.L && L.maplibreGL) && !(await loadExt(MLL_JS))) return false;
+      return !!(window.maplibregl && L.maplibreGL);
+    })();
+    return glReady;
+  }
+  function addBaseLayer(map) {
+    let done = false;
+    const osm = () => { if (done) return; done = true; L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: OSM_ATTR, className: 'tiles' }).addTo(map); };
+    loadGL().then((ok) => {
+      if (done || !map.getContainer().isConnected) return;
+      if (!ok) return osm();
+      let gl;
+      try {
+        gl = L.maplibreGL({ style: GL_STYLE, attribution: GL_ATTR }).addTo(map);
+        const box = gl.getContainer && gl.getContainer(); if (box) box.classList.add('tiles');
+        const m = gl.getMaplibreMap();
+        let loaded = false;
+        const english = () => {
+          try {
+            (m.getStyle().layers || []).forEach((ly) => {
+              if (ly.type !== 'symbol') return;
+              const tf = m.getLayoutProperty(ly.id, 'text-field');
+              if (tf && JSON.stringify(tf).includes('name')) m.setLayoutProperty(ly.id, 'text-field', EN_LABEL);
+            });
+          } catch (_) { /* keep the style's own labels */ }
+        };
+        m.on('style.load', () => { loaded = true; english(); });
+        if (m.isStyleLoaded && m.isStyleLoaded()) { loaded = true; english(); }
+        m.on('error', () => { if (loaded || done) return; try { map.removeLayer(gl); } catch (_) { /* gone */ } osm(); });
+        done = true;
+      } catch (_) { if (gl) { try { map.removeLayer(gl); } catch (e) { /* gone */ } } osm(); }
+    });
+  }
   let maps = [];
   function initMap(elId, cid, data, spots, zoom) {
     const el = document.getElementById(elId);
     if (!el || !window.L) { if (el) el.innerHTML = '<div class="empty">Map unavailable offline.</div>'; return; }
     const dark = document.documentElement.getAttribute('data-theme') === 'dark';
     const map = L.map(el, { scrollWheelZoom: false, attributionControl: true });
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',
-      className: 'tiles'
-    }).addTo(map);
+    addBaseLayer(map);
     const bounds = [];
     spots.forEach((s) => {
       const cat = data.categories[s.categories[0]] || { icon: '📍' };
@@ -782,7 +837,7 @@
     if (!s._lite) return;
     try {
       const lang = store.countries[cid + ':' + state.lang] ? state.lang : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612180700`);
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612180800`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {

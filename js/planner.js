@@ -570,7 +570,7 @@
     const { data, esc } = ctx;
     const map = L.map(el, { scrollWheelZoom: false, attributionControl: true });
     ctx.map = map;
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap' }).addTo(map);
+    if (ctx.base) ctx.base(map); else L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap' }).addTo(map);
     const pts = []; let k = 0;
     (ctx.days || []).forEach((d) => d.items.forEach((it) => {
       if (it.type !== 'spot') return; const x = data.spots.find((z) => z.id === it.id); if (!x || !x.coords) return;
