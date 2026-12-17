@@ -87,7 +87,7 @@ window.TG_I18N.en = {
     taxi: 'Taxi & ride-hailing', taxiSub: '', train: 'Trains & taxis', trainSub: '', rentCar: 'Rental car', rentCarSub: '',
     idp: 'I have an International Driving Permit (IDP) with my national licence', idpWarn: 'Visitors need an IDP (or a GCC / recognised licence) to rent a car. Without it, the plan will use taxis and trains.',
     recommended: 'Recommended for your plan', medAlt: 'Alternative start',
-    extrasHint: 'Based on your dates we pre-selected the ★ options.', extrasCoreMuslim: 'Makkah and Madinah are always included.', extrasCoreOther: 'Your arrival city is always included.',
+    extrasHint: 'The ★ options fit your dates; we ticked a few to start. Tick or untick any.', extrasCoreMuslim: 'Makkah and Madinah are always included.', extrasCoreOther: 'Your arrival city is always included.',
     ownCar: 'Yes, own car', ownCarSub: 'Self-drive routes and desert spots', noCar: 'No car', noCarSub: 'Trains, flights, buses and taxis',
     planReady: 'Your plan is ready',
     bookOn: 'Book on',

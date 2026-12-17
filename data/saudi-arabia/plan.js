@@ -70,7 +70,7 @@ TG.registerPlanner('saudi-arabia', {
     visaBooking: 'Visit visa via the Saudi embassy or an authorised agent',
     // Residence permits that open the online eVisa to other nationalities
     qualifyingDocs: {
-      label: 'residence in a GCC country, or a valid US, UK or Schengen visa you have already used',
+      label: 'residence in a GCC country, or a valid US, UK or Schengen visa that has already been used once',
       viaResidence: 'your GCC residence',
       viaVisa: 'the US, UK or Schengen visa you ticked above',
       countries: ['AE', 'BH', 'KW', 'OM', 'QA']

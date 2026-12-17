@@ -98,7 +98,8 @@
   }
   function pickTransport(cor, s) {
     const hasCar = s.origin === 'inside' ? s.car === 'yes' : (s.transport === 'car' && s.idp);
-    const order = hasCar ? ['drive', 'train', 'flight', 'bus'] : s.transport === 'train' ? ['train', 'flight', 'bus', 'drive'] : ['train', 'flight', 'bus', 'drive'];
+    const longDrive = cor.driveH > 8 && cor.modes.some((m) => m.type === 'flight');
+    const order = hasCar ? (longDrive ? ['flight', 'drive', 'train', 'bus'] : ['drive', 'train', 'flight', 'bus']) : s.transport === 'train' ? ['train', 'flight', 'bus', 'drive'] : ['train', 'flight', 'bus', 'drive'];
     const sorted = cor.modes.slice().sort((x, y) => order.indexOf(x.type) - order.indexOf(y.type));
     if (!hasCar) sorted.forEach((m) => { if (m.type === 'drive') m.label = m.label.replace('Drive', 'Taxi / rental car'); });
     return sorted;
@@ -149,7 +150,8 @@
     } else {
       s.dest.forEach((prov) => (P.provinceClusters[prov] || []).forEach((k) => seq.push(block(k, prov))));
     }
-    let result = seq.filter(Boolean).map((b) => ({ ...b, spots: b.spots.slice() }));
+    const seenKeys = new Set();
+    let result = seq.filter((b) => b && !seenKeys.has(b.key) && seenKeys.add(b.key)).map((b) => ({ ...b, spots: b.spots.slice() }));
     const ex = new Set(s.ex);
     result.forEach((b) => { b.spots = b.spots.filter((id) => !ex.has(id)); });
     result = result.filter((b) => b.spots.length);
@@ -211,8 +213,16 @@
     if (s.origin === 'outside') {
       const ap = P.airports[s.airport] || Object.values(P.airports)[0] || { name: 'the airport' };
       cur = newDay(blocks[0] ? blocks[0].city : P.hubs[firstProv].city, firstProv, 'arrival');
-      cur.items.push({ type: 'travel', text: `Arrive at ${ap.name} (${s.airport}). ${airportTransfer(P, s)}` });
+      const apProv = (ap.serves || [])[0];
+      const elsewhere = !!(apProv && apProv !== firstProv && P.hubs[apProv] && P.hubs[firstProv]);
+      cur.items.push({ type: 'travel', text: `Arrive at ${ap.name} (${s.airport}).${elsewhere ? '' : ' ' + airportTransfer(P, s)}` });
       cur.capacity = 1;
+      if (elsewhere) {
+        const c = corridor(P, apProv, firstProv);
+        const modes = pickTransport(c, s);
+        cur.items.push({ type: 'travel', text: `Then travel from ${P.hubs[apProv].city} to ${cur.city}: ${modes[0].label}.`, alt: modes.slice(1, 3).map((m) => m.label), url: modes[0].url, flight: modes[0].type === 'flight' ? { from: P.hubs[apProv].airport, to: P.hubs[firstProv].airport } : null });
+        if (c.driveH >= 4) cur.capacity = 0;
+      }
     } else {
       const from = s.curProv, to = firstProv;
       cur = newDay(blocks[0] ? blocks[0].city : P.hubs[to].city, to, 'arrival');
@@ -223,6 +233,8 @@
         cur.capacity = c.driveH >= 4 ? 1 : 2;
       } else cur.capacity = pace;
     }
+    // Extra road leg when the stop is far from its province's main city (e.g. Madinah → AlUla)
+    const roadOn = (hubCity, city) => { const km = hubCity !== city ? cityDistance(data, hubCity, city) : 0; return km > 100 ? `, then about ${Math.round(km * 1.2 / 10) * 10} km by road to ${city}` : ''; };
     let lastProv = firstProv, lastCity = cur.city;
     outer: for (const b of blocks) {
       if (b.prov !== lastProv) {
@@ -232,7 +244,7 @@
         cur = newDay(b.city, b.prov, 'travel');
         const FR = faithOf(P);
         const ihramNote = (s.umrah && FR && FR.ihramNote && b.key === FR.ritualCluster && lastProv === FR.ihramFromProv) ? ' ' + FR.ihramNote : '';
-        cur.items.push({ type: 'travel', text: `Travel from ${P.hubs[lastProv].city} area to ${b.city}: ${modes[0].label}.${ihramNote}`, alt: modes.slice(1, 3).map((m) => m.label), url: modes[0].url, flight: modes[0].type === 'flight' ? { from: P.hubs[lastProv].airport, to: P.hubs[b.prov].airport } : null });
+        cur.items.push({ type: 'travel', text: `Travel from ${P.hubs[lastProv].city} area to ${b.city}: ${modes[0].label}${modes[0].type === 'flight' && (P.cityFlightHint || {})[b.city] ? ' (' + P.cityFlightHint[b.city] + ')' : ''}${roadOn(P.hubs[b.prov].city, b.city)}.${ihramNote}`, alt: modes.slice(1, 3).map((m) => m.label), url: modes[0].url, flight: modes[0].type === 'flight' ? { from: P.hubs[lastProv].airport, to: P.hubs[b.prov].airport } : null });
         cur.capacity = c.driveH >= 4 ? 1 : Math.max(1, pace - 1);
       } else if (b.city !== lastCity) {
         const dKm = cityDistance(data, lastCity, b.city);
@@ -406,14 +418,14 @@
           ${v.nusukLink && s.religion === 'muslim' ? `<a class="btn btn--sm btn--ghost" href="${v.nusukLink}" target="_blank" rel="noopener noreferrer sponsored">${esc((faithOf(P) || {}).permitLabel || t('plan.nusukUmrah'))}</a>` : ''}
           <small class="muted">${t('plan.visaDisclaimer')} (${esc(P.reviewed)}${(P.visa || {}).source ? ' · ' + esc(P.visa.source) : ''})</small></div>` : ''}`, !!s.nat));
       if (s.nat && faithOf(P)) out.push(step(n++, t('plan.q.religion'), `<div class="choices">
-        ${choice('religion', 'muslim', t('plan.muslim'), '🕋', s.religion, esc((faithOf(P) || {}).muslimSub || ''))}
-        ${choice('religion', 'other', t('plan.nonMuslim'), '🧭', s.religion, esc((faithOf(P) || {}).nonMuslimSub || ''))}</div>`, !!s.religion));
+        ${choice('religion', 'muslim', t('plan.muslim'), '🕋', s.religion, ((faithOf(P) || {}).muslimSub || ''))}
+        ${choice('religion', 'other', t('plan.nonMuslim'), '🧭', s.religion, ((faithOf(P) || {}).nonMuslimSub || ''))}</div>`, !!s.religion));
     } else if (s.origin === 'inside') {
       out.push(step(n++, t('plan.q.current'), `<label class="field field--sel"><span>${t('plan.currentProv')}</span><select name="curProv"><option value="">—</option>${provs.map((r) => opt(r.id, r.name, s.curProv)).join('')}</select></label>`, !!s.curProv));
       if (s.curProv) out.push(step(n++, t('plan.q.dest'), `<div class="choices choices--wrap">${provs.map((r) => check('dest', r.id, r.name + ' (' + data.spots.filter((x) => x.region === r.id).length + ')', s.dest.includes(r.id))).join('')}</div><small class="muted">${t('plan.destHint', { regions: rlabel(data, true).toLowerCase() })}</small>`, s.dest.length > 0));
       if (s.dest.length && faithOf(P)) out.push(step(n++, t('plan.q.religion'), `<div class="choices">
-        ${choice('religion', 'muslim', t('plan.muslim'), '🕋', s.religion, esc((faithOf(P) || {}).muslimSub || ''))}
-        ${choice('religion', 'other', t('plan.nonMuslim'), '🧭', s.religion, esc((faithOf(P) || {}).nonMuslimSub || ''))}</div>`, !!s.religion));
+        ${choice('religion', 'muslim', t('plan.muslim'), '🕋', s.religion, ((faithOf(P) || {}).muslimSub || ''))}
+        ${choice('religion', 'other', t('plan.nonMuslim'), '🧭', s.religion, ((faithOf(P) || {}).nonMuslimSub || ''))}</div>`, !!s.religion));
     }
 
     const needFaith = !!faithOf(P);
@@ -449,16 +461,16 @@
       if (s.origin === 'outside') {
         const TS = P.transportSub || {};
         out.push(step(n++, t('plan.q.transport'), `<div class="choices">
-          ${choice('transport', 'taxi', t('plan.taxi'), '🚕', s.transport, esc(TS.taxi || ''))}
-          ${choice('transport', 'train', t('plan.train'), '🚄', s.transport, esc(TS.train || ''))}
-          ${choice('transport', 'car', t('plan.rentCar'), '🚗', s.transport, esc(TS.car || ''))}</div>
+          ${choice('transport', 'taxi', t('plan.taxi'), '🚕', s.transport, (TS.taxi || ''))}
+          ${choice('transport', 'train', t('plan.train'), '🚄', s.transport, (TS.train || ''))}
+          ${choice('transport', 'car', t('plan.rentCar'), '🚗', s.transport, (TS.car || ''))}</div>
           ${s.transport === 'car' ? `<label class="choice choice--sm ${s.idp ? 'on' : ''}"><input type="checkbox" name="idp" ${s.idp ? 'checked' : ''}><span><b>${t('plan.idp')}</b></span></label>${!s.idp ? `<p class="pinfo pinfo--warn">${t('plan.idpWarn')}</p>` : ''}` : ''}`, !!s.transport));
         if (s.transport) {
           const intl = Object.entries(P.airports).filter(([, a]) => a.intl);
           const F = faithOf(P);
           const rec = (F && s.religion === 'muslim' && F.recommendAirport) || P.defaultAirport || (intl[0] || [])[0];
           const alt = F && s.religion === 'muslim' ? F.altAirport : '';
-          out.push(step(n++, t('plan.q.airport'), `<div class="choices choices--wrap">${intl.map(([code, a]) => choice('airport', code, `${code} — ${a.name}`, '🛬', s.airport, code === rec ? t('plan.recommended') : (code === alt ? esc(F.altAirportNote || '') : ''))).join('')}</div>`, !!s.airport));
+          out.push(step(n++, t('plan.q.airport'), `<div class="choices choices--wrap">${intl.map(([code, a]) => choice('airport', code, `${code} — ${a.name}`, '🛬', s.airport, code === rec ? t('plan.recommended') : (code === alt ? (F.altAirportNote || '') : ''))).join('')}</div>`, !!s.airport));
         }
         if (s.airport && partnerOf(P) && partnerOf(P).flights) {
           const cur = fromCode(P, s);
@@ -468,10 +480,10 @@
         }
       if (s.airport) {
           const F = faithOf(P), m = !!F && s.religion === 'muslim';
-          const opts = (P.tour && P.tour.extras || []).filter((x) => !x.airports || x.airports.includes(s.airport));
+          const opts = extrasFor(P, s, m);
           const sugg = suggestExtras(P, s, m);
           const core = m && F && F.extrasCoreNote ? F.extrasCoreNote : ((P.tour && P.tour.coreNote) || '');
-          if (opts.length) out.push(step(n++, t('plan.q.extras'), `<p class="muted small">${t('plan.extrasHint')} ${esc(core)}</p><div class="choices choices--wrap">${opts.map((x) => check('extras', x.id, esc(x.label) + (sugg.includes(x.id) ? ' ★' : ''), s.extras.includes(x.id))).join('')}</div>`, true));
+          if (opts.length) out.push(step(n++, t('plan.q.extras'), `<p class="muted small">${t('plan.extrasHint')} ${esc(core)}</p><div class="choices choices--wrap">${opts.map((x) => check('extras', x.id, x.label + (sugg.includes(x.id) ? ' ★' : ''), s.extras.includes(x.id))).join('')}</div>`, true));
         }
       } else {
         out.push(step(n++, t('plan.q.car'), `<div class="choices">
@@ -499,9 +511,18 @@
   }
 
   // Star the extras that comfortably fit the trip length the traveller picked.
-  function suggestExtras(P, s, muslim) {
-    return (P.tour && P.tour.extras || [])
+  // Extras offered for this airport, minus any whose places the core plan already covers
+  function extrasFor(P, s, muslim) {
+    const T = P.tour || {};
+    const F = faithOf(P);
+    const core = (muslim && F && F.route) ? [...F.route.a, ...F.route.b] : (T.core && (T.core[s.airport] || T.core['*'])) || [];
+    const have = new Set(core.map(([k]) => k));
+    return (T.extras || [])
       .filter((x) => !x.airports || x.airports.includes(s.airport))
+      .filter((x) => !x.clusters.every(([k]) => have.has(k)));
+  }
+  function suggestExtras(P, s, muslim) {
+    return extrasFor(P, s, muslim)
       .filter((x) => s.days >= ((muslim && x.minDaysFaith) || x.minDays || 4))
       .map((x) => x.id);
   }
@@ -626,7 +647,7 @@
         <h3>➕ ${t('plan.addTitle')}</h3><p class="muted small">${t('plan.addSub')}</p>
         <div class="padd__tools">
           <label class="field"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="padSearch" placeholder="${esc(t('plan.searchSpots'))}"></label>
-          <label class="field"><select id="padProv"><option value="">${t('common.allRegions')}</option>${data.regions.map((r) => `<option value="${r.id}">${esc(r.name)}</option>`).join('')}</select></label>
+          <label class="field"><select id="padProv"><option value="">${t('common.allRegions', { regions: rlabel(data, true).toLowerCase() })}</option>${data.regions.map((r) => `<option value="${r.id}">${esc(r.name)}</option>`).join('')}</select></label>
         </div>
         <div class="padd__list" id="padList">${candidates.map((x) => { const r = data.regions.find((z) => z.id === x.region) || {}; return `<button class="padd__row" data-add="${x.id}" data-region="${x.region}" data-q="${esc((x.name + ' ' + x.city + ' ' + (r.name || '')).toLowerCase())}"><span class="padd__thumb">${img(cover(cid, x.id), '', '', '', 330)}</span><span class="padd__txt"><b>${esc(x.name)}</b><small>${esc(x.city)} · ${esc(r.name || '')}</small></span><em>＋ ${t('plan.add')}</em></button>`; }).join('')}<p class="padd__none" hidden>${t('common.noResults')}</p></div>
         ${s.ex.length ? `<div class="padd__removed"><h4>${t('plan.removedList')}</h4><div class="chips">${s.ex.map((id) => { const x = spot(id); return x ? `<button class="chip chip--rm" data-restore="${id}">↩ ${esc(x.name.split(' (')[0].slice(0, 34))}</button>` : ''; }).join('')}</div></div>` : ''}
@@ -676,7 +697,7 @@
       const k = el.name; s[k] = el.value;
       if (k === 'origin') { s.religion = s.group = s.style = s.transport = s.airport = s.car = ''; s.extras = []; s.dest = []; s.ex = []; s.ad = []; s.mv = {}; s.ord = []; s.bl = s.ppl = s.fr = ''; }
       if (k === 'religion' && s.origin === 'outside') { s.airport = ''; s.extras = []; }
-      if (k === 'airport') s.extras = suggestExtras(s, s.religion === 'muslim');
+      if (k === 'airport') s.extras = suggestExtras(ctx.P, s, !!faithOf(ctx.P) && s.religion === 'muslim').slice(0, Math.max(0, Math.floor(((s.days || 0) - 3) / 3))); // about 3 days per extra region
       const keepY = scrollY; rerender(); scrollTo(0, keepY);
       if (k !== 'origin') { const r = document.getElementById('planResult'); if (r) setTimeout(() => r.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100); }
     }));
