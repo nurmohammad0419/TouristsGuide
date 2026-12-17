@@ -41,7 +41,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612180800'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612180900'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -375,7 +375,7 @@
   const GL_STYLE = 'https://tiles.openfreemap.org/styles/liberty';
   const GL_ATTR = '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
   const OSM_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
-  const EN_LABEL = ['coalesce', ['get', 'name:en'], ['get', 'name:latin'], ['get', 'name']];
+  const EN_LABEL = ['coalesce', ['get', 'name:en'], ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']];
   let glReady = null;
   function loadExt(src) {
     return new Promise((resolve) => {
@@ -397,17 +397,18 @@
     return glReady;
   }
   function addBaseLayer(map) {
-    let done = false;
-    const osm = () => { if (done) return; done = true; L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: OSM_ATTR, className: 'tiles' }).addTo(map); };
+    let base = null; // 'gl' or 'osm' once chosen
+    const osm = () => { if (base === 'osm') return; base = 'osm'; L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: OSM_ATTR, className: 'tiles' }).addTo(map); };
     loadGL().then((ok) => {
-      if (done || !map.getContainer().isConnected) return;
+      if (base || !map.getContainer().isConnected) return;
       if (!ok) return osm();
-      let gl;
+      let gl = null; let loaded = false; let tid = 0;
+      const drop = () => { if (loaded || base === 'osm') return; clearTimeout(tid); try { if (gl) map.removeLayer(gl); } catch (_) { /* gone */ } base = null; osm(); };
       try {
-        gl = L.maplibreGL({ style: GL_STYLE, attribution: GL_ATTR }).addTo(map);
+        gl = L.maplibreGL({ style: GL_STYLE, attributionControl: { customAttribution: GL_ATTR } }).addTo(map);
+        base = 'gl';
         const box = gl.getContainer && gl.getContainer(); if (box) box.classList.add('tiles');
         const m = gl.getMaplibreMap();
-        let loaded = false;
         const english = () => {
           try {
             (m.getStyle().layers || []).forEach((ly) => {
@@ -417,11 +418,12 @@
             });
           } catch (_) { /* keep the style's own labels */ }
         };
-        m.on('style.load', () => { loaded = true; english(); });
-        if (m.isStyleLoaded && m.isStyleLoaded()) { loaded = true; english(); }
-        m.on('error', () => { if (loaded || done) return; try { map.removeLayer(gl); } catch (_) { /* gone */ } osm(); });
-        done = true;
-      } catch (_) { if (gl) { try { map.removeLayer(gl); } catch (e) { /* gone */ } } osm(); }
+        const ready = () => { if (loaded) return; loaded = true; clearTimeout(tid); english(); };
+        m.on('style.load', ready);
+        if (m.isStyleLoaded && m.isStyleLoaded()) ready();
+        m.on('error', drop);
+        tid = setTimeout(drop, 10000); // style never arrived: use the plain tiles
+      } catch (_) { drop(); }
     });
   }
   let maps = [];
@@ -837,7 +839,7 @@
     if (!s._lite) return;
     try {
       const lang = store.countries[cid + ':' + state.lang] ? state.lang : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612180800`);
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612180900`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {

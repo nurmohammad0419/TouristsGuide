@@ -984,3 +984,44 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
   .pguide__item summary { list-style: none; }
   .pday__note, .pday__prayer { break-inside: avoid; }
 }
+
+/* ===== Trip Planner: formal travel itinerary (printed PDF, visa / immigration) ===== */
+.pdoc { display: none; }
+.pdoc--show { display: block; margin: 0 0 22px; padding: 28px; border-radius: var(--radius); background: #fff; color: #111; border: 1px solid var(--border); box-shadow: var(--shadow); overflow-x: auto; }
+.pdoc__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 12px; border-bottom: 3px solid #1c2a4a; }
+.pdoc__brand img { height: 30px; width: auto; display: block; }
+.pdoc__brand span { display: block; margin-top: 6px; font-size: 9.5pt; color: #444; }
+.pdoc__ttl { text-align: right; }
+.pdoc__ttl b { display: block; font-size: 14pt; letter-spacing: .08em; text-transform: uppercase; color: #1c2a4a; }
+.pdoc__ttl span { font-size: 9.5pt; color: #444; }
+.pdoc h1 { font-family: var(--font-serif); font-size: 20pt; margin: 18px 0 2px; color: #111; }
+.pdoc__sub { margin: 0 0 6px; color: #333; font-size: 10.5pt; }
+.pdoc h2 { font-size: 11.5pt; text-transform: uppercase; letter-spacing: .06em; color: #1c2a4a; margin: 18px 0 6px; padding-bottom: 4px; border-bottom: 1px solid #bbb; }
+.pdoc table { width: 100%; border-collapse: collapse; font-size: 10pt; color: #111; }
+.pdoc th, .pdoc td { text-align: left; vertical-align: top; padding: 6px 8px; border: 1px solid #c9c9c9; }
+.pdoc thead th { background: #eef1f6; font-weight: 700; }
+.pdoc__kv th { width: 32%; background: #f6f7f9; font-weight: 600; }
+.pdoc__pp { color: #333; white-space: nowrap; }
+.pdoc__pp::before { content: ' · '; }
+.pdoc__days td:first-child, .pdoc__days th:first-child { width: 6%; text-align: center; }
+.pdoc__days td:nth-child(2) { white-space: nowrap; }
+.pdoc tr { break-inside: avoid; }
+.pdoc__note { margin: 16px 0 0; padding: 10px 12px; border: 1px solid #c9c9c9; background: #f6f7f9; font-size: 9pt; color: #333; }
+.pdocform summary { cursor: pointer; list-style-position: inside; }
+.pdocform summary b { font-size: 1rem; }
+.pdocform summary small { display: block; color: var(--muted); font-size: .85rem; margin: 4px 0 0 1.2em; }
+.pdocform__body { margin-top: 14px; }
+.pdocform__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
+.pdocform .field { display: grid; gap: 4px; }
+.pdocform .field span { font-size: .8rem; color: var(--text-2); }
+.pdocform input, .pdocform textarea { width: 100%; font: inherit; font-size: .92rem; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); resize: vertical; }
+.pdocform .btn-row { margin-top: 12px; flex-wrap: wrap; }
+.presult > .pdocform { margin-bottom: 18px; }
+@media (max-width: 640px) { .pdocform__grid { grid-template-columns: 1fr; } .pdoc--show { padding: 16px; } .pdoc__head { flex-direction: column; align-items: flex-start; } .pdoc__ttl { text-align: left; } }
+@media print {
+  .no-print, .pdocform { display: none !important; }
+  .pdoc { display: block !important; margin: 0; padding: 0; border: 0; box-shadow: none; background: #fff; break-after: page; }
+  body.print-doc .presult > :not(.pdoc) { display: none !important; }
+  body.print-doc .pdoc { break-after: auto; }
+  .pdoc thead th, .pdoc__kv th, .pdoc__note { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

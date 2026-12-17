@@ -718,7 +718,7 @@
           <p class="hero__sub reveal">${t('plan.subtitle')}</p>
         </div>
       </section>
-      ${(ctx.CFG.countries.find((c) => c.id === cid) || {}).umrah ? `<section class="section section--tight"><div class="container"><div class="callout umrah-cta">🕋 ${esc(t('plan.umrahCta'))} <a class="btn btn--sm btn--primary" href="/${cid}/umrah/">${esc(t('plan.umrahBtn'))}</a></div></div></section>` : ''}
+      ${(ctx.CFG.countries.find((c) => c.id === cid) || {}).umrah ? `<section class="section section--tight no-print"><div class="container"><div class="callout umrah-cta">🕋 ${esc(t('plan.umrahCta'))} <a class="btn btn--sm btn--primary" href="/${cid}/umrah/">${esc(t('plan.umrahBtn'))}</a></div></div></section>` : ''}
       <section class="section"><div class="container" id="plannerRoot">${fallback}</div></section>`;
     return { title: `${t('nav.plan')} — ${data.name} — GoSpotGuide`, description: fitMeta(t('plan.metaDescription', { country: data.name, regions: rlabLower(data, true) })), html };
   }

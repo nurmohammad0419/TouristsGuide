@@ -555,6 +555,79 @@
     return out.length ? `<section class="pguide glass-card reveal"><h3>📖 Good to know</h3>${out.join('')}</section>` : '';
   }
 
+  /* ---------------- Formal travel itinerary (for the printed PDF) ----------------
+     A clean, official-looking summary for visa applications and immigration.
+     Names, passport numbers, flights and hotels are typed by the traveller, stay in
+     this browser tab only (sessionStorage) and never go into the share link. */
+  const docKey = (cid) => 'tg-doc-' + cid;
+  function getDoc(cid) { try { return JSON.parse(sessionStorage.getItem(docKey(cid)) || '{}') || {}; } catch (_) { return {}; } }
+  function setDoc(cid, d) { try { sessionStorage.setItem(docKey(cid), JSON.stringify(d)); } catch (_) { /* private mode */ } }
+  const lines = (v) => String(v || '').split(/\r?\n/).map((x) => x.trim()).filter(Boolean);
+  const firstSentence = (x) => { const v = String(x || '').trim(); const m = v.match(/^.*?[.!?](?=\s|$)/); return (m ? m[0] : v).replace(/[.!]$/, ''); };
+  const longDate = (d) => d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+
+  function docFormHtml(ctx, stayList) {
+    const { esc, cid } = ctx; const D = getDoc(cid); const H = D.hotels || {};
+    const cities = [...new Set(stayList.map((x) => x.city))];
+    return `<details class="pdocform glass-card reveal" id="planDoc">
+      <summary><b>📄 Travel itinerary for visa or immigration</b><small>Add names, flights and hotels (optional). They print at the top of your PDF.</small></summary>
+      <div class="pdocform__body">
+        <div class="pdocform__grid">
+          <label class="field field--area"><span>Traveller name(s), one per line, as in the passport</span><textarea rows="2" data-doc="names" autocomplete="off">${esc(D.names || '')}</textarea></label>
+          <label class="field field--area"><span>Passport number(s), same order (optional)</span><textarea rows="2" data-doc="passports" autocomplete="off">${esc(D.passports || '')}</textarea></label>
+          <label class="field"><span>Arrival flight (optional), e.g. SV 106, 14:30</span><input type="text" data-doc="inFlight" value="${esc(D.inFlight || '')}" autocomplete="off"></label>
+          <label class="field"><span>Departure flight (optional)</span><input type="text" data-doc="outFlight" value="${esc(D.outFlight || '')}" autocomplete="off"></label>
+          <label class="field"><span>Phone or email (optional)</span><input type="text" data-doc="contact" value="${esc(D.contact || '')}" autocomplete="off"></label>
+        </div>
+        ${cities.length ? `<p class="psub">🏨 Where you will stay (optional: only if you have booked)</p><div class="pdocform__grid">${cities.map((c) => `<label class="field"><span>Hotel name and address in ${esc(c)}</span><input type="text" data-doc-hotel="${esc(c)}" value="${esc(H[c] || '')}" autocomplete="off"></label>`).join('')}</div>` : ''}
+        <p class="note">🔒 These details stay on this device only. They are not added to the share link and are not sent to us.</p>
+        <div class="btn-row"><button class="btn btn--primary btn--sm" data-plan-print-doc>📄 Print itinerary only</button><button class="btn btn--ghost btn--sm" data-plan-print-full>🖨️ Print itinerary + full plan</button><button class="btn btn--ghost btn--sm" data-doc-preview>👁 Preview</button><button class="btn btn--ghost btn--sm" data-doc-clear>Clear details</button></div>
+      </div>
+    </details>`;
+  }
+
+  function docHtml(ctx, s, days, stayList, umrah) {
+    const { P, data, esc, cid } = ctx; const D = getDoc(cid); const H = D.hotels || {};
+    const spot = (id) => data.spots.find((x) => x.id === id);
+    const names = lines(D.names), pass = lines(D.passports);
+    const outside = s.origin === 'outside';
+    const cities = []; days.forEach((d) => { if (!cities.length || cities[cities.length - 1] !== d.city) cities.push(d.city); });
+    const natName = outside && s.nat ? (P.countries.find((c) => c[0] === s.nat) || [])[1] : '';
+    const ap = outside && s.airport ? P.airports[s.airport] : null;
+    const mode = { car: 'Rental car', taxi: 'Taxi and ride-hailing', train: 'Trains and taxis' }[s.transport] || (s.origin === 'inside' && s.car === 'yes' ? 'Own car' : '');
+    const nights = Math.max(0, days.length - 1);
+    const kv = [];
+    if (names.length) kv.push([names.length > 1 ? 'Travellers' : 'Traveller', names.map((n, i) => esc(n) + (pass[i] ? ` <span class="pdoc__pp">Passport no. ${esc(pass[i])}</span>` : '')).join('<br>')]);
+    else if (pass.length) kv.push(['Passport no.', pass.map(esc).join('<br>')]);
+    if (natName) kv.push(['Nationality', esc(natName)]);
+    kv.push(['Number of travellers', String(names.length || people(s))]);
+    kv.push(['Purpose of visit', umrah ? 'Tourism and Umrah' : 'Tourism']);
+    kv.push([outside ? 'Arrival' : 'Trip starts', esc(longDate(s.fromDate)) + (ap ? ` · ${esc(ap.name)} (${esc(s.airport)})` : '') + (D.inFlight ? ` · Flight ${esc(D.inFlight)}` : '')]);
+    kv.push([outside ? 'Departure' : 'Trip ends', esc(longDate(s.toDate)) + (D.outFlight ? ` · Flight ${esc(D.outFlight)}` : '')]);
+    kv.push(['Length of stay', `${days.length} days, ${nights} night${nights === 1 ? '' : 's'}`]);
+    kv.push(['Cities', cities.map(esc).join(' → ')]);
+    if (mode) kv.push(['Travel within the country', mode]);
+    if (D.contact) kv.push(['Contact', esc(D.contact)]);
+    const anyHotel = stayList.some((st) => H[st.city]);
+    const dayPlan = (d) => d.items.map((it) => it.type === 'spot' ? (spot(it.id) ? esc(spot(it.id).name.split(' — ')[0]) : '') : it.type === 'free' ? 'Free time' : esc(firstSentence(it.text).split(' — ')[0])).filter(Boolean).join('; ');
+    const today = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    return `<section class="pdoc${ctx.docShow ? ' pdoc--show' : ''}">
+      <header class="pdoc__head"><div class="pdoc__brand"><img src="/assets/logo-navy.png" alt="GoSpotGuide"><span>gospotguide.com · Travel guides and trip planner</span></div>
+        <div class="pdoc__ttl"><b>Travel itinerary</b><span>Prepared on ${esc(today)}</span></div></header>
+      <h1>Trip to ${esc(data.name)}</h1>
+      <p class="pdoc__sub">${esc(longDate(s.fromDate))} to ${esc(longDate(s.toDate))}</p>
+      <h2>Traveller and trip details</h2>
+      <table class="pdoc__kv"><tbody>${kv.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('')}</tbody></table>
+      ${stayList.length ? `<h2>Accommodation</h2>
+      <table class="pdoc__tbl"><thead><tr><th>City</th><th>Check-in</th><th>Check-out</th><th>Nights</th>${anyHotel ? '<th>Hotel and address</th>' : ''}</tr></thead><tbody>
+        ${stayList.map((st) => `<tr><td>${esc(st.city)}</td><td>${esc(longDate(st.from))}</td><td>${esc(longDate(st.to))}</td><td>${st.nights}</td>${anyHotel ? `<td>${H[st.city] ? esc(H[st.city]) : '—'}</td>` : ''}</tr>`).join('')}</tbody></table>` : ''}
+      <h2>Day-by-day itinerary</h2>
+      <table class="pdoc__tbl pdoc__days"><thead><tr><th>Day</th><th>Date</th><th>City</th><th>Planned activities</th><th>Overnight</th></tr></thead><tbody>
+        ${days.map((d, i) => `<tr><td>${d.n}</td><td>${esc(longDate(d.date))}</td><td>${esc(d.city)}</td><td>${dayPlan(d)}</td><td>${i < days.length - 1 ? (H[d.city] ? esc(H[d.city].split(',')[0]) : esc(d.city)) : (outside ? 'Departure' : 'Return home')}</td></tr>`).join('')}</tbody></table>
+      <p class="pdoc__note">This itinerary was prepared by the traveller with the GoSpotGuide trip planner (gospotguide.com). It shows planned travel only. It is not a booking confirmation, ticket, visa or official document. Names, flights and hotels are as entered by the traveller.</p>
+    </section>`;
+  }
+
   function mapHtml(ctx, days) {
     if (!ctx.L) return '';
     const n = days.filter((d) => d.items.some((i) => i.type === 'spot')).length;
@@ -932,17 +1005,20 @@
     if (s.origin === 'inside' && s.car === 'no' && MT.noCar) tips.push(tx(MT.noCar));
     (P.tips || []).forEach((x) => tips.push(tx(x)));
 
+    ctx.docRender = () => docHtml(ctx, s, days, stayList, umrah);
     return `
       <section class="presult" id="planResult">
+        ${docHtml(ctx, s, days, stayList, umrah)}
         <div class="presult__head reveal">
           <div><span class="eyebrow">${t('plan.yourPlan')}</span><h2>${s.days} ${t('plan.daysIn')} ${esc(data.name)}</h2>
             <p class="muted">${fmtDate(s.fromDate)} → ${fmtDate(s.toDate)} · ${t('plan.' + s.group)} · ${t('plan.' + s.style)} · ${allSpots.length} ${t('common.spots')}</p></div>
-          <div class="btn-row">${G ? `<button class="btn btn--ghost btn--sm" data-plan-save>⭐ ${t('plan.g.save')}</button>` : ''}<button class="btn btn--ghost btn--sm" data-plan-copy>${icon.share} ${t('common.copyLink')}</button><a class="btn btn--ghost btn--sm" data-plan-whatsapp href="#" target="_blank" rel="noopener">💬 ${t('plan.whatsapp')}</a><button class="btn btn--primary btn--sm" data-plan-print>🖨️ ${t('plan.print')}</button></div><p class="pprint-help" data-plan-print-help hidden>${t('plan.printHelp')}</p>
+          <div class="btn-row">${G ? `<button class="btn btn--ghost btn--sm" data-plan-save>⭐ ${t('plan.g.save')}</button>` : ''}<button class="btn btn--ghost btn--sm" data-plan-copy>${icon.share} ${t('common.copyLink')}</button><a class="btn btn--ghost btn--sm" data-plan-whatsapp href="#" target="_blank" rel="noopener">💬 ${t('plan.whatsapp')}</a><button class="btn btn--ghost btn--sm" data-plan-doc>📄 Visa itinerary</button><button class="btn btn--primary btn--sm" data-plan-print>🖨️ ${t('plan.print')}</button></div><p class="pprint-help" data-plan-print-help hidden>${t('plan.printHelp')}</p>
         </div>
         <div class="pstats reveal">
           <div><b>${s.days}</b><span>${t('plan.statDays')}</span></div><div><b>${allSpots.length}</b><span>${t('plan.statSpots')}</span></div><div><b>${cities.length}</b><span>${t('plan.statCities')}</span></div><div><b>${bookings.length}</b><span>${t('plan.statBookings')}</span></div>
         </div>
         <div class="proute reveal">${cities.map((c, i) => `<span class="proute__stop"><i>${i + 1}</i>${esc(c)}</span>`).join('<span class="proute__arrow">→</span>')}</div>
+        ${docFormHtml(ctx, stayList)}
         ${G ? mapHtml(ctx, days) : ''}
         <p class="pnote reveal">💡 ${t('plan.editHint')}</p>
         <div class="presult__grid">
@@ -1034,16 +1110,41 @@
     }));
     // A map problem must never break the plan itself
     try { bindMap(ctx, root); } catch (e) { const m = root.querySelector('.pmap'); if (m) m.hidden = true; ctx.map = null; }
-    const pr = root.querySelector('[data-plan-print]');
-    if (pr) pr.addEventListener('click', () => {
+    // Print: the formal itinerary prints first; "itinerary only" hides the rest
+    const doPrint = (onlyDoc) => {
       root.querySelectorAll('.pguide details').forEach((x) => { x.open = true; });
+      const pd = root.querySelector('.pdoc'); if (pd && ctx.docRender) pd.outerHTML = ctx.docRender();
+      document.body.classList.toggle('print-doc', !!onlyDoc);
+      const off = () => { document.body.classList.remove('print-doc'); window.removeEventListener('afterprint', off); };
+      if (onlyDoc) window.addEventListener('afterprint', off);
       // Built-in browsers inside apps (WhatsApp, Facebook, Gmail...) ignore window.print().
       // If no print dialog starts, show how to print from Safari or Chrome instead.
       let started = false; const mark = () => { started = true; };
       window.addEventListener('beforeprint', mark);
       try { window.print(); } catch (e) { /* not supported here */ }
       setTimeout(() => { window.removeEventListener('beforeprint', mark); const help = root.querySelector('[data-plan-print-help]'); if (!started && help) help.hidden = false; }, 1500);
-    });
+    };
+    const pr = root.querySelector('[data-plan-print]');
+    if (pr) pr.addEventListener('click', () => doPrint(false));
+    const pf = root.querySelector('[data-plan-print-full]');
+    if (pf) pf.addEventListener('click', () => doPrint(false));
+    const pdo = root.querySelector('[data-plan-print-doc]');
+    if (pdo) pdo.addEventListener('click', () => doPrint(true));
+    const docBtn = root.querySelector('[data-plan-doc]');
+    if (docBtn) docBtn.addEventListener('click', () => { const f = root.querySelector('#planDoc'); if (f) { f.open = true; f.scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
+    // Itinerary details: saved in this tab only; the printed sheet updates as you type
+    const saveDoc = () => {
+      const D = getDoc(ctx.cid); D.hotels = D.hotels || {};
+      root.querySelectorAll('[data-doc]').forEach((el) => { D[el.dataset.doc] = el.value.slice(0, 400); });
+      root.querySelectorAll('[data-doc-hotel]').forEach((el) => { D.hotels[el.dataset.docHotel] = el.value.slice(0, 200); });
+      setDoc(ctx.cid, D);
+      const pd = root.querySelector('.pdoc'); if (pd && ctx.docRender) pd.outerHTML = ctx.docRender();
+    };
+    root.querySelectorAll('[data-doc], [data-doc-hotel]').forEach((el) => el.addEventListener('input', saveDoc));
+    const pv2 = root.querySelector('[data-doc-preview]');
+    if (pv2) pv2.addEventListener('click', () => { ctx.docShow = !ctx.docShow; const pd = root.querySelector('.pdoc'); if (pd) { pd.classList.toggle('pdoc--show', ctx.docShow); if (ctx.docShow) pd.scrollIntoView({ behavior: 'smooth', block: 'start' }); } pv2.textContent = ctx.docShow ? '👁 Hide preview' : '👁 Preview'; });
+    const dc = root.querySelector('[data-doc-clear]');
+    if (dc) dc.addEventListener('click', () => { root.querySelectorAll('[data-doc], [data-doc-hotel]').forEach((el) => { el.value = ''; }); setDoc(ctx.cid, {}); saveDoc(); ctx.toast('Details cleared'); });
     const wa = root.querySelector('[data-plan-whatsapp]');
     if (wa) wa.addEventListener('click', (e) => {
       e.preventDefault();
