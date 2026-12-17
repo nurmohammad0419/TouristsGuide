@@ -81,6 +81,25 @@
     if (d && `${d} ${place}`.length <= META_MAX) d = `${d} ${place}`;
     return fitMeta(d || (s.overview && s.overview[0]));
   }
+  /* SEO title for a spot page. Search results show about 60 characters, so the
+     parts are dropped in order until the title fits: the country first, then a
+     trailing list of component sites, e.g. "Heritage Villages of X (A, B & C)".
+     The list goes only when the name before it is a collective ("Villages of",
+     "Forts of") and no other spot starts with the same words; a bracket that
+     holds an alternative name is always kept. The name is never cut. */
+  const TITLE_MAX = 60;
+  const COLLECTIVE = /\b(Villages|Forts|Palaces|Museums|Stations|Houses|Wells|Springs|Mosques|Dams|Mounds|Sites|Zones|Landmarks|Ruins|Inscriptions)\b/;
+  function spotTitle(data, s) {
+    const brand = (n) => `${n} — GoSpotGuide`;
+    const withCountry = (n) => `${n} — ${data.name} — GoSpotGuide`;
+    if (withCountry(s.name).length <= TITLE_MAX) return withCountry(s.name);
+    if (brand(s.name).length <= TITLE_MAX) return brand(s.name);
+    const m = String(s.name).match(/^(.*\S)\s*\(([^()]*)\)$/);
+    if (m && /,| & /.test(m[2]) && COLLECTIVE.test(m[1]) && !data.spots.some((o) => o !== s && String(o.name).startsWith(m[1]))) {
+      return withCountry(m[1]).length <= TITLE_MAX ? withCountry(m[1]) : brand(m[1]);
+    }
+    return brand(s.name);
+  }
 
   function img(src, alt, cls, attrs, width) {
     cls = cls || ''; attrs = attrs || '';
@@ -654,7 +673,7 @@
           <div class="spot-grid">${nearby.map((n, i) => spotCard(ctx, cid, data, n.s, i, n.d)).join('')}</div>
         </div>
       </section>` : ''}`;
-    return { title: `${s.name} — ${data.name} — GoSpotGuide`, description: spotMeta(data, s, r), html };
+    return { title: spotTitle(data, s), description: spotMeta(data, s, r), html };
   }
 
   // Tour Plan page: the wizard itself is inherently interactive (user picks
