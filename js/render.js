@@ -88,6 +88,8 @@
      "Forts of") and no other spot starts with the same words; a bracket that
      holds an alternative name is always kept. The name is never cut. */
   const TITLE_MAX = 60;
+  // Reviewed exceptions: the bracket holds the attraction's own site names, so it stays.
+  const KEEP_FULL_TITLE = new Set(['al-bad-settlement-ruins', 'al-wajh-pre-islamic-coastal-ruins', 'ancient-dams-of-khaybar']);
   const COLLECTIVE = /\b(Villages|Forts|Palaces|Museums|Stations|Houses|Wells|Springs|Mosques|Dams|Mounds|Sites|Zones|Landmarks|Ruins|Inscriptions)\b/;
   function spotTitle(data, s) {
     const brand = (n) => `${n} — GoSpotGuide`;
@@ -95,7 +97,7 @@
     if (withCountry(s.name).length <= TITLE_MAX) return withCountry(s.name);
     if (brand(s.name).length <= TITLE_MAX) return brand(s.name);
     const m = String(s.name).match(/^(.*\S)\s*\(([^()]*)\)$/);
-    if (m && /,| & /.test(m[2]) && COLLECTIVE.test(m[1]) && !data.spots.some((o) => o !== s && String(o.name).startsWith(m[1]))) {
+    if (m && !KEEP_FULL_TITLE.has(s.id) && /,| & /.test(m[2]) && COLLECTIVE.test(m[1]) && !data.spots.some((o) => o !== s && String(o.name).startsWith(m[1]))) {
       return withCountry(m[1]).length <= TITLE_MAX ? withCountry(m[1]) : brand(m[1]);
     }
     return brand(s.name);
