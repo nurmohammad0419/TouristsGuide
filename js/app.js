@@ -38,7 +38,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612171830'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612172130'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -225,7 +225,7 @@
   }
 
   /* ---------------- PROVINCE ---------------- */
-  function bindProvince(cid, data, r) {
+  function bindProvince(cid, data, r, restore) {
     const ctx = makeCtx();
     const cards = $$('.district-card--clickable');
     if (cards.length) {
@@ -242,9 +242,10 @@
       const close = () => {
         if (drawer) { drawer.remove(); drawer = null; }
         if (openCard) { openCard.classList.remove('district-card--selected'); openCard = null; }
+        setViewState({ district: null });
       };
       cards.forEach((card) => {
-        const activate = () => {
+        const activate = (quiet) => {
           const reopening = card === openCard;
           close();
           if (reopening) return;
@@ -263,11 +264,19 @@
           // scroll happens to re-trigger it), which left the top/first
           // district card's drawer permanently invisible (opacity: 0).
           drawer.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
-          drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          // Remember the open governorate on this history entry, so going back
+          // from one of its spots opens it again.
+          setViewState({ district: card.dataset.district });
+          if (quiet !== true) drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         };
+        card._open = activate;
         card.addEventListener('click', activate);
         card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(); } });
       });
+      if (restore && restore.district) {
+        const c = cards.find((x) => x.dataset.district === restore.district);
+        if (c) c._open(true);
+      }
     }
     // Large provinces render only the first page of spots server-side (see
     // PROVINCE_SPOT_PAGE in render.js) to keep the initial HTML small enough
@@ -277,6 +286,7 @@
     const moreBtn = document.getElementById('provinceLoadMore');
     if (moreBtn) {
       moreBtn.addEventListener('click', () => {
+        setViewState({ more: true });
         const grid = document.getElementById('provinceSpotGrid');
         const shown = +moreBtn.dataset.shown || 0;
         const all = data.spots.filter((s) => s.region === moreBtn.dataset.region);
@@ -288,6 +298,7 @@
         // rely on IntersectionObserver for cards appended by a direct click.
         Array.from(grid.children).slice(before).forEach((el) => el.classList.add('in'));
       });
+      if (restore && restore.more) moreBtn.click();
     }
   }
 
@@ -612,9 +623,24 @@
   // Pre-rendered pages at that exact path still exist (built by
   // tools/build.js), so direct loads, reloads and crawlers all get real HTML
   // without depending on this handler running first.
-  function navigateTo(path) {
+  // Each history entry keeps how its page looked (scroll position, open
+  // governorate), so Back returns to the same place instead of the top.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  function setViewState(patch) {
+    try { history.replaceState(Object.assign({}, history.state, patch), ''); } catch (_) {}
+  }
+  let scrollSaveTimer = null;
+  function saveScrollSoon() {
+    clearTimeout(scrollSaveTimer);
+    scrollSaveTimer = setTimeout(() => setViewState({ y: Math.round(scrollY) }), 200);
+  }
+  function navigateTo(path, viaCrumb) {
+    clearTimeout(scrollSaveTimer);
+    setViewState({ y: Math.round(scrollY) });
     if (location.pathname + location.search === path) { route(); return; }
-    history.pushState(null, '', path);
+    // A breadcrumb link to the page we just came from works like Back.
+    if (viaCrumb && history.state && history.state.from === path) { history.back(); return; }
+    history.pushState({ from: location.pathname + location.search }, '', path);
     route();
   }
   let pendingJump = null;
@@ -634,7 +660,7 @@
       const a = e.target.closest('a[href]');
       if (a && a.target !== '_blank' && !a.hasAttribute('download') && a.origin === location.origin && !/^#/.test(a.getAttribute('href'))) {
         e.preventDefault();
-        navigateTo(a.pathname + a.search);
+        navigateTo(a.pathname + a.search, !!a.closest('.crumbs'));
         document.body.classList.remove('menu-open');
       }
     }
@@ -677,6 +703,7 @@
       const h = document.documentElement.scrollHeight - innerHeight;
       $('#scrollProgress').style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
       setNav();
+      saveScrollSoon();
       $('#toTop').classList.toggle('show', scrollY > 800);
       document.body.classList.remove('menu-open');
       const bg = $('.hero__img'); if (bg && scrollY < innerHeight) bg.style.transform = `translateY(${scrollY * 0.3}px) scale(1.08)`;
@@ -699,10 +726,12 @@
   // the page is redrawn with that data, show it at once and keep the scroll.
   let firstRoute = true;
   let hydrating = false;
+  let popped = false;
+  let restoring = null;
   function mount(app, title, html) {
     document.title = title;
     app.innerHTML = html;
-    if (hydrating) $$('#app .reveal').forEach((el) => el.classList.add('in'));
+    if (hydrating || restoring) $$('#app .reveal').forEach((el) => el.classList.add('in'));
     else window.scrollTo(0, 0);
   }
   // Long text for one spot (overview, history, how to get there, tips) lives
@@ -711,7 +740,7 @@
     if (!s._lite) return;
     try {
       const lang = store.countries[cid + ':' + state.lang] ? state.lang : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612171830`);
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612172130`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {
@@ -727,6 +756,9 @@
     maps.forEach((m) => m.remove()); maps = [];
     const app = $('#app');
     hydrating = firstRoute && !!app.firstElementChild && !app.querySelector(':scope > .loader');
+    const st = history.state;
+    restoring = (popped || firstRoute) && st && (st.y != null || st.district || st.more) ? st : null;
+    popped = false;
     firstRoute = false;
     const parts = location.pathname.replace(/^\/|\/$/g, '').split('/').filter(Boolean);
     try {
@@ -755,7 +787,7 @@
           const r = data.regions.find((x) => x.id === parts[1]);
           const { title, html } = TG_RENDER.renderProvince(ctx, cid, data, r);
           mount(app, title, html); observeReveal();
-          bindProvince(cid, data, r);
+          bindProvince(cid, data, r, restoring);
         } else if (parts[1]) {
           const s = data.spots.find((x) => x.id === parts[1]); if (!s) throw new Error('notfound');
           await loadSpotDetail(cid, s);
@@ -778,6 +810,12 @@
     }
     $$('#navLinks a').forEach((a) => a.classList.toggle('active', !a.dataset.jump && (location.pathname + '/').startsWith(a.getAttribute('href')) && (a.getAttribute('href') !== '/' || parts.length === 0)));
     observeReveal();
+    if (restoring && restoring.y != null) {
+      const y = restoring.y;
+      window.scrollTo(0, y);
+      requestAnimationFrame(() => { if (Math.abs(scrollY - y) > 2) window.scrollTo(0, y); });
+    }
+    restoring = null;
     setNav();
     if (typeof gtag === 'function') {
       gtag('event', 'page_view', { page_title: document.title, page_location: location.href, page_path: location.pathname + location.search });
@@ -785,7 +823,7 @@
     if (pendingJump) { const j = pendingJump; pendingJump = null; setTimeout(() => jump(j), 120); }
   }
 
-  window.addEventListener('popstate', route);
+  window.addEventListener('popstate', () => { clearTimeout(scrollSaveTimer); popped = true; route(); });
   observeReveal(); // show the pre-rendered page straight away
   route();
 })();
