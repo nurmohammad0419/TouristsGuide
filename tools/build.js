@@ -212,12 +212,49 @@ function buildRobots() {
   writeFile('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 }
 
+/* ---------------- Photos the site actually uses ----------------
+ * assets/photos also holds the original JPGs that tools/optimize-images.js
+ * converted to WebP. Nothing links to them, so they are kept in the repo but
+ * not deployed. A photo is kept in dist/ when its path appears in any source
+ * file (data/, js/, css/, i18n/, index.html), and so is its "-sm" version,
+ * because img() in render.js/app.js derives name-sm.<ext> from name.<ext> for
+ * cards, search, map popups and the planner. Only unreferenced .jpg/.jpeg
+ * files are left out; every other file is copied as before. */
+function referencedPhotos() {
+  const texts = [];
+  const walk = (p) => {
+    if (!fs.existsSync(p)) return;
+    if (fs.statSync(p).isDirectory()) fs.readdirSync(p).forEach((f) => walk(path.join(p, f)));
+    else if (/\.(js|json|css|html|webmanifest)$/i.test(p)) texts.push(fs.readFileSync(p, 'utf8'));
+  };
+  ['index.html', 'data', 'js', 'css', 'i18n'].forEach((d) => walk(path.join(ROOT, d)));
+  const refs = new Set();
+  texts.join('\n').replace(/assets\/photos\/[^"'`\s)<>]+?\.(?:jpe?g|webp|png|gif|avif)/gi, (m) => {
+    refs.add(m);
+    if (!/-sm\.[a-z]+$/i.test(m)) refs.add(m.replace(/\.([a-z]+)$/i, '-sm.$1'));
+    return m;
+  });
+  return refs;
+}
+
 function copyStaticDirs() {
+  const refs = referencedPhotos();
+  let skipped = 0, skippedBytes = 0;
+  const keep = (src) => {
+    const rel = path.relative(ROOT, src).split(path.sep).join('/');
+    if (!rel.startsWith('assets/photos/') || !/\.jpe?g$/i.test(rel) || refs.has(rel)) return true;
+    skipped++; skippedBytes += fs.statSync(src).size;
+    return false;
+  };
   ['css', 'js', 'assets', 'data', 'i18n', 'CNAME'].forEach((name) => {
     const src = path.join(ROOT, name);
     if (!fs.existsSync(src)) return;
-    fs.cpSync(src, path.join(DIST, name), { recursive: true });
+    fs.cpSync(src, path.join(DIST, name), { recursive: true, filter: name === 'assets' ? keep : undefined });
   });
+  console.log(`  photos: left out ${skipped} unreferenced JPG originals (${(skippedBytes / 1e6).toFixed(1)} MB); they stay in assets/photos/`);
+  // Safety net: every referenced local photo that exists in the repo must exist in dist/.
+  const missing = [...refs].filter((r) => fs.existsSync(path.join(ROOT, r)) && !fs.existsSync(path.join(DIST, r)));
+  if (missing.length) console.warn(`  WARNING: ${missing.length} referenced photos are missing from dist/: ${missing.slice(0, 10).join(', ')}`);
 }
 
 /* ---------------- Lighter country data for the live site ----------------

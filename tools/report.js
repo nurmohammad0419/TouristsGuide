@@ -272,7 +272,11 @@ live.forEach((c) => {
   const unused = files.map((p) => path.relative(ROOT, p).split(path.sep).join('/')).filter((p) => !photoRefs.has(p) && !extra.includes(p));
   const bytes = unused.reduce((a, p) => a + fs.statSync(path.join(ROOT, p)).size, 0);
   const byExt = unused.reduce((a, p) => { const e = path.extname(p).slice(1).toLowerCase(); a[e] = (a[e] || 0) + 1; return a; }, {});
-  if (unused.length) add('WARN', 'images-unused', 'all', `${unused.length} files in assets/photos are not referenced (${(bytes / 1e6).toFixed(1)} MB; ${Object.entries(byExt).map(([e, n]) => `${n} .${e}`).join(', ')}); they are still copied into dist/ and deployed: ${unused.join(', ')}`, { file: 'assets/photos/' });
+  // tools/build.js leaves unreferenced JPGs out of dist/; say whether any unused file still gets deployed.
+  const hasDist = fs.existsSync(path.join(DIST, 'index.html'));
+  const deployed = hasDist ? unused.filter((p) => fs.existsSync(path.join(DIST, p))) : [];
+  const where = !hasDist ? 'build first to see which of them get deployed' : deployed.length ? `${deployed.length} of them are still copied into dist/ and deployed` : 'none of them are copied into dist/';
+  if (unused.length) add(deployed.length ? 'WARN' : 'INFO', 'images-unused', 'all', `${unused.length} files in assets/photos are not referenced (${(bytes / 1e6).toFixed(1)} MB; ${Object.entries(byExt).map(([e, n]) => `${n} .${e}`).join(', ')}); ${where}: ${unused.join(', ')}`, { file: 'assets/photos/' });
 })();
 
 /* ---------- Internal links in the built site ---------- */

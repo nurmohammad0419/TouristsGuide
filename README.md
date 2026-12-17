@@ -78,6 +78,15 @@ hydrates on top of the same markup for maps, search, filters and the Tour
 Plan wizard. `dist/` is git-ignored — a fresh build runs on every deploy
 (see `.github/workflows/deploy.yml`).
 
+Photos: `assets/photos/` also keeps the original JPGs that
+`tools/optimize-images.js` converted to WebP. The build copies a photo into
+`dist/` only when its path appears in a source file (`data/`, `js/`, `css/`,
+`i18n/`, `index.html`), together with its `-sm` thumbnail, because the
+templates derive `name-sm.<ext>` from `name.<ext>`. Unreferenced `.jpg`/`.jpeg`
+files stay in the repo but are not deployed; every other file is copied as
+before. **If you add a photo, reference it in `media.js` (or another source
+file), or it won't be on the live site.**
+
 The Tour Plan wizard itself is inherently interactive (dates, group type,
 budget), so its static page pre-renders the hero plus a plain list of the
 country's itinerary clusters/spots for crawlers; the step-by-step wizard
@@ -117,7 +126,7 @@ only English exists today.
   - spots at identical coordinates, or within 50 m when one is marked approx (likely placeholders), as warnings. Exact points close together are info, because they are usually real neighbours;
   - spots without photos and spots with approximate coordinates, per region;
   - `meta.lastReviewed` and `admin.verifiedOn`: missing, unparseable, older than 12 months, or in the future. Also spots with `status: 'check'` and spots without any external reference;
-  - images: missing files, missing thumbs, non-WebP files, files over 400 KB, missing credit or license, and files in `assets/photos` that nothing references (they still get deployed);
+  - images: missing files, missing thumbs, non-WebP files, files over 400 KB, missing credit or license, and files in `assets/photos` that nothing references, and whether any of them still get deployed;
   - tickets: an empty price, "Required" shown next to an unconfirmed price, "Required" with no link or instructions, and "Not required" with a paid price;
   - UNESCO: spots flagged `unesco` but not linked from the list, list entries without a spot or pointing at an unflagged spot, duplicates, and the UNESCO stat against the list length;
   - after a build, every internal `href`/`src`, canonical, `og:url`/`og:image` and sitemap URL in `dist/` resolves to a real file, with no duplicate sitemap URLs.
