@@ -105,6 +105,22 @@ only English exists today.
   - that the file sits in a folder named after its registered country id;
   - the `admin` block: `unitLabel`, `verifiedOn` (YYYY-MM-DD), at least one source with a URL, and `disputed` entries pointing at real governorates. A country without an `admin` block gets a warning;
   - that the region and governorate stats, and this README's summary table, match the actual lists. An out-of-date spot count in the README is only a warning.
+- **Data quality report (report-only):**
+  ```bash
+  npm run build    # the link check reads dist/
+  npm run report   # or: node tools/report.js [--verbose] [--json <file>] [--no-links] [--strict]
+  ```
+  `tools/report.js` reads every live country and prints findings as ERROR (broken), WARN (probably wrong, needs a human look) or INFO (coverage facts), each with a `file:line` reference. It changes no files and is **not** part of `npm run validate` or `npm run build`, so it never blocks a deploy. It always exits 0, unless you pass `--strict`, which exits 1 when there are errors. It checks:
+  - coordinates inside the country's bounding box (boxes are set in `tools/report.js`), 0,0 points, and exact-looking coordinates with only one decimal place;
+  - URL collisions: a region id equal to a spot id, ids equal to reserved routes (`plan`), country ids equal to top-level pages, non-slug ids, and spot ids reused across countries (they would share `assets/photos/<id>/`);
+  - spots whose `city` matches a district of a different region, or no district at all, plus capitals listed as another region's governorate. The "Verification pending" entries are listed as info;
+  - spots at identical coordinates, or within 50 m when one is marked approx (likely placeholders), as warnings. Exact points close together are info, because they are usually real neighbours;
+  - spots without photos and spots with approximate coordinates, per region;
+  - `meta.lastReviewed` and `admin.verifiedOn`: missing, unparseable, older than 12 months, or in the future. Also spots with `status: 'check'` and spots without any external reference;
+  - images: missing files, missing thumbs, non-WebP files, files over 400 KB, missing credit or license, and files in `assets/photos` that nothing references (they still get deployed);
+  - tickets: an empty price, "Required" shown next to an unconfirmed price, "Required" with no link or instructions, and "Not required" with a paid price;
+  - UNESCO: spots flagged `unesco` but not linked from the list, list entries without a spot or pointing at an unflagged spot, duplicates, and the UNESCO stat against the list length;
+  - after a build, every internal `href`/`src`, canonical, `og:url`/`og:image` and sitemap URL in `dist/` resolves to a real file, with no duplicate sitemap URLs.
 - **Add a language:** copy `i18n/en.js` to `i18n/<code>.js` and translate it. Add the language to `languages` in `js/config.js` and a `<script>` tag in `index.html`. For translated content, create `data/<country>/<code>.js`. If that file is missing, the site falls back to English.
 
 ### Writing a country's plan.js
