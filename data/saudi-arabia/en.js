@@ -781,7 +781,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'wadi-disah', name: 'Wadi Al-Disah', nativeName: 'وادي الديسة',
-      region: 'tabuk', city: "Al-Bad', Al-Disah", categories: ['nature', 'archaeology'], featured: true,
+      region: 'tabuk', city: 'Duba, Al-Disah', categories: ['nature', 'archaeology'], featured: true,
       coords: [27.6319, 36.5506], wiki: 'https://en.wikipedia.org/wiki/Wadi_Al_Disah',
       tagline: '"Valley of Palm Trees" — a red sandstone canyon with springs, palms and Nabataean tombs.',
       overview: [
