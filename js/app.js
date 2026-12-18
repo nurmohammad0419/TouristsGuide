@@ -396,7 +396,23 @@
     })();
     return glReady;
   }
+  // Runs fn once el is close to the screen, so a map further down the page
+  // costs nothing (no MapLibre download, no tiles, no WebGL) until the
+  // visitor scrolls towards it. Without IntersectionObserver it runs at once.
+  function whenNear(el, fn) {
+    if (!('IntersectionObserver' in window)) { fn(); return null; }
+    const io = new IntersectionObserver((ents) => {
+      if (!ents.some((e) => e.isIntersecting)) return;
+      io.disconnect(); fn();
+    }, { rootMargin: '600px 0px' });
+    io.observe(el);
+    return io;
+  }
   function addBaseLayer(map) {
+    const io = whenNear(map.getContainer(), () => addBaseLayerNow(map));
+    if (io) map.on('unload', () => io.disconnect()); // map removed before it was ever scrolled to
+  }
+  function addBaseLayerNow(map) {
     let base = null; // 'gl' or 'osm' once chosen
     const osm = () => { if (base === 'osm') return; base = 'osm'; L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: OSM_ATTR, className: 'tiles' }).addTo(map); };
     loadGL().then((ok) => {
