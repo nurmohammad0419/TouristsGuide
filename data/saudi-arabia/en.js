@@ -5355,7 +5355,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'king-fahad-dam-bisha', name: 'King Fahad Dam, Bisha', nativeName: 'سد الملك فهد — بيشة',
       region: 'asir', city: 'Bisha', categories: ['nature'],
-      approx: true, coords: [19.6500, 42.6000],
+      coords: [19.6976, 42.4889],
       tagline: 'One of Saudi Arabia\'s largest dams, with the country\'s biggest reservoir by capacity.',
       overview: ['King Fahad Dam is a gravity dam on Wadi Bisha, about 35 km south of Bisha city. It stands roughly 103 m tall with a reservoir capacity of about 325 million m³ — the largest storage capacity of any dam in Saudi Arabia — supplying irrigation, flood control and municipal water.'],
       history: ['Built 1986–1996/97; inaugurated in 1998. It was the country\'s tallest dam until Baysh Dam (106 m) was completed in 2009.'],
