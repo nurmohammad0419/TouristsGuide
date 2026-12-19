@@ -5314,11 +5314,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'During local festivals, or June – September', duration: '1 hour', dress: 'Modest clothes.', tips: ['Check for festival dates for the liveliest visit.']
     },
     {
-      id: 'shabana-park', name: 'Shabana Park, Balqarn', nativeName: 'متنزه شبانة',
+      id: 'shabana-park', name: 'Hol Shaibana Wild Park, Balqarn', nativeName: 'متنزه شبانة',
       region: 'asir', city: 'Balqarn', categories: ['nature'],
       coords: [19.5776, 41.9211],
       tagline: 'A shaded mountain park west of Sabt Al-Alaya in Balqarn Governorate.',
-      overview: ['Shabana is a mountain park in Balqarn Governorate, known for lush vegetation and natural shade, with basic visitor amenities including restrooms, seating areas and paved access roads.'],
+      overview: ['Hol Shaibana Wild Park (also known as Shabana or Shibana Park) is a mountain park in Balqarn Governorate, known for lush vegetation and natural shade, with basic visitor amenities including restrooms, seating areas and paved access roads.'],
       history: ['Developed as a shaded roadside stop in the Balqarn highlands.'], religious: null,
       highlights: ['Shaded mountain vegetation', 'Picnic areas'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -14397,7 +14397,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       hours: { summary: 'Daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Abha International (AHB)', road: 'Within Balqarn governorate.', transport: 'Car.' },
-      bestTime: 'June – September', duration: '1 hour', dress: 'Modest clothes.', tips: ['Combine with Shabana Park, also in Balqarn governorate.']
+      bestTime: 'June – September', duration: '1 hour', dress: 'Modest clothes.', tips: ['Combine with Hol Shaibana Wild Park, also in Balqarn governorate.']
     },
     {
       id: 'balqarn-heritage-museum', name: 'Balqarn Heritage Museum', nativeName: 'متحف بلقرن التراثي',
@@ -14411,7 +14411,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       hours: { summary: 'Visiting hours vary — check or call ahead', details: [], note: '' },
       tickets: { required: false, price: 'Often free or a small donation', how: ['Contact ahead where possible.'], links: [] },
       gettingThere: { airport: 'Abha International (AHB)', road: 'Within Balqarn governorate.', transport: 'Car.' },
-      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Modest clothes.', tips: ['Combine with Sabt Al-Alaya Heritage Village and Shabana Park.']
+      bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Modest clothes.', tips: ['Combine with Sabt Al-Alaya Heritage Village and Hol Shaibana Wild Park.']
     },
     {
       id: 'al-sidrah-mosque-balqarn', name: 'Al-Sidrah Historic Mosque, Balqarn', nativeName: 'مسجد السدرة التاريخي',
