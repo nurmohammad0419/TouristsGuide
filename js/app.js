@@ -177,7 +177,7 @@
       <div class="footer__col"><h4>${t('footer.more')}</h4><a href="/about/">${t('about.title')}</a><a href="/contact/">${t('legal.contact.title')}</a></div>
       ${links2.length ? `<div class="footer__col"><h4>${t('footer.useful')}</h4>${links2.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>` : ''}
       <div class="footer__bottom">
-        <span>© ${new Date().getFullYear()} GoSpotGuide · ${esc(t('footer.made'))}</span>
+        <span>© ${new Date().getFullYear()} GoSpotGuide. All rights reserved. · ${esc(t('footer.made'))}</span>
         <span class="footer__legal"><a href="/privacy/">${t('legal.privacy.title')}</a><a href="/terms/">${t('legal.terms.title')}</a><a href="/affiliate-disclosure/">${t('legal.affiliate.title')}</a></span>
         <span class="muted">${esc(t('common.photoCredit'))}</span>
       </div>`;
