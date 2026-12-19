@@ -1361,7 +1361,7 @@ TG.registerCountry('turkey', 'en', {
     {
       id: 'ihlara-valley', name: 'Ihlara Valley', nativeName: 'Ihlara Vadisi',
       region: 'central-anatolia', city: 'Güzelyurt, Aksaray', categories: ['nature', 'religious', 'heritage'],
-      coords: [38.2500, 34.3000], wiki: 'https://en.wikipedia.org/wiki/Ihlara_Valley',
+      coords: [38.2559, 34.3010], wiki: 'https://en.wikipedia.org/wiki/Ihlara_Valley',
       tagline: 'A green canyon with a river, poplar trees and painted churches in the cliffs.',
       overview: [
         'Ihlara is a 14 km gorge cut 100 m deep by the Melendiz river. A staircase of about 380 steps drops into it at the main entrance, and a shaded riverside path runs between walls honeycombed with rock-cut churches.',
@@ -1752,7 +1752,7 @@ TG.registerCountry('turkey', 'en', {
     {
       id: 'trabzon-hagia-sophia', name: 'Hagia Sophia of Trabzon', nativeName: 'Trabzon Ayasofya Camii',
       region: 'black-sea', city: 'Trabzon', categories: ['religious', 'heritage'], muslimSite: true,
-      coords: [41.0000, 39.6833], wiki: 'https://en.wikipedia.org/wiki/Hagia_Sophia,_Trabzon',
+      coords: [41.0031, 39.6961], wiki: 'https://en.wikipedia.org/wiki/Hagia_Sophia,_Trabzon',
       tagline: 'A 13th-century Byzantine church above the sea, with outstanding frescoes.',
       overview: [
         'Built by the Empire of Trebizond, this small cross-in-square church stands in a garden above the Black Sea. Its frescoes — a complete programme of the life of Christ — are among the finest late Byzantine painting to survive in Anatolia.',
@@ -1951,7 +1951,7 @@ TG.registerCountry('turkey', 'en', {
     {
       id: 'sanliurfa-balikligol', name: 'Şanlıurfa & Balıklıgöl', nativeName: 'Şanlıurfa ve Balıklıgöl',
       region: 'southeastern-anatolia', city: 'Şanlıurfa', categories: ['religious', 'heritage'], muslimSite: true, featured: true,
-      coords: [37.1500, 38.7875], wiki: 'https://en.wikipedia.org/wiki/Bal%C4%B1kl%C4%B1g%C3%B6l',
+      coords: [37.1477, 38.7845], wiki: 'https://en.wikipedia.org/wiki/Bal%C4%B1kl%C4%B1g%C3%B6l',
       tagline: 'The city of prophets, and the sacred carp pools of Abraham.',
       overview: [
         'Şanlıurfa — ancient Edessa, known simply as Urfa — is one of the oldest continuously inhabited cities on Earth and the most atmospheric in the south-east. At its heart is Balıklıgöl, a pool of sacred carp in a garden of mosques and arcades below the castle.',
