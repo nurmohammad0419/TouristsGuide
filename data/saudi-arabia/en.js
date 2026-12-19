@@ -568,7 +568,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'edge-of-the-world', name: 'Edge of the World (Jebel Fihrayn)', nativeName: 'حافة العالم',
       region: 'riyadh', city: 'Near Riyadh', categories: ['nature'], featured: true,
-      coords: [24.9533, 45.9906], wiki: 'https://en.wikipedia.org/wiki/Tuwaiq_Escarpment',
+      coords: [24.9475, 45.9910], wiki: 'https://en.wikipedia.org/wiki/Tuwaiq_Escarpment',
       tagline: 'Sheer 300 m cliffs on the Tuwaiq escarpment with endless views.',
       overview: [
         'Part of the 800 km Tuwaiq escarpment, the "Edge of the World" is a dramatic set of cliffs dropping some 300 m to an ancient seabed plain. On clear days the horizon seems endless — hence the name.',
@@ -2273,7 +2273,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-qasab', name: 'Al-Qasab Historic Village', nativeName: 'قرية القصب التاريخية',
       region: 'riyadh', city: 'Majmaah, Al-Qasab', categories: ['heritage'], approx: true,
-      coords: [25.3500, 45.6000],
+      approx: true, coords: [25.2957, 45.5234],
       tagline: 'A historic Najdi village about 150 km from Riyadh.',
       overview: ['Al-Qasab is a historic village roughly 150 km from Riyadh and one of the 16 stops of the Northern Route.'],
       history: ['The village is part of the string of old Najdi settlements of the Al-Washm area. Detailed history is not yet added.'],
@@ -2287,7 +2287,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-majmaah-marqab', name: "Al-Majma'ah: Al-Marqab (Munaikh) Fort", nativeName: 'قلعة المرقب (المنيخ) بالمجمعة',
       region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'], approx: true,
-      coords: [25.9040, 45.3500],
+      coords: [25.9017, 45.3344],
       tagline: "A restored hilltop fort overlooking Al-Majma'ah.",
       overview: [
         "Al-Marqab (also written Munikh or Munaikh) is a circular fort on Mount Munaikh, on the western side of Al-Majma'ah, with panoramic views over the town and farms. It now serves as the Al-Munikh Visitor Center, and the town also has a restored heritage village.",
@@ -10194,7 +10194,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-aflaj-mud-mosques', name: 'Historic Mud Mosques of Al-Aflaj', nativeName: 'المساجد الطينية التاريخية بالأفلاج',
       region: 'riyadh', city: 'Al-Aflaj', categories: ['heritage', 'religious'],
-      coords: [22.29, 46.63], wiki: '',
+      approx: true, coords: [22.2921, 46.7330], wiki: '',
       tagline: 'A handful of restored and ruined mud-brick mosques scattered through the oasis villages.',
       overview: [
         'Alongside its homes and palaces, Al-Aflaj preserves several small mud-brick mosques built in the same traditional Najdi style, some restored and still used, others left as quiet ruins.',
@@ -10216,7 +10216,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'bir-afif-al-oud', name: 'Bi\'r Afif Al-Oud (The Well That Named a City)', nativeName: 'بئر عفيف العود',
       region: 'riyadh', city: 'Afif', categories: ['heritage', 'archaeology'],
-      approx: true, coords: [23.91, 42.9203],
+      coords: [23.9173, 42.9290],
       tagline: 'The pre-Islamic well said to have given the town of Afif its name.',
       overview: [
         'Afif, a governorate roughly midway between Riyadh and Makkah in the "Aliyah Najd" (upper Najd) plateau, takes its name from this old well, Bi\'r Afif Al-Oud, which dates back to the Jahiliyyah (pre-Islamic) period.',
@@ -10238,7 +10238,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'afif-volcanic-hills', name: 'Volcanic Hills of Afif', nativeName: 'جبال عفيف البركانية',
       region: 'riyadh', city: 'Afif', categories: ['nature', 'heritage'],
-      coords: [23.7008, 43.1400], wiki: '',
+      approx: true, coords: [23.6756, 43.1304], wiki: '',
       tagline: 'Black and reddish volcanic hills with ancient wells hidden among them.',
       overview: [
         'Afif\'s desert is studded with striking volcanic hills (harrat) that rise abruptly from the plateau. Jabal Al-Mardamah, south-east of the town, is a large hill of black volcanic rock with an old water well and the "Darat Al-Mardamah" basin at its foot.',
@@ -10284,7 +10284,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'king-abdulaziz-park-afif', name: 'King Abdulaziz Park, Afif', nativeName: 'حديقة الملك عبدالعزيز',
       region: 'riyadh', city: 'Afif', categories: ['nature'],
-      approx: true, coords: [23.91, 42.9203],
+      coords: [23.9207, 42.9418],
       tagline: 'Afif\'s main family park, with walking paths and picnic spots.',
       overview: [
         'King Abdulaziz Park, on King Abdulaziz Road in Afif, is the town\'s principal public park — a shaded green space with walking paths and picnic areas used by local families, especially in the cooler evening hours.',
@@ -10370,7 +10370,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'safaqah-paleolithic-site', name: 'Safaqah Paleolithic Site', nativeName: 'صفاقة',
       region: 'riyadh', city: 'Al-Dawadmi', categories: ['archaeology'],
-      approx: true, coords: [24.3, 44.55], wiki: '',
+      coords: [24.3482, 44.5187], wiki: '',
       tagline: 'A rare Stone Age site where thousands of ancient tools, up to 300,000 years old, have been found.',
       overview: [
         'Safaqah, south-east of Al Dawadmi, is one of Saudi Arabia\'s most significant Paleolithic sites, where archaeologists have recovered thousands of stone tools estimated at roughly 250,000–300,000 years old.',
@@ -10458,7 +10458,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'wadi-mawan-canyon', name: 'Wadi Mawan, Qasr Mawan & Hidden Canyon', nativeName: 'وادي ماوان وقصوره والوادي المخفي',
       region: 'riyadh', city: 'Al-Dilam', categories: ['nature', 'heritage'],
-      approx: true, coords: [23.95, 47.05], wiki: '',
+      coords: [23.9100, 46.9417], wiki: '',
       tagline: 'A valley flowing off the Tuwaiq escarpment, with two old forts and a hidden canyon for hiking.',
       overview: [
         'Wadi Mawan, west of Al-Dilam, is a valley descending from the Tuwaiq mountain escarpment, with marked hiking trails and two historic stone-and-mud forts known as Qasr Mawan standing at points along it.',
@@ -10671,7 +10671,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'burj-al-ruqaybah', name: 'Burj Al-Ruqaybah (Watchtower)', nativeName: 'برج الرقيبة',
       region: 'riyadh', city: 'Al Dirah, Al-Quway\'iyah', categories: ['heritage'],
-      approx: true, coords: [24.07, 45.27], wiki: '',
+      coords: [24.0540, 45.2574], wiki: '',
       tagline: 'An 11th-Hijri-century stone watchtower that once guarded the old town and its caravan routes.',
       overview: [
         'Burj Al-Ruqaybah is an 8-metre stone watchtower built in the 11th Hijri century (roughly the 17th–18th century CE) on a hilltop above Al Dirah, with clear sightlines over the old town of Al-Quway\'iyah and the caravan routes passing through it.',
@@ -10884,7 +10884,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-atwa-tombs-petrified-forest', name: 'Al-Atwa Tombs & Petrified Forest Ruins', nativeName: 'مقابر الأطواء وآثار الغابة الحجرية',
       region: 'riyadh', city: 'Al-Atwa, Al-Sulayyil', categories: ['archaeology'],
-      approx: true, coords: [20.3, 45.6], wiki: '',
+      coords: [20.4275, 45.5980], wiki: '',
       tagline: 'Ancient tombs in Al-Sulayyil town and, further south, Neolithic settlement traces beside a petrified forest.',
       overview: [
         'Al-Atwa Archaeological Tombs, in the Al-Atwa quarter of Al-Sulayyil, is an ancient burial ground associated with the historic "Bani Al-Asfar" community.',
@@ -10948,7 +10948,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'dhurma-heritage-houses-museums', name: 'Heritage Houses & Museums of Old Dhurma', nativeName: 'بيوت ومتاحف ضرماء التراثية',
       region: 'riyadh', city: 'Dhurma', categories: ['heritage'],
-      approx: true, coords: [24.6173, 46.2256], wiki: '',
+      approx: true, coords: [24.6096, 46.1234], wiki: '',
       tagline: 'A restored old village, a vintage-car museum and a heritage house preserving Dhurma\'s past.',
       overview: [
         'Old Dhurma\'s historical village preserves traditional mud houses built in classic Najdi style, giving a sense of how the town looked before modern development.',
@@ -10969,7 +10969,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-manjour-trail', name: 'Al Manjour Trail (Tuwaiq Escarpment)', nativeName: 'درب المنجور',
       region: 'riyadh', city: 'Dhurma', categories: ['nature', 'heritage'],
-      approx: true, coords: [24.63, 46.18], wiki: '',
+      coords: [24.6958, 46.1954], wiki: '',
       tagline: 'A historic hiking path climbing the Tuwaiq escarpment above Dhurma valley.',
       overview: [
         'Al Manjour Trail is a historic path that climbs the Tuwaiq escarpment overlooking Dhurma\'s valley, long used by local residents moving between the valley floor and the plateau above.',
@@ -11222,7 +11222,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'qattar-alshebah', name: 'Qattar Alshebah (Jabal Al-Qattar)', nativeName: 'قطار الشعبة (جبل القطار)',
       region: 'riyadh', city: 'Huraymila', categories: ['nature', 'heritage'],
-      approx: true, coords: [25.09, 46.07], wiki: '',
+      approx: true, coords: [25.1688, 46.0880], wiki: '',
       tagline: 'A mountain with historic caves and natural water springs.',
       overview: [
         'Qattar Alshebah, also known as Jabal Al-Qattar, is a historic and natural landmark in Huraymila featuring mountain caves and natural water springs, making it both a scenic and historically interesting stop.',
@@ -11511,7 +11511,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-jeraisy-castle', name: 'Al-Jeraisy Castle', nativeName: 'قلعة الجريسي',
       region: 'riyadh', city: 'Thadig', categories: ['heritage'],
-      approx: true, coords: [25.2794, 45.8707], wiki: '',
+      coords: [25.1627, 45.8077], wiki: '',
       tagline: 'An ancient castle predating the Third Saudi State.',
       overview: [
         'Al-Jeraisy Castle, in Thadig governorate, is an old mud fortress dating from before the founding of the Third Saudi State (the modern Kingdom of Saudi Arabia, unified in 1932), making it one of the older surviving structures in the area.',
@@ -11552,7 +11552,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-safrat-inscriptions-bilad-wusta', name: 'Al-Safrat Rock Inscriptions & Al-Bilad Al-Wusta Village', nativeName: 'نقوش الصفرات وقرية البلاد الوسطى',
       region: 'riyadh', city: 'Al-Safrat, Thadig', categories: ['archaeology', 'heritage'],
-      approx: true, coords: [25.25, 45.8], wiki: '',
+      approx: true, coords: [25.4178, 46.0516], wiki: '',
       tagline: 'Ancient mountain inscriptions beside a farm-ringed traditional village.',
       overview: [
         'Al-Safrat preserves ancient inscriptions carved into the surrounding mountains, while nearby Al-Bilad Al-Wusta is a traditional heritage village surrounded by farms, together offering a picture of both ancient and more recent settlement in this part of Thadig governorate.',
@@ -11593,7 +11593,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'qasr-barzan', name: 'King Abdulaziz Palace (Qasr Barzan / Al-Shuyukh)', nativeName: 'قصر الملك عبدالعزيز (قصر برزان)',
       region: 'riyadh', city: 'Wadi ad-Dawasir', categories: ['heritage'],
-      approx: true, coords: [20.475, 44.779], wiki: '',
+      coords: [20.4740, 44.7906], wiki: '',
       tagline: 'A four-towered Najdi seat of government built on King Abdulaziz\'s orders (1911–1916).',
       overview: [
         'Qasr Barzan, also called Qasr Al-Shuyukh, is a historic four-towered governance centre built between 1911 and 1916 (1329–1334 Hijri) on the orders of King Abdulaziz Al Saud, standing between Al-Khamasin and Al-Lidam.',
@@ -11696,7 +11696,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-uyaynah-al-jubaylah', name: 'Al-Uyaynah & Al-Jubaylah', nativeName: 'العيينة والجبيلة',
       region: 'riyadh', city: 'Diriyah', categories: ['heritage', 'religious'],
-      approx: true, coords: [24.80, 46.58], wiki: 'https://en.wikipedia.org/wiki/Al-Uyaynah',
+      approx: true, coords: [24.9053, 46.3914], wiki: 'https://en.wikipedia.org/wiki/Al-Uyaynah',
       tagline: 'The birthplace of Sheikh Muhammad ibn Abd al-Wahhab, upstream from Diriyah on Wadi Hanifa.',
       overview: [
         'Al-Uyaynah and Al-Jubaylah are old oasis settlements on Wadi Hanifa, within Diriyah governorate and a short drive upstream from At-Turaif, with historic mud-brick houses and palm gardens of their own.',
@@ -12079,7 +12079,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-ghatghat-hijrah', name: 'Al-Ghatghat Historic Hijrah', nativeName: 'الغطغط',
       region: 'riyadh', city: 'Al-Muzahmiyya', categories: ['heritage'],
-      approx: true, coords: [24.55, 46.10], wiki: '',
+      coords: [24.4761, 46.2333], wiki: '',
       tagline: 'A 1913 Ikhwan settlement — the Otaibah tribe\'s first hijrah, and the second in the Third Saudi State.',
       overview: ['Al-Ghatghat is a historic hijrah (settlement) founded in 1913, within Al-Muzahmiyya governorate. It was the first hijrah of the Otaibah tribe and the second hijrah established in the history of the Third Saudi State.'],
       history: [
@@ -12362,7 +12362,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'historical-harmah', name: 'Historical Harmah', nativeName: 'بلدة حرمة التاريخية',
       region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
-      approx: true, coords: [25.95, 45.30], wiki: '',
+      approx: true, coords: [25.9246, 45.3318], wiki: '',
       tagline: 'An roughly 800-year-old town with gypsum-decorated houses and its own historic market.',
       overview: [
         "Harmah, adjoining Al-Majma'ah, is a historic town roughly 800 years old, with gypsum-decorated mud houses and its own traditional market, Qaysariyah Harmah.",
@@ -12400,7 +12400,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'old-hawtat-sudair', name: 'Old Hawtat Sudair', nativeName: 'حوطة سدير القديمة',
       region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
-      approx: true, coords: [25.55, 45.60], wiki: '',
+      approx: true, coords: [25.5977, 45.6179], wiki: '',
       tagline: 'One of the main historic centres of the Sudair region, with an old mud-brick quarter.',
       overview: ["Old Hawtat Sudair is one of the principal historic centres of the wider Sudair region, preserving an old mud-brick residential quarter."],
       history: ['As one of Sudair\'s main historic towns, Hawtat Sudair sits alongside Jalajil, Rawdat Sudair and Audat Sudair as part of the region\'s network of old Najdi settlements, within Al-Majma\'ah governorate.'],
@@ -12416,7 +12416,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'tumair-old-town', name: 'Tumair Old Town', nativeName: 'تمير القديمة',
       region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
-      approx: true, coords: [25.95, 45.75], wiki: '',
+      approx: true, coords: [25.7044, 45.8677], wiki: '',
       tagline: 'An old oasis settlement in the east of Al-Majma\'ah governorate.',
       overview: ['Tumair is a historic oasis town in the eastern part of Al-Majma\'ah governorate, preserving an old settlement core around its traditional palm oasis.'],
       history: ["Like other oasis towns of the Sudair and Majma'ah area, Tumair's old settlement grew up around a reliable water source supporting palm cultivation in an otherwise arid landscape."],
