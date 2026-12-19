@@ -2736,7 +2736,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'tabuk', city: 'Haql', categories: ['coast', 'heritage'], featured: true,
       status: 'check',
       notice: 'Access to this site may currently be restricted, but this has not been confirmed. Please check the latest status locally before travelling. We will update this page once the status is confirmed.',
-      approx: true, coords: [28.7800, 34.7900],
+      coords: [28.8824, 34.8275],
       tagline: 'A rusting 1949 cargo ship stranded on a coral reef in turquoise Gulf of Aqaba waters.',
       overview: [
         'The Georgios G — known locally as the "Saudi Titanic" or Safinat Haql (the Haql ship) — is a partially submerged British-built cargo ship resting on a coral reef off the Gulf of Aqaba coast in Tabuk Province.',
@@ -3099,7 +3099,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'tapline-station-badnah', name: 'Tapline Pumping Station, Badnah (Arar)', nativeName: 'محطة التابلاين في بدنة (عرعر)',
       region: 'northern-borders', city: 'Arar', categories: ['heritage', 'modern'], featured: true,
-      approx: true, coords: [30.9753, 41.0381],
+      coords: [30.9933, 41.0034],
       tagline: 'Saudi Arabia\'s first officially registered industrial heritage site.',
       overview: [
         'Built in the early 1950s, the Tapline pumping station at Badnah, just outside Arar, is recognized as Saudi Arabia\'s first officially registered industrial heritage site — a landmark recognition of the Trans-Arabian Pipeline\'s role in the kingdom\'s modern development.',
@@ -7287,7 +7287,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'souq-al-sabt-baljurashi', name: 'Saturday Market (Souq Al-Sabt), Baljurashi', nativeName: 'سوق السبت',
       region: 'bahah', city: 'Baljurashi', categories: ['heritage'], featured: true,
-      approx: true, coords: [19.8650, 41.5650],
+      coords: [19.8601, 41.5602],
       tagline: 'A century-old weekly market for honey, ghee, dates and antique copperware.',
       overview: ['The Saturday Market in Baljurashi Governorate dates back more than a century and is one of the most famous traditional markets in Al-Bahah Province. Vendors from across the region sell honey, ghee, fruit and vegetables, dates, basil and old copper utensils; Al-Bahah\'s wider honey trade (the region produces roughly 800 tonnes a year from about 125,000 hives) is celebrated annually at Al-Baha\'s International Honey Festival.', 'Dar Al-Souq, a historic commercial building in the same old market quarter, is a further reminder of Baljurashi\'s long history as a trading town.'],
       history: ['One of the oldest continuously-run weekly markets in Al-Bahah Province.'], religious: null,
