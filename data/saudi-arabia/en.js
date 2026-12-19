@@ -13940,7 +13940,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-salihiyah-heritage-village', name: 'Al-Salihiyah Heritage Village, Khamis Mushait', nativeName: 'قرية الصالحية التراثية',
       region: 'asir', city: 'Khamis Mushait', categories: ['heritage'],
-      coords: [18.2900, 42.7500],
+      coords: [18.2731, 42.7206],
       tagline: 'A preserved older quarter of stone houses within Khamis Mushait.',
       overview: ['Al-Salihiyah is one of Khamis Mushait\'s older residential quarters, where a cluster of traditional Asiri stone houses has been kept standing amid the city\'s modern growth, giving a sense of how the wider town looked before mid-20th-century expansion.'],
       history: ['As Khamis Mushait grew rapidly from the 1970s oil-era boom onward, older quarters like Al-Salihiyah were largely left in place rather than demolished, and are now valued as rare surviving fragments of the pre-modern town.'],
