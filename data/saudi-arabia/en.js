@@ -2465,7 +2465,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'abha-muftaha', name: 'Abha — Al-Muftaha Village & Green Mountain', nativeName: 'أبها — قرية المفتاحة',
       region: 'asir', city: 'Abha', categories: ['heritage', 'nature'],
-      coords: [18.2200, 42.5050], wiki: 'https://en.wikipedia.org/wiki/Abha',
+      coords: [18.2148, 42.4936], wiki: 'https://en.wikipedia.org/wiki/Abha',
       tagline: 'Abha\'s art village and its glowing mountain viewpoint.',
       overview: ['Al-Muftaha is a restored traditional quarter turned arts village with galleries and studios. Above the city, the Green Mountain (Jabal Al-Akhdar) is lit up at night and reached by road or cable car for city views.'],
       history: ['Abha, capital of Asir, sits at about 2,200 m. Al-Muftaha was revived in the late 1980s to support local artists.'],
@@ -2479,7 +2479,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'habala', name: 'Habala Hanging Village', nativeName: 'قرية الحبلة',
       region: 'asir', city: 'Abha', categories: ['heritage', 'nature'],
-      coords: [18.0400, 42.8600], wiki: 'https://en.wikipedia.org/wiki/Habala',
+      coords: [18.0354, 42.8724], wiki: 'https://en.wikipedia.org/wiki/Habala',
       tagline: 'A clifftop village once reached only by ropes.',
       overview: ['Habala ("rope") is a village perched on a cliff ledge about 300 m down a sheer escarpment. A cable car descends to the village with dramatic views.'],
       history: ['The Qahtani tribe settled here centuries ago to escape conflict; residents used ropes to climb up and down. The village is now a tourist attraction.'],
@@ -5073,7 +5073,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'abu-kheyal-park', name: 'Abu Kheyal Park, Abha', nativeName: 'حديقة أبو خيال',
       region: 'asir', city: 'Abha', categories: ['nature'],
-      approx: true, coords: [18.2250, 42.4970],
+      coords: [18.1999, 42.4996],
       tagline: 'A hilltop park above Abha with jacaranda trees and city views.',
       overview: ['A green hillside park overlooking Abha, with flower beds, lawns and walking trails. It is especially known for jacaranda trees that bloom purple in spring, alongside other perennial trees, and views over the city below.'],
       history: ['Part of Abha\'s network of hillside city parks.'], religious: null,
@@ -5086,7 +5086,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'art-street-abha', name: 'Art Street, Abha', nativeName: 'شارع الفن',
       region: 'asir', city: 'Abha', categories: ['modern'],
-      approx: true, coords: [18.2230, 42.5080],
+      coords: [18.2147, 42.4936],
       tagline: 'A mural-lined pedestrian street of cafés and galleries near Al-Muftaha.',
       overview: ['A free, open-air street in the Al-Muftaha area along King Khalid Road, decorated with colourful murals and lined with cafés, restaurants and kiosks serving traditional and international food.'],
       history: ['Developed in the Al-Muftaha area alongside Abha\'s wider push into arts and culture tourism.'], religious: null,
@@ -5113,7 +5113,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-raqdi-museum', name: 'Al-Raqdi Museum, Abha', nativeName: 'متحف الراقدي',
       region: 'asir', city: 'Abha', categories: ['heritage'],
-      approx: true, coords: [18.2180, 42.5060],
+      coords: [18.2044, 42.5051],
       tagline: 'A private collection of Asiri ceramics, textiles and everyday artefacts.',
       overview: ['A private museum founded by collector Mohammed Ali Al-Raqdi (established around 2006) to preserve Asiri heritage, with displays of ceramics, embroidered textiles, household implements and decorative art, in an exhibition space Al-Raqdi designed himself.'],
       history: ['Founded c. 2006.'],
@@ -5127,7 +5127,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'fog-walkway-abha', name: 'The Fog Walkway (Mamsha Al-Dabab)', nativeName: 'ممشى الضباب',
       region: 'asir', city: 'Abha', categories: ['nature'],
-      approx: true, coords: [18.1500, 42.4500],
+      coords: [18.1979, 42.5081],
       tagline: 'A mountaintop walkway above the clouds, overlooking the Tihama escarpment.',
       overview: ['An elevated promenade in the Al-Dabab ("fog") area, more than 2,400 m above sea level, overlooking the Tihama mountains. Fog frequently rolls through, giving the feeling of walking above the clouds. The walkway has green areas, playgrounds, seating and dining options; reported length varies between sources (roughly 600 m to several km).'],
       history: ['Built to let visitors experience the seasonal fog that regularly rolls over Asir\'s highland escarpment.'], religious: null,
@@ -5140,7 +5140,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-maqar-palace', name: 'Al-Maqar Palace (Heritage Civilization Palace Museum), Al-Namas', nativeName: 'قصر المقر — متحف قصر الحضارات',
       region: 'asir', city: 'Al-Namas', categories: ['heritage'],
-      approx: true, coords: [19.1200, 42.1300],
+      coords: [19.1177, 42.1193],
       tagline: 'An Andalusian-Islamic-style heritage palace and museum in Al-Namas.',
       overview: ['Al-Maqar Palace, also called the Palace of Civilizations, is a heritage palace-museum in Al-Namas Governorate, built in a mix of Andalusian and Islamic architectural styles. A small zoo with animals from the surrounding slopes sits on its western side.'],
       history: ['Sources differ on whether a separate collection of early Islamic manuscripts belongs to this palace or to a related "Al-Meger" museum in the same governorate — worth asking locally if manuscripts are the main draw for your visit.'],
@@ -5170,7 +5170,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'asir', city: 'Abha', categories: ['modern'],
       status: 'check',
       notice: 'Sky Village appears to run as a seasonal attraction (reported dates have varied by year) rather than a year-round fixture — confirm current opening dates before visiting.',
-      approx: true, coords: [18.2200, 42.5050],
+      coords: [18.2569, 42.4912],
       tagline: 'A seasonal mountaintop complex of cafés and viewpoints above Abha.',
       overview: ['Sky Village is a seasonal viewpoint complex on Abha\'s mountains, with a café zone of several coffee shops and a dedicated viewpoint/seating area overlooking the city and surrounding peaks.'],
       history: ['Run as a seasonal attraction, timed to Asir\'s cooler tourist seasons.'], religious: null,
@@ -5209,7 +5209,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'tandaha-dam', name: 'Tandaha Dam', nativeName: 'سد تنضحي',
       region: 'asir', city: 'Khamis Mushait', categories: ['nature'],
-      approx: true, coords: [18.3000, 42.9000],
+      coords: [18.3131, 42.8827],
       tagline: 'A reservoir park about 20 km east of Khamis Mushait, popular for walks and birdwatching.',
       overview: ['Tandaha Dam sits on Wadi Tandaha, a tributary of Wadi Bishah, east of Khamis Mushait. Reports give it a length of about 120 m, a height of about 24.5 m and a storage capacity of roughly 4.2 million m³. A road runs across the dam with lake views on both sides, and the surrounding wetland attracts birdlife.'],
       history: ['Built on Wadi Tandaha, a tributary of Wadi Bishah, as part of Saudi Arabia\'s regional water-storage network.'], religious: null,
@@ -5222,7 +5222,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'dalagan-park', name: 'Dalagan (Dalaghan) Park', nativeName: 'متنزه ضلغان',
       region: 'asir', city: 'Abha area', categories: ['nature'],
-      approx: true, coords: [18.0500, 42.6000],
+      coords: [18.1057, 42.7012],
       tagline: 'A large desert-nature park on the Abha–Al-Qara\'a road, known for cacti and rock engravings.',
       overview: ['Dalagan Park is a roughly 400-hectare desert nature park about 26–30 km from Abha, known for its wildlife, abundant cacti, trees linked to the water-rich Dalagan Valley, and rock formations with ancient engravings on its hills.'],
       history: ['Developed by the Asir National Park authority with added trees, roads and seating.'], religious: null,
@@ -5249,7 +5249,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'fatimah-aseeri-museum', name: "Fatimah's Museum of Aseeri Women's Heritage", nativeName: 'متحف فاطمة لتراث المرأة العسيرية',
       region: 'asir', city: 'Abha', categories: ['heritage'],
-      approx: true, coords: [18.2600, 42.4700],
+      coords: [18.1908, 42.5447],
       tagline: 'A museum of UNESCO-listed Al-Qatt Al-Asiri wall art, run by the artist\'s family.',
       overview: ['A museum on the outskirts of Abha dedicated to Asiri women\'s heritage, centred on Al-Qatt Al-Asiri — the colourful geometric wall-painting tradition inscribed on UNESCO\'s Intangible Cultural Heritage list in 2017. It displays traditional attire and silver ornaments, and offers hands-on Al-Qatt painting sessions.'],
       history: ['Established by artist Fatimah Faye\'e Alalmai; the museum is still run by her family.'],
@@ -5263,7 +5263,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'ottoman-bridge-abha', name: 'Ottoman Bridge, Abha', nativeName: 'الجسر العثماني',
       region: 'asir', city: 'Abha', categories: ['heritage'],
-      approx: true, coords: [18.2240, 42.5090],
+      coords: [18.2194, 42.4986],
       tagline: 'A stone arch bridge over the Abha riverbed, possibly the oldest bridge in Saudi Arabia.',
       overview: ['A stone bridge spanning the dry Wadi Abha riverbed, linking the historic Al-Bastah quarter with Adl Park. Built with the thick arches and pointed buttresses typical of Ottoman engineering, it is often cited as one of the oldest — possibly the oldest — bridges in Saudi Arabia.'],
       history: ['One source dates it to 1872 (1289 AH), from the late Ottoman period. Sources disagree on its exact dimensions (roughly 32–140 m long, about 6 m high).'],
@@ -5277,7 +5277,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'liwan-farm', name: 'Liwan Farm, Abha', nativeName: 'مزرعة ليوان',
       region: 'asir', city: 'Abha', categories: ['nature'],
-      approx: true, coords: [18.2000, 42.4500],
+      coords: [18.2633, 42.4711],
       tagline: 'A working farm and mud-house heritage site turned rural-tourism stop.',
       overview: ['Liwan Farm is a rural retreat on the outskirts of Abha, where a farm and a restored traditional mud house have been developed into a heritage tourism destination. Tickets typically include entry to a rural inn, a small heritage museum and a well called Bir Al-Zubrah.'],
       history: ['Part of a wider trend of Asir farms converting to rural tourism destinations.'], religious: null,
@@ -5303,7 +5303,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'ibn-adwan-village', name: 'Ibn Adwan Village, Billahmar', nativeName: 'قرية ابن عدوان',
       region: 'asir', city: 'Al-Majaridah, Billahmar', categories: ['heritage'],
-      approx: true, coords: [18.6338, 42.3241],
+      coords: [18.6327, 42.2413],
       tagline: 'A restored heritage village turned rural arts and festival hub.',
       overview: ['Ibn Adwan (Bin Adwan) Village, in the Billahmar area north of Abha, has been developed into a cultural hub hosting art shows and festivals, with the Mohammed bin Adwan Al-Ahmari Museum on site.'],
       history: ['Restored as part of a wider heritage-village revival programme in Asir.'], religious: null,
@@ -5316,7 +5316,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'shabana-park', name: 'Shabana Park, Balqarn', nativeName: 'متنزه شبانة',
       region: 'asir', city: 'Balqarn', categories: ['nature'],
-      approx: true, coords: [19.7000, 42.0000],
+      coords: [19.5776, 41.9211],
       tagline: 'A shaded mountain park west of Sabt Al-Alaya in Balqarn Governorate.',
       overview: ['Shabana is a mountain park in Balqarn Governorate, known for lush vegetation and natural shade, with basic visitor amenities including restrooms, seating areas and paved access roads.'],
       history: ['Developed as a shaded roadside stop in the Balqarn highlands.'], religious: null,
@@ -5342,7 +5342,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-birk-beaches', name: 'Al-Birk Beaches (Zahran & Al-Mahaji)', nativeName: 'شواطئ البرك',
       region: 'asir', city: 'Al-Birk', categories: ['coast'],
-      approx: true, coords: [18.3400, 41.5900],
+      approx: true, coords: [18.2040, 41.5262],
       tagline: 'Mangrove-fringed white-sand beaches and coral reefs on Asir\'s Red Sea coast.',
       overview: ['Al-Birk Governorate\'s coastline includes Zahran Beach, about 14 km north of the governorate centre and surrounded by mangroves, and Al-Mahaji Beach, about 18 km away, known for white sand and coral reefs popular with divers.'],
       history: ['The Al-Birk coast and islands are considered among the most pristine on the Saudi Red Sea.'], religious: null,
@@ -5371,7 +5371,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'asir', city: 'Bisha', categories: ['heritage'],
       status: 'check',
       notice: 'We found only limited, general sourcing for this village and market — location is approximate and we could not confirm current visitor access.',
-      approx: true, coords: [19.9742, 42.6054],
+      approx: true, coords: [19.9969, 42.5850],
       tagline: 'A roughly 400-year-old historic settlement and traditional market on Bisha\'s outskirts.',
       overview: ['Beni Omer is described as a roughly 400-year-old historic settlement on the outskirts of Bisha. Nimran Market is an old traditional market in the area, tied to the region\'s agricultural trade.'],
       history: ['Sources describe Beni Omer as about 400 years old; detailed visitor information is limited.'],
@@ -5385,7 +5385,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-moanis-village', name: 'Al-Moanis Village, Dhahran Al-Janoub', nativeName: 'قرية المعانس',
       region: 'asir', city: 'Dhahran Al-Janub', categories: ['heritage'],
-      approx: true, coords: [17.6208, 43.4571],
+      coords: [17.6514, 43.5342],
       tagline: 'A traditional multi-storey stone village on the edge of Wadi Al-Areen.',
       overview: ['Al-Moanis is a traditional village in Dhahran Al-Janoub Governorate, about 150 km south-east of Abha, known for its stone castles and forts — some up to six storeys high. It has an upper section called Haydan and a lower section called Dar Al-Arak, both on the edge of Wadi Al-Areen.'],
       history: ['One of several traditional stone-fort villages in Dhahran Al-Janoub Governorate.'], religious: null,
@@ -13891,7 +13891,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'khamis-mushait-historic-palaces', name: 'Historic Palaces of Khamis Mushait (Qasr Mishref, Qasr Khazim, Al-Zahran & Shaher Palaces)', nativeName: 'قصور خميس مشيط التاريخية',
       region: 'asir', city: 'Khamis Mushait', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [18.3057, 42.7278],
+      approx: true, coords: [18.2768, 42.7428],
       tagline: 'A cluster of fortified stone palaces from Khamis Mushait\'s tribal sheikhdom era.',
       overview: [
         'Khamis Mushait, Asir\'s second-largest city after Abha, takes its name from a historic Thursday (khamis) market once held at Mushait. Before the Saudi state extended its administration to the area in the 1920s, local affairs were run by tribal sheikhs of the Qahtan confederation, several of whom built fortified multi-storey stone residences that doubled as seats of authority and defensive strongholds — a handful survive today as protected heritage buildings.',
@@ -13909,7 +13909,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'khamis-mushait-heritage-museums', name: 'Heritage Museums of Khamis Mushait (Bin Afisan, Tawaruth Al-Ajdad & Madina Al-Jameel)', nativeName: 'متاحف خميس مشيط التراثية',
       region: 'asir', city: 'Khamis Mushait', categories: ['heritage'], approx: true,
-      coords: [18.3100, 42.7200],
+      approx: true, coords: [18.3378, 42.8399],
       tagline: 'Three private heritage museums preserving Asiri household life, crafts and local memory.',
       overview: [
         'Bin Afisan Heritage Museum is a family-run collection of traditional Asiri household items, farming tools, weapons and costumes, typical of the small private museums that have multiplied across Khamis Mushait as families work to preserve objects from before the city\'s rapid modernisation from the 1970s oil-era boom onward.',
@@ -13925,8 +13925,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-farzaa-mosque-museum', name: 'Al-Farzaa Mosque & Museum, Khamis Mushait', nativeName: 'مسجد ومتحف الفرزع',
-      region: 'asir', city: 'Khamis Mushait', categories: ['heritage', 'religious'], approx: true,
-      coords: [18.3000, 42.7400],
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage', 'religious'],
+      coords: [18.1413, 42.6586],
       tagline: 'An old neighbourhood mosque paired with a small heritage museum.',
       overview: ['Al-Farzaa combines one of Khamis Mushait\'s older neighbourhood mosques with an adjoining heritage museum, reflecting the common Asiri pattern of a mosque anchoring a historic quarter around which family homes, a market and now a small museum have grown up.'],
       history: ['Like many of Khamis Mushait\'s older mosques, Al-Farzaa dates from before the city\'s rapid post-1960s growth and has been kept as both an active place of worship and, through its attached museum, a point of local memory.'],
@@ -13939,8 +13939,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-salihiyah-heritage-village', name: 'Al-Salihiyah Heritage Village, Khamis Mushait', nativeName: 'قرية الصالحية التراثية',
-      region: 'asir', city: 'Khamis Mushait', categories: ['heritage'], approx: true,
-      coords: [18.2900, 42.7500],
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage'],
+      coords: [18.2965, 42.7578],
       tagline: 'A preserved older quarter of stone houses within Khamis Mushait.',
       overview: ['Al-Salihiyah is one of Khamis Mushait\'s older residential quarters, where a cluster of traditional Asiri stone houses has been kept standing amid the city\'s modern growth, giving a sense of how the wider town looked before mid-20th-century expansion.'],
       history: ['As Khamis Mushait grew rapidly from the 1970s oil-era boom onward, older quarters like Al-Salihiyah were largely left in place rather than demolished, and are now valued as rare surviving fragments of the pre-modern town.'],
@@ -13953,8 +13953,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'khamis-mushait-janbiya-market', name: 'Traditional Weapons & Janbiya Market, Al-Balad (Khamis Mushait)', nativeName: 'سوق الأسلحة والخناجر بالبلد',
-      region: 'asir', city: 'Khamis Mushait', categories: ['heritage'], approx: true,
-      coords: [18.3050, 42.7300],
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage'],
+      coords: [18.3073, 42.7293],
       tagline: 'A historic market quarter known for Asiri daggers (janbiya) and traditional weaponry.',
       overview: ['Al-Balad, Khamis Mushait\'s old market quarter, is known for its traditional weapons trade, especially the curved janbiya dagger worn as part of formal Asiri and wider southern Arabian dress. Silversmiths and leatherworkers in the market still make and repair daggers, belts and sheaths by hand.'],
       history: ['The janbiya trade reflects a tribal tradition across southern Arabia in which the dagger is worn as a mark of status and identity at weddings, festivals and formal occasions; Khamis Mushait\'s market grew into a regional centre for this craft thanks to the city\'s position as a trading hub for the wider Asir highlands.'],
@@ -13968,7 +13968,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'ahad-rafidah-historic-palaces', name: 'Historic Palaces of Ahad Rafidah (Al-Qaza\'a Palace & Sheikh Mohammed bin Aedh Abu Hatlah Palace)', nativeName: 'قصور أحد رفيدة التاريخية',
       region: 'asir', city: 'Ahad Rafidah', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [18.5000, 42.8000],
+      approx: true, coords: [18.1710, 42.8386],
       tagline: 'Two fortified stone palaces from Ahad Rafidah\'s pre-unification tribal era.',
       overview: [
         'Al-Qaza\'a Heritage Palace is a fortified multi-storey stone residence in Ahad Rafidah governorate, built in the tower-house style characteristic of highland Asir, with thick stone walls, small defensive window slits and a flat roof once used for observation.',
@@ -13985,7 +13985,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'ahad-rafidah-heritage-museums', name: 'Heritage Museums of Ahad Rafidah (Al-Qaza\'a Village, Lajwan, Al-Shayeb, Saad Mashhour & Al-Amriyah)', nativeName: 'متاحف أحد رفيدة التراثية',
       region: 'asir', city: 'Ahad Rafidah', categories: ['heritage'], approx: true,
-      coords: [18.4900, 42.8100],
+      approx: true, coords: [18.1734, 42.8091],
       tagline: 'Five small private museums preserving Ahad Rafidah\'s household life, crafts and local education history.',
       overview: [
         'Ahad Rafidah governorate has an unusually dense cluster of small, family-run heritage museums. The Al-Qaza\'a Village Heritage Museum and Lajwan Heritage Museum each gather inherited household objects, farming tools and traditional dress from villages across the governorate, in the same grassroots preservation spirit seen elsewhere in Asir.',
@@ -14002,7 +14002,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'sarat-ubaida-heritage-villages', name: 'Heritage Villages of Sarat Ubaida (Al-Khalaf, Al-Jahamah, Ahl Al-Hisn & Al-Raye Al-Alwan)', nativeName: 'قرى سراة عبيدة التراثية',
       region: 'asir', city: 'Sarat Ubaida', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [18.0800, 42.8800],
+      approx: true, coords: [17.9524, 43.1270],
       tagline: 'Four stone-built mountain villages from an under-documented corner of Asir.',
       overview: [
         'Sarat Ubaida, a highland governorate named for the Ubaida tribal branch of the wider Qahtan confederation, preserves several stone-built villages typical of Asir\'s Sarawat mountain architecture: terraced slopes, narrow stepped lanes and multi-storey tower-houses built for defence as much as shelter.',
@@ -14019,7 +14019,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'sarat-ubaida-historic-palaces-fort', name: 'Historic Palaces & Fort of Sarat Ubaida (Al-Rumeih Palace, Saad bin Muaid bin Dajam Palace & Mohammed bin Aboud Al-Hamid Fort)', nativeName: 'قصور وحصن سراة عبيدة',
       region: 'asir', city: 'Sarat Ubaida', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [18.0700, 42.9000],
+      approx: true, coords: [18.1140, 43.1071],
       tagline: 'Two fortified family palaces and a defensive fort from Sarat Ubaida\'s tribal era.',
       overview: [
         'Al-Rumeih Heritage Palace is a fortified stone residence built in the tower-house style common across inland Asir, serving its founding family as both home and stronghold.',
@@ -14035,8 +14035,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'thursday-market-sarat-ubaida', name: 'Thursday Market, Sarat Ubaida (Suq Al-Khamis / Khamis Ubaida)', nativeName: 'سوق الخميس بسراة عبيدة',
-      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage'], approx: true,
-      coords: [18.0750, 42.8900],
+      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage'],
+      coords: [18.0868, 43.1438],
       tagline: 'A traditional weekly market held on the same day for generations.',
       overview: ['Suq Al-Khamis (the "Thursday Market"), also known locally as Khamis Ubaida, is a traditional weekly market that has long served as the main trading point for villages across Sarat Ubaida governorate, where farmers, herders and craftspeople gathered to exchange produce, livestock and goods on a fixed weekly day.'],
       history: ['Fixed-day weekly markets named for their market day — a pattern repeated across Asir and wider Arabia, as in Khamis Mushait itself — were historically central to rural economic and social life, bringing together otherwise scattered mountain villages once a week.'],
@@ -14050,7 +14050,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'sarat-ubaida-heritage-museums', name: 'Heritage Museums of Sarat Ubaida (Bin Mu\'taq & Bin Duhaim)', nativeName: 'متاحف سراة عبيدة التراثية',
       region: 'asir', city: 'Sarat Ubaida', categories: ['heritage'], approx: true,
-      coords: [18.0900, 42.8700],
+      approx: true, coords: [18.1401, 42.9943],
       tagline: 'Two family-run museums of household life and crafts in Sarat Ubaida.',
       overview: ['Bin Mu\'taq Heritage Museum and Bin Duhaim Heritage Museum are small, family-founded collections of traditional Asiri household items, tools and costumes from villages across Sarat Ubaida, part of the same grassroots heritage-preservation movement seen across the wider governorate and Asir region.'],
       history: ['Like most of Asir\'s small private museums, these were established in recent decades by local families to prevent household objects and tools from being lost as the governorate modernised.'],
@@ -14063,8 +14063,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'old-al-harajah-heritage-village', name: 'Old Al-Harajah Heritage Village', nativeName: 'قرية الحرجة القديمة التراثية',
-      region: 'asir', city: 'Al-Harajah', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [18.1500, 42.6000],
+      region: 'asir', city: 'Al-Harajah', categories: ['heritage', 'archaeology'],
+      coords: [18.0112, 43.1192],
       tagline: 'A stone-built village preserving the pre-modern settlement of Al-Harajah governorate.',
       overview: ['Old Al-Harajah Heritage Village is a cluster of traditional multi-storey stone houses that made up the original settlement of what is now Al-Harajah governorate, one of Asir\'s smaller administrative districts, built in the tower-house style shared across the Sarawat highlands.'],
       history: ['As with most of inland Asir, the village\'s stone houses date from the tribal era before Saudi unification reached the area in the 1920s; residents gradually moved to newer housing through the later 20th century, leaving the old village as a preserved historical settlement.'],
