@@ -504,7 +504,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'alula-old-town', name: 'AlUla Old Town', nativeName: 'البلدة القديمة بالعلا',
       region: 'madinah', city: 'AlUla', categories: ['heritage'],
-      coords: [26.6100, 37.9230], wiki: 'https://en.wikipedia.org/wiki/Old_Town,_Al-Ula',
+      coords: [26.6254, 37.9148], wiki: 'https://en.wikipedia.org/wiki/Old_Town,_Al-Ula',
       tagline: 'A 900-year-old mud-brick town beneath a hilltop fortress.',
       overview: [
         'AlUla Old Town is a labyrinth of more than 900 mud-brick and stone houses and some 400 former shops, built tightly together along narrow lanes for defence and shade. Above it stands AlUla Fort — known locally as Musa bin Nusayr Castle after the early Umayyad commander — reached by more than 300 rock-cut steps to sweeping views over the oasis.',
@@ -840,7 +840,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'souq-twaheen', name: 'Souq Twaheen ("Windmill Souq"), Tabuk', nativeName: 'سوق الطواحين',
       region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
-      approx: true, coords: [28.3828, 36.5535],
+      coords: [28.3825, 36.5585],
       tagline: 'A decades-old traditional souq in Tabuk\'s old town, a gathering place for both city and Bedouin shoppers.',
       overview: ['Souq Twaheen is a long-standing traditional market in Tabuk\'s old town quarter (al-Balda al-Atiqa), described by local press as a historic landmark of the Tabuk region. Shops sell sadu weaving and tent/goat-hair house supplies, camel gear and horse saddles, swords and daggers, household items, coffee and tea utensils, and foods such as aqit, honey, ghee, groats, harees, flour, rice, coffee and cardamom.'],
       history: ['Has retained its position in Tabuk\'s old town for decades, historically also serving as a gathering place for news exchange between residents and travellers; part of the same old-quarter cluster as Tabuk Castle and the Al-Tawbah Mosque.'],
@@ -1161,7 +1161,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'tabuk', city: 'Tabuk, Kilwa', categories: ['archaeology', 'religious', 'heritage'],
       status: 'check',
       notice: 'Coordinates are approximate — sources disagree on the exact distance/direction from Tabuk city, and this site is deep within a protected desert reserve with no confirmed public access route. Confirm access with the King Salman Reserve authority before planning a visit.',
-      approx: true, coords: [29.6980, 37.5461], wiki: 'https://en.wikipedia.org/wiki/Kilwa_(Saudi_Arabia)',
+      approx: true, coords: [29.6999, 37.5334], wiki: 'https://en.wikipedia.org/wiki/Kilwa_(Saudi_Arabia)',
       tagline: 'A remote archaeological site in the King Salman Reserve with prehistoric rock art and the ruins of an early Christian monastery.',
       overview: ['Kilwa is an archaeological site deep in the hilly Tubayq region of Tabuk Province, inside the King Salman Royal Natural Reserve. Its rock surfaces carry prehistoric and Islamic-era engravings of ibex, cattle, human figures and geometric patterns.'],
       history: ['The site also preserves the remains of a monastery, church and chapel, most likely dating to the 7th–8th centuries CE, evidence of an early Christian community in the area; archaeological excavations took place in 2008–2010.'],
@@ -1189,7 +1189,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'qurayyah-archaeological-site', name: 'Qurayyah Archaeological Site', nativeName: 'موقع القريّة الأثري',
       region: 'tabuk', city: 'Tabuk', categories: ['archaeology'],
-      approx: true, coords: [28.7833, 36.0167],
+      approx: true, coords: [28.7833, 36.0000],
       tagline: 'A vast walled Bronze Age oasis — source of the famous Qurayyah Painted Ware pottery.',
       overview: ['Qurayyah is a roughly 750-acre walled desert oasis site north-west of Tabuk, one of the largest ancient walled oases on the Arabian Peninsula. Excavations have uncovered a fully preserved ancient pottery workshop with kilns, and the site is the source of "Qurayyah Painted Ware" (long called "Midianite Pottery"), traded as far as the southern Levant in the Late Bronze and Iron Ages.'],
       history: ['Painted pottery here dates back roughly 3,600 years, peaking in production around 3,200 years ago, with the latest examples from the 4th century BCE. Excavated by the Saudi Heritage Commission with the University of Vienna.'],
@@ -1370,7 +1370,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'thaniyat-al-wada', name: "Thaniyat Al-Wada' (The Farewell Pass)", nativeName: 'ثنية الوداع',
       region: 'madinah', city: 'Madinah', categories: ['religious', 'heritage'],
-      muslimSite: true, approx: true, coords: [24.4800, 39.6050],
+      muslimSite: true, coords: [24.5089, 39.6905],
       tagline: 'The hilltop pass where Madinah\'s residents welcomed and bid farewell to travellers — including the Prophet ﷺ himself.',
       overview: ['Thaniyat Al-Wada\' is a historic pass about 1 km from the Prophet\'s Mosque, on Madinah\'s old northern route toward Syria. It was traditionally where residents would see off departing travellers and welcome returning ones.'],
       history: ['Tradition holds that the Prophet ﷺ was welcomed here by the people of Madinah upon his arrival during the Hijrah, with the poem "Tala\'a al-badru alayna" ("The full moon has risen over us") recited in celebration — a poem still sung today at Islamic celebrations. A separate site of the same name on Madinah\'s southern route toward Makkah is also recorded in historical sources.'],
@@ -3051,7 +3051,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-emarah-palace-arar', name: 'Old Al-Emarah Palace (King Saud Palace), Arar', nativeName: 'قصر الإمارة القديم في عرعر',
       region: 'northern-borders', city: 'Arar', categories: ['heritage'], featured: true,
-      approx: true, coords: [30.9753, 41.0381],
+      coords: [30.9650, 41.0099],
       tagline: 'A cut-stone administrative palace built in the first years of King Saud\'s reign.',
       overview: [
         'The Old Al-Emarah Palace, also known as King Saud Palace, is Arar\'s historic seat of local government, built of cut stone in 1373 AH (1953–1954 CE) — right at the start of the reign of King Saud bin Abdulaziz, who succeeded his father King Abdulaziz (the founder of modern Saudi Arabia) in November 1953.',
@@ -3512,8 +3512,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'fayhaa-park-jeddah', name: 'Fayhaa Park, Jeddah', nativeName: 'حديقة الفيحاء',
-      region: 'makkah', city: 'Jeddah', categories: ['nature'], approx: true,
-      coords: [21.5003, 39.2150],
+      region: 'makkah', city: 'Jeddah', categories: ['nature'],
+      coords: [21.4978, 39.2187],
       tagline: 'A neighbourhood park popular for exercise and evening walks.',
       overview: ['Fayhaa Park is a community park in Jeddah\'s Al-Fayhaa district, with open space well suited to walking, jogging and casual exercise, used mainly by residents of the surrounding neighbourhoods.'],
       history: ['A district-level public park rather than a major tourist attraction, serving the Al-Fayhaa residential area.'],
@@ -3528,8 +3528,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'red-sea-museum', name: 'Red Sea Museum', nativeName: 'متحف البحر الأحمر',
-      region: 'makkah', city: 'Jeddah', categories: ['heritage', 'modern'], approx: true, featured: true,
-      coords: [21.4860, 39.1870],
+      region: 'makkah', city: 'Jeddah', categories: ['heritage', 'modern'], featured: true,
+      coords: [21.4834, 39.1829],
       tagline: 'Jeddah\'s restored sea gateway, now a museum of maritime and Hajj history.',
       overview: [
         'The Red Sea Museum occupies the restored Bab al-Bunt building in historic Al-Balad, built in 1866 as the sea gateway through which pilgrims and traders once entered Jeddah. It opened to the public on 6 December 2025.',
@@ -3682,7 +3682,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'tayebat-museum', name: 'Tayebat City Museum (Al Taybat International City)', nativeName: 'مدينة الطيبات العالمية للعلوم والمعرفة',
       region: 'makkah', city: 'Jeddah', categories: ['heritage', 'modern'], featured: true,
-      approx: true, coords: [21.5650, 39.1530],
+      coords: [21.5807, 39.1769],
       tagline: 'A vast Hijazi-style museum city with 60,000+ artefacts and 365 rooms.',
       overview: [
         'Tayebat City Museum — officially Al Taybat International City Museum of Science and Information — is a huge private heritage museum complex in Jeddah. It covers about 10,000 m² across 12 buildings and 365 rooms, all built in traditional Hijazi style.',
@@ -3862,8 +3862,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'jar-rock', name: 'Jar Rock (Jabal Jarrah)', nativeName: 'صخرة الجرة',
-      region: 'madinah', city: 'AlUla', categories: ['nature'], approx: true,
-      coords: [26.6890, 37.9820],
+      region: 'madinah', city: 'AlUla', categories: ['nature'],
+      coords: [26.6812, 37.9796],
       tagline: 'A sandstone outcrop eroded into the shape of a giant jar, near Elephant Rock.',
       overview: ['Jar Rock is a sandstone formation whose wind- and water-eroded opening resembles a giant jar or vessel, reached by a short hike from Elephant Rock across the valley and surrounding farmland.'],
       history: ['Like Elephant Rock, Jar Rock is a natural sandstone formation shaped by millions of years of erosion — not a man-made or archaeological site.'],
@@ -4206,8 +4206,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'dammam-regional-museum', name: 'Dammam Regional Museum', nativeName: 'متحف المنطقة الشرقية',
-      region: 'eastern', city: 'Dammam', categories: ['heritage', 'modern'], approx: true,
-      coords: [26.4500, 50.1000],
+      region: 'eastern', city: 'Dammam', categories: ['heritage', 'modern'],
+      coords: [26.3996, 50.1109],
       tagline: 'Archaeology and heritage of the Eastern Province, on the Dammam waterfront.',
       overview: ['The Dammam Regional Museum covers the archaeology, history and culture of the Eastern Province, including a heritage hall of artefacts, coins and pottery, located within the King Abdullah Park waterfront development.'],
       history: ['Development of the museum began with a cornerstone laid in 2011 as part of the King Abdullah Park waterfront project, bringing the region\'s archaeological and historical collections together in one purpose-built venue.'],
@@ -5399,7 +5399,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'buraydah-water-tower', name: 'Buraydah Water Tower', nativeName: 'خزان مياه بريدة',
       region: 'qassim', city: 'Buraidah', categories: ['modern'],
-      coords: [26.3550, 43.9800],
+      coords: [26.3534, 43.9554],
       tagline: 'A 66 m golf-ball-shaped reservoir with a rooftop lounge and city views.',
       overview: ['Buraydah Water Tower rises about 66 m, shaped like a golf ball, with roughly 60% of the structure used as an 8,000 m³ water tank. A rooftop lounge and restaurant sit above the tank, topped by a panoramic plaza overlooking the city — one of Buraydah\'s most recognisable landmarks.'],
       history: ['Used as a venue for national celebrations and as a summer festival focal point.'],
@@ -5509,7 +5509,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-awshaziyah-salt-lake', name: 'Al-Awshaziyah Salt Lake', nativeName: 'سبخة الأوشزية',
       region: 'qassim', city: 'Unaizah', categories: ['nature'],
-      approx: true, coords: [26.0900, 44.1100],
+      coords: [26.0205, 44.1480],
       tagline: 'The largest natural salt lake on the Arabian Peninsula, with summer salt harvesting.',
       overview: ['Al-Awshaziyah is a town about 10 km east of Unaizah, home to what is described as the largest natural salt lake on the Arabian Peninsula — a shallow basin roughly 10 km long and 3 km wide, crossed by a paved road. Winter rains fill the basin; by summer the water evaporates, leaving a layer of white salt that is harvested by hand in flooded shore-side basins.'],
       history: ['Historically nicknamed the "Salt Village" or "White Gold Mine"; described by early 20th-century travellers Ameen Al-Rihani and St. John Philby.'],
@@ -6464,7 +6464,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'hail-regional-museum', name: 'Hail Regional Museum', nativeName: 'متحف حائل الإقليمي',
       region: 'hail', city: 'Hail', categories: ['heritage'],
-      approx: true, coords: [27.5100, 41.6950],
+      coords: [27.4770, 41.6981],
       tagline: 'A regional museum covering Hail\'s geology, history and folk heritage.',
       overview: ['Hail Regional Museum, about 1,500 m² across several halls, covers the region\'s geology in one section and its history in the "Hail Through History" hall, with paintings, texts and historical photos, plus folk heritage displays — traditional industries, clothing, jewellery, cooking utensils and farm tools.'],
       history: ['Sources differ on the opening date (one source gives 1425 AH / c. 2004, another describes a post-1970s opening).'],
@@ -6491,7 +6491,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-naif-museum', name: 'Al-Naif Palace Archaeological Museum, Jubbah', nativeName: 'متحف قصر النايف الأثري',
       region: 'hail', city: 'Hail, Jubbah', categories: ['heritage'],
-      approx: true, coords: [28.0169, 40.9560],
+      coords: [28.0308, 40.9401],
       tagline: 'A palm-grove private museum of over 2,000 everyday artefacts, near the Jubbah rock art.',
       overview: ['Al-Naif Palace Archaeological Museum sits among Jubbah\'s palm groves, housed in a historic mud palace built in 1171 AH (1758 CE). Founded by Saud bin Nayef Al-Ramali Al-Shammari, its single-level building is divided into seven sections holding roughly 2,165 items, including bagpipes, sewing machines, copper tools and weaponry, set alongside gardens and the owner\'s residence.'],
       history: ['The palace building itself dates to 1171 AH (1758 CE); it was later converted into a museum by local collector Saud bin Nayef Al-Ramali Al-Shammari. A second private museum in Jubbah, Al-Ayyadah Heritage Museum, is an open-air heritage site built around mud houses more than 150 years old and an ancient well.'], religious: null,
@@ -6562,7 +6562,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'tuwarin-hatim-altai', name: 'Tuwarin — Hatim Al-Tai\'s Palace', nativeName: 'توارن — قصر حاتم الطائي',
       region: 'hail', city: 'Hail, Tuwarin', categories: ['heritage'], featured: true,
-      approx: true, coords: [27.7200, 41.5300],
+      coords: [27.5862, 41.4444],
       tagline: 'The Aja Mountains village tied to Arabia\'s legendary paragon of generosity.',
       overview: ['Tuwarin (also spelled Touran/Turan) is a village deep in the Aja Mountains north of Hail, traditionally held as the home, tomb and palace site of Hatim al-Tai, a 6th-century Tayy-tribe poet renowned across the Arab world as the ultimate symbol of generosity — the proverb "more generous than Hatim" is still used today. Local tradition identifies three separate sites here: the ruins of his house and palace in the valley, his hearth (a fireplace on a hilltop of Jabal Al-Samra where he reportedly kept a fire burning at night to guide travellers to a meal), and his grave, where he and members of his family are said to be buried.'],
       history: ['Hatim al-Tai is traditionally dated to around 578 CE (some sources give 605 CE); his story appears in the One Thousand and One Nights. These are oral/traditional attributions rather than confirmed archaeological identifications, but they are deeply embedded in local and wider Arab cultural memory.'],
@@ -6602,7 +6602,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-maghwa-park', name: 'Al-Maghwa State Park', nativeName: 'منتزه المغوى',
       region: 'hail', city: 'Hail', categories: ['nature'],
-      approx: true, coords: [27.6200, 41.5000],
+      coords: [27.5533, 41.6504],
       tagline: 'A mountain-ringed desert park in the Aja range, used for seasonal festivals.',
       overview: ['Al-Maghwa is a state park set among the Aja Mountains, combining desert stretches with greenery. It has hosted cultural events such as the Aja and Salma Festival run by the Ministry of Culture.'],
       history: ['Used by Saudi Arabia Ministry of Culture for regional festivals such as the Aja and Salma Festival.'], religious: null,
@@ -6952,7 +6952,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-qassar-heritage-village', name: 'Al-Qassar Heritage Village, Farasan Island', nativeName: 'قرية القصار التراثية',
       region: 'jazan', city: 'Farasan', categories: ['heritage'], featured: true,
-      approx: true, coords: [16.6600, 42.1300],
+      coords: [16.6704, 42.1485],
       tagline: 'A restored summer settlement of mud, coral and reed houses, about 400 strong.',
       overview: ['Al-Qassar is one of Farasan Island\'s earliest inhabited settlements, about 5 km from the main town. Originally a summer resort valued for its mild climate and shallow freshwater, it once held around 400 houses of local coral stone, mud, sand and tree fronds, many still bearing the names of their original families over their doorways.'],
       history: ['Restored and protected by the former Saudi Commission for Tourism and National Heritage; its ruins are dated to the late Islamic period. Farasani families traditionally travelled here each summer, sometimes timing weddings around the move.'],
@@ -7147,7 +7147,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'souq-al-janabi', name: 'Souq Al-Janabi, Najran', nativeName: 'سوق الجنابي',
       region: 'najran', city: 'Najran', categories: ['heritage'], featured: true,
-      approx: true, coords: [17.4950, 44.1300],
+      coords: [17.4901, 44.1287],
       tagline: 'A 150-year-old market devoted to Najran\'s ornate traditional daggers.',
       overview: ['Souq Al-Janabi, in Najran\'s Aba Al-Saud area, is reportedly over 150 years old and is dedicated almost entirely to the janbiya — a traditional curved dagger similar to those of neighbouring Yemen — with shops selling blades, leather holsters and related craft. It doubles as a social gathering place for local elders, and is busiest around Eid.'],
       history: ['Fine janbiya daggers here can reportedly sell for SAR 250,000 or more depending on materials and craftsmanship.'],
@@ -7232,7 +7232,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'bin-raqoush-palace', name: 'Bin Raqoush Palace, Al-Bahah', nativeName: 'قصر بن رقوش',
       region: 'bahah', city: 'Al-Bahah', categories: ['heritage'], featured: true,
-      approx: true, coords: [20.0500, 41.4600],
+      coords: [20.1014, 41.4460],
       tagline: 'A fortified five-house complex built in 1833–34, once visited by King Saud.',
       overview: ['Bin Raqoush Palace, in Bani Saar village north of Al-Bahah city, is a fortified residence built around 1833–34 (1249 AH) by Rashid bin Jamaan bin Raqoush, ruler of the local Zahran tribes, who pledged allegiance to King Abdulaziz. The complex of five houses, some rising three storeys, was built in two stages with highly fortified geometric angles. King Saud\'s 1955 visit added to its historical significance. It has since been restored as a museum, tourist centre and venue for heritage events.'],
       history: ['Restored by the Saudi Heritage Commission; now used for cultural events.'],
@@ -7260,7 +7260,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-malad-twin-fortresses', name: 'Al-Malad Twin Fortresses (Al-Akhawain Castle)', nativeName: 'قلعتا الأخوين — قرية الملد',
       region: 'bahah', city: 'Al-Bahah', categories: ['heritage'], featured: true,
-      approx: true, coords: [19.9800, 41.4700],
+      coords: [20.0119, 41.4986],
       tagline: 'Two identical 400-year-old fortresses built by two brothers, just metres apart.',
       overview: ['The Twin Fortresses (Al-Akhawain, "The Two Brothers") stand in Al-Malad village south of Al-Bahah city, on the road toward Baljurashi, about 100 m above Wadi Al-Malad. Built roughly 400 years ago by two brothers for military observation and as food warehouses, the two towers are precisely equal in form, dimensions, height and interior design, separated by only about 120 cm. The site also hosted several historic inter-tribal peace agreements.', 'A small on-site heritage collection, locally known as the Al-Akhawayn Museum, displays regional archaeology and heritage items alongside the twin towers.'],
       history: ['Dated to around four centuries ago; restored by the Saudi Heritage Commission.'],
