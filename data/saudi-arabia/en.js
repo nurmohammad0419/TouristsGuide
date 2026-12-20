@@ -7079,7 +7079,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'ras-tarfah-site', name: 'Ras Tarfah Archaeological Site', nativeName: 'موقع رأس طرفة الأثري',
       region: 'jazan', city: 'Sabya', categories: ['archaeology', 'coast'],
-      approx: true, coords: [17.0000, 42.1000],
+      approx: true, coords: [17.1336, 42.3731],
       tagline: 'A Red Sea headland site spanning South Arabian antiquity to the 13th century.',
       overview: ['Ras Tarfah is an archaeological site on a headland within the Red Sea near the Sabya coast, with remains dating from the civilisation of southern Arabia through the early Islamic period to as late as the 13th century.'],
       history: ['One of several multi-period coastal sites recorded along the Jazan Red Sea coast.'], religious: null,
