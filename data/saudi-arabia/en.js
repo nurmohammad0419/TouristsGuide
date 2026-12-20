@@ -995,7 +995,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'haql-castle', name: 'King Abdulaziz Castle, Haql', nativeName: 'قلعة حقل (قلعة الملك عبدالعزيز)',
       region: 'tabuk', city: 'Haql', categories: ['heritage'],
-      approx: true, coords: [29.2860, 34.9450],
+      coords: [29.2967, 34.9464],
       tagline: 'A small square fort in Haql, being developed as the town\'s first museum.',
       overview: ['A small, square coral-stone fort in Haql Governorate with four towers, a central courtyard and an old well. Sources differ on its exact age (accounts range from the early 20th century to 1359H/1940 CE, during the unification of Saudi Arabia), and it is now being developed as an exhibition centre.'],
       history: ['Located in Haql Governorate, on Saudi Arabia\'s northernmost Red Sea coast, near the Jordanian border.'],
@@ -1023,7 +1023,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'king-abdulaziz-castle-duba', name: 'King Abdulaziz Castle, Duba', nativeName: 'قلعة الملك عبدالعزيز – ضباء',
       region: 'tabuk', city: 'Duba', categories: ['heritage'],
-      approx: true, coords: [27.3521, 35.6921],
+      coords: [27.3483, 35.6948],
       tagline: 'A hilltop fort overlooking Duba\'s old market and harbour.',
       overview: ['King Abdulaziz Castle stands at the highest point of Duba\'s old town, overlooking the town\'s market and the Red Sea coast. A roughly 1,000 m² limestone fort, it served as the regional emirate\'s headquarters.'],
       history: ['Built in 1352H (1933 CE), partly with stone carried from the older Al-Muwaylih Castle nearby.'],
@@ -1080,7 +1080,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-wajh-old-town', name: 'Al-Wajh Old Town (Al-Balad)', nativeName: 'البلد القديم – الوجه',
       region: 'tabuk', city: 'Al-Wajh', categories: ['heritage'],
-      approx: true, coords: [26.6271, 36.6653],
+      coords: [26.2273, 36.4586],
       tagline: 'A historic Red Sea port town famed for its carved wooden balconies (rawashin).',
       overview: [
         'Al-Wajh\'s old town is known for coral-stone buildings with intricate latticed wooden balconies, called rawashin or rawasheen, that provided shade and encouraged airflow in the hot coastal climate.',
@@ -1100,7 +1100,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'tabuk', city: 'Al-Wajh area', categories: ['coast', 'modern'],
       status: 'check',
       notice: 'AMAALA\'s resorts have opened in phases; exact coordinates for Triple Bay are approximate and not independently confirmed. Confirm which resorts are currently open before booking.',
-      approx: true, coords: [27.9500, 34.9500],
+      approx: true, coords: [26.6440, 36.2254],
       tagline: 'A wellness-focused luxury coastal destination north of Al-Wajh.',
       overview: ['AMAALA is a Red Sea Global luxury destination north of Al-Wajh, built around wellness, yachting and marine life. Its Triple Bay area has opened resorts including Four Seasons Resort and Residences AMAALA, with Six Senses AMAALA and Rosewood AMAALA among further planned or opening properties.'],
       history: ['Part of Saudi Vision 2030\'s Red Sea Global developments; Red Sea Global announced the Triple Bay opening at the 2025 TOURISE Summit, targeting visitor arrivals from around January 2026.'],
@@ -2272,8 +2272,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-qasab', name: 'Al-Qasab Historic Village', nativeName: 'قرية القصب التاريخية',
-      region: 'riyadh', city: 'Majmaah, Al-Qasab', categories: ['heritage'], approx: true,
-      approx: true, coords: [25.2957, 45.5234],
+      region: 'riyadh', city: 'Majmaah, Al-Qasab', categories: ['heritage'],
+      approx: true, coords: [25.2987, 45.5051],
       tagline: 'A historic Najdi village about 150 km from Riyadh.',
       overview: ['Al-Qasab is a historic village roughly 150 km from Riyadh and one of the 16 stops of the Northern Route.'],
       history: ['The village is part of the string of old Najdi settlements of the Al-Washm area. Detailed history is not yet added.'],
@@ -2320,8 +2320,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-mithnab', name: 'Al-Mithnab Old Town', nativeName: 'المذنب التراثية',
-      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'], approx: true,
-      coords: [25.8682, 44.2273],
+      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'],
+      approx: true, coords: [25.8684, 44.2275],
       tagline: 'A restored 700-year-old Najdi town with more than 380 historic houses, on the Northern Route.',
       overview: ['Al-Mithnab\'s Al-Dirah quarter is a restored historic town more than 700 years old, with over 384 traditional mud houses — one of the larger intact old-town cores in Al-Qassim — and is a stop on the Northern Route.'],
       history: ['Al-Dirah developed over roughly seven centuries as Al-Mithnab\'s original walled settlement before the town expanded beyond it in the 20th century.'],
@@ -2348,8 +2348,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'uyun-al-jiwa', name: 'Uyun Al-Jiwa Heritage Town', nativeName: 'عيون الجواء التراثية',
-      region: 'qassim', city: 'Uyun Al-Jiwa', categories: ['heritage','archaeology'], approx: true,
-      coords: [26.3300, 43.5800],
+      region: 'qassim', city: 'Uyun Al-Jiwa', categories: ['heritage','archaeology'],
+      coords: [26.5166, 43.6182],
       tagline: 'A Najdi heritage town with an old Monday market.',
       overview: ['Uyun Al-Jiwa is a heritage town about 50 km north-west of Buraidah. Its restored heritage village covers about 6,000 m², and its 50-shop Souq Al-Majlis hosts one of the oldest traditional Monday markets in the area. The town\'s old mosque was originally built in 1276 AH (1860 CE), with a 16.68-metre minaret, and was renovated in 1913 and restored again in 1952. Thamudic inscriptions can be seen on rocks nearby.'],
       history: ['The town served the north-western parts of Al-Qassim and represents the large markets typical of major Najdi villages. The municipality has illuminated its heritage village and developed the 10-metre circular Al-Marqab watchtower on Al-Marqab mountain as a visitor spot.'],
@@ -3910,8 +3910,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'oyster-island-yanbu', name: 'Oyster Island, Yanbu', nativeName: 'جزيرة المحار',
-      region: 'madinah', city: 'Yanbu', categories: ['coast'], approx: true,
-      coords: [23.9988, 38.2028],
+      region: 'madinah', city: 'Yanbu', categories: ['coast'],
+      coords: [23.9896, 38.1887],
       tagline: 'A small Red Sea island getaway near Yanbu Al-Sinaiyah.',
       overview: ['Oyster Island is a small island off Yanbu\'s industrial coast, popular for a relaxed day out with barbecue spots, fishing and calm water, reached by a short boat ride from the mainland.'],
       history: ['One of several small islands along this stretch of coast that have been developed informally as local recreation spots, alongside the resorts of the Royal Commission for Yanbu area.'],
@@ -4334,8 +4334,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'darin-castle', name: 'Darin Castle, Tarout Island', nativeName: 'قلعة الدارين',
-      region: 'eastern', city: 'Qatif, Darin, Tarout Island', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [26.5450, 50.0700],
+      region: 'eastern', city: 'Qatif, Darin, Tarout Island', categories: ['heritage', 'archaeology'],
+      coords: [26.5434, 50.0777],
       tagline: 'A fort at the old pearl-trading port on the southern tip of Tarout Island.',
       overview: ['Darin Castle, also known as the Palace of Muhammad bin Abdulwahhab Al-Faihani, stands on the southern coast of Darin at the southern end of Tarout Island, once a busy port for the Gulf pearl trade, alongside the Darin archaeological excavation site that has revealed layers of settlement going back thousands of years. Nearby lie the ruins of Darin Airport (also called Al-Rafiea Airport), one of the Gulf\'s earliest airfields.'],
       history: ['Tradition links the site\'s construction to the Portuguese presence in the Gulf in the 16th century, though its exact origins are debated; older, pre-Islamic archaeological remains have also been found beneath it. In 1886, the prominent pearl merchant and poet Sheikh Muhammad bin Abdulwahhab Al-Faihani rebuilt the castle on its ancient foundations, and under later Ottoman administration (1871–1912) it served mainly as a customs post. Darin Airport, built in 1911 during the First World War era, was one of the earliest airfields in the Gulf region after Bahrain, operating until 1932; a single guardroom built of mud and sea stone survives today. Restoration of Darin Castle and the historic airport as heritage sites has been planned in recent years.'],
@@ -4438,7 +4438,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'fanateer-beach', name: 'Al-Fanateer Beach, Jubail', nativeName: 'شاطئ الفناتير',
       region: 'eastern', city: 'Jubail', categories: ['coast'],
-      approx: true, coords: [27.0600, 49.6200],
+      coords: [27.1545, 49.5693],
       tagline: 'A long, clean family beach and corniche in Jubail.',
       overview: ['Al-Fanateer is a well-kept beach and corniche in Jubail Industrial City, with parks, playgrounds, cycling paths and calm Gulf waters.'],
       history: ['Developed as part of the planned city of Jubail.'],
@@ -5468,7 +5468,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-khabra-historical-village', name: 'Al-Khabra Historical Village', nativeName: 'قرية الخبراء التاريخية',
       region: 'qassim', city: 'Riyadh Al-Khabra', categories: ['heritage'],
-      approx: true, coords: [26.3384, 42.3198],
+      coords: [26.0641, 43.6512],
       tagline: 'A restored walled mud village on Wadi Al-Rummah, with a circular Najdi mosque.',
       overview: ['Al-Khabra Historical Village sits on the north side of Wadi Al-Rummah, about 60–70 km south-west of Buraidah. It takes its name from rainwater that overflowed from the wadi into a marsh (khabra). The walled village covers roughly 80,000 m² and includes around 400 mud houses, four gates and a distinctive circular Najdi-style mosque. Its central Al-Majlis Market, with about 52–59 mud shops, once hosted a weekly Friday market.'],
       history: ['Founded in 1115 AH (1703) as a fortress settlement; its mud houses were later damaged by floods and restored, with support from the Qassim Province Municipality.'],
@@ -5482,7 +5482,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'jadiyah-museum', name: 'Jad\'iyah Museum (Judaya Fortress), Ar Rass', nativeName: 'متحف الجادعية — قلعة الجادعية',
       region: 'qassim', city: 'Ar Rass', categories: ['heritage'],
-      approx: true, coords: [25.8600, 43.5100],
+      coords: [25.7916, 43.5089],
       tagline: 'A private fortress-museum of over 30,000 everyday-life artefacts.',
       overview: ['The Jad\'iyah Museum (Judaya Fortress) in Ar Rass covers about 6,250 m² and houses more than 30,000 heritage objects gathered by collector Khaled bin Mohammed Al-Jedai, documenting traditional life in Ar Rass and wider Qassim — occupations, clothing and everyday domestic life. The site also includes traditional mud buildings and a re-created folk market.'],
       history: ['Built up as a private fortress-style collection by Khaled bin Mohammed Al-Jedai.'], religious: null,
@@ -5752,7 +5752,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-tarafiyah-battle-site', name: 'Al-Tarafiyah Battle Site', nativeName: 'موقع معركة الطرفية',
-      region: 'qassim', city: 'Buraidah', categories: ['heritage'], approx: true,
+      region: 'qassim', city: 'Buraidah', categories: ['heritage'],
       approx: true, coords: [26.3646, 43.9762],
       tagline: 'The site of an 1907 battle fought during the Saudi unification of Qassim.',
       overview: ['Al-Tarafiyah is the site of a historic battle fought in 1325 AH (1907 CE), during the period when Abdulaziz Al Saud and his rivals in the Al Rashid dynasty contested control of Al-Qassim as part of the wider Saudi unification campaigns.'],
@@ -6751,7 +6751,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'shafan-cave', name: "Sha'fan Cave", nativeName: 'كهف شعفان',
       region: 'hail', city: "Al-Ha'it", categories: ['nature', 'archaeology'], featured: true,
-      approx: true, coords: [26.1800, 39.8800],
+      coords: [26.1550, 40.2552],
       tagline: "One of Saudi Arabia's largest lava-tube caves, near the Shuwaymis rock art.",
       overview: ["Sha'fan is a lava-tube cave more than 1,500 metres long near Shuwaymis in Al-Ha'it Governorate, formed when the surface of a flowing lava stream cooled and solidified while molten rock continued draining through the tube beneath — one of the longest known lava-tube caves in Saudi Arabia."],
       history: ["Part of the same volcanic (harrat) landscape that produced the basalt fields across Hail Province; its formation long predates the nearby Shuwaymis rock art, though the cave and the UNESCO-listed petroglyphs sit in the same general area and are often visited together."],
@@ -6897,7 +6897,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-mustajiddah', name: 'Historic Al-Mustajiddah, Al-Ghazalah', nativeName: 'المستجدة التاريخية',
       region: 'hail', city: 'Al-Ghazalah', categories: ['heritage'], featured: true,
-      approx: true, coords: [26.694786, 41.525564],
+      coords: [26.7905, 41.3229],
       tagline: 'A walled Second Saudi State-era town built under Imam Turki bin Abdullah.',
       overview: ['Historic Al-Mustajiddah is a fortified town in Al-Ghazalah Governorate, founded in 1160 AH (1747 CE) and built up under the rule of Imam Turki bin Abdullah, founder of the Second Saudi State, with a defensive wall encircling the settlement and a historic well supplying its residents.'],
       history: ['Imam Turki bin Abdullah (r. 1824–1834) re-established Saudi rule from Riyadh after the First Saudi State\'s fall, founding the Second Saudi State; Al-Mustajiddah\'s construction under his patronage ties this small Hail Province town directly into that wider 19th-century political history.'],
@@ -6939,7 +6939,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'zaylai-maritime-museum', name: "Zayla'i Maritime Museum, Farasan Island", nativeName: 'متحف الزيلعي البحري',
       region: 'jazan', city: 'Farasan', categories: ['heritage', 'coast'],
-      approx: true, coords: [16.7050, 42.1200],
+      coords: [16.7029, 42.1215],
       tagline: 'A private home-museum of Red Sea marine life and seafaring heritage.',
       overview: ['Zayla\'i Maritime Museum is a private museum on Farasan Island, housed in the home of its founder Zayla\'i Muhammad Dawood. It displays thousands of pieces of fish, shells and crustaceans alongside objects charting Jazan\'s seafaring and marine heritage, including the island\'s pearl-diving past.'],
       history: ['One of several private heritage museums that have opened on Farasan Island in recent years.'], religious: null,
@@ -6966,7 +6966,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'qandal-mangrove-forest', name: 'Al-Qandal Mangrove Forest, Farasan Island', nativeName: 'غابة القندل',
       region: 'jazan', city: 'Farasan', categories: ['nature', 'coast'],
-      approx: true, coords: [16.7800, 42.1400],
+      approx: true, coords: [16.7891, 42.0983],
       tagline: 'A mangrove forest and bird sanctuary on northern Farasan Island.',
       overview: ['Al-Qandal Forest, on northern Farasan Island, is a dense mangrove stand (mostly Avicennia, with some Rhizophora) that has become a popular ecotourism and birdwatching destination, sheltering resident and migratory birds — travel write-ups mention hawks, gulls, pelicans and flamingos.'],
       history: ['Promoted in recent years as part of Farasan Islands growing ecotourism offer.'], religious: null,
@@ -7025,7 +7025,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'jazan', city: 'Al-Dayer', categories: ['nature'],
       status: 'check',
       notice: 'The Al-Ain Al-Harrah hot spring claim for this area came from a lower-reliability source — treat it as unconfirmed and ask locally.',
-      approx: true, coords: [17.0000, 43.1000],
+      approx: true, coords: [17.3673, 43.1862],
       tagline: 'Terraced Khawlani coffee farms on Jabal Bani Malik, over 2,000 m up, with a reported hot spring.',
       overview: ['Al-Dayer Bani Malik Governorate, in the Jazan highlands, is the Kingdom\'s leading producer of Khawlani coffee, grown on terraces on Jabal Bani Malik (over 2,000 m). The area hosts an annual Coffee Beans Festival celebrating the harvest. A hot spring, Al-Ain Al-Harrah in nearby Wadi Damad, has also been reported in this general area, though with limited independent confirmation. The village of Al-Qutayl, also known locally as the "Coffee Village", is dedicated specifically to preserving and cultivating Khawlani coffee, and the stepped terraces of nearby Jabal Al-Hashr combine coffee farming with the stone fortress-villages documented elsewhere in this governorate.'],
       history: ['Khawlani coffee cultivation here is a centuries-old mountain tradition shared with neighbouring Asir and Al-Bahah.'],
@@ -7093,7 +7093,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'najran-regional-museum', name: 'Najran Regional Museum', nativeName: 'متحف نجران الإقليمي',
       region: 'najran', city: 'Najran', categories: ['heritage', 'archaeology'],
-      approx: true, coords: [17.4800, 44.1200],
+      coords: [17.4785, 44.1761],
       tagline: 'Five halls of Najran archaeology, heritage and unification history.',
       overview: ['Najran Regional Museum, near the Al-Ukhdood archaeological site, covers about 20,100 m² across five exhibition halls documenting the region\'s archaeology and heritage — local building methods, farming and crafts — with a final hall on the unification of Saudi Arabia and the province\'s history.'],
       history: ['Most commonly dated to 1987, though some sources place opening as late as the mid-1990s; redeveloped under Saudi Arabia\'s National Transformation Programme 2030 regional-museums initiative.'],
@@ -7121,7 +7121,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-qabil-village', name: 'Al-Qabil Village, Najran', nativeName: 'قرية القابل',
       region: 'najran', city: 'Najran', categories: ['heritage'],
-      approx: true, coords: [17.5000, 44.1500],
+      coords: [17.4917, 44.1726],
       tagline: 'An oasis village of ancient palm groves and historic mud homes.',
       overview: ['Al-Qabil is one of Najran\'s heritage villages, known for its ancient palm groves alongside historic mud-built homes, part of a wider network of around 34 recognised heritage villages across the Najran region.'],
       history: ['Part of a network of around 34 recognised heritage villages across the Najran region.'], religious: null,
@@ -7134,7 +7134,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-lijam-village', name: 'Al-Lijam Village, Najran', nativeName: 'قرية اللجام',
       region: 'najran', city: 'Najran', categories: ['heritage'],
-      approx: true, coords: [17.4900, 44.1600],
+      coords: [17.4864, 44.1628],
       tagline: 'A Najran heritage village with over 20 centuries-old mud palaces.',
       overview: ['Al-Lijam is one of Najran\'s 34 recognised heritage villages, known for more than 20 mud houses and palaces of varying height and style, blending ancient and more recent building styles.'],
       history: ['One of Najran\'s historic mud-architecture villages, now part of local heritage-tourism efforts.'], religious: null,
@@ -7246,7 +7246,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-baha-regional-museum', name: 'Al-Bahah Regional Museum', nativeName: 'متحف الباحة الإقليمي للآثار والتراث',
       region: 'bahah', city: 'Al-Bahah', categories: ['heritage', 'archaeology'],
-      approx: true, coords: [20.0200, 41.4500],
+      coords: [20.0248, 41.4436],
       tagline: 'Islamic-era inscriptions and Byzantine, Ottoman and Abbasid coins from the region.',
       overview: ['Al-Bahah Regional Museum (Regional Museum of Antiquities and Heritage) displays historical pieces and ancient inscriptions recounting the region\'s past, including Islamic-era stone inscriptions and coins from the Byzantine, Ottoman and Abbasid periods, built in a style echoing traditional Al-Bahah architecture.'],
       history: ['Built in 2003; reported to be under expansion/relocation planning in subsequent years.'],
@@ -13047,7 +13047,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'amr-bin-hummah-palace', name: 'Amr bin Hummah Palace, Al-Mandaq', nativeName: 'قصر عمرو بن حمة',
       region: 'bahah', city: 'Al-Mandaq', categories: ['heritage'], featured: true,
-      approx: true, coords: [20.1600, 41.2000],
+      coords: [20.2109, 41.1977],
       tagline: 'A historic palace named for a local figure, in the Al-Mandaq highlands.',
       overview: ['Amr bin Hummah Palace is a historic stone palace in Al-Mandaq Governorate, named for a local historic figure, standing among the escarpment-top villages and viewpoint parks that make Al-Mandaq one of Al-Bahah\'s most scenic governorates.'],
       history: ['Reflects the same tradition of named family palace-residences found across Al-Bahah Province, this one associated with the historic figure Amr bin Hummah.'],
@@ -13147,7 +13147,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'old-al-hujrah-market', name: 'Old Al-Hujrah Market', nativeName: 'سوق الحجرة القديم',
       region: 'bahah', city: 'Al-Hujrah', categories: ['heritage'], featured: true,
-      approx: true, coords: [19.6500, 41.1500],
+      coords: [20.2329, 41.0595],
       tagline: 'A historic trading market and old shopfronts in Al-Hujrah Governorate.',
       overview: ['The Old Al-Hujrah Market preserves a historic trading area and its old shopfronts in Al-Hujrah Governorate, once the commercial centre for the surrounding farming communities, in the same tradition as the province\'s other historic weekly souqs.'],
       history: ['Served as the commercial heart of Al-Hujrah Governorate before the growth of modern retail centres.'],
@@ -13890,7 +13890,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     /* ======================= ROUND 4: ASIR PROVINCE (GOVERNORATES BATCH) ======================= */
     {
       id: 'khamis-mushait-historic-palaces', name: 'Historic Palaces of Khamis Mushait (Qasr Mishref, Qasr Khazim, Al-Zahran & Shaher Palaces)', nativeName: 'قصور خميس مشيط التاريخية',
-      region: 'asir', city: 'Khamis Mushait', categories: ['heritage', 'archaeology'], approx: true,
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage', 'archaeology'],
       approx: true, coords: [18.2768, 42.7428],
       tagline: 'A cluster of fortified stone palaces from Khamis Mushait\'s tribal sheikhdom era.',
       overview: [
@@ -13908,7 +13908,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'khamis-mushait-heritage-museums', name: 'Heritage Museums of Khamis Mushait (Bin Afisan, Tawaruth Al-Ajdad & Madina Al-Jameel)', nativeName: 'متاحف خميس مشيط التراثية',
-      region: 'asir', city: 'Khamis Mushait', categories: ['heritage'], approx: true,
+      region: 'asir', city: 'Khamis Mushait', categories: ['heritage'],
       approx: true, coords: [18.3378, 42.8399],
       tagline: 'Three private heritage museums preserving Asiri household life, crafts and local memory.',
       overview: [
@@ -13967,7 +13967,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'ahad-rafidah-historic-palaces', name: 'Historic Palaces of Ahad Rafidah (Al-Qaza\'a Palace & Sheikh Mohammed bin Aedh Abu Hatlah Palace)', nativeName: 'قصور أحد رفيدة التاريخية',
-      region: 'asir', city: 'Ahad Rafidah', categories: ['heritage', 'archaeology'], approx: true,
+      region: 'asir', city: 'Ahad Rafidah', categories: ['heritage', 'archaeology'],
       approx: true, coords: [18.1710, 42.8386],
       tagline: 'Two fortified stone palaces from Ahad Rafidah\'s pre-unification tribal era.',
       overview: [
@@ -13984,7 +13984,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'ahad-rafidah-heritage-museums', name: 'Heritage Museums of Ahad Rafidah (Al-Qaza\'a Village, Lajwan, Al-Shayeb, Saad Mashhour & Al-Amriyah)', nativeName: 'متاحف أحد رفيدة التراثية',
-      region: 'asir', city: 'Ahad Rafidah', categories: ['heritage'], approx: true,
+      region: 'asir', city: 'Ahad Rafidah', categories: ['heritage'],
       approx: true, coords: [18.1734, 42.8091],
       tagline: 'Five small private museums preserving Ahad Rafidah\'s household life, crafts and local education history.',
       overview: [
@@ -14001,7 +14001,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'sarat-ubaida-heritage-villages', name: 'Heritage Villages of Sarat Ubaida (Al-Khalaf, Al-Jahamah, Ahl Al-Hisn & Al-Raye Al-Alwan)', nativeName: 'قرى سراة عبيدة التراثية',
-      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage', 'archaeology'], approx: true,
+      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage', 'archaeology'],
       approx: true, coords: [17.9524, 43.1270],
       tagline: 'Four stone-built mountain villages from an under-documented corner of Asir.',
       overview: [
@@ -14018,7 +14018,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'sarat-ubaida-historic-palaces-fort', name: 'Historic Palaces & Fort of Sarat Ubaida (Al-Rumeih Palace, Saad bin Muaid bin Dajam Palace & Mohammed bin Aboud Al-Hamid Fort)', nativeName: 'قصور وحصن سراة عبيدة',
-      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage', 'archaeology'], approx: true,
+      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage', 'archaeology'],
       approx: true, coords: [18.1140, 43.1071],
       tagline: 'Two fortified family palaces and a defensive fort from Sarat Ubaida\'s tribal era.',
       overview: [
@@ -14049,7 +14049,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'sarat-ubaida-heritage-museums', name: 'Heritage Museums of Sarat Ubaida (Bin Mu\'taq & Bin Duhaim)', nativeName: 'متاحف سراة عبيدة التراثية',
-      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage'], approx: true,
+      region: 'asir', city: 'Sarat Ubaida', categories: ['heritage'],
       approx: true, coords: [18.1401, 42.9943],
       tagline: 'Two family-run museums of household life and crafts in Sarat Ubaida.',
       overview: ['Bin Mu\'taq Heritage Museum and Bin Duhaim Heritage Museum are small, family-founded collections of traditional Asiri household items, tools and costumes from villages across Sarat Ubaida, part of the same grassroots heritage-preservation movement seen across the wider governorate and Asir region.'],
@@ -14953,8 +14953,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-thaghr-palace', name: 'Al-Thaghr Palace', nativeName: 'قصر الثغر',
-      region: 'najran', city: 'Badr Al-Janub', categories: ['heritage'], approx: true, featured: true,
-      coords: [17.6200, 43.9300],
+      region: 'najran', city: 'Badr Al-Janub', categories: ['heritage'], featured: true,
+      coords: [17.7181, 43.7869],
       tagline: 'A four-storey stone palace built in 1805–1806 on the order of Imam Saud bin Abdulaziz.',
       overview: ['Al-Thaghr Palace is a four-storey stone palace complex in Badr Al-Janub governorate, built in 1220–1221 AH (1805–1806 CE) on the order of Imam Saud bin Abdulaziz during the First Saudi State. The complex includes an attached mosque and well alongside the main palace building, forming a self-contained administrative and residential compound.'],
       history: ['Dated through local heritage records to the First Saudi State period, Al-Thaghr Palace reflects the expansion of Saudi administrative authority into this southern border area in the early 19th century, with the palace, mosque and well built together as a single planned complex.'],
@@ -15081,7 +15081,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     /* ======================= MORE: AL-JAWF PROVINCE (SAKAKA, SUWAYR, DUMAT AL-JANDAL, AL-QURAYYAT, TABARJAL) ======================= */
     {
       id: 'al-tuwayr-archaeological-site', name: 'Al-Tuwayr Archaeological Site', nativeName: 'موقع الطوير الأثري',
-      region: 'jawf', city: 'Sakaka', categories: ['archaeology'], approx: true,
+      region: 'jawf', city: 'Sakaka', categories: ['archaeology'],
       approx: true, coords: [29.9154, 40.1965],
       tagline: 'A Thamudic and Nabataean watchtower settlement outside Sakaka.',
       overview: ['Al-Tuwayr (also written Qasr Al-Tuwayr) is an archaeological settlement on the outskirts of Sakaka combining Thamudic and Nabataean rock inscriptions, the remains of a stone watchtower that once overlooked the surrounding plain, and scattered finds of bronze coins recovered during survey work.'],
@@ -15123,7 +15123,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'jabal-qiyal', name: 'Jabal Qiyal Archaeological Site (Qasr Qiyal)', nativeName: 'القرية الأثرية في جبل قيال',
-      region: 'jawf', city: 'Sakaka', categories: ['archaeology'], approx: true,
+      region: 'jawf', city: 'Sakaka', categories: ['archaeology'],
       approx: true, coords: [30.0833, 40.0500],
       tagline: 'A hilltop Nabataean military outpost with the oldest dated Arabic inscription in the Sakaka area.',
       overview: ['Jabal Qiyal preserves the remains of a stone village and outpost on a defensible hilltop, identified as a Nabataean-era military base guarding approaches to Sakaka. Among its rock inscriptions is Arabic text attributed to the first Islamic century (7th century CE), making it one of the earlier dated Arabic inscriptions recorded in the wider Al-Jawf region.'],
@@ -15179,7 +15179,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'qarat-al-naysah', name: 'Qarat Al-Naysah & Sakaka\'s Rock-Inscription Hills', nativeName: 'قارة النيصة',
-      region: 'jawf', city: 'Sakaka', categories: ['archaeology'], approx: true,
+      region: 'jawf', city: 'Sakaka', categories: ['archaeology'],
       approx: true, coords: [29.8460, 39.9590],
       tagline: 'An ancient pilgrim rest stop with 100+ Umayyad and Abbasid inscriptions, plus three nearby inscribed hills.',
       overview: ['Qarat Al-Naysah is a low hill near Sakaka that served as a rest stop for travellers and pilgrims for centuries, and it carries more than 100 surviving inscriptions from the Umayyad and Abbasid periods — names, short prayers and travel notes left by generations of people passing through on the routes linking Iraq, the Levant and the Hijaz. Several other inscribed hills scattered around Sakaka tell a similar story on a smaller scale: Qarat Al-Mazad, with Thamudic- and Nabataean-period military and religious inscriptions associated with Nabataean kings; Al-Qar\'aa Archaeological Site, a low mountain range bearing Thamudic, Nabataean and early Islamic rock art and script; and the Kar Mansiyah rock inscriptions, which combine Thamudic, Nabataean and Islamic-era text with carved animal figures.'],
@@ -15378,7 +15378,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'ithra-castle', name: 'Ithra Castle (Qasr Al-Mudhahin) & Al-Raslaniya Palace', nativeName: 'قصر إثرة',
-      region: 'jawf', city: 'Qurayyat', categories: ['heritage', 'archaeology'], approx: true,
+      region: 'jawf', city: 'Qurayyat', categories: ['heritage', 'archaeology'],
       approx: true, coords: [31.3864, 37.6239],
       tagline: 'A 1st-century-BCE Nabataean palace with early Arabic inscriptions, alongside two related historic structures.',
       overview: ['Ithra Castle, also known as Qasr Al-Mudhahin, is a stone palace in the village of Ithra dating to around the 1st century BCE, carrying early Arabic inscriptions among its Nabataean-era stonework. In the same village stands Al-Raslaniya Palace, another historic stone structure, and to the south lie the ruins of Qasr Umm Qusayr, a black-basalt structure whose remains mark a further Nabataean-era settlement point along this stretch of Wadi al-Sirhan.'],
@@ -15420,7 +15420,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'qasr-ayn-al-hawas', name: 'Qasr Ayn Al-Hawas', nativeName: 'قصر عين الحواس',
-      region: 'jawf', city: 'Qurayyat', categories: ['heritage', 'nature'], approx: true,
+      region: 'jawf', city: 'Qurayyat', categories: ['heritage', 'nature'],
       approx: true, coords: [31.3776, 37.5809],
       tagline: 'A 1919-built palace beside a natural sulphur spring.',
       overview: ['Qasr Ayn Al-Hawas, built in 1338 AH (1919 CE), stands beside a natural sulphur spring (ayn) whose warm mineral water has long drawn visitors as well as supporting the surrounding date gardens — a pairing of historic architecture and a working natural feature that is fairly unusual among Al-Jawf\'s heritage sites.'],
@@ -15477,7 +15477,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-nabak-abu-qasr', name: 'Al-Nabak Abu Qasr', nativeName: 'النبك أبو قصر',
-      region: 'jawf', city: 'Tabarjal', categories: ['heritage', 'archaeology'], approx: true,
+      region: 'jawf', city: 'Tabarjal', categories: ['heritage', 'archaeology'],
       approx: true, coords: [30.2942, 38.7014],
       tagline: 'Ruined palace foundations recorded by 19th-century European travellers.',
       overview: ['Al-Nabak Abu Qasr preserves the ruined foundations of an old palace, a site notable for being mentioned in the travel writing of Lady Anne Blunt, the English traveller and horse breeder who journeyed through this part of Arabia and documented it in her 1878 account "A Pilgrimage to Nejd."'],
