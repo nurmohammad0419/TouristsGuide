@@ -2286,7 +2286,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-majmaah-marqab', name: "Al-Majma'ah: Al-Marqab (Munaikh) Fort", nativeName: 'قلعة المرقب (المنيخ) بالمجمعة',
-      region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'], approx: true,
+      region: 'riyadh', city: "Al-Majma'ah", categories: ['heritage'],
       coords: [25.9017, 45.3344],
       tagline: "A restored hilltop fort overlooking Al-Majma'ah.",
       overview: [
