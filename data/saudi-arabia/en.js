@@ -4956,20 +4956,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '20–30 minutes', dress: 'Casual.', tips: ['A border region — carry identification.']
     },
     {
-      id: 'al-saffaniyah-oil-field', name: 'Al-Saffaniyah Oil Field, Khafji', nativeName: 'حقل السفانية التاريخي',
-      region: 'eastern', city: 'Al-Khafji', categories: ['modern'],
-      coords: [28.2833, 48.7500],
-      tagline: 'The world\'s largest offshore oil field, discovered 1951.',
-      overview: ['Discovered in 1951 and brought into production in 1957, Al-Saffaniyah is the world\'s largest offshore oil field. It marked Saudi Aramco\'s first major offshore oil exploration and a milestone in the Gulf\'s energy history.'],
-      history: ['Al-Saffaniyah\'s development in the 1950s represented a major technical and economic milestone for Saudi Aramco, extending oil production out into the Gulf waters for the first time at this scale.'],
-      religious: null,
-      highlights: ['World\'s largest offshore oil field', 'Discovered 1951, producing since 1957', 'Saudi Aramco\'s first major offshore development'],
-      hours: { summary: 'Active offshore industrial facility — no public access', details: [], note: 'Not a visitor site; viewable only from a distance if at all.' },
-      tickets: { required: false, price: 'N/A', how: ['No public access.'], links: [] },
-      gettingThere: { airport: 'King Fahd International (DMM), long drive', road: 'Offshore, Al-Khafji governorate waters.', transport: 'N/A — offshore facility.' },
-      bestTime: 'N/A', duration: 'N/A', dress: 'N/A', tips: ['Of historical rather than visual interest — an active offshore facility, not a tourist site.']
-    },
-    {
       id: 'al-khafji-battle-site', name: 'Al-Khafji Historic Town and Battle of Khafji Site', nativeName: 'مدينة الخفجي وموقع معركة الخفجي',
       region: 'eastern', city: 'Al-Khafji', categories: ['heritage', 'modern'], featured: true,
       coords: [28.4211, 48.4956],
@@ -5009,20 +4995,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       hours: { summary: 'Border facility — standard crossing hours apply', details: [], note: 'Not a tourist site; a working international border crossing.' },
       tickets: { required: false, price: 'N/A', how: ['N/A'], links: [] },
       gettingThere: { airport: 'King Fahd International (DMM), long drive', road: 'Southern Al-Udayd governorate.', transport: 'Car.' },
-      bestTime: 'N/A', duration: 'N/A', dress: 'N/A', tips: ['A working border crossing, not a visitor attraction — of geographic/historical interest only.']
-    },
-    {
-      id: 'al-batha-border-crossing', name: 'Al-Batha Border Crossing, Al-Udayd', nativeName: 'منفذ البطحاء',
-      region: 'eastern', city: 'Al-Udayd', categories: ['heritage'],
-      coords: [24.1307, 51.5700],
-      tagline: 'A historic trade route into the Rub\' al-Khali, on the Saudi-UAE border.',
-      overview: ['On the edge of the Rub\' al-Khali (Empty Quarter) desert, Al-Batha is a land border crossing and historically a major trade and travel route between Saudi Arabia and the United Arab Emirates.'],
-      history: ['An important link in the south-eastern border history of the Eastern Province and in regional connectivity across one of the world\'s largest sand deserts.'],
-      religious: null,
-      highlights: ['Historic Saudi-UAE trade and travel route', 'Edge of the Rub\' al-Khali desert'],
-      hours: { summary: 'Border facility — standard crossing hours apply', details: [], note: 'Not a tourist site; a working international border crossing.' },
-      tickets: { required: false, price: 'N/A', how: ['N/A'], links: [] },
-      gettingThere: { airport: 'King Fahd International (DMM), long drive', road: 'South-eastern Al-Udayd governorate.', transport: 'Four-wheel-drive recommended.' },
       bestTime: 'N/A', duration: 'N/A', dress: 'N/A', tips: ['A working border crossing, not a visitor attraction — of geographic/historical interest only.']
     },
 
