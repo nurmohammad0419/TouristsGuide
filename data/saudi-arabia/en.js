@@ -4768,10 +4768,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       history: ['One of the lesser-known but officially recognised archaeological sites documenting the long history of coastal settlement across the Jubail area.'],
       religious: null,
       highlights: ['Recognised coastal archaeological site', 'Evidence of ancient settlement layers'],
-      hours: { summary: 'Open-air site, check current access', details: [], note: '' },
-      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      hours: { summary: 'Fenced off for preservation — no public entry', details: [], note: 'Not a walk-in visitor site; the mounds can only be seen from outside the fence.' },
+      tickets: { required: false, price: 'No public entry', how: ['View from outside the fence only.'], links: [] },
       gettingThere: { airport: 'King Fahd International (DMM)', road: 'Jubail coastal area.', transport: 'Car.' },
-      bestTime: 'November – March', duration: '20–30 minutes', dress: 'Casual.', tips: ['Of specialist interest rather than a developed visitor site.']
+      bestTime: 'November – March', duration: '15 minutes', dress: 'Casual.', tips: ['Of specialist interest rather than a developed visitor site.']
     },
     {
       id: 'ras-tanura-heritage', name: 'Historic Ras Tanura: Ottoman Port, Ain Rahimah Spring & Oil Refinery', nativeName: 'الميناء العثماني وعين رحيمة ومصفاة رأس تنورة',
@@ -4922,10 +4922,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       history: ['A private collection built to preserve rural Saudi heritage broadly, not only from the Eastern Province, reflecting its founder\'s personal interest in traditional life across the Kingdom\'s regions.'],
       religious: null,
       highlights: ['Nearly 200-year-old traditional vessels and tools', 'Antique weapons', 'Rural heritage from multiple Saudi regions, including Rijal Alma'],
-      hours: { summary: 'Check current opening hours — a private museum', details: [], note: '' },
-      tickets: { required: true, price: 'Entry fee (check current rate)', how: ['Pay at the museum.'], links: [] },
+      hours: { summary: 'By arrangement — a private home museum', details: [], note: 'No posted opening hours; visits are arranged with the owner in advance.' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Contact the owner in advance to arrange a visit.'], links: [] },
       gettingThere: { airport: 'King Fahd International (DMM), long drive', road: 'Al-Rayyan area, Al-Khafji.', transport: 'Car.' },
-      bestTime: 'Any time, subject to opening hours', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Call ahead to confirm opening hours.']
+      bestTime: 'Any time, by arrangement', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Arrange your visit with the owner before going — the museum is inside a private home and has no public address.']
     },
     {
       id: 'ras-mishab-port', name: 'Ras Mishab Historic Port, Khafji', nativeName: 'ميناء رأس مشعاب التاريخي',
