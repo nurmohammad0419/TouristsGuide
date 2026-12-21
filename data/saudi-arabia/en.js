@@ -4718,20 +4718,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '30 minutes', dress: 'Modest clothes.', tips: ['Combine with Darin Castle, a short distance away.']
     },
     {
-      id: 'abu-al-leaf-fortress', name: 'Abu Al-Leaf Fortress, Qatif', nativeName: 'قلعة / برج أبو الليف',
-      region: 'eastern', city: 'Qatif', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [26.5750, 50.0150],
-      tagline: 'Ruins of a 16th-century Portuguese coastal watch-fort.',
-      overview: ['Abu Al-Leaf Fortress was a maritime defensive outpost built by the Portuguese in the 16th century to watch over the channel between Tarout Island and Qatif. It was destroyed in 1866 during a British naval campaign in the Gulf.'],
-      history: ['Part of the wider Portuguese coastal-fort network in the Gulf during the 16th century, Abu Al-Leaf survived into the 19th century before its destruction in 1866, leaving only ruins today.'],
-      religious: null,
-      highlights: ['16th-century Portuguese coastal fort ruins', 'Guarded the Tarout–Qatif channel', 'Destroyed in an 1866 British naval action'],
-      hours: { summary: 'Open-air ruin site, check current access', details: [], note: '' },
-      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'King Fahd International (DMM)', road: 'Qatif coastal area.', transport: 'Car.' },
-      bestTime: 'November – March', duration: '20–30 minutes', dress: 'Casual.', tips: ['A ruin of historical rather than visual interest.']
-    },
-    {
       id: 'al-tuwayyah-tower', name: 'Al-Tuwayyah Archaeological Tower, Jubail', nativeName: 'برج الطوية الأثري',
       region: 'eastern', city: 'Jubail', categories: ['heritage'], approx: true,
       coords: [27.0050, 49.6600],
