@@ -321,7 +321,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The fountain was donated by King Fahd and completed in 1985. It was inspired by Geneva\'s Jet d\'Eau. Jeddah\'s corniche was famous from the 1970s–80s for its open-air sculpture collection, one of the largest in the world.'
       ],
       religious: null,
-      highlights: ['Night-time view of the fountain', 'Al-Rahmah (floating) Mosque', 'Jeddah Waterfront parks', 'Corniche sculptures'],
+      highlights: ['Night-time view of the fountain', 'Island Mosque on the seafront (designed by architect Abdel-Wahed El-Wakil)', 'Al-Rahmah (floating) Mosque', 'Jeddah Waterfront parks', 'Illuminated "JEDDAH" letters sign at night', 'Corniche sculptures'],
       hours: { summary: 'Fountain usually operates in the evening (approx. sunset – midnight)', details: ['Corniche and waterfront: open 24 hours'], note: 'The fountain may not run in very strong winds or during maintenance.' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed — view from the corniche or waterfront.'], links: [] },
       gettingThere: { airport: 'King Abdulaziz International (JED) — about 30 minutes', road: 'Drive to the Jeddah Corniche Road; best viewpoints near the Jeddah Waterfront and Al-Hamra.', transport: 'Taxi or ride-hailing.' },

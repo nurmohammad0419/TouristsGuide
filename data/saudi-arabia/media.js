@@ -176,6 +176,27 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Mjakhro",
    "license": "CC BY-SA 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Jeddah_Fountatain_1.jpg"
+  },
+  {
+   "src": "assets/photos/king-fahd-fountain/u1.webp",
+   "thumb": "assets/photos/king-fahd-fountain/u1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-fahd-fountain/u2.webp",
+   "thumb": "assets/photos/king-fahd-fountain/u2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-fahd-fountain/u3.webp",
+   "thumb": "assets/photos/king-fahd-fountain/u3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
   }
  ],
  "taif-al-hada": [
