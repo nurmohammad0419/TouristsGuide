@@ -7658,6 +7658,27 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Stay outside the railing — the shaft is deep and parts of it have collapsed.', 'Combine with the Madyan Shuaib tombs on the same visit.']
     },
     {
+      id: 'al-usaifir-al-bad', name: 'Al-Usaifir Archaeological Site, Al-Bad\'', nativeName: 'موقع الأصيفر الأثري',
+      region: 'tabuk', city: 'Al-Bad\'', categories: ['archaeology', 'heritage'],
+      coords: [28.4830, 35.0060],
+      tagline: 'A protected ancient settlement of low mounds and wall foundations near Madyan Shuaib.',
+      overview: [
+        'Al-Usaifir is a protected archaeological site in Al-Bad\', about 600 metres from the Madyan Shuaib rock-cut tombs. According to the Heritage Commission\'s sign at the site, it consists of archaeological mounds no more than about one metre high that mark an ancient residential settlement.',
+        'Remains of wall foundations can be seen in the mounds, and pottery sherds are scattered across the surface over an area of roughly half a kilometre. The site is cut by small ravines formed by seasonal floods.',
+        'Ruined walls of traditional mud-brick houses also stand at the site, with some original wooden door frames still in place.'
+      ],
+      history: [
+        'The Heritage Commission identifies the site as a residential settlement. It is protected under Saudi Arabia\'s Antiquities, Museums and Urban Heritage Law (Royal Decree M/3 of 9/1/1436 AH), which prohibits removing, defacing or writing on any part of it.'
+      ],
+      religious: null,
+      highlights: ['Low settlement mounds with wall foundations', 'Pottery sherds across the surface', 'Ruined mud-brick house walls', 'Short walk from the Madyan Shuaib tombs'],
+      hours: { summary: 'Open-air site, partly fenced — check current access locally', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)', road: 'In Al-Bad\' town, about 600 m from the Madyan Shuaib tombs.', transport: 'Car.' },
+      bestTime: 'October – April; late afternoon light suits the mud walls', duration: '20–30 minutes', dress: 'Sturdy shoes, sun protection.',
+      tips: ['Do not pick up pottery sherds or climb on the mud walls — the site is legally protected.', 'Combine with Madyan Shuaib and Moses\' Well (Bir Al-Sa\'idani) on the same visit.']
+    },
+    {
       id: 'red-sea-global', name: 'Shura Island — The Red Sea', nativeName: 'جزيرة شورى — البحر الأحمر',
       region: 'tabuk', city: 'Umluj / Al-Wajh', categories: ['coast', 'modern'], featured: true,
       coords: [25.5035, 36.9535], wiki: 'https://en.wikipedia.org/wiki/Red_Sea_Global',

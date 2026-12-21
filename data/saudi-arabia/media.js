@@ -3376,6 +3376,43 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   }
  ],
+ "al-usaifir-al-bad": [
+  {
+   "src": "assets/photos/al-usaifir-al-bad/u1.webp",
+   "thumb": "assets/photos/al-usaifir-al-bad/u1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-usaifir-al-bad/u2.webp",
+   "thumb": "assets/photos/al-usaifir-al-bad/u2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-usaifir-al-bad/u3.webp",
+   "thumb": "assets/photos/al-usaifir-al-bad/u3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-usaifir-al-bad/u4.webp",
+   "thumb": "assets/photos/al-usaifir-al-bad/u4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-usaifir-al-bad/u5.webp",
+   "thumb": "assets/photos/al-usaifir-al-bad/u5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
  "maghaer-shuaib": [
   {
    "src": "assets/photos/maghaer-shuaib/1.webp",
