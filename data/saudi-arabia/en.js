@@ -5617,8 +5617,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-subaie-heritage-palace-buraydah', name: 'Sulaiman Hassan Al-Subaie Heritage Palace', nativeName: 'قصر سليمان حسن السبيعي التراثي',
-      region: 'qassim', city: 'Buraidah', categories: ['heritage'], approx: true,
-      coords: [26.3300, 43.9650],
+      region: 'qassim', city: 'Buraidah', categories: ['heritage'],
+      coords: [26.2653, 43.9992],
       tagline: 'A restored traditional Najdi mud palace in Buraydah.',
       overview: ['The Sulaiman Hassan Al-Subaie Heritage Palace is a restored example of traditional Najdi mud-palace architecture, preserving the building style of Buraydah\'s wealthier merchant and landowning families before the modern era.'],
       history: ['Named for the Al-Subaie family who built and owned it.'],
