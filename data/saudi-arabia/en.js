@@ -2682,14 +2682,14 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: 'Full day', dress: 'Desert gear.', tips: ['Nights are very cold in winter.']
     },
     {
-      id: 'maqna', name: 'Wells & Springs of Moses, Maqna (Ayn Musa)', nativeName: 'عيون موسى وبئر السعيداني — مقنا',
+      id: 'maqna', name: 'Wells & Springs of Moses, Maqna (Ayn Musa)', nativeName: 'عيون موسى — مقنا',
       region: 'tabuk', city: 'Haql, Maqna', categories: ['religious', 'coast', 'nature'], featured: true,
       status: 'closed',
       notice: 'This site is currently closed to visitors. We will update this page as soon as it reopens — please check the latest status locally before travelling.',
       coords: [28.4024, 34.7447],
       tagline: 'A palm oasis where freshwater springs bubble from the sand beside the Gulf of Aqaba.',
       overview: [
-        'The Wells and Springs of Moses in Maqna — known locally as Ayn Musa ("the springs of Moses") and Bir Al-Sa\'idani — form a historic desert oasis on the Gulf of Aqaba in north-west Saudi Arabia.',
+        'The Wells and Springs of Moses in Maqna — known locally as Ayn Musa ("the springs of Moses") — form a historic desert oasis on the Gulf of Aqaba in north-west Saudi Arabia.',
         'Surrounded by dense date palm groves, natural freshwater springs bubble up directly from the sandy ground and flow towards the sea. Paved paths and a small bridge cross clear water channels fed by roughly a dozen springs.',
         'The oasis sits on a slight rise overlooking the Gulf of Aqaba, with panoramic views across the water to the mountains of Egypt\'s Sinai Peninsula.'
       ],
@@ -2700,12 +2700,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       religious: [
         'Local tradition associates these springs with Prophet Musa (Moses). The Qur\'an describes how Musa struck a rock with his staff and twelve springs gushed forth, one for each tribe of the Children of Israel (Al-Baqarah 2:60) — local tradition links the dozen springs here with that miracle, although the event is usually placed in Sinai.',
-        'Bir Al-Sa\'idani is linked by tradition with Musa\'s years in Madyan after fleeing Egypt. The Qur\'an tells how he watered the flocks of two women at a well in Madyan and later married one of them, the daughter of an elderly man of Madyan, often identified with Prophet Shu\'ayb (Al-Qasas 28:22–28).'
+        'The well that tradition links with Musa watering the flocks of two women in Madyan (Al-Qasas 28:22–28) is not here: it is Bir Al-Sa\'idani (Moses\' Well) in Al-Bad\', which has its own page on this site.'
       ],
       highlights: [
         'Around a dozen natural springs rising from the sand',
         'Palm-shaded walkways and a small bridge over the channels',
-        'Bir Al-Sa\'idani historic well',
         'Views across the Gulf of Aqaba to Sinai',
         'Remains of an early Islamic site nearby'
       ],
@@ -2717,7 +2716,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: [
         'The site is currently closed — please do not attempt to enter fenced areas.',
         'Nearby you can still enjoy the Maqna coastline and the Tayeb Ism canyon just to the north.',
-        'Combine with Madyan Shuaib (Mughair Shu\'ayb) at Al-Bad\' for a half-day itinerary.'
+        'Combine with Madyan Shuaib (Mughair Shu\'ayb) and Moses\' Well (Bir Al-Sa\'idani) at Al-Bad\' for a half-day itinerary.'
       ]
     },
     {
