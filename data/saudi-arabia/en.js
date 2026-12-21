@@ -3020,7 +3020,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'lil-madi-athar-museum', name: 'Lil-Madi Athar Heritage Museum', nativeName: 'متحف للماضي أثر التراثي',
       region: 'northern-borders', city: 'Rafha', categories: ['heritage'],
-      approx: true, coords: [29.6214, 43.4917],
+      coords: [29.6288, 43.5223],
       tagline: 'A private museum of more than 10,000 artifacts, from coins to vintage cars.',
       overview: [
         'Lil-Madi Athar is a large private heritage museum in Rafha holding more than 10,000 artifacts spanning daily life, trade and transport in the Northern Borders region — from coins and household tools to vintage automobiles, assembled over years by a local collector.',
@@ -3037,7 +3037,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'old-rafha-market', name: 'Old Rafha Market', nativeName: 'السوق القديم برفحاء',
       region: 'northern-borders', city: 'Rafha', categories: ['heritage'],
-      approx: true, coords: [29.6214, 43.4917],
+      coords: [29.6327, 43.5014],
       tagline: 'Rafha\'s first commercial center, more than 70 years old.',
       overview: ['The Old Rafha Market was the town\'s first organized commercial center, in operation for more than 70 years, and remains a reference point for the town\'s early 20th-century growth around the Tapline pumping station and the surrounding desert trade routes.'],
       history: ['Rafha grew rapidly through the mid-20th century as Tapline construction and the Darb Zubaydah trade routes brought settled population to the area; its old market reflects that early commercial growth before the town\'s modern expansion.'],
@@ -3164,7 +3164,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'umm-khinsir-village', name: 'Umm Khinsir Heritage Village', nativeName: 'قرية أم خنصر التراثية',
       region: 'northern-borders', city: 'Arar', categories: ['heritage'],
-      approx: true, coords: [30.6969, 41.5983],
+      coords: [30.6966, 41.5987],
       tagline: 'A registered historic village 66 km east of Arar.',
       overview: ['Umm Khinsir is an officially registered heritage village about 66 km east of Arar, preserving the traditional desert-settlement architecture of the Northern Borders region. Its registration reflects the growing national effort to formally document and protect smaller historic villages across the province, alongside better-known sites like Linah and Hazm Al-Jalamid.'],
       history: ["The formal registration of smaller desert villages like Umm Khinsir reflects Saudi Arabia\u2019s growing national effort, led by the Heritage Commission, to document and protect historic settlements beyond the handful of well-known sites such as Linah."],
@@ -3213,7 +3213,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'qasr-duqrah', name: 'Qasr Duqrah Archaeological Site', nativeName: 'قصر دوقرة الأثري',
       region: 'northern-borders', city: 'Turaif', categories: ['archaeology', 'heritage'],
-      approx: true, coords: [31.6927, 38.6583],
+      coords: [31.6164, 38.3232],
       tagline: 'A ruined fort-palace of volcanic stone with a rainwater cistern, dated to the Roman/Ghassanid and Umayyad periods.',
       overview: [
         'Qasr Duqrah is a ruined fort-palace built of dark volcanic (basalt) stone, with finds and construction style placing its earliest phases in the Roman/Ghassanid period and continued use into the Umayyad era (7th–8th centuries CE) — a long occupation span that reflects the strategic value of this part of the northern desert across several successive powers.',
@@ -3275,7 +3275,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'hittin-tapline-school', name: 'Hittin School (Tapline School), Turaif', nativeName: 'مدرسة حطين',
       region: 'northern-borders', city: 'Turaif', categories: ['heritage'],
-      approx: true, coords: [31.6927, 38.6583],
+      coords: [31.6786, 38.6496],
       tagline: 'One of the province\'s oldest schools, founded in 1951.',
       overview: ['Hittin School, also remembered as the Tapline School, was founded in 1371 AH (1951 CE) and is counted among the oldest schools in the Northern Borders Province — established in the same wave of Tapline-driven development that brought roads, housing and services to Turaif alongside the pipeline\'s pumping station.'],
       history: ['Early schools built in company towns like Turaif during the Tapline era were often among the first formal educational institutions in their districts, helping extend Saudi Arabia\'s expanding national education system into the kingdom\'s remote northern frontier through the 1950s.'],
@@ -4453,8 +4453,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     /* ======================= ROUND 4: EASTERN PROVINCE ======================= */
     {
       id: 'al-ahsa-heritage-village', name: 'Al-Ahsa Heritage Village', nativeName: 'قرية الأحساء التراثية',
-      region: 'eastern', city: 'Hofuf, Al-Ahsa', categories: ['heritage'], approx: true,
-      coords: [25.3864, 49.6094],
+      region: 'eastern', city: 'Hofuf, Al-Ahsa', categories: ['heritage'],
+      coords: [25.3861, 49.6093],
       tagline: 'A converted old farm recreating traditional Al-Ahsa life.',
       overview: ['East of Hofuf, Al-Ahsa Heritage Village was created out of an old farm to recreate the traditional architecture and daily life of the historic Al-Ahsa oasis, with reconstructed houses, farming tools and craft displays.'],
       history: ['Developed as a heritage-tourism project to preserve and present the oasis\'s traditional building styles and rural life before modernisation, drawing writers, researchers and heritage-minded visitors.'],
@@ -4468,7 +4468,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-ahsa-national-museum', name: 'Al-Ahsa National Museum', nativeName: 'متحف الأحساء الوطني',
       region: 'eastern', city: 'Hofuf, Al-Ahsa', categories: ['heritage'],
-      coords: [25.3600, 49.5990],
+      coords: [25.3157, 49.5567],
       tagline: 'The oasis\'s regional museum, from prehistory to the modern Saudi era.',
       overview: ['Opened in 1987, Al-Ahsa National Museum traces the oasis\'s history from the prehistoric era through to the modern Saudi state, holding roughly 1,400 archaeological artefacts, historic documents, manuscripts and old coins.'],
       history: ['Established as the region\'s main archaeological and historical museum, drawing on finds from sites across Al-Ahsa to tell the oasis\'s long settlement history.'],
@@ -4496,7 +4496,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'muhaires-palace', name: 'Muhaires Palace, Al-Mubarraz', nativeName: 'قصر محيرس',
       region: 'eastern', city: 'Al-Mubarraz, Al-Ahsa', categories: ['heritage'],
-      approx: true, coords: [25.3833, 49.6000],
+      coords: [25.4482, 49.5825],
       tagline: 'A hilltop watch-fort from the First Saudi State era, part of Al-Ahsa\'s UNESCO site.',
       overview: ['Muhaires Palace is a military fort built atop a raised hill north of Al-Mubarraz, with a watchtower for observing the surrounding oasis approaches.'],
       history: ['Built in 1794, during the rule of the First Saudi State, as a defensive watch-post for Al-Mubarraz. It is one of the historic structures included within the Al-Ahsa Oasis UNESCO World Heritage Site.'],
@@ -4551,8 +4551,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-suwaiket-market', name: 'Al-Suwaiket Traditional Market, Khobar', nativeName: 'سوق السويكت',
-      region: 'eastern', city: 'Khobar', categories: ['heritage'], approx: true,
-      coords: [26.2800, 50.2000],
+      region: 'eastern', city: 'Khobar', categories: ['heritage'],
+      coords: [26.2873, 50.2115],
       tagline: 'One of Khobar\'s oldest and most popular traditional markets.',
       overview: ['Al-Suwaiket Market is one of Khobar\'s oldest and most popular traditional markets, with shops selling traditional clothing, abayas, perfumes and gold jewellery.'],
       history: ['A long-running commercial market preserving Khobar\'s local trading culture and traditional retail heritage.'],
@@ -4593,8 +4593,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'old-ain-dar', name: 'Old Ain Dar', nativeName: 'عين دار القديمة',
-      region: 'eastern', city: 'Abqaiq', categories: ['heritage'], approx: true,
-      coords: [26.0000, 49.5500],
+      region: 'eastern', city: 'Abqaiq', categories: ['heritage'],
+      coords: [25.9878, 49.3933],
       tagline: 'One of the Bani Hajar tribe\'s oldest settlements, north-west of Abqaiq.',
       overview: ['Old Ain Dar, north-west of Abqaiq, is historically known as one of the oldest settlements of the Bani Hajar tribe (Jawf Bani Hajar). Its old settlement remains and historic mosque are part of local heritage.'],
       history: ['A long-standing Bani Hajar tribal settlement that gave its name to the much larger Ain Dar oil field discovered nearby in the 20th century, one of the giant fields underpinning Saudi Arabia\'s oil industry.'],
@@ -4677,8 +4677,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-khot-civilization-museum', name: 'Al-Khot Civilization Museum (Qatif Civilization Museum)', nativeName: 'متحف الخط الحضاري',
-      region: 'eastern', city: 'Qatif', categories: ['heritage'], approx: true,
-      coords: [26.5570, 49.9980],
+      region: 'eastern', city: 'Qatif', categories: ['heritage'],
+      coords: [26.5657, 50.0075],
       tagline: 'Qatif governorate\'s largest heritage museum, from Phoenician to Abbasid times.',
       overview: ['Founded in 1998 from the personal collection of Hussain Al-Awami, Al-Khot Civilization Museum is the largest heritage museum in Qatif governorate, holding Phoenician, Roman and Abbasid-era artefacts alongside pre-oil-era tools, rare coins, stamps and historic documents.'],
       history: ['Built from decades of private collecting, the museum brings together material spanning several ancient civilisations that touched the Gulf coast, alongside everyday items from Qatif\'s more recent pre-oil past.'],
@@ -4691,8 +4691,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-dirah-asalah-museum', name: 'Al-Dirah Asalah Museum, Tarout', nativeName: 'متحف أصالة الديرة',
-      region: 'eastern', city: 'Qatif', categories: ['heritage'], approx: true,
-      coords: [26.5700, 50.0590],
+      region: 'eastern', city: 'Qatif', categories: ['heritage'],
+      coords: [26.5697, 50.0665],
       tagline: 'A restored old family house in Tarout\'s Al-Deira quarter, holding Qatif\'s folk heritage.',
       overview: ['Housed in a restored old family home in Tarout\'s historic Al-Deira quarter, at the foot of Tarout Castle, Al-Dirah Asalah Museum displays the folk culture of Tarout Island and Qatif, along with old photographs and household items spanning generations of island life.'],
       history: ['A community-rooted heritage museum preserving the everyday material culture of Tarout Island, set inside the same historic quarter that grew up around Tarout Castle.'],
@@ -4705,8 +4705,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'fathi-al-binali-museum', name: 'Fathi Al-Binali Heritage Museum, Darin', nativeName: 'متحف فتحي البنعلي التراثي',
-      region: 'eastern', city: 'Qatif', categories: ['heritage'], approx: true,
-      coords: [26.5440, 50.0760],
+      region: 'eastern', city: 'Qatif', categories: ['heritage'],
+      coords: [26.5439, 50.0765],
       tagline: 'A private museum of pearling and seafaring heritage near Darin Castle.',
       overview: ['Near the Al-Faihani Palace (Darin Castle) on Darin Island, Fathi Al-Binali Heritage Museum is a rich private collection of rare artefacts related to the Eastern Province\'s seafaring, pearl-diving and traditional-life heritage.'],
       history: ['Built from a private collection documenting the pearling economy that once defined Darin and the wider Gulf coast before the discovery of oil.'],
@@ -5569,7 +5569,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'king-abdullah-park-buraydah', name: 'King Abdullah National Park, Buraidah', nativeName: 'متنزه الملك عبدالله الوطني — بريدة',
       region: 'qassim', city: 'Buraidah', categories: ['nature'],
-      approx: true, coords: [26.3600, 43.9900],
+      coords: [26.3883, 44.0167],
       tagline: 'A 50,000 m² green space on Buraidah\'s eastern ring road.',
       overview: ['King Abdullah National Park is a roughly 50,000 m² green space in Buraidah, giving residents and visitors a place to relax away from the city centre.'],
       history: ['One of several municipal green spaces added to Buraidah in recent decades.'], religious: null,
@@ -6926,7 +6926,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'jazan-archaeology-museum', name: 'Jazan Museum of Archaeology and Heritage', nativeName: 'متحف جازان للآثار والتراث',
       region: 'jazan', city: 'Jazan', categories: ['heritage', 'archaeology'],
-      approx: true, coords: [16.9000, 42.5700],
+      coords: [17.1632, 42.6474],
       tagline: 'Finds from Neolithic flints to Islamic-era coins, beside the Al-Adrasah archaeological site.',
       overview: ['The Jazan Museum of Archaeology and Heritage sits next to the Al-Adrasah archaeological site and displays a wide range of finds from the region, spanning from Neolithic flint tools to Islamic-period currency and other relics.'],
       history: ['Run as part of the Jazan region heritage-preservation network alongside the Al-Adrasah site.'], religious: null,
@@ -7009,7 +7009,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'jazan', city: 'Al-Harth', categories: ['nature'],
       status: 'check',
       notice: 'Reported distance, temperature and development status vary by source — confirm current access locally before planning a visit.',
-      approx: true, coords: [16.7842, 43.1529],
+      coords: [16.7638, 43.1299],
       tagline: 'Sulfur-rich thermal springs in the Jazan highlands, used for therapeutic bathing.',
       overview: ['Al-Khoubah is a hot spring roughly 70–75 km east/south-east of Jazan city, near Al-Harth Governorate. Its sulfurous, mineral-rich water (reported temperatures range widely across sources, from about 45°C to over 70°C) is traditionally used by visitors seeking relief from skin conditions and rheumatism.'],
       history: ['Assessed at various points by Saudi tourism authorities as a potential health-tourism investment site.'],
@@ -7189,7 +7189,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-midmar-tower', name: 'Kasbat Al-Midmar, Badr Al-Janub', nativeName: 'قصبة المضمار',
       region: 'najran', city: 'Badr Al-Janub', categories: ['heritage'],
-      approx: true, coords: [17.3300, 43.9300],
+      coords: [17.8844, 43.7151],
       tagline: 'A restored seven-storey, 300-year-old mud watchtower.',
       overview: ['Kasbat Al-Midmar is a seven-storey mud-brick tower in the old quarter of Badr Al-Janub, north of Najran, dating back more than three centuries. Originally built to safeguard nearby farmland, it was once known as part of "Badr Palaces" and stands near the ruins of Al-Qasabah.'],
       history: ['Restored and now maintained under Saudi Arabia\'s Heritage Commission (reported July 2025).'],
@@ -7878,7 +7878,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'eve-grave-cemetery-jeddah', name: 'Mother Eve Cemetery (Qabr Hawwa)', nativeName: 'مقبرة أمنا حواء',
       region: 'makkah', city: 'Jeddah', categories: ['heritage'],
-      coords: [21.491944, 39.19],
+      coords: [21.4920, 39.1903],
       tagline: 'A vast ancient burial ground tied to a famous — and disputed — local legend.',
       overview: [
         'Known locally as Qabr Hawwa ("the Grave of Eve"), this is one of the oldest and largest cemeteries in Jeddah, in the Al-Ammariyah district not far from Al-Balad. Local tradition for centuries held that it contained an extraordinarily long grave attributed to Hawwa (Eve), linking Jeddah\'s own name — popularly explained as derived from "jaddah," grandmother — to the mother of humanity.',
@@ -9883,8 +9883,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'via-riyadh', name: 'VIA Riyadh', nativeName: 'فيا الرياض',
-      region: 'riyadh', city: 'Riyadh', categories: ['modern'], approx: true,
-      coords: [24.7539, 46.6008],
+      region: 'riyadh', city: 'Riyadh', categories: ['modern'],
+      coords: [24.6671, 46.6263],
       tagline: 'A luxury dining, cinema and shopping quarter in Hittin.',
       overview: [
         'VIA Riyadh is an open-air luxury complex in the Hittin district, built in the pale-stone Salmani style the capital has adopted for its new civic architecture. It gathers high-end restaurants, flagship boutiques and premium cinemas, including an opera-style theatre, around landscaped courtyards.',
@@ -13841,7 +13841,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'qasr-kaf', name: 'Kaf Palace (Qasr Ibn Shalan), Qurayyat', nativeName: 'قصر كاف',
       region: 'jawf', city: 'Qurayyat', categories: ['heritage'],
-      approx: true, coords: [31.4000, 37.3900],
+      coords: [31.3949, 37.5014],
       tagline: 'A basalt-and-stone palace-fort near the Jordanian border, also known as Qasr Ibn Shalan.',
       overview: ['Kaf Palace — also known as Qasr Ibn Shalan after the Al-Rwala tribal leader connected with it — stands on a hill in the village of Kaf near Qurayyat, built from dark local basalt with four corner towers enclosing a roughly 3,005-square-metre compound, with sweeping views over the salt plains of Wadi Sirhan. The fort sits within the older heritage village of Kaf itself, whose black-basalt-and-mud houses, historic wells and sulphur-spring date gardens spread out around the base of the hill — so the palace and the surrounding village are best understood as one site, with the fort as its historic administrative and defensive core.'],
       history: ['The palace was built in 1338 AH (1920 CE), shortly before King Abdulaziz\'s forces extended control over the northern border area in the 1920s, and it served as a fortified residence and local seat of authority during that consolidation. The village of Kaf around it is considerably older, having grown up along the Wadi al-Sirhan caravan corridor between Najd and the Levant, where travellers could draw on its wells and natural sulphur springs.'],
@@ -15265,8 +15265,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'dumat-al-jandal-wall', name: 'Dumat al-Jandal Wall', nativeName: 'سور دومة الجندل',
-      region: 'jawf', city: 'Dumat al-Jandal', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [29.9444, 39.5035],
+      region: 'jawf', city: 'Dumat al-Jandal', categories: ['heritage', 'archaeology'],
+      approx: true, coords: [29.8294, 39.8430],
       tagline: 'Defensive stone walls of the 2,000-year-old oasis city of Adummatu.',
       overview: ['Surviving stretches of defensive stone wall mark the perimeter of the ancient oasis city that Assyrian sources called Adummatu — more than 2,000 years old — built to protect the settlement and its caravan trade from raids as it sat astride routes linking Arabia, the Levant and Mesopotamia.'],
       history: ['Dumat al-Jandal\'s fortifications are mentioned indirectly through its long record of sieges and campaigns, from Assyrian military texts through to the early Islamic conquests; the surviving wall sections are physical evidence of the defensive infrastructure a wealthy caravan oasis needed to maintain across more than two millennia of recorded history.'],
@@ -15337,7 +15337,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'kaf-heritage-village', name: 'Kaf Heritage Village', nativeName: 'قرية كاف الأثرية',
       region: 'jawf', city: 'Qurayyat', categories: ['heritage'],
-      coords: [31.4, 37.483333],
+      coords: [31.3933, 37.4994],
       tagline: 'A black-basalt village with ancient wells and sulphur-spring date gardens.',
       overview: ['Kaf Heritage Village, surrounding the hill on which Kaf Palace (Qasr Ibn Shalan) stands, is built from mud and black basalt stone, with historic wells and natural sulphur springs that once watered its date-palm gardens — a well-preserved example of Al-Jawf\'s distinctive dark-basalt vernacular architecture in a village that long predates the fortified palace above it.'],
       history: ['Kaf grew up along the Wadi al-Sirhan caravan corridor connecting Najd to the Levant, with its sulphur springs providing a year-round water source that made it a reliable stopping point for travellers; the surrounding basalt terrain (part of the wider Harrat volcanic fields of northern Arabia) gave the village its characteristic black building stone.'],
@@ -15364,8 +15364,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-saidi-castle', name: 'Al-Sa\'idi Castle', nativeName: 'قلعة الصعيدي',
-      region: 'jawf', city: 'Qurayyat', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [31.4300, 37.2000],
+      region: 'jawf', city: 'Qurayyat', categories: ['heritage', 'archaeology'],
+      coords: [31.3979, 37.4966],
       tagline: 'A 1st-century Nabataean hilltop fort with 800 m of surviving black-basalt walls.',
       overview: ['Al-Sa\'idi Castle is a hilltop fortification from the Nabataean period (around the 1st century CE), built from black basalt stone with roughly 800 metres of defensive wall surviving along the hill\'s perimeter, making it one of the more substantial standing Nabataean-era fortifications in the Al-Qurayyat area.'],
       history: ['The castle\'s Nabataean-period construction connects it to the same trade-route defensive network as other 1st-century sites in Al-Jawf, such as Marid Castle and Ithra Castle, all guarding different approaches to the Wadi al-Sirhan corridor that the Nabataean kingdom relied on for its northern Arabian trade.'],
