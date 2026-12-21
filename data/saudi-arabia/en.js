@@ -9921,25 +9921,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['The aircraft outside are the highlight — leave time for them.', 'Good for children, with space to move around.', 'Bring ID; this is a military-run site.']
     },
     {
-      id: 'riyadh-park-mall', name: 'Riyadh Park', nativeName: 'الرياض بارك',
-      region: 'riyadh', city: 'Riyadh', categories: ['modern'],
-      coords: [24.7569, 46.6301],
-      tagline: 'One of the capital\'s biggest malls, with a large cinema.',
-      overview: [
-        'Riyadh Park in Al-Aqiq is a large modern mall with international and Saudi brands, a wide food court, a multiplex cinema and indoor entertainment for children.',
-        'Like most Gulf malls it doubles as a public space: people come to walk, eat and escape the heat as much as to shop.'
-      ],
-      history: ['Opened in 2017 and extended since, it was one of the first malls in Riyadh to open a cinema after the 35-year ban on cinemas ended in 2018.'],
-      religious: null,
-      highlights: ['Cinema multiplex', 'International and local brands', 'Food court and restaurants', 'Indoor play areas', 'Air-conditioned walking in summer'],
-      hours: { summary: 'Daily, roughly 10:00 until midnight (longer at weekends)', details: ['Shorter daytime hours and very late nights during Ramadan'], note: 'Some shops pause briefly at prayer times.' },
-      tickets: { required: false, price: 'Free to enter', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Al-Aqiq, north-west Riyadh, near KAFD.', transport: 'Taxi or ride-hailing; metro Line 4 and 6 stations are near KAFD.' },
-      bestTime: 'Any time; a useful refuge in summer', duration: '2 hours',
-      dress: 'Modest casual.',
-      tips: ['Combine with KAFD, which is a short drive away.', 'Weekday afternoons are the quietest.', 'Cinema tickets are cheaper before the evening shows.']
-    },
-    {
       id: 'sadus', name: 'Sadus Heritage Village', nativeName: 'قرية سدوس التراثية',
       region: 'riyadh', city: 'Sadus, Diriyah', categories: ['heritage', 'archaeology'],
       coords: [24.9917, 46.2075], wiki: 'https://en.wikipedia.org/wiki/Sadus',
