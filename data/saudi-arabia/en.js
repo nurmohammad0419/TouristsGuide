@@ -1041,11 +1041,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       tagline: 'A quiet Gulf of Aqaba waterfront promenade at Saudi Arabia\'s northern tip.',
       overview: ['Haql\'s corniche runs along the Gulf of Aqaba shore at Saudi Arabia\'s northernmost coastal town, with calm clear water, views across to Egypt\'s Sinai mountains, and a relaxed promenade for walks and picnics.'],
       history: ['Part of Haql Governorate, on Saudi Arabia\'s northernmost Red Sea / Gulf of Aqaba coast.'], religious: null,
-      highlights: ['Gulf of Aqaba views', 'Swimming and picnic spots', 'Sunset walks'],
+      highlights: ['Gulf of Aqaba views', 'Picnic spots', 'Sunset walks'],
       hours: { summary: 'Open daily', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU), about 2.5 hours', road: 'Haql town, along the coast road.', transport: 'Car.' },
-      bestTime: 'October – April', duration: '1–2 hours', dress: 'Modest swimwear.', tips: ['Combine with Haql Castle and the Georgios G shipwreck.']
+      bestTime: 'October – April', duration: '1–2 hours', dress: 'Modest swimwear.', tips: ['Combine with Haql Castle and the Georgios G shipwreck.', 'Swimming is prohibited in some areas — Saudi Border Guards signs read "No Swimming (Dangerous Area)" and warn of penalties for violators. Only swim where it is clearly allowed.']
     },
     {
       id: 'sharma-beach-neom', name: 'Sharma Beach & NEOM Bay', nativeName: 'شاطئ شرما – نيوم',
@@ -1180,11 +1180,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: ['Al-Nakheel Park is a roughly 28,000 m² waterfront park in Haql governorate on the Gulf of Aqaba coast, popular with families, including large Eid crowds reported in local press.'],
       history: ['A community park serving Haql\'s coastal district, distinct from the separate Haql Corniche promenade nearby.'],
       religious: null,
-      highlights: ['Waterfront green space', 'Children\'s playground', 'Popular local gathering spot during holidays'],
+      highlights: ['Waterfront green space with palm trees', 'Children\'s playground', 'Heart-shaped photo-frame sculpture on the seafront', 'Popular local gathering spot during holidays'],
       hours: { summary: 'Typically daytime and evening hours', details: [], note: 'Check locally for current hours.' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU)', road: 'Haql governorate, Gulf of Aqaba coast.', transport: 'Taxi or car.' },
-      bestTime: 'October – April, or evenings year-round', duration: '30–60 minutes', dress: 'Casual.', tips: ['Combine with Haql Corniche and Haql Castle on the same coastal visit.']
+      bestTime: 'October – April, or evenings year-round', duration: '30–60 minutes', dress: 'Casual.', tips: ['Combine with Haql Corniche and Haql Castle on the same coastal visit.', 'Swimming is prohibited along parts of this shore — Saudi Border Guards signs read "No Swimming (Dangerous Area)" and warn of penalties for violators. Obey the signs.']
     },
     {
       id: 'qurayyah-archaeological-site', name: 'Qurayyah Archaeological Site', nativeName: 'موقع القريّة الأثري',
