@@ -3436,6 +3436,36 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   }
  ],
+ "alula-mushroom-rock": [
+  {
+   "src": "assets/photos/alula-mushroom-rock/u1.webp",
+   "thumb": "assets/photos/alula-mushroom-rock/u1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/alula-mushroom-rock/u2.webp",
+   "thumb": "assets/photos/alula-mushroom-rock/u2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/alula-mushroom-rock/u3.webp",
+   "thumb": "assets/photos/alula-mushroom-rock/u3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/alula-mushroom-rock/u4.webp",
+   "thumb": "assets/photos/alula-mushroom-rock/u4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
  "maghaer-shuaib": [
   {
    "src": "assets/photos/maghaer-shuaib/1.webp",

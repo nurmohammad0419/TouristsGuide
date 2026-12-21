@@ -3894,6 +3894,25 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Not recommended for young children because of the steep drop near the opening.', 'Combine with Elephant Rock, which is the starting point for the hike.', 'Carry water — there is no shade or facilities on the trail.']
     },
     {
+      id: 'alula-mushroom-rock', name: 'Mushroom Rock, AlUla', nativeName: 'صخرة المشروم — العلا',
+      region: 'madinah', city: 'AlUla', categories: ['nature'],
+      coords: [26.6847, 37.9796],
+      tagline: 'A sandstone cap balanced on a slender stem, a short walk from Elephant Rock.',
+      overview: [
+        'This free-standing sandstone formation in the valley near Elephant Rock has a broad, overhanging cap resting on a much narrower stem, giving it the shape of a giant mushroom. Its cap is several times the height of a person standing beneath it.',
+        'Wind and sand have carved the cap into hollows, ledges and honeycomb pockets, and the layered bands of yellow, orange and red sandstone show clearly on its underside. From different sides the rock looks quite different — from one angle it resembles a bird\'s head jutting out from the cliff behind.',
+        'It stands on an open sandy plain beside palm farms, with AlUla\'s sandstone outcrops on the horizon, about 400 metres from Jar Rock and 550 metres from Elephant Rock.'
+      ],
+      history: ['A natural rock formation shaped by erosion, not an archaeological site.'],
+      religious: null,
+      highlights: ['Mushroom-shaped cap on a narrow stem', 'Layered, multi-coloured sandstone', 'Changes shape from different angles', 'Easy to combine with Elephant Rock and Jar Rock'],
+      hours: { summary: 'Open at all times, daylight hours recommended', details: [], note: 'No facilities at the rock itself.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket.'], links: [] },
+      gettingThere: { airport: 'AlUla International Airport (ULH)', road: 'In the valley near Elephant Rock (Jabal AlFil), about 550 m from it.', transport: 'Car to Elephant Rock, then a short walk or drive on the sand.' },
+      bestTime: 'Early morning or late afternoon, October – April', duration: '20–30 minutes', dress: 'Comfortable shoes, sun protection.',
+      tips: ['Do not carve, write on or climb the rock — the narrow stem already shows scratched graffiti.', 'Walk around it: the shape changes completely from each side.', 'Combine with Elephant Rock and Jar Rock nearby.']
+    },
+    {
       id: 'yanbu-flower-festival-park', name: 'Yanbu Flower Festival Park', nativeName: 'حديقة مهرجان ينبع للزهور',
       region: 'madinah', city: 'Yanbu', categories: ['nature', 'modern'], featured: true,
       coords: [24.0320, 38.2021],
