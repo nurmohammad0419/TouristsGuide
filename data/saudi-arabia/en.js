@@ -1246,6 +1246,24 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '30–45 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Combine with Jabal Al-Safinah on the same desert trip.', 'Confirm current access with a local guide before heading out.']
     },
     {
+      id: 'mushroom-rock-wadi-dam', name: 'Mushroom Rock, Wadi Dam (Tabuk)', nativeName: 'صخرة المشروم',
+      region: 'tabuk', city: 'Tabuk', categories: ['nature'],
+      coords: [28.4246, 35.7347],
+      tagline: 'A lone red-sandstone rock balanced on a narrow stem in the desert west of Tabuk.',
+      overview: [
+        'Mushroom Rock is a free-standing red-sandstone formation on an open gravel plain in the Wadi Dam area of Tabuk Governorate, along the Darb Alawi desert track. Its broad, layered upper body rests on a much narrower base, giving it the mushroom shape it is named after.',
+        'Wind and sand have hollowed the sides into honeycomb-like pockets and ledges, and the stacked layers of the rock stand out clearly in low evening light. Red sandstone hills rise behind it.'
+      ],
+      history: ['A natural rock formation shaped by erosion, not an archaeological site.'],
+      religious: null,
+      highlights: ['Mushroom-shaped rock on a narrow stem', 'Honeycomb weathering in red sandstone', 'Open desert setting with sandstone hills behind', 'Good light in the late afternoon'],
+      hours: { summary: 'Open at all times — open desert', details: [], note: 'No facilities on site.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Wadi Dam area off the Darb Alawi track, west of Tabuk city; about 12 km from Ship Rock and Jabal Al-Safinah.', transport: 'Car or 4x4 on desert tracks.' },
+      bestTime: 'October – April, late afternoon', duration: '20–30 minutes', dress: 'Sturdy shoes, sun protection.',
+      tips: ['Do not climb on the rock — the narrow base makes the formation fragile.', 'Combine with Ship Rock and Jabal Al-Safinah in the same desert area.', 'Carry water; there is no shade or shop nearby.']
+    },
+    {
       id: 'bajdah-wildlife-reserve', name: 'Bajdah Wildlife Reserve (NEOM Nature Reserve)', nativeName: 'محمية بجدة للحياة الفطرية',
       region: 'tabuk', city: 'NEOM, Bajdah', categories: ['nature'], featured: true,
       coords: [28.5903, 35.6968],

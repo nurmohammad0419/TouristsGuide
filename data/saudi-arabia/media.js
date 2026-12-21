@@ -3413,6 +3413,29 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   }
  ],
+ "mushroom-rock-wadi-dam": [
+  {
+   "src": "assets/photos/mushroom-rock-wadi-dam/u1.webp",
+   "thumb": "assets/photos/mushroom-rock-wadi-dam/u1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/mushroom-rock-wadi-dam/u2.webp",
+   "thumb": "assets/photos/mushroom-rock-wadi-dam/u2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/mushroom-rock-wadi-dam/u3.webp",
+   "thumb": "assets/photos/mushroom-rock-wadi-dam/u3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
  "maghaer-shuaib": [
   {
    "src": "assets/photos/maghaer-shuaib/1.webp",
