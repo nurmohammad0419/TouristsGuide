@@ -4778,29 +4778,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://commons.wikimedia.org/wiki/File:Boulevard_Riyadh_City.jpg"
   }
  ],
- "via-riyadh": [
-  {
-   "src": "assets/photos/via-riyadh/1.jpg",
-   "thumb": "assets/photos/via-riyadh/1-sm.jpg",
-   "credit": "Saudi Press Agency (SPA)",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Via_Riyadh_(2024).jpg"
-  },
-  {
-   "src": "assets/photos/via-riyadh/2.jpg",
-   "thumb": "assets/photos/via-riyadh/2-sm.jpg",
-   "credit": "Hamza A. Durrani",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:VIA_Riyadh_entrance.jpg"
-  },
-  {
-   "src": "assets/photos/via-riyadh/3.jpg",
-   "thumb": "assets/photos/via-riyadh/3-sm.jpg",
-   "credit": "Hamza A. Durrani",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:VIA_Riyadh_back.jpg"
-  }
- ],
  "sadus": [
   {
    "src": "assets/photos/sadus/1.jpg",

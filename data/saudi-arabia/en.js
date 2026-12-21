@@ -9840,25 +9840,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['The aircraft outside are the highlight — leave time for them.', 'Good for children, with space to move around.', 'Bring ID; this is a military-run site.']
     },
     {
-      id: 'via-riyadh', name: 'VIA Riyadh', nativeName: 'فيا الرياض',
-      region: 'riyadh', city: 'Riyadh', categories: ['modern'],
-      coords: [24.6671, 46.6263],
-      tagline: 'A luxury dining, cinema and shopping quarter in Hittin.',
-      overview: [
-        'VIA Riyadh is an open-air luxury complex in the Hittin district, built in the pale-stone Salmani style the capital has adopted for its new civic architecture. It gathers high-end restaurants, flagship boutiques and premium cinemas, including an opera-style theatre, around landscaped courtyards.',
-        'It is primarily an evening destination and one of the places where Riyadh\'s new entertainment sector is most visible.'
-      ],
-      history: ['Developed by the Public Investment Fund as part of the push to keep luxury spending and entertainment inside the Kingdom, it opened in stages from 2023.'],
-      religious: null,
-      highlights: ['Salmani-style architecture and courtyards', 'Premium cinemas and a theatre', 'Flagship restaurants', 'Luxury boutiques', 'Evening people-watching'],
-      hours: { summary: 'Daily, afternoon until late', details: ['Restaurants and cinemas keep their own hours'], note: 'Opening times shift during Ramadan.' },
-      tickets: { required: false, price: 'Free to enter; everything inside is expensive', how: ['No entry ticket. Book restaurants and cinema seats in advance at weekends.'], links: [] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Hittin district, north-west Riyadh, near the Diplomatic Quarter.', transport: 'Taxi or ride-hailing; valet parking on site.' },
-      bestTime: 'November – March, evenings', duration: '2–3 hours',
-      dress: 'Smart; this is the dressiest venue in the city.',
-      tips: ['The map pin marks the Hittin district — confirm the exact entrance in your maps app.', 'Weekday evenings are far less crowded than Thursday and Friday.', 'Not a budget stop; Boulevard City is the livelier, cheaper alternative.']
-    },
-    {
       id: 'riyadh-park-mall', name: 'Riyadh Park', nativeName: 'الرياض بارك',
       region: 'riyadh', city: 'Riyadh', categories: ['modern'],
       coords: [24.7569, 46.6301],
