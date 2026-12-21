@@ -7634,6 +7634,30 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Do not touch or climb on the carved façades.', 'Combine with Moses\' Wells (Maqna) and the Tayeb Ism canyon on the coast.', 'Bring water — there are few facilities nearby.', 'Read Surah Al-A\'raf (7:85–93) and Al-Qasas (28:22–28) before visiting for context.']
     },
     {
+      id: 'bir-al-saidani-al-bad', name: 'Moses\' Well (Bir Al-Sa\'idani), Al-Bad\'', nativeName: 'بئر السعيدني — بئر موسى',
+      region: 'tabuk', city: 'Al-Bad\'', categories: ['archaeology', 'religious', 'heritage'],
+      coords: [28.4855, 35.0188],
+      tagline: 'An ancient rock-cut well with a descending stairway, linked by tradition with Prophet Musa.',
+      overview: [
+        'Bir Al-Sa\'idani, also known as Bir Musa ("Moses\' Well"), is an ancient well cut into the rock at the foot of a small hill on the eastern bank of Wadi Afal in Al-Bad\'. A stairway carved into the rock leads down inside the shaft.',
+        'It lies about 1.5 km east of the Madyan Shuaib (Mughair Shu\'ayb) rock-cut tombs, across the valley, and is described as the second most notable archaeological site in the Al-Bad\' oasis after those tombs. Parts of the well have collapsed, and remains of pools and water channels lie beside it.',
+        'The well has been enclosed with a low stone wall and an iron railing, with a paved path around it, so visitors can look down into the shaft from above.'
+      ],
+      history: [
+        'The well is described as a Nabataean-era rock-cut well serving the ancient settlement in the Al-Bad\' oasis, the area widely identified with ancient Madyan.',
+        'According to local accounts, its water turned brackish after it fell out of use, and it later came into the ownership of a man from Al-Bad\' named Al-Sa\'idani, which gave the well its present name.'
+      ],
+      religious: [
+        'Early Islamic-era sources and local tradition link the well with Prophet Musa (Moses). The Qur\'an tells how, after fleeing Egypt, he came to the water of Madyan and watered the flocks of two women, later marrying one of them (Al-Qasas 28:22–28). This identification of the well is a tradition and has not been confirmed.'
+      ],
+      highlights: ['Rock-cut well shaft with a carved stairway', 'Remains of nearby pools and water channels', 'Traditional link with Prophet Musa in Madyan', 'Short drive from the Madyan Shuaib tombs'],
+      hours: { summary: 'Check current access locally', details: [], note: 'The entrance to the site has been listed as temporarily closed on Google Maps; the well itself is fenced and seen from outside the railing.' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally about current access.'], links: [] },
+      gettingThere: { airport: 'NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)', road: 'On the eastern side of Al-Bad\' town, about 1.5 km east of the Madyan Shuaib tombs.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '20–30 minutes', dress: 'Modest clothes, sun hat and sturdy shoes.',
+      tips: ['Stay outside the railing — the shaft is deep and parts of it have collapsed.', 'Combine with the Madyan Shuaib tombs on the same visit.']
+    },
+    {
       id: 'red-sea-global', name: 'Shura Island — The Red Sea', nativeName: 'جزيرة شورى — البحر الأحمر',
       region: 'tabuk', city: 'Umluj / Al-Wajh', categories: ['coast', 'modern'], featured: true,
       coords: [25.5035, 36.9535], wiki: 'https://en.wikipedia.org/wiki/Red_Sea_Global',

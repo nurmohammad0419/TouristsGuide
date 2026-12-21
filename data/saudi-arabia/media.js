@@ -3339,6 +3339,43 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A8%D9%84_%D8%B4%D8%AF%D8%A71.jpg"
   }
  ],
+ "bir-al-saidani-al-bad": [
+  {
+   "src": "assets/photos/bir-al-saidani-al-bad/u1.webp",
+   "thumb": "assets/photos/bir-al-saidani-al-bad/u1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/bir-al-saidani-al-bad/u2.webp",
+   "thumb": "assets/photos/bir-al-saidani-al-bad/u2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/bir-al-saidani-al-bad/u3.webp",
+   "thumb": "assets/photos/bir-al-saidani-al-bad/u3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/bir-al-saidani-al-bad/u4.webp",
+   "thumb": "assets/photos/bir-al-saidani-al-bad/u4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/bir-al-saidani-al-bad/u5.webp",
+   "thumb": "assets/photos/bir-al-saidani-al-bad/u5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
  "maghaer-shuaib": [
   {
    "src": "assets/photos/maghaer-shuaib/1.webp",
