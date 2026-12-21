@@ -4719,8 +4719,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-tuwayyah-tower', name: 'Al-Tuwayyah Archaeological Tower, Jubail', nativeName: 'برج الطوية الأثري',
-      region: 'eastern', city: 'Jubail', categories: ['heritage'], approx: true,
-      coords: [27.0050, 49.6600],
+      region: 'eastern', city: 'Jubail', categories: ['heritage'],
+      coords: [27.0125, 49.6371],
       tagline: 'A 1928 Najdi defensive tower built on King Abdulaziz\'s orders to protect Jubail.',
       overview: ['Al-Tuwayyah Tower is a roughly 12 m defensive watchtower in Najdi architectural style, built in 1928 on the orders of King Abdulaziz Al Saud to protect the ancient Bir Al-Tuwayyah well and the town of Jubail.'],
       history: ['Built in 1928 as part of the security measures of the early unification period, the tower is considered one of the important monuments of Saudi unification-era history on the Gulf coast.'],
@@ -4747,8 +4747,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-dafi-site', name: 'Al-Dafi Archaeological Site, Jubail', nativeName: 'موقع الدفي الأثري',
-      region: 'eastern', city: 'Jubail', categories: ['archaeology'], approx: true,
-      coords: [27.0200, 49.5900],
+      region: 'eastern', city: 'Jubail', categories: ['archaeology'],
+      coords: [27.1093, 49.5727],
       tagline: 'An ancient settlement site inside Jubail Industrial City, found in 1982.',
       overview: ['Al-Dafi is an ancient archaeological site within Jubail Industrial City, discovered around 1982, providing evidence of the area\'s ancient coastal settlement and trade history.'],
       history: ['Found during the development of Jubail Industrial City in the early 1980s, Al-Dafi is one of several finds confirming a long history of coastal habitation in the Jubail area well before the modern industrial city was built.'],
@@ -4761,8 +4761,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'mardumah-site', name: 'Mardumah Archaeological Site, Jubail', nativeName: 'موقع مردومة الأثري',
-      region: 'eastern', city: 'Jubail', categories: ['archaeology'], approx: true,
-      coords: [27.0300, 49.6500],
+      region: 'eastern', city: 'Jubail', categories: ['archaeology'],
+      coords: [27.1187, 49.4831],
       tagline: 'A recognised coastal archaeological site in Jubail governorate.',
       overview: ['Mardumah is a recognised archaeological site on the coastal fringe of Jubail governorate, preserving evidence of ancient settlement and historic occupation layers.'],
       history: ['One of the lesser-known but officially recognised archaeological sites documenting the long history of coastal settlement across the Jubail area.'],
@@ -4803,8 +4803,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'old-souq-hafar-al-batin', name: 'Old Souq of Hafar Al-Batin', nativeName: 'السوق القديم بحفر الباطن',
-      region: 'eastern', city: 'Hafar Al-Batin', categories: ['heritage'], approx: true,
-      coords: [28.4350, 45.9700],
+      region: 'eastern', city: 'Hafar Al-Batin', categories: ['heritage'],
+      coords: [28.4392, 45.9753],
       tagline: 'One of the north\'s oldest traditional markets, near the Abu Musa Al-Ash\'ari wells.',
       overview: ['Located in the Abu Musa Al-Ash\'ari area, the Old Souq of Hafar Al-Batin is one of the town\'s oldest traditional markets, selling traditional Arabian clothing (bisht), handicrafts and items tied to desert life.'],
       history: ['A long-running market reflecting Hafar Al-Batin\'s role as a trading post on the historic desert and pilgrimage routes of northern Arabia.'],
@@ -4817,8 +4817,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-suayrah-museum', name: 'Al-Su\'ayrah Heritage Museum, Hafar Al-Batin', nativeName: 'متحف السعيرة التراثي',
-      region: 'eastern', city: 'Hafar Al-Batin', categories: ['heritage'], approx: true,
-      coords: [28.4000, 45.9500],
+      region: 'eastern', city: 'Hafar Al-Batin', categories: ['heritage'],
+      coords: [27.8232, 47.5134],
       tagline: 'A private museum with three exhibition rooms of local heritage.',
       overview: ['In the Al-Su\'ayrah area of Hafar Al-Batin, this private heritage museum has three exhibition rooms displaying the region\'s traditional household items, textiles, swords and rare vintage cars.'],
       history: ['Built from a private collection preserving the material heritage of daily and desert life in the northern Eastern Province.'],
@@ -4859,8 +4859,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-nariyah-market', name: 'Al-Nariyah Traditional Market', nativeName: 'سوق النعيرية الشعبي',
-      region: 'eastern', city: 'Al-Nariyah', categories: ['heritage'], approx: true,
-      coords: [27.4567, 48.4844],
+      region: 'eastern', city: 'Al-Nariyah', categories: ['heritage'],
+      coords: [27.4646, 48.4841],
       tagline: 'A well-known market for Bedouin Sadu weaving and desert handicrafts.',
       overview: ['Al-Nariyah\'s traditional market is known for Bedouin Sadu weaving, palm-leaf handicrafts, pure ghee and other traditional products of desert life, and is one of the governorate\'s leading cultural and tourism symbols.'],
       history: ['A living market preserving Bedouin craft traditions, particularly the woven Sadu textiles historically produced by desert communities across northern Arabia.'],
@@ -4887,8 +4887,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'qaryat-al-janubiyah-village', name: 'Qaryat Al-Janubiyah Heritage Village', nativeName: 'قرية الجنوبية التراثية',
-      region: 'eastern', city: 'Qaryat Al-Ulya', categories: ['heritage'], approx: true,
-      coords: [27.4800, 47.7500],
+      region: 'eastern', city: 'Qaryat Al-Ulya', categories: ['heritage'],
+      coords: [27.5548, 47.6948],
       tagline: 'An early-20th-century farming village south-east of Qaryat Al-Ulya.',
       overview: ['South-east of Qaryat Al-Ulya, Qaryat Al-Janubiyah is an early-20th-century heritage village known for its fertile farmland, natural resources and traditional local architecture.'],
       history: ['Included in the Eastern Province Development Authority\'s heritage-revival programme, the village preserves the agricultural and architectural character of the governorate\'s early settlements.'],
@@ -4901,8 +4901,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-qaraa-museum', name: 'Al-Qar\'aa Heritage Museum', nativeName: 'متحف القرعاء',
-      region: 'eastern', city: 'Qaryat Al-Ulya', categories: ['heritage'], approx: true,
-      coords: [27.6000, 47.6000],
+      region: 'eastern', city: 'Qaryat Al-Ulya', categories: ['heritage'],
+      coords: [27.4522, 46.8674],
       tagline: 'A regional museum of desert and Summan-area heritage.',
       overview: ['Located in the Al-Qar\'aa centre of Qaryat Al-Ulya governorate, this regional heritage museum preserves historic items related to the traditional life of the Summan desert region.'],
       history: ['A local heritage museum documenting desert life in the Summan area, part of the wider heritage-preservation efforts across Qaryat Al-Ulya governorate.'],
@@ -5603,8 +5603,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'buraydah-heritage-village', name: 'Buraydah Heritage Village, Al-Sabbakh', nativeName: 'قرية بريدة التراثية',
-      region: 'qassim', city: 'Buraidah', categories: ['heritage'], approx: true,
-      coords: [26.3150, 43.9600],
+      region: 'qassim', city: 'Buraidah', categories: ['heritage'],
+      coords: [26.3098, 43.9806],
       tagline: 'A village of traditional Najdi houses, palaces and watchtowers beside Buraydah\'s palm groves.',
       overview: ['Buraydah Heritage Village sits in the Al-Sabbakh district next to the city\'s palm gardens, gathering restored examples of traditional Najdi mud-brick architecture, including houses, palaces and watchtowers, in one walkable heritage area.'],
       history: ['Preserves the mud-brick building style typical of old Qassim towns before the shift to modern construction in the later 20th century.'],
@@ -5711,7 +5711,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-tarafiyah-battle-site', name: 'Al-Tarafiyah Battle Site', nativeName: 'موقع معركة الطرفية',
       region: 'qassim', city: 'Buraidah', categories: ['heritage'],
-      approx: true, coords: [26.3646, 43.9762],
+      approx: true, coords: [26.5346, 44.0134],
       tagline: 'The site of an 1907 battle fought during the Saudi unification of Qassim.',
       overview: ['Al-Tarafiyah is the site of a historic battle fought in 1325 AH (1907 CE), during the period when Abdulaziz Al Saud and his rivals in the Al Rashid dynasty contested control of Al-Qassim as part of the wider Saudi unification campaigns.'],
       history: ['Part of the string of early 20th-century battles across Najd and Qassim between Al Saud and Al Rashid forces that shaped the eventual unification of Saudi Arabia.'],
@@ -5725,8 +5725,8 @@ TG.registerCountry('saudi-arabia', 'en', {
 
     {
       id: 'al-shimasiyah-heritage-museum', name: 'Al-Shimasiyah Heritage Museum', nativeName: 'متحف الشماسية التراثي',
-      region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage'], approx: true,
-      coords: [26.1500, 44.5500],
+      region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage'],
+      coords: [26.3276, 44.2534],
       tagline: 'A local museum of rare manuscripts, old coinage and genealogical records.',
       overview: ['Al-Shimasiyah Heritage Museum holds a collection of rare manuscripts, antique coins, traditional tools and genealogical documents tracing local family lineages in the Al-Shimasiyah area of Al-Qassim.'],
       history: ['Built up as a local heritage collection documenting Al-Shimasiyah\'s families and material culture.'],
@@ -5774,7 +5774,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'hikar-archaeological-dam', name: 'Hikar Archaeological Dam, Umm Hazm', nativeName: 'سد حكار الأثري بأم حزم',
       region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage','archaeology'], approx: true,
-      coords: [26.2000, 44.6000],
+      coords: [25.7714, 44.5504],
       tagline: 'A 229-metre early Islamic-era stone dam.',
       overview: ['The Hikar Dam at Umm Hazm, in Al-Shimasiyah governorate, is an early Islamic-period stone dam roughly 229 metres long, built to manage seasonal floodwater for agriculture.'],
       history: ['Represents the water-management engineering of early Islamic-era settlement in Al-Qassim\'s wadis.'],
@@ -5802,7 +5802,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-shimasiyah-standing-stones', name: 'Al-Shimasiyah Standing Stones', nativeName: 'النصب الحجرية في الشماسية',
       region: 'qassim', city: 'Al-Shimasiyah', categories: ['heritage','archaeology'], approx: true,
-      coords: [26.1600, 44.5300],
+      coords: [26.3989, 44.3849],
       tagline: 'Prehistoric Neolithic standing-stone monuments.',
       overview: ['Al-Shimasiyah\'s standing stones are a set of prehistoric Neolithic-period stone pillars erected in the local desert landscape, among the older archaeological traces found in Al-Qassim.'],
       history: ['Part of a wider pattern of Neolithic stone monuments found across northern and central Arabia.'],
@@ -5833,8 +5833,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'king-abdulaziz-palace-qibah', name: 'King Abdulaziz Historical Palace, Qibah', nativeName: 'قصر الملك عبدالعزيز التاريخي في قبة',
-      region: 'qassim', city: 'Al-Asyah', categories: ['heritage'], approx: true,
-      coords: [26.8100, 44.2300],
+      region: 'qassim', city: 'Al-Asyah', categories: ['heritage'],
+      coords: [27.4014, 44.3218],
       tagline: 'A 15,000 m² royal Najdi palace built in 1351 AH (1932).',
       overview: ['The King Abdulaziz Historical Palace in Qibah, Al-Asyah governorate, is a royal Najdi palace covering about 15,000 m², built in 1351 AH (1932) — the same year the Kingdom of Saudi Arabia was proclaimed.'],
       history: ['Built as a royal residence during the consolidation of the newly unified Saudi state in the early 1930s.'],
@@ -5931,8 +5931,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-ghada-heritage-village', name: 'Al-Ghada Heritage Village, Unaizah', nativeName: 'قرية الغضا التراثية',
-      region: 'qassim', city: 'Unaizah', categories: ['heritage'], approx: true,
-      coords: [26.1000, 44.0100],
+      region: 'qassim', city: 'Unaizah', categories: ['heritage'],
+      coords: [26.0040, 43.9534],
       tagline: 'A roughly 400,000 m² heritage village and market on Unaizah\'s outskirts.',
       overview: ['Al-Ghada Heritage Village is a large heritage area, covering roughly 400,000 m², combining a traditional Najdi village with an associated market — one of the larger heritage complexes around Unaizah.'],
       history: ['Represents the scale of Unaizah\'s historic hinterland villages, which supported the main trading town with agriculture and local produce.'],
@@ -5963,8 +5963,8 @@ TG.registerCountry('saudi-arabia', 'en', {
 
     {
       id: 'souq-al-majlis-al-mithnab', name: 'Souq Al-Majlis, Al-Mithnab', nativeName: 'سوق المجلس الشعبي',
-      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'], approx: true,
-      coords: [25.8620, 44.2220],
+      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'],
+      coords: [25.8683, 44.2278],
       tagline: 'A historic 33-shop market dating to the 10th century AH.',
       overview: ['Souq Al-Majlis is a historic market in Al-Mithnab\'s old Al-Dirah quarter, with about 33 traditional mud shops dating back to the 10th century AH (around the 15th–16th century CE).'],
       history: ['One of Al-Qassim\'s older documented markets, reflecting Al-Mithnab\'s role as a local trading centre over several centuries.'],
@@ -6029,8 +6029,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'dar-al-husayani-museum', name: 'Dar Al-Husayani Heritage Museum, Al-Mithnab', nativeName: 'متحف دار الحسياني للتراث',
-      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'], approx: true,
-      coords: [25.8600, 44.2250],
+      region: 'qassim', city: 'Al-Mithnab', categories: ['heritage'],
+      coords: [25.8688, 44.2104],
       tagline: 'A private museum of historic weapons, coinage and vintage cars.',
       overview: ['Dar Al-Husayani Heritage Museum, in Al-Mithnab, displays historic weapons, old coins, documents and vintage cars as part of a privately built heritage collection.'],
       history: ['Part of the wider pattern of private family heritage museums found across Al-Qassim\'s towns.'],
@@ -6044,8 +6044,8 @@ TG.registerCountry('saudi-arabia', 'en', {
 
     {
       id: 'al-shubaibiyah-mosque', name: 'Al-Shubaibiyah Historic Mosque, Al-Badayea', nativeName: 'مسجد الشبيبية التاريخي',
-      region: 'qassim', city: 'Al-Badayea', categories: ['heritage','religious'], approx: true,
-      coords: [26.5800, 43.6700],
+      region: 'qassim', city: 'Al-Badayea', categories: ['heritage','religious'],
+      coords: [26.0304, 43.7664],
       tagline: 'A 1934 Najdi mud mosque with a conical minaret.',
       overview: ['Al-Shubaibiyah Historic Mosque, in Al-Badayea governorate, was built in 1353 AH (1934) in traditional mud-brick style, with the conical minaret characteristic of older Najdi mosques.'],
       history: ['Built in the early years of the unified Saudi state, reflecting the continuing use of traditional Najdi mosque architecture into the 1930s.'],
@@ -6090,8 +6090,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'qasr-athlah', name: 'Qasr Athlah, Ar Rass', nativeName: 'قصر عذلة',
-      region: 'qassim', city: 'Ar Rass', categories: ['heritage'], approx: true,
-      coords: [25.8500, 43.4900],
+      region: 'qassim', city: 'Ar Rass', categories: ['heritage'],
+      coords: [25.9289, 43.6255],
       tagline: 'An 1844 palace of about 1,300 m² on the bank of Wadi Al-Rummah.',
       overview: ['Qasr Athlah (Athlah Historic Palace) was built in 1260 AH (1844) on the bank of Wadi Al-Rummah, Saudi Arabia\'s longest valley, covering roughly 1,300 m².'],
       history: ['Represents mid-19th-century Najdi palace construction along the fertile margins of Wadi Al-Rummah.'],
