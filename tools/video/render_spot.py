@@ -36,6 +36,7 @@ data = site_spots()
 BY_ID = {s['id']: s for s in data['spots']}
 if A.spot not in BY_ID: raise SystemExit(f'unknown spot: {A.spot}')
 S = BY_ID[A.spot]
+all_media = site_media()
 REGIONS = {r['id']: r for r in data['regions']}
 CATS = data.get('categories', {})
 OUT = Path(A.out or HERE / 'out' / f'spot-{A.spot}'); OUT.mkdir(parents=True, exist_ok=True)
@@ -44,8 +45,8 @@ URL = f'https://gospotguide.com/saudi-arabia/{A.spot}/'
 # ---------- narration from the page ----------
 def sentences(s):
     s = re.sub(r'\s+', ' ', s or '').strip()
-    parts = re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"\'(])', s)
-    return [p.strip() for p in parts if p.strip()]
+    parts = re.split(r'(?<=[.!?])(?<!\bSt\.)(?<!\bDr\.)(?<!\bMt\.)(?<!\bNo\.)(?<!\bapprox\.)\s+(?=[A-Z0-9"\'(])', s)
+    return [p.strip() for p in parts if p.strip() and 'update this page' not in p and 'page will be updated' not in p]
 
 def first_words(paras, max_words):
     out, n = [], 0
@@ -61,39 +62,76 @@ def clause(s):
     s = (s or '').strip().rstrip('.')
     return s
 
+def km(a, b):
+    la, lo, la2, lo2 = map(math.radians, (*a, *b))
+    return 6371 * 2 * math.asin(math.sqrt(math.sin((la2 - la) / 2) ** 2 + math.cos(la) * math.cos(la2) * math.sin((lo2 - lo) / 2) ** 2))
+
+def short_name(s): return re.sub(r'\s*\([^)]*\)', '', s['name']).strip() or s['name']
+
+def nearby():
+    """Another place to visit close by: (spot, km in a straight line). Only places with an exact map pin and confirmed access."""
+    if S.get('approx') or not S.get('coords'): return None
+    words = lambda s: set(re.findall(r'[a-z]{4,}', short_name(s).lower()))
+    out = []
+    for o in data['spots']:
+        if o['id'] == S['id'] or o.get('approx') or o.get('status') or not o.get('coords') or words(o) & words(S): continue
+        k = km(S['coords'], o['coords'])
+        if 1 <= k <= 40: out.append((not all_media.get(o['id']), k, o['id'], o))   # places with photos first: easier to look up
+    return (min(out)[3], round(min(out)[1])) if out else None
+
+KNOW = 'One thing to know first.'
+def key_fact():
+    """The one thing a visitor should know first: closed/unconfirmed access, then booking rules, then the first tip."""
+    if S.get('status') and S.get('notice'): return first_words([S['notice']], 25)[0]
+    note = (S.get('hours') or {}).get('note') or ''; tk = S.get('tickets') or {}
+    for x in sentences(note):
+        if re.search(r'\bbook|permit|in advance|not allowed|guide|only\b|women|\b4x4|four-wheel|bring|never|non-muslim', x, re.I): return x
+    return next((x for x in sentences((S.get('tips') or [''])[0])), '')
+
+def full_stop(x): return x if x[-1:] in '.!?' else x + '.'
+
 def build_script():
     name = S['name']; region = REGIONS.get(S.get('region'), {}).get('name', '')
     city = S.get('city') or ''
     where = f'in {city}, {region}' if city and city not in region else (f'in {region}' if region else 'in Saudi Arabia')
+    if city.lower().startswith('near '): where = f'near {city[5:]}' + (f', {region}' if region else '')
     short = re.sub(r'\s*\([^)]*\)', '', name).strip() or name
     # opening: the page's tagline as the hook, then the name as a beat of its own; the place follows
-    intro = ([clause(S['tagline']) + '.'] if S.get('tagline') else []) + [f'This is {short}.']
+    intro = ([clause(S['tagline']) + '.'] if S.get('tagline') else []) + [f'This is {short}.' if S.get('status') else f'This is {short}: here is what to know before you visit.']
     # the long (wide) video tells the whole story from the page: overview, then the history paragraphs
     over = first_words(S.get('overview') or [], 70)
     hist = [x for x in first_words(S.get('history') or [], 170) if x not in over]
     story = [f'It lies {where}.'] + over + hist
     chunks = [story[i:i + 4] for i in range(0, len(story), 4)][:5]
     today = []
-    if S.get('status') == 'check' and S.get('notice'):
+    if S.get('status') and S.get('notice'):
         today += first_words([S['notice']], 40)
     hr = S.get('hours') or {}
-    if hr.get('summary'): today.append(f"Opening hours: {clause(hr['summary'])}.")
-    if hr.get('note') and S.get('status') != 'check': today += first_words([hr['note']], 25)
+    if hr.get('summary') and S.get('status') != 'closed': today.append(f"Opening hours: {clause(hr['summary'])}.")
+    if hr.get('note') and not S.get('status'): today += first_words([hr['note']], 25)
     visit = []
     tk = S.get('tickets') or {}
     if tk.get('price'): visit.append(f"Tickets: {clause(tk['price'])}.")
-    bt, du = S.get('bestTime'), S.get('duration')
+    bt, du = S.get('bestTime'), re.sub(r'(\d)\+ (\w+)', r'\1 \2 or more', S.get('duration') or '')
     if bt and du: visit.append(f'The best time to visit is {clause(bt)}. Plan about {clause(du)}.')
     elif bt: visit.append(f'The best time to visit is {clause(bt)}.')
-    ga = (S.get('gettingThere') or {}).get('airport')
+    gt = S.get('gettingThere') or {}; ga = gt.get('airport')
+    if gt.get('road'): visit.append(f"Getting there: {clause(sentences(gt['road'])[0])}.")
     if ga: visit.append(f'Nearest airport: {clause(ga)}.')
+    # one tip from the page and another place close by
+    nxt = [f"A useful tip. {full_stop(sentences(S['tips'][0])[0])}"] if S.get('tips') and S.get('status') != 'closed' else []
+    nb = nearby()
+    if nb: nxt.append(f"Nearby, you can also visit {short_name(nb[0])}, about {nb[1]} kilometre{'s' if nb[1] != 1 else ''} away in a straight line.")
     end = ['This information comes from GoSpotGuide. Hours and prices can change, so check official sources before you go.',
            'Find directions, tickets and travel tips at GoSpotGuide dot com.']
     wide = [['intro', intro]] + [['history' if i == 0 else f'history{i + 1}', c] for i, c in enumerate(chunks)] + \
+           ([['see', ['Look out for these highlights.'] + [full_stop(clause(h)) for h in S['highlights'][:3]]]] if S.get('highlights') and not S.get('status') else []) + \
            [['today', today or ['Check the latest access information before you visit.']],
-            ['visit', visit or ['Check the latest visiting information before you go.']], ['end', end]]
-    # the Short (Reels / YouTube Shorts): the same opening, a few key facts, then a pointer to the full video
-    facts = [f'It lies {where}.'] + over[:1] + ([hist[0]] if hist and len(' '.join(over[:1]).split()) < 25 else [])
+            ['visit', visit or ['Check the latest visiting information before you go.']]] + ([['next', nxt]] if nxt else []) + [['end', end]]
+    # the Short (Reels / YouTube Shorts): the same opening, one thing worth knowing, the place in brief, then the full video
+    kf = key_fact()
+    facts = ([KNOW, full_stop(kf)] if kf else []) + [f'It lies {where}.']
+    if over and len(' '.join(intro + facts + over[:1]).split()) <= 85: facts.append(over[0])   # keep the Short short
     if bt: facts.append(f'The best time to visit is {clause(bt)}.')
     return wide + [['short', facts], ['cta', ['Watch the full story on our channel, GoSpotGuide.']]]
 
@@ -114,6 +152,7 @@ def speakable(t):
     r = t.replace('\ufdfa', ', peace be upon him,').replace('—', ', ').replace('–', ' to ').replace('~', 'about ').replace('approx.', 'about').replace('Approx.', 'About')
     r = re.sub(r'\bSAR\s?([\d,]+)', r'\1 Saudi riyals', r)
     r = re.sub(r'([\d,]+)\s?SAR\b', r'\1 Saudi riyals', r)
+    r = re.sub(r'(\d[\d,.]*)\+(?=\s)', r'more than \1', r); r = r.replace('≈', 'about ')
     r = re.sub(r'(\d)\s?km\b', r'\1 kilometres', r); r = re.sub(r'(\d)\s?m\b', r'\1 metres', r)
     r = re.sub(r'\bc\.\s?(\d)', r'around \1', r)
     r = r.replace('&', 'and').replace(' / ', ' or ').replace('(', ', ').replace(')', ',')
@@ -139,7 +178,7 @@ if A.format in ('short', 'both'): PLANS['short'] = plan(SHORT_SC, 's')
 for k, v in PLANS.items(): print(k, 'total', round(v[3], 1))
 
 # ---------- visuals ----------
-media = site_media().get(A.spot, [])
+media = all_media.get(A.spot, [])
 PH = safe_photos(media, sharealike=True)
 for m_ in media:
     if m_ not in PH: print('photo not used (licence):', m_['src'], m_.get('license'))
@@ -168,9 +207,9 @@ if A.media:
 def slides(P):
     """Which picture is on screen when: [(start, end, index)], running across the scenes that show pictures.
     Each photo stays 4.5-8 s and every picture gets its turn before any repeats."""
-    end = next((sc[1] for sc in P[0] if sc[0] in ('visit', 'end', 'cta')), P[3])
+    end = next((sc[1] for sc in P[0] if sc[0] in ('visit', 'next', 'end', 'cta')), P[3])
     stills = [m_ for m_ in PH if 'clip' not in m_]
-    hold = min(8.0, max(4.5, (end - sum(m_.get('clip', 0) for m_ in PH)) / max(1, len(stills))))
+    hold = min(5.0 if len(stills) >= 5 else 8.0, max(4.5, (end - sum(m_.get('clip', 0) for m_ in PH)) / max(1, len(stills))))
     out, t, i = [], 0.0, 0
     while PH and t < end - 0.01:
         n = i % len(PH); e = min(end, t + PH[n].get('clip', hold))
@@ -180,6 +219,7 @@ def slides(P):
 SLIDES = {k_: slides(v_) for k_, v_ in PLANS.items()}
 USED = [PH[i] for i in sorted({n for sl in SLIDES.values() for _, _, n in sl})]
 print('pictures:', len(PH), 'shown:', {k_: len({n for _, _, n in sl}) for k_, sl in SLIDES.items()})
+TEXT = dict(script); TEXT.update(SHORT_SC)
 SHORT = re.sub(r'\s*\([^)]*\)', '', S['name']).strip() or S['name']
 geo = json.load(open(HERE / 'sau.geo.json'))['features'][0]['geometry']['coordinates'][0]
 LON0, LON1, LAT0, LAT1 = 34.2, 56.0, 15.8, 32.6
@@ -277,10 +317,11 @@ class Layout:
         if idx in self.clips:
             fr = self.clips[idx]; return Image.open(fr[min(len(fr) - 1, max(0, int((self.now - s) * FPS)))]).convert('RGB')
         im = self.photos[idx]; p = min(1, max(0, (self.now - s + 0.6) / (e - s + 0.6)))
-        z = 1.02 + 0.12 * p
+        # the second time round a photo comes back as a closer shot, so it feels like a new one
+        z, hy = (1.50 - 0.12 * p, (-0.08, 0.06)[i // len(PH) // 2 % 2]) if i // len(PH) % 2 else (1.02 + 0.12 * p, 0)
         cw, ch = im.width / 1.18 / z * 1.0, im.height / 1.18 / z
         dx = (0.04 if i % 2 else -0.04) * im.width * (p - .5)
-        cx, cy = im.width / 2 + dx, im.height / 2
+        cx, cy = im.width / 2 + dx, im.height / 2 + hy * im.height
         return im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
 
     def shade(self, img):
@@ -371,11 +412,41 @@ def sc_history(L, t, dur, m, part=0, lab=None):
     y = block(d, L, L.TOP + 32, SHORT, F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a)
     allh = S.get('highlights') or []
     hl = allh[(part * 4) % max(len(allh), 1):][:4] if allh else []
+    if 'see' in TEXT: hl = []      # the highlights have a scene of their own
     cards(d, L, y + 18, hl, t, 1.2, step=max(0.6, (dur - 3) / max(len(hl), 1) * 0.5))
     L.credit(d); L.corner_logo(img)
     return img
 
-def sc_short(L, t, dur, m): return sc_history(L, t, dur, m, 0, 'IN SHORT')
+def sc_see(L, t, dur, m):
+    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
+    a = ease((t - 0.2) / 0.6)
+    label(d, L, L.TOP, SHORT.upper()[:44], a)
+    y = block(d, L, L.TOP + 32, "Don't miss", F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a) + 18
+    for i, s_ in enumerate(TEXT['see'][1:]): y = cards(d, L, y, [clause(s_)], t, m[min(i + 1, len(m) - 1)] - 0.1)
+    L.credit(d); L.corner_logo(img)
+    return img
+
+def sc_next(L, t, dur, m):
+    img = L.blur.copy() if L.blur else canvas(L.W, L.H, NAVY); d = SD(img)
+    a = ease((t - 0.1) / 0.6)
+    y = int(L.H * 0.16) if L.vert else 100
+    text(d, (L.LX, y), 'BEFORE YOU GO', F('Inter-Bold', 20), GOLD, a)
+    y = block(d, L, y + 30, 'One more thing', F('InterDisplay-Black', 56 if L.vert else 60), WHITE, a) + 24
+    for i, s_ in enumerate(TEXT['next']): y = cards(d, L, y, [clause(re.sub(r'^A useful tip\. ', 'Tip: ', s_))], t, m[min(i, len(m) - 1)] - 0.1)
+    L.corner_logo(img)
+    return img
+
+def sc_short(L, t, dur, m):
+    tx = TEXT.get('short') or []
+    if len(tx) < 2 or tx[0] != KNOW: return sc_history(L, t, dur, m, 0, 'IN SHORT')
+    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
+    label(d, L, L.TOP, 'ONE THING TO KNOW FIRST', ease((t - 0.2) / 0.6))
+    fs = 50
+    while fs > 32 and len(wrap(d, tx[1], F('InterDisplay-Bold', fs), L.MAXW)) > 5: fs -= 3
+    y = block(d, L, L.TOP + 34, tx[1], F('InterDisplay-Bold', fs), WHITE, ease((t - m[1] + 0.1) / 0.5)) + 16
+    cards(d, L, y, [x for x in (S.get('highlights') or [])[:2]], t, m[min(2, len(m) - 1)], step=2.0)
+    L.credit(d); L.corner_logo(img)
+    return img
 
 def sc_cta(L, t, dur, m):
     img = canvas(L.W, L.H, NAVY); d = SD(img)
@@ -399,9 +470,10 @@ def sc_today(L, t, dur, m):
     label(d, L, L.TOP, 'TODAY', a)
     y = block(d, L, L.TOP + 32, 'The site today', F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a)
     items = []
+    if S.get('status') == 'closed': items.append('Currently closed to visitors')
     if S.get('status') == 'check': items.append('Access not confirmed: check before you go')
     hrs = S.get('hours') or {}
-    if hrs.get('summary'): items.append('Hours: ' + hrs['summary'])
+    if hrs.get('summary') and S.get('status') != 'closed': items.append('Hours: ' + hrs['summary'])
     if hrs.get('note'): items.append(hrs['note'])
     if S.get('approx'): items.append('Map location is approximate')
     cards(d, L, y + 18, items[:3], t, 0.8, step=1.2)
@@ -415,11 +487,12 @@ def sc_visit(L, t, dur, m):
     text(d, (L.LX, top), 'PLAN YOUR VISIT', F('Inter-Bold', 20), GOLD, a)
     text(d, (L.LX, top + 30), 'Visiting tips', F('InterDisplay-Black', 56 if L.vert else 60), WHITE, a)
     tk = S.get('tickets') or {}; gt = S.get('gettingThere') or {}
-    rows = [('TICKETS', tk.get('price')), ('BEST TIME', S.get('bestTime')), ('DURATION', S.get('duration')), ('NEAREST AIRPORT', gt.get('airport')), ('DRESS', S.get('dress'))]
+    rows = [('TICKETS', tk.get('price')), ('BEST TIME', S.get('bestTime') and S['bestTime'] + (f"  ·  plan {S['duration']}" if S.get('duration') else '')),
+            ('GETTING THERE', gt.get('road')), ('NEAREST AIRPORT', gt.get('airport')), ('DRESS', S.get('dress'))]
     rows = [(k, v) for k, v in rows if v][:4 if not L.vert else 5]
     y = top + 120; n = len(rows) or 1
     for i, (lab, val) in enumerate(rows):
-        k = ease((t - 0.6 - i * max(0.8, (dur - 2) / n * 0.6)) / 0.6)
+        k = ease((t - (m[i] - 0.1 if i < len(m) else m[-1] + 1.5 * (i - len(m) + 1))) / 0.6)
         f = F('Inter-SemiBold', 24 if not L.vert else 26)
         lines = wrap(d, val, f, L.MAXW - 50)[:2]
         h = 44 + 32 * len(lines)
@@ -459,7 +532,7 @@ def sc_end(L, t, dur, m):
         y += 8
     return img
 
-FN = {'intro': sc_intro, 'history': sc_history, 'today': sc_today, 'visit': sc_visit, 'end': sc_end, 'short': sc_short, 'cta': sc_cta}
+FN = {'intro': sc_intro, 'history': sc_history, 'today': sc_today, 'visit': sc_visit, 'see': sc_see, 'next': sc_next, 'end': sc_end, 'short': sc_short, 'cta': sc_cta}
 for _i in range(2, 7): FN[f'history{_i}'] = (lambda i: lambda L, t, dur, m: sc_history(L, t, dur, m, i - 1))(_i)
 
 def make_frame(L, P):
@@ -500,7 +573,7 @@ for name, (sc_, subs_, audio_, total_) in PLANS.items():
     write_srt(subs_, OUT / ('subtitles.srt' if name == 'wide' else 'subtitles-short.srt'))
 CREDITS = list(dict.fromkeys(' '.join(x for x in (credit_line(p), p.get('page'), licence_url(p.get('license'))) if x) for p in USED if credit_line(p)))
 scenes = (PLANS.get('wide') or PLANS['short'])[0]
-LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today', 'visit': 'Plan your visit', 'end': 'Sources'}
+LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today', 'see': "Don't miss", 'visit': 'Plan your visit', 'next': 'Tip and nearby places', 'end': 'Sources'}
 reg = REGIONS.get(S.get('region'), {}).get('name', '')
 write_youtube(OUT, f"{S['name']}, Saudi Arabia: History and Visiting Guide", f"{SHORT}: Saudi Arabia in a minute #Shorts",
               f"{S.get('tagline', '')} History, what the site is like today, opening hours, tickets and the best time to visit.",

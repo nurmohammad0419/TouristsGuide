@@ -82,7 +82,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":
 const STATUS = { done: "✅ তৈরি", running: "⏳ তৈরি হচ্ছে", starting: "⏳ শুরু হচ্ছে", failed: "❌ সমস্যা", idle: "—" };
 const VOICES = [["george", "George — ব্রিটিশ, ডকুমেন্টারি (ডিফল্ট)"], ["lewis", "Lewis — ব্রিটিশ, গভীর"], ["michael", "Michael — আমেরিকান, উষ্ণ"], ["adam", "Adam — আমেরিকান"], ["onyx", "Onyx — আমেরিকান, ভারী"], ["fenrir", "Fenrir — আমেরিকান, জোরালো"]];
 const OLD_VOICE = { norman: "george", john: "lewis", joe: "michael", bryce: "adam" };
-const SCENE_BN = { intro: "শুরু", history: "ইতিহাস", today: "বর্তমান অবস্থা", visit: "কীভাবে যাবেন", end: "শেষ ও সূত্র", history2: "ইতিহাস ২", history3: "ইতিহাস ৩", history4: "ইতিহাস ৪", history5: "ইতিহাস ৫", short: "Short ভিডিওর তথ্য", cta: "Short-এর শেষ (চ্যানেল)", title: "শুরু", ancient: "প্রাচীন যুগ",
+const SCENE_BN = { intro: "শুরু", see: "যা মিস করবেন না", next: "টিপস ও কাছের জায়গা", history: "ইতিহাস", today: "বর্তমান অবস্থা", visit: "কীভাবে যাবেন", end: "শেষ ও সূত্র", history2: "ইতিহাস ২", history3: "ইতিহাস ৩", history4: "ইতিহাস ৪", history5: "ইতিহাস ৫", short: "Short ভিডিওর তথ্য", cta: "Short-এর শেষ (চ্যানেল)", title: "শুরু", ancient: "প্রাচীন যুগ",
   y1727: "১৭২৭", y1818: "১৮১৮", y1902: "১৯০২", unify: "একীকরণ", y1932: "১৯৩২", y1938: "১৯৩৮", unesco: "UNESCO", modern: "NEOM ও ই-ভিসা", today2: "আজ" };
 let timer = null, SPOTS = null;
 
