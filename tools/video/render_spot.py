@@ -29,7 +29,7 @@ ap.add_argument('--script-only', action='store_true')
 ap.add_argument('--out')
 ap.add_argument('--still', nargs='*', type=float)
 ap.add_argument('--photos', help='comma list of photo numbers to use, e.g. 1,3 (numbered as on the spot page)')
-ap.add_argument('--media', help='folder with extra photos and video clips (jpg, png, webp, mp4, mov), shown first')
+ap.add_argument('--media', help='folder with extra photos and video clips (jpg, png, webp, mp4, mov), mixed with the page photos')
 A = ap.parse_args()
 
 data = site_spots()
@@ -186,7 +186,7 @@ if A.photos:
     pick = [int(x) - 1 for x in A.photos.split(',') if x.strip().isdigit()]
     PH = [media[i] for i in pick if 0 <= i < len(media) and media[i] in PH] or PH
 PH = [dict(m_, path=ROOT / m_['src']) for m_ in PH]
-CLIP_MAX = 10.0   # seconds used from an uploaded video clip
+CLIP_MAX, SHOT = 60.0, 7.0   # seconds used from an uploaded clip, cut into shots of about this length
 def probe(path):
     r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=color_transfer:format=duration', '-of', 'json', str(path)],
                        capture_output=True, text=True)
@@ -194,15 +194,18 @@ def probe(path):
     if r.returncode or not j.get('streams'): raise SystemExit(f'cannot read uploaded video {path.name}')
     return float(j['format'].get('duration') or 0), j['streams'][0].get('color_transfer') in ('arib-std-b67', 'smpte2084')
 if A.media:
-    ups = []
+    ups = []     # one list of shots per file
     for f_ in sorted(Path(A.media).iterdir()):
         ext = f_.suffix.lower()
         if ext in ('.mp4', '.mov', '.m4v'):
             sec, hdr = probe(f_)
-            ups.append({'path': f_, 'upload': True, 'clip': max(0.5, min(CLIP_MAX, sec)), 'hdr': hdr})
-        elif ext in ('.jpg', '.jpeg', '.png', '.webp'): ups.append({'path': f_, 'upload': True})
+            sec = max(0.5, min(CLIP_MAX, sec)); n_ = max(1, round(sec / SHOT))
+            ups.append([{'path': f_, 'upload': True, 'clip': sec / n_, 'from': i * sec / n_, 'hdr': hdr} for i in range(n_)])
+        elif ext in ('.jpg', '.jpeg', '.png', '.webp'): ups.append([{'path': f_, 'upload': True}])
     print('uploaded files:', len(ups))
-    PH = ups + PH
+    # own shots and the page's photos take turns: own, page, own, page ... (first shot of every file, then the second ones)
+    own = [u[i] for i in range(max(map(len, ups), default=0)) for u in ups if i < len(u)]
+    PH = [x for i in range(max(len(own), len(PH))) for x in own[i:i + 1] + PH[i:i + 1]]
 
 def slides(P):
     """Which picture is on screen when: [(start, end, index)], running across the scenes that show pictures.
@@ -270,7 +273,7 @@ class Layout:
         w, h = px(self.W), px(self.H)
         vf = ('zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,' if m['hdr'] else '') + \
              f'fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}'
-        r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(m['path']), '-t', str(m['clip']), '-an', '-vf', vf, '-q:v', '2', td.name + '/%04d.jpg'],
+        r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f"{m['from']:.3f}", '-i', str(m['path']), '-t', str(m['clip']), '-an', '-vf', vf, '-q:v', '2', td.name + '/%04d.jpg'],
                            capture_output=True, text=True)
         fr = sorted(Path(td.name).glob('*.jpg'))
         if r.returncode or not fr: raise SystemExit(f"cannot read uploaded video {m['path'].name}: {r.stderr[-300:]}")
@@ -488,7 +491,7 @@ def sc_visit(L, t, dur, m):
     text(d, (L.LX, top + 30), 'Visiting tips', F('InterDisplay-Black', 56 if L.vert else 60), WHITE, a)
     tk = S.get('tickets') or {}; gt = S.get('gettingThere') or {}
     rows = [('TICKETS', tk.get('price')), ('BEST TIME', S.get('bestTime') and S['bestTime'] + (f"  ·  plan {S['duration']}" if S.get('duration') else '')),
-            ('GETTING THERE', gt.get('road')), ('NEAREST AIRPORT', gt.get('airport')), ('DRESS', S.get('dress'))]
+            ('GETTING THERE', gt.get('road') and sentences(gt['road'])[0]), ('NEAREST AIRPORT', gt.get('airport')), ('DRESS', S.get('dress'))]
     rows = [(k, v) for k, v in rows if v][:4 if not L.vert else 5]
     y = top + 120; n = len(rows) or 1
     for i, (lab, val) in enumerate(rows):

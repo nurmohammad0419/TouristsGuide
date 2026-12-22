@@ -9,7 +9,7 @@ bash tools/video/setup.sh                                    # once: Kokoro TTS 
 python3 tools/video/render_history.py                        # Saudi Arabia history: 16:9 + Short -> out/history/
 python3 tools/video/render_spot.py --spot hegra              # one spot: 16:9 + Short           -> out/spot-hegra/
 python3 tools/video/render_spot.py --spot hegra --format short --voice joe --speed 1.3 --photos 1,3
-python3 tools/video/render_spot.py --spot hegra --media my-files/   # extra photos and clips, shown before the site's photos
+python3 tools/video/render_spot.py --spot hegra --media my-files/   # extra photos and clips, mixed with the site's photos
 python3 tools/video/render_spot.py --spot hegra --script-only    # write the narration only (script.json)
 python3 tools/video/render_spot.py --spot hegra --script edited.json
 python3 tools/video/render_history.py --still 30 90         # preview frames only (both scripts)
@@ -44,6 +44,6 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
 - Music and sound effects: generated in code by `sound.py`, no third-party recordings. Islamic places (mosques, religious sites) get no musical instruments at all, only a soft ambient air bed.
 - Photos: the spot page's own photos: the owner's, public-domain/CC0, CC BY and CC BY-SA, credited on screen, in the end
   card and in the YouTube text. A video with CC BY-SA photos is itself shared under CC BY-SA 4.0 (said in the end card and
-  the YouTube text); use `--photos` to leave them out. GFDL, NC/ND and visitors' photos are never used.
-- Uploaded files (`--media`): the first 10 seconds of a clip, without its sound. Only own or permitted material.
+  the YouTube text); use `--photos` to leave them out. Visitors' photos are credited as such. GFDL and NC/ND photos are never used.
+- Uploaded files (`--media`): up to 60 seconds of a clip, without its sound, cut into shots that take turns with the page's photos. Only own or permitted material.
 - Map: Natural Earth (public domain). Background pad: generated in code; no third-party music.

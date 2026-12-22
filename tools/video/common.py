@@ -221,15 +221,15 @@ require(process.argv[1]); process.stdout.write(JSON.stringify(m));''', str(ROOT 
     return json.loads(p.stdout).get('spots', {})
 
 def is_owner(m): return m.get('credit') == 'Shared by site owner'
+def is_visitor(m): return (m.get('license') or '').strip() == 'Used with permission'   # visitors' photos, used on the owner's instruction
 def is_sharealike(m): return bool(re.fullmatch(r'CC BY-SA \d.*', (m.get('license') or '').strip(), re.I))
 def safe_photos(media_list, sharealike=False):
-    """Photos that may go into a video: owner photos, public domain/CC0 and CC BY; with sharealike=True also CC BY-SA
-    (the finished video must then be shared under CC BY-SA too, see sa_notice). Never NC/ND, GFDL, or visitors' photos:
-    those were given to the website, not for videos."""
+    """Photos that may go into a video: owner and visitor photos, public domain/CC0 and CC BY; with sharealike=True also CC BY-SA
+    (the finished video must then be shared under CC BY-SA too, see sa_notice). Never NC/ND or GFDL."""
     out = []
     for m in media_list or []:
         lic = (m.get('license') or '').strip()
-        if is_owner(m) or lic.lower() in ('public domain', 'cc0') or re.fullmatch(r'CC BY \d.*', lic, re.I) or (sharealike and is_sharealike(m)):
+        if is_owner(m) or is_visitor(m) or lic.lower() in ('public domain', 'cc0') or re.fullmatch(r'CC BY \d.*', lic, re.I) or (sharealike and is_sharealike(m)):
             out.append(m)
     return out
 
@@ -244,6 +244,7 @@ SA_NOTICE = 'This video includes CC BY-SA photos (cropped and animated), so the 
 def credit_line(m):
     if m.get('upload'): return ''
     if is_owner(m): return 'Photo: GoSpotGuide'
+    if is_visitor(m): return 'Photo: GoSpotGuide visitor, used with permission'
     c = (m.get('credit') or '').split('(')[0].strip()
     if len(c) > 40 or not c or 'No machine-readable' in c: c = 'Wikimedia Commons contributor'
     return f"Photo: {c}, {m.get('license')}, via Wikimedia Commons"

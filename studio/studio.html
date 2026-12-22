@@ -163,7 +163,7 @@ function mediaForm(photos = "", kept = 0) {
     <label for="up">নিজের ছবি বা ভিডিও যোগ করুন (ঐচ্ছিক)</label>
     <label class="btn light pickf">＋ ছবি / ভিডিও বাছুন<input id="up" type="file" accept="image/*,video/*" multiple></label>
     <div id="upl"></div>
-    <div class="hint">আপনার ফাইলগুলো আগে দেখাবে, তারপর সাইটের ছবি। প্রতিটা ভিডিওর প্রথম ১০ সেকেন্ড নেওয়া হয়, তার শব্দ বাদ যায়। একটা ভিডিও ${bn(MAX_MB)} MB-র কম হতে হবে। শুধু নিজের তোলা বা অনুমতি নেওয়া ফাইল দিন, Google-এর ছবি নয়।</div>`;
+    <div class="hint">আপনার ফাইল আর সাইটের ছবি পালা করে দেখাবে। কিছু না দিলে শুধু সাইটের ছবি দিয়ে ভিডিও হবে। প্রতিটা ভিডিওর প্রথম ৬০ সেকেন্ড পর্যন্ত নেওয়া হয়, তার শব্দ বাদ যায়। একটা ভিডিও ${bn(MAX_MB)} MB-র কম হতে হবে। শুধু নিজের তোলা বা অনুমতি নেওয়া ফাইল দিন, Google-এর ছবি নয়।</div>`;
 }
 let UP = [];
 function wireMedia() {
@@ -217,8 +217,10 @@ async function uploadAll(btn, earlier = "", kept = []) {
     for (let i = 0; i < blobs.length; i++) {
       const name = "u" + String(start + i + 1).padStart(2, "0") + (isVid(UP[i]) ? (/quicktime/.test(UP[i].type) || /\.mov$/i.test(UP[i].name) ? ".mov" : ".mp4") : ".jpg");
       show(0);
-      try { await send(`upload/${media}/${name}?size=${blobs[i].size}`, blobs[i], show); }
-      catch { await new Promise((r) => setTimeout(r, 2000)); await send(`upload/${media}/${name}?size=${blobs[i].size}`, blobs[i], show); }
+      for (let t = 1; ; t++) {   // weak internet: up to 4 tries
+        try { await send(`upload/${media}/${name}?size=${blobs[i].size}`, blobs[i], show); break; }
+        catch (e) { if (t === 4) throw e; await new Promise((r) => setTimeout(r, 2000 * t)); }
+      }
       done += blobs[i].size;
     }
     return media;
