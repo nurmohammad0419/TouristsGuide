@@ -94,4 +94,5 @@ jobs:
           gh issue comment "$N" --body-file msg.md
       - name: Report failure
         if: failure() && steps.req.outputs.bad == ''
-        run: gh issue comment "$N" --body "❌ সমস্যা হয়েছে। আবার চালাতে কমেন্টে লিখুন: আবার — বিস্তারিত: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+        run: |
+          gh issue comment "$N" --body "❌ সমস্যা হয়েছে। আবার চালাতে কমেন্টে লিখুন: আবার — বিস্তারিত: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
