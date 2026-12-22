@@ -61,6 +61,10 @@ a.small{color:var(--navy);font-size:14px}
 .picked{margin-top:8px;padding:10px 12px;border-radius:12px;background:#fbf3e3;font-weight:600;display:none}
 .ytf{margin:12px 0}.ytf b{display:block;margin-bottom:6px}.ytf .btn{margin-top:6px;padding:10px}
 .dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.dl a{background:#efe8da;color:var(--navy);text-decoration:none;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600}
+.sheet{position:fixed;inset:0;background:rgba(11,18,32,.55);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet>div{background:#fff;width:100%;max-width:680px;border-radius:20px 20px 0 0;padding:20px 16px calc(env(safe-area-inset-bottom) + 20px)}
+.sheet h2{overflow-wrap:anywhere}
+.bar{height:10px;border-radius:99px;background:#efe8da;overflow:hidden;margin:12px 0 6px}.bar i{display:block;height:100%;width:0;background:var(--gold)}
 </style>
 </head>
 <body>
@@ -243,9 +247,9 @@ async function showJob(n) {
     if (vids.length) {
       html += `<div class="card"><h2>ভিডিও</h2>` + vids.map((k) => `<p class="hint">${k.includes("short") ? "📱 Short (9:16)" : "🖥️ YouTube (16:9)"}</p>
         <video class="${k.includes("short") ? "tall" : ""}" controls playsinline preload="metadata" src="${fileUrl(f[k], "mp4")}"></video>
-        <div class="dl"><a href="${fileUrl(f[k], "mp4", k)}">⬇ ${esc(k)} (${bn((f[k].size / 1e6).toFixed(1))} MB)</a></div>`).join("") + `
+        <div class="dl"><a data-dl="${esc(k)}" data-size="${f[k].size}" href="${fileUrl(f[k], "mp4", k)}">⬇ ${esc(k)} (${bn((f[k].size / 1e6).toFixed(1))} MB)</a></div>`).join("") + `
         <div class="dl">${["thumbnail.jpg", "thumbnail-short.jpg", "subtitles.srt", "subtitles-short.srt", "youtube.txt"].filter((k) => f[k]).map((k) =>
-          `<a href="${fileUrl(f[k], k.split(".").pop(), k)}">⬇ ${k}</a>`).join("")}</div>
+          `<a data-dl="${k}" data-size="${f[k].size}" href="${fileUrl(f[k], k.split(".").pop(), k)}">⬇ ${k}</a>`).join("")}</div>
         ${f["thumbnail.jpg"] ? `<p class="hint">থাম্বনেইল</p><img class="thumb" alt="" src="${fileUrl(f["thumbnail.jpg"], "jpg")}">` : ""}</div>`;
     }
     if (j.youtube) {
@@ -277,6 +281,48 @@ async function showJob(n) {
   await load();
   timer = setInterval(load, 15000);
 }
+
+// ---------- saving files on iPhone / iPad ----------
+// Opened from the home screen, iOS shows a downloaded file on a page with no way back. So the file is fetched here
+// and handed to the iOS share sheet (Save Video / Save to Files). Other devices download normally.
+const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const MIME = { mp4: "video/mp4", jpg: "image/jpeg", srt: "text/plain", txt: "text/plain" };
+async function saveFile(url, name, size) {
+  const ctl = new AbortController(), el = document.createElement("div");
+  el.className = "sheet";
+  el.innerHTML = `<div role="dialog" aria-modal="true" aria-label="ফাইল সেভ"><h2>${esc(name)}</h2><div class="bar"><i></i></div>
+    <div class="hint" aria-live="polite">নামছে…</div><button class="btn gold" hidden>সেভ করুন</button><button class="btn light">বন্ধ করুন</button></div>`;
+  document.body.append(el);
+  const [save, close] = el.querySelectorAll("button"), hint = $(".hint", el), bar = $(".bar i", el);
+  save.style.display = "none";
+  close.onclick = () => { ctl.abort(); el.remove(); };
+  const mb = (n) => bn((n / 1e6).toFixed(1));
+  try {
+    const r = await fetch(url, { credentials: "same-origin", signal: ctl.signal });
+    if (r.status === 401) { el.remove(); showLogin(); return; }
+    if (!r.ok) throw new Error(r.status);
+    const parts = []; let got = 0; const rd = r.body.getReader();
+    for (;;) {
+      const { done, value } = await rd.read(); if (done) break;
+      parts.push(value); got += value.length;
+      bar.style.width = Math.min(100, got / size * 100) + "%"; hint.textContent = `নামছে… ${mb(got)} / ${mb(size)} MB`;
+    }
+    if (got !== size) throw new Error("incomplete");
+    const file = new File(parts, name, { type: MIME[name.split(".").pop()] || "application/octet-stream" });
+    if (!navigator.canShare({ files: [file] })) { hint.textContent = "এই ফাইল এখান থেকে সেভ করা যাচ্ছে না। Safari-তে gospotguide.com/studio খুলে নামান।"; return; }
+    hint.textContent = name.endsWith(".mp4") ? "নেমে গেছে। “সেভ করুন” চেপে “Save Video” বাছলে Photos-এ যাবে।" : "নেমে গেছে। “সেভ করুন” চেপে “Save to Files” বাছুন।";
+    save.hidden = false; save.style.display = "";
+    save.onclick = async () => {
+      try { await navigator.share({ files: [file] }); el.remove(); }
+      catch (e) { if (e.name !== "AbortError") hint.textContent = "সেভ হয়নি, আবার চেষ্টা করুন।"; }
+    };
+  } catch (e) { if (e.name !== "AbortError") hint.textContent = "নামানো যায়নি। বন্ধ করে আবার চেষ্টা করুন।"; }
+}
+app.addEventListener("click", (e) => {
+  const a = e.target.closest("a[data-dl]");
+  if (!a || !IOS || !navigator.canShare) return;
+  e.preventDefault(); saveFile(a.href, a.dataset.dl, Number(a.dataset.size));
+});
 
 function route() {
   const h = location.hash;
