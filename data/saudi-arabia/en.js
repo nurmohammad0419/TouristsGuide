@@ -4213,6 +4213,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: [
         'Check the moon phase: new-moon nights give the darkest skies.',
         'There are no services on site — bring water and snacks, and arrive in the afternoon to see the rock formations in daylight before sunset.',
+        'Part of the same pillar field, about 1 km to the east, is listed on Google Maps as "Magnificent Rocks of Buraikah" (جبال غراميل). The tracks in the area are rough and unpaved.',
         'Bring a camera with a tripod for night photography.',
         'Do not climb on the pillars or touch the inscriptions.',
         'Combine with Hegra and Elephant Rock during your AlUla stay.'
