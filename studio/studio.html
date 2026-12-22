@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Studio">
+<link rel="manifest" href="/studio/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<title>GoSpotGuide Studio</title>
+<style>
+:root{--navy:#0b1220;--navy2:#131d30;--gold:#f0b95a;--bg:#f7f3ec;--ink:#1c1a17;--mut:#7a7366;--line:#e6dfd2;--red:#b42318;--amber:#a8441c;--green:#157a52}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"Noto Sans Bengali",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+header{background:var(--navy);color:#fff;padding:calc(env(safe-area-inset-top) + 14px) 16px 14px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+header img{height:26px}
+header h1{font-size:17px;margin:0;flex:1;color:var(--gold);font-weight:700}
+header button{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:10px;padding:8px 12px;font:inherit;font-size:14px}
+main{padding:16px 14px calc(env(safe-area-inset-bottom) + 96px);max-width:680px;margin:0 auto}
+.card{background:#fff;border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 1px 0 var(--line)}
+h2{font-size:18px;margin:0 0 10px}
+label{display:block;font-weight:600;margin:14px 0 6px}
+.hint{color:var(--mut);font-size:14px;margin-top:4px}
+input[type=text],input[type=password],input[type=search],select,textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px;font:inherit;background:#fffdf9}
+textarea{min-height:260px;font-size:15px;line-height:1.6}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--gold)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:700;background:var(--navy);color:#fff;margin-top:14px;text-decoration:none;cursor:pointer}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.light{background:#efe8da;color:var(--navy)}
+.btn:disabled{opacity:.5}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.seg{display:flex;background:#efe8da;border-radius:12px;padding:4px;gap:4px}
+.seg label{flex:1;margin:0;text-align:center;padding:9px 6px;border-radius:9px;font-size:14px;cursor:pointer;font-weight:600;color:var(--navy)}
+.seg input{display:none}.seg input:checked+span{display:block}
+.seg label:has(input:checked){background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.job{display:flex;align-items:center;gap:12px;padding:14px 4px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.job:last-child{border-bottom:0}
+.job .t{flex:1;font-weight:600}
+.job .d{color:var(--mut);font-size:13px;font-weight:400}
+.chip{font-size:13px;padding:4px 10px;border-radius:99px;white-space:nowrap;font-weight:600}
+.done{background:#dff3ea;color:var(--green)}.running,.starting{background:#fbe5d9;color:var(--amber)}.failed{background:#fee2e2;color:var(--red)}.idle{background:#efe8da;color:var(--mut)}
+.fab{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 16px);background:var(--gold);color:var(--navy);border:0;border-radius:99px;padding:15px 26px;font:inherit;font-weight:800;box-shadow:0 8px 24px rgba(11,18,32,.3);text-decoration:none;white-space:nowrap}
+video{width:100%;border-radius:12px;background:#000;display:block}
+video.tall{max-width:320px;margin:0 auto}
+img.thumb{width:100%;border-radius:12px;border:1px solid var(--line)}
+pre{white-space:pre-wrap;background:#fbf8f2;border:1px solid var(--line);border-radius:12px;padding:12px;font-family:inherit;font-size:14px;line-height:1.6;margin:0;max-height:320px;overflow:auto}
+.spin{width:22px;height:22px;border:3px solid #f6d9c8;border-top-color:var(--amber);border-radius:50%;animation:s 1s linear infinite;display:inline-block;vertical-align:middle}
+@keyframes s{to{transform:rotate(360deg)}}
+.status{display:flex;gap:12px;align-items:center;font-weight:600}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 90px);transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9;max-width:90%}
+.toast.show{opacity:1}
+.empty{text-align:center;color:var(--mut);padding:30px 10px}
+a.small{color:var(--navy);font-size:14px}
+.err{color:var(--red);font-weight:600;margin-top:8px}
+.list{max-height:260px;overflow:auto;border:1.5px solid var(--line);border-radius:12px;margin-top:8px;display:none}
+.list button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:#fff;padding:10px 12px;font:inherit;font-size:15px;cursor:pointer}
+.list button small{color:var(--mut)}
+.picked{margin-top:8px;padding:10px 12px;border-radius:12px;background:#fbf3e3;font-weight:600;display:none}
+.ytf{margin:12px 0}.ytf b{display:block;margin-bottom:6px}.ytf .btn{margin-top:6px;padding:10px}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.dl a{background:#efe8da;color:var(--navy);text-decoration:none;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600}
+</style>
+</head>
+<body>
+<header><img src="/assets/logo-white.png" alt="GoSpotGuide"><h1>Studio</h1><button id="refresh" aria-label="রিফ্রেশ">↻</button></header>
+<main id="app"></main>
+<div class="toast" id="toast"></div>
+<script>
+"use strict";
+const $ = (s, el = document) => el.querySelector(s);
+const app = $("#app");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const STATUS = { done: "✅ তৈরি", running: "⏳ তৈরি হচ্ছে", starting: "⏳ শুরু হচ্ছে", failed: "❌ সমস্যা", idle: "—" };
+const VOICES = [["norman", "পুরুষ কণ্ঠ ১ (Norman)"], ["john", "পুরুষ কণ্ঠ ২ (John)"], ["joe", "পুরুষ কণ্ঠ ৩ (Joe)"], ["bryce", "পুরুষ কণ্ঠ ৪ (Bryce)"]];
+const SCENE_BN = { intro: "শুরু", history: "ইতিহাস", today: "বর্তমান অবস্থা", visit: "কীভাবে যাবেন", end: "শেষ ও সূত্র", title: "শুরু", ancient: "প্রাচীন যুগ",
+  y1727: "১৭২৭", y1818: "১৮১৮", y1902: "১৯০২", unify: "একীকরণ", y1932: "১৯৩২", y1938: "১৯৩৮", unesco: "UNESCO", modern: "NEOM ও ই-ভিসা", today2: "আজ" };
+let timer = null, SPOTS = null;
+
+function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 2600); }
+function bn(n) { return String(n).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]); }
+function ago(t) {
+  const s = (Date.now() - Date.parse(t)) / 1000;
+  if (s < 3600) return bn(Math.max(1, Math.round(s / 60))) + " মিনিট আগে";
+  if (s < 86400) return bn(Math.round(s / 3600)) + " ঘণ্টা আগে";
+  return new Date(t).toLocaleDateString("bn-BD", { day: "numeric", month: "short" });
+}
+async function api(path, opts = {}) {
+  const r = await fetch("/studio/api/" + path, { credentials: "same-origin", ...opts,
+    headers: opts.body ? { "content-type": "application/json" } : {} });
+  const d = await r.json().catch(() => ({ ok: false }));
+  if (r.status === 401 && d.error === "login") { showLogin(); throw new Error("login"); }
+  if (r.status === 503 && d.error === "setup") { showSetup(); throw new Error("setup"); }
+  if (!d.ok) throw new Error(d.error || "error");
+  return d;
+}
+function showSetup() {
+  app.innerHTML = `<div class="card"><h2>সেটআপ বাকি</h2><p>Cloudflare-এ <b>STUDIO_PASSWORD</b> আর <b>GITHUB_TOKEN</b> secret দুটো এখনো বসানো হয়নি।</p></div>`;
+}
+function showLogin() {
+  clearInterval(timer);
+  app.innerHTML = `<div class="card"><h2>লগইন</h2>
+    <form id="lf"><label for="pw">পাসওয়ার্ড</label><input id="pw" type="password" autocomplete="current-password" required>
+    <button class="btn">ঢুকুন</button><div class="err" id="le"></div></form></div>`;
+  $("#lf").onsubmit = async (e) => {
+    e.preventDefault(); $("#le").textContent = "";
+    try { await api("login", { method: "POST", body: JSON.stringify({ password: $("#pw").value }) }); route(); }
+    catch (err) { $("#le").textContent = err.message === "locked" ? "অনেকবার ভুল হয়েছে — ১৫ মিনিট পর চেষ্টা করুন" : "পাসওয়ার্ড ভুল"; }
+  };
+}
+
+// ---------- list ----------
+async function showList() {
+  clearInterval(timer);
+  app.innerHTML = `<div class="card"><h2>ভিডিওগুলো</h2><div id="jl"><div class="empty"><span class="spin"></span></div></div></div>
+    <a class="fab" href="#new">＋ নতুন ভিডিও</a>`;
+  const load = async () => {
+    try {
+      const { jobs } = await api("jobs");
+      $("#jl").innerHTML = jobs.length ? jobs.map((j) => `<a class="job" href="#job/${j.n}">
+        <div class="t">${esc(j.title)}<div class="d">${j.kind === "history" ? "ইতিহাস" : "স্পট"} · #${bn(j.n)} · ${ago(j.created)}</div></div>
+        <span class="chip ${j.status}">${STATUS[j.status]}</span></a>`).join("")
+        : `<div class="empty">এখনো কোনো ভিডিও নেই।<br>নিচের “নতুন ভিডিও” চাপুন।</div>`;
+    } catch (e) { if (e.message !== "login" && e.message !== "setup") $("#jl").innerHTML = `<div class="err">লোড হয়নি: ${esc(e.message)}</div>`; }
+  };
+  await load();
+  timer = setInterval(load, 20000);
+}
+
+// ---------- new ----------
+function settingsForm(s = {}) {
+  const v = s.voice || localStorage.getItem("voice") || "norman";
+  const sp = s.speed || localStorage.getItem("speed") || "1.2";
+  const f = s.format || "both";
+  return `<label>কোন ভিডিও বানাবে?</label>
+    <div class="seg">${[["both", "দুটোই"], ["wide", "🖥️ YouTube"], ["short", "📱 Short"]].map(([k, t]) =>
+      `<label><input type="radio" name="format" value="${k}" ${f === k ? "checked" : ""}>${t}</label>`).join("")}</div>
+    <label for="voice">কণ্ঠ</label>
+    <select id="voice">${VOICES.map(([k, t]) => `<option value="${k}" ${v === k ? "selected" : ""}>${t}</option>`).join("")}</select>
+    <label for="speed">গতি: <span id="spv">${sp}</span> <span class="hint">(বেশি = ধীরে)</span></label>
+    <input id="speed" type="range" min="0.9" max="1.6" step="0.1" value="${sp}" style="width:100%">`;
+}
+function readSettings() {
+  const voice = $("#voice").value, speed = $("#speed").value;
+  try { localStorage.setItem("voice", voice); localStorage.setItem("speed", speed); } catch {}
+  return { format: (document.querySelector("input[name=format]:checked") || {}).value || "both", voice, speed };
+}
+function wireSpeed() { const r = $("#speed"); if (r) r.oninput = () => { $("#spv").textContent = r.value; }; }
+
+async function showNew() {
+  clearInterval(timer);
+  app.innerHTML = `<div class="card"><h2>নতুন ভিডিও</h2>
+    <label>ধরন</label>
+    <div class="seg"><label><input type="radio" name="job" value="spot" checked>📍 একটা স্পট</label><label><input type="radio" name="job" value="history">📜 সৌদি আরবের ইতিহাস</label></div>
+    <div id="spotbox"><label for="q">স্পট খুঁজুন</label>
+      <input id="q" type="search" placeholder="যেমন Hegra, Masmak, Abha…" autocomplete="off">
+      <div class="list" id="res"></div><div class="picked" id="picked"></div>
+      <label for="photos">ছবি (ঐচ্ছিক)</label><input id="photos" type="text" inputmode="numeric" placeholder="যেমন 1,3 — খালি রাখলে সব">
+      <div class="hint">শুধু ভিডিওতে ব্যবহারযোগ্য লাইসেন্সের ছবি নেওয়া হয়। ছবি না থাকলে ম্যাপ দেখাবে।</div></div>
+    ${settingsForm()}
+    <button class="btn gold" id="go">ভিডিও বানান</button><div class="err" id="ne"></div>
+    <a class="btn light" href="#">বাতিল</a></div>`;
+  wireSpeed();
+  let picked = null;
+  const box = $("#spotbox");
+  document.querySelectorAll("input[name=job]").forEach((r) => r.onchange = () => { box.style.display = r.value === "spot" && r.checked ? "" : (r.checked ? "none" : box.style.display); });
+  try { if (!SPOTS) SPOTS = (await api("spots")).spots; } catch (e) { if (e.message === "login") return; }
+  const res = $("#res");
+  $("#q").oninput = () => {
+    const q = $("#q").value.trim().toLowerCase();
+    if (q.length < 2 || !SPOTS) { res.style.display = "none"; return; }
+    const hits = SPOTS.filter((s) => (s.name + " " + s.city + " " + s.id).toLowerCase().includes(q)).slice(0, 30);
+    res.innerHTML = hits.map((s) => `<button data-id="${esc(s.id)}">${esc(s.name)}<br><small>${esc(s.city)} · ${esc(s.region)}</small></button>`).join("") || `<div class="empty">পাওয়া যায়নি</div>`;
+    res.style.display = "block";
+  };
+  res.onclick = (e) => {
+    const b = e.target.closest("button[data-id]"); if (!b) return;
+    picked = SPOTS.find((s) => s.id === b.dataset.id);
+    $("#picked").textContent = "✓ " + picked.name; $("#picked").style.display = "block"; res.style.display = "none"; $("#q").value = "";
+  };
+  $("#go").onclick = async () => {
+    const job = document.querySelector("input[name=job]:checked").value;
+    if (job === "spot" && !picked) { $("#ne").textContent = "একটা স্পট বেছে নিন"; return; }
+    $("#go").disabled = true; $("#ne").textContent = "";
+    try {
+      const body = { job, ...readSettings() };
+      if (job === "spot") { body.spot = picked.id; const ph = $("#photos").value.trim(); if (ph) body.photos = ph; }
+      const d = await api("new", { method: "POST", body: JSON.stringify(body) });
+      location.hash = "#job/" + d.n;
+    } catch (e) { $("#go").disabled = false; if (e.message !== "login") $("#ne").textContent = "হয়নি: " + e.message; }
+  };
+}
+
+// ---------- one job ----------
+function scriptToText(script) {
+  return script.map(([k, lines]) => `[${k}]  # ${SCENE_BN[k] || ""}\n` + lines.join("\n")).join("\n\n");
+}
+function textToScript(t) {
+  const out = []; let cur = null;
+  for (const raw of t.split("\n")) {
+    const line = raw.trim();
+    const m = line.match(/^\[([a-z0-9_]+)\]/i);
+    if (m) { cur = [m[1], []]; out.push(cur); continue; }
+    if (line && cur) cur[1].push(line);
+  }
+  return out.filter((x) => x[1].length);
+}
+function fileUrl(f, t, name) { return `/studio/api/file/${f.id}?t=${t}` + (name ? `&name=${encodeURIComponent(name)}` : ""); }
+
+async function showJob(n) {
+  clearInterval(timer);
+  app.innerHTML = `<div class="card"><div class="empty"><span class="spin"></span></div></div>`;
+  let lastStatus = null;
+  const load = async () => {
+    let j;
+    try { j = (await api("job/" + n)).job; } catch (e) { return; }
+    if (j.status === lastStatus && j.status !== "running" && j.status !== "starting" && lastStatus !== null) return;
+    lastStatus = j.status;
+    const busy = j.status === "running" || j.status === "starting";
+    const f = j.files || {};
+    const vids = Object.keys(f).filter((k) => k.endsWith(".mp4")).sort((a, b) => (a.includes("short") ? 1 : 0) - (b.includes("short") ? 1 : 0));
+    let html = `<div class="card"><h2>${esc(j.title)}</h2>
+      <div class="status">${busy ? `<span class="spin"></span> ${STATUS[j.status]} — ৫–১৫ মিনিট লাগে, পেজ খোলা রাখতে হবে না`
+        : `<span class="chip ${j.status}">${STATUS[j.status]}</span>${j.made ? `<span class="hint">${ago(j.made)}</span>` : ""}`}</div>
+      ${j.status === "failed" ? `<div class="err">${esc(j.failText)}</div>${j.failLink ? `<a class="small" href="${esc(j.failLink)}" target="_blank" rel="noopener">বিস্তারিত</a>` : ""}` : ""}
+      </div>`;
+    if (vids.length) {
+      html += `<div class="card"><h2>ভিডিও</h2>` + vids.map((k) => `<p class="hint">${k.includes("short") ? "📱 Short (9:16)" : "🖥️ YouTube (16:9)"}</p>
+        <video class="${k.includes("short") ? "tall" : ""}" controls playsinline preload="metadata" src="${fileUrl(f[k], "mp4")}"></video>
+        <div class="dl"><a href="${fileUrl(f[k], "mp4", k)}">⬇ ${esc(k)} (${bn((f[k].size / 1e6).toFixed(1))} MB)</a></div>`).join("") + `
+        <div class="dl">${["thumbnail.jpg", "thumbnail-short.jpg", "subtitles.srt", "youtube.txt"].filter((k) => f[k]).map((k) =>
+          `<a href="${fileUrl(f[k], k.split(".").pop(), k)}">⬇ ${k}</a>`).join("")}</div>
+        ${f["thumbnail.jpg"] ? `<p class="hint">থাম্বনেইল</p><img class="thumb" alt="" src="${fileUrl(f["thumbnail.jpg"], "jpg")}">` : ""}</div>`;
+    }
+    if (j.youtube) {
+      const y = j.youtube;
+      html += `<div class="card"><h2>📺 YouTube-এর লেখা</h2>` + [["টাইটেল", y.title], ["Short-এর টাইটেল", y.shorts_title], ["বিবরণ", y.description], ["ট্যাগ", y.tags]]
+        .map(([t, v], i) => `<div class="ytf"><b>${t}</b><pre id="yt${i}">${esc(v)}</pre><button class="btn light" data-copy="yt${i}">কপি</button></div>`).join("") + `</div>`;
+    }
+    html += `<div class="card"><h2>আবার বানান</h2>
+      ${j.script ? `<label for="sc">ভয়েসের লেখা (প্রতি লাইনে একটা বাক্য)</label><textarea id="sc">${esc(scriptToText(j.script))}</textarea>
+        <div class="hint">[ ] চিহ্নের লাইনগুলো দৃশ্যের নাম — ওগুলো বদলাবেন না। লেখা ইংরেজিতে রাখুন।</div>` : `<p class="hint">প্রথম ভিডিও তৈরি হলে এখানে ভয়েসের লেখা এডিট করতে পারবেন।</p>`}
+      ${settingsForm(j.settings)}
+      ${j.settings.job === "spot" ? `<label for="photos">ছবি (ঐচ্ছিক)</label><input id="photos" type="text" inputmode="numeric" value="${esc(j.settings.photos === "all" ? "" : j.settings.photos)}" placeholder="যেমন 1,3 — খালি রাখলে সব">` : ""}
+      <button class="btn gold" id="again" ${busy ? "disabled" : ""}>আবার বানান</button><div class="err" id="ae"></div></div>
+      <a class="btn light" href="#">← সব ভিডিও</a>`;
+    app.innerHTML = html;
+    wireSpeed();
+    app.querySelectorAll("[data-copy]").forEach((b) => b.onclick = async () => {
+      try { await navigator.clipboard.writeText($("#" + b.dataset.copy).textContent); toast("কপি হয়েছে"); } catch { toast("কপি হয়নি — হাতে সিলেক্ট করুন"); }
+    });
+    $("#again").onclick = async () => {
+      $("#again").disabled = true; $("#ae").textContent = "";
+      const body = readSettings();
+      if ($("#sc")) { const s = textToScript($("#sc").value); if (!s.length) { $("#ae").textContent = "লেখা খালি"; $("#again").disabled = false; return; } body.script = s; }
+      if ($("#photos")) body.photos = $("#photos").value.trim();
+      try { await api(`job/${n}/update`, { method: "POST", body: JSON.stringify(body) }); toast("শুরু হয়েছে"); lastStatus = null; load(); }
+      catch (e) { $("#again").disabled = false; if (e.message !== "login") $("#ae").textContent = e.message === "script" ? "লেখার ফরম্যাট ঠিক নেই" : "হয়নি: " + e.message; }
+    };
+  };
+  await load();
+  timer = setInterval(load, 15000);
+}
+
+function route() {
+  const h = location.hash;
+  let m;
+  if (h === "#new") return showNew();
+  if ((m = h.match(/^#job\/(\d+)$/))) return showJob(m[1]);
+  return showList();
+}
+window.addEventListener("hashchange", route);
+$("#refresh").onclick = () => route();
+route();
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  // GoSpotGuide Studio: a separate small Cloudflare Worker that answers ONLY gospotguide.com/studio...
+  // The website itself (GitHub Pages behind Cloudflare) is not changed. Deploy from this folder:  npx wrangler deploy
+  // Then set the secrets:  npx wrangler secret put STUDIO_PASSWORD   and   npx wrangler secret put GITHUB_TOKEN
+  "name": "gospotguide-studio",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "gospotguide.com/studio", "zone_name": "gospotguide.com" },
+    { "pattern": "gospotguide.com/studio/*", "zone_name": "gospotguide.com" }
+  ],
+  "vars": { "BOT_REPO": "nurmohammad0419/gospotguide-video-bot" },
+  "observability": { "enabled": true }
+}

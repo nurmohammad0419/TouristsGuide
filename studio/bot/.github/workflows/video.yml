@@ -1,0 +1,97 @@
+name: Make video
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: issue-${{ github.event.issue.number }}
+jobs:
+  video:
+    # only the repository owner can start the bot
+    if: github.event.sender.login == github.repository_owner && !github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read request
+        id: req
+        run: python3 parse_issue.py "$GITHUB_EVENT_PATH"
+      - name: Bad request
+        if: steps.req.outputs.run == 'true' && steps.req.outputs.bad != ''
+        run: |
+          gh issue comment "$N" --body "❌ অনুরোধে ভুল আছে: ${{ steps.req.outputs.bad }}"
+          exit 1
+      - name: Say started
+        if: steps.req.outputs.run == 'true'
+        run: gh issue comment "$N" --body "⏳ ভিডিও তৈরি শুরু হয়েছে — ৫–১৫ মিনিট লাগবে।"
+      - name: Get the site (data, photos and video tools)
+        if: steps.req.outputs.run == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: nurmohammad0419/TouristsGuide
+          ref: claude/tourism-spots-website-hjr84o
+          path: site
+      - name: Install tools
+        if: steps.req.outputs.run == 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core > /dev/null
+          pip install -q piper-tts "pillow>=11" numpy
+          python3 -c "from PIL import features; assert features.check('raqm'), 'Arabic text shaping (raqm) missing'"
+      - uses: actions/cache@v4
+        if: steps.req.outputs.run == 'true'
+        with:
+          path: site/tools/video/voices
+          key: piper-voices-v1
+      - name: Voices
+        if: steps.req.outputs.run == 'true'
+        run: bash site/tools/video/setup.sh
+      - name: Render
+        if: steps.req.outputs.run == 'true'
+        env:
+          JOB: ${{ steps.req.outputs.job }}
+          SPOT: ${{ steps.req.outputs.spot }}
+          FORMAT: ${{ steps.req.outputs.format }}
+          VOICE: ${{ steps.req.outputs.voice }}
+          SPEED: ${{ steps.req.outputs.speed }}
+          PHOTOS: ${{ steps.req.outputs.photos }}
+          SCRIPT: ${{ steps.req.outputs.script }}
+        run: |
+          ARGS=(--format "$FORMAT" --voice "$VOICE" --speed "$SPEED" --out "$PWD/out")
+          [ -n "$SCRIPT" ] && ARGS+=(--script "$PWD/$SCRIPT")
+          if [ "$JOB" = "spot" ]; then
+            [ -n "$PHOTOS" ] && ARGS+=(--photos "$PHOTOS")
+            python3 site/tools/video/render_spot.py --spot "$SPOT" "${ARGS[@]}"
+          else
+            python3 site/tools/video/render_history.py "${ARGS[@]}"
+          fi
+          [ -f out/script.json ] || cp site/tools/video/saudi-history.json out/script.json
+      - name: Deliver
+        if: steps.req.outputs.run == 'true'
+        run: |
+          TAG="video-$N-${{ github.run_id }}"
+          FILES=$(ls out/*.mp4 out/thumbnail*.jpg out/subtitles.srt out/youtube.txt out/youtube.json out/script.json 2>/dev/null)
+          gh release create "$TAG" $FILES --title "ভিডিও #$N" --notes "Issue #$N" --prerelease
+          U="https://github.com/${{ github.repository }}/releases/download/$TAG"
+          {
+            echo "✅ ভিডিও তৈরি!"
+            echo ""
+            for f in out/*.mp4; do echo "🎬 $(basename "$f"): $U/$(basename "$f")"; done
+            echo "🖼️ থাম্বনেইল: $U/thumbnail.jpg"
+            echo "💬 সাবটাইটেল (YouTube-এ দিন): $U/subtitles.srt"
+            echo ""
+            echo "### 📺 YouTube-এর জন্য"
+            echo '```'
+            cat out/youtube.txt
+            echo '```'
+          } > msg.md
+          gh issue comment "$N" --body-file msg.md
+      - name: Report failure
+        if: failure() && steps.req.outputs.bad == ''
+        run: gh issue comment "$N" --body "❌ সমস্যা হয়েছে। আবার চালাতে কমেন্টে লিখুন: আবার — বিস্তারিত: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"

@@ -1,28 +1,42 @@
 # Video tools
 
-Explainer videos built from the site's own data. Nothing here is copied into `dist/` or affects the website.
-
-## Saudi Arabia history video
+Explainer videos built from the site's own data, with an English voice, graphics, subtitles and YouTube text.
+Nothing here is copied into `dist/` or affects the website.
 
 ```bash
-bash tools/video/setup.sh                       # once: Piper TTS + voices (about 250 MB, not committed)
-python3 tools/video/render_history.py           # -> tools/video/out/gospotguide-saudi-history.mp4
-python3 tools/video/render_history.py still 30 90   # preview frames only
-VOICE=joe SPEED=1.3 python3 tools/video/render_history.py   # other voice / slower
+bash tools/video/setup.sh                                    # once: Piper TTS + 4 voices (not committed)
+
+python3 tools/video/render_history.py                        # Saudi Arabia history: 16:9 + Short -> out/history/
+python3 tools/video/render_spot.py --spot hegra              # one spot: 16:9 + Short           -> out/spot-hegra/
+python3 tools/video/render_spot.py --spot hegra --format short --voice joe --speed 1.3 --photos 1,3
+python3 tools/video/render_spot.py --spot hegra --script-only    # write the narration only (script.json)
+python3 tools/video/render_spot.py --spot hegra --script edited.json
+python3 tools/video/render_history.py --still 30 90         # preview frames only (both scripts)
 ```
 
-Needs Python 3 with Pillow and numpy, ffmpeg, Node, and the Inter and DejaVu fonts.
+Each run writes: `*-wide.mp4` (1280×720), `*-short.mp4` (720×1280, YouTube Shorts), `thumbnail.jpg`,
+`thumbnail-short.jpg`, `subtitles.srt`, `youtube.txt` / `youtube.json` (title, description with chapters
+and sources, tags) and `script.json` (the narration that was used).
 
-- `saudi-history.json`: the narration, one list of sentences per scene. Every fact comes from `data/saudi-arabia/en.js`
-  (country overview, province histories, UNESCO list, stats). Edit the text here, then re-render.
-  Only changed sentences are re-voiced.
-- `render_history.py`: graphics, animation, subtitles, audio mix and encoding (1280×720, 24 fps, H.264 + AAC).
-- `dump-spots.js`: reads the spot coordinates from the site data.
+Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and the Inter and DejaVu fonts.
+
+- `common.py`: shared drawing, voice (Piper), timing, audio mix, encoding, SRT and YouTube text, site data loading.
+- `render_history.py` + `saudi-history.json`: the country history video. Every fact comes from
+  `data/saudi-arabia/en.js` (country overview, province histories, UNESCO list, stats).
+- `render_spot.py`: a spot video, narration built from the spot's own fields (overview, history, hours,
+  status notice, tickets, best time, duration, airport). Spots marked "check" say so. Spots with no usable photo
+  get an animated map instead.
+- Only changed sentences are re-voiced (cached in the out folder).
 - `sau.geo.json`: Saudi Arabia outline, from Natural Earth (public domain) via the world.geo.json project.
+
+## GoSpotGuide Studio
+
+`studio/` (in the repo root) is a private page at gospotguide.com/studio that starts these renders on GitHub
+Actions in the private `gospotguide-video-bot` repo and shows the results. See `studio/README.md`.
 
 ## Licences of what goes into the video
 
 - Voices: Piper voices trained on public-domain (norman, john, bryce) or CC0 (joe) recordings.
-- Photos: only public-domain or CC BY photos from `assets/photos/`, credited on screen and in the end card.
-  Avoid CC BY-SA photos in videos.
-- Background pad: generated in code; no third-party music.
+- Photos: only the owner's photos, public-domain/CC0 or CC BY photos from `assets/photos/`, credited on screen
+  and in the end card. CC BY-SA, GFDL and NC/ND photos are never used in videos.
+- Map: Natural Earth (public domain). Background pad: generated in code; no third-party music.
