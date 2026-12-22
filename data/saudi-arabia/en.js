@@ -1231,6 +1231,22 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '15–20 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['The walls are loose dry stone — do not climb on them.', 'Visit together with Al-Muazzam Castle, its reservoir and railway station next door.']
     },
     {
+      id: 'hejaz-railway-bridge-muazzam', name: 'Hejaz Railway Bridge (south of Al-Muazzam)', nativeName: 'جسر سكة حديد الحجاز',
+      region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
+      status: 'check',
+      notice: 'Listed on Google Maps as a Hejaz Railway bridge, but few details or photos of the bridge itself are published. Confirm the site and access locally.',
+      coords: [27.66763, 37.54931],
+      tagline: 'A bridge of the old Hejaz Railway on the desert line south of Al-Muazzam.',
+      overview: ['This site is listed as a bridge of the Ottoman Hejaz Railway, on the line about 8 km south of Al-Muazzam station. Bridges like this carried the track over seasonal valleys (wadis).'],
+      history: ['The Hejaz Railway (built 1900–1908) linked Damascus with Madinah, largely following the old Levant Hajj caravan road. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.'],
+      religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
+      highlights: ['Hejaz Railway bridge on the old line', 'Quiet desert setting south of Al-Muazzam'],
+      hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed desert site with no facilities.' },
+      tickets: { required: false, price: 'Free (open site)', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'About 8 km south of Al-Muazzam station, along the old railway corridor south-east of Tabuk.', transport: 'Car or 4x4.' },
+      bestTime: 'October – April', duration: '15–20 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Do not climb on the old masonry.', 'Visit on the same trip as Al-Muazzam Castle, its reservoir and railway station.']
+    },
+    {
       id: 'kilwa-archaeological-site', name: 'Kilwa Archaeological Site', nativeName: 'موقع كلوة الأثري',
       region: 'tabuk', city: 'Tabuk, Kilwa', categories: ['archaeology', 'religious', 'heritage'],
       status: 'check',
