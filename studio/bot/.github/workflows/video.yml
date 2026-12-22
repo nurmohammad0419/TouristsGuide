@@ -52,6 +52,9 @@ jobs:
       - name: Voices
         if: steps.req.outputs.run == 'true'
         run: bash site/tools/video/setup.sh
+      - name: Get uploaded photos and clips
+        if: steps.req.outputs.run == 'true' && steps.req.outputs.media != ''
+        run: gh release download "${{ steps.req.outputs.media }}" --dir media --pattern 'u*'
       - name: Render
         if: steps.req.outputs.run == 'true'
         env:
@@ -67,6 +70,7 @@ jobs:
           [ -n "$SCRIPT" ] && ARGS+=(--script "$PWD/$SCRIPT")
           if [ "$JOB" = "spot" ]; then
             [ -n "$PHOTOS" ] && ARGS+=(--photos "$PHOTOS")
+            [ -d media ] && ARGS+=(--media "$PWD/media")
             python3 site/tools/video/render_spot.py --spot "$SPOT" "${ARGS[@]}"
           else
             python3 site/tools/video/render_history.py "${ARGS[@]}"

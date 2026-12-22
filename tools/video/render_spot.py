@@ -7,16 +7,16 @@ Usage (from the repo root):
   python3 tools/video/render_spot.py --spot hegra --script my.json      # use an edited narration
   python3 tools/video/render_spot.py --spot hegra --still 5 20          # preview frames only
 
-Every sentence comes from the spot's own fields in data/saudi-arabia/en.js. Photos: only owner photos,
-public domain / CC0 and CC BY (no ShareAlike), credited on screen.
+Every sentence comes from the spot's own fields in data/saudi-arabia/en.js. Pictures: the spot page's own photos (owner,
+public domain / CC0, CC BY and CC BY-SA, credited on screen) and, with --media DIR, uploaded photos and video clips.
 """
-import argparse, json, math, os, re, sys
+import argparse, json, math, os, re, subprocess, sys, tempfile
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, site_media,
-                    safe_photos, credit_line, VOICES, K, px, P, canvas, SD)
+                    safe_photos, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
 from sound import VOICE_NOTE
 
 ap = argparse.ArgumentParser()
@@ -28,7 +28,8 @@ ap.add_argument('--script')
 ap.add_argument('--script-only', action='store_true')
 ap.add_argument('--out')
 ap.add_argument('--still', nargs='*', type=float)
-ap.add_argument('--photos', help='comma list of photo numbers to use, e.g. 1,3 (from the safe-licence list)')
+ap.add_argument('--photos', help='comma list of photo numbers to use, e.g. 1,3 (numbered as on the spot page)')
+ap.add_argument('--media', help='folder with extra photos and video clips (jpg, png, webp, mp4, mov), shown first')
 A = ap.parse_args()
 
 data = site_spots()
@@ -139,11 +140,46 @@ for k, v in PLANS.items(): print(k, 'total', round(v[3], 1))
 
 # ---------- visuals ----------
 media = site_media().get(A.spot, [])
-PH = safe_photos(media)
+PH = safe_photos(media, sharealike=True)
+for m_ in media:
+    if m_ not in PH: print('photo not used (licence):', m_['src'], m_.get('license'))
 if A.photos:
     pick = [int(x) - 1 for x in A.photos.split(',') if x.strip().isdigit()]
-    PH = [PH[i] for i in pick if 0 <= i < len(PH)] or PH
-PH = PH[:4]
+    PH = [media[i] for i in pick if 0 <= i < len(media) and media[i] in PH] or PH
+PH = [dict(m_, path=ROOT / m_['src']) for m_ in PH]
+CLIP_MAX = 10.0   # seconds used from an uploaded video clip
+def probe(path):
+    r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=color_transfer:format=duration', '-of', 'json', str(path)],
+                       capture_output=True, text=True)
+    j = json.loads(r.stdout or '{}')
+    if r.returncode or not j.get('streams'): raise SystemExit(f'cannot read uploaded video {path.name}')
+    return float(j['format'].get('duration') or 0), j['streams'][0].get('color_transfer') in ('arib-std-b67', 'smpte2084')
+if A.media:
+    ups = []
+    for f_ in sorted(Path(A.media).iterdir()):
+        ext = f_.suffix.lower()
+        if ext in ('.mp4', '.mov', '.m4v'):
+            sec, hdr = probe(f_)
+            ups.append({'path': f_, 'upload': True, 'clip': max(0.5, min(CLIP_MAX, sec)), 'hdr': hdr})
+        elif ext in ('.jpg', '.jpeg', '.png', '.webp'): ups.append({'path': f_, 'upload': True})
+    print('uploaded files:', len(ups))
+    PH = ups + PH
+
+def slides(P):
+    """Which picture is on screen when: [(start, end, index)], running across the scenes that show pictures.
+    Each photo stays 4.5-8 s and every picture gets its turn before any repeats."""
+    end = next((sc[1] for sc in P[0] if sc[0] in ('visit', 'end', 'cta')), P[3])
+    stills = [m_ for m_ in PH if 'clip' not in m_]
+    hold = min(8.0, max(4.5, (end - sum(m_.get('clip', 0) for m_ in PH)) / max(1, len(stills))))
+    out, t, i = [], 0.0, 0
+    while PH and t < end - 0.01:
+        n = i % len(PH); e = min(end, t + PH[n].get('clip', hold))
+        if end - e < 2: e = end
+        out.append((t, e, n)); t = e; i += 1
+    return out
+SLIDES = {k_: slides(v_) for k_, v_ in PLANS.items()}
+USED = [PH[i] for i in sorted({n for sl in SLIDES.values() for _, _, n in sl})]
+print('pictures:', len(PH), 'shown:', {k_: len({n for _, _, n in sl}) for k_, sl in SLIDES.items()})
 SHORT = re.sub(r'\s*\([^)]*\)', '', S['name']).strip() or S['name']
 geo = json.load(open(HERE / 'sau.geo.json'))['features'][0]['geometry']['coordinates'][0]
 LON0, LON1, LAT0, LAT1 = 34.2, 56.0, 15.8, 32.6
@@ -154,16 +190,22 @@ def logo_h(h):
 def lw(im): return im.width / K
 
 class Layout:
-    def __init__(self, W, H):
-        self.W, self.H = W, H; self.vert = H > W
+    def __init__(self, W, H, sl=()):
+        self.W, self.H = W, H; self.vert = H > W; self.slides = list(sl); self.now = 0.0
         self.LX = 60 if self.vert else 80
         self.MAXW = W - 120 if self.vert else 640
         self.TOP = int(H * 0.40) if self.vert else 120   # where the text block starts
         self.photos_ok = bool(PH)
         if not PH and not self.vert: self.MAXW = 560
-        self.photos = [cover(Image.open(PHOTOS.parent.parent / m['src']).convert('RGB'), px(W * 1.18), px(H * 1.18)) for m in PH]
-        self.blur = [Image.blend(cover(Image.open(PHOTOS.parent.parent / m['src']).convert('RGB'), px(W), px(H)).filter(ImageFilter.GaussianBlur(px(16))),
-                                 canvas(W, H, NAVY), 0.55) for m in PH]
+        self.photos = {}; self.clips = {}
+        for n in sorted({n for _, _, n in self.slides}):
+            if 'clip' in PH[n]: self.clips[n] = self.clip_frames(PH[n])
+            else: self.photos[n] = cover(ImageOps.exif_transpose(Image.open(PH[n]['path'])).convert('RGB'), px(W * 1.18), px(H * 1.18))
+        self.blur = None
+        if self.slides:
+            n = self.slides[0][2]
+            first = self.photos[n] if n in self.photos else Image.open(self.clips[n][0]).convert('RGB')
+            self.blur = Image.blend(cover(first, px(W), px(H)).filter(ImageFilter.GaussianBlur(px(16))), canvas(W, H, NAVY), 0.55)
         g = Image.new('L', (W, H), 0); gp = g.load()
         for y in range(H):
             for x in range(0, W, 4):
@@ -181,6 +223,18 @@ class Layout:
         kx = mw / (LON1 - LON0); ky = kx * 1.095
         mh = int((LAT1 - LAT0) * ky) + 12
         self.mini = (mw + 12, mh, kx, ky)
+
+    def clip_frames(self, m):
+        """Uploaded clip -> cropped frames on disk (its own sound is not used). Phone HDR is converted to normal colour."""
+        self._tmp = getattr(self, '_tmp', []); td = tempfile.TemporaryDirectory(); self._tmp.append(td)
+        w, h = px(self.W), px(self.H)
+        vf = ('zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,' if m['hdr'] else '') + \
+             f'fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}'
+        r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(m['path']), '-t', str(m['clip']), '-an', '-vf', vf, '-q:v', '2', td.name + '/%04d.jpg'],
+                           capture_output=True, text=True)
+        fr = sorted(Path(td.name).glob('*.jpg'))
+        if r.returncode or not fr: raise SystemExit(f"cannot read uploaded video {m['path'].name}: {r.stderr[-300:]}")
+        return fr
 
     def map_bg(self):
         """Background for spots without a usable photo: a large map with the spot's pin."""
@@ -202,18 +256,30 @@ class Layout:
         d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=WHITE, outline=GOLD, width=3)
         return img
 
-    def kb(self, idx, p):
-        """Ken Burns on photo idx (or the map background if the spot has no usable photo)."""
+    def slide(self):
+        return next((i for i, s in enumerate(self.slides) if self.now < s[1]), len(self.slides) - 1)
+
+    def kb(self, p):
+        """The picture for this moment, slowly moving; pictures fade into each other. Map if there are none."""
         W, H = self.W, self.H
-        if not self.photos:
+        if self.slides:
+            i = self.slide(); img = self.picture(i); s, e, _ = self.slides[i]
+            if i + 1 < len(self.slides) and self.now > e - 0.6: img = Image.blend(img, self.picture(i + 1), inout((self.now - e + 0.6) / 0.6))
+            return img
+        if not self.slides:
             if not hasattr(self, '_map'): self._map = self.map_bg()
             im = self._map; z = 1.0 + 0.06 * p
             cw, ch = px(W) / z, px(H) / z; cx, cy = im.width / 2, im.height / 2
             return im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
-        im = self.photos[idx % len(self.photos)]
+
+    def picture(self, i):
+        W, H = self.W, self.H; s, e, idx = self.slides[i]
+        if idx in self.clips:
+            fr = self.clips[idx]; return Image.open(fr[min(len(fr) - 1, max(0, int((self.now - s) * FPS)))]).convert('RGB')
+        im = self.photos[idx]; p = min(1, max(0, (self.now - s + 0.6) / (e - s + 0.6)))
         z = 1.02 + 0.12 * p
         cw, ch = im.width / 1.18 / z * 1.0, im.height / 1.18 / z
-        dx = (0.04 if idx % 2 else -0.04) * im.width * (p - .5)
+        dx = (0.04 if i % 2 else -0.04) * im.width * (p - .5)
         cx, cy = im.width / 2 + dx, im.height / 2
         return im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
 
@@ -221,7 +287,7 @@ class Layout:
         img.paste(self.grad, (0, 0), self.gmask)
 
     def minimap(self, img, a, t):
-        if a <= 0 or not self.photos: return
+        if a <= 0 or not self.slides: return
         mw, mh, kx, ky = self.mini
         layer = canvas(mw, mh, (0, 0, 0, 0), 'RGBA'); d = SD(layer)
         d.rounded_rectangle((0, 0, mw - 1, mh - 1), 14, fill=NAVY + (int(225 * a),))
@@ -235,11 +301,14 @@ class Layout:
         else: xy = (self.W - mw - 36, self.H - mh - 130)
         img.paste(layer, P(xy), layer)
 
-    def credit(self, d, idx, a=0.8):
-        if not PH: return
-        s = credit_line(PH[idx % len(PH)])
-        if self.vert: text(d, (self.W - 24, self.H - 18), s, F('Inter-Regular', 13), WHITE, a, 'rd')
-        else: text(d, (self.W - 36, 70), s, F('Inter-Regular', 14), WHITE, a, 'ra')
+    def credit(self, d, a=0.8):
+        if not self.slides: return
+        s = credit_line(PH[self.slides[self.slide()][2]])
+        if not s: return
+        xy, f, an = ((self.W - 24, self.H - 18), F('Inter-Medium', 14), 'rd') if self.vert else ((self.W - 36, 70), F('Inter-Medium', 14), 'ra')
+        w = d.textlength(s, font=f); y = xy[1] - 18 if self.vert else xy[1]
+        d.rounded_rectangle((xy[0] - w - 8, y - 3, xy[0] + 8, y + 20), 6, fill=(0, 0, 0, 120))
+        text(d, xy, s, f, WHITE, 0.95, an)
 
     def corner_logo(self, img, a=0.9):
         l = self.logo_s.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * a)))
@@ -255,7 +324,7 @@ def block(d, L, y, s, font, fill, a, maxw=None, lh=None):
     return y
 
 def sc_intro(L, t, dur, m):
-    img = L.kb(0, t / max(dur, 1)); L.shade(img); d = SD(img)
+    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
     a = ease((t - 0.3) / 0.8)
     reg = REGIONS.get(S.get('region'), {}).get('name', '')
     chip(d, L.LX, L.TOP + 20 * (1 - a), (S.get('city') or reg).upper()[:40] + ('  ·  ' + reg.upper() if S.get('city') and reg and S.get('city') not in reg else ''),
@@ -278,7 +347,7 @@ def sc_intro(L, t, dur, m):
         lab = CATS.get(cid, {}).get('label', cid)
         k = ease((t - tn - 1.0) / 0.6)
         x += chip(d, x, y + 18, lab, F('Inter-SemiBold', 16), k, bg=(255, 255, 255), fg=NAVY) + 10
-    L.minimap(img, ease((t - tn - 0.6) / 0.8), t); L.credit(d, 0); L.corner_logo(img)
+    L.minimap(img, ease((t - tn - 0.6) / 0.8), t); L.credit(d); L.corner_logo(img)
     return img
 
 def cards(d, L, y, items, t, start, step=0.5):
@@ -296,14 +365,14 @@ def cards(d, L, y, items, t, start, step=0.5):
     return y
 
 def sc_history(L, t, dur, m, part=0, lab=None):
-    img = L.kb(1 + part, t / max(dur, 1)); L.shade(img); d = SD(img)
+    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
     a = ease((t - 0.2) / 0.6)
     label(d, L, L.TOP, lab or ('HISTORY' if S.get('history') else 'ABOUT'), a)
     y = block(d, L, L.TOP + 32, SHORT, F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a)
     allh = S.get('highlights') or []
     hl = allh[(part * 4) % max(len(allh), 1):][:4] if allh else []
     cards(d, L, y + 18, hl, t, 1.2, step=max(0.6, (dur - 3) / max(len(hl), 1) * 0.5))
-    L.credit(d, 1 + part); L.corner_logo(img)
+    L.credit(d); L.corner_logo(img)
     return img
 
 def sc_short(L, t, dur, m): return sc_history(L, t, dur, m, 0, 'IN SHORT')
@@ -325,7 +394,7 @@ def sc_cta(L, t, dur, m):
     return img
 
 def sc_today(L, t, dur, m):
-    img = L.kb(2, t / max(dur, 1)); L.shade(img); d = SD(img)
+    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
     a = ease((t - 0.2) / 0.6)
     label(d, L, L.TOP, 'TODAY', a)
     y = block(d, L, L.TOP + 32, 'The site today', F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a)
@@ -336,11 +405,11 @@ def sc_today(L, t, dur, m):
     if hrs.get('note'): items.append(hrs['note'])
     if S.get('approx'): items.append('Map location is approximate')
     cards(d, L, y + 18, items[:3], t, 0.8, step=1.2)
-    L.minimap(img, ease((t - 0.6) / 0.8), t); L.credit(d, 2); L.corner_logo(img)
+    L.minimap(img, ease((t - 0.6) / 0.8), t); L.credit(d); L.corner_logo(img)
     return img
 
 def sc_visit(L, t, dur, m):
-    img = L.blur[0].copy() if L.blur else canvas(L.W, L.H, NAVY); d = SD(img)
+    img = L.blur.copy() if L.blur else canvas(L.W, L.H, NAVY); d = SD(img)
     a = ease((t - 0.1) / 0.6)
     top = int(L.H * 0.16) if L.vert else 100
     text(d, (L.LX, top), 'PLAN YOUR VISIT', F('Inter-Bold', 20), GOLD, a)
@@ -373,16 +442,21 @@ def sc_end(L, t, dur, m):
     y = block(d, L, top + 172, f'/saudi-arabia/{A.spot}/', F('Inter-Medium', 24), MUTED, k)
     a = ease((t - 0.8) / 0.6)
     y += 30
-    text(d, (L.LX, y), 'SOURCES', F('Inter-Bold', 20), GOLD, a); y += 36
+    sx, mw = (L.LX, L.MAXW) if L.vert else (640, L.W - 640 - 60)   # wide: sources in a column on the right
+    if not L.vert: y = 76
+    text(d, (sx, y), 'SOURCES', F('Inter-Bold', 20), GOLD, a); y += 36
     src = ['GoSpotGuide: ' + S['name'] + ' page']
     if S.get('wiki'): src.append('Wikipedia')
     for ln in ((S.get('tickets') or {}).get('links') or [])[:2]: src.append(ln.get('label', ''))
-    src += sorted({credit_line(p) for p in PH})
+    src += sorted({credit_line(p) for p in USED} - {''})[:5]
+    if any(is_sharealike(p) for p in USED): src.append('Includes CC BY-SA photos (cropped); this video is shared under CC BY-SA 4.0')
     src.append('Map: Natural Earth (public domain)')
     src.append('Voice: ' + VOICE_NOTE + '  ·  Music & sound: original, made by GoSpotGuide')
-    for i, s_ in enumerate(src[:9]):
+    for i, s_ in enumerate(src[:12]):
         kk = ease((t - 1.0 - i * 0.25) / 0.5)
-        y = block(d, L, y, s_, F('Inter-Regular', 20), WHITE if i == 0 else MUTED, kk, lh=28) + 8
+        f = F('Inter-Regular', 18)
+        for ln in wrap(d, s_, f, mw): text(d, (sx, y), ln, f, WHITE if i == 0 else MUTED, kk); y += 24
+        y += 8
     return img
 
 FN = {'intro': sc_intro, 'history': sc_history, 'today': sc_today, 'visit': sc_visit, 'end': sc_end, 'short': sc_short, 'cta': sc_cta}
@@ -395,7 +469,7 @@ def make_frame(L, P):
             if sc[1] <= t < sc[2]: return i
         return len(scenes) - 1
     def fr(t, subs_on=True):
-        i = scene_at(t); k, s, e, m = scenes[i]
+        i = scene_at(t); k, s, e, m = scenes[i]; L.now = t
         img = FN.get(k, sc_today)(L, min(t - s, e - s), e - s, m); XF = 0.5
         if i + 1 < len(scenes) and t > e - XF:
             nk, ns, ne, nm = scenes[i + 1]
@@ -412,7 +486,7 @@ FORMATS = [('wide', (1280, 720)), ('short', (720, 1280))]
 FORMATS = [f for f in FORMATS if A.format in (f[0], 'both')]
 if A.still:
     for name, size in FORMATS:
-        fr = make_frame(Layout(*size), PLANS[name])
+        fr = make_frame(Layout(*size, SLIDES[name]), PLANS[name])
         for ts in A.still: fr(ts).save(OUT / f'still_{ts:05.1f}_{name}.jpg', quality=80)
     sys.exit()
 
@@ -423,6 +497,7 @@ for name, (sc_, subs_, audio_, total_) in PLANS.items():
     im = sc_[0][3]
     wavs[name] = mix_audio(OUT, audio_, total_, sc_, booms=[sc_[0][1] + im[-1]] if len(im) > 1 else [], sacred=sacred, name=f'mix-{name}.wav')
     write_srt(subs_, OUT / ('subtitles.srt' if name == 'wide' else 'subtitles-short.srt'))
+CREDITS = list(dict.fromkeys(' '.join(x for x in (credit_line(p), p.get('page'), licence_url(p.get('license'))) if x) for p in USED if credit_line(p)))
 scenes = (PLANS.get('wide') or PLANS['short'])[0]
 LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today', 'visit': 'Plan your visit', 'end': 'Sources'}
 reg = REGIONS.get(S.get('region'), {}).get('name', '')
@@ -430,11 +505,11 @@ write_youtube(OUT, f"{S['name']}, Saudi Arabia: History and Visiting Guide", f"{
               f"{S.get('tagline', '')} History, what the site is like today, opening hours, tickets and the best time to visit.",
               [(sc[1], LAB[sc[0]]) for sc in scenes if sc[0] in LAB],
               ['GoSpotGuide (' + URL + ')'] + (['Wikipedia'] if S.get('wiki') else []) + [l.get('label', '') for l in ((S.get('tickets') or {}).get('links') or [])[:2]]
-              + sorted({credit_line(p) for p in PH}),
+              + CREDITS,
               [S['name'], (S.get('city') or '') + ' Saudi Arabia', reg, 'Saudi Arabia travel', 'Saudi Arabia tourism', 'Visit Saudi', 'GoSpotGuide']
               + [CATS.get(c, {}).get('label', c) for c in S.get('categories') or []],
-              URL)
+              URL, extra_lines=[SA_NOTICE, ''] if any(is_sharealike(p) for p in USED) else [])
 for name, size in FORMATS:
-    PL = PLANS[name]; L = Layout(*size); fr = make_frame(L, PL)
+    PL = PLANS[name]; L = Layout(*size, SLIDES[name]); fr = make_frame(L, PL)
     fr(PL[0][0][2] - 0.8, subs_on=False).save(OUT / ('thumbnail.jpg' if name == 'wide' else 'thumbnail-short.jpg'), quality=88)
     encode(fr, size, PL[3], wavs[name], OUT / f'{A.spot}-{name}.mp4', name)

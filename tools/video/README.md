@@ -9,6 +9,7 @@ bash tools/video/setup.sh                                    # once: Kokoro TTS 
 python3 tools/video/render_history.py                        # Saudi Arabia history: 16:9 + Short -> out/history/
 python3 tools/video/render_spot.py --spot hegra              # one spot: 16:9 + Short           -> out/spot-hegra/
 python3 tools/video/render_spot.py --spot hegra --format short --voice joe --speed 1.3 --photos 1,3
+python3 tools/video/render_spot.py --spot hegra --media my-files/   # extra photos and clips, shown before the site's photos
 python3 tools/video/render_spot.py --spot hegra --script-only    # write the narration only (script.json)
 python3 tools/video/render_spot.py --spot hegra --script edited.json
 python3 tools/video/render_history.py --still 30 90         # preview frames only (both scripts)
@@ -40,6 +41,8 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
 - Picture: scenes are laid out on a 1280x720 grid and drawn 1.5x larger (`VIDEO_SCALE`), so videos are 1920x1080 and 1080x1920 (H.264 CRF 19, AAC 192k) — sharp on a TV.
 - Voices: Kokoro TTS (Apache 2.0 model), male voices george (default), lewis, michael, adam, onyx, fenrir. Old names norman/john/joe/bryce map to george/lewis/michael/adam.
 - Music and sound effects: generated in code by `sound.py`, no third-party recordings. Islamic places (mosques, religious sites) get no musical instruments at all, only a soft ambient air bed.
-- Photos: only the owner's photos, public-domain/CC0 or CC BY photos from `assets/photos/`, credited on screen
-  and in the end card. CC BY-SA, GFDL and NC/ND photos are never used in videos.
+- Photos: the spot page's own photos: the owner's, public-domain/CC0, CC BY and CC BY-SA, credited on screen, in the end
+  card and in the YouTube text. A video with CC BY-SA photos is itself shared under CC BY-SA 4.0 (said in the end card and
+  the YouTube text); use `--photos` to leave them out. GFDL, NC/ND and visitors' photos are never used.
+- Uploaded files (`--media`): the first 10 seconds of a clip, without its sound. Only own or permitted material.
 - Map: Natural Earth (public domain). Background pad: generated in code; no third-party music.

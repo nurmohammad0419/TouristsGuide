@@ -8,6 +8,9 @@ repo `gospotguide-video-bot` → that repo's GitHub Actions workflow renders wit
 the files go to a release, the bot comments ✅ → Studio shows the videos, thumbnail, subtitles and YouTube text.
 Editing the narration and pressing "আবার বানান" posts a comment that renders again.
 
+Extra photos and clips chosen in Studio go (photos made smaller on the phone first) through the Worker to a release
+`upload-...` in the bot repo; the job line `media: upload-...` tells the bot to use them. Limits: 12 files, 95 MB each.
+
 ## Setup (one time)
 
 1. Create the private repo `gospotguide-video-bot` and copy everything in `studio/bot/` into it.

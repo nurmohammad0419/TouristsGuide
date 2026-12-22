@@ -138,10 +138,11 @@ async function job(env, n) {
   }
   const fail = [...comments].reverse().find((c) => isBot(c) && c.body.startsWith("❌"));
   const settings = {};
-  for (const k of ["job", "spot", "format", "voice", "speed", "photos"]) settings[k] = field(issue.body, k);
+  for (const k of ["job", "spot", "format", "voice", "speed", "photos", "media"]) settings[k] = field(issue.body, k);
   for (const c of comments.filter((c) => !isBot(c))) for (const k of Object.keys(settings)) settings[k] = field(c.body, k) || settings[k];
+  const up = UPLOAD_TAG.test(settings.media) && releases.find((r) => r.tag_name === settings.media);
   return {
-    n, title: titleOf(issue), status: status(issue, comments), made: rel ? rel.created_at : null, files, settings,
+    n, title: titleOf(issue), uploads: up ? up.assets.map((a) => a.name).sort() : [], status: status(issue, comments), made: rel ? rel.created_at : null, files, settings,
     script: Array.isArray(script) ? script : null,
     youtube: yt && { title: String(yt.title || ""), shorts_title: String(yt.shorts_title || ""), description: String(yt.description || ""), tags: String(yt.tags || "") },
     failText: fail ? fail.body.slice(0, 300) : "",
@@ -176,6 +177,7 @@ async function spots() {
 // ---------- new job / run again ----------
 const clean = (s, max) => String(s || "").replace(/[\r\n]+/g, " ").trim().slice(0, max);
 const VOICES = ["george", "lewis", "michael", "adam", "onyx", "fenrir", "norman", "john", "joe", "bryce"];
+const UPLOAD_TAG = /^upload-\d{10,16}-[a-z0-9]{4,12}$/;
 function settingsLines(b) {
   const lines = [];
   if (["wide", "short", "both"].includes(b.format)) lines.push(`format: ${b.format}`);
@@ -184,6 +186,7 @@ function settingsLines(b) {
   if (sp >= 0.8 && sp <= 2) lines.push(`speed: ${sp.toFixed(1)}`);
   const ph = clean(b.photos, 20).replace(/[^0-9,]/g, "");
   if (b.photos !== undefined) lines.push(`photos: ${ph || "all"}`);
+  if (b.media === "none" || UPLOAD_TAG.test(b.media)) lines.push(`media: ${b.media}`);
   return lines;
 }
 function scriptBlock(script) {
@@ -215,6 +218,31 @@ async function update(env, n, body) {
   let block = "";
   try { block = scriptBlock(body.script); } catch { return json({ ok: false, error: "script" }, 400); }
   await ghJson(env, `/issues/${n}/comments`, { method: "POST", body: JSON.stringify({ body: lines.join("\n") + block }) });
+  return json({ ok: true });
+}
+
+// ---------- the person's own photos and clips for a video ----------
+// Each set is a release in the private bot repo (tag upload-...). Files are named u01.jpg, u02.mp4 ... in the order chosen.
+const MAX_UPLOAD = 95e6; // Cloudflare accepts request bodies up to 100 MB
+async function uploadStart(env) {
+  const tag = `upload-${Date.now()}-${crypto.randomUUID().slice(0, 8)}`;
+  await ghJson(env, "/releases", { method: "POST", body: JSON.stringify({ tag_name: tag, name: tag, body: "Studio uploads", prerelease: true }) });
+  return json({ ok: true, media: tag });
+}
+async function upload(request, env, tag, name, size) { // size comes from the page; a body of any other length fails
+  if (!UPLOAD_TAG.test(tag) || !/^u\d{2}\.(jpg|mp4|mov)$/.test(name) || !(Number.isInteger(size) && size > 0) || !request.body) return json({ ok: false, error: "file" }, 400);
+  if (size > MAX_UPLOAD) return json({ ok: false, error: "big" }, 413);
+  const rel = await ghJson(env, `/releases/tags/${tag}`);
+  const old = rel.assets.find((a) => a.name === name); // left over from a broken try
+  if (old) await gh(env, `/releases/assets/${old.id}`, { method: "DELETE" });
+  const repo = env.BOT_REPO || REPO_DEFAULT;
+  const { readable, writable } = new FixedLengthStream(size);
+  const [r] = await Promise.all([
+    gh(env, `https://uploads.github.com/repos/${repo}/releases/${rel.id}/assets?name=${name}`, {
+      method: "POST", body: readable, headers: { "content-type": name.endsWith("jpg") ? "image/jpeg" : "video/mp4" } }),
+    request.body.pipeTo(writable),
+  ]);
+  if (!r.ok) throw new Error(`GitHub ${r.status}`);
   return json({ ok: true });
 }
 
@@ -276,6 +304,8 @@ async function handle(request, env) {
     let m;
     if ((m = route.match(/^job\/(\d{1,6})$/)) && request.method === "GET") return json({ ok: true, job: await job(env, m[1]) });
     if ((m = route.match(/^job\/(\d{1,6})\/update$/)) && request.method === "POST") return await update(env, m[1], await request.json());
+    if (route === "upload" && request.method === "POST") return await uploadStart(env);
+    if ((m = route.match(/^upload\/([a-z0-9-]+)\/([a-z0-9.]+)$/)) && request.method === "POST") return await upload(request, env, m[1], m[2], Number(url.searchParams.get("size")));
     if ((m = route.match(/^file\/(\d{1,12})$/)) && request.method === "GET") return await file(request, env, m[1], url);
   } catch (e) {
     return json({ ok: false, error: String(e.message || e).slice(0, 100) }, 502);

@@ -1,5 +1,5 @@
 """Shared helpers for GoSpotGuide videos: fonts, drawing, narration (Kokoro, see sound.py), subtitles, audio mix, encoding, SRT, YouTube text."""
-import json, os, subprocess, sys, wave
+import json, os, re, subprocess, sys, wave
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -90,6 +90,7 @@ def wrap(d, s, font, maxw):
 
 def chip(d, x, y, s, font, a, bg=GOLD, fg=NAVY, pad=(16, 8)):
     w = d.textlength(s, font=font); h = font.size + pad[1] * 2
+    if a <= 0: return w + pad[0] * 2
     d.rounded_rectangle((x, y, x + w + pad[0] * 2, y + h), radius=h // 2, fill=bg + (int(255 * a),))
     d.text((x + pad[0], y + h / 2), s, font=font, fill=fg + (int(255 * a),), anchor='lm')
     return w + pad[0] * 2
@@ -198,7 +199,7 @@ def write_youtube(out_dir, title, shorts_title, summary, chapters, sources, tags
     desc += list(extra_lines)
     desc += [f'Plan your visit: {link}', '', 'Sources:'] + [f'- {s}' for s in sources]
     desc += ['', 'Opening hours, tickets and prices can change. Check official sources before you travel.', '',
-             ' '.join('#' + t.replace(' ', '') for t in tags[:5])]
+             ' '.join('#' + re.sub(r'\W', '', re.sub(r'\(.*?\)', '', t)) for t in tags[:5])]
     data = {'title': title[:100], 'shorts_title': shorts_title[:100], 'description': '\n'.join(desc)[:4900],
             'tags': ', '.join(tags), 'categoryId': '19', 'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'}
     json.dump(data, open(out_dir / 'youtube.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -219,18 +220,30 @@ let m = {}; global.TG = { registerMedia: (c, x) => { m = x; } }; global.window =
 require(process.argv[1]); process.stdout.write(JSON.stringify(m));''', str(ROOT / 'data' / 'saudi-arabia' / 'media.js')], check=True, capture_output=True, text=True)
     return json.loads(p.stdout).get('spots', {})
 
-SAFE = ('Public domain', 'CC0', 'CC BY 2.0', 'CC BY 2.5', 'CC BY 3.0', 'CC BY 4.0', 'CC BY 3.0 pl', 'CC BY 3.0 PL')
-def safe_photos(media_list):
-    """Photos fine for video: owner photos, public domain/CC0 and CC BY (no ShareAlike, no GFDL)."""
+def is_owner(m): return m.get('credit') == 'Shared by site owner'
+def is_sharealike(m): return bool(re.fullmatch(r'CC BY-SA \d.*', (m.get('license') or '').strip(), re.I))
+def safe_photos(media_list, sharealike=False):
+    """Photos that may go into a video: owner photos, public domain/CC0 and CC BY; with sharealike=True also CC BY-SA
+    (the finished video must then be shared under CC BY-SA too, see sa_notice). Never NC/ND, GFDL, or visitors' photos:
+    those were given to the website, not for videos."""
     out = []
     for m in media_list or []:
-        lic = (m.get('license') or '').strip(); own = m.get('credit') == 'Shared by site owner'
-        if own or lic in SAFE or (lic.startswith('CC BY ') and 'SA' not in lic and 'NC' not in lic and 'ND' not in lic):
+        lic = (m.get('license') or '').strip()
+        if is_owner(m) or lic.lower() in ('public domain', 'cc0') or re.fullmatch(r'CC BY \d.*', lic, re.I) or (sharealike and is_sharealike(m)):
             out.append(m)
     return out
 
+def licence_url(lic):
+    lic = (lic or '').strip().lower()
+    if lic == 'cc0': return 'https://creativecommons.org/publicdomain/zero/1.0/'
+    m = re.fullmatch(r'cc (by|by-sa) (\d\.\d)(?: (\w\w))?', lic)
+    return f'https://creativecommons.org/licenses/{m[1]}/{m[2]}/' + (m[3] + '/' if m[3] else '') if m else ''
+
+SA_NOTICE = 'This video includes CC BY-SA photos (cropped and animated), so the video is shared under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/'
+
 def credit_line(m):
-    if m.get('credit') == 'Shared by site owner': return 'Photo: GoSpotGuide'
+    if m.get('upload'): return ''
+    if is_owner(m): return 'Photo: GoSpotGuide'
     c = (m.get('credit') or '').split('(')[0].strip()
     if len(c) > 40 or not c or 'No machine-readable' in c: c = 'Wikimedia Commons contributor'
     return f"Photo: {c}, {m.get('license')}, via Wikimedia Commons"

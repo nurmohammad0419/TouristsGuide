@@ -65,6 +65,9 @@ a.small{color:var(--navy);font-size:14px}
 .sheet>div{background:#fff;width:100%;max-width:680px;border-radius:20px 20px 0 0;padding:20px 16px calc(env(safe-area-inset-bottom) + 20px)}
 .sheet h2{overflow-wrap:anywhere}
 .bar{height:10px;border-radius:99px;background:#efe8da;overflow:hidden;margin:12px 0 6px}.bar i{display:block;height:100%;width:0;background:var(--gold)}
+.keep{display:flex;align-items:center;gap:8px;font-weight:500}.keep input{width:20px;height:20px}
+.pickf{margin-top:0;position:relative}.pickf input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+.upf{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}.upf span{flex:1;overflow-wrap:anywhere}.upf button{border:0;background:#efe8da;border-radius:10px;width:40px;height:40px;font-size:16px}
 </style>
 </head>
 <body>
@@ -151,6 +154,76 @@ function readSettings() {
   try { localStorage.setItem("voice", voice); localStorage.setItem("speed", speed); } catch {}
   return { format: (document.querySelector("input[name=format]:checked") || {}).value || "both", voice, speed };
 }
+// ---------- photos and the person's own files ----------
+const MAX_MB = 95, MAX_FILES = 12;
+function mediaForm(photos = "", kept = 0) {
+  return `<label for="photos">সাইটের কোন ছবি (ঐচ্ছিক)</label><input id="photos" type="text" inputmode="numeric" value="${esc(photos)}" placeholder="যেমন 1,3 — খালি রাখলে সব">
+    <div class="hint">স্পটের পেজে ছবিগুলো যে ক্রমে আছে, নম্বর সেই ক্রমে। ছবি না থাকলে ম্যাপ দেখাবে।</div>
+    ${kept ? `<label class="keep"><input type="checkbox" id="keep" checked> আগে আপলোড করা ${bn(kept)}টা ফাইলও রাখুন</label>` : ""}
+    <label for="up">নিজের ছবি বা ভিডিও যোগ করুন (ঐচ্ছিক)</label>
+    <label class="btn light pickf">＋ ছবি / ভিডিও বাছুন<input id="up" type="file" accept="image/*,video/*" multiple></label>
+    <div id="upl"></div>
+    <div class="hint">আপনার ফাইলগুলো আগে দেখাবে, তারপর সাইটের ছবি। প্রতিটা ভিডিওর প্রথম ১০ সেকেন্ড নেওয়া হয়, তার শব্দ বাদ যায়। একটা ভিডিও ${bn(MAX_MB)} MB-র কম হতে হবে। শুধু নিজের তোলা বা অনুমতি নেওয়া ফাইল দিন, Google-এর ছবি নয়।</div>`;
+}
+let UP = [];
+function wireMedia() {
+  UP = []; const inp = $("#up"); if (!inp) return;
+  const draw = () => { $("#upl").innerHTML = UP.map((f, i) => `<div class="upf"><span>${isVid(f) ? "🎬" : "🖼️"} ${esc(f.name)} · ${bn((f.size / 1e6).toFixed(1))} MB</span><button type="button" data-rm="${i}" aria-label="বাদ দিন">✕</button></div>`).join(""); };
+  inp.onchange = () => {
+    for (const f of inp.files) {
+      if (UP.length >= MAX_FILES) { toast(`সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল`); break; }
+      if (!isVid(f) && !f.type.startsWith("image/")) toast(f.name + " নেওয়া যাবে না");
+      else if (isVid(f) && f.size > MAX_MB * 1e6) toast(`${f.name} ${bn(MAX_MB)} MB-র বেশি, ছোট করে দিন`);
+      else UP.push(f);
+    }
+    inp.value = ""; draw();
+  };
+  $("#upl").onclick = (e) => { const b = e.target.closest("[data-rm]"); if (b) { UP.splice(Number(b.dataset.rm), 1); draw(); } };
+}
+const isVid = (f) => /^video\/(mp4|quicktime|x-m4v)$/.test(f.type) || /\.(mp4|mov|m4v)$/i.test(f.name);
+// photos are made smaller on the phone (saves data, removes the location stored in the photo)
+async function shrink(f) {
+  const u = URL.createObjectURL(f);
+  try {
+    const im = new Image(); im.src = u; await im.decode();
+    const k = Math.min(1, 2560 / Math.max(im.naturalWidth, im.naturalHeight)), c = document.createElement("canvas");
+    c.width = Math.round(im.naturalWidth * k); c.height = Math.round(im.naturalHeight * k);
+    c.getContext("2d").drawImage(im, 0, 0, c.width, c.height);
+    const b = await new Promise((ok) => c.toBlob(ok, "image/jpeg", 0.9));
+    if (!b) throw new Error(); return b;
+  } catch { throw new Error(`${f.name} ছবিটা পড়া যায়নি`); } finally { URL.revokeObjectURL(u); }
+}
+function send(path, blob, onp) {
+  return new Promise((ok, no) => {
+    const x = new XMLHttpRequest(); x.open("POST", "/studio/api/" + path);
+    x.upload.onprogress = (e) => onp(e.loaded);
+    x.onload = () => x.status === 200 ? ok() : no(new Error(x.status === 413 ? "ফাইল অনেক বড়" : "আপলোড হয়নি (" + x.status + ")"));
+    x.onerror = () => no(new Error("ইন্টারনেট কেটে গেছে")); x.send(blob);
+  });
+}
+// returns the upload set's name for the job; earlier = the set already on the job, kept = names in it
+async function uploadAll(btn, earlier = "", kept = []) {
+  const keep = $("#keep") && $("#keep").checked;
+  if (!UP.length) return earlier ? (keep ? earlier : "none") : undefined;
+  if (keep && kept.length + UP.length > MAX_FILES) throw new Error(`আগেরগুলোসহ সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল দেওয়া যায়`);
+  const label = btn.textContent;
+  try {
+    btn.textContent = "ফাইল প্রস্তুত হচ্ছে…";
+    const blobs = []; for (const f of UP) blobs.push(isVid(f) ? f : await shrink(f));
+    const media = keep ? earlier : (await api("upload", { method: "POST" })).media;
+    const start = keep ? Math.max(0, ...kept.map((x) => parseInt(x.slice(1), 10))) : 0;
+    const total = blobs.reduce((a, b) => a + b.size, 0); let done = 0;
+    const show = (n) => { btn.textContent = `আপলোড হচ্ছে… ${bn(Math.min(100, Math.round((done + n) / total * 100)))}%`; };
+    for (let i = 0; i < blobs.length; i++) {
+      const name = "u" + String(start + i + 1).padStart(2, "0") + (isVid(UP[i]) ? (/quicktime/.test(UP[i].type) || /\.mov$/i.test(UP[i].name) ? ".mov" : ".mp4") : ".jpg");
+      show(0);
+      try { await send(`upload/${media}/${name}?size=${blobs[i].size}`, blobs[i], show); }
+      catch { await new Promise((r) => setTimeout(r, 2000)); await send(`upload/${media}/${name}?size=${blobs[i].size}`, blobs[i], show); }
+      done += blobs[i].size;
+    }
+    return media;
+  } finally { btn.textContent = label; }
+}
 function wireSpeed() { const r = $("#speed"); if (r) r.oninput = () => { $("#spv").textContent = r.value; }; }
 
 async function showNew() {
@@ -162,12 +235,11 @@ async function showNew() {
       <input id="q" type="search" placeholder="gospotguide.com/saudi-arabia/hegra/  বা  Hegra" autocomplete="off">
       <div class="hint">সাইটে স্পটের পেজ খুলে লিংক কপি করে এখানে দিন, স্পট আপনা-আপনি বেছে নেওয়া হবে।</div>
       <div class="list" id="res"></div><div class="picked" id="picked"></div>
-      <label for="photos">ছবি (ঐচ্ছিক)</label><input id="photos" type="text" inputmode="numeric" placeholder="যেমন 1,3 — খালি রাখলে সব">
-      <div class="hint">শুধু ভিডিওতে ব্যবহারযোগ্য লাইসেন্সের ছবি নেওয়া হয়। ছবি না থাকলে ম্যাপ দেখাবে।</div></div>
+      ${mediaForm()}</div>
     ${settingsForm()}
     <button class="btn gold" id="go">ভিডিও বানান</button><div class="err" id="ne"></div>
     <a class="btn light" href="#">বাতিল</a></div>`;
-  wireSpeed();
+  wireSpeed(); wireMedia();
   let picked = null;
   const box = $("#spotbox");
   document.querySelectorAll("input[name=job]").forEach((r) => r.onchange = () => { box.style.display = r.value === "spot" && r.checked ? "" : (r.checked ? "none" : box.style.display); });
@@ -204,7 +276,7 @@ async function showNew() {
     $("#go").disabled = true; $("#ne").textContent = "";
     try {
       const body = { job, ...readSettings() };
-      if (job === "spot") { body.spot = picked.id; const ph = $("#photos").value.trim(); if (ph) body.photos = ph; }
+      if (job === "spot") { body.spot = picked.id; const ph = $("#photos").value.trim(); if (ph) body.photos = ph; body.media = await uploadAll($("#go")); }
       const d = await api("new", { method: "POST", body: JSON.stringify(body) });
       location.hash = "#job/" + d.n;
     } catch (e) { $("#go").disabled = false; if (e.message !== "login") $("#ne").textContent = "হয়নি: " + e.message; }
@@ -261,11 +333,11 @@ async function showJob(n) {
       ${j.script ? `<label for="sc">ভয়েসের লেখা (প্রতি লাইনে একটা বাক্য)</label><textarea id="sc">${esc(scriptToText(j.script))}</textarea>
         <div class="hint">[ ] চিহ্নের লাইনগুলো দৃশ্যের নাম — ওগুলো বদলাবেন না। লেখা ইংরেজিতে রাখুন।</div>` : `<p class="hint">প্রথম ভিডিও তৈরি হলে এখানে ভয়েসের লেখা এডিট করতে পারবেন।</p>`}
       ${settingsForm(j.settings)}
-      ${j.settings.job === "spot" ? `<label for="photos">ছবি (ঐচ্ছিক)</label><input id="photos" type="text" inputmode="numeric" value="${esc(j.settings.photos === "all" ? "" : j.settings.photos)}" placeholder="যেমন 1,3 — খালি রাখলে সব">` : ""}
+      ${j.settings.job === "spot" ? mediaForm(j.settings.photos === "all" ? "" : j.settings.photos, (j.uploads || []).length) : ""}
       <button class="btn gold" id="again" ${busy ? "disabled" : ""}>আবার বানান</button><div class="err" id="ae"></div></div>
       <a class="btn light" href="#">← সব ভিডিও</a>`;
     app.innerHTML = html;
-    wireSpeed();
+    wireSpeed(); wireMedia();
     app.querySelectorAll("[data-copy]").forEach((b) => b.onclick = async () => {
       try { await navigator.clipboard.writeText($("#" + b.dataset.copy).textContent); toast("কপি হয়েছে"); } catch { toast("কপি হয়নি — হাতে সিলেক্ট করুন"); }
     });
@@ -274,7 +346,8 @@ async function showJob(n) {
       const body = readSettings();
       if ($("#sc")) { const s = textToScript($("#sc").value); if (!s.length) { $("#ae").textContent = "লেখা খালি"; $("#again").disabled = false; return; } body.script = s; }
       if ($("#photos")) body.photos = $("#photos").value.trim();
-      try { await api(`job/${n}/update`, { method: "POST", body: JSON.stringify(body) }); toast("শুরু হয়েছে"); lastStatus = null; load(); }
+      try { if ($("#up")) body.media = await uploadAll($("#again"), j.settings.media && j.settings.media !== "none" ? j.settings.media : "", j.uploads || []);
+        await api(`job/${n}/update`, { method: "POST", body: JSON.stringify(body) }); toast("শুরু হয়েছে"); lastStatus = null; load(); }
       catch (e) { $("#again").disabled = false; if (e.message !== "login") $("#ae").textContent = e.message === "script" ? "লেখার ফরম্যাট ঠিক নেই" : "হয়নি: " + e.message; }
     };
   };
