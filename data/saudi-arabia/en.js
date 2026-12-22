@@ -1247,6 +1247,20 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '15–20 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Do not climb on the old masonry.', 'Visit on the same trip as Al-Muazzam Castle, its reservoir and railway station.']
     },
     {
+      id: 'khashm-sanaa-station', name: 'Khashm Sana\'a Station, Hejaz Railway', nativeName: 'محطة خشم صنعاء – سكة حديد الحجاز',
+      region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
+      coords: [27.53613, 37.62981],
+      tagline: 'An Ottoman-era Hejaz Railway station with a three-arched stone front in the desert south-east of Tabuk.',
+      overview: ['Khashm Sana\'a Station is one of the Ottoman-era stations of the Hejaz Railway in the Tabuk region. Its cut-stone station building has a front of three round arches with a recessed stone panel above them, and a doorway and staircase inside. Some walls carry modern graffiti.'],
+      history: ['The Hejaz Railway (built 1900–1908) linked Damascus with Madinah, largely following the old Levant Hajj caravan road. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.'],
+      religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
+      highlights: ['Three-arched cut-stone station front', 'Recessed stone panel above the arches', 'Quiet open desert setting'],
+      hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed desert site with no facilities.' },
+      tickets: { required: false, price: 'Free (open site)', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Along the old railway corridor south-east of Tabuk, about 25 km south-east of Al-Muazzam.', transport: 'Car or 4x4.' },
+      bestTime: 'October – April', duration: '20–30 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Please do not add graffiti or climb on the old walls.', 'Combine with Al-Muazzam Castle and station and the Hejaz Railway bridge on the same drive.']
+    },
+    {
       id: 'kilwa-archaeological-site', name: 'Kilwa Archaeological Site', nativeName: 'موقع كلوة الأثري',
       region: 'tabuk', city: 'Tabuk, Kilwa', categories: ['archaeology', 'religious', 'heritage'],
       status: 'check',
