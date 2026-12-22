@@ -1171,6 +1171,22 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '30–45 minutes', dress: 'Casual.', tips: ['Combine with Al-Ukhaydir Fort & Haydar Well and the Al-Akhdar castle and railway waypoint nearby.']
     },
     {
+      id: 'wadi-al-ruwaihi', name: 'Wadi Al-Ruwaihi Railway Tunnel & Blockhouse', nativeName: 'وادي الرويحي',
+      region: 'tabuk', city: 'Tabuk, Al-Akhdar', categories: ['heritage'],
+      status: 'check',
+      notice: 'Few published sources describe this site; the description is based on its listing and visitor photos. Access is by desert track — confirm the route locally before going.',
+      coords: [28.10741, 37.23551],
+      tagline: 'A stone guard building and a stone-arched tunnel through a rock cutting on the old Hejaz Railway line south-east of Tabuk.',
+      overview: ['Wadi Al-Ruwaihi is a small historical landmark in the Al-Akhdar area, east of Al-Ukhaydir Fort. Visitor photos show a two-storey cut-stone guard building with narrow window slits, and a stone-arched railway tunnel at the end of a deep cutting through the sandstone.'],
+      history: ['The Hejaz Railway (built 1900–1908) ran from Damascus to Madinah through the Tabuk area, largely following the old Levant Hajj caravan road. Small stone buildings, cuttings and tunnels like these were built along the line to carry and protect it.'],
+      religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
+      highlights: ['Stone-arched railway tunnel in a rock cutting', 'Two-storey cut-stone guard building', 'Open desert views over Wadi Al-Ruwaihi'],
+      hours: { summary: 'Open-air site — no set hours', details: [], note: 'Remote desert site with no facilities; visit in daylight.' },
+      tickets: { required: false, price: 'Free (open site)', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Al-Akhdar area south-east of Tabuk, about 11 km east of Al-Ukhaydir Fort, reached by desert track.', transport: 'Car or 4x4.' },
+      bestTime: 'October – April', duration: '30–45 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Do not climb on the old walls or enter the tunnel if there is loose rock.', 'Combine with Al-Ukhaydir Fort & Haydar Well, Al-Wadi Al-Akhdar Museum and the Al-Akhdar castle and railway waypoint.']
+    },
+    {
       id: 'kilwa-archaeological-site', name: 'Kilwa Archaeological Site', nativeName: 'موقع كلوة الأثري',
       region: 'tabuk', city: 'Tabuk, Kilwa', categories: ['archaeology', 'religious', 'heritage'],
       status: 'check',
