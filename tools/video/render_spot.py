@@ -566,8 +566,12 @@ if A.still:
         for ts in A.still: fr(ts).save(OUT / f'still_{ts:05.1f}_{name}.jpg', quality=80)
     sys.exit()
 
-# Islamic places (mosques, religious sites): no musical instruments, only a soft ambient bed
-sacred = 'religious' in (S.get('categories') or []) or bool(re.search(r'mosque|masjid|jami', S['id'] + ' ' + S['name'], re.I))
+# Islamic places (mosques, cemeteries, Hajj and miqat sites, places of the Prophet's life): no musical instruments, only
+# a soft ambient bed. Ruins, forts, old wells and pilgrim-road stations that the site also files under "religious" get music.
+MUSIC_OK = {'maghaer-shuaib', 'al-ukhdood', 'tabuk-castle', 'kilwa-archaeological-site', 'marid-castle', 'darb-zubaydah', 'fayd',
+            'al-thulaimah-pool', 'al-shahuf-station', 'dariyah-archaeological-complex', 'baqaa-darb-zubaydah', 'sumairah-darb-zubaydah',
+            'bir-al-saidani-al-bad', 'maqna', 'tayeb-ism', 'afif-heritage-landmarks', 'madinah-dates-market'}
+sacred = S['id'] not in MUSIC_OK and ('religious' in (S.get('categories') or []) or bool(re.search(r'mosque|masjid|jami', S['id'] + ' ' + S['name'], re.I)))
 wavs = {}
 for name, (sc_, subs_, audio_, total_) in PLANS.items():
     im = sc_[0][3]
