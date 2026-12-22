@@ -1215,6 +1215,22 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '20–30 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Do not climb on the ruined walls.', 'Combine with Khamisa Station, Wadi Al-Ruwaihi and Al-Ukhaydir Fort & Haydar Well on the drive between Tabuk and Madinah.']
     },
     {
+      id: 'old-house-ruins-tabuk-road', name: 'Old House Ruins (Tabuk–Madinah Road)', nativeName: 'آثار بيوت قديمة',
+      region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
+      status: 'check',
+      notice: 'No published history found for these ruins; their age and original use are unconfirmed. One visitor review says they were storehouses used by local Bedouin for trading animal fodder — treat this as local tradition, not verified fact.',
+      coords: [27.74355, 37.51344],
+      tagline: 'Dry-stone walls of old buildings standing beside the road in the desert south-east of Tabuk.',
+      overview: ['A small group of ruined dry-stone buildings close to the road between Tabuk and Madinah. The walls are built of stacked flat sandstone slabs without mortar, with some corners still standing a few metres high among fallen stone.'],
+      history: ['The age and builders of these ruins are not documented in published sources.'],
+      religious: null,
+      highlights: ['Dry-stone walls of stacked sandstone slabs', 'Quick roadside stop', 'Open desert landscape'],
+      hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed roadside site with no facilities.' },
+      tickets: { required: false, price: 'Free (open site)', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Beside the road south-east of Tabuk, about 21 km south-east of Al-Asad (Al-Khanzira) Station.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '15–20 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['The walls are loose dry stone — do not climb on them.', 'A short stop on the same drive as Al-Asad Station and Khamisa Station.']
+    },
+    {
       id: 'kilwa-archaeological-site', name: 'Kilwa Archaeological Site', nativeName: 'موقع كلوة الأثري',
       region: 'tabuk', city: 'Tabuk, Kilwa', categories: ['archaeology', 'religious', 'heritage'],
       status: 'check',
