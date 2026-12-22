@@ -40,6 +40,39 @@ def AR(size):
     return _arc[size]
 
 # ---------- drawing ----------
+# Scenes are laid out on a 1280x720 (or 720x1280) grid; frames are drawn K times larger for a sharp 1080p picture.
+K = float(os.environ.get('VIDEO_SCALE', '1.5'))
+def px(v): return int(round(v * K))
+def canvas(w, h, color=(0, 0, 0), mode='RGB'): return Image.new(mode, (px(w), px(h)), color)
+def P(xy): return (px(xy[0]), px(xy[1]))   # a logical point for paste()
+_phys = {}
+def _pf(font):
+    k = id(font)
+    if k not in _phys: _phys[k] = (font, font.font_variant(size=max(1, round(font.size * K))))
+    return _phys[k][1]
+def _sc(v):
+    if isinstance(v, (int, float)): return v * K
+    if isinstance(v, list): return [_sc(x) for x in v]
+    if isinstance(v, tuple): return tuple(_sc(x) for x in v)
+    return v
+class SD:
+    """ImageDraw with logical coordinates on a K-times larger image."""
+    def __init__(self, img, mode='RGBA'): self.d = ImageDraw.Draw(img, mode)
+    def text(self, xy, s, font=None, fill=None, anchor=None, **kw): self.d.text(_sc(xy), s, font=_pf(font), fill=fill, anchor=anchor, **kw)
+    def textlength(self, s, font=None): return self.d.textlength(s, font=_pf(font)) / K
+    def textbbox(self, xy, s, font=None, anchor=None): return tuple(v / K for v in self.d.textbbox(_sc(xy), s, font=_pf(font), anchor=anchor))
+    def _w(self, kw):
+        for k in ('width', 'radius'):
+            if k in kw and kw[k]: kw[k] = max(1, int(round(kw[k] * K)))
+        return kw
+    def rectangle(self, box, *a, **kw): self.d.rectangle(_sc(box), *a, **self._w(kw))
+    def rounded_rectangle(self, box, radius=0, *a, **kw): self.d.rounded_rectangle(_sc(box), int(round(radius * K)), *a, **self._w(kw))
+    def ellipse(self, box, *a, **kw): self.d.ellipse(_sc(box), *a, **self._w(kw))
+    def line(self, xy, *a, **kw): self.d.line(_sc(list(xy)), *a, **self._w(kw))
+    def polygon(self, xy, *a, **kw): self.d.polygon(_sc(list(xy)), *a, **self._w(kw))
+    def arc(self, box, start, end, *a, **kw): self.d.arc(_sc(box), start, end, *a, **self._w(kw))
+    def point(self, xy, *a, **kw):
+        x, y = xy; r = max(0, K / 2 - 0.5); self.d.ellipse((x * K - r, y * K - r, x * K + r, y * K + r), *a, **kw)
 def ease(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
 def inout(x): x = min(max(x, 0), 1); return x * x * (3 - 2 * x)
 
@@ -71,11 +104,11 @@ def cover(img, w, h):
 def subtitle(img, t, subs, font_size=26, maxw=1000, bottom=34, center_y=None):
     """Draw the sentence being spoken; words turn gold as they are said (timing estimated from word length).
     bottom = gap below the box; center_y = put the box centred on this y instead."""
-    W, H = img.size
+    W, H = img.size[0] / K, img.size[1] / K
     for s, e, txt in subs:
         if s - 0.1 <= t <= e + 0.3:
             a = min(1, (t - s + 0.1) / 0.2, (e + 0.3 - t) / 0.2)
-            d = ImageDraw.Draw(img, 'RGBA'); f = F('Inter-SemiBold', font_size)
+            d = SD(img); f = F('Inter-SemiBold', font_size)
             txt = txt.replace('\ufdfa', '(PBUH)')
             lines = wrap(d, txt, f, maxw); lh = int(font_size * 1.38)
             y0 = (center_y - lh * len(lines) / 2) if center_y else (H - bottom - lh * len(lines))
@@ -129,10 +162,11 @@ def mix_audio(out_dir, audio, total, scenes=None, booms=(), hits=(), sacred=Fals
     return sound.mix(out_dir / name, segs, total, bed)
 
 def encode(frame_fn, size, total, wav, out, label=''):
-    W, H = size
+    """size = logical size; the video is K times larger (1920x1080 / 1080x1920 at K=1.5)."""
+    W, H = px(size[0]), px(size[1])
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-i', str(wav), '-c:v', 'libx264', '-preset', 'slow', '-crf', '28', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
-                           '-c:a', 'aac', '-b:a', '80k', '-ar', '44100', '-shortest', str(out)], stdin=subprocess.PIPE)
+                           '-i', str(wav), '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-maxrate', '10M', '-bufsize', '20M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
+                           '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', str(out)], stdin=subprocess.PIPE)
     n = int(total * FPS)
     for i in range(n):
         ff.stdin.write(frame_fn(i / FPS).tobytes())

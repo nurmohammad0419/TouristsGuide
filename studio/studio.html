@@ -154,8 +154,9 @@ async function showNew() {
   app.innerHTML = `<div class="card"><h2>নতুন ভিডিও</h2>
     <label>ধরন</label>
     <div class="seg"><label><input type="radio" name="job" value="spot" checked>📍 একটা স্পট</label><label><input type="radio" name="job" value="history">📜 সৌদি আরবের ইতিহাস</label></div>
-    <div id="spotbox"><label for="q">স্পট খুঁজুন</label>
-      <input id="q" type="search" placeholder="যেমন Hegra, Masmak, Abha…" autocomplete="off">
+    <div id="spotbox"><label for="q">স্পটের লিংক পেস্ট করুন, অথবা নাম লিখে খুঁজুন</label>
+      <input id="q" type="search" placeholder="gospotguide.com/saudi-arabia/hegra/  বা  Hegra" autocomplete="off">
+      <div class="hint">সাইটে স্পটের পেজ খুলে লিংক কপি করে এখানে দিন, স্পট আপনা-আপনি বেছে নেওয়া হবে।</div>
       <div class="list" id="res"></div><div class="picked" id="picked"></div>
       <label for="photos">ছবি (ঐচ্ছিক)</label><input id="photos" type="text" inputmode="numeric" placeholder="যেমন 1,3 — খালি রাখলে সব">
       <div class="hint">শুধু ভিডিওতে ব্যবহারযোগ্য লাইসেন্সের ছবি নেওয়া হয়। ছবি না থাকলে ম্যাপ দেখাবে।</div></div>
@@ -168,17 +169,30 @@ async function showNew() {
   document.querySelectorAll("input[name=job]").forEach((r) => r.onchange = () => { box.style.display = r.value === "spot" && r.checked ? "" : (r.checked ? "none" : box.style.display); });
   try { if (!SPOTS) SPOTS = (await api("spots")).spots; } catch (e) { if (e.message === "login") return; }
   const res = $("#res");
+  const pick = (s) => {
+    picked = s;
+    $("#picked").textContent = "✓ " + s.name + "  ·  " + s.city; $("#picked").style.display = "block"; res.style.display = "none"; $("#q").value = "";
+  };
   $("#q").oninput = () => {
-    const q = $("#q").value.trim().toLowerCase();
+    const raw = $("#q").value.trim();
+    // a pasted page link (also inside shared text): gospotguide.com/saudi-arabia/<spot-id>/
+    const m = raw.match(/gospotguide\.com\/([a-z-]+)\/([a-z0-9-]+)/i);
+    if (m) {
+      if (!SPOTS) { res.innerHTML = `<div class="empty">তালিকা লোড হচ্ছে…</div>`; res.style.display = "block"; return; }
+      const s = m[1].toLowerCase() === "saudi-arabia" && SPOTS.find((x) => x.id === m[2].toLowerCase());
+      if (s) { pick(s); return; }
+      res.innerHTML = `<div class="empty">এই লিংকের স্পট পাওয়া যায়নি (এখন শুধু সৌদি আরবের স্পট)</div>`; res.style.display = "block"; return;
+    }
+    const q = raw.toLowerCase();
     if (q.length < 2 || !SPOTS) { res.style.display = "none"; return; }
     const hits = SPOTS.filter((s) => (s.name + " " + s.city + " " + s.id).toLowerCase().includes(q)).slice(0, 30);
     res.innerHTML = hits.map((s) => `<button data-id="${esc(s.id)}">${esc(s.name)}<br><small>${esc(s.city)} · ${esc(s.region)}</small></button>`).join("") || `<div class="empty">পাওয়া যায়নি</div>`;
     res.style.display = "block";
   };
+  if ($("#q").value.trim()) $("#q").oninput();
   res.onclick = (e) => {
     const b = e.target.closest("button[data-id]"); if (!b) return;
-    picked = SPOTS.find((s) => s.id === b.dataset.id);
-    $("#picked").textContent = "✓ " + picked.name; $("#picked").style.display = "block"; res.style.display = "none"; $("#q").value = "";
+    pick(SPOTS.find((s) => s.id === b.dataset.id));
   };
   $("#go").onclick = async () => {
     const job = document.querySelector("input[name=job]:checked").value;

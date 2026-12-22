@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, site_media,
-                    safe_photos, credit_line, VOICES)
+                    safe_photos, credit_line, VOICES, K, px, P, canvas, SD)
 from sound import VOICE_NOTE
 
 ap = argparse.ArgumentParser()
@@ -148,7 +148,10 @@ SHORT = re.sub(r'\s*\([^)]*\)', '', S['name']).strip() or S['name']
 geo = json.load(open(HERE / 'sau.geo.json'))['features'][0]['geometry']['coordinates'][0]
 LON0, LON1, LAT0, LAT1 = 34.2, 56.0, 15.8, 32.6
 logo = Image.open(ROOT / 'assets' / 'logo-white.png').convert('RGBA')
-def logo_h(h): return logo.resize((int(logo.width * h / logo.height), h), Image.LANCZOS)
+def logo_h(h):
+    """logo at logical height h (the image is K times larger; use lw() for its logical width)"""
+    return logo.resize((int(logo.width * px(h) / logo.height), px(h)), Image.LANCZOS)
+def lw(im): return im.width / K
 
 class Layout:
     def __init__(self, W, H):
@@ -158,9 +161,9 @@ class Layout:
         self.TOP = int(H * 0.40) if self.vert else 120   # where the text block starts
         self.photos_ok = bool(PH)
         if not PH and not self.vert: self.MAXW = 560
-        self.photos = [cover(Image.open(PHOTOS.parent.parent / m['src']).convert('RGB'), int(W * 1.18), int(H * 1.18)) for m in PH]
-        self.blur = [Image.blend(cover(Image.open(PHOTOS.parent.parent / m['src']).convert('RGB'), W, H).filter(ImageFilter.GaussianBlur(16)),
-                                 Image.new('RGB', (W, H), NAVY), 0.55) for m in PH]
+        self.photos = [cover(Image.open(PHOTOS.parent.parent / m['src']).convert('RGB'), px(W * 1.18), px(H * 1.18)) for m in PH]
+        self.blur = [Image.blend(cover(Image.open(PHOTOS.parent.parent / m['src']).convert('RGB'), px(W), px(H)).filter(ImageFilter.GaussianBlur(px(16))),
+                                 canvas(W, H, NAVY), 0.55) for m in PH]
         g = Image.new('L', (W, H), 0); gp = g.load()
         for y in range(H):
             for x in range(0, W, 4):
@@ -170,6 +173,7 @@ class Layout:
                 for k in range(4):
                     if x + k < W: gp[x + k, y] = int(a)
         self.grad = Image.composite(Image.new('RGB', (W, H), NAVY), Image.new('RGB', (W, H), (0, 0, 0)), g)
+        self.grad = self.grad.resize((px(W), px(H)), Image.BILINEAR); g = g.resize((px(W), px(H)), Image.BILINEAR)
         self.gmask = g
         self.logo_s = logo_h(28); self.logo_b = logo_h(64 if self.vert else 70)
         # mini map
@@ -182,7 +186,7 @@ class Layout:
         """Background for spots without a usable photo: a large map with the spot's pin."""
         W, H = self.W, self.H; Z = 1.12
         bw, bh = int(W * Z), int(H * Z)
-        img = Image.new('RGB', (bw, bh), NAVY); d = ImageDraw.Draw(img, 'RGBA')
+        img = canvas(bw, bh, NAVY); d = SD(img)
         if self.vert: x0, y0, mw = (bw - 600) / 2, 150 * Z, 600
         else: x0, y0, mw = (W * (Z - 1) / 2) + 690, (H * (Z - 1) / 2) + 110, 540
         kx = mw / (LON1 - LON0); ky = kx * 1.095
@@ -204,14 +208,14 @@ class Layout:
         if not self.photos:
             if not hasattr(self, '_map'): self._map = self.map_bg()
             im = self._map; z = 1.0 + 0.06 * p
-            cw, ch = W / z, H / z; cx, cy = im.width / 2, im.height / 2
-            return im.resize((W, H), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+            cw, ch = px(W) / z, px(H) / z; cx, cy = im.width / 2, im.height / 2
+            return im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
         im = self.photos[idx % len(self.photos)]
         z = 1.02 + 0.12 * p
         cw, ch = im.width / 1.18 / z * 1.0, im.height / 1.18 / z
         dx = (0.04 if idx % 2 else -0.04) * im.width * (p - .5)
         cx, cy = im.width / 2 + dx, im.height / 2
-        return im.resize((W, H), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+        return im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
 
     def shade(self, img):
         img.paste(self.grad, (0, 0), self.gmask)
@@ -219,7 +223,7 @@ class Layout:
     def minimap(self, img, a, t):
         if a <= 0 or not self.photos: return
         mw, mh, kx, ky = self.mini
-        layer = Image.new('RGBA', (mw, mh), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
+        layer = canvas(mw, mh, (0, 0, 0, 0), 'RGBA'); d = SD(layer)
         d.rounded_rectangle((0, 0, mw - 1, mh - 1), 14, fill=NAVY + (int(225 * a),))
         pts = [(6 + (lo - LON0) * kx, 6 + (LAT1 - la) * ky) for lo, la in geo]
         d.polygon(pts, fill=(255, 255, 255, int(20 * a)), outline=GOLD + (int(230 * a),))
@@ -229,7 +233,7 @@ class Layout:
         d.ellipse((px - 6, py - 6, px + 6, py + 6), fill=WHITE + (int(255 * a),), outline=GOLD + (int(255 * a),), width=2)
         if self.vert: xy = (self.W - mw - 30, 90)
         else: xy = (self.W - mw - 36, self.H - mh - 130)
-        img.paste(layer, xy, layer)
+        img.paste(layer, P(xy), layer)
 
     def credit(self, d, idx, a=0.8):
         if not PH: return
@@ -239,7 +243,7 @@ class Layout:
 
     def corner_logo(self, img, a=0.9):
         l = self.logo_s.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * a)))
-        img.paste(l, (self.W - l.width - (30 if self.vert else 36), 30 if not self.vert else 36), l)
+        img.paste(l, P((self.W - lw(l) - (30 if self.vert else 36), 30 if not self.vert else 36)), l)
 
 def label(d, L, y, s, a):
     text(d, (L.LX, y), s, F('Inter-Bold', 18 if not L.vert else 20), GOLD, a)
@@ -251,7 +255,7 @@ def block(d, L, y, s, font, fill, a, maxw=None, lh=None):
     return y
 
 def sc_intro(L, t, dur, m):
-    img = L.kb(0, t / max(dur, 1)); L.shade(img); d = ImageDraw.Draw(img, 'RGBA')
+    img = L.kb(0, t / max(dur, 1)); L.shade(img); d = SD(img)
     a = ease((t - 0.3) / 0.8)
     reg = REGIONS.get(S.get('region'), {}).get('name', '')
     chip(d, L.LX, L.TOP + 20 * (1 - a), (S.get('city') or reg).upper()[:40] + ('  ·  ' + reg.upper() if S.get('city') and reg and S.get('city') not in reg else ''),
@@ -292,7 +296,7 @@ def cards(d, L, y, items, t, start, step=0.5):
     return y
 
 def sc_history(L, t, dur, m, part=0, lab=None):
-    img = L.kb(1 + part, t / max(dur, 1)); L.shade(img); d = ImageDraw.Draw(img, 'RGBA')
+    img = L.kb(1 + part, t / max(dur, 1)); L.shade(img); d = SD(img)
     a = ease((t - 0.2) / 0.6)
     label(d, L, L.TOP, lab or ('HISTORY' if S.get('history') else 'ABOUT'), a)
     y = block(d, L, L.TOP + 32, SHORT, F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a)
@@ -305,11 +309,11 @@ def sc_history(L, t, dur, m, part=0, lab=None):
 def sc_short(L, t, dur, m): return sc_history(L, t, dur, m, 0, 'IN SHORT')
 
 def sc_cta(L, t, dur, m):
-    img = Image.new('RGB', (L.W, L.H), NAVY); d = ImageDraw.Draw(img, 'RGBA')
+    img = canvas(L.W, L.H, NAVY); d = SD(img)
     k = ease((t - 0.1) / 0.7)
     l = L.logo_b.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * k)))
     cy = L.H // 2
-    img.paste(l, (L.W // 2 - l.width // 2, int(cy - 210 + 20 * (1 - k))), l); d = ImageDraw.Draw(img, 'RGBA')
+    img.paste(l, P((L.W / 2 - lw(l) / 2, cy - 210 + 20 * (1 - k))), l); d = SD(img)
     b = ease((t - 0.5) / 0.6)
     text(d, (L.W / 2, cy - 40), 'Watch the full story', F('InterDisplay-Bold', 54 if L.vert else 50), WHITE, b, 'mm')
     text(d, (L.W / 2, cy + 22), 'on our channel', F('InterDisplay-Bold', 54 if L.vert else 50), GOLD, b, 'mm')
@@ -321,7 +325,7 @@ def sc_cta(L, t, dur, m):
     return img
 
 def sc_today(L, t, dur, m):
-    img = L.kb(2, t / max(dur, 1)); L.shade(img); d = ImageDraw.Draw(img, 'RGBA')
+    img = L.kb(2, t / max(dur, 1)); L.shade(img); d = SD(img)
     a = ease((t - 0.2) / 0.6)
     label(d, L, L.TOP, 'TODAY', a)
     y = block(d, L, L.TOP + 32, 'The site today', F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a)
@@ -336,7 +340,7 @@ def sc_today(L, t, dur, m):
     return img
 
 def sc_visit(L, t, dur, m):
-    img = L.blur[0].copy() if L.blur else Image.new('RGB', (L.W, L.H), NAVY); d = ImageDraw.Draw(img, 'RGBA')
+    img = L.blur[0].copy() if L.blur else canvas(L.W, L.H, NAVY); d = SD(img)
     a = ease((t - 0.1) / 0.6)
     top = int(L.H * 0.16) if L.vert else 100
     text(d, (L.LX, top), 'PLAN YOUR VISIT', F('Inter-Bold', 20), GOLD, a)
@@ -361,10 +365,10 @@ def sc_visit(L, t, dur, m):
     return img
 
 def sc_end(L, t, dur, m):
-    img = Image.new('RGB', (L.W, L.H), NAVY); d = ImageDraw.Draw(img, 'RGBA')
+    img = canvas(L.W, L.H, NAVY); d = SD(img)
     k = ease((t - 0.2) / 0.8)
     top = int(L.H * 0.12) if L.vert else 70
-    l = L.logo_b.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * k))); img.paste(l, (L.LX, int(top + 20 * (1 - k))), l)
+    l = L.logo_b.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * k))); img.paste(l, P((L.LX, top + 20 * (1 - k))), l)
     text(d, (L.LX, top + 100), 'gospotguide.com', F('InterDisplay-Bold', 54), GOLD, k)
     y = block(d, L, top + 172, f'/saudi-arabia/{A.spot}/', F('Inter-Medium', 24), MUTED, k)
     a = ease((t - 0.8) / 0.6)
@@ -431,6 +435,6 @@ write_youtube(OUT, f"{S['name']}, Saudi Arabia: History and Visiting Guide", f"{
               + [CATS.get(c, {}).get('label', c) for c in S.get('categories') or []],
               URL)
 for name, size in FORMATS:
-    P = PLANS[name]; L = Layout(*size); fr = make_frame(L, P)
-    fr(P[0][0][2] - 0.8, subs_on=False).save(OUT / ('thumbnail.jpg' if name == 'wide' else 'thumbnail-short.jpg'), quality=88)
-    encode(fr, size, P[3], wavs[name], OUT / f'{A.spot}-{name}.mp4', name)
+    PL = PLANS[name]; L = Layout(*size); fr = make_frame(L, PL)
+    fr(PL[0][0][2] - 0.8, subs_on=False).save(OUT / ('thumbnail.jpg' if name == 'wide' else 'thumbnail-short.jpg'), quality=88)
+    encode(fr, size, PL[3], wavs[name], OUT / f'{A.spot}-{name}.mp4', name)

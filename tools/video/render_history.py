@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import (HERE, ROOT, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, RED, AMBER, F, AR, ease, inout, text, wrap, chip,
+from common import (K, px, P as PP, canvas, SD, HERE, ROOT, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, RED, AMBER, F, AR, ease, inout, text, wrap, chip,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, VOICES)
 
 ap = argparse.ArgumentParser()
@@ -49,19 +49,19 @@ def proj(ll):
 PTS = [proj(p) for p in geo]
 L = [0.0]
 for a_, b_ in zip(PTS, PTS[1:]): L.append(L[-1] + math.dist(a_, b_))
-mask_img = Image.new('L', (W, H), 0); ImageDraw.Draw(mask_img).polygon(PTS, fill=255)
+mask_img = canvas(W, H, 0, 'L'); SD(mask_img, None).polygon(PTS, fill=255)
 MASK = np.asarray(mask_img, np.float32) / 255
-YY, XX = np.mgrid[0:H, 0:W].astype(np.float32)
+YY, XX = np.mgrid[0:px(H), 0:px(W)].astype(np.float32)
 
 def territory(img, centers, color, alpha=0.55):
     """centers: list of (ll, radius_px). Fills country area within radii, soft edge."""
     if not centers: return
-    m = np.zeros((H, W), np.float32)
+    m = np.zeros(MASK.shape, np.float32)
     for ll, r in centers:
         if r <= 0: continue
-        x, y = proj(ll)
+        x, y = proj(ll); x, y, r = x * K, y * K, r * K
         dist = np.sqrt((XX - x) ** 2 + (YY - y) ** 2)
-        m = np.maximum(m, np.clip((r - dist) / 25, 0, 1))
+        m = np.maximum(m, np.clip((r - dist) / (25 * K), 0, 1))
     m *= MASK * alpha
     base = np.asarray(img, np.float32)
     col = np.array(color, np.float32)
@@ -69,7 +69,7 @@ def territory(img, centers, color, alpha=0.55):
     img.paste(Image.fromarray(out.astype(np.uint8)))
 
 def draw_map(img, a=1.0, draw_p=1.0, fill=True):
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     if fill: d.polygon(PTS, fill=(255, 255, 255, int(14 * a)))
     if draw_p >= 1: d.line(PTS + [PTS[0]], fill=GOLD + (int(255 * a),), width=3, joint='curve')
     elif draw_p > 0:
@@ -83,7 +83,7 @@ def draw_map(img, a=1.0, draw_p=1.0, fill=True):
 
 def pin(img, ll, label, a, t=0, color=GOLD, side='r', pulse=True, size=7, lab_font=None):
     if a <= 0: return
-    d = ImageDraw.Draw(img, 'RGBA'); x, y = proj(ll)
+    d = SD(img); x, y = proj(ll)
     if pulse:
         ph = (t * 0.7) % 1; r = size + 16 * ph
         d.ellipse((x - r, y - r, x + r, y + r), outline=color + (int(220 * a * (1 - ph)),), width=2)
@@ -96,7 +96,7 @@ def pin(img, ll, label, a, t=0, color=GOLD, side='r', pulse=True, size=7, lab_fo
         d.text((lx + 8, y), label, font=f, fill=WHITE + (int(255 * a),), anchor='lm')
 
 def dashed_path(img, lls, p, a):
-    d = ImageDraw.Draw(img, 'RGBA'); pts = [proj(l) for l in lls]
+    d = SD(img); pts = [proj(l) for l in lls]
     seglen = [math.dist(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]; tot = sum(seglen); upto = tot * p
     acc = 0
     for i, sl in enumerate(seglen):
@@ -118,23 +118,23 @@ def card_img(path, w, h):
     l = (im.width - w) // 2; tp = (im.height - h) // 2
     return im.crop((l, tp, l + w, tp + h))
 CW, CH = 320, 180
-CARDS = {'turaif': card_img('at-turaif/2.webp', CW, CH), 'masmak': card_img('masmak-fort/1.webp', CW, CH), 'hegra': card_img('hegra/2.webp', CW, CH)}
+CARDS = {k: card_img(v, px(CW), px(CH)) for k, v in {'turaif': 'at-turaif/2.webp', 'masmak': 'masmak-fort/1.webp', 'hegra': 'hegra/2.webp'}.items()}
 CREDIT = {'turaif': 'Photo: Radosław Botev, CC BY 3.0 PL', 'masmak': 'Photo: Francisco Anzola, CC BY 2.0', 'hegra': 'Photo: Richard Mortel, CC BY 2.0'}
-cmask = Image.new('L', (CW, CH), 0); ImageDraw.Draw(cmask).rounded_rectangle((0, 0, CW - 1, CH - 1), 14, fill=255)
+cmask = canvas(CW, CH, 0, 'L'); SD(cmask, None).rounded_rectangle((0, 0, CW - 0.7, CH - 0.7), 14, fill=255)
 def photo_card(img, key, x, y, a):
     if a <= 0: return
     m = cmask.point(lambda v: int(v * a))
-    img.paste(CARDS[key], (int(x), int(y)), m)
-    d = ImageDraw.Draw(img, 'RGBA')
+    img.paste(CARDS[key], PP((x, y)), m)
+    d = SD(img)
     text(d, (x, y + CH + 6), CREDIT[key] + ', via Wikimedia Commons', F('Inter-Regular', 13), MUTED, a * 0.9)
 
 # ---------- logo ----------
 logo = Image.open(ROOT / 'assets' / 'logo-white.png').convert('RGBA')
-logo_s = logo.resize((int(logo.width * 30 / logo.height), 30), Image.LANCZOS)
-logo_b = logo.resize((int(logo.width * 70 / logo.height), 70), Image.LANCZOS)
+logo_s = logo.resize((int(logo.width * px(30) / logo.height), px(30)), Image.LANCZOS)
+logo_b = logo.resize((int(logo.width * px(70) / logo.height), px(70)), Image.LANCZOS)
 def put_logo(img, l, xy, a):
     if a <= 0: return
-    c = l.copy(); c.putalpha(c.getchannel('A').point(lambda v: int(v * a))); img.paste(c, xy, c)
+    c = l.copy(); c.putalpha(c.getchannel('A').point(lambda v: int(v * a))); img.paste(c, PP(xy), c)
 
 # ---------- top timeline ----------
 TL = ['1727', '1818', '1902', '1913–25', '1932', '1938', '2008', '2017', '2019', '2030']
@@ -145,7 +145,7 @@ def timeline(img, pos, a, force=False):
     if not TL_STATE['draw'] and not force:
         TL_STATE['pos'], TL_STATE['a'] = pos, a; return
     if a <= 0: return
-    d = ImageDraw.Draw(img, 'RGBA'); y = 50
+    d = SD(img); y = 50
     d.line((TLX[0], y, TLX[-1], y), fill=(255, 255, 255, int(60 * a)), width=2)
     d.line((TLX[0], y, TLX[0] + (TLX[-1] - TLX[0]) * pos / (len(TL) - 1), y), fill=GOLD + (int(255 * a),), width=3)
     for i, (x, lab) in enumerate(zip(TLX, TL)):
@@ -158,7 +158,7 @@ def timeline(img, pos, a, force=False):
 
 # ---------- left panel ----------
 def left(img, t, year, title, sub=None, a0=0.0, year_a=None):
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     ya = ease((t - a0) / 0.7) if year_a is None else year_a
     if year:
         fs = 104
@@ -182,15 +182,15 @@ DAM = LL('king-fahd-park-dammam'); NEOM = LL('sharma-beach-neom'); ULA = LL('dad
 NAJ = LL('al-ukhdood'); TAB = LL('tabuk-castle')
 REG_R = 175
 
-def bg(): return Image.new('RGB', (W, H), NAVY)
+def bg(): return canvas(W, H, NAVY)
 
 def sc_title(t, dur, m):
     img = bg(); draw_map(img, 1, ease(t / 3.0), fill=t > 2.6)
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     a = ease((t - 0.3) / 0.9); text(d, (80 - 30 * (1 - a), 250), 'SAUDI ARABIA', F('InterDisplay-Black', 76), WHITE, a)
     b = ease((t - 0.8) / 0.9); text(d, (82, 345), 'The Story of a Kingdom', F('InterDisplay-Medium', 40), GOLD, b)
     c = ease((t - 1.5) / 0.9); text(d, (82, 410), 'المملكة العربية السعودية', _ar(30), MUTED, c)
-    put_logo(img, logo_s, (W - logo_s.width - 40, 30), ease(t))
+    put_logo(img, logo_s, (W - (logo_s.width / K) - 40, 30), ease(t))
     return img
 
 def sc_ancient(t, dur, m):
@@ -199,7 +199,7 @@ def sc_ancient(t, dur, m):
     dashed_path(img, route, ease((t - 0.6) / 5.0), 1)
     pin(img, ULA, 'AlUla · Dadan, Lihyan & Nabataean Hegra', ease((t - 2.5) / 0.6) * (1 if t < m[1] else 0.5), t)
     s2 = m[1]
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     if t < s2 - 0.2:
         left(img, t, 'Antiquity', 'Ancient kingdoms and the incense route', 'Dadan, Lihyan and the Nabataeans controlled the trade routes', 0.2)
         text(d, (W - 50, 560), '- - -  Incense route (illustrative)', F('Inter-Regular', 15), AMBER, ease((t - 3) / 0.6), 'ra')
@@ -217,7 +217,7 @@ def sc_1727(t, dur, m):
     draw_map(img); timeline(img, 0, ease(t / 0.6))
     pin(img, DIR, 'Diriyah', ease((t - 0.8) / 0.6), t)
     y = left(img, t, '1727', 'The First Saudi State', 'Founded in Diriyah by Imam Muhammad bin Saud', 0.2)
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     a = ease((t - m[1]) / 0.6)
     if a > 0:
         chip(d, 80, y + 14, '1744', F('Inter-Bold', 18), a)
@@ -237,7 +237,7 @@ def sc_1818(t, dur, m):
     else: pin(img, RIY, 'Riyadh', ease((t - m[1]) / 0.6), t)
     left(img, t, '1818', 'Diriyah destroyed', 'Ottoman-Egyptian forces end the first Saudi state', 0.2)
     if t > m[1]:
-        d = ImageDraw.Draw(img, 'RGBA'); a = ease((t - m[1]) / 0.6)
+        d = SD(img); a = ease((t - m[1]) / 0.6)
         for i, ln in enumerate(wrap(d, 'The Al Saud later re-base in Riyadh', F('Inter-Medium', 24), 520)):
             text(d, (80, 470 + i * 32), ln, F('Inter-Medium', 24), WHITE, a)
     return img
@@ -248,7 +248,7 @@ def sc_1902(t, dur, m):
     draw_map(img); timeline(img, 1 + ease(t / 1.0), 1)
     pin(img, RIY, 'Riyadh · Masmak Fort', 1, t)
     y = left(img, t, '1902', 'Masmak Fort recaptured', 'Abdulaziz Al Saud retakes Riyadh in a night raid', 0.2)
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     a = ease((t - m[1]) / 0.6)
     photo_card(img, 'masmak', 80, y + 62, ease((t - 1.5) / 0.6))
     if a > 0: chip(d, 80, y + 10, 'Founding event of the modern Saudi state', F('Inter-Bold', 17), a)
@@ -273,7 +273,7 @@ def sc_unify(t, dur, m):
             cur = yr
             pin(img, ll, nm + ' · ' + yr, k, t, side='l' if ll in (MAK, ABHA) else 'r')
     if t > ts[3]: pin(img, JED, None, ease((t - ts[3]) / 0.6), t, size=5, pulse=False)
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     left(img, t, cur or '1913–1925', 'Uniting the regions', None, 0.2, year_a=1 if cur else ease((t - 0.2) / 0.7))
     y = 330
     for (yr, nm, dr, ll), st in zip(UNI, ts):
@@ -291,7 +291,7 @@ def sc_1932(t, dur, m):
     k = ease((t - 0.3) / 2.0)
     territory(img, [(RIY, 900 * k)], GREEN, 0.25 + 0.35 * k)
     draw_map(img); timeline(img, 3 + ease(t / 1.0), 1)
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     y = left(img, t, '1932', 'Kingdom of Saudi Arabia', 'Proclaimed on 23 September 1932', 0.2)
     text(d, (80, y + 6), 'المملكة العربية السعودية', _ar(28), GOLD, ease((t - 1.6) / 0.7))
     a = ease((t - m[1] - 1.0) / 0.6); b = ease((t - m[1] - 3.2) / 0.6)
@@ -301,7 +301,7 @@ def sc_1932(t, dur, m):
 
 def derrick(img, ll, a):
     if a <= 0: return
-    d = ImageDraw.Draw(img, 'RGBA'); x, y = proj(ll); y -= 12
+    d = SD(img); x, y = proj(ll); y -= 12
     c = WHITE + (int(255 * a),)
     d.line([(x - 13, y), (x, y - 42), (x + 13, y)], fill=c, width=3)
     for f_ in (0.33, 0.66):
@@ -317,7 +317,7 @@ def sc_1938(t, dur, m):
     derrick(img, DAM, ease((t - 1.0) / 0.6))
     pin(img, DAM, 'Dammam Well No. 7', ease((t - 0.8) / 0.6), t, color=AMBER, side='l')
     left(img, t, '1938', 'Oil discovered', 'Commercial quantities found at Dammam Well No. 7', 0.2)
-    d = ImageDraw.Draw(img, 'RGBA'); a = ease((t - m[1]) / 0.6)
+    d = SD(img); a = ease((t - m[1]) / 0.6)
     for i, ln in enumerate(wrap(d, 'Transforming the Eastern Province and the economy', F('Inter-Medium', 24), 520)):
         text(d, (80, 470 + i * 32), ln, F('Inter-Medium', 24), WHITE, a)
     return img
@@ -327,7 +327,7 @@ UN = [('Hegra', 2008, 'hegra'), ('At-Turaif, Diriyah', 2010, 'at-turaif'), ('His
 def sc_unesco(t, dur, m):
     img = bg(); territory(img, [(RIY, 900)], GREEN, 0.18)
     draw_map(img); timeline(img, 5 + ease(t / 1.0), 1)
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     if t < m[1] - 0.2:
         y = left(img, t, '2008', 'Hegra — first UNESCO site', None, 0.2)
         pin(img, HEG, 'Hegra · 2008', ease((t - 0.8) / 0.6), t)
@@ -352,7 +352,7 @@ def sc_modern(t, dur, m):
     second = t > m[1] - 0.2
     timeline(img, 6 + ease(t / 1.0) + (ease((t - m[1] + 0.2) / 1.0) if second else 0), 1)
     pin(img, NEOM, 'NEOM · Red Sea coast', ease((t - 0.8) / 0.6), t, side='r')
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     if not second:
         left(img, t, '2017', 'NEOM announced', 'A new development on the Red Sea coast', 0.2)
     else:
@@ -366,7 +366,7 @@ STATS = [(13, 'Provinces'), (141, 'Governorates'), (8, 'UNESCO sites'), (len(spo
 def sc_today(t, dur, m):
     img = bg(); territory(img, [(RIY, 900)], GREEN, 0.18)
     draw_map(img); timeline(img, 7 + 2 * ease(t / 1.4), 1)
-    d = ImageDraw.Draw(img, 'RGBA')
+    d = SD(img)
     for i, (sid, c) in enumerate(spots.items()):
         lo = c[1]; ap = 1.0 + (lo - LON0) / (LON1 - LON0) * 3.0
         a = ease((t - ap) / 0.5)
@@ -384,7 +384,7 @@ def sc_today(t, dur, m):
     return img
 
 def sc_end(t, dur, m):
-    img = bg(); d = ImageDraw.Draw(img, 'RGBA')
+    img = bg(); d = SD(img)
     a = ease((t - 0.2) / 0.6)
     text(d, (100, 70), 'SOURCES', F('Inter-Bold', 20), GOLD, a)
     src = ['GoSpotGuide — Saudi Arabia country & province pages', 'Compiled from public sources incl. Wikipedia, UNESCO World Heritage Centre', 'and the Saudi Tourism Authority (VisitSaudi)',
@@ -437,7 +437,7 @@ VW, VH = 720, 1280
 TLXV = [50 + i * (620 / (len(TL) - 1)) for i in range(len(TL))]
 def timeline_v(img, pos, a):
     if a <= 0: return
-    d = ImageDraw.Draw(img, 'RGBA'); y = 56
+    d = SD(img); y = 56
     d.line((TLXV[0], y, TLXV[-1], y), fill=(255, 255, 255, int(60 * a)), width=2)
     d.line((TLXV[0], y, TLXV[0] + (TLXV[-1] - TLXV[0]) * pos / (len(TL) - 1), y), fill=GOLD + (int(255 * a),), width=3)
     for i, (x, lab) in enumerate(zip(TLXV, TL)):
@@ -448,7 +448,7 @@ def timeline_v(img, pos, a):
     d.ellipse((cx - 8, y - 8, cx + 8, y + 8), outline=GOLD + (int(255 * a),), width=3)
 
 def sc_end_v(t, dur, m):
-    img = Image.new('RGB', (VW, VH), NAVY); d = ImageDraw.Draw(img, 'RGBA')
+    img = canvas(VW, VH, NAVY); d = SD(img)
     k = ease((t - 0.2) / 0.8)
     put_logo(img, logo_b, (60, int(170 + 20 * (1 - k))), k)
     text(d, (60, 270), 'gospotguide.com', F('InterDisplay-Bold', 54), GOLD, k)
@@ -471,9 +471,9 @@ def short_scene(k, t, dur, m):
     if k == 'end': return sc_end_v(t, dur, m)
     TL_STATE['draw'] = False; TL_STATE['a'] = 0
     w = FN[k](t, dur, m)
-    v = Image.new('RGB', (VW, VH), NAVY)
-    mp = w.crop((640, 95, 1240, 615)).resize((646, 560), Image.LANCZOS); v.paste(mp, (37, 96))
-    lp = w.crop((40, 100, 644, 650)).resize((544, 495), Image.LANCZOS); v.paste(lp, (70, 785))
+    v = canvas(VW, VH, NAVY)
+    mp = w.crop(tuple(px(c) for c in (640, 95, 1240, 615))).resize((px(646), px(560)), Image.LANCZOS); v.paste(mp, PP((37, 96)))
+    lp = w.crop(tuple(px(c) for c in (40, 100, 644, 650))).resize((px(544), px(495)), Image.LANCZOS); v.paste(lp, PP((70, 785)))
     timeline_v(v, TL_STATE['pos'], TL_STATE['a'])
     return v
 

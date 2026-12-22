@@ -37,6 +37,7 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
 
 ## Licences of what goes into the video
 
+- Picture: scenes are laid out on a 1280x720 grid and drawn 1.5x larger (`VIDEO_SCALE`), so videos are 1920x1080 and 1080x1920 (H.264 CRF 19, AAC 192k) — sharp on a TV.
 - Voices: Kokoro TTS (Apache 2.0 model), male voices george (default), lewis, michael, adam, onyx, fenrir. Old names norman/john/joe/bryce map to george/lewis/michael/adam.
 - Music and sound effects: generated in code by `sound.py`, no third-party recordings. Islamic places (mosques, religious sites) get no musical instruments at all, only a soft ambient air bed.
 - Photos: only the owner's photos, public-domain/CC0 or CC BY photos from `assets/photos/`, credited on screen
