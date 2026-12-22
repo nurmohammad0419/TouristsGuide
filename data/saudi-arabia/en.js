@@ -13420,7 +13420,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.74089, 37.50901],
       tagline: 'A four-towered fort, its railway station, and the largest water reservoir on the Syrian Hajj road.',
       overview: [
-        'Al-Muazzam Castle is a square stone fort with four towers, built in 1031H (1622 CE) on the order of Ottoman Sultan Osman II. Beside it lies Birkat Al-Muazzam, at roughly 60 × 60 m the largest water reservoir on the historic Syrian pilgrim route, built in 611H (1214 CE) by the Ayyubid ruler Al-Mu\'azzam Isa — centuries before the castle that later took his name. A Hejaz Railway station, at the 830 km point, was added alongside both in the early 1900s.',
+        'Al-Muazzam Castle is a square stone fort with four towers, built in 1031H (1622 CE) on the order of Ottoman Sultan Osman II. Beside it lies Birkat Al-Muazzam, at roughly 60 × 60 m the largest water reservoir on the historic Syrian pilgrim route, built in 611H (1214 CE) by the Ayyubid ruler Al-Mu\'azzam Isa — centuries before the castle that later took his name. A Hejaz Railway station, at the 830 km point, was added alongside both in the early 1900s; its stone buildings and a round cut-stone water tower stand about 600 m south-east of the castle.',
         'The three features together span four centuries of Hajj-route infrastructure at a single waypoint: an Ayyubid reservoir, an Ottoman fort, and an Ottoman-era railway station.'
       ],
       history: [
@@ -13432,14 +13432,14 @@ TG.registerCountry('saudi-arabia', 'en', {
       highlights: [
         '1622 CE four-towered Ottoman castle',
         'Birkat Al-Muazzam — the route\'s largest reservoir (1214 CE)',
-        'Hejaz Railway station at the 830 km point'
+        'Hejaz Railway station at the 830 km point, with its round stone water tower'
       ],
       hours: { summary: 'Unconfirmed — remote desert site', details: [], note: 'Recent visitor reports say the castle is fenced off for restoration, so you may only be able to see it from outside. The large reservoir beside it can still be viewed. Check locally before planning a visit.' },
       tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU)', road: 'Along the old Hejaz Railway corridor, around the 830 km point.', transport: 'Car or 4x4; a local guide is recommended.' },
       bestTime: 'October – April', duration: '45–60 minutes',
       dress: 'Comfortable clothes, sun protection.',
-      tips: ['All three features sit together — visit the castle, reservoir and station as one stop.', 'The dry-stone Old House Ruins stand about 500 m to the north-east, beside the road.']
+      tips: ['All three features sit together — visit the castle, reservoir and station as one stop.', 'The railway station and its water tower are about 600 m south-east of the castle (Google Maps: "AlMuadham Train Station"); the dry-stone Old House Ruins stand about 500 m to the north-east, beside the road.']
     },
     {
       id: 'northern-hejaz-railway-stations', name: 'Northern Hejaz Railway Stations (Bir Ibn Hirmas, Al-Hazm, Al-Muhtatab, Halat Ammar & Al-Dar Al-Hamra)', nativeName: 'محطات السكة الحديد الحجازية الشمالية',
