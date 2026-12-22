@@ -1201,6 +1201,20 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '30 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Watch for fallen stone blocks inside the buildings.', 'Combine with Wadi Al-Ruwaihi, Al-Ukhaydir Fort & Haydar Well and Al-Wadi Al-Akhdar Museum.']
     },
     {
+      id: 'al-asad-station', name: 'Al-Asad (Al-Khanzira) Station, Hejaz Railway', nativeName: 'محطة الأسد (الخنزيرة) – سكة حديد الحجاز',
+      region: 'tabuk', city: 'Tabuk, Al-Akhdar', categories: ['heritage'],
+      coords: [27.88858, 37.36883],
+      tagline: 'Stone station ruins and platform remains of the Ottoman Hejaz Railway beside the road south-east of Tabuk.',
+      overview: ['Al-Asad Station, also known as Al-Khanzira, is a former station on the Ottoman Hejaz Railway in the Tabuk region. The site has the ruins of its cut-stone station buildings, with arched windows and doorways, and remnants of the original railway platform, set at the foot of rocky hills close to the modern road.'],
+      history: ['Construction of the Hejaz Railway began in 1900 under Ottoman Sultan Abdul Hamid II to link Damascus with Madinah, and the line reached Madinah in 1908. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.'],
+      religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
+      highlights: ['Ruined cut-stone station buildings', 'Remains of the original railway platform', 'Easy roadside stop on the Tabuk–Madinah route'],
+      hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed desert site with no facilities; visitor numbers are light, a little busier on mornings and weekends.' },
+      tickets: { required: false, price: 'Free (open site)', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'South-east of Tabuk beside the road, about 21 km south-east of Khamisa Station along the old railway corridor.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '20–30 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Do not climb on the ruined walls.', 'Combine with Khamisa Station, Wadi Al-Ruwaihi and Al-Ukhaydir Fort & Haydar Well on the drive between Tabuk and Madinah.']
+    },
+    {
       id: 'kilwa-archaeological-site', name: 'Kilwa Archaeological Site', nativeName: 'موقع كلوة الأثري',
       region: 'tabuk', city: 'Tabuk, Kilwa', categories: ['archaeology', 'religious', 'heritage'],
       status: 'check',
