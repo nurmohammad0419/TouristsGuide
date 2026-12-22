@@ -13317,7 +13317,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-akhdar-waypoint', name: 'Al-Akhdar: Castle, Railway Station & Bughaz Tunnel', nativeName: 'قلعة ومحطة الأخضر ونفق البغاز',
       region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
-      coords: [28.8000, 36.3000], approx: true,
+      coords: [28.10847, 37.05915],
       tagline: 'A pilgrim-road castle, its railway station, and a rock-cut tunnel at the same waypoint.',
       overview: [
         'Al-Akhdar Castle, built in 938H (1532 CE) and repaired in 1080H, guarded a caravan-rest point on the Levant Hajj road. When the Hejaz Railway reached the same spot in the early 1900s, engineers added both a station (at the 757 km point) and a tunnel cut through the hillside — Al-Bughaz Tunnel — to carry the line through.'
@@ -13335,7 +13335,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       hours: { summary: 'Unconfirmed — remote desert site', details: [], note: 'Check locally before planning a visit.' },
       tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
-      gettingThere: { airport: 'Tabuk (TUU)', road: 'Along the old Hejaz Railway corridor north of Tabuk, around the 757 km point.', transport: 'Car or 4x4; a local guide is recommended.' },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'In the Al-Akhdar area south-east of Tabuk, along the old Hejaz Railway corridor (around the 757 km point), off the Tabuk–Madinah road. The small stone castle at the pin is listed on Google Maps as Qal\'at Bughaz (قلعة بو غاز).', transport: 'Car or 4x4; a local guide is recommended.' },
       bestTime: 'October – April', duration: '30–45 minutes',
       dress: 'Comfortable clothes, sun protection.',
       tips: ['Combine all three features — castle, station and tunnel — in one stop.']
