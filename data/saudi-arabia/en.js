@@ -1227,8 +1227,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       highlights: ['Dry-stone walls of stacked sandstone slabs', 'Quick roadside stop', 'Open desert landscape'],
       hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed roadside site with no facilities.' },
       tickets: { required: false, price: 'Free (open site)', how: ['No ticket needed.'], links: [] },
-      gettingThere: { airport: 'Tabuk (TUU)', road: 'Beside the road south-east of Tabuk, about 21 km south-east of Al-Asad (Al-Khanzira) Station.', transport: 'Car.' },
-      bestTime: 'October – April', duration: '15–20 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['The walls are loose dry stone — do not climb on them.', 'A short stop on the same drive as Al-Asad Station and Khamisa Station.']
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Beside the road south-east of Tabuk, about 500 m north-east of Al-Muazzam Castle and its reservoir.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '15–20 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['The walls are loose dry stone — do not climb on them.', 'Visit together with Al-Muazzam Castle, its reservoir and railway station next door.']
     },
     {
       id: 'kilwa-archaeological-site', name: 'Kilwa Archaeological Site', nativeName: 'موقع كلوة الأثري',
@@ -13417,7 +13417,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-muazzam-waypoint', name: 'Al-Muazzam: Ottoman Castle, Railway Station & the Great Reservoir', nativeName: 'قلعة ومحطة المعظم وبركة المعظم',
       region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
-      coords: [27.7404, 37.5092],
+      coords: [27.74089, 37.50901],
       tagline: 'A four-towered fort, its railway station, and the largest water reservoir on the Syrian Hajj road.',
       overview: [
         'Al-Muazzam Castle is a square stone fort with four towers, built in 1031H (1622 CE) on the order of Ottoman Sultan Osman II. Beside it lies Birkat Al-Muazzam, at roughly 60 × 60 m the largest water reservoir on the historic Syrian pilgrim route, built in 611H (1214 CE) by the Ayyubid ruler Al-Mu\'azzam Isa — centuries before the castle that later took his name. A Hejaz Railway station, at the 830 km point, was added alongside both in the early 1900s.',
@@ -13434,12 +13434,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Birkat Al-Muazzam — the route\'s largest reservoir (1214 CE)',
         'Hejaz Railway station at the 830 km point'
       ],
-      hours: { summary: 'Unconfirmed — remote desert site', details: [], note: 'Check locally before planning a visit.' },
+      hours: { summary: 'Unconfirmed — remote desert site', details: [], note: 'Recent visitor reports say the castle is fenced off for restoration, so you may only be able to see it from outside. The large reservoir beside it can still be viewed. Check locally before planning a visit.' },
       tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU)', road: 'Along the old Hejaz Railway corridor, around the 830 km point.', transport: 'Car or 4x4; a local guide is recommended.' },
       bestTime: 'October – April', duration: '45–60 minutes',
       dress: 'Comfortable clothes, sun protection.',
-      tips: ['All three features sit together — visit the castle, reservoir and station as one stop.']
+      tips: ['All three features sit together — visit the castle, reservoir and station as one stop.', 'The dry-stone Old House Ruins stand about 500 m to the north-east, beside the road.']
     },
     {
       id: 'northern-hejaz-railway-stations', name: 'Northern Hejaz Railway Stations (Bir Ibn Hirmas, Al-Hazm, Al-Muhtatab, Halat Ammar & Al-Dar Al-Hamra)', nativeName: 'محطات السكة الحديد الحجازية الشمالية',
