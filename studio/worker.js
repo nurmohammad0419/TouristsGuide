@@ -2,15 +2,16 @@
 // Start a video (Saudi history or one spot), watch progress, play/download the results, edit the narration, run again.
 //
 // Runs as its own small Cloudflare Worker on the route gospotguide.com/studio* — the rest of the site is untouched.
+// The page (studio.html) is read from the site repo on GitHub, so editing it there updates Studio within 10 minutes.
 // Needs two secrets (Workers → gospotguide-studio → Settings → Variables and Secrets):
 //   STUDIO_PASSWORD  the password for the page (at least 10 characters)
 //   GITHUB_TOKEN     a fine-grained GitHub token for ONLY the gospotguide-video-bot repo:
 //                    Issues = Read and write, Contents = Read and write (Metadata = Read is added automatically)
 // The token never reaches the browser. Optional variable: BOT_REPO (default below).
 
-import PAGE from "./studio.html";
 
 const REPO_DEFAULT = "nurmohammad0419/gospotguide-video-bot";
+const PAGE_URL = "https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/studio/studio.html";
 const DATA_URL = "https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/data/saudi-arabia/en.js";
 const DAY = 86400;
 
@@ -233,12 +234,25 @@ async function file(request, env, id, url) {
   return new Response(s.body, { status: s.status, headers: h });
 }
 
+// ---------- the page itself (studio.html from the site repo, cached for 10 minutes) ----------
+async function page() {
+  const cache = caches.default;
+  const key = new Request("https://gospotguide.com/studio/cache/page-v1");
+  const hit = await cache.match(key);
+  if (hit) return hit.text();
+  const r = await fetch(PAGE_URL);
+  if (!r.ok) throw new Error(`page ${r.status}`);
+  const html = await r.text();
+  await cache.put(key, new Response(html, { headers: { "cache-control": "max-age=600" } }));
+  return html;
+}
+
 // ---------- router ----------
 async function handle(request, env) {
   const url = new URL(request.url);
   const p = url.pathname;
   if (p === "/studio" || p === "/studio/") {
-    return new Response(PAGE, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex, nofollow", "x-frame-options": "DENY", "referrer-policy": "same-origin" } });
+    return new Response(await page(), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex, nofollow", "x-frame-options": "DENY", "referrer-policy": "same-origin" } });
   }
   if (p === "/studio/manifest.webmanifest") {
     return json({ name: "GoSpotGuide Studio", short_name: "Studio", start_url: "/studio", scope: "/studio", display: "standalone",

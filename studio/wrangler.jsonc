@@ -4,11 +4,12 @@
   // Then set the secrets:  npx wrangler secret put STUDIO_PASSWORD   and   npx wrangler secret put GITHUB_TOKEN
   "name": "gospotguide-studio",
   "main": "worker.js",
+  // the page (studio.html) is fetched from GitHub at runtime, see worker.js
   "compatibility_date": "2026-11-01",
   "workers_dev": false,
   "routes": [
-    { "pattern": "gospotguide.com/studio", "zone_name": "gospotguide.com" },
-    { "pattern": "gospotguide.com/studio/*", "zone_name": "gospotguide.com" }
+    // one wildcard route: an exact "/studio" route would not match "/studio?..." with a query string
+    { "pattern": "gospotguide.com/studio*", "zone_name": "gospotguide.com" }
   ],
   "vars": { "BOT_REPO": "nurmohammad0419/gospotguide-video-bot" },
   "observability": { "enabled": true }
