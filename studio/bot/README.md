@@ -13,7 +13,7 @@ title: Hegra
 job: spot
 spot: hegra
 format: both
-voice: norman
+voice: george
 speed: 1.2
 ```
 `job: history` দিলে ইতিহাসের ভিডিও। আবার চালাতে কমেন্টে লিখুন `আবার`।

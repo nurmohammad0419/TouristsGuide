@@ -42,13 +42,13 @@ jobs:
         if: steps.req.outputs.run == 'true'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core > /dev/null
-          pip install -q piper-tts "pillow>=11" numpy
+          pip install -q kokoro-onnx soundfile "pillow>=11" numpy
           python3 -c "from PIL import features; assert features.check('raqm'), 'Arabic text shaping (raqm) missing'"
       - uses: actions/cache@v4
         if: steps.req.outputs.run == 'true'
         with:
           path: site/tools/video/voices
-          key: piper-voices-v1
+          key: kokoro-voices-v1
       - name: Voices
         if: steps.req.outputs.run == 'true'
         run: bash site/tools/video/setup.sh

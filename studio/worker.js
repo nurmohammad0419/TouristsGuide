@@ -175,7 +175,7 @@ async function spots() {
 
 // ---------- new job / run again ----------
 const clean = (s, max) => String(s || "").replace(/[\r\n]+/g, " ").trim().slice(0, max);
-const VOICES = ["norman", "john", "joe", "bryce"];
+const VOICES = ["george", "lewis", "michael", "adam", "onyx", "fenrir", "norman", "john", "joe", "bryce"];
 function settingsLines(b) {
   const lines = [];
   if (["wide", "short", "both"].includes(b.format)) lines.push(`format: ${b.format}`);

@@ -17,12 +17,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, site_media,
                     safe_photos, credit_line, VOICES)
+from sound import VOICE_NOTE
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--spot', required=True)
 ap.add_argument('--format', default='both', choices=['wide', 'short', 'both'])
-ap.add_argument('--voice', default=os.environ.get('VOICE', 'norman'), choices=list(VOICES))
-ap.add_argument('--speed', default=os.environ.get('SPEED', '1.2'))
+ap.add_argument('--voice', default=os.environ.get('VOICE') or 'george', choices=VOICES)
+ap.add_argument('--speed', default=os.environ.get('SPEED') or '1.2')
 ap.add_argument('--script')
 ap.add_argument('--script-only', action='store_true')
 ap.add_argument('--out')
@@ -63,10 +64,12 @@ def build_script():
     name = S['name']; region = REGIONS.get(S.get('region'), {}).get('name', '')
     city = S.get('city') or ''
     where = f'in {city}, {region}' if city and city not in region else (f'in {region}' if region else 'in Saudi Arabia')
-    intro = [f"{name}, {where}.", clause(S.get('tagline', '')) + '.']
+    short = re.sub(r'\s*\([^)]*\)', '', name).strip() or name
+    # opening: the page's tagline as the hook, then the name as a beat of its own; the place follows
+    intro = ([clause(S['tagline']) + '.'] if S.get('tagline') else []) + [f'This is {short}.']
     over = first_words(S.get('overview') or [], 35)
     hist = [x for x in first_words(S.get('history') or [], 40) if x not in over]
-    history = (over[:1] + hist) if hist else over
+    history = [f'It lies {where}.'] + ((over[:1] + hist) if hist else over)
     today = []
     if S.get('status') == 'check' and S.get('notice'):
         today += first_words([S['notice']], 40)
@@ -88,7 +91,7 @@ def build_script():
 
 def speakable(t):
     """What the voice says (subtitles keep the page wording)."""
-    r = t.replace('—', ', ').replace('–', ' to ').replace('~', 'about ').replace('approx.', 'about').replace('Approx.', 'About')
+    r = t.replace('\ufdfa', ', peace be upon him,').replace('—', ', ').replace('–', ' to ').replace('~', 'about ').replace('approx.', 'about').replace('Approx.', 'About')
     r = re.sub(r'\bSAR\s?([\d,]+)', r'\1 Saudi riyals', r)
     r = re.sub(r'([\d,]+)\s?SAR\b', r'\1 Saudi riyals', r)
     r = re.sub(r'(\d)\s?km\b', r'\1 kilometres', r); r = re.sub(r'(\d)\s?m\b', r'\1 metres', r)
@@ -229,19 +232,25 @@ def sc_intro(L, t, dur, m):
     reg = REGIONS.get(S.get('region'), {}).get('name', '')
     chip(d, L.LX, L.TOP + 20 * (1 - a), (S.get('city') or reg).upper()[:40] + ('  ·  ' + reg.upper() if S.get('city') and reg and S.get('city') not in reg else ''),
          F('Inter-Bold', 16 if not L.vert else 18), a)
-    b = ease((t - 0.6) / 0.8)
+    # the name lands with the "This is ..." line (last intro sentence); the tagline (spoken first) shows before it
+    tn = (m[-1] - 0.15) if len(m) > 1 else 0.6
+    b = ease((t - tn) / 0.7)
     fs = 80 if not L.vert else 76
     while fs > 40 and len(wrap(d, S['name'], F('InterDisplay-Black', fs), L.MAXW)) > 2: fs -= 6
-    y = block(d, L, L.TOP + 60, S['name'], F('InterDisplay-Black', fs), WHITE, b)
-    c = ease((t - 1.1) / 0.8)
+    y = block(d, L, L.TOP + 60 + int(24 * (1 - b)), S['name'], F('InterDisplay-Black', fs), WHITE, b)
+    c = ease((t - tn - 0.5) / 0.8)
     if S.get('nativeName'): text(d, (L.LX, y + 6), S['nativeName'], AR(32), GOLD, c); y += 56
-    y = block(d, L, y + 10, S.get('tagline', ''), F('Inter-Medium', 26 if not L.vert else 28), WHITE, ease((t - 1.6) / 0.8))
+    # before the name: the tagline as a big hook line where the name will be, then it gives way to the name
+    hk = ease((t - 0.3) / 0.6) * (1 - ease((t - tn + 0.35) / 0.35)) if len(m) > 1 else 0
+    if hk > 0 and S.get('tagline'):
+        block(d, L, L.TOP + 60 - int(10 * (1 - hk)), S['tagline'], F('InterDisplay-Bold', 48 if not L.vert else 50), WHITE, hk, lh=60 if not L.vert else 62)
+    y = block(d, L, y + 10, S.get('tagline', ''), F('Inter-Medium', 26 if not L.vert else 28), WHITE, ease((t - tn - 0.4) / 0.8) if len(m) > 1 else ease((t - 1.6) / 0.8))
     x = L.LX
     for cid in (S.get('categories') or [])[:3]:
         lab = CATS.get(cid, {}).get('label', cid)
-        k = ease((t - 2.2) / 0.6)
+        k = ease((t - tn - 1.0) / 0.6)
         x += chip(d, x, y + 18, lab, F('Inter-SemiBold', 16), k, bg=(255, 255, 255), fg=NAVY) + 10
-    L.minimap(img, ease((t - 1.5) / 0.8), t); L.credit(d, 0); L.corner_logo(img)
+    L.minimap(img, ease((t - tn - 0.6) / 0.8), t); L.credit(d, 0); L.corner_logo(img)
     return img
 
 def cards(d, L, y, items, t, start, step=0.5):
@@ -323,7 +332,7 @@ def sc_end(L, t, dur, m):
     for ln in ((S.get('tickets') or {}).get('links') or [])[:2]: src.append(ln.get('label', ''))
     src += sorted({credit_line(p) for p in PH})
     src.append('Map: Natural Earth (public domain)')
-    src.append(f'Voice: Piper TTS, en_US-{VOICE} ({VOICES[VOICE]})')
+    src.append('Voice: ' + VOICE_NOTE + '  ·  Music & sound: original, made by GoSpotGuide')
     for i, s_ in enumerate(src[:9]):
         kk = ease((t - 1.0 - i * 0.25) / 0.5)
         y = block(d, L, y, s_, F('Inter-Regular', 20), WHITE if i == 0 else MUTED, kk, lh=28) + 8
@@ -344,7 +353,7 @@ def make_frame(L):
             img = Image.blend(img, FN.get(nk, sc_today)(L, 0, ne - ns, nm), inout((t - (e - XF)) / XF))
         if t < 0.5: img = Image.blend(Image.new('RGB', img.size), img, t / 0.5)
         if t > TOTAL - 1.0: img = Image.blend(img, Image.new('RGB', img.size), min(1, (t - (TOTAL - 1.0)) / 1.0))
-        if subs_on:
+        if subs_on and k != 'intro':   # the intro already shows the tagline and name on screen
             if L.vert: draw_sub(img, t, subs, font_size=27, maxw=620, bottom=70)
             else: draw_sub(img, t, subs)
         return img
@@ -358,7 +367,9 @@ if A.still:
         for ts in A.still: fr(ts).save(OUT / f'still_{ts:05.1f}_{name}.jpg', quality=80)
     sys.exit()
 
-wav = mix_audio(OUT, audio, TOTAL)
+calm = 'religious' in (S.get('categories') or []) or bool(S.get('religious'))
+intro_m = scenes[0][3]
+wav = mix_audio(OUT, audio, TOTAL, scenes, booms=[scenes[0][1] + intro_m[-1]] if len(intro_m) > 1 else [], calm=calm)
 write_srt(subs, OUT / 'subtitles.srt')
 LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today', 'visit': 'Plan your visit', 'end': 'Sources'}
 reg = REGIONS.get(S.get('region'), {}).get('name', '')

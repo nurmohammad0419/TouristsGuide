@@ -73,7 +73,8 @@ const $ = (s, el = document) => el.querySelector(s);
 const app = $("#app");
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const STATUS = { done: "✅ তৈরি", running: "⏳ তৈরি হচ্ছে", starting: "⏳ শুরু হচ্ছে", failed: "❌ সমস্যা", idle: "—" };
-const VOICES = [["norman", "পুরুষ কণ্ঠ ১ (Norman)"], ["john", "পুরুষ কণ্ঠ ২ (John)"], ["joe", "পুরুষ কণ্ঠ ৩ (Joe)"], ["bryce", "পুরুষ কণ্ঠ ৪ (Bryce)"]];
+const VOICES = [["george", "George — ব্রিটিশ, ডকুমেন্টারি (ডিফল্ট)"], ["lewis", "Lewis — ব্রিটিশ, গভীর"], ["michael", "Michael — আমেরিকান, উষ্ণ"], ["adam", "Adam — আমেরিকান"], ["onyx", "Onyx — আমেরিকান, ভারী"], ["fenrir", "Fenrir — আমেরিকান, জোরালো"]];
+const OLD_VOICE = { norman: "george", john: "lewis", joe: "michael", bryce: "adam" };
 const SCENE_BN = { intro: "শুরু", history: "ইতিহাস", today: "বর্তমান অবস্থা", visit: "কীভাবে যাবেন", end: "শেষ ও সূত্র", title: "শুরু", ancient: "প্রাচীন যুগ",
   y1727: "১৭২৭", y1818: "১৮১৮", y1902: "১৯০২", unify: "একীকরণ", y1932: "১৯৩২", y1938: "১৯৩৮", unesco: "UNESCO", modern: "NEOM ও ই-ভিসা", today2: "আজ" };
 let timer = null, SPOTS = null;
@@ -130,7 +131,7 @@ async function showList() {
 
 // ---------- new ----------
 function settingsForm(s = {}) {
-  const v = s.voice || localStorage.getItem("voice") || "norman";
+  let v = s.voice || localStorage.getItem("voice") || "george"; v = OLD_VOICE[v] || v;
   const sp = s.speed || localStorage.getItem("speed") || "1.2";
   const f = s.format || "both";
   return `<label>কোন ভিডিও বানাবে?</label>

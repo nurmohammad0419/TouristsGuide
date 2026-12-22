@@ -1,9 +1,9 @@
 """GoSpotGuide — Saudi Arabia history explainer video (YouTube 16:9 and Shorts 9:16).
 
 Usage (from the repo root):
-  bash tools/video/setup.sh                                  # once: Piper TTS + voices
+  bash tools/video/setup.sh                                  # once: Kokoro TTS + voice model
   python3 tools/video/render_history.py                      # both formats -> tools/video/out/history/
-  python3 tools/video/render_history.py --format short --voice joe --speed 1.3
+  python3 tools/video/render_history.py --format short --voice lewis --speed 1.3
   python3 tools/video/render_history.py --script my.json     # narration edited in Studio
   python3 tools/video/render_history.py --still 30 90        # preview frames only
 """
@@ -17,8 +17,8 @@ from common import (HERE, ROOT, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, RED, AMB
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--format', default='both', choices=['wide', 'short', 'both'])
-ap.add_argument('--voice', default=os.environ.get('VOICE', 'norman'), choices=list(VOICES))
-ap.add_argument('--speed', default=os.environ.get('SPEED', '1.2'))
+ap.add_argument('--voice', default=os.environ.get('VOICE') or 'george', choices=VOICES)
+ap.add_argument('--speed', default=os.environ.get('SPEED') or '1.2')
 ap.add_argument('--script', default=str(HERE / 'saudi-history.json'))
 ap.add_argument('--out', default=str(HERE / 'out' / 'history'))
 ap.add_argument('--still', nargs='*', type=float)
@@ -388,7 +388,7 @@ def sc_end(t, dur, m):
     a = ease((t - 0.2) / 0.6)
     text(d, (100, 70), 'SOURCES', F('Inter-Bold', 20), GOLD, a)
     src = ['GoSpotGuide — Saudi Arabia country & province pages', 'Compiled from public sources incl. Wikipedia, UNESCO World Heritage Centre', 'and the Saudi Tourism Authority (VisitSaudi)',
-           'Photos via Wikimedia Commons: Radosław Botev (CC BY 3.0 PL), Francisco Anzola (CC BY 2.0),', 'Richard Mortel (CC BY 2.0) · Map: Natural Earth (public domain)', f'Voice: Piper TTS, en_US-{VOICE} (public-domain dataset)']
+           'Photos via Wikimedia Commons: Radosław Botev (CC BY 3.0 PL), Francisco Anzola (CC BY 2.0),', 'Richard Mortel (CC BY 2.0) · Map: Natural Earth (public domain)', 'Voice: Kokoro TTS (Apache 2.0) · Music & sound: original, made by GoSpotGuide']
     for i, s in enumerate(src):
         k = ease((t - 0.5 - i * 0.3) / 0.5)
         text(d, (100 + 20 * (1 - k), 108 + i * 34), s, F('Inter-Regular', 21), WHITE if i in (0, 1, 3) else MUTED, k)
@@ -458,7 +458,7 @@ def sc_end_v(t, dur, m):
     text(d, (60, 480), 'SOURCES', F('Inter-Bold', 20), GOLD, a)
     src = ['GoSpotGuide: Saudi Arabia country & province pages', 'Compiled from public sources incl. Wikipedia, UNESCO World Heritage Centre and the Saudi Tourism Authority (VisitSaudi)',
            'Photos via Wikimedia Commons: Radosław Botev (CC BY 3.0 PL), Francisco Anzola (CC BY 2.0), Richard Mortel (CC BY 2.0)', 'Map: Natural Earth (public domain)',
-           f'Voice: Piper TTS, en_US-{VOICE} ({VOICES[VOICE]})']
+           'Voice: Kokoro TTS (Apache 2.0) · Music & sound: original, made by GoSpotGuide']
     y = 520
     for i, s_ in enumerate(src):
         kk = ease((t - 1.0 - i * 0.3) / 0.5)
@@ -489,7 +489,10 @@ if A.still:
         frame_short(ts).save(OUT / f'still_{ts:05.1f}_short.jpg', quality=80)
     sys.exit()
 
-wav = mix_audio(OUT, audio, TOTAL)
+K = {sc[0]: sc for sc in scenes}
+# deep swell on the opening title and the founding of the Kingdom; drum accent on 1932 and the oil discovery
+wav = mix_audio(OUT, audio, TOTAL, scenes, booms=[K[k][1] + 0.9 for k in ('title', 'y1932') if k in K],
+                hits=[K[k][1] + 0.9 for k in ('y1938', 'unesco') if k in K])
 write_srt(subs, OUT / 'subtitles.srt')
 LABELS = {'title': 'Intro', 'ancient': 'Before the Kingdom', 'y1727': '1727: The First Saudi State', 'y1818': '1818: Diriyah destroyed',
           'y1902': '1902: Masmak Fort recaptured', 'unify': '1913–1925: Uniting the regions', 'y1932': '1932: Kingdom of Saudi Arabia',

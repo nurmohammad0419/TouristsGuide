@@ -4,7 +4,7 @@ Explainer videos built from the site's own data, with an English voice, graphics
 Nothing here is copied into `dist/` or affects the website.
 
 ```bash
-bash tools/video/setup.sh                                    # once: Piper TTS + 4 voices (not committed)
+bash tools/video/setup.sh                                    # once: Kokoro TTS + voice model (not committed)
 
 python3 tools/video/render_history.py                        # Saudi Arabia history: 16:9 + Short -> out/history/
 python3 tools/video/render_spot.py --spot hegra              # one spot: 16:9 + Short           -> out/spot-hegra/
@@ -20,7 +20,8 @@ and sources, tags) and `script.json` (the narration that was used).
 
 Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and the Inter and DejaVu fonts.
 
-- `common.py`: shared drawing, voice (Piper), timing, audio mix, encoding, SRT and YouTube text, site data loading.
+- `common.py`: shared drawing, word-highlight subtitles, timing, encoding, SRT and YouTube text, site data loading.
+- `sound.py`: narration with Kokoro TTS and the original soundtrack made in code (drone, oud-like strings, frame drum, wind, whooshes), ducked under the voice.
 - `render_history.py` + `saudi-history.json`: the country history video. Every fact comes from
   `data/saudi-arabia/en.js` (country overview, province histories, UNESCO list, stats).
 - `render_spot.py`: a spot video, narration built from the spot's own fields (overview, history, hours,
@@ -36,7 +37,8 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
 
 ## Licences of what goes into the video
 
-- Voices: Piper voices trained on public-domain (norman, john, bryce) or CC0 (joe) recordings.
+- Voices: Kokoro TTS (Apache 2.0 model), male voices george (default), lewis, michael, adam, onyx, fenrir. Old names norman/john/joe/bryce map to george/lewis/michael/adam.
+- Music and sound effects: generated in code by `sound.py`, no third-party recordings. Religious places get a calmer track without drums.
 - Photos: only the owner's photos, public-domain/CC0 or CC BY photos from `assets/photos/`, credited on screen
   and in the end card. CC BY-SA, GFDL and NC/ND photos are never used in videos.
 - Map: Natural Earth (public domain). Background pad: generated in code; no third-party music.

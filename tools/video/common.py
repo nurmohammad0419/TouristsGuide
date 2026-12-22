@@ -1,4 +1,4 @@
-"""Shared helpers for GoSpotGuide videos: fonts, drawing, narration (Piper), subtitles, audio mix, encoding, SRT, YouTube text."""
+"""Shared helpers for GoSpotGuide videos: fonts, drawing, narration (Kokoro, see sound.py), subtitles, audio mix, encoding, SRT, YouTube text."""
 import json, os, subprocess, sys, wave
 from pathlib import Path
 import numpy as np
@@ -11,8 +11,8 @@ FPS = 24
 NAVY = (11, 18, 32); NAVY2 = (19, 29, 48); GOLD = (240, 185, 90); WHITE = (255, 255, 255); MUTED = (160, 170, 190)
 GREEN = (31, 157, 107); RED = (214, 88, 64); AMBER = (232, 140, 40)
 
-# voices trained on public-domain (norman, john, bryce) or CC0 (joe) recordings
-VOICES = {'norman': 'public-domain dataset', 'john': 'public-domain dataset', 'bryce': 'public-domain dataset', 'joe': 'CC0 dataset'}
+import sound
+VOICES = list(sound.VOICES) + list(sound.ALIASES)   # accepted --voice values (old Piper names map to Kokoro voices)
 
 # ---------- fonts ----------
 def _font_dir():
@@ -45,6 +45,7 @@ def inout(x): x = min(max(x, 0), 1); return x * x * (3 - 2 * x)
 
 def text(d, xy, s, font, fill, a=1.0, anchor='la'):
     if a <= 0: return
+    s = s.replace('\ufdfa', '(PBUH)')   # the Arabic honorific sign is not in the Latin fonts
     d.text(xy, s, font=font, fill=fill + (int(255 * min(a, 1)),), anchor=anchor)
 
 def wrap(d, s, font, maxw):
@@ -68,34 +69,42 @@ def cover(img, w, h):
     return im.crop((l, t, l + w, t + h))
 
 def subtitle(img, t, subs, font_size=26, maxw=1000, bottom=34, center_y=None):
-    """Draw the sentence being spoken. bottom = gap below the box; center_y = put the box centred on this y instead."""
+    """Draw the sentence being spoken; words turn gold as they are said (timing estimated from word length).
+    bottom = gap below the box; center_y = put the box centred on this y instead."""
     W, H = img.size
     for s, e, txt in subs:
         if s - 0.1 <= t <= e + 0.3:
             a = min(1, (t - s + 0.1) / 0.2, (e + 0.3 - t) / 0.2)
-            d = ImageDraw.Draw(img, 'RGBA'); f = F('Inter-Medium', font_size)
+            d = ImageDraw.Draw(img, 'RGBA'); f = F('Inter-SemiBold', font_size)
+            txt = txt.replace('\ufdfa', '(PBUH)')
             lines = wrap(d, txt, f, maxw); lh = int(font_size * 1.38)
             y0 = (center_y - lh * len(lines) / 2) if center_y else (H - bottom - lh * len(lines))
             wmax = max(d.textlength(l, font=f) for l in lines)
             d.rounded_rectangle((W / 2 - wmax / 2 - 18, y0 - 10, W / 2 + wmax / 2 + 18, y0 + lh * len(lines) + 4), 10, fill=(0, 0, 0, int(165 * a)))
-            for i, l in enumerate(lines): text(d, (W / 2, y0 + i * lh), l, f, WHITE, a, 'ma')
+            words = txt.split(); lens = [len(w) + 2 for w in words]; tot = sum(lens) or 1
+            times, acc = [], 0
+            for n in lens: times.append(s + (e - s) * acc / tot); acc += n
+            wi = 0
+            for i, l in enumerate(lines):
+                x = W / 2 - d.textlength(l, font=f) / 2
+                for w in l.split():
+                    on = t >= times[min(wi, len(times) - 1)]
+                    text(d, (x, y0 + i * lh), w, f, GOLD if on else WHITE, a, 'la'); x += d.textlength(w + ' ', font=f); wi += 1
 
 # ---------- narration ----------
 def synth(out_dir, key, sentences, voice, speed):
-    """One wav per sentence, cached by text + voice + speed. Returns [[file, seconds, text], ...]."""
-    model = HERE / 'voices' / f'en_US-{voice}-medium.onnx'
-    if not model.exists(): raise SystemExit(f'voice missing: {model} (run tools/video/setup.sh)')
-    seg = []
+    """One wav per sentence (Kokoro), cached by text + voice + speed. Returns [[file, seconds, text], ...]."""
+    import soundfile as sf
+    voice = sound.voice_key(voice); seg = []
     for i, txt in enumerate(sentences):
-        f = f'tts_{key}_{i}.wav'; stamp = out_dir / (f + '.txt'); want = f'{voice}|{speed}|{txt}'
+        f = f'tts_{key}_{i}.wav'; stamp = out_dir / (f + '.txt'); want = f'kokoro|{voice}|{speed}|{txt}'
         if not ((out_dir / f).exists() and stamp.exists() and stamp.read_text() == want):
-            subprocess.run([sys.executable, '-m', 'piper', '-m', str(model), '-f', str(out_dir / f), '--length-scale', str(speed), '--sentence-silence', '0.45'],
-                           input=txt.encode(), check=True, capture_output=True)
+            sf.write(str(out_dir / f), sound.tts(txt, voice, speed), sound.SR, subtype='PCM_16')
             stamp.write_text(want)
         w = wave.open(str(out_dir / f)); seg.append([f, w.getnframes() / w.getframerate(), txt])
     return seg
 
-def layout(tts, gap=0.55, lead=0.8, tail=0.9, end_extra=2.0):
+def layout(tts, gap=0.7, lead=0.9, tail=1.0, end_extra=2.5):
     """tts = [[scene_key, [[file, dur, text], ...]], ...] → scenes [(key, start, end, marks)], subs, audio, total."""
     scenes, subs, audio = [], [], []; t = 0.0
     for i, (key, seg) in enumerate(tts):
@@ -107,26 +116,17 @@ def layout(tts, gap=0.55, lead=0.8, tail=0.9, end_extra=2.0):
         scenes.append((key, start, t, marks))
     return scenes, subs, audio, t
 
-def mix_audio(out_dir, audio, total, music=0.04):
-    """Voice + a soft generated pad (no third-party music). Writes mix.wav."""
-    SR = 22050; N = int(total * SR) + SR
-    voice = np.zeros(N, np.float32)
+def mix_audio(out_dir, audio, total, scenes=None, booms=(), hits=(), calm=False):
+    """Voice + original soundtrack (sound.py), music ducked under the voice. Writes mix.wav."""
+    import soundfile as sf
+    segs = []
     for st, f in audio:
-        w = wave.open(str(out_dir / f)); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
-        i = int(st * SR); voice[i:i + len(x)] += x[:max(0, N - i)]
-    pk = np.abs(voice).max() or 1; voice *= 0.89 / pk
-    tt = np.arange(N) / SR; pad = np.zeros(N, np.float32)
-    chords = [[110, 164.8, 220, 277.2], [98, 146.8, 196, 246.9], [87.3, 130.8, 174.6, 220], [98, 146.8, 196, 293.7]]
-    seg = 8.0
-    for ci in range(int(total / seg) + 2):
-        ch = chords[ci % 4]; s0 = ci * seg
-        env = np.clip(1 - np.abs((tt - s0 - seg / 2) / (seg * 0.75)), 0, 1) ** 1.5
-        for fr in ch: pad += env * (np.sin(2 * np.pi * fr * tt) + 0.3 * np.sin(2 * np.pi * fr * 2.003 * tt)) / len(ch)
-    fade = np.clip(np.minimum(tt / 2.0, (total - tt) / 2.0), 0, 1)
-    mix = np.clip(voice + pad * music * fade, -1, 1)
-    p = out_dir / 'mix.wav'
-    w = wave.open(str(p), 'w'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes()); w.close()
-    return p
+        x, sr = sf.read(str(out_dir / f), dtype='float32')
+        if sr != sound.SR: raise SystemExit(f'unexpected sample rate in {f}')
+        segs.append((st, x))
+    starts = [sc[1] for sc in scenes] if scenes else [0.0]
+    bed = sound.soundtrack(total, starts, booms=booms, hits=hits, calm=calm)
+    return sound.mix(out_dir / 'mix.wav', segs, total, bed)
 
 def encode(frame_fn, size, total, wav, out, label=''):
     W, H = size
