@@ -495,7 +495,8 @@ sacred = 'religious' in (S.get('categories') or []) or bool(re.search(r'mosque|m
 wavs = {}
 for name, (sc_, subs_, audio_, total_) in PLANS.items():
     im = sc_[0][3]
-    wavs[name] = mix_audio(OUT, audio_, total_, sc_, booms=[sc_[0][1] + im[-1]] if len(im) > 1 else [], sacred=sacred, name=f'mix-{name}.wav')
+    wavs[name] = mix_audio(OUT, audio_, total_, sc_, booms=[sc_[0][1] + im[-1]] if len(im) > 1 else [], sacred=sacred, name=f'mix-{name}.wav',
+                           seed=S['id'], categories=S.get('categories'))
     write_srt(subs_, OUT / ('subtitles.srt' if name == 'wide' else 'subtitles-short.srt'))
 CREDITS = list(dict.fromkeys(' '.join(x for x in (credit_line(p), p.get('page'), licence_url(p.get('license'))) if x) for p in USED if credit_line(p)))
 scenes = (PLANS.get('wide') or PLANS['short'])[0]

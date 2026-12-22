@@ -22,6 +22,7 @@ and sources, tags) and `script.json` (the narration that was used).
 Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and the Inter and DejaVu fonts.
 
 - `common.py`: shared drawing, word-highlight subtitles, timing, encoding, SRT and YouTube text, site data loading.
+- Each spot has its own music (tune, key, scale, tempo, instrument, drum), chosen from its id and categories; the same every time.
 - `sound.py`: narration with Kokoro TTS and the original soundtrack made in code (drone, oud-like strings, frame drum, wind, whooshes), ducked under the voice.
 - `render_history.py` + `saudi-history.json`: the country history video. Every fact comes from
   `data/saudi-arabia/en.js` (country overview, province histories, UNESCO list, stats).

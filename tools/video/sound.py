@@ -3,9 +3,11 @@
 Kokoro (Apache 2.0 model, free, runs offline) reads the narration. The music and sound effects are generated here
 (no third-party recordings): a low drone, oud-like plucked strings in a Hijaz-style scale, a frame-drum rhythm,
 desert wind at the start, a "whoosh" at each scene change and a deep hit for big moments. Music and effects dip
-automatically while the voice speaks. Islamic places (sacred=True) get no musical instruments at all: only a soft,
+automatically while the voice speaks. Every spot has its own music (theme()): its own tune, key, scale, tempo, lead
+instrument and drum pattern, always the same for that spot. Islamic places (sacred=True) get no musical instruments at all: only a soft,
 slowly breathing ambient air bed and gentle transitions.
 """
+import hashlib
 import numpy as np, soundfile as sf
 from pathlib import Path
 
@@ -99,54 +101,112 @@ MELODY = [(0, 1.0), (2, 0.5), (1, 0.5), (0, 1.5), (4, 1.0), (5, 0.5), (4, 0.5), 
           (3, 0.75), (4, 0.75), (5, 0.5), (7, 1.0), (5, 0.5), (4, 0.5), (2, 0.5), (1, 0.5), (0, 2.0)]
 BEAT = 0.62
 
-def ambient(total, scene_starts):
-    """No instruments, no tones: soft air that swells slowly, with quiet transitions between scenes."""
+# ---------- a different piece of music for every spot ----------
+SCALES = {'hijaz': SCALE, 'nahawand': [1, 9 / 8, 6 / 5, 4 / 3, 3 / 2, 8 / 5, 9 / 5, 2], 'ajam': [1, 9 / 8, 5 / 4, 4 / 3, 3 / 2, 5 / 3, 15 / 8, 2],
+          'kurd': [1, 16 / 15, 6 / 5, 4 / 3, 3 / 2, 8 / 5, 9 / 5, 2], 'dorian': [1, 9 / 8, 6 / 5, 4 / 3, 3 / 2, 5 / 3, 9 / 5, 2],
+          'pentatonic': [1, 9 / 8, 5 / 4, 3 / 2, 5 / 3, 2, 9 / 4, 5 / 2], 'minor5': [1, 6 / 5, 4 / 3, 3 / 2, 9 / 5, 2, 12 / 5, 8 / 3]}
+DRUMS = [[(0, 'D'), (1.0, 'T'), (1.5, 'T'), (2.0, 'D'), (3.0, 'T')], [(0, 'D'), (0.5, 'T'), (1.5, 'T'), (2.0, 'D'), (3.0, 'T'), (3.5, 'T')],
+         [(0, 'D'), (1.5, 'D'), (2.5, 'T'), (3.0, 'T')], [(0, 'D'), (1.0, 'T'), (2.0, 'T'), (3.0, 'T')], [(0, 'D'), (2.0, 'T')],
+         [(0, 'D'), (0.75, 'T'), (1.5, 'D'), (2.0, 'T'), (3.0, 'D'), (3.5, 'T')]]
+# what suits the place: scales, lead instruments, seconds per beat, drum patterns (None = no drum)
+MOODS = {'heritage': (['hijaz', 'nahawand', 'kurd', 'dorian'], ['oud', 'qanun', 'ney'], (0.52, 0.72), [0, 1, 2, 3, 5]),
+         'nature': (['pentatonic', 'dorian', 'minor5', 'ajam'], ['ney', 'bells', 'qanun'], (0.66, 0.86), [None, 4, 3]),
+         'modern': (['ajam', 'pentatonic', 'dorian'], ['bells', 'qanun', 'oud'], (0.48, 0.60), [1, 2, 5])}
+
+def theme(seed, categories=()):
+    """The music settings for one spot, worked out from its id."""
+    r = np.random.default_rng(int.from_bytes(hashlib.sha256(seed.encode()).digest()[:8], 'big'))
+    cats = set(categories or ())
+    mood = 'nature' if cats & {'nature', 'coast'} else 'modern' if 'modern' in cats else 'heritage'
+    scales, leads, (b0, b1), drums = MOODS[mood]
+    def phrase(end):
+        """Eight beats of mostly small steps, coming to rest on `end`."""
+        out, left, deg = [], 6.0, int(r.choice([0, 2, 4]))
+        while left > 0:
+            d = min(left, float(r.choice([0.5, 0.5, 1.0, 1.0, 1.5]))); out.append((deg, d)); left -= d
+            deg = int(np.clip(deg + r.choice([-2, -1, -1, 1, 1, 2, 3]), 0, 7))
+        return out + [(end, 2.0)]
+    a, b, c = phrase(4), phrase(0), phrase(int(r.choice([2, 3, 4])))
+    pat = drums[int(r.integers(len(drums)))]
+    return {'root': D * 2 ** (int(r.integers(-4, 5)) / 12), 'scale': SCALES[str(r.choice(scales))], 'lead': str(r.choice(leads)),
+            'beat': round(float(r.uniform(b0, b1)), 3), 'melody': a + b + c + b, 'drum': None if pat is None else DRUMS[pat],
+            'fifth': float(r.choice([3 / 4, 1 / 2])), 'swell': float(r.uniform(0.07, 0.16)), 'match': True}
+
+DEFAULT = {'root': D, 'scale': SCALE, 'lead': 'oud0', 'beat': BEAT, 'melody': MELODY, 'drum': DRUMS[0], 'fifth': 3 / 4, 'swell': 0.11, 'match': False}
+
+def note(lead, freq, dur):
+    """One lead note. oud0 = the first soundtrack's string; oud/qanun = exactly tuned strings; ney = breathy flute; bells = soft chime."""
+    if lead == 'oud0': return pluck(freq)
+    key = (lead, round(freq, 2), round(dur, 3) if lead == 'ney' else 0)
+    if key in _cache: return _cache[key]
+    if lead in ('oud', 'qanun'):
+        f = freq * (2 if lead == 'qanun' else 1); s = pluck(f, 1.8 if lead == 'oud' else 1.3)
+        k = f * (int(SR / f) - 0.5) / SR        # the string loop has a whole number of samples: stretch it to the exact pitch
+        out = np.interp(np.arange(0, len(s) - 1, k), np.arange(len(s)), s)
+    elif lead == 'bells':
+        t = np.arange(int(2.2 * SR)) / SR
+        out = sum(g * np.sin(2 * np.pi * freq * h * t) * np.exp(-t * q) for h, g, q in ((1, .5, 1.8), (2, .2, 2.6), (3.01, .1, 5), (5.2, .04, 9)))
+        out *= np.clip(t / 0.006, 0, 1)
+    else:
+        n = int((dur + 0.12) * SR); t = np.arange(n) / SR; vib = 0.004 * np.clip((t - 0.25) / 0.4, 0, 1) * np.sin(2 * np.pi * 5.1 * t)
+        ph = 2 * np.pi * freq * np.cumsum(1 + vib) / SR
+        out = 0.42 * np.sin(ph) + 0.13 * np.sin(2 * ph) + 0.05 * np.sin(3 * ph) + 0.05 * lowpass_noise(n, 2500, seed=11)
+        out *= np.clip(t / 0.09, 0, 1) * np.clip((t[-1] - t) / 0.14, 0, 1)
+    _cache[key] = out; return out
+
+def ambient(total, scene_starts, seed=None):
+    """No instruments, no tones: soft air that swells slowly, with quiet transitions between scenes. Each place gets its own air."""
     N = int(total * SR) + SR; T = np.arange(N) / SR
-    air = lowpass_noise(N, 420, seed=3) * 0.6 + lowpass_noise(N, 120, seed=5) * 0.4
-    g = (0.75 + 0.25 * np.sin(2 * np.pi * 0.05 * T)) * np.clip(T / 3, 0, 1) * np.clip((total - T) / 3, 0, 1)
+    r = np.random.default_rng(int.from_bytes(hashlib.sha256((seed or '').encode()).digest()[:8], 'big'))
+    hi, lo, sw, part, s1 = (r.uniform(300, 700), r.uniform(80, 160), r.uniform(0.035, 0.08), r.uniform(0.4, 0.7), int(r.integers(1e6))) if seed else (420, 120, 0.05, 0.6, 3)
+    air = lowpass_noise(N, hi, seed=s1) * part + lowpass_noise(N, lo, seed=s1 + 2) * (1 - part)
+    g = (0.75 + 0.25 * np.sin(2 * np.pi * sw * T)) * np.clip(T / 3, 0, 1) * np.clip((total - T) / 3, 0, 1)
     bed = air * g * 0.22
     for s in scene_starts[1:]: _put(bed, whoosh(), s - 0.45, 0.10)
     return bed
 
-def soundtrack(total, scene_starts, rhythm_from=None, rhythm_to=None, booms=(), hits=(), sacred=False):
+def soundtrack(total, scene_starts, rhythm_from=None, rhythm_to=None, booms=(), hits=(), sacred=False, seed=None, categories=()):
     """Music + effects for a video of `total` seconds.
     scene_starts: times of scene changes (a whoosh just before each, from the second one on).
     rhythm_from/to: when the frame drum plays (default: second scene to the last scene). booms: deep swells (title
-    moments). hits: drum accents (big facts). sacred=True: no instruments at all (Islamic places), see ambient()."""
-    if sacred: return ambient(total, scene_starts)
-    calm = False
+    moments). hits: drum accents (big facts). sacred=True: no instruments at all (Islamic places), see ambient().
+    seed (the spot id) + categories choose the spot's own music; without a seed it is the first soundtrack."""
+    if sacred: return ambient(total, scene_starts, seed)
+    M = theme(seed, categories) if seed else DEFAULT; D, BEAT = M['root'], M['beat']
     N = int(total * SR) + SR; T = np.arange(N) / SR
     music = np.zeros(N); sfx = np.zeros(N)
     first = scene_starts[1] if len(scene_starts) > 1 else 3.0
     # drone (D + A), swells after the opening
-    dr = np.sin(2 * np.pi * D / 2 * T) * 0.5 + np.sin(2 * np.pi * D * 3 / 4 * T) * 0.25 + np.sin(2 * np.pi * D * T) * 0.15
-    dr *= 1 + 0.15 * np.sin(2 * np.pi * 0.11 * T)
+    dr = np.sin(2 * np.pi * D / 2 * T) * 0.5 + np.sin(2 * np.pi * D * M['fifth'] * T) * 0.25 + np.sin(2 * np.pi * D * T) * 0.15
+    dr *= 1 + 0.15 * np.sin(2 * np.pi * M['swell'] * T)
     g = np.clip(T / 4, 0, 1) * (0.4 + 0.6 * np.clip((T - first + 1) / 2, 0, 1)) * np.clip((total - T) / 2.5, 0, 1)
     music += dr * g * 0.22
-    # oud melody: sparse and high at first, fuller after the opening
+    # melody: sparse and high at first, fuller after the opening
     def melody(start, until, gain):
+        if M['match']:   # every lead instrument as loud as the oud of the first soundtrack
+            x = note(M['lead'], D * 2, 1.0); gain *= 0.0535 / (np.sqrt(np.mean(x[:int(0.9 * SR)] ** 2)) + 1e-9)
         t = start
         while t < until:
-            for deg, dur in MELODY:
+            for deg, dur in M['melody']:
                 if t >= until: break
-                _put(music, pluck(D * 2 * SCALE[deg]), t, gain); t += dur * BEAT
+                _put(music, note(M['lead'], D * 2 * M['scale'][deg], dur * BEAT), t, gain); t += dur * BEAT
     melody(0.8, first - 0.3, 0.13)
-    melody(first - 0.2, total - 2.0, 0.12 if calm else 0.18)
+    melody(first - 0.2, total - 2.0, 0.18)
     _put(music, pluck(D, 3.5), total - 3.2, 0.3)
     # frame drum
-    if not calm:
+    if M['drum']:
         a = rhythm_from if rhythm_from is not None else first
         b = rhythm_to if rhythm_to is not None else (scene_starts[-1] if len(scene_starts) > 2 else total - 3)
         t = a
         while t < b:
-            for off, kind in [(0, 'D'), (1.0, 'T'), (1.5, 'T'), (2.0, 'D'), (3.0, 'T')]:
+            for off, kind in M['drum']:
                 x = t + off * BEAT
                 if x < b: _put(music, dum() if kind == 'D' else tak(), x, 0.5 if kind == 'D' else 0.11)
             t += 4 * BEAT
         for h in hits:
             for q in range(4): _put(music, tak(), h - 0.6 + q * 0.15, 0.18)
             _put(music, dum(), h, 0.9)
-    for b_ in booms: _put(music, boom(), b_ - 0.1, 0.7 if calm else 0.9)
+    for b_ in booms: _put(music, boom(), b_ - 0.1, 0.9)
     # desert wind under the opening
     wg = (0.6 + 0.4 * np.sin(2 * np.pi * 0.17 * T + 1)) * np.clip(T / 1.5, 0, 1) * np.clip((first + 1.5 - T) / 3, 0.12, 1)
     sfx += lowpass_noise(N, 180) * wg * 0.35
