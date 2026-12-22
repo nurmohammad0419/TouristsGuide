@@ -221,7 +221,7 @@ require(process.argv[1]); process.stdout.write(JSON.stringify(m));''', str(ROOT 
     return json.loads(p.stdout).get('spots', {})
 
 def is_owner(m): return m.get('credit') == 'Shared by site owner'
-def is_visitor(m): return (m.get('license') or '').strip() == 'Used with permission'   # visitors' photos, used on the owner's instruction
+def is_visitor(m): return (m.get('license') or '').strip() == 'Used with permission'   # sent to the site with permission
 def is_sharealike(m): return bool(re.fullmatch(r'CC BY-SA \d.*', (m.get('license') or '').strip(), re.I))
 def safe_photos(media_list, sharealike=False):
     """Photos that may go into a video: owner and visitor photos, public domain/CC0 and CC BY; with sharealike=True also CC BY-SA
@@ -244,7 +244,9 @@ SA_NOTICE = 'This video includes CC BY-SA photos (cropped and animated), so the 
 def credit_line(m):
     if m.get('upload'): return ''
     if is_owner(m): return 'Photo: GoSpotGuide'
-    if is_visitor(m): return 'Photo: GoSpotGuide visitor, used with permission'
+    if is_visitor(m):   # a named contributor is named; the unnamed ones are the site owner's own photos
+        c = (m.get('credit') or '').strip()
+        return 'Photo: GoSpotGuide' if not c or c == 'Photo contributed by a TouristsGuide visitor' else f'Photo: {c[:40]}, used with permission'
     c = (m.get('credit') or '').split('(')[0].strip()
     if len(c) > 40 or not c or 'No machine-readable' in c: c = 'Wikimedia Commons contributor'
     return f"Photo: {c}, {m.get('license')}, via Wikimedia Commons"
