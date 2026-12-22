@@ -13581,7 +13581,21 @@ TG.registerCountry('saudi-arabia', 'en', {
       gettingThere: { airport: 'Tabuk (TUU)', road: 'Remote desert locations in Tabuk Province; exact routes are best arranged with a local guide.', transport: '4x4 with a local guide.' },
       bestTime: 'October – April', duration: '1–2 hours each',
       dress: 'Sturdy shoes, sun protection.',
-      tips: ['Best suited to visitors with a strong interest in archaeology; arrange a guide familiar with both sites.']
+      tips: ['Best suited to visitors with a strong interest in archaeology; arrange a guide familiar with both sites.', 'Qusayr Al-Tamrah now has its own page with its exact location, about 15 km south of Tabuk city.']
+    },
+    {
+      id: 'qusayr-al-tamrah', name: 'Qusayr Al-Tamrah', nativeName: 'قصير التمرة',
+      region: 'tabuk', city: 'Tabuk', categories: ['archaeology'],
+      coords: [28.22206, 36.52352],
+      tagline: 'A small ancient stone watch post on a hilltop south of Tabuk, overlooking old travel routes.',
+      overview: ['Qusayr Al-Tamrah is a small archaeological site about 15 km south of Tabuk city. According to the information sign at the site, it consists of two rooms built of stone and roofed with stepped stone slabs in an ancient building style, on top of a hill overlooking several routes to the west. A group of rock inscriptions is also found at the site.'],
+      history: ['The site sign says the hilltop was chosen to protect the routes and the travellers using them, and dates the structure to more than 3,000 years ago. It is often linked with the old caravan routes that crossed the Tabuk area.'],
+      religious: null,
+      highlights: ['Two ancient stone rooms with stepped stone-slab roofs', 'Hilltop position overlooking old routes', 'Rock inscriptions on the site'],
+      hours: { summary: 'Fenced site — view from outside', details: [], note: 'The site is enclosed by a fence with a locked gate; visitors usually view it from outside the fence.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket; the site itself is fenced.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'About 15 km south of Tabuk city.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '20–30 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Read the information sign at the fence for the site\'s history.', 'A short trip from Tabuk city; combine with Tabuk Castle.']
     },
     {
       id: 'tayma-ancient-qusur', name: 'Ancient Qusur (Fortified Houses) of Tayma', nativeName: 'قصور تيماء الأثرية',
