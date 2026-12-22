@@ -325,6 +325,12 @@ TG.registerPlanner('saudi-arabia', {
     default: 'Choose a hotel near the main sights you will visit most, and check reviews and free-cancellation terms on the booking site.'
   },
 
+  // Trip planner by town and road (roads.js): how far from the road a spot may be, and towns with an entry rule
+  roads: {
+    wideKm: 15,
+    notes: [{ near: [21.4225, 39.8262], km: 9, text: 'This road goes through Makkah, which only Muslims may enter. Everyone else must follow the signs for the bypass around the city.' }]
+  },
+
   // Which clusters belong to which province (for domestic planning)
   provinceClusters: {
     makkah: ['makkah_umrah', 'makkah_ziyarat', 'jeddah', 'taif'],

@@ -35,8 +35,12 @@
       mv: Object.fromEntries((p.get('mv') || '').split(',').filter(Boolean).map((x) => { const i = x.lastIndexOf(':'); return [x.slice(0, i), parseInt(x.slice(i + 1), 10)]; })), ad: (p.get('ad') || '').split(',').filter(Boolean),
       extras: (p.get('x') || '').split(',').filter(Boolean),
       curProv: p.get('cp') || '', dest: (p.get('dp') || '').split(',').filter(Boolean), car: p.get('car') || '',
-      tt: (p.get('tt') || '').split(',').filter(Boolean)
+      tt: (p.get('tt') || '').split(',').filter(Boolean),
+      // Inside the country: im = road | near | prov, then from/to province and town, road number, radius, picked stops
+      im: p.get('im') || '', fp: p.get('fp') || '', fg: p.get('fg') || '', tp: p.get('tp') || '', tg: p.get('tg') || '',
+      rn: p.get('rn') || '', rd: p.get('rd') || '', pk: (p.get('pk') || '').split(',').filter(Boolean)
     };
+    if (s.origin === 'inside' && !s.im && s.curProv) s.im = 'prov'; // links shared before the road planner existed
     return s;
   }
   function writeState(s) {
@@ -45,6 +49,7 @@
     put('o', s.origin); put('n', s.nat); put('r', s.res); if (s.visaHolder) p.set('vh', '1');
     put('f', s.religion); put('from', s.from); put('to', s.to); put('g', s.group); put('tr', s.transport); if (s.idp) p.set('idp', '1');
     put('a', s.airport); put('st', s.style); put('ex', s.ex.join(',')); put('bl', s.bl); put('fr', s.fr); put('ppl', s.ppl); put('ord', s.ord.join(',')); put('mv', Object.entries(s.mv).map(([k, v]) => k + ':' + v).join(',')); put('ad', s.ad.join(',')); put('x', s.extras.join(',')); put('cp', s.curProv); put('dp', s.dest.join(',')); put('car', s.car); put('tt', (s.tt || []).join(','));
+    if (s.origin === 'inside') { put('im', s.im); put('fp', s.fp); put('fg', s.fg); put('tp', s.tp); put('tg', s.tg); put('rn', s.rn); put('rd', s.rd); put('pk', s.pk.join(',')); }
     history.replaceState(null, '', location.pathname + '?' + p.toString());
   }
 
@@ -730,7 +735,20 @@
       if (s.nat && faithOf(P)) out.push(step(n++, t('plan.q.religion'), `<div class="choices">
         ${choice('religion', 'muslim', t('plan.muslim'), '🕋', s.religion, ((faithOf(P) || {}).muslimSub || ''))}
         ${choice('religion', 'other', t('plan.nonMuslim'), '🧭', s.religion, ((faithOf(P) || {}).nonMuslimSub || ''))}</div>`, !!s.religion));
-    } else if (s.origin === 'inside') {
+    } else if (s.origin === 'inside' && P.roads) {
+      out.push(step(n++, t('plan.road.modeQ'), `<div class="choices">
+        ${choice('im', 'road', t('plan.road.road'), '🛣️', s.im, t('plan.road.roadSub'))}
+        ${choice('im', 'near', t('plan.road.near'), '📍', s.im, t('plan.road.nearSub'))}
+        ${choice('im', 'prov', t('plan.road.prov', { regions: rlabel(data, true).toLowerCase() }), '🗓️', s.im, t('plan.road.provSub'))}</div>`, !!s.im));
+      if (s.im === 'road' || s.im === 'near') {
+        // Town-to-town roads and "near me" live in js/roads.js, loaded on demand
+        const v = window.TG_ROADS && ctx.roads ? window.TG_ROADS.view(ctx, s, { step, choice, opt, next: () => n++ }) : null;
+        ctx.needRoads = !v;
+        const all = s.im === 'road' ? 5 : 3, bar = Math.min(doneCount, all);
+        return `<div class="planner"><div class="pprog"><div class="pprog__bar"><i style="width:${Math.round(bar / all * 100)}%"></i></div><span>${bar} / ${all}</span></div>${out.join('')}${v ? v.steps : `<p class="pinfo" id="roadsWait">⏳ ${t('plan.road.loading')}</p>`}</div>${v ? v.result : ''}`;
+      }
+    }
+    if (s.origin === 'inside' && (!P.roads || s.im === 'prov')) {
       out.push(step(n++, t('plan.q.current'), `<label class="field field--sel"><span>${t('plan.currentProv')}</span><select name="curProv"><option value="">—</option>${provs.map((r) => opt(r.id, r.name, s.curProv)).join('')}</select></label>`, !!s.curProv));
       if (s.curProv) out.push(step(n++, t('plan.q.dest'), `<div class="choices choices--wrap">${provs.map((r) => check('dest', r.id, r.name + ' (' + data.spots.filter((x) => x.region === r.id).length + ')', s.dest.includes(r.id))).join('')}</div><small class="muted">${t('plan.destHint', { regions: rlabel(data, true).toLowerCase() })}</small>`, s.dest.length > 0));
       if (s.dest.length && faithOf(P)) out.push(step(n++, t('plan.q.religion'), `<div class="choices">
@@ -816,7 +834,7 @@
       result = renderResult(ctx, s, days, visaVerdict(P, s));
     }
     const faithStep = faithOf(P) ? 1 : 0;
-    const total = s.origin === 'outside' ? 9 + faithStep + (partnerOf(P) && partnerOf(P).flights ? 1 : 0) : s.origin === 'inside' ? 8 + faithStep : 1;
+    const total = s.origin === 'outside' ? 9 + faithStep + (partnerOf(P) && partnerOf(P).flights ? 1 : 0) : s.origin === 'inside' ? 8 + faithStep + (P.roads ? 1 : 0) : 1;
     const pct = Math.min(100, Math.round((doneCount / total) * 100));
     const prog = s.origin ? `<div class="pprog"><div class="pprog__bar"><i style="width:${pct}%"></i></div><span>${pct >= 100 ? '🎉 ' + t('plan.planReady') : Math.min(doneCount, total) + ' / ' + total}</span></div>` : '';
     return `${ctx.G ? savedPlansHtml(ctx) : ''}<div class="planner">${prog}${out.join('')}</div>${result}`;
@@ -1044,7 +1062,9 @@
     const rerender = () => { writeState(s); if (ctx.map) { try { ctx.map.remove(); } catch (_) { /* gone */ } ctx.map = null; } root.innerHTML = render(ctx); bind(ctx, root); if (ctx.onRender) ctx.onRender(); };
     root.querySelectorAll('input[type=radio]').forEach((el) => el.addEventListener('change', () => {
       const k = el.name; s[k] = el.value;
-      if (k === 'origin') { s.religion = s.group = s.style = s.transport = s.airport = s.car = ''; s.extras = []; s.dest = []; s.ex = []; s.ad = []; s.mv = {}; s.ord = []; s.bl = s.ppl = s.fr = ''; }
+      if (k === 'origin') { s.religion = s.group = s.style = s.transport = s.airport = s.car = ''; s.extras = []; s.dest = []; s.ex = []; s.ad = []; s.mv = {}; s.ord = []; s.bl = s.ppl = s.fr = ''; s.im = s.fp = s.fg = s.tp = s.tg = s.rn = s.rd = ''; s.pk = []; }
+      if (k === 'im') { s.tp = s.tg = s.rn = ''; s.pk = []; }
+      if (k === 'rn' || k === 'rd') s.pk = [];
       if (k === 'religion' && s.origin === 'outside') { s.airport = ''; s.extras = []; }
       if (k === 'airport') s.extras = suggestExtras(ctx.P, s, !!faithOf(ctx.P) && s.religion === 'muslim').slice(0, Math.max(0, Math.floor(((s.days || 0) - 3) / 3))); // about 3 days per extra region
       const keepY = scrollY; rerender(); scrollTo(0, keepY);
@@ -1053,6 +1073,9 @@
     root.querySelectorAll('select[name], input[type=date], input[type=number]').forEach((el) => el.addEventListener('change', () => {
       s[el.name] = el.value;
       if (el.name === 'from' && s.to && s.to < s.from) s.to = '';
+      if (el.name === 'fp') s.fg = '';
+      if (el.name === 'tp') s.tg = '';
+      if (['fp', 'fg', 'tp', 'tg'].includes(el.name)) { s.rn = ''; s.pk = []; }
       const keepY = scrollY; rerender(); scrollTo(0, keepY);
     }));
     root.querySelectorAll('input[type=checkbox][name]').forEach((el) => el.addEventListener('change', () => {
@@ -1060,6 +1083,14 @@
       else { const arr = s[el.name]; const i = arr.indexOf(el.value); if (el.checked && i < 0) arr.push(el.value); if (!el.checked && i >= 0) arr.splice(i, 1); }
       const keepY = scrollY; rerender(); scrollTo(0, keepY);
     }));
+    if (s.origin === 'inside' && (s.im === 'road' || s.im === 'near')) {
+      if (!ctx.needRoads) { try { window.TG_ROADS.bind(ctx, root, s, { rerender, save: () => writeState(s) }); } catch (e) { const m = root.querySelector('.pmap'); if (m) m.hidden = true; ctx.map = null; } return; }
+      if (ctx.loadRoads) ctx.loadRoads().then((ok) => {
+        if (!root.querySelector('#roadsWait')) return;            // the traveller chose something else meanwhile
+        if (ok) { const keepY = scrollY; rerender(); scrollTo(0, keepY); } else root.querySelector('#roadsWait').textContent = ctx.t('plan.road.loadFailed');
+      });
+      return;
+    }
     // Skip / add / restore a spot (the itinerary re-arranges itself)
     const act = (fn, msg) => { fn(); const keepY = scrollY; rerender(); scrollTo(0, keepY); if (msg) ctx.toast(msg); };
     root.querySelectorAll('[data-rm]').forEach((el) => el.addEventListener('click', () => act(() => { const id = el.dataset.rm; if (!s.ex.includes(id)) s.ex.push(id); s.ad = s.ad.filter((x) => x !== id); s.mv = Object.fromEntries(Object.entries(s.mv).filter(([k]) => k !== id)); s.ord = s.ord.filter((x) => x !== id); }, ctx.t('plan.removedToast'))));

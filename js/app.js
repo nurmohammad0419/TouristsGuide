@@ -34,6 +34,7 @@
     registerMedia(id, data) { store.media[id] = data; },
     registerPlanner(id, data) { store.planner[id] = data; },
     registerPlanGuide(id, data) { store.planGuide[id] = data; },
+    registerRoads(id, data) { (store.roads = store.roads || {})[id] = data; },
     registerUmrahCore(id, data) { (store.umrah[id] = store.umrah[id] || { langs: {} }).core = data; },
     registerUmrahLang(id, lang, data) { (store.umrah[id] = store.umrah[id] || { langs: {} }).langs[lang] = data; }
   };
@@ -41,7 +42,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612180930'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612222100'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -337,6 +338,16 @@
     }
     const ctx = plannerCtx(cid, data);
     ctx.onRender = observeReveal;
+    // Road map data (about 115 KB) loads only when someone plans by town and road
+    ctx.roads = (store.roads || {})[cid] || null;
+    ctx.loadRoads = async () => {
+      const jobs = [];
+      if (!window.TG_ROADS) jobs.push(loadScript('/js/roads.js'));
+      if (!(store.roads || {})[cid]) jobs.push(loadScript(`/data/${cid}/roads.js`));
+      await Promise.all(jobs);
+      ctx.roads = (store.roads || {})[cid] || null;
+      return !!(window.TG_ROADS && ctx.roads) && document.getElementById('plannerRoot') === root;
+    };
     root.innerHTML = TG_PLANNER.render(ctx); TG_PLANNER.bind(ctx, root); observeReveal();
   }
 
@@ -882,7 +893,7 @@
     if (!s._lite) return;
     try {
       const lang = store.countries[cid + ':' + state.lang] ? state.lang : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612180930`);
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612222100`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {

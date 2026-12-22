@@ -1028,3 +1028,29 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
   body.print-doc .pdoc { break-after: auto; }
   .pdoc thead th, .pdoc__kv th, .pdoc__note { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ===== Trip planner by town and road (js/roads.js) ===== */
+.rroads { grid-template-columns: 1fr; }
+.rswap { margin-top: 12px; }
+.rtrip { margin-top: 24px; max-width: 900px; }
+.rfacts { font-size: 1.05rem; margin: 0 0 14px; }
+.rzone { margin: 0 0 14px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.rzone > summary, .rmore > summary { cursor: pointer; padding: 14px 18px; font-size: 1.05rem; }
+.rmore > summary { color: var(--accent); font-weight: 600; font-size: .95rem; }
+.rstops { list-style: none; margin: 0; padding: 0 14px 6px; }
+.rtrip > .rstops, .rtrip > .rmore .rstops { padding: 0; }
+.rstop { display: flex; gap: 14px; padding: 14px 0; border-top: 1px dashed var(--border); }
+.rstop__thumb { width: 130px; height: 100px; flex-shrink: 0; border-radius: 12px; overflow: hidden; background: var(--bg-2); }
+.rstop__thumb img, .rstop__thumb .ph { width: 100%; height: 100%; object-fit: cover; }
+.rstop__body { min-width: 0; flex: 1; display: grid; gap: 5px; justify-items: start; align-content: start; }
+.rstop__body b { font-family: var(--font-serif); font-size: 1.1rem; line-height: 1.25; }
+.rstop__where { color: var(--accent); font-weight: 600; }
+.rstop__add { border: 1.5px solid var(--border); background: var(--surface-2); color: var(--text); min-height: 40px; }
+.rstop.on .rstop__add { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); }
+.rbar { position: sticky; bottom: 0; z-index: 5; margin: 14px 0; padding: 12px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
+.rbar .btn-row { margin-top: 0; }
+.rmoreacts { margin: 0 0 14px; }
+.rpin span { display: block; width: 18px; height: 18px; margin: 2px; border-radius: 50%; background: #c8642f; border: 2.5px solid #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .4); }
+.rpin.on span { background: #1f9d6b; }
+@media (max-width: 600px) { .rstop__thumb { width: 92px; height: 84px; } .rstops { padding: 0 10px 4px; } .rbar { padding: 10px 76px 10px 14px; font-size: .92rem; } }
+@media print { .rbar, .rmoreacts, .rstop__add { display: none !important; } }
