@@ -46,7 +46,7 @@ window.TG_I18N.en = {
     noPhotoTitle: 'No photo yet', noPhotoText: 'Have you been to {place}? Send a photo you took there. We check every photo before it appears on this page.',
     title: 'Send your photo', of: 'of {place}', pick: 'Choose a photo', pickHint: 'A clear photo you took yourself (JPG, PNG or WebP, up to 20 MB).',
     name: 'Your name (shown under the photo, optional)', namePh: 'e.g. Ahmed K.',
-    consent: 'I took this photo myself, and GoSpotGuide may show it on this page with my name.',
+    consent: 'I took this photo myself, and GoSpotGuide may show it on its website and in its videos with my name.',
     note: 'We remove location data from the photo before sending. Photos of people\'s faces or of anything unrelated to the place will not be published.',
     submit: 'Send photo', sending: 'Sending…', cancel: 'Cancel', close: 'Close',
     thanks: 'Thank you! Your photo was sent. It will appear here after we check it.',
