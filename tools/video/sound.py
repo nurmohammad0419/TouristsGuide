@@ -3,7 +3,8 @@
 Kokoro (Apache 2.0 model, free, runs offline) reads the narration. The music and sound effects are generated here
 (no third-party recordings): a low drone, oud-like plucked strings in a Hijaz-style scale, a frame-drum rhythm,
 desert wind at the start, a "whoosh" at each scene change and a deep hit for big moments. Music and effects dip
-automatically while the voice speaks.
+automatically while the voice speaks. Islamic places (sacred=True) get no musical instruments at all: only a soft,
+slowly breathing ambient air bed and gentle transitions.
 """
 import numpy as np, soundfile as sf
 from pathlib import Path
@@ -98,11 +99,22 @@ MELODY = [(0, 1.0), (2, 0.5), (1, 0.5), (0, 1.5), (4, 1.0), (5, 0.5), (4, 0.5), 
           (3, 0.75), (4, 0.75), (5, 0.5), (7, 1.0), (5, 0.5), (4, 0.5), (2, 0.5), (1, 0.5), (0, 2.0)]
 BEAT = 0.62
 
-def soundtrack(total, scene_starts, rhythm_from=None, rhythm_to=None, booms=(), hits=(), calm=False):
+def ambient(total, scene_starts):
+    """No instruments, no tones: soft air that swells slowly, with quiet transitions between scenes."""
+    N = int(total * SR) + SR; T = np.arange(N) / SR
+    air = lowpass_noise(N, 420, seed=3) * 0.6 + lowpass_noise(N, 120, seed=5) * 0.4
+    g = (0.75 + 0.25 * np.sin(2 * np.pi * 0.05 * T)) * np.clip(T / 3, 0, 1) * np.clip((total - T) / 3, 0, 1)
+    bed = air * g * 0.22
+    for s in scene_starts[1:]: _put(bed, whoosh(), s - 0.45, 0.10)
+    return bed
+
+def soundtrack(total, scene_starts, rhythm_from=None, rhythm_to=None, booms=(), hits=(), sacred=False):
     """Music + effects for a video of `total` seconds.
     scene_starts: times of scene changes (a whoosh just before each, from the second one on).
     rhythm_from/to: when the frame drum plays (default: second scene to the last scene). booms: deep swells (title
-    moments). hits: drum accents (big facts). calm=True: no drum, softer (for sensitive or religious places)."""
+    moments). hits: drum accents (big facts). sacred=True: no instruments at all (Islamic places), see ambient()."""
+    if sacred: return ambient(total, scene_starts)
+    calm = False
     N = int(total * SR) + SR; T = np.arange(N) / SR
     music = np.zeros(N); sfx = np.zeros(N)
     first = scene_starts[1] if len(scene_starts) > 1 else 3.0

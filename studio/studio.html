@@ -75,7 +75,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":
 const STATUS = { done: "✅ তৈরি", running: "⏳ তৈরি হচ্ছে", starting: "⏳ শুরু হচ্ছে", failed: "❌ সমস্যা", idle: "—" };
 const VOICES = [["george", "George — ব্রিটিশ, ডকুমেন্টারি (ডিফল্ট)"], ["lewis", "Lewis — ব্রিটিশ, গভীর"], ["michael", "Michael — আমেরিকান, উষ্ণ"], ["adam", "Adam — আমেরিকান"], ["onyx", "Onyx — আমেরিকান, ভারী"], ["fenrir", "Fenrir — আমেরিকান, জোরালো"]];
 const OLD_VOICE = { norman: "george", john: "lewis", joe: "michael", bryce: "adam" };
-const SCENE_BN = { intro: "শুরু", history: "ইতিহাস", today: "বর্তমান অবস্থা", visit: "কীভাবে যাবেন", end: "শেষ ও সূত্র", title: "শুরু", ancient: "প্রাচীন যুগ",
+const SCENE_BN = { intro: "শুরু", history: "ইতিহাস", today: "বর্তমান অবস্থা", visit: "কীভাবে যাবেন", end: "শেষ ও সূত্র", history2: "ইতিহাস ২", history3: "ইতিহাস ৩", history4: "ইতিহাস ৪", history5: "ইতিহাস ৫", short: "Short ভিডিওর তথ্য", cta: "Short-এর শেষ (চ্যানেল)", title: "শুরু", ancient: "প্রাচীন যুগ",
   y1727: "১৭২৭", y1818: "১৮১৮", y1902: "১৯০২", unify: "একীকরণ", y1932: "১৯৩২", y1938: "১৯৩৮", unesco: "UNESCO", modern: "NEOM ও ই-ভিসা", today2: "আজ" };
 let timer = null, SPOTS = null;
 
@@ -230,7 +230,7 @@ async function showJob(n) {
       html += `<div class="card"><h2>ভিডিও</h2>` + vids.map((k) => `<p class="hint">${k.includes("short") ? "📱 Short (9:16)" : "🖥️ YouTube (16:9)"}</p>
         <video class="${k.includes("short") ? "tall" : ""}" controls playsinline preload="metadata" src="${fileUrl(f[k], "mp4")}"></video>
         <div class="dl"><a href="${fileUrl(f[k], "mp4", k)}">⬇ ${esc(k)} (${bn((f[k].size / 1e6).toFixed(1))} MB)</a></div>`).join("") + `
-        <div class="dl">${["thumbnail.jpg", "thumbnail-short.jpg", "subtitles.srt", "youtube.txt"].filter((k) => f[k]).map((k) =>
+        <div class="dl">${["thumbnail.jpg", "thumbnail-short.jpg", "subtitles.srt", "subtitles-short.srt", "youtube.txt"].filter((k) => f[k]).map((k) =>
           `<a href="${fileUrl(f[k], k.split(".").pop(), k)}">⬇ ${k}</a>`).join("")}</div>
         ${f["thumbnail.jpg"] ? `<p class="hint">থাম্বনেইল</p><img class="thumb" alt="" src="${fileUrl(f["thumbnail.jpg"], "jpg")}">` : ""}</div>`;
     }

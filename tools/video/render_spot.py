@@ -67,9 +67,11 @@ def build_script():
     short = re.sub(r'\s*\([^)]*\)', '', name).strip() or name
     # opening: the page's tagline as the hook, then the name as a beat of its own; the place follows
     intro = ([clause(S['tagline']) + '.'] if S.get('tagline') else []) + [f'This is {short}.']
-    over = first_words(S.get('overview') or [], 35)
-    hist = [x for x in first_words(S.get('history') or [], 40) if x not in over]
-    history = [f'It lies {where}.'] + ((over[:1] + hist) if hist else over)
+    # the long (wide) video tells the whole story from the page: overview, then the history paragraphs
+    over = first_words(S.get('overview') or [], 70)
+    hist = [x for x in first_words(S.get('history') or [], 170) if x not in over]
+    story = [f'It lies {where}.'] + over + hist
+    chunks = [story[i:i + 4] for i in range(0, len(story), 4)][:5]
     today = []
     if S.get('status') == 'check' and S.get('notice'):
         today += first_words([S['notice']], 40)
@@ -86,8 +88,25 @@ def build_script():
     if ga: visit.append(f'Nearest airport: {clause(ga)}.')
     end = ['This information comes from GoSpotGuide. Hours and prices can change, so check official sources before you go.',
            'Find directions, tickets and travel tips at GoSpotGuide dot com.']
-    return [['intro', intro], ['history', history or ['A heritage place in Saudi Arabia.']], ['today', today or ['Check the latest access information before you visit.']],
+    wide = [['intro', intro]] + [['history' if i == 0 else f'history{i + 1}', c] for i, c in enumerate(chunks)] + \
+           [['today', today or ['Check the latest access information before you visit.']],
             ['visit', visit or ['Check the latest visiting information before you go.']], ['end', end]]
+    # the Short (Reels / YouTube Shorts): the same opening, a few key facts, then a pointer to the full video
+    facts = [f'It lies {where}.'] + over[:1] + ([hist[0]] if hist and len(' '.join(over[:1]).split()) < 25 else [])
+    if bt: facts.append(f'The best time to visit is {clause(bt)}.')
+    return wide + [['short', facts], ['cta', ['Watch the full story on our channel, GoSpotGuide.']]]
+
+def split_script(sc):
+    """One script list holds both videos: 'short' and 'cta' scenes are the Short's own, the rest is the wide video.
+    The Short reuses the intro. Old scripts without a 'short' scene get one made from the page."""
+    keys = [k for k, _ in sc]
+    if 'short' not in keys:
+        auto = dict((k, v) for k, v in build_script())
+        sc = sc + [['short', auto['short']], ['cta', auto['cta']]]
+    wide = [x for x in sc if x[0] not in ('short', 'cta')]
+    intro = [x for x in sc if x[0] == 'intro'][:1]
+    short = intro + [x for x in sc if x[0] == 'short'] + ([x for x in sc if x[0] == 'cta'] or [['cta', ['Watch the full story on our channel, GoSpotGuide.']]])
+    return wide, short
 
 def speakable(t):
     """What the voice says (subtitles keep the page wording)."""
@@ -105,13 +124,18 @@ if A.script_only:
     print(json.dumps(script, ensure_ascii=False, indent=1)); sys.exit()
 
 VOICE = A.voice
-tts = []
-for key, sents in script:
-    seg = synth(OUT, key, [speakable(s) for s in sents], VOICE, A.speed)
-    for row, shown in zip(seg, sents): row[2] = shown
-    tts.append([key, seg])
-scenes, subs, audio, TOTAL = layout(tts, end_extra=1.5)
-print('total', round(TOTAL, 1))
+def plan(sc, tag):
+    tts = []
+    for key, sents in sc:
+        seg = synth(OUT, f'{tag}_{key}' if key in ('short', 'cta') else key, [speakable(s) for s in sents], VOICE, A.speed)
+        for row, shown in zip(seg, sents): row[2] = shown
+        tts.append([key, seg])
+    return layout(tts, end_extra=1.5)
+WIDE_SC, SHORT_SC = split_script(script)
+PLANS = {}
+if A.format in ('wide', 'both'): PLANS['wide'] = plan(WIDE_SC, 'w')
+if A.format in ('short', 'both'): PLANS['short'] = plan(SHORT_SC, 's')
+for k, v in PLANS.items(): print(k, 'total', round(v[3], 1))
 
 # ---------- visuals ----------
 media = site_media().get(A.spot, [])
@@ -267,14 +291,33 @@ def cards(d, L, y, items, t, start, step=0.5):
         y += h + 12
     return y
 
-def sc_history(L, t, dur, m):
-    img = L.kb(1, t / max(dur, 1)); L.shade(img); d = ImageDraw.Draw(img, 'RGBA')
+def sc_history(L, t, dur, m, part=0, lab=None):
+    img = L.kb(1 + part, t / max(dur, 1)); L.shade(img); d = ImageDraw.Draw(img, 'RGBA')
     a = ease((t - 0.2) / 0.6)
-    label(d, L, L.TOP, 'HISTORY' if S.get('history') else 'ABOUT', a)
+    label(d, L, L.TOP, lab or ('HISTORY' if S.get('history') else 'ABOUT'), a)
     y = block(d, L, L.TOP + 32, SHORT, F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a)
-    hl = [h for h in (S.get('highlights') or [])][:4 if not L.vert else 4]
+    allh = S.get('highlights') or []
+    hl = allh[(part * 4) % max(len(allh), 1):][:4] if allh else []
     cards(d, L, y + 18, hl, t, 1.2, step=max(0.6, (dur - 3) / max(len(hl), 1) * 0.5))
-    L.credit(d, 1); L.corner_logo(img)
+    L.credit(d, 1 + part); L.corner_logo(img)
+    return img
+
+def sc_short(L, t, dur, m): return sc_history(L, t, dur, m, 0, 'IN SHORT')
+
+def sc_cta(L, t, dur, m):
+    img = Image.new('RGB', (L.W, L.H), NAVY); d = ImageDraw.Draw(img, 'RGBA')
+    k = ease((t - 0.1) / 0.7)
+    l = L.logo_b.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * k)))
+    cy = L.H // 2
+    img.paste(l, (L.W // 2 - l.width // 2, int(cy - 210 + 20 * (1 - k))), l); d = ImageDraw.Draw(img, 'RGBA')
+    b = ease((t - 0.5) / 0.6)
+    text(d, (L.W / 2, cy - 40), 'Watch the full story', F('InterDisplay-Bold', 54 if L.vert else 50), WHITE, b, 'mm')
+    text(d, (L.W / 2, cy + 22), 'on our channel', F('InterDisplay-Bold', 54 if L.vert else 50), GOLD, b, 'mm')
+    c = ease((t - 1.1) / 0.6); f = F('Inter-Bold', 26); s_ = 'GoSpotGuide  ·  YouTube  ·  Facebook'
+    w = d.textlength(s_, font=f) + 60
+    d.rounded_rectangle((L.W / 2 - w / 2, cy + 90, L.W / 2 + w / 2, cy + 148), 29, fill=GOLD + (int(255 * c),))
+    text(d, (L.W / 2, cy + 119), s_, f, NAVY, c, 'mm')
+    text(d, (L.W / 2, cy + 200), 'gospotguide.com', F('Inter-Medium', 26), MUTED, ease((t - 1.6) / 0.6), 'mm')
     return img
 
 def sc_today(L, t, dur, m):
@@ -338,9 +381,11 @@ def sc_end(L, t, dur, m):
         y = block(d, L, y, s_, F('Inter-Regular', 20), WHITE if i == 0 else MUTED, kk, lh=28) + 8
     return img
 
-FN = {'intro': sc_intro, 'history': sc_history, 'today': sc_today, 'visit': sc_visit, 'end': sc_end}
+FN = {'intro': sc_intro, 'history': sc_history, 'today': sc_today, 'visit': sc_visit, 'end': sc_end, 'short': sc_short, 'cta': sc_cta}
+for _i in range(2, 7): FN[f'history{_i}'] = (lambda i: lambda L, t, dur, m: sc_history(L, t, dur, m, i - 1))(_i)
 
-def make_frame(L):
+def make_frame(L, P):
+    scenes, subs, _a, TOTAL = P
     def scene_at(t):
         for i, sc in enumerate(scenes):
             if sc[1] <= t < sc[2]: return i
@@ -353,7 +398,7 @@ def make_frame(L):
             img = Image.blend(img, FN.get(nk, sc_today)(L, 0, ne - ns, nm), inout((t - (e - XF)) / XF))
         if t < 0.5: img = Image.blend(Image.new('RGB', img.size), img, t / 0.5)
         if t > TOTAL - 1.0: img = Image.blend(img, Image.new('RGB', img.size), min(1, (t - (TOTAL - 1.0)) / 1.0))
-        if subs_on and k != 'intro':   # the intro already shows the tagline and name on screen
+        if subs_on and k not in ('intro', 'cta'):   # these scenes already show their words on screen
             if L.vert: draw_sub(img, t, subs, font_size=27, maxw=620, bottom=70)
             else: draw_sub(img, t, subs)
         return img
@@ -363,25 +408,29 @@ FORMATS = [('wide', (1280, 720)), ('short', (720, 1280))]
 FORMATS = [f for f in FORMATS if A.format in (f[0], 'both')]
 if A.still:
     for name, size in FORMATS:
-        fr = make_frame(Layout(*size))
+        fr = make_frame(Layout(*size), PLANS[name])
         for ts in A.still: fr(ts).save(OUT / f'still_{ts:05.1f}_{name}.jpg', quality=80)
     sys.exit()
 
-calm = 'religious' in (S.get('categories') or []) or bool(S.get('religious'))
-intro_m = scenes[0][3]
-wav = mix_audio(OUT, audio, TOTAL, scenes, booms=[scenes[0][1] + intro_m[-1]] if len(intro_m) > 1 else [], calm=calm)
-write_srt(subs, OUT / 'subtitles.srt')
+# Islamic places (mosques, religious sites): no musical instruments, only a soft ambient bed
+sacred = 'religious' in (S.get('categories') or []) or bool(re.search(r'mosque|masjid|jami', S['id'] + ' ' + S['name'], re.I))
+wavs = {}
+for name, (sc_, subs_, audio_, total_) in PLANS.items():
+    im = sc_[0][3]
+    wavs[name] = mix_audio(OUT, audio_, total_, sc_, booms=[sc_[0][1] + im[-1]] if len(im) > 1 else [], sacred=sacred, name=f'mix-{name}.wav')
+    write_srt(subs_, OUT / ('subtitles.srt' if name == 'wide' else 'subtitles-short.srt'))
+scenes = (PLANS.get('wide') or PLANS['short'])[0]
 LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today', 'visit': 'Plan your visit', 'end': 'Sources'}
 reg = REGIONS.get(S.get('region'), {}).get('name', '')
-write_youtube(OUT, f"{S['name']}, Saudi Arabia: History and Visiting Guide", f"{S['name']} in a minute #Shorts",
+write_youtube(OUT, f"{S['name']}, Saudi Arabia: History and Visiting Guide", f"{SHORT}: Saudi Arabia in a minute #Shorts",
               f"{S.get('tagline', '')} History, what the site is like today, opening hours, tickets and the best time to visit.",
-              [(sc[1], LAB.get(sc[0], sc[0])) for sc in scenes],
+              [(sc[1], LAB[sc[0]]) for sc in scenes if sc[0] in LAB],
               ['GoSpotGuide (' + URL + ')'] + (['Wikipedia'] if S.get('wiki') else []) + [l.get('label', '') for l in ((S.get('tickets') or {}).get('links') or [])[:2]]
               + sorted({credit_line(p) for p in PH}),
               [S['name'], (S.get('city') or '') + ' Saudi Arabia', reg, 'Saudi Arabia travel', 'Saudi Arabia tourism', 'Visit Saudi', 'GoSpotGuide']
               + [CATS.get(c, {}).get('label', c) for c in S.get('categories') or []],
               URL)
 for name, size in FORMATS:
-    L = Layout(*size); fr = make_frame(L)
-    fr(scenes[0][2] - 0.8, subs_on=False).save(OUT / ('thumbnail.jpg' if name == 'wide' else 'thumbnail-short.jpg'), quality=88)
-    encode(fr, size, TOTAL, wav, OUT / f'{A.spot}-{name}.mp4', name)
+    P = PLANS[name]; L = Layout(*size); fr = make_frame(L, P)
+    fr(P[0][0][2] - 0.8, subs_on=False).save(OUT / ('thumbnail.jpg' if name == 'wide' else 'thumbnail-short.jpg'), quality=88)
+    encode(fr, size, P[3], wavs[name], OUT / f'{A.spot}-{name}.mp4', name)

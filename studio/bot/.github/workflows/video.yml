@@ -76,7 +76,7 @@ jobs:
         if: steps.req.outputs.run == 'true'
         run: |
           TAG="video-$N-${{ github.run_id }}"
-          FILES=$(ls out/*.mp4 out/thumbnail*.jpg out/subtitles.srt out/youtube.txt out/youtube.json out/script.json 2>/dev/null)
+          FILES=$(ls out/*.mp4 out/thumbnail*.jpg out/subtitles*.srt out/youtube.txt out/youtube.json out/script.json 2>/dev/null)
           gh release create "$TAG" $FILES --title "ভিডিও #$N" --notes "Issue #$N" --prerelease
           U="https://github.com/${{ github.repository }}/releases/download/$TAG"
           {
