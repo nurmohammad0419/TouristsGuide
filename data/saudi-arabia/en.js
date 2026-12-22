@@ -1187,6 +1187,20 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '30–45 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Do not climb on the old walls or enter the tunnel if there is loose rock.', 'Combine with Al-Ukhaydir Fort & Haydar Well, Al-Wadi Al-Akhdar Museum and the Al-Akhdar castle and railway waypoint.']
     },
     {
+      id: 'khamisa-station', name: 'Khamisa Station (Hejaz Railway)', nativeName: 'محطة خميسة – سكة حديد الحجاز',
+      region: 'tabuk', city: 'Tabuk, Al-Akhdar', categories: ['heritage'],
+      coords: [28.05645, 37.25915],
+      tagline: 'A remote stone station of the old Hejaz Railway in the desert south-east of Tabuk.',
+      overview: ['Khamisa Station is one of the small stone stations on the old Hejaz Railway corridor in the Tabuk region. Visitor photos show cut-sandstone buildings with arched doorways, carved stone door frames and narrow window slits, now standing open in the desert behind a protective fence.'],
+      history: ['The Hejaz Railway (built 1900–1908) ran from Damascus to Madinah, largely following the old Levant Hajj caravan road. Stations along the remote desert stretches were built at regular intervals to guard the line and store water for the trains.'],
+      religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
+      highlights: ['Cut-sandstone station buildings', 'Arched doorways and carved stone door frames', 'Quiet open-air site, good for families'],
+      hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Remote desert site with no facilities; it is usually quiet, busiest on Friday mornings. Visit in daylight.' },
+      tickets: { required: false, price: 'Free (open site)', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Al-Akhdar area south-east of Tabuk, along the old Hejaz Railway corridor, about 6 km south-east of Wadi Al-Ruwaihi.', transport: 'Car or 4x4.' },
+      bestTime: 'October – April', duration: '30 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Watch for fallen stone blocks inside the buildings.', 'Combine with Wadi Al-Ruwaihi, Al-Ukhaydir Fort & Haydar Well and Al-Wadi Al-Akhdar Museum.']
+    },
+    {
       id: 'kilwa-archaeological-site', name: 'Kilwa Archaeological Site', nativeName: 'موقع كلوة الأثري',
       region: 'tabuk', city: 'Tabuk, Kilwa', categories: ['archaeology', 'religious', 'heritage'],
       status: 'check',
