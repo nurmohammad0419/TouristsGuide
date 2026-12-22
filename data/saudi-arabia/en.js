@@ -1157,6 +1157,20 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '30–45 minutes', dress: 'Comfortable clothes.', tips: ['Combine with Tabuk Castle and the Hejaz Railway Station as part of a wider pilgrim-route heritage trip.']
     },
     {
+      id: 'wadi-al-akhdar-museum', name: 'Al-Wadi Al-Akhdar Museum', nativeName: 'متحف الوادي الأخضر',
+      region: 'tabuk', city: 'Tabuk, Al-Akhdar', categories: ['heritage'],
+      coords: [28.08270, 37.15468],
+      tagline: 'A small private heritage museum of traditional everyday objects in the Al-Akhdar area south-east of Tabuk.',
+      overview: ['A small private museum in the Al-Wadi Al-Akhdar area, founded by Sultan bin Hamad Al-Atwi. It displays traditional items, such as woven Bedouin textiles, tools, lamps, coffee pots and pottery, that show everyday life and heritage in the area\'s past.'],
+      history: ['Founded by local collector Sultan bin Hamad Al-Atwi to preserve objects from the area\'s traditional way of life.'],
+      religious: null,
+      highlights: ['Bedouin weaving and traditional textiles', 'Old household items, lamps and coffee pots', 'Suitable for children'],
+      hours: { summary: 'Unconfirmed — small private museum', details: [], note: 'Call or ask locally before visiting; there is no restaurant on site.' },
+      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Al-Akhdar area south-east of Tabuk, off the Tabuk–Madinah road, a few kilometres from Al-Ukhaydir Fort.', transport: 'Car.' },
+      bestTime: 'October – April', duration: '30–45 minutes', dress: 'Casual.', tips: ['Combine with Al-Ukhaydir Fort & Haydar Well and the Al-Akhdar castle and railway waypoint nearby.']
+    },
+    {
       id: 'kilwa-archaeological-site', name: 'Kilwa Archaeological Site', nativeName: 'موقع كلوة الأثري',
       region: 'tabuk', city: 'Tabuk, Kilwa', categories: ['archaeology', 'religious', 'heritage'],
       status: 'check',
