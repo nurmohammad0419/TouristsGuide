@@ -4185,7 +4185,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'gharameel', name: 'Gharameel Nature Reserve (Rock Pillars & Stargazing)', nativeName: 'محمية الغراميل',
       region: 'madinah', city: 'AlUla', categories: ['nature'], featured: true,
-      approx: true, coords: [27.1500, 37.9800],
+      coords: [27.35862, 37.79861],
       tagline: 'Surreal sandstone pillars and one of the darkest night skies in the Middle East.',
       overview: [
         'Gharameel (Al-Gharameel) is a field of dramatic sandstone rock pillars about 60 km — roughly a 1 to 1.5-hour drive — north of AlUla, inside the Gharameel Nature Reserve.',
@@ -4212,6 +4212,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Warm layers — desert nights get very cold, especially in winter — and closed walking shoes.',
       tips: [
         'Check the moon phase: new-moon nights give the darkest skies.',
+        'There are no services on site — bring water and snacks, and arrive in the afternoon to see the rock formations in daylight before sunset.',
         'Bring a camera with a tripod for night photography.',
         'Do not climb on the pillars or touch the inscriptions.',
         'Combine with Hegra and Elephant Rock during your AlUla stay.'
