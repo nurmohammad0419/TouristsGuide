@@ -4183,6 +4183,20 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – March', duration: 'Half a day', dress: 'Hiking gear.', tips: ['Morning tours give the best chance to see wildlife.']
     },
     {
+      id: 'al-mutala-station', name: 'Al-Mutala Station, Hejaz Railway', nativeName: 'محطة المطلع – سكة حديد الحجاز',
+      region: 'madinah', city: 'AlUla', categories: ['heritage'],
+      coords: [27.15805, 37.86997],
+      tagline: 'An Ottoman Hejaz Railway station in the sandstone desert north of AlUla.',
+      overview: ['Al-Mutala Station is one of the Ottoman-era stations of the Hejaz Railway on the stretch north of AlUla. Its two-storey cut-stone station buildings stand behind a protective fence in open sandy desert, with sandstone outcrops on the horizon.'],
+      history: ['The Hejaz Railway (built 1900–1908) linked Damascus with Madinah, largely following the old Levant Hajj caravan road. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.'],
+      religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
+      highlights: ['Two-storey cut-stone station buildings', 'Open desert and sandstone scenery', 'An easy stop on the way to Gharameel'],
+      hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed desert site with no facilities; the buildings are fenced.' },
+      tickets: { required: false, price: 'Free (open site)', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'AlUla International (ULH)', road: 'North of AlUla along the old railway corridor, about 23 km south of the Gharameel rock pillars.', transport: 'Car or 4x4.' },
+      bestTime: 'October – March', duration: '20–30 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['View the buildings from outside the fence.', 'Combine with a visit to the Gharameel rock pillars.']
+    },
+    {
       id: 'gharameel', name: 'Gharameel Nature Reserve (Rock Pillars & Stargazing)', nativeName: 'محمية الغراميل',
       region: 'madinah', city: 'AlUla', categories: ['nature'], featured: true,
       coords: [27.35862, 37.79861],
