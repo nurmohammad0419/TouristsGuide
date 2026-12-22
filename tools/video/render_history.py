@@ -1,92 +1,43 @@
-"""GoSpotGuide — Saudi Arabia history explainer video.
+"""GoSpotGuide — Saudi Arabia history explainer video (YouTube 16:9 and Shorts 9:16).
 
 Usage (from the repo root):
-  bash tools/video/setup.sh                      # once: installs Piper TTS + downloads voices
-  python3 tools/video/render_history.py          # full video -> tools/video/out/
-  python3 tools/video/render_history.py still 30 90   # preview frames at 30 s and 90 s
-Options via environment: VOICE=norman|john|joe|bryce  SPEED=1.2 (higher = slower)
+  bash tools/video/setup.sh                                  # once: Piper TTS + voices
+  python3 tools/video/render_history.py                      # both formats -> tools/video/out/history/
+  python3 tools/video/render_history.py --format short --voice joe --speed 1.3
+  python3 tools/video/render_history.py --script my.json     # narration edited in Studio
+  python3 tools/video/render_history.py --still 30 90        # preview frames only
 """
-import json, math, subprocess, wave, sys, os
+import argparse, json, math, os, sys
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import (HERE, ROOT, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, RED, AMBER, F, AR, ease, inout, text, wrap, chip,
+                    subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, VOICES)
 
-W, H, FPS = 1280, 720, 24
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-D = str(HERE / 'out') + '/'
+ap = argparse.ArgumentParser()
+ap.add_argument('--format', default='both', choices=['wide', 'short', 'both'])
+ap.add_argument('--voice', default=os.environ.get('VOICE', 'norman'), choices=list(VOICES))
+ap.add_argument('--speed', default=os.environ.get('SPEED', '1.2'))
+ap.add_argument('--script', default=str(HERE / 'saudi-history.json'))
+ap.add_argument('--out', default=str(HERE / 'out' / 'history'))
+ap.add_argument('--still', nargs='*', type=float)
+A = ap.parse_args()
+VOICE = A.voice
+OUT = Path(A.out); OUT.mkdir(parents=True, exist_ok=True)
+D = str(OUT) + '/'
 P = str(ROOT / 'assets' / 'photos') + '/'
-os.makedirs(D, exist_ok=True)
-VOICE = os.environ.get('VOICE', 'norman')
-SPEED = os.environ.get('SPEED', '1.2')
-MODEL = HERE / 'voices' / f'en_US-{VOICE}-medium.onnx'
+W, H = 1280, 720          # scenes are drawn at 16:9; the Short re-arranges the same pieces into 9:16
+_ar = AR
 
-# 1) spot coordinates straight from the site data
-subprocess.run(['node', str(HERE / 'dump-spots.js'), D + 'spots.json'], check=True)
-
-# 2) narration: one wav per sentence (cached by text + voice + speed)
-script = json.load(open(HERE / 'saudi-history.json'))
-tts = []
-for key, sentences in script:
-    seg = []
-    for i, txt in enumerate(sentences):
-        f = f'tts_{key}_{i}.wav'; stamp = D + f + '.txt'; want = f'{VOICE}|{SPEED}|{txt}'
-        if not (os.path.exists(D + f) and os.path.exists(stamp) and open(stamp).read() == want):
-            subprocess.run([sys.executable, '-m', 'piper', '-m', str(MODEL), '-f', D + f, '--length-scale', SPEED, '--sentence-silence', '0.45'],
-                           input=txt.encode(), check=True, capture_output=True)
-            open(stamp, 'w').write(want)
-        w = wave.open(D + f); seg.append([f, w.getnframes() / w.getframerate(), txt])
-    tts.append([key, seg])
-FD = '/usr/share/fonts/opentype/inter/'
-_fc = {}
-def F(name, size):
-    k = (name, size)
-    if k not in _fc: _fc[k] = ImageFont.truetype(FD + name + '.otf', size)
-    return _fc[k]
-def AR(s): return F.__globals__['_ar'](s)
-_arc = {}
-def _ar(s):
-    if s not in _arc: _arc[s] = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', s)
-    return _arc[s]
-
-NAVY = (11, 18, 32); NAVY2 = (19, 29, 48); GOLD = (240, 185, 90); WHITE = (255, 255, 255); MUTED = (160, 170, 190)
-GREEN = (31, 157, 107); RED = (214, 88, 64); AMBER = (232, 140, 40)
-
-spots = {s['id']: s['c'] for s in json.load(open(D + 'spots.json'))}
+data = site_spots()
+spots = {s['id']: s['coords'] for s in data['spots']}
 def LL(id_): la, lo = spots[id_]; return (lo, la)
 
-# ---------- timeline ----------
-GAP, LEAD, TAIL = 0.55, 0.8, 0.9
-scenes = []; t = 0.0; subs = []; audio = []
-for key, seg in tts:
-    start = t; t += LEAD; marks = []
-    for f, d, txt in seg:
-        marks.append(t - start); subs.append((t, t + d, txt)); audio.append((t, f)); t += d + GAP
-    t += TAIL - GAP
-    if key == 'end': t += 2.0
-    scenes.append((key, start, t, marks))
-TOTAL = t
+script = json.load(open(A.script, encoding='utf-8'))
+tts = [[key, synth(OUT, key, sentences, VOICE, A.speed)] for key, sentences in script]
+scenes, subs, audio, TOTAL = layout(tts)
 print('total', round(TOTAL, 1))
-
-def ease(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
-def inout(x): x = min(max(x, 0), 1); return x * x * (3 - 2 * x)
-
-def text(d, xy, s, font, fill, a=1.0, anchor='la'):
-    if a <= 0: return
-    d.text(xy, s, font=font, fill=fill + (int(255 * min(a, 1)),), anchor=anchor)
-
-def wrap(d, s, font, maxw):
-    out, cur = [], ''
-    for w_ in s.split():
-        if cur and d.textlength(cur + ' ' + w_, font=font) > maxw: out.append(cur); cur = w_
-        else: cur = (cur + ' ' + w_).strip()
-    return out + [cur]
-
-def chip(d, x, y, s, font, a, bg=GOLD, fg=NAVY, pad=(16, 8)):
-    w = d.textlength(s, font=font); h = font.size + pad[1] * 2
-    d.rounded_rectangle((x, y, x + w + pad[0] * 2, y + h), radius=h // 2, fill=bg + (int(255 * a),))
-    d.text((x + pad[0], y + h / 2), s, font=font, fill=fg + (int(255 * a),), anchor='lm')
-    return w + pad[0] * 2
 
 # ---------- map ----------
 geo = json.load(open(HERE / 'sau.geo.json'))['features'][0]['geometry']['coordinates'][0]
@@ -189,7 +140,10 @@ def put_logo(img, l, xy, a):
 TL = ['1727', '1818', '1902', '1913–25', '1932', '1938', '2008', '2017', '2019', '2030']
 TLX = [90 + i * (1110 / (len(TL) - 1)) for i in range(len(TL))]
 SCENE_TL = {'y1727': 0, 'y1818': 1, 'y1902': 2, 'unify': 3, 'y1932': 4, 'y1938': 5, 'unesco': 6, 'modern': 7, 'today': 9}
-def timeline(img, pos, a):
+TL_STATE = {'draw': True, 'pos': 0, 'a': 0}
+def timeline(img, pos, a, force=False):
+    if not TL_STATE['draw'] and not force:
+        TL_STATE['pos'], TL_STATE['a'] = pos, a; return
     if a <= 0: return
     d = ImageDraw.Draw(img, 'RGBA'); y = 50
     d.line((TLX[0], y, TLX[-1], y), fill=(255, 255, 255, int(60 * a)), width=2)
@@ -448,58 +402,112 @@ def sc_end(t, dur, m):
 FN = {'title': sc_title, 'ancient': sc_ancient, 'y1727': sc_1727, 'y1818': sc_1818, 'y1902': sc_1902, 'unify': sc_unify, 'y1932': sc_1932,
       'y1938': sc_1938, 'unesco': sc_unesco, 'modern': sc_modern, 'today': sc_today, 'end': sc_end}
 
-def subtitle(img, t):
-    for s, e, txt in subs:
-        if s - 0.1 <= t <= e + 0.3:
-            a = min(1, (t - s + 0.1) / 0.2, (e + 0.3 - t) / 0.2)
-            d = ImageDraw.Draw(img, 'RGBA'); f = F('Inter-Medium', 26)
-            lines = wrap(d, txt, f, 1000); lh = 36; y0 = H - 34 - lh * len(lines)
-            wmax = max(d.textlength(l, font=f) for l in lines)
-            d.rounded_rectangle((W / 2 - wmax / 2 - 18, y0 - 10, W / 2 + wmax / 2 + 18, y0 + lh * len(lines) + 4), 10, fill=(0, 0, 0, int(165 * a)))
-            for i, l in enumerate(lines): text(d, (W / 2, y0 + i * lh), l, f, WHITE, a, 'ma')
+# ---------- 16:9 frame ----------
+def scene_at(t):
+    for i, sc in enumerate(scenes):
+        if sc[1] <= t < sc[2]: return i
+    return len(scenes) - 1
 
-def frame(t):
-    img = None
-    for i, (k, s, e, m) in enumerate(scenes):
-        if s <= t < e:
-            img = FN[k](t - s, e - s, m); XF = 0.5
-            if i + 1 < len(scenes) and t > e - XF:
-                nk, ns, ne, nm = scenes[i + 1]
-                img = Image.blend(img, FN[nk](0, ne - ns, nm), inout((t - (e - XF)) / XF))
-            break
-    if img is None: k, s, e, m = scenes[-1]; img = FN[k](e - s, e - s, m)
-    if t < 0.5: img = Image.blend(Image.new('RGB', (W, H)), img, t / 0.5)
-    if t > TOTAL - 1.0: img = Image.blend(img, Image.new('RGB', (W, H)), (t - (TOTAL - 1.0)) / 1.0)
-    subtitle(img, t)
+def fades(img, t):
+    size = img.size
+    if t < 0.5: img = Image.blend(Image.new('RGB', size), img, t / 0.5)
+    if t > TOTAL - 1.0: img = Image.blend(img, Image.new('RGB', size), min(1, (t - (TOTAL - 1.0)) / 1.0))
     return img
 
-# ---------- audio ----------
-SR = 22050; N = int(TOTAL * SR) + SR
-voice = np.zeros(N, np.float32)
-for st, f in audio:
-    w = wave.open(D + f); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
-    i = int(st * SR); voice[i:i + len(x)] += x
-pk = np.abs(voice).max(); voice *= 0.89 / pk
-tt = np.arange(N) / SR; pad = np.zeros(N, np.float32)
-chords = [[110, 164.8, 220, 277.2], [98, 146.8, 196, 246.9], [87.3, 130.8, 174.6, 220], [98, 146.8, 196, 293.7]]
-seg = 8.0
-for ci in range(int(TOTAL / seg) + 2):
-    ch = chords[ci % 4]; s0 = ci * seg
-    env = np.clip(1 - np.abs((tt - s0 - seg / 2) / (seg * 0.75)), 0, 1) ** 1.5
-    for fr in ch: pad += env * (np.sin(2 * np.pi * fr * tt) + 0.3 * np.sin(2 * np.pi * fr * 2.003 * tt)) / len(ch)
-fade = np.clip(np.minimum(tt / 2.0, (TOTAL - tt) / 2.0), 0, 1)
-mix = np.clip(voice + pad * 0.04 * fade, -1, 1)
-w = wave.open(D + 'mix.wav', 'w'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes()); w.close()
+def render_at(t, fn):
+    """fn(key, local_t, dur, marks) → image; handles the cross-fade between scenes."""
+    i = scene_at(t); k, s, e, m = scenes[i]
+    img = fn(k, min(t - s, e - s), e - s, m); XF = 0.5
+    if i + 1 < len(scenes) and t > e - XF:
+        nk, ns, ne, nm = scenes[i + 1]
+        img = Image.blend(img, fn(nk, 0, ne - ns, nm), inout((t - (e - XF)) / XF))
+    return img
 
-if len(sys.argv) > 1 and sys.argv[1] == 'still':
-    for ts in map(float, sys.argv[2:]): frame(ts).save(D + f'still_{ts:05.1f}.jpg', quality=80)
+def wide_scene(k, t, dur, m):
+    TL_STATE['draw'] = True
+    return FN[k](t, dur, m)
+
+def frame_wide(t, subs_on=True):
+    img = fades(render_at(t, wide_scene), t)
+    if subs_on: draw_sub(img, t, subs)
+    return img
+
+# ---------- 9:16 frame (same scenes, re-arranged) ----------
+VW, VH = 720, 1280
+TLXV = [50 + i * (620 / (len(TL) - 1)) for i in range(len(TL))]
+def timeline_v(img, pos, a):
+    if a <= 0: return
+    d = ImageDraw.Draw(img, 'RGBA'); y = 56
+    d.line((TLXV[0], y, TLXV[-1], y), fill=(255, 255, 255, int(60 * a)), width=2)
+    d.line((TLXV[0], y, TLXV[0] + (TLXV[-1] - TLXV[0]) * pos / (len(TL) - 1), y), fill=GOLD + (int(255 * a),), width=3)
+    for i, (x, lab) in enumerate(zip(TLXV, TL)):
+        on = i <= pos + 0.01
+        d.ellipse((x - 4, y - 4, x + 4, y + 4), fill=(GOLD if on else (90, 100, 120)) + (int(255 * a),))
+        text(d, (x, y + 12), lab.replace('1913–25', '1913–'), F('Inter-SemiBold' if on else 'Inter-Regular', 12), WHITE if on else MUTED, a * (1 if on else 0.8), 'ma')
+    cx = TLXV[0] + (TLXV[-1] - TLXV[0]) * pos / (len(TL) - 1)
+    d.ellipse((cx - 8, y - 8, cx + 8, y + 8), outline=GOLD + (int(255 * a),), width=3)
+
+def sc_end_v(t, dur, m):
+    img = Image.new('RGB', (VW, VH), NAVY); d = ImageDraw.Draw(img, 'RGBA')
+    k = ease((t - 0.2) / 0.8)
+    put_logo(img, logo_b, (60, int(170 + 20 * (1 - k))), k)
+    text(d, (60, 270), 'gospotguide.com', F('InterDisplay-Bold', 54), GOLD, k)
+    text(d, (60, 340), 'Explore Saudi Arabia,', F('Inter-Medium', 28), WHITE, k)
+    text(d, (60, 378), 'one place at a time', F('Inter-Medium', 28), WHITE, k)
+    a = ease((t - 0.8) / 0.6)
+    text(d, (60, 480), 'SOURCES', F('Inter-Bold', 20), GOLD, a)
+    src = ['GoSpotGuide: Saudi Arabia country & province pages', 'Compiled from public sources incl. Wikipedia, UNESCO World Heritage Centre and the Saudi Tourism Authority (VisitSaudi)',
+           'Photos via Wikimedia Commons: Radosław Botev (CC BY 3.0 PL), Francisco Anzola (CC BY 2.0), Richard Mortel (CC BY 2.0)', 'Map: Natural Earth (public domain)',
+           f'Voice: Piper TTS, en_US-{VOICE} ({VOICES[VOICE]})']
+    y = 520
+    for i, s_ in enumerate(src):
+        kk = ease((t - 1.0 - i * 0.3) / 0.5)
+        for ln in wrap(d, s_, F('Inter-Regular', 21), 600):
+            text(d, (60, y), ln, F('Inter-Regular', 21), WHITE if i == 0 else MUTED, kk); y += 30
+        y += 14
+    return img
+
+def short_scene(k, t, dur, m):
+    if k == 'end': return sc_end_v(t, dur, m)
+    TL_STATE['draw'] = False; TL_STATE['a'] = 0
+    w = FN[k](t, dur, m)
+    v = Image.new('RGB', (VW, VH), NAVY)
+    mp = w.crop((640, 95, 1240, 615)).resize((646, 560), Image.LANCZOS); v.paste(mp, (37, 96))
+    lp = w.crop((40, 100, 644, 650)).resize((544, 495), Image.LANCZOS); v.paste(lp, (70, 785))
+    timeline_v(v, TL_STATE['pos'], TL_STATE['a'])
+    return v
+
+def frame_short(t, subs_on=True):
+    img = fades(render_at(t, short_scene), t)
+    if subs_on: draw_sub(img, t, subs, font_size=27, maxw=620, center_y=1170 if scenes[scene_at(t)][0] == 'end' else 722)
+    return img
+
+# ---------- outputs ----------
+if A.still:
+    for ts in A.still:
+        frame_wide(ts).save(OUT / f'still_{ts:05.1f}.jpg', quality=80)
+        frame_short(ts).save(OUT / f'still_{ts:05.1f}_short.jpg', quality=80)
     sys.exit()
-out = D + 'gospotguide-saudi-history.mp4'
-ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                       '-i', D + 'mix.wav', '-c:v', 'libx264', '-preset', 'slow', '-crf', '28', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
-                       '-c:a', 'aac', '-b:a', '80k', '-ar', '44100', '-shortest', out], stdin=subprocess.PIPE)
-n = int(TOTAL * FPS)
-for i in range(n):
-    ff.stdin.write(frame(i / FPS).tobytes())
-    if i % 480 == 0: print(i, '/', n, flush=True)
-ff.stdin.close(); ff.wait(); print('done', out)
+
+wav = mix_audio(OUT, audio, TOTAL)
+write_srt(subs, OUT / 'subtitles.srt')
+LABELS = {'title': 'Intro', 'ancient': 'Before the Kingdom', 'y1727': '1727: The First Saudi State', 'y1818': '1818: Diriyah destroyed',
+          'y1902': '1902: Masmak Fort recaptured', 'unify': '1913–1925: Uniting the regions', 'y1932': '1932: Kingdom of Saudi Arabia',
+          'y1938': '1938: Oil discovered', 'unesco': 'UNESCO World Heritage Sites', 'modern': 'NEOM and the tourist eVisa',
+          'today': 'Vision 2030 today', 'end': 'Sources'}
+write_youtube(OUT, 'The History of Saudi Arabia: From the First Saudi State to Today',
+              "Saudi Arabia's History, 1727 to Today #Shorts",
+              'How Saudi Arabia came to be: the first Saudi state in Diriyah, the recapture of Riyadh, the unification of the regions, '
+              'the 1932 proclamation, the discovery of oil and the heritage sites you can visit today.',
+              [(sc[1], LABELS.get(sc[0], sc[0])) for sc in scenes],
+              ['GoSpotGuide (gospotguide.com/saudi-arabia/)', 'Wikipedia', 'UNESCO World Heritage Centre', 'Saudi Tourism Authority (VisitSaudi)',
+               'Photos: Wikimedia Commons (CC BY), map: Natural Earth (public domain)'],
+              ['Saudi Arabia', 'Saudi history', 'History of Saudi Arabia', 'Diriyah', 'Saudi National Day', 'Founding Day', 'Masmak Fort',
+               'Hegra', 'UNESCO Saudi Arabia', 'Saudi Arabia travel', 'Vision 2030', 'GoSpotGuide'],
+              'https://gospotguide.com/saudi-arabia/')
+title_t = scenes[0][2] - 0.8
+frame_wide(title_t, subs_on=False).save(OUT / 'thumbnail.jpg', quality=88)
+if A.format in ('wide', 'both'): encode(frame_wide, (W, H), TOTAL, wav, OUT / 'saudi-history-wide.mp4', 'wide')
+if A.format in ('short', 'both'):
+    frame_short(title_t, subs_on=False).save(OUT / 'thumbnail-short.jpg', quality=88)
+    encode(frame_short, (VW, VH), TOTAL, wav, OUT / 'saudi-history-short.mp4', 'short')
