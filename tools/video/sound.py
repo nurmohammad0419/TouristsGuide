@@ -10,6 +10,7 @@ slowly breathing ambient air bed and gentle transitions.
 import hashlib
 import numpy as np, soundfile as sf
 from pathlib import Path
+import pronounce
 
 HERE = Path(__file__).resolve().parent
 SR = 24000
@@ -35,7 +36,8 @@ def tts(text, voice, speed):
         _kokoro = Kokoro(str(m), str(v))
     vid, lang = VOICES[voice_key(voice)]
     rate = min(max(1.08 / float(speed), 0.6), 1.3)
-    a, _ = _kokoro.create(text, voice=vid, speed=rate, lang=lang)
+    ph = pronounce.phonemes(text, lang, _kokoro.tokenizer.phonemize)   # names and abbreviations said correctly
+    a, _ = _kokoro.create(ph, voice=vid, speed=rate, lang=lang, is_phonemes=True)
     nz = np.where(np.abs(a) > 0.01)[0]
     if len(nz): a = a[max(nz[0] - 240, 0): nz[-1] + 480]
     return a.astype(np.float32)

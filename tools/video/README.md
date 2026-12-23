@@ -29,6 +29,7 @@ Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and 
 - `render_spot.py`: a spot video, narration built from the spot's own fields (overview, history, hours,
   status notice, tickets, best time, duration, airport). Spots marked "check" say so. Spots with no usable photo
   get an animated map instead.
+- `pronounce.py`: how names and abbreviations are said (UNESCO, CE, Tabuk...). To fix a word, add it to `LEX` in IPA; `names.txt` lists the site's Arabic names, read from their spelling. Check with `python3 tools/video/pronounce.py "a sentence"`. Subtitles keep the normal spelling.
 - Only changed sentences are re-voiced (cached in the out folder).
 - `sau.geo.json`: Saudi Arabia outline, from Natural Earth (public domain) via the world.geo.json project.
 

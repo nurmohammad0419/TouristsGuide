@@ -131,7 +131,7 @@ def synth(out_dir, key, sentences, voice, speed):
     import soundfile as sf
     voice = sound.voice_key(voice); seg = []
     for i, txt in enumerate(sentences):
-        f = f'tts_{key}_{i}.wav'; stamp = out_dir / (f + '.txt'); want = f'kokoro|{voice}|{speed}|{txt}'
+        f = f'tts_{key}_{i}.wav'; stamp = out_dir / (f + '.txt'); want = f'kokoro2|{voice}|{speed}|{txt}'
         if not ((out_dir / f).exists() and stamp.exists() and stamp.read_text() == want):
             sf.write(str(out_dir / f), sound.tts(txt, voice, speed), sound.SR, subtype='PCM_16')
             stamp.write_text(want)
