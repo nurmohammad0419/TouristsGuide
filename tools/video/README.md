@@ -29,6 +29,12 @@ Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and 
 - `render_spot.py`: a spot video, narration built from the spot's own fields (overview, history, hours,
   status notice, tickets, best time, duration, airport). Spots marked "check" say so. Spots with no usable photo
   get an animated map instead.
+- `film.py`: the documentary look of spot videos: the map flight on "It lies in ...", each date in the history as large type on a timeline
+  in true order (never for dates the text calls disputed), chapter transitions (blown sand, a light sweep for the practical part, a dip to dark before
+  the end, plain dissolves inside a chapter) and drifting dust.
+- `sfx.py`: sound effects laid on those moments (held breath and deep hit on the name, date knock, pin, card tick, sand, moving air, a far steam engine at
+  Hejaz Railway stations) and the air of the place (desert wind, sea waves, city hum). Islamic places get only soft moving air.
+- The mix is stereo and brought to -14 LUFS, the level YouTube plays at.
 - `pronounce.py`: how names and abbreviations are said (UNESCO, CE, Tabuk...). To fix a word, add it to `LEX` in IPA; `names.txt` lists the site's Arabic names, read from their spelling. Check with `python3 tools/video/pronounce.py "a sentence"`. Subtitles keep the normal spelling.
 - Only changed sentences are re-voiced (cached in the out folder).
 - `sau.geo.json`: Saudi Arabia outline, from Natural Earth (public domain) via the world.geo.json project.

@@ -150,7 +150,7 @@ def layout(tts, gap=0.7, lead=0.9, tail=1.0, end_extra=2.5):
         scenes.append((key, start, t, marks))
     return scenes, subs, audio, t
 
-def mix_audio(out_dir, audio, total, scenes=None, booms=(), hits=(), sacred=False, name='mix.wav', seed=None, categories=()):
+def mix_audio(out_dir, audio, total, scenes=None, booms=(), hits=(), sacred=False, name='mix.wav', seed=None, categories=(), **film):
     """Voice + original soundtrack (sound.py), music ducked under the voice. Writes mix.wav."""
     import soundfile as sf
     segs = []
@@ -159,7 +159,7 @@ def mix_audio(out_dir, audio, total, scenes=None, booms=(), hits=(), sacred=Fals
         if sr != sound.SR: raise SystemExit(f'unexpected sample rate in {f}')
         segs.append((st, x))
     starts = [sc[1] for sc in scenes] if scenes else [0.0]
-    bed = sound.soundtrack(total, starts, booms=booms, hits=hits, sacred=sacred, seed=seed, categories=categories)
+    bed = sound.soundtrack(total, starts, booms=booms, hits=hits, sacred=sacred, seed=seed, categories=categories, **film)
     return sound.mix(out_dir / name, segs, total, bed)
 
 def encode(frame_fn, size, total, wav, out, label=''):

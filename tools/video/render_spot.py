@@ -12,12 +12,14 @@ public domain / CC0, CC BY and CC BY-SA, credited on screen) and, with --media D
 """
 import argparse, json, math, os, re, subprocess, sys, tempfile
 from pathlib import Path
+import numpy as np
 from PIL import Image, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, site_media,
                     safe_photos, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
 from sound import VOICE_NOTE
+import film
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--spot', required=True)
@@ -177,6 +179,54 @@ if A.format in ('wide', 'both'): PLANS['wide'] = plan(WIDE_SC, 'w')
 if A.format in ('short', 'both'): PLANS['short'] = plan(SHORT_SC, 's')
 for k, v in PLANS.items(): print(k, 'total', round(v[3], 1))
 
+# Islamic places (mosques, cemeteries, Hajj and miqat sites, places of the Prophet's life): no musical instruments, only
+# a soft ambient bed. Ruins, forts, old wells and pilgrim-road stations that the site also files under "religious" get music.
+MUSIC_OK = {'maghaer-shuaib', 'al-ukhdood', 'tabuk-castle', 'kilwa-archaeological-site', 'marid-castle', 'darb-zubaydah', 'fayd',
+            'al-thulaimah-pool', 'al-shahuf-station', 'dariyah-archaeological-complex', 'baqaa-darb-zubaydah', 'sumairah-darb-zubaydah',
+            'bir-al-saidani-al-bad', 'maqna', 'tayeb-ism', 'afif-heritage-landmarks', 'madinah-dates-market'}
+sacred = S['id'] not in MUSIC_OK and ('religious' in (S.get('categories') or []) or bool(re.search(r'mosque|masjid|jami', S['id'] + ' ' + S['name'], re.I)))
+
+# ---------- the film plan: map flight, dates, chapter changes and their sounds ----------
+_id = (S['id'] + ' ' + S['name']).lower(); _cats = set(S.get('categories') or [])
+_story = ' '.join((S.get('overview') or []) + (S.get('history') or []))
+PLACE = 'coast' if 'coast' in _cats else 'city' if ('modern' in _cats and 'nature' not in _cats) or re.search(r'museum|souq|souk|market|palace|street|tower', _id) else 'desert'
+TRAIN = 'hejaz railway' in (_id + ' ' + _story).lower() and re.search(r'station|railway', _id) and 'darb' not in _id
+def film_plan(name, P, texts):
+    """Works out, from the finished narration, when the map flies, when each date lands and which sounds go with the picture."""
+    scenes, subs, _a, total = P; cues, days, fly, calm = [], {}, None, []
+    im = scenes[0][3]; named = scenes[0][1] + im[-1] - 0.15 if len(im) > 1 else None
+    if named: cues += [(named, 'riser'), (named, 'impact')]
+    if TRAIN: cues.append((0.4, 'train'))
+    for n, (key, s, e, m) in enumerate(scenes):
+        tx = texts.get(key) or []
+        if n: k = film.transition_to(key, sacred); cues.append((s - film.XF[k] / 2, 'sweep' if k == 'dip' else k))
+        if fly is None and S.get('coords'):
+            i = next((i for i, x in enumerate(tx[:len(m)]) if x.startswith('It lies ')), None)
+            if i is not None:
+                a = s if i == 0 else s + m[i] - 0.45; b = s + m[i + 1] - 0.25 if i + 1 < len(m) else e
+                if b - a >= 2.4:
+                    fly = (a, b); cues.append((a + min(2.8, (b - a) * 0.62) * 0.9, 'pin'))
+                    if i: cues.append((a + 0.2, 'soft'))
+        if key.startswith('history'):
+            got = []
+            for i, x in enumerate(tx[:len(m)]):
+                said = (m[i + 1] - 0.7 if i + 1 < len(m) else e - s - 1.0) - m[i]
+                got += [(m[i] + said * pos - 0.1, m[i] + said + 0.5, lab, v) for lab, pos, v in film.dates(x)]
+            keep = []                                  # each date gets time to be read
+            for g in got:
+                if keep and g[0] - keep[-1][0] < 1.3: continue
+                keep.append(g)
+            days[key] = [(a, min(max(b, a + 2.4), keep[i + 1][0] if i + 1 < len(keep) else e - s - 0.3), lab, v) for i, (a, b, lab, v) in enumerate(keep)]
+            cues += [(s + a, 'year') for a, *_ in days[key]]
+        if key == 'see': cues += [(s + x - 0.1, 'tick') for x in m[1:]]
+        if key in ('visit', 'next'): cues += [(s + x - 0.1, 'tick') for x in m]
+        if key in ('today', 'visit', 'next', 'end'): calm.append((s, e))
+    return {'cues': cues, 'dates': days, 'fly': fly, 'named': named, 'calm': calm}
+def plan_texts(sc): return {k_: v_ for k_, v_ in sc}
+FILM = {k_: film_plan(k_, v_, plan_texts(WIDE_SC if k_ == 'wide' else SHORT_SC)) for k_, v_ in PLANS.items()}
+
+for k_, f_ in FILM.items(): print(k_, 'map', f_['fly'] and [round(x, 1) for x in f_['fly']], 'place', PLACE, 'sacred', sacred, '| sounds', ' '.join(f'{k}@{t:.1f}' for t, k in sorted(f_['cues'])))
+
 # ---------- visuals ----------
 media = all_media.get(A.spot, [])
 PH = safe_photos(media, sharealike=True)
@@ -207,19 +257,24 @@ if A.media:
     own = [u[i] for i in range(max(map(len, ups), default=0)) for u in ups if i < len(u)]
     PH = [x for i in range(max(len(own), len(PH))) for x in own[i:i + 1] + PH[i:i + 1]]
 
-def slides(P):
+def slides(P, fly=None):
     """Which picture is on screen when: [(start, end, index)], running across the scenes that show pictures.
-    Each photo stays 4.5-8 s and every picture gets its turn before any repeats."""
+    Each photo stays 4.5-8 s and every picture gets its turn before any repeats. A new chapter opens on a new picture,
+    and no picture is spent under the map."""
     end = next((sc[1] for sc in P[0] if sc[0] in ('visit', 'next', 'end', 'cta')), P[3])
     stills = [m_ for m_ in PH if 'clip' not in m_]
     hold = min(5.0 if len(stills) >= 5 else 8.0, max(4.5, (end - sum(m_.get('clip', 0) for m_ in PH)) / max(1, len(stills))))
+    stops = sorted([sc[1] for sc in P[0][1:] if not re.fullmatch(r'history\d+', sc[0]) and sc[1] < end] + ([fly[0]] if fly else []))
     out, t, i = [], 0.0, 0
     while PH and t < end - 0.01:
         n = i % len(PH); e = min(end, t + PH[n].get('clip', hold))
         if end - e < 2: e = end
+        nx = next((x for x in stops if x > t + 0.05), None)
+        if nx is not None and (e > nx or (e > nx - 2.5 and 'clip' not in PH[n])): e = nx     # a clip never freezes to fill time
         out.append((t, e, n)); t = e; i += 1
+        if fly and abs(t - fly[0]) < 0.05: t = min(end, fly[1] - 0.7)
     return out
-SLIDES = {k_: slides(v_) for k_, v_ in PLANS.items()}
+SLIDES = {k_: slides(v_, FILM[k_]['fly']) for k_, v_ in PLANS.items()}
 USED = [PH[i] for i in sorted({n for sl in SLIDES.values() for _, _, n in sl})]
 print('pictures:', len(PH), 'shown:', {k_: len({n for _, _, n in sl}) for k_, sl in SLIDES.items()})
 TEXT = dict(script); TEXT.update(SHORT_SC)
@@ -233,7 +288,8 @@ def logo_h(h):
 def lw(im): return im.width / K
 
 class Layout:
-    def __init__(self, W, H, sl=()):
+    def __init__(self, W, H, sl=(), plan=None):
+        self.film = plan or {}; self.key = ''
         self.W, self.H = W, H; self.vert = H > W; self.slides = list(sl); self.now = 0.0
         self.LX = 60 if self.vert else 80
         self.MAXW = W - 120 if self.vert else 640
@@ -260,6 +316,7 @@ class Layout:
         self.grad = Image.composite(Image.new('RGB', (W, H), NAVY), Image.new('RGB', (W, H), (0, 0, 0)), g)
         self.grad = self.grad.resize((px(W), px(H)), Image.BILINEAR); g = g.resize((px(W), px(H)), Image.BILINEAR)
         self.gmask = g
+        self.starts = set()
         self.logo_s = logo_h(28); self.logo_b = logo_h(64 if self.vert else 70)
         # mini map
         mw = 200 if self.vert else 220
@@ -307,7 +364,10 @@ class Layout:
         W, H = self.W, self.H
         if self.slides:
             i = self.slide(); img = self.picture(i); s, e, _ = self.slides[i]
-            if i + 1 < len(self.slides) and self.now > e - 0.6: img = Image.blend(img, self.picture(i + 1), inout((self.now - e + 0.6) / 0.6))
+            nxt = self.slides[i + 1][0] if i + 1 < len(self.slides) else None
+            if nxt is not None and nxt - e < 0.05 and self.now > e - 0.7 and not any(abs(e - x) < 0.05 for x in self.starts):
+                q = (self.now - e + 0.7) / 0.7; img = Image.blend(self.picture(i, 0.05 * q * q), self.picture(i + 1), inout(q))   # leans in, then gives way
+            if PLACE == 'desert' and not sacred: film.dust(img, W, H, self.now)
             return img
         if not self.slides:
             if not hasattr(self, '_map'): self._map = self.map_bg()
@@ -315,17 +375,24 @@ class Layout:
             cw, ch = px(W) / z, px(H) / z; cx, cy = im.width / 2, im.height / 2
             return im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
 
-    def picture(self, i):
+    def picture(self, i, lean=0.0):
         W, H = self.W, self.H; s, e, idx = self.slides[i]
         if idx in self.clips:
             fr = self.clips[idx]; return Image.open(fr[min(len(fr) - 1, max(0, int((self.now - s) * FPS)))]).convert('RGB')
         im = self.photos[idx]; p = min(1, max(0, (self.now - s + 0.6) / (e - s + 0.6)))
         # the second time round a photo comes back as a closer shot, so it feels like a new one
-        z, hy = (1.50 - 0.12 * p, (-0.08, 0.06)[i // len(PH) // 2 % 2]) if i // len(PH) % 2 else (1.02 + 0.12 * p, 0)
+        z, hy = (1.50 - 0.12 * p, (-0.08, 0.06)[i // len(PH) // 2 % 2]) if i // len(PH) % 2 else ((1.02 + 0.12 * p) if i % 4 < 2 else (1.14 - 0.10 * p), 0)
+        z += lean                                      # camera moves take turns: in, in, pull back, rise
         cw, ch = im.width / 1.18 / z * 1.0, im.height / 1.18 / z
-        dx = (0.04 if i % 2 else -0.04) * im.width * (p - .5)
+        dx = (0, 0.05, -0.05, 0)[i % 4] * im.width * (p - .5); hy += (-0.02, 0, 0, 0.05)[i % 4] * (0.5 - p)
         cx, cy = im.width / 2 + dx, im.height / 2 + hy * im.height
         return im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+
+    def shade_bottom(self, img):
+        if not hasattr(self, '_sb'):
+            c = np.clip((np.arange(px(self.H)) / px(self.H) - 0.50) / 0.14, 0, 1) * 235
+            self._sb = Image.fromarray(np.repeat(c[:, None], px(self.W), 1).astype('uint8'))
+        img.paste(NAVY, (0, 0) + img.size, self._sb)
 
     def shade(self, img):
         img.paste(self.grad, (0, 0), self.gmask)
@@ -360,6 +427,7 @@ class Layout:
 
 def label(d, L, y, s, a):
     text(d, (L.LX, y), s, F('Inter-Bold', 18 if not L.vert else 20), GOLD, a)
+    if a > 0: d.rectangle((L.LX, y - 14, L.LX + 64 * a, y - 11), fill=GOLD + (int(255 * a),))
 
 def block(d, L, y, s, font, fill, a, maxw=None, lh=None):
     lh = lh or int(font.size * 1.28)
@@ -368,8 +436,10 @@ def block(d, L, y, s, font, fill, a, maxw=None, lh=None):
     return y
 
 def sc_intro(L, t, dur, m):
-    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
-    a = ease((t - 0.3) / 0.8)
+    img = L.kb(t / max(dur, 1)); L.shade(img)
+    fl = t - ((m[-1] - 0.15) if len(m) > 1 else 99)
+    if 0 <= fl < 0.45 and not sacred: img = Image.blend(img, Image.new('RGB', img.size, (255, 244, 222)), 0.20 * (1 - fl / 0.45) ** 2)   # the light lifts as the name lands
+    d = SD(img); a = ease((t - 0.3) / 0.8)
     reg = REGIONS.get(S.get('region'), {}).get('name', '')
     chip(d, L.LX, L.TOP + 20 * (1 - a), (S.get('city') or reg).upper()[:40] + ('  ·  ' + reg.upper() if S.get('city') and reg and S.get('city') not in reg else ''),
          F('Inter-Bold', 16 if not L.vert else 18), a)
@@ -416,7 +486,15 @@ def sc_history(L, t, dur, m, part=0, lab=None):
     allh = S.get('highlights') or []
     hl = allh[(part * 4) % max(len(allh), 1):][:4] if allh else []
     if 'see' in TEXT: hl = []      # the highlights have a scene of their own
-    cards(d, L, y + 18, hl, t, 1.2, step=max(0.6, (dur - 3) / max(len(hl), 1) * 0.5))
+    if not L.film.get('dates', {}).get(L.key): cards(d, L, y + 18, hl, t, 1.2, step=max(0.6, (dur - 3) / max(len(hl), 1) * 0.5))
+    every = [x for v_ in L.film.get('dates', {}).values() for x in v_]; before = []
+    for k_, v_ in L.film.get('dates', {}).items():
+        if k_ == L.key: break
+        before += [x[3] for x in v_]
+    for a0, a1, lab_, val in L.film.get('dates', {}).get(L.key, []):
+        if t < a0: break
+        before.append(val)
+        if t < a1 + 0.35: film.draw_date(d, L, y + 14, lab_, ease((t - a0) / 0.55), max(0, (t - a1) / 0.35), before, [x[3] for x in every], val)
     L.credit(d); L.corner_logo(img)
     return img
 
@@ -540,18 +618,38 @@ def sc_end(L, t, dur, m):
 FN = {'intro': sc_intro, 'history': sc_history, 'today': sc_today, 'visit': sc_visit, 'see': sc_see, 'next': sc_next, 'end': sc_end, 'short': sc_short, 'cta': sc_cta}
 for _i in range(2, 7): FN[f'history{_i}'] = (lambda i: lambda L, t, dur, m: sc_history(L, t, dur, m, i - 1))(_i)
 
+OTHERS = [x['coords'] for x in data['spots'] if x['id'] != A.spot and x.get('coords')]
+def where_lines():
+    reg = REGIONS.get(S.get('region'), {}).get('name', ''); city = S.get('city') or reg
+    big = re.sub(r'\s*\([^)]*\)', '', city); big = big[:1].upper() + big[1:]
+    la, lo = S['coords']; small = 'Map location is approximate' if S.get('approx') else f'{abs(la):.2f}° N   {abs(lo):.2f}° E'
+    return ('WHERE IT LIES', big, (reg + ', Saudi Arabia') if reg and reg not in big else 'Saudi Arabia', small)
+
 def make_frame(L, P):
-    scenes, subs, _a, TOTAL = P
+    scenes, subs, _a, TOTAL = P; fly = L.film.get('fly')
+    L.starts = {sc[1] for sc in scenes[1:] if film.transition_to(sc[0], sacred) in ('sand', 'sweep', 'dip')}
     def scene_at(t):
         for i, sc in enumerate(scenes):
             if sc[1] <= t < sc[2]: return i
         return len(scenes) - 1
+    def draw(i, t, now):
+        """Scene i at its own time t; now = the moment of the film (which picture is up)."""
+        k, s, e, m = scenes[i]; L.now = now; L.key = k
+        if fly and fly[0] <= now < fly[1]:
+            u = now - fly[0]; span = fly[1] - fly[0]
+            im = film.map_flight(L, u, min(2.8, span * 0.62), geo, (LON0, LON1, LAT0, LAT1), S['coords'], OTHERS, where_lines())
+            L.corner_logo(im)
+            edge = min(1, (fly[1] - now) / 0.6) if fly[1] < e - 0.05 else 1        # in and out inside a scene: a dissolve
+            if fly[0] > s + 0.05: edge = min(edge, u / 0.5)
+            if edge >= 1: return im
+            return Image.blend(FN.get(k, sc_today)(L, t, e - s, m), im, inout(edge))
+        return FN.get(k, sc_today)(L, t, e - s, m)
     def fr(t, subs_on=True):
-        i = scene_at(t); k, s, e, m = scenes[i]; L.now = t
-        img = FN.get(k, sc_today)(L, min(t - s, e - s), e - s, m); XF = 0.5
-        if i + 1 < len(scenes) and t > e - XF:
-            nk, ns, ne, nm = scenes[i + 1]
-            img = Image.blend(img, FN.get(nk, sc_today)(L, 0, ne - ns, nm), inout((t - (e - XF)) / XF))
+        i = scene_at(t); k, s, e, m = scenes[i]
+        img = draw(i, min(t - s, e - s), t)
+        if i + 1 < len(scenes):
+            nk, ns, ne, nm = scenes[i + 1]; how = film.transition_to(nk, sacred); xf = film.XF[how]
+            if t > e - xf: img = film.blend(how, img, draw(i + 1, 0, t if how == 'soft' and not (fly and abs(ns - fly[0]) < 0.05) else ns), (t - (e - xf)) / xf)
         if t < 0.5: img = Image.blend(Image.new('RGB', img.size), img, t / 0.5)
         if t > TOTAL - 1.0: img = Image.blend(img, Image.new('RGB', img.size), min(1, (t - (TOTAL - 1.0)) / 1.0))
         if subs_on and k not in ('intro', 'cta'):   # these scenes already show their words on screen
@@ -564,20 +662,14 @@ FORMATS = [('wide', (1280, 720)), ('short', (720, 1280))]
 FORMATS = [f for f in FORMATS if A.format in (f[0], 'both')]
 if A.still:
     for name, size in FORMATS:
-        fr = make_frame(Layout(*size, SLIDES[name]), PLANS[name])
+        fr = make_frame(Layout(*size, SLIDES[name], FILM[name]), PLANS[name])
         for ts in A.still: fr(ts).save(OUT / f'still_{ts:05.1f}_{name}.jpg', quality=80)
     sys.exit()
 
-# Islamic places (mosques, cemeteries, Hajj and miqat sites, places of the Prophet's life): no musical instruments, only
-# a soft ambient bed. Ruins, forts, old wells and pilgrim-road stations that the site also files under "religious" get music.
-MUSIC_OK = {'maghaer-shuaib', 'al-ukhdood', 'tabuk-castle', 'kilwa-archaeological-site', 'marid-castle', 'darb-zubaydah', 'fayd',
-            'al-thulaimah-pool', 'al-shahuf-station', 'dariyah-archaeological-complex', 'baqaa-darb-zubaydah', 'sumairah-darb-zubaydah',
-            'bir-al-saidani-al-bad', 'maqna', 'tayeb-ism', 'afif-heritage-landmarks', 'madinah-dates-market'}
-sacred = S['id'] not in MUSIC_OK and ('religious' in (S.get('categories') or []) or bool(re.search(r'mosque|masjid|jami', S['id'] + ' ' + S['name'], re.I)))
 wavs = {}
 for name, (sc_, subs_, audio_, total_) in PLANS.items():
-    im = sc_[0][3]
-    wavs[name] = mix_audio(OUT, audio_, total_, sc_, booms=[sc_[0][1] + im[-1]] if len(im) > 1 else [], sacred=sacred, name=f'mix-{name}.wav',
+    fp = FILM[name]
+    wavs[name] = mix_audio(OUT, audio_, total_, sc_, cues=fp['cues'], place=PLACE, quiet=[fp['named']] if fp['named'] else [], calm=fp['calm'], sacred=sacred, name=f'mix-{name}.wav',
                            seed=S['id'], categories=S.get('categories'))
     write_srt(subs_, OUT / ('subtitles.srt' if name == 'wide' else 'subtitles-short.srt'))
 CREDITS = list(dict.fromkeys(' '.join(x for x in (credit_line(p), p.get('page'), licence_url(p.get('license'))) if x) for p in USED if credit_line(p)))
@@ -593,6 +685,6 @@ write_youtube(OUT, f"{S['name']}, Saudi Arabia: History and Visiting Guide", f"{
               + [CATS.get(c, {}).get('label', c) for c in S.get('categories') or []],
               URL, extra_lines=[SA_NOTICE, ''] if any(is_sharealike(p) for p in USED) else [])
 for name, size in FORMATS:
-    PL = PLANS[name]; L = Layout(*size, SLIDES[name]); fr = make_frame(L, PL)
+    PL = PLANS[name]; L = Layout(*size, SLIDES[name], FILM[name]); fr = make_frame(L, PL)
     fr(PL[0][0][2] - 0.8, subs_on=False).save(OUT / ('thumbnail.jpg' if name == 'wide' else 'thumbnail-short.jpg'), quality=88)
     encode(fr, size, PL[3], wavs[name], OUT / f'{A.spot}-{name}.mp4', name)

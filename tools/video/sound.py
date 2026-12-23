@@ -7,10 +7,10 @@ automatically while the voice speaks. Every spot has its own music (theme()): it
 instrument and drum pattern, always the same for that spot. Islamic places (sacred=True) get no musical instruments at all: only a soft,
 slowly breathing ambient air bed and gentle transitions.
 """
-import hashlib
+import hashlib, re, subprocess
 import numpy as np, soundfile as sf
 from pathlib import Path
-import pronounce
+import pronounce, sfx as fx
 
 HERE = Path(__file__).resolve().parent
 SR = 24000
@@ -156,7 +156,7 @@ def note(lead, freq, dur):
         out *= np.clip(t / 0.09, 0, 1) * np.clip((t[-1] - t) / 0.14, 0, 1)
     _cache[key] = out; return out
 
-def ambient(total, scene_starts, seed=None):
+def ambient(total, scene_starts, seed=None, cues=None):
     """No instruments, no tones: soft air that swells slowly, with quiet transitions between scenes. Each place gets its own air."""
     N = int(total * SR) + SR; T = np.arange(N) / SR
     r = np.random.default_rng(int.from_bytes(hashlib.sha256((seed or '').encode()).digest()[:8], 'big'))
@@ -164,16 +164,19 @@ def ambient(total, scene_starts, seed=None):
     air = lowpass_noise(N, hi, seed=s1) * part + lowpass_noise(N, lo, seed=s1 + 2) * (1 - part)
     g = (0.75 + 0.25 * np.sin(2 * np.pi * sw * T)) * np.clip(T / 3, 0, 1) * np.clip((total - T) / 3, 0, 1)
     bed = air * g * 0.22
+    if cues is not None: return np.stack([bed, np.roll(bed, SR // 3)], 1) + fx.cue_track(N, cues, sacred=True) * 0.6
     for s in scene_starts[1:]: _put(bed, whoosh(), s - 0.45, 0.10)
     return bed
 
-def soundtrack(total, scene_starts, rhythm_from=None, rhythm_to=None, booms=(), hits=(), sacred=False, seed=None, categories=()):
+def soundtrack(total, scene_starts, rhythm_from=None, rhythm_to=None, booms=(), hits=(), sacred=False, seed=None, categories=(), cues=None, place='desert', quiet=(), calm=()):
     """Music + effects for a video of `total` seconds.
     scene_starts: times of scene changes (a whoosh just before each, from the second one on).
     rhythm_from/to: when the frame drum plays (default: second scene to the last scene). booms: deep swells (title
     moments). hits: drum accents (big facts). sacred=True: no instruments at all (Islamic places), see ambient().
-    seed (the spot id) + categories choose the spot's own music; without a seed it is the first soundtrack."""
-    if sacred: return ambient(total, scene_starts, seed)
+    seed (the spot id) + categories choose the spot's own music; without a seed it is the first soundtrack.
+    cues: [(seconds, kind)] effects from sfx.py laid on the picture (then no automatic whooshes) with the air of the
+    `place` under the whole film. quiet: moments the music holds its breath before. calm: (from, to) without the drum."""
+    if sacred: return ambient(total, scene_starts, seed, cues)
     M = theme(seed, categories) if seed else DEFAULT; D, BEAT = M['root'], M['beat']
     N = int(total * SR) + SR; T = np.arange(N) / SR
     music = np.zeros(N); sfx = np.zeros(N)
@@ -203,20 +206,36 @@ def soundtrack(total, scene_starts, rhythm_from=None, rhythm_to=None, booms=(), 
         while t < b:
             for off, kind in M['drum']:
                 x = t + off * BEAT
-                if x < b: _put(music, dum() if kind == 'D' else tak(), x, 0.5 if kind == 'D' else 0.11)
+                if x < b and not any(p <= x < q for p, q in calm): _put(music, dum() if kind == 'D' else tak(), x, 0.5 if kind == 'D' else 0.11)
             t += 4 * BEAT
         for h in hits:
             for q in range(4): _put(music, tak(), h - 0.6 + q * 0.15, 0.18)
             _put(music, dum(), h, 0.9)
     for b_ in booms: _put(music, boom(), b_ - 0.1, 0.9)
+    if cues is not None:
+        hold = np.ones(N)
+        for q in quiet: hold = np.minimum(hold, np.where(T < q, np.clip((q - 0.55 - T) / 0.9, 0.04, 1), 1))   # silence, then the moment itself
+        music = fx.reverb(music * hold, 2.2, 0.30)[:N]
+        air = fx.ambience(N, place, int(hashlib.sha256((seed or '').encode()).hexdigest()[:6], 16))
+        open_ = 0.45 + 0.55 * np.clip((first + 1 - T) / 2.5, 0, 1)        # clearly heard at the start, then under the story
+        air *= (open_ * np.clip(T / 1.2, 0, 1) * np.clip((total - T) / 2.5, 0, 1))[:, None]
+        return music * 0.55 + air * {'coast': 0.26, 'city': 0.16}.get(place, 0.24) + fx.cue_track(N, cues) * 0.62
     # desert wind under the opening
     wg = (0.6 + 0.4 * np.sin(2 * np.pi * 0.17 * T + 1)) * np.clip(T / 1.5, 0, 1) * np.clip((first + 1.5 - T) / 3, 0.12, 1)
     sfx += lowpass_noise(N, 180) * wg * 0.35
     for s in scene_starts[1:]: _put(sfx, whoosh(), s - 0.45, 0.22)
     return music * 0.55 + sfx * 0.6
 
+LOUD = -14.0     # LUFS, the level YouTube plays videos at: louder is turned down there, quieter stays quiet
+def loudness(path):
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(path), '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True)
+    m = re.findall(r'I:\s+(-?[\d.]+) LUFS', r.stderr)
+    return float(m[-1]) if m else None
+
 def mix(out_path, voice_segments, total, bed):
-    """voice_segments: [(start_seconds, float32 audio)]. Ducks `bed` under the voice and writes a wav."""
+    """voice_segments: [(start_seconds, float32 audio)]. Ducks `bed` (mono or stereo) under the voice, brings the mix to
+    YouTube's level and writes a stereo wav."""
+    if bed.ndim == 1: bed = np.stack([bed, bed], 1)
     N = len(bed); voice = np.zeros(N, np.float32)
     for st, a in voice_segments: _put(voice, a, st, 1.0)
     pk = np.abs(voice).max() or 1; voice *= 0.85 / pk
@@ -224,9 +243,14 @@ def mix(out_path, voice_segments, total, bed):
     c = np.cumsum(np.concatenate([[0], env])); sm = (c[w:] - c[:-w]) / w
     sm = np.concatenate([np.zeros(w // 2), sm, np.zeros(N - len(sm) - w // 2)])[:N]
     sm = np.clip(sm / (sm.max() * 0.25 + 1e-9), 0, 1)
-    out = voice + bed * (1 - 0.55 * sm)
+    out = voice[:, None] + bed * (1 - 0.64 * sm)[:, None]
     T = np.arange(N) / SR
-    out *= np.clip(T / 0.3, 0, 1) * np.clip((total - T) / 0.8, 0, 1)
-    out = np.tanh(out * 1.25) * 0.92
-    sf.write(str(out_path), out.astype(np.float32), SR, subtype='PCM_16')
+    out *= (np.clip(T / 0.3, 0, 1) * np.clip((total - T) / 0.8, 0, 1))[:, None]
+    gain = 1.25
+    for _ in range(3):       # soft limiter; the gain is adjusted until the whole film measures LOUD
+        y = np.tanh(out * gain) * 0.84
+        sf.write(str(out_path), y.astype(np.float32), SR, subtype='PCM_16')
+        got = loudness(out_path)
+        if got is None or abs(LOUD - got) < 0.4: break
+        gain = min(3.0, gain * 10 ** ((LOUD - got) / 20))
     return out_path
