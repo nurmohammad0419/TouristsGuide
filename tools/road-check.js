@@ -23,7 +23,18 @@ const h1 = page(q), h2 = page(q + '&rn=2');
 const ids = (h) => [...h.matchAll(/data-stop="([^"]+)"/g)].map((m) => m[1]);
 ok('both roads list spots, and the lists differ', ids(h1).length > 3 && ids(h2).length > 3 && ids(h1).join() !== ids(h2).join());
 ok('no closed spot is suggested', ids(page('o=inside&im=near&fp=riyadh&fg=Riyadh&rd=100')).every((id) => C.spots.find((x) => x.id === id).status !== 'closed'));
-ok('no dates or budget needed for a road trip', !/name="group"|type="date"/.test(h1));
+ok('a road trip shows its result without dates', /id="planResult"/.test(h1) && !/name="group"/.test(h1));
+{
+  const ctx = { cid: 'saudi-arabia', data: C, P, roads: D, t }, st = (o) => ({ im: 'road', fp: 'tabuk', fg: "Al-Bad'", tp: 'tabuk', tg: 'Tabuk', rn: '1', pk: [], ppl: '2', bl: 'eco', from: '', to: '', days: 0, ...o });
+  const s1 = st(), v1 = R.resolve(ctx, s1), one = R.cost(ctx, s1, v1, []), s3 = st({ from: '2027-01-30', to: '2027-02-01', days: 3 }), three = R.cost(ctx, s3, v1, []), oneWay = R.cost(ctx, st({ rb: 'one' }), v1, []);
+  ok('the budget has no hotel for one day and two nights for three days', one.rows.length === 2 && three.rows.some((x) => /hotelNote.*"nights":2/.test(x.note)));
+  ok('driving back doubles the distance', Math.abs(one.km - 2 * oneWay.km) < 0.01);
+  const e = R.entry(ctx, s3, v1, v1.items.slice(0, 12)); e.id = 'x1'; e.q = '?' + 'o=inside';
+  const ics = window.TG_PLANNER.icsText(ctx, e);
+  ok('saved entry holds places and budget', e.places.length === 12 && /^SAR [\d,]+ – [\d,]+$/.test(e.budget));
+  ok('calendar entry ends the day after the last day', /DTSTART;VALUE=DATE:20270130\r\nDTEND;VALUE=DATE:20270202\r\n/.test(ics) && ics.split('\r\n').every((l) => Buffer.byteLength(l) <= 75 * 3));
+  ok('Google Calendar gets the same dates', /dates=20270130\/20270202/.test(window.TG_PLANNER.googleCal(ctx, e)));
+}
 ok('the road through Makkah warns non-Muslims', /only Muslims may enter/.test(page('o=inside&im=road&fp=makkah&fg=Jeddah&tp=makkah&tg=Makkah')) && !/only Muslims may enter/.test(h1));
 ok('island: ferry message, no road', /plan\.road\.noRoad/.test(page('o=inside&im=road&fp=jazan&fg=Jazan&tp=jazan&tg=Farasan Islands')));
 ok('old province links still open the province planner', /name="curProv"/.test(page('o=inside&cp=tabuk&dp=madinah')));

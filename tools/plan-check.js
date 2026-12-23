@@ -104,7 +104,7 @@ check('SA: Mexico is on the eVisa list after the Nov 2026 addition', 'saudi-arab
 check('TR: no guide extras without a guide file', 'turkey',
   'o=outside&n=GB&from=2027-04-10&to=2027-04-20&g=couple&st=balanced&tr=train&a=IST&x=cappadocia&bl=comfort', {
   'no prayer row': no(/Prayer (times|breaks)/), 'no packing list': no(/Packing list/), 'no events card': no(/Events on your dates/),
-  'no save button': no(/data-plan-save/), 'no SIM row': no(/SIM card &amp; data|SIM card & data/), 'has result': has(/planResult/),
+  'save button': has(/data-plan-save/), 'no SIM row': no(/SIM card &amp; data|SIM card & data/), 'has result': has(/planResult/),
 });
 check('SA: guide extras appear for a winter Riyadh/AlUla trip', 'saudi-arabia',
   'o=outside&n=GB&f=other&from=2027-01-04&to=2027-01-12&g=solo&st=balanced&tr=car&idp=1&a=RUH&x=riyadh_day,alula&bl=comfort', {

@@ -38,7 +38,7 @@
       tt: (p.get('tt') || '').split(',').filter(Boolean),
       // Inside the country: im = road | near | prov, then from/to province and town, road number, radius, picked stops
       im: p.get('im') || '', fp: p.get('fp') || '', fg: p.get('fg') || '', tp: p.get('tp') || '', tg: p.get('tg') || '',
-      rn: p.get('rn') || '', rd: p.get('rd') || '', pk: (p.get('pk') || '').split(',').filter(Boolean)
+      rn: p.get('rn') || '', rd: p.get('rd') || '', rb: p.get('rb') || '', pk: (p.get('pk') || '').split(',').filter(Boolean)
     };
     if (s.origin === 'inside' && !s.im && s.curProv) s.im = 'prov'; // links shared before the road planner existed
     return s;
@@ -49,7 +49,7 @@
     put('o', s.origin); put('n', s.nat); put('r', s.res); if (s.visaHolder) p.set('vh', '1');
     put('f', s.religion); put('from', s.from); put('to', s.to); put('g', s.group); put('tr', s.transport); if (s.idp) p.set('idp', '1');
     put('a', s.airport); put('st', s.style); put('ex', s.ex.join(',')); put('bl', s.bl); put('fr', s.fr); put('ppl', s.ppl); put('ord', s.ord.join(',')); put('mv', Object.entries(s.mv).map(([k, v]) => k + ':' + v).join(',')); put('ad', s.ad.join(',')); put('x', s.extras.join(',')); put('cp', s.curProv); put('dp', s.dest.join(',')); put('car', s.car); put('tt', (s.tt || []).join(','));
-    if (s.origin === 'inside') { put('im', s.im); put('fp', s.fp); put('fg', s.fg); put('tp', s.tp); put('tg', s.tg); put('rn', s.rn); put('rd', s.rd); put('pk', s.pk.join(',')); }
+    if (s.origin === 'inside') { put('im', s.im); put('fp', s.fp); put('fg', s.fg); put('tp', s.tp); put('tg', s.tg); put('rn', s.rn); put('rd', s.rd); put('rb', s.rb); put('pk', s.pk.join(',')); }
     history.replaceState(null, '', location.pathname + '?' + p.toString());
   }
 
@@ -686,15 +686,111 @@
     }
   }
 
-  // Saved plans live only in this browser (no login). Each is the plan's own link.
-  function getPlans(cid) { try { return JSON.parse(localStorage.getItem(SAVED_PLANS(cid)) || '[]'); } catch (_) { return []; } }
-  function setPlans(cid, arr) { try { localStorage.setItem(SAVED_PLANS(cid), JSON.stringify(arr.slice(0, 12))); return true; } catch (_) { return false; } }
+  /* ---------------- Saved plans ---------------- */
+  // Saved in this browser only (no login). Every entry holds the plan's own link plus a short copy
+  // of what matters (dates, places, budget), so it can be read months later without opening it.
+  function getPlans(cid) { try { const a = JSON.parse(localStorage.getItem(SAVED_PLANS(cid)) || '[]'); return Array.isArray(a) ? a.filter((p) => p && typeof p.q === 'string' && p.q[0] === '?') : []; } catch (_) { return []; } }
+  function setPlans(cid, arr) { try { localStorage.setItem(SAVED_PLANS(cid), JSON.stringify(arr.slice(0, 50))); return true; } catch (_) { return false; } }
+  const isoDate = (x) => (/^\d{4}-\d\d-\d\d$/.test(x || '') ? new Date(x + 'T00:00:00') : null);
+  const dayMonth = (d, y) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', ...(y ? { year: 'numeric' } : {}) });
+  function dateLine(from, to) {
+    const a = isoDate(from), b = isoDate(to); if (!a) return '';
+    return b && b > a ? `${dayMonth(a, a.getFullYear() !== b.getFullYear())} – ${dayMonth(b, true)}` : dayMonth(a, true);
+  }
+  function whenText(ctx, e) {
+    const a = isoDate(e.from), b = isoDate(e.to) || a, now = new Date(); now.setHours(0, 0, 0, 0);
+    if (!a) return e.places ? ctx.t('plan.keep.noDate') : '';
+    const n = Math.round((a - now) / DAY);
+    return b < now ? ctx.t('plan.keep.past') : n <= 0 ? ctx.t('plan.keep.now') : n === 1 ? ctx.t('plan.keep.tomorrow') : ctx.t('plan.keep.inDays', { n });
+  }
+  const planLink = (cid, e) => `${location.origin}/${cid}/plan/${e.q}`;
+  const planBody = (ctx, e) => [e.facts, e.places && e.places.length ? e.places.map((x, i) => `${i + 1}. ${x}`).join('\n') : '', e.budget ? `${ctx.t('plan.budgetTitle')}: ${e.budget}` : ''].filter(Boolean).join('\n\n');
+  const planMessage = (ctx, e) => [`🗺️ ${e.title}`, dateLine(e.from, e.to) && '📅 ' + dateLine(e.from, e.to), planBody(ctx, e), planLink(ctx.cid, e)].filter(Boolean).join('\n\n');
+  const waLink = (ctx, e) => 'https://wa.me/?text=' + encodeURIComponent(planMessage(ctx, e));
+  // Whole-day calendar entry: the end date is the day after the last day
+  function calDays(e) { const a = isoDate(e.from), b = isoDate(e.to) || a; const z = new Date(b); z.setDate(z.getDate() + 1); return [ymd(a), ymd(z)].map((x) => x.replace(/-/g, '')); }
+  function googleCal(ctx, e) {
+    // very long lists are cut so the address stays short enough to open; the plan link always fits
+    return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.title)}&dates=${calDays(e).join('/')}&details=${encodeURIComponent(planLink(ctx.cid, e) + '\n\n' + Array.from(planBody(ctx, e)).slice(0, 900).join(''))}`;
+  }
+  function icsText(ctx, e) {
+    const c = (x) => String(x).replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\n/g, '\\n');
+    const [a, z] = calDays(e), link = planLink(ctx.cid, e);
+    const fold = (l) => { const x = Array.from(l), out = []; for (let i = 0; i < x.length; i += 60) out.push(x.slice(i, i + 60).join('')); return out.join('\r\n '); };
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//GoSpotGuide//Trip planner//EN', 'BEGIN:VEVENT', `UID:${(e.id || Date.now())}@gospotguide.com`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, '')}`,
+      `DTSTART;VALUE=DATE:${a}`, `DTEND;VALUE=DATE:${z}`, `SUMMARY:${c(e.title)}`, `DESCRIPTION:${c(planBody(ctx, e) + '\n\n' + link)}`, `URL:${link}`, 'TRANSP:TRANSPARENT',
+      'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-P7D', `DESCRIPTION:${c(e.title)}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR', ''].map(fold).join('\r\n');
+  }
+  function icsDownload(ctx, e) {
+    const a = document.createElement('a'), u = URL.createObjectURL(new Blob([icsText(ctx, e)], { type: 'text/calendar;charset=utf-8' }));
+    a.href = u; a.download = 'trip-plan.ics'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 30000);
+  }
+  // Save the plan on screen. asNew keeps the one that is open and adds another.
+  const openPlan = (ctx) => getPlans(ctx.cid).find((p) => (ctx.openId && p.id === ctx.openId) || p.q === location.search) || null;
+  function savePlan(ctx, e, asNew) {
+    const old = asNew ? null : openPlan(ctx), id = (old && old.id) || Date.now().toString(36);
+    const list = getPlans(ctx.cid).filter((p) => p !== old && p.q !== location.search && !(old && p.id && p.id === old.id) && !(old && p.q === old.q));
+    list.unshift({ ...e, id, q: location.search, sub: dateLine(e.from, e.to), at: dayMonth(new Date(), true) });
+    const ok = setPlans(ctx.cid, list);
+    if (ok) { ctx.openId = id; try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (_) { /* not supported */ } if (ctx.onPlans) ctx.onPlans(); }
+    ctx.toast(ctx.t(ok ? (old ? 'plan.keep.updated' : 'plan.g.savedToast') : 'plan.g.saveFailed'));
+    return ok;
+  }
+  // The buttons that keep a plan: save, phone calendar, Google Calendar, WhatsApp, copy link
+  function keepHtml(ctx, e) {
+    const { t, esc } = ctx, old = openPlan(ctx);
+    return `<h3>⭐ ${t('plan.keep.title')}</h3><div class="btn-row"><button type="button" class="btn btn--sm btn--primary" data-keep="save">${old ? t('plan.keep.update') : t('plan.g.save')}</button>${old ? `<button type="button" class="btn btn--sm btn--ghost" data-keep="new">${t('plan.keep.asNew')}</button>` : ''}
+      ${isoDate(e.from) ? `<button type="button" class="btn btn--sm btn--ghost" data-keep="ics">📅 ${t('plan.keep.ics')}</button><a class="btn btn--sm btn--ghost" href="${esc(googleCal(ctx, e))}" target="_blank" rel="noopener noreferrer">📅 ${t('plan.keep.gcal')}</a>` : ''}
+      <a class="btn btn--sm btn--ghost" href="${esc(waLink(ctx, e))}" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a><button type="button" class="btn btn--sm btn--ghost" data-keep="copy">${t('plan.road.copy')}</button></div>
+      <p class="muted small">${isoDate(e.from) ? '' : t('plan.keep.needDate') + ' '}${t('plan.keep.note')}</p>`;
+  }
+  // get() returns the plan as it is now; after a save the saved list and these buttons are redrawn
+  function bindKeep(ctx, root, box, get) {
+    if (!box) return;
+    const paint = () => {
+      const e = get(); box.innerHTML = keepHtml(ctx, e);
+      box.querySelectorAll('[data-keep]').forEach((b) => b.addEventListener('click', () => {
+        const k = b.dataset.keep;
+        if (k === 'ics') return icsDownload(ctx, get());
+        if (k === 'copy') return Promise.resolve(navigator.clipboard ? navigator.clipboard.writeText(location.href) : Promise.reject()).then(() => ctx.toast(ctx.t('common.copied'))).catch(() => { /* clipboard not allowed */ });
+        if (savePlan(ctx, get(), k === 'new')) { paint(); redrawSaved(ctx, root); }
+      }));
+    };
+    paint(); return paint;
+  }
   function savedPlansHtml(ctx) {
-    const { esc } = ctx; const list = getPlans(ctx.cid); if (!list.length) return '';
-    const cur = location.search;
-    return `<section class="psaved glass-card"><h3>⭐ Your saved plans</h3><ul class="psaved__list">${list.map((p, i) => `<li class="${p.q === cur ? 'on' : ''}"><span><b>${esc(p.title)}</b><small>${esc(p.sub)} · saved ${esc(p.at)}</small></span>
-      <span class="psaved__btns">${p.q === cur ? '<em>Open now</em>' : `<button class="btn btn--sm btn--ghost" data-plan-open="${i}">Open</button>`}<button class="btn btn--sm btn--ghost" data-plan-del="${i}" aria-label="Delete saved plan">✕</button></span></li>`).join('')}</ul>
-      <small class="muted">Saved in this browser only. To keep a plan on another phone, use Copy link or WhatsApp.</small></section>`;
+    const { t, esc } = ctx, list = getPlans(ctx.cid), cur = location.search; if (!list.length) return '';
+    const card = (p, i) => {
+      const w = whenText(ctx, p), rows = (p.rows || []).filter((r) => Array.isArray(r));
+      return `<li class="${p.q === cur ? 'on' : ''}"><span><b>${esc(p.title)}</b><small>${[dateLine(p.from, p.to) || p.sub, w].filter(Boolean).map(esc).join(' · ')}</small>${p.budget ? `<small>💰 ${esc(p.budget)}</small>` : ''}</span>
+      <span class="psaved__btns">${p.q === cur ? `<em>${t('plan.keep.openNow')}</em>` : `<button class="btn btn--sm btn--primary" data-plan-open="${i}">${t('plan.keep.open')}</button>`}<button class="btn btn--sm btn--ghost" data-plan-del="${i}" aria-label="${esc(t('plan.keep.del'))}">✕</button></span>
+      ${p.places ? `<details><summary>${t('plan.keep.details')}</summary>${p.facts ? `<p>${esc(p.facts)}</p>` : ''}${p.places.length ? `<ol>${p.places.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>` : `<p class="muted">${t('plan.road.picked0')}</p>`}${rows.length ? `<ul class="pbudget__rows">${rows.map((r) => `<li><span>${esc(r[0])}</span><em>${esc(r[1])}</em></li>`).join('')}</ul>` : ''}
+        <div class="btn-row">${isoDate(p.from) ? `<button class="btn btn--sm btn--ghost" data-plan-ics="${i}">📅 ${t('plan.keep.ics')}</button><a class="btn btn--sm btn--ghost" href="${esc(googleCal(ctx, p))}" target="_blank" rel="noopener noreferrer">📅 ${t('plan.keep.gcal')}</a>` : ''}<a class="btn btn--sm btn--ghost" href="${esc(waLink(ctx, p))}" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></div><small>${t('plan.keep.savedOn', { date: esc(p.at) })}</small></details>` : ''}</li>`;
+    };
+    return `<section class="psaved glass-card" id="savedPlans"><h3>⭐ ${t('plan.keep.mine')} (${list.length})</h3><ul class="psaved__list">${list.map(card).join('')}</ul><small class="muted">${t('plan.keep.note')}</small></section>`;
+  }
+  function redrawSaved(ctx, root) {
+    const old = root.querySelector('#savedPlans'), y = old ? old.offsetHeight : 0; if (old) old.remove();
+    root.insertAdjacentHTML('afterbegin', savedPlansHtml(ctx)); bindSaved(ctx, root);
+    const now = root.querySelector('#savedPlans'); if (ctx.onRender) ctx.onRender();
+    window.scrollBy({ top: (now ? now.offsetHeight : 0) - y, behavior: 'instant' }); // keep the page where the reader was
+  }
+  function bindSaved(ctx, root) {
+    root.querySelectorAll('[data-plan-open]').forEach((b) => b.addEventListener('click', () => {
+      const p = getPlans(ctx.cid)[parseInt(b.dataset.planOpen, 10)]; if (!p) return;
+      ctx.openId = p.id || null;
+      history.replaceState(null, '', location.pathname + p.q);
+      if (ctx.map) { try { ctx.map.remove(); } catch (_) { /* gone */ } ctx.map = null; }
+      root.innerHTML = render(ctx); bind(ctx, root); if (ctx.onRender) ctx.onRender();
+      const r = document.getElementById('planResult'); if (r) setTimeout(() => r.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
+    }));
+    root.querySelectorAll('[data-plan-del]').forEach((b) => b.addEventListener('click', () => {
+      const list = getPlans(ctx.cid), p = list[parseInt(b.dataset.planDel, 10)]; if (!p) return;
+      if (!window.confirm(ctx.t('plan.keep.confirm', { title: p.title }))) return;
+      setPlans(ctx.cid, list.filter((x) => x !== p)); if (ctx.openId === p.id) ctx.openId = null;
+      redrawSaved(ctx, root); if (ctx.keepPaint) ctx.keepPaint(); if (ctx.onPlans) ctx.onPlans(); ctx.toast(ctx.t('plan.g.deletedToast'));
+    }));
+    root.querySelectorAll('[data-plan-ics]').forEach((b) => b.addEventListener('click', () => { const p = getPlans(ctx.cid)[parseInt(b.dataset.planIcs, 10)]; if (p) icsDownload(ctx, p); }));
   }
 
   /* ---------------- Rendering ---------------- */
@@ -745,7 +841,7 @@
         const v = window.TG_ROADS && ctx.roads ? window.TG_ROADS.view(ctx, s, { step, choice, opt, next: () => n++ }) : null;
         ctx.needRoads = !v;
         const all = s.im === 'road' ? 5 : 3, bar = Math.min(doneCount, all);
-        return `<div class="planner"><div class="pprog"><div class="pprog__bar"><i style="width:${Math.round(bar / all * 100)}%"></i></div><span>${bar} / ${all}</span></div>${out.join('')}${v ? v.steps : `<p class="pinfo" id="roadsWait">⏳ ${t('plan.road.loading')}</p>`}</div>${v ? v.result : ''}`;
+        return `${savedPlansHtml(ctx)}<div class="planner"><div class="pprog"><div class="pprog__bar"><i style="width:${Math.round(bar / all * 100)}%"></i></div><span>${bar} / ${all}</span></div>${out.join('')}${v ? v.steps : `<p class="pinfo" id="roadsWait">⏳ ${t('plan.road.loading')}</p>`}</div>${v ? v.result : ''}`;
       }
     }
     if (s.origin === 'inside' && (!P.roads || s.im === 'prov')) {
@@ -837,7 +933,7 @@
     const total = s.origin === 'outside' ? 9 + faithStep + (partnerOf(P) && partnerOf(P).flights ? 1 : 0) : s.origin === 'inside' ? 8 + faithStep + (P.roads ? 1 : 0) : 1;
     const pct = Math.min(100, Math.round((doneCount / total) * 100));
     const prog = s.origin ? `<div class="pprog"><div class="pprog__bar"><i style="width:${pct}%"></i></div><span>${pct >= 100 ? '🎉 ' + t('plan.planReady') : Math.min(doneCount, total) + ' / ' + total}</span></div>` : '';
-    return `${ctx.G ? savedPlansHtml(ctx) : ''}<div class="planner">${prog}${out.join('')}</div>${result}`;
+    return `${savedPlansHtml(ctx)}<div class="planner">${prog}${out.join('')}</div>${result}`;
   }
 
   // Star the extras that comfortably fit the trip length the traveller picked.
@@ -1023,6 +1119,9 @@
     if (s.origin === 'inside' && s.car === 'no' && MT.noCar) tips.push(tx(MT.noCar));
     (P.tips || []).forEach((x) => tips.push(tx(x)));
 
+    // Short copy of this plan for the saved list, the calendar and WhatsApp
+    ctx.entry = { title: `${s.days} days: ${cities.slice(0, 4).join(', ')}${cities.length > 4 ? '…' : ''}`, from: s.from, to: s.to, facts: `${bud.ppl} ${t('plan.travellersLower')} · ${allSpots.length} ${t('common.spots')}`,
+      places: days.flatMap((d) => d.items.filter((i) => i.type === 'spot').map((i) => `${t('plan.day')} ${d.n}: ${spot(i.id).name.split(' — ')[0]}`)), budget: range(bud.totLo, bud.totHi), rows: bud.rows.map((r) => [r.label, range(r.lo, r.hi)]) };
     ctx.docRender = () => docHtml(ctx, s, days, stayList, umrah);
     return `
       <section class="presult" id="planResult">
@@ -1030,12 +1129,13 @@
         <div class="presult__head reveal">
           <div><span class="eyebrow">${t('plan.yourPlan')}</span><h2>${s.days} ${t('plan.daysIn')} ${esc(data.name)}</h2>
             <p class="muted">${fmtDate(s.fromDate)} → ${fmtDate(s.toDate)} · ${t('plan.' + s.group)} · ${t('plan.' + s.style)} · ${allSpots.length} ${t('common.spots')}</p></div>
-          <div class="btn-row">${G ? `<button class="btn btn--ghost btn--sm" data-plan-save>⭐ ${t('plan.g.save')}</button>` : ''}<button class="btn btn--ghost btn--sm" data-plan-copy>${icon.share} ${t('common.copyLink')}</button><a class="btn btn--ghost btn--sm" data-plan-whatsapp href="#" target="_blank" rel="noopener">💬 ${t('plan.whatsapp')}</a><button class="btn btn--ghost btn--sm" data-plan-doc>📄 Visa itinerary</button><button class="btn btn--primary btn--sm" data-plan-print>🖨️ ${t('plan.print')}</button></div><p class="pprint-help" data-plan-print-help hidden>${t('plan.printHelp')}</p>
+          <div class="btn-row"><a class="btn btn--primary btn--sm" href="#planKeep" data-plan-save>⭐ ${t('plan.g.save')}</a><button class="btn btn--ghost btn--sm" data-plan-copy>${icon.share} ${t('common.copyLink')}</button><a class="btn btn--ghost btn--sm" data-plan-whatsapp href="#" target="_blank" rel="noopener">💬 ${t('plan.whatsapp')}</a><button class="btn btn--ghost btn--sm" data-plan-doc>📄 Visa itinerary</button><button class="btn btn--primary btn--sm" data-plan-print>🖨️ ${t('plan.print')}</button></div><p class="pprint-help" data-plan-print-help hidden>${t('plan.printHelp')}</p>
         </div>
         <div class="pstats reveal">
           <div><b>${s.days}</b><span>${t('plan.statDays')}</span></div><div><b>${allSpots.length}</b><span>${t('plan.statSpots')}</span></div><div><b>${cities.length}</b><span>${t('plan.statCities')}</span></div><div><b>${bookings.length}</b><span>${t('plan.statBookings')}</span></div>
         </div>
         <div class="proute reveal">${cities.map((c, i) => `<span class="proute__stop"><i>${i + 1}</i>${esc(c)}</span>`).join('<span class="proute__arrow">→</span>')}</div>
+        <div class="glass-card pkeep" id="planKeep"></div>
         ${docFormHtml(ctx, stayList)}
         ${G ? mapHtml(ctx, days) : ''}
         <p class="pnote reveal">💡 ${t('plan.editHint')}</p>
@@ -1059,10 +1159,11 @@
 
   function bind(ctx, root) {
     const s = ctx.state;
+    ctx.keepPaint = null; bindSaved(ctx, root);
     const rerender = () => { writeState(s); if (ctx.map) { try { ctx.map.remove(); } catch (_) { /* gone */ } ctx.map = null; } root.innerHTML = render(ctx); bind(ctx, root); if (ctx.onRender) ctx.onRender(); };
     root.querySelectorAll('input[type=radio]').forEach((el) => el.addEventListener('change', () => {
       const k = el.name; s[k] = el.value;
-      if (k === 'origin') { s.religion = s.group = s.style = s.transport = s.airport = s.car = ''; s.extras = []; s.dest = []; s.ex = []; s.ad = []; s.mv = {}; s.ord = []; s.bl = s.ppl = s.fr = ''; s.im = s.fp = s.fg = s.tp = s.tg = s.rn = s.rd = ''; s.pk = []; }
+      if (k === 'origin') { s.religion = s.group = s.style = s.transport = s.airport = s.car = ''; s.extras = []; s.dest = []; s.ex = []; s.ad = []; s.mv = {}; s.ord = []; s.bl = s.ppl = s.fr = ''; s.im = s.fp = s.fg = s.tp = s.tg = s.rn = s.rd = s.rb = ''; s.pk = []; }
       if (k === 'im') { s.tp = s.tg = s.rn = ''; s.pk = []; }
       if (k === 'rn' || k === 'rd') s.pk = [];
       if (k === 'religion' && s.origin === 'outside') { s.airport = ''; s.extras = []; }
@@ -1084,7 +1185,7 @@
       const keepY = scrollY; rerender(); scrollTo(0, keepY);
     }));
     if (s.origin === 'inside' && (s.im === 'road' || s.im === 'near')) {
-      if (!ctx.needRoads) { try { window.TG_ROADS.bind(ctx, root, s, { rerender, save: () => writeState(s) }); } catch (e) { const m = root.querySelector('.pmap'); if (m) m.hidden = true; ctx.map = null; } return; }
+      if (!ctx.needRoads) { try { window.TG_ROADS.bind(ctx, root, s, { rerender, save: () => writeState(s), keep: (box, get) => (ctx.keepPaint = bindKeep(ctx, root, box, get)) }); } catch (e) { const m = root.querySelector('.pmap'); if (m) m.hidden = true; ctx.map = null; } return; }
       if (ctx.loadRoads) ctx.loadRoads().then((ok) => {
         if (!root.querySelector('#roadsWait')) return;            // the traveller chose something else meanwhile
         if (ok) { const keepY = scrollY; rerender(); scrollTo(0, keepY); } else root.querySelector('#roadsWait').textContent = ctx.t('plan.road.loadFailed');
@@ -1114,31 +1215,11 @@
       const none = root.querySelector('.padd__none'); if (none) none.hidden = n > 0;
     };
     if (q) q.addEventListener('input', filt); if (pv) pv.addEventListener('change', filt);
+    const sv = root.querySelector('[data-plan-save]');
+    if (sv) sv.addEventListener('click', (e) => { e.preventDefault(); const b = root.querySelector('#planKeep [data-keep="save"]'); if (b) b.click(); const k = root.querySelector('#planKeep'); if (k) k.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
     const copy = root.querySelector('[data-plan-copy]');
     if (copy) copy.addEventListener('click', () => { const u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.resolve()).then(() => ctx.toast(ctx.t('common.copied'))); });
-    // Saved plans (this browser only)
-    const sv = root.querySelector('[data-plan-save]');
-    if (sv) sv.addEventListener('click', () => {
-      const days = ctx.days || [], cities = [];
-      days.forEach((d) => { if (!cities.includes(d.city)) cities.push(d.city); });
-      const list = getPlans(ctx.cid).filter((p) => p.q !== location.search);
-      const sub = s.fromDate ? `${s.fromDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })} – ${s.toDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}` : '';
-      list.unshift({ q: location.search, title: `${s.days} days: ${cities.slice(0, 4).join(', ')}${cities.length > 4 ? '…' : ''}`, sub, at: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) });
-      const ok = setPlans(ctx.cid, list);
-      const keepY = scrollY; rerender(); scrollTo(0, keepY);
-      ctx.toast(ok ? ctx.t('plan.g.savedToast') : ctx.t('plan.g.saveFailed'));
-    });
-    root.querySelectorAll('[data-plan-open]').forEach((b) => b.addEventListener('click', () => {
-      const p = getPlans(ctx.cid)[parseInt(b.dataset.planOpen, 10)]; if (!p) return;
-      history.replaceState(null, '', location.pathname + p.q);
-      if (ctx.map) { try { ctx.map.remove(); } catch (_) { /* gone */ } ctx.map = null; }
-      root.innerHTML = render(ctx); bind(ctx, root); if (ctx.onRender) ctx.onRender();
-      const r = document.getElementById('planResult'); if (r) setTimeout(() => r.scrollIntoView({ behavior: 'smooth', block: 'start' }), 100);
-    }));
-    root.querySelectorAll('[data-plan-del]').forEach((b) => b.addEventListener('click', () => {
-      const list = getPlans(ctx.cid); list.splice(parseInt(b.dataset.planDel, 10), 1); setPlans(ctx.cid, list);
-      const keepY = scrollY; rerender(); scrollTo(0, keepY); ctx.toast(ctx.t('plan.g.deletedToast'));
-    }));
+    ctx.keepPaint = bindKeep(ctx, root, root.querySelector('#planKeep'), () => ctx.entry);
     // A map problem must never break the plan itself
     try { bindMap(ctx, root); } catch (e) { const m = root.querySelector('.pmap'); if (m) m.hidden = true; ctx.map = null; }
     // Print: the formal itinerary prints first; "itinerary only" hides the rest
@@ -1194,5 +1275,5 @@
   // Ctrl+P / the browser's own Print: open the "Good to know" sections so they appear on paper
   if (typeof window !== 'undefined' && window.addEventListener) window.addEventListener('beforeprint', () => document.querySelectorAll('.pguide details').forEach((x) => { x.open = true; }));
 
-  window.TG_PLANNER = { render, bind };
+  window.TG_PLANNER = { render, bind, people, tierIdx, lodgingRate, money, dateLine, getPlans, whenText, icsText, googleCal };
 })();

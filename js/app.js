@@ -42,7 +42,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612222100'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612231200'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -67,6 +67,12 @@
   const SAVED_KEY = 'tg-saved-spots';
   function getSaved() { try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); } catch (_) { return []; } }
   function setSaved(arr) { try { localStorage.setItem(SAVED_KEY, JSON.stringify(arr)); } catch (_) {} }
+  // Trip plans saved in the planner (js/planner.js), from every country
+  function allPlans() { return window.TG_PLANNER ? CFG.countries.flatMap((c) => TG_PLANNER.getPlans(c.id).map((p) => ({ ...p, cid: c.id }))) : []; }
+  function savedPlansBlock() {
+    const list = allPlans(); if (!list.length) return '';
+    return `<div class="dplans"><h4>${t('plan.keep.mine')}</h4>${list.map((p) => `<a class="dplan" data-plan-link href="/${p.cid}/plan/${esc(p.q)}"><b>${esc(p.title)}</b><small>${[TG_PLANNER.dateLine(p.from, p.to) || p.sub, TG_PLANNER.whenText({ t }, p), p.budget].filter(Boolean).map(esc).join(' · ')}</small></a>`).join('')}</div>`;
+  }
   function paintSaved(root) {
     const saved = getSaved();
     (root ? [root] : [document]).forEach((scope) => {
@@ -78,8 +84,9 @@
         if (ic) ic.innerHTML = on ? TG_RENDER.icon.bookmarkFill : TG_RENDER.icon.bookmark;
       });
     });
-    const countEl = $('#savedCount'); if (countEl) countEl.textContent = saved.length;
-    const btn = $('#savedBtn'); if (btn) btn.classList.toggle('has-items', saved.length > 0);
+    const count = saved.length + allPlans().length;
+    const countEl = $('#savedCount'); if (countEl) countEl.textContent = count;
+    const btn = $('#savedBtn'); if (btn) btn.classList.toggle('has-items', count > 0);
   }
   function toggleSaved(key) {
     const arr = getSaved(); const i = arr.indexOf(key);
@@ -91,7 +98,8 @@
   async function renderSavedDrawer() {
     const list = $('#savedList');
     const saved = getSaved();
-    if (!saved.length) { list.innerHTML = `<p class="muted" style="padding:24px">${t('common.noSavedSpots')}</p>`; return; }
+    const plans = savedPlansBlock();
+    if (!saved.length) { list.innerHTML = plans || `<p class="muted" style="padding:24px">${t('common.noSavedSpots')}</p>`; return; }
     list.innerHTML = `<div class="loader"><span></span></div>`;
     const rows = [];
     for (const key of saved) {
@@ -100,7 +108,7 @@
       const s = data && data.spots.find((x) => x.id === sid);
       if (s) rows.push(TG_RENDER.spotCard(makeCtx(), cid, data, s));
     }
-    list.innerHTML = rows.length ? `<div class="spot-grid spot-grid--drawer">${rows.join('')}</div>` : `<p class="muted" style="padding:24px">${t('common.noSavedSpots')}</p>`;
+    list.innerHTML = plans + (rows.length ? `<div class="spot-grid spot-grid--drawer">${rows.join('')}</div>` : `<p class="muted" style="padding:24px">${t('common.noSavedSpots')}</p>`);
     paintSaved(list);
     observeReveal();
   }
@@ -337,7 +345,7 @@
       if (document.getElementById('plannerRoot') !== root) return; // user navigated away meanwhile
     }
     const ctx = plannerCtx(cid, data);
-    ctx.onRender = observeReveal;
+    ctx.onRender = observeReveal; ctx.onPlans = () => paintSaved();
     // Road map data (about 115 KB) loads only when someone plans by town and road
     ctx.roads = (store.roads || {})[cid] || null;
     ctx.loadRoads = async () => {
@@ -778,6 +786,7 @@
       document.body.classList.remove('menu-open');
     } else {
       const a = e.target.closest('a[href]');
+      if (a && a.hasAttribute('data-plan-link')) return; // the browser opens saved plans itself
       // In-page links (#section): scroll there without a history entry, because
       // a fragment change fires popstate, which would redraw the page.
       if (a && /^#[\w-]+$/.test(a.getAttribute('href'))) {
@@ -893,7 +902,7 @@
     if (!s._lite) return;
     try {
       const lang = store.countries[cid + ':' + state.lang] ? state.lang : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612222100`);
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612231200`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {

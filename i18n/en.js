@@ -70,6 +70,9 @@ window.TG_I18N.en = {
     area: 'Area', areaNote: 'A development area, not an official governorate'
   },
   plan: {
+    keep: { title: 'Keep this plan', mine: 'Your saved plans', update: 'Update saved plan', asNew: 'Save as a new plan', updated: 'Saved plan updated', open: 'Open', openNow: 'Open now', del: 'Delete saved plan', confirm: 'Delete the saved plan “{title}”?', details: 'Places and budget', savedOn: 'Saved on {date}',
+      noDate: 'No date yet', past: 'This trip has passed', now: 'Happening now', tomorrow: 'Starts tomorrow', inDays: 'In {n} days', ics: 'Phone calendar', gcal: 'Google Calendar', needDate: 'Choose a start date to add the trip to your calendar.',
+      note: 'Saved plans stay in this browser, and some phones clear them when you have not visited for a while. For a trip months away, also add it to your calendar or send it to yourself on WhatsApp. Its link opens the full plan on any phone.' },
     g: { needsQ: 'Anyone who needs extra care? (optional)', needsHint: 'Tick any that fit. We will skip hard climbs, slow the pace where needed and add tips for your group.', perDay: 'Per day', save: 'Save plan', savedToast: 'Plan saved in this browser', saveFailed: 'Could not save here. Use Copy link instead.', deletedToast: 'Saved plan deleted' },
     umrahCta: 'Planning Umrah? The Umrah Planner shows your miqat, a day-by-day plan for Makkah and Madinah, duas and a budget.', umrahBtn: 'Open the Umrah Planner',
     title: 'Plan your trip, step by step',
@@ -87,6 +90,9 @@ window.TG_I18N.en = {
       radiusQ: 'How far do you want to go?', radius: 'Up to {km} km', routeQ: 'Which road will you take?', fastest: 'Fastest road', longer: '{time} longer', about: 'about', via: 'via', direct: 'Direct road', roadN: 'Road {n}',
       spots: '{n} spots on the way', spot1: '1 spot on the way', spot0: 'No spots listed between the two towns yet', ends: '{n} in and around the two towns',
       same: 'Please choose two different towns.', noRoad: 'We have no road between these two places. Islands are reached by ferry or plane.',
+      whenQ: 'When, and how many people? (optional)', whenHint: 'No date yet? You can leave this empty, save the plan and add the date later.', dateFrom: 'Start date', dateTo: 'Return date', oneDay: 'One day', days: '{n} days, {nights} night(s)', back: 'I will drive back too', oneWay: 'One way only',
+      fuel: 'Fuel', fuelBack: 'about {km} km there and back, own car', fuelOne: 'about {km} km one way, own car', fuelNear: 'about {km} km to your stops and back, own car', hotel: 'Hotel', hotelNote: '{nights} night(s), {rooms} room(s)', food: 'Food & drinks', foodNote: '{ppl} traveller(s), {d} day(s)', tickets: 'Tickets', ticketsNote: '{n} of your stops may charge for entry',
+      costNoDate: 'This is for one day. Choose dates to add hotel nights.', costNote: 'Rough estimate for your own car. Car hire and shopping are not included. Prices change, so check again before you travel.', save: 'Save',
       loading: 'Loading the road map…', loadFailed: 'The road map could not load. Check your connection and reload the page.',
       titleRoad: '{from} to {to}', titleNear: 'Spots near {from}', swap: 'Swap start and end',
       onWay: 'On the way', inStart: 'In and around {name}', inEnd: 'In and around {name}', hint: 'Spots are in driving order. Tap “Add stop” on the ones you want, then open the trip in Google Maps.', hintNear: 'Nearest first. Tap “Add stop” on the ones you want, then open the trip in Google Maps.',

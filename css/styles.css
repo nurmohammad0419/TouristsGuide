@@ -1049,8 +1049,25 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
 .rstop.on .rstop__add { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); }
 .rbar { position: sticky; bottom: 0; z-index: 5; margin: 14px 0; padding: 12px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
 .rbar .btn-row { margin-top: 0; }
-.rmoreacts { margin: 0 0 14px; }
 .rpin span { display: block; width: 18px; height: 18px; margin: 2px; border-radius: 50%; background: #c8642f; border: 2.5px solid #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .4); }
 .rpin.on span { background: #1f9d6b; }
-@media (max-width: 600px) { .rstop__thumb { width: 92px; height: 84px; } .rstops { padding: 0 10px 4px; } .rbar { padding: 10px 76px 10px 14px; font-size: .92rem; } }
-@media print { .rbar, .rmoreacts, .rstop__add { display: none !important; } }
+@media (max-width: 600px) { .rstop__thumb { width: 92px; height: 84px; } .rstops { padding: 0 10px 4px; } .rbar { padding: 10px 70px 10px 12px; font-size: .92rem; } }
+@media print { .rbar, .pkeep, .rstop__add { display: none !important; } }
+
+/* Saved trip plans */
+.pkeep, .rcost { margin: 0 0 16px; }
+.pkeep h3, .rcost h3 { font-size: 1.05rem; margin: 0 0 10px; }
+.pkeep .btn-row { margin: 0 0 10px; }
+.rback { margin-top: 12px; }
+.psaved__list > li { flex-wrap: wrap; }
+.psaved__list > li > span:first-child { flex: 1 1 180px; }
+.psaved__list > li > span:first-child b { white-space: normal; }
+.psaved__list details { flex-basis: 100%; font-size: .9rem; }
+.psaved__list summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 4px 0; }
+.psaved__list details ol { margin: 8px 0; padding-inline-start: 22px; }
+.psaved__list details ol li { display: list-item; padding: 2px 0; background: none; border: 0; border-radius: 0; }
+.psaved__list details .pbudget__rows li { background: none; border-radius: 0; border: 0; border-bottom: 1px dashed var(--border); padding: 6px 0; }
+.dplans { padding: 16px 16px 4px; display: grid; gap: 8px; }
+.dplans h4 { margin: 0; }
+.dplan { display: grid; gap: 2px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); }
+.dplan small { color: var(--muted); }

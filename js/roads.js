@@ -166,12 +166,13 @@
     const steps = []; let result = '';
     const shell = (title, facts, body, mapTitle) => `<section class="presult rtrip" id="planResult"><div class="presult__head"><h2>${esc(title)}</h2></div>${facts}
       ${ctx.L && V.items.length ? `<section class="pmap glass-card"><div class="pmap__head"><h3>🗺️ ${mapTitle}</h3></div><div class="pmap__map" id="roadMap" role="region" aria-label="${mapTitle}"></div><small class="muted">${t('plan.road.mapHint')}</small></section>` : ''}
-      ${body}<div class="rbar" id="roadBar"></div><div class="btn-row rmoreacts" id="roadActs"></div><p class="muted small">${t('plan.road.note')} ${t('plan.road.straight')} ${t('plan.road.osm')}.</p></section>`;
+      ${body}<div class="rbar" id="roadBar"></div><div class="glass-card pbudget rcost" id="roadCost"></div><div class="glass-card pkeep" id="planKeep"></div><p class="muted small">${t('plan.road.note')} ${t('plan.road.straight')} ${t('plan.road.osm')}.</p></section>`;
 
     if (s.im === 'near') {
       steps.push(h.step(h.next(), t('plan.road.nearQ'), pick('fp', 'fg'), !!a));
       if (a) {
         steps.push(h.step(h.next(), t('plan.road.radiusQ'), `<div class="choices choices--wrap">${[25, 50, 100].map((k) => h.choice('rd', String(k), t('plan.road.radius', { km: k }), '📏', String(V.km))).join('')}</div>`, true));
+        steps.push(tripStep(ctx, s, h));
         result = shell(t('plan.road.titleNear', { from: a.name }), '', V.items.length ? `<p class="muted">${t('plan.road.hintNear')}</p>${list(ctx, s, V.items, 20)}` : `<p class="pinfo">${t('plan.road.none', { km: V.km })}</p>`, t('plan.road.mapNear'));
       }
       return { steps: steps.join(''), result };
@@ -187,6 +188,7 @@
         return h.choice('rn', String(i + 1), `${V.all.length > 1 ? t('plan.road.roadN', { n: i + 1 }) + ': ' : ''}${label(R)}`, '🛣️', String(V.i + 1), facts);
       }).join('');
       steps.push(h.step(h.next(), t('plan.road.routeQ'), `<div class="choices rroads">${cards}</div>`, true));
+      steps.push(tripStep(ctx, s, h));
       const z = [0, 1, 2].map((k) => V.items.filter((o) => o.zone === k));
       const block = (title, items, open) => (items.length ? `<details class="rzone" ${open ? 'open' : ''}><summary><b>${esc(title)}</b> <span class="muted">(${items.length})</span></summary>${list(ctx, s, items, 20)}</details>` : '');
       const warn = (P.roads.notes || []).filter((x) => project(V.R, x.near).off <= x.km).map((x) => `<p class="pinfo pinfo--warn">⚠️ ${esc(x.text)}</p>`).join('');
@@ -194,6 +196,46 @@
         V.items.length ? `<p class="muted">${t('plan.road.hint')}</p>${block(t('plan.road.inStart', { name: a.name }), z[0], z[0].length <= 8 || z[0].some((o) => s.pk.includes(o.x.id)))}${block(t('plan.road.onWay'), z[1], true)}${block(t('plan.road.inEnd', { name: b.name }), z[2], z[2].length <= 8 || !z[1].length || z[2].some((o) => s.pk.includes(o.x.id)))}` : `<p class="pinfo">${t('plan.road.spot0')}</p>`, t('plan.road.mapTitle'));
     }
     return { steps: steps.join(''), result };
+  }
+
+  // Dates, travellers and comfort level: all optional, used for the budget and the saved plan
+  function tripStep(ctx, s, h) {
+    const { t, esc } = ctx, today = new Date().toISOString().slice(0, 10), bl = s.bl || 'comfort', d = Math.max(1, s.days || 0);
+    return h.step(h.next(), t('plan.road.whenQ'), `<p class="muted small">${t('plan.road.whenHint')}</p><div class="pgrid">
+        <label class="field field--sel"><span>${t('plan.road.dateFrom')}</span><input type="date" name="from" value="${esc(s.from)}" min="${s.from && s.from < today ? esc(s.from) : today}"></label>
+        <label class="field field--sel"><span>${t('plan.road.dateTo')}</span><input type="date" name="to" value="${esc(s.to)}" min="${esc(s.from || today)}" ${s.from ? '' : 'disabled'}></label>
+        <label class="field field--sel"><span>${t('plan.travellers')}</span><input type="number" name="ppl" min="1" max="12" value="${window.TG_PLANNER.people(s)}"></label></div>
+      ${s.from ? `<p class="pinfo">📅 ${d === 1 ? t('plan.road.oneDay') : t('plan.road.days', { n: d, nights: d - 1 })}</p>` : ''}
+      <div class="choices">${[['eco', '🎒'], ['comfort', '🛏️'], ['lux', '💎']].map(([k, i]) => h.choice('bl', k, t('plan.' + k), i, bl, t('plan.' + k + 'Sub'))).join('')}</div>
+      ${s.im === 'road' ? `<div class="choices rback">${h.choice('rb', 'back', t('plan.road.back'), '🔁', s.rb || 'back')}${h.choice('rb', 'one', t('plan.road.oneWay'), '➡️', s.rb || 'back')}</div>` : ''}`, !!s.from);
+  }
+
+  // Estimated cost of the trip with your own car, from the same price table as the full planner
+  function cost(ctx, s, V, picked) {
+    const { P, t } = ctx, T = window.TG_PLANNER, C = P.costs, ti = T.tierIdx(s), ppl = T.people(s), d = Math.max(1, s.days || 0), nights = d - 1, rows = [];
+    const add = (label, lo, hi, note) => { if (hi >= 1) rows.push({ label, lo: Math.round(lo), hi: Math.round(hi), note }); };
+    let km = 0;
+    if (V.R) km = V.R.km * (s.rb === 'one' ? 1 : 2) + picked.reduce((a, o) => a + o.off * 2 * 1.3, 0);
+    else { let p = V.a.ll; picked.forEach((o) => { km += dist(p, o.x.coords) * 1.3; p = o.x.coords; }); if (picked.length) km += dist(p, V.a.ll) * 1.3; }
+    add(t('plan.road.fuel'), km * C.fuelPerKm[0], km * C.fuelPerKm[1], t(V.R ? (s.rb === 'one' ? 'plan.road.fuelOne' : 'plan.road.fuelBack') : 'plan.road.fuelNear', { km: near5(km) }));
+    if (nights) { const r = T.lodgingRate(P, (V.b || V.a).name, ti), rooms = Math.ceil(ppl / 2); add(t('plan.road.hotel'), r[0] * nights * rooms, r[1] * nights * rooms, t('plan.road.hotelNote', { nights, rooms })); }
+    add(t('plan.road.food'), C.food[ti][0] * ppl * d, C.food[ti][1] * ppl * d, t('plan.road.foodNote', { ppl, d }));
+    const need = (v) => picked.filter((o) => o.x.tickets && o.x.tickets.required === v).length, req = need(true), par = need('partial');
+    add(t('plan.road.tickets'), (req * C.tickets.required[0] + par * C.tickets.partial[0]) * ppl, (req * C.tickets.required[1] + par * C.tickets.partial[1]) * ppl, t('plan.road.ticketsNote', { n: req + par }));
+    const num = (n) => Math.round(n).toLocaleString('en-US'), range = (a, b) => `${T.money(P)} ${num(a)} – ${num(b)}`;
+    const lo = rows.reduce((a, r) => a + r.lo, 0), hi = rows.reduce((a, r) => a + r.hi, 0);
+    return { rows: rows.map((r) => ({ ...r, text: range(r.lo, r.hi) })), total: range(lo, hi), ppl, d, km };
+  }
+  function costHtml(ctx, s, b) {
+    const { t, esc } = ctx;
+    return `<h3>💰 ${t('plan.budgetTitle')}</h3><div class="pbudget__total"><b>${b.total}</b><small>${b.ppl} ${t('plan.travellersLower')} · ${b.d === 1 ? t('plan.road.oneDay') : t('plan.road.days', { n: b.d, nights: b.d - 1 })}</small></div>
+      <ul class="pbudget__rows">${b.rows.map((r) => `<li><span><b>${esc(r.label)}</b><small>${esc(r.note)}</small></span><em>${r.text}</em></li>`).join('')}</ul><small class="muted">${s.from ? '' : t('plan.road.costNoDate') + ' '}${t('plan.road.costNote')}</small>`;
+  }
+  // The plan as it is saved, put in a calendar or sent
+  function entry(ctx, s, V, picked) {
+    const { t } = ctx, b = cost(ctx, s, V, picked);
+    const road = V.R ? `${V.R.via.length ? t('plan.road.via') + ' ' + V.R.via.join(', ') : t('plan.road.direct')} · ${near5(V.R.km)} km · ${t('plan.road.about')} ${time(V.R.min)}` : t('plan.road.radius', { km: V.km });
+    return { title: V.b ? `${V.a.name} → ${V.b.name}` : t('plan.road.titleNear', { from: V.a.name }), from: s.from, to: s.from ? s.to : '', facts: `${road} · ${b.ppl} ${t('plan.travellersLower')}`, places: picked.map((o) => short(o.x.name)), budget: b.total, rows: b.rows.map((r) => [r.label, r.text]) };
   }
 
   const ll = (p) => p[0].toFixed(5) + ',' + p[1].toFixed(5);
@@ -225,22 +267,20 @@
     if (sw) sw.addEventListener('click', () => { [s.fp, s.fg, s.tp, s.tg] = [s.tp, s.tg, s.fp, s.fg]; s.rn = ''; s.pk = []; const y = scrollY; h.rerender(); scrollTo(0, y); });
     const bar = root.querySelector('#roadBar'); if (!bar) return;
     const known = new Set(V.items.map((o) => o.x.id)); s.pk = s.pk.filter((id) => known.has(id));
-    const pins = {};
+    const pins = {}, chosen = () => V.items.filter((o) => s.pk.includes(o.x.id));
+    const cards = () => { root.querySelector('#roadCost').innerHTML = costHtml(ctx, s, cost(ctx, s, V, chosen())); };
+    cards(); const keepPaint = h.keep(root.querySelector('#planKeep'), () => entry(ctx, s, V, chosen()));
     const paint = () => {
-      const picked = V.items.filter((o) => s.pk.includes(o.x.id)), n = picked.length, links = n || V.b ? gmaps(V, picked) : [];
-      const title = V.b ? `${V.a.name} → ${V.b.name}` : V.a.name;
-      const msg = [`🚗 ${title}`, picked.slice(0, 8).map((o) => '📍 ' + short(o.x.name)).join('\n'), location.href].filter(Boolean).join('\n\n');
-      bar.innerHTML = `<b>${n === 0 ? t('plan.road.picked0') : n === 1 ? t('plan.road.picked1') : t('plan.road.picked', { n })}</b><div class="btn-row">${links.map((u, i) => `<a class="btn btn--sm btn--primary" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${links.length > 1 ? t('plan.road.openPart', { n: i + 1 }) : t('plan.road.open')}</a>`).join('')}</div>`;
-      const acts = root.querySelector('#roadActs');
-      acts.innerHTML = `<a class="btn btn--sm btn--ghost" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener noreferrer">WhatsApp</a><button type="button" class="btn btn--sm btn--ghost" data-road-copy>${t('plan.road.copy')}</button>${n ? `<button type="button" class="btn btn--sm btn--ghost" data-road-clear>${t('plan.road.clear')}</button>` : ''}`;
-      acts.querySelector('[data-road-copy]').addEventListener('click', () => { Promise.resolve(navigator.clipboard ? navigator.clipboard.writeText(location.href) : Promise.reject()).then(() => ctx.toast(t('common.copied'))).catch(() => { /* clipboard not allowed */ }); });
-      const c = acts.querySelector('[data-road-clear]'); if (c) c.addEventListener('click', () => { s.pk.slice().forEach(toggle); });
+      const picked = chosen(), n = picked.length, links = n || V.b ? gmaps(V, picked) : [];
+      bar.innerHTML = `<b>${n === 0 ? t('plan.road.picked0') : n === 1 ? t('plan.road.picked1') : t('plan.road.picked', { n })}</b><div class="btn-row">${links.map((u, i) => `<a class="btn btn--sm btn--primary" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${links.length > 1 ? t('plan.road.openPart', { n: i + 1 }) : t('plan.road.open')}</a>`).join('')}<button type="button" class="btn btn--sm btn--ghost" data-road-save>⭐ ${t('plan.road.save')}</button>${n ? `<button type="button" class="btn btn--sm btn--ghost rclear" data-road-clear>${t('plan.road.clear')}</button>` : ''}</div>`;
+      bar.querySelector('[data-road-save]').addEventListener('click', () => { const b = root.querySelector('#planKeep [data-keep="save"]'); if (b) b.click(); });
+      const c = bar.querySelector('[data-road-clear]'); if (c) c.addEventListener('click', () => { s.pk.slice().forEach(toggle); });
     };
     const toggle = (id) => {
       const i = s.pk.indexOf(id), on = i < 0; if (on) s.pk.push(id); else s.pk.splice(i, 1);
       root.querySelectorAll('[data-stop]').forEach((el) => { if (el.dataset.stop !== id) return; el.classList.toggle('on', on); const b = el.querySelector('[data-pick]'); b.setAttribute('aria-pressed', on); b.textContent = on ? '✓ ' + t('plan.road.added') : '＋ ' + t('plan.road.add'); });
       if (pins[id]) pins[id].setIcon(dot(on));
-      h.save(); paint();
+      h.save(); paint(); cards(); keepPaint();
     };
     root.querySelectorAll('[data-pick]').forEach((b) => b.addEventListener('click', () => toggle(b.dataset.pick)));
     paint();
@@ -260,5 +300,5 @@
     fit(); setTimeout(() => { if (ctx.map === map) { map.invalidateSize(); fit(); } }, 60);
   }
 
-  window.TG_ROADS = { build, routes, project, dist, along, view, bind, gmaps, resolve };
+  window.TG_ROADS = { build, routes, project, dist, along, view, bind, gmaps, resolve, cost, entry };
 })();
