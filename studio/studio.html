@@ -7,86 +7,133 @@
 <meta name="theme-color" content="#0b1220">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Studio">
 <link rel="manifest" href="/studio/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <title>GoSpotGuide Studio</title>
+<script>try{const m=localStorage.getItem("look");if(m)document.documentElement.dataset.look=m}catch{}</script>
 <style>
-:root{--navy:#0b1220;--navy2:#131d30;--gold:#f0b95a;--bg:#f7f3ec;--ink:#1c1a17;--mut:#7a7366;--line:#e6dfd2;--red:#b42318;--amber:#a8441c;--green:#157a52}
-*{box-sizing:border-box}
+:root{color-scheme:light;--navy:#0b1220;--gold:#f0b95a;--bg:#f4f1ea;--card:#fff;--ink:#1c1a17;--mut:#6f685b;--line:#e6dfd2;--soft:#efe9dc;--field:#fffdf9;--red:#b42318;--redbg:#fde7e5;--amber:#9a3f17;--amberbg:#fbe8dc;--green:#12694a;--greenbg:#dcf2e8;--accent:#8a5a00;--safe:env(safe-area-inset-bottom)}
+@media (prefers-color-scheme:dark){:root:not([data-look=light]){color-scheme:dark;--bg:#0b1220;--card:#151f33;--ink:#eef1f6;--mut:#9aa6ba;--line:#263350;--soft:#1f2b45;--field:#101a2d;--red:#ff9c93;--redbg:#43201f;--amber:#ffbe94;--amberbg:#40291c;--green:#7fe0b8;--greenbg:#153a2e;--accent:#f0b95a}}
+:root[data-look=dark]{color-scheme:dark;--bg:#0b1220;--card:#151f33;--ink:#eef1f6;--mut:#9aa6ba;--line:#263350;--soft:#1f2b45;--field:#101a2d;--red:#ff9c93;--redbg:#43201f;--amber:#ffbe94;--amberbg:#40291c;--green:#7fe0b8;--greenbg:#153a2e;--accent:#f0b95a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"Noto Sans Bengali",system-ui,sans-serif;-webkit-text-size-adjust:100%}
-header{background:var(--navy);color:#fff;padding:calc(env(safe-area-inset-top) + 14px) 16px 14px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
-header img{height:26px}
-header h1{font-size:17px;margin:0;flex:1;color:var(--gold);font-weight:700}
-header button{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:10px;padding:8px 12px;font:inherit;font-size:14px}
-main{padding:16px 14px calc(env(safe-area-inset-bottom) + 96px);max-width:680px;margin:0 auto}
-.card{background:#fff;border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 1px 0 var(--line)}
-h2{font-size:18px;margin:0 0 10px}
-label{display:block;font-weight:600;margin:14px 0 6px}
-.hint{color:var(--mut);font-size:14px;margin-top:4px}
-input[type=text],input[type=password],input[type=search],select,textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px;font:inherit;background:#fffdf9}
-textarea{min-height:260px;font-size:15px;line-height:1.6}
-input:focus,textarea:focus,select:focus{outline:none;border-color:var(--gold)}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:700;background:var(--navy);color:#fff;margin-top:14px;text-decoration:none;cursor:pointer}
-.btn.gold{background:var(--gold);color:var(--navy)}
-.btn.light{background:#efe8da;color:var(--navy)}
-.btn:disabled{opacity:.5}
-.row{display:flex;gap:10px}.row>*{flex:1}
-.seg{display:flex;background:#efe8da;border-radius:12px;padding:4px;gap:4px}
-.seg label{flex:1;margin:0;text-align:center;padding:9px 6px;border-radius:9px;font-size:14px;cursor:pointer;font-weight:600;color:var(--navy)}
-.seg input{display:none}.seg input:checked+span{display:block}
-.seg label:has(input:checked){background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.job{display:flex;align-items:center;gap:12px;padding:14px 4px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
-.job:last-child{border-bottom:0}
-.job .t{flex:1;font-weight:600}
-.job .d{color:var(--mut);font-size:13px;font-weight:400}
-.chip{font-size:13px;padding:4px 10px;border-radius:99px;white-space:nowrap;font-weight:600}
-.done{background:#dff3ea;color:var(--green)}.running,.starting{background:#fbe5d9;color:var(--amber)}.failed{background:#fee2e2;color:var(--red)}.idle{background:#efe8da;color:var(--mut)}
-.fab{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 16px);background:var(--gold);color:var(--navy);border:0;border-radius:99px;padding:15px 26px;font:inherit;font-weight:800;box-shadow:0 8px 24px rgba(11,18,32,.3);text-decoration:none;white-space:nowrap}
-video{width:100%;border-radius:12px;background:#000;display:block}
-video.tall{max-width:320px;margin:0 auto}
-img.thumb{width:100%;border-radius:12px;border:1px solid var(--line)}
-pre{white-space:pre-wrap;background:#fbf8f2;border:1px solid var(--line);border-radius:12px;padding:12px;font-family:inherit;font-size:14px;line-height:1.6;margin:0;max-height:320px;overflow:auto}
-.spin{width:22px;height:22px;border:3px solid #f6d9c8;border-top-color:var(--amber);border-radius:50%;animation:s 1s linear infinite;display:inline-block;vertical-align:middle}
-@keyframes s{to{transform:rotate(360deg)}}
-.status{display:flex;gap:12px;align-items:center;font-weight:600}
-.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 90px);transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9;max-width:90%}
-.toast.show{opacity:1}
-.empty{text-align:center;color:var(--mut);padding:30px 10px}
-a.small{color:var(--navy);font-size:14px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+/* top bar */
+.top{background:var(--navy);color:#fff;padding:calc(env(safe-area-inset-top) + 10px) 14px 10px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5;min-height:58px}
+.top img{height:23px}.top .t{flex:1;font-weight:700;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top.home .t{color:var(--gold)}
+.icb{background:rgba(255,255,255,.1);color:#fff;border:0;border-radius:12px;width:44px;height:44px;display:grid;place-items:center;flex:none}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+main{padding:16px 14px calc(var(--safe) + 110px);max-width:720px;margin:0 auto}
+/* bottom tabs */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(var(--safe) + 4px);display:flex;justify-content:space-around;align-items:flex-end}
+.tabs a{flex:1;max-width:120px;min-height:50px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--mut);text-decoration:none;font-size:12px;font-weight:600;border-radius:12px;position:relative}
+.tabs a.on{color:var(--accent)}
+.tabs .plus b{width:54px;height:54px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;margin-top:-26px;border:4px solid var(--card)}
+.dot{position:absolute;top:4px;left:calc(50% + 8px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--gold);color:var(--navy);font-size:11px;line-height:18px;text-align:center}
+/* blocks */
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px}
+.sec{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 10px}.sec h2{font-size:18px}.sec a{color:var(--accent);font-weight:600;text-decoration:none;padding:8px 0}
+h3{font-size:16px;margin-bottom:8px}
+.hint{color:var(--mut);font-size:14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;border:0;border-radius:14px;padding:12px 14px;font-weight:700;background:var(--soft);color:var(--ink);text-decoration:none}
+.btn.gold{background:var(--gold);color:var(--navy)}.btn:disabled{opacity:.5}
+.btn+.btn{margin-top:10px}
+.chip{font-size:13px;padding:3px 10px;border-radius:99px;white-space:nowrap;font-weight:600;display:inline-block}
+.done{background:var(--greenbg);color:var(--green)}.running,.starting{background:var(--amberbg);color:var(--amber)}.failed{background:var(--redbg);color:var(--red)}.idle{background:var(--soft);color:var(--mut)}
 .err{color:var(--red);font-weight:600;margin-top:8px}
-.list{max-height:260px;overflow:auto;border:1.5px solid var(--line);border-radius:12px;margin-top:8px;display:none}
-.list button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:#fff;padding:10px 12px;font:inherit;font-size:15px;cursor:pointer}
-.list button small{color:var(--mut)}
-.picked{margin-top:8px;padding:10px 12px;border-radius:12px;background:#fbf3e3;font-weight:600;display:none}
-.ytf{margin:12px 0}.ytf b{display:block;margin-bottom:6px}.ytf .btn{margin-top:6px;padding:10px}
-.dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.dl a{background:#efe8da;color:var(--navy);text-decoration:none;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600}
-.sheet{position:fixed;inset:0;background:rgba(11,18,32,.55);z-index:20;display:flex;align-items:flex-end;justify-content:center}
-.sheet>div{background:#fff;width:100%;max-width:680px;border-radius:20px 20px 0 0;padding:20px 16px calc(env(safe-area-inset-bottom) + 20px)}
-.sheet h2{overflow-wrap:anywhere}
-.bar{height:10px;border-radius:99px;background:#efe8da;overflow:hidden;margin:12px 0 6px}.bar i{display:block;height:100%;width:0;background:var(--gold)}
-.keep{display:flex;align-items:center;gap:8px;font-weight:500}.keep input{width:20px;height:20px}
-.pickf{margin-top:0;position:relative}.pickf input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
-.upf{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}.upf span{flex:1;overflow-wrap:anywhere}.upf button{border:0;background:#efe8da;border-radius:10px;width:40px;height:40px;font-size:16px}
+.empty{text-align:center;color:var(--mut);padding:30px 10px}
+input[type=text],input[type=password],input[type=search],select,textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px;background:var(--field);min-height:50px}
+/* home */
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quick a{border-radius:18px;padding:16px;text-decoration:none;min-height:128px;display:flex;flex-direction:column;justify-content:space-between;font-weight:700;line-height:1.3}
+.quick a small{display:block;font-weight:500;opacity:.85;font-size:13px;margin-top:2px}
+.quick .a{background:var(--gold);color:var(--navy)}.quick .b{background:#1b2a47;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.stats a{padding:12px 4px;text-align:center;text-decoration:none;color:var(--mut);font-size:13px}.stats b{display:block;font-size:24px;color:var(--ink);line-height:1.2}.stats a+a{border-left:1px solid var(--line)}
+.live{display:block;text-decoration:none;color:inherit}
+.bar{height:8px;border-radius:99px;background:var(--soft);overflow:hidden;margin:12px 0 8px}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+.hs{display:flex;gap:12px;overflow-x:auto;margin:0 -14px;padding:2px 14px 6px;scroll-snap-type:x proximity;scrollbar-width:none}.hs::-webkit-scrollbar{display:none}
+.sug{flex:0 0 150px;scroll-snap-align:start;border:0;background:none;padding:0;text-align:left;font-weight:600;font-size:14px;line-height:1.35}
+.sug .pic{width:150px;height:104px;border-radius:14px;margin-bottom:6px}
+.pic{background:#1b2a47 center/cover no-repeat;display:grid;place-items:center;color:var(--gold);flex:none}
+/* lists */
+.item{display:flex;align-items:center;gap:12px;padding:10px;margin-bottom:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;color:inherit;text-decoration:none;width:100%;text-align:left}
+.item .pic{width:84px;height:62px;border-radius:11px}
+.item .n{flex:1;min-width:0;font-weight:600;line-height:1.35}.item .n span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.item small{display:block;color:var(--mut);font-weight:400;font-size:13px;margin-top:3px}
+.filters{display:flex;gap:8px;overflow-x:auto;margin:12px -14px;padding:0 14px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}
+.f{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:8px 15px;min-height:42px;font-size:14px;font-weight:600;white-space:nowrap}.f.on{background:var(--navy);border-color:var(--gold);color:#fff}
+/* maker */
+.steps{display:flex;gap:6px;margin-bottom:16px}.steps i{flex:1;height:5px;border-radius:9px;background:var(--line)}.steps i.on{background:var(--gold)}
+.q{font-size:22px;line-height:1.3;margin-bottom:4px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:13px;margin-top:10px;min-height:62px}
+.opt.on{border-color:var(--gold)}.opt .n{flex:1;font-weight:700}.opt small{display:block;font-weight:400;color:var(--mut);font-size:14px}
+.opt .r{width:24px;height:24px;border-radius:50%;border:2px solid var(--mut);flex:none;display:grid;place-items:center}.opt.on .r{background:var(--gold);border-color:var(--gold)}.opt.on .r::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--navy)}
+.vo{display:flex;gap:8px;margin-top:10px}.vo .opt{margin:0;flex:1}.play{width:62px;border:2px solid var(--line);background:var(--card);border-radius:16px;display:grid;place-items:center;color:var(--accent);flex:none}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--soft);border-radius:14px;padding:4px;gap:4px}
+.seg button{border:0;background:none;border-radius:11px;min-height:46px;padding:4px 6px;font-size:14px;font-weight:600;line-height:1.25}.seg button.on{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.ph{position:relative;aspect-ratio:4/3;border:0;padding:0;border-radius:12px;overflow:hidden;background:var(--soft)}.ph img,.ph video{width:100%;height:100%;object-fit:cover;display:block}
+.ph .m{position:absolute;right:6px;top:6px;width:26px;height:26px;border-radius:50%;background:rgba(11,18,32,.6);border:2px solid #fff;color:var(--navy);display:grid;place-items:center;font-size:14px;font-weight:800}.ph.on .m{background:var(--gold)}.ph:not(.on) img{opacity:.55}
+.ph:disabled{cursor:default}.ph .no{position:absolute;inset:auto 0 0 0;background:rgba(11,18,32,.82);color:#fff;font-size:11px;padding:3px;text-align:center}
+.ph .x{position:absolute;right:4px;top:4px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(11,18,32,.8);color:#fff}.ph .sz{position:absolute;left:0;right:0;bottom:0;background:rgba(11,18,32,.7);color:#fff;font-size:11px;text-align:center;padding:2px}
+.pickf{position:relative;margin-top:12px;overflow:hidden}.pickf input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;font-size:60px}
+.act{position:fixed;left:0;right:0;bottom:0;z-index:7;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(var(--safe) + 10px)}.act>div{max-width:692px;margin:0 auto;display:flex;gap:10px}.act .btn+.btn{margin:0}.act .btn.back{flex:0 0 100px}.act .err{max-width:692px;margin:0 auto 8px}
+dl{margin:0}dl div{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}dl div:last-child{border:0}dt{color:var(--mut);flex:0 0 92px}dd{margin:0;flex:1;font-weight:600;overflow-wrap:anywhere}
+.edit{border:0;background:none;color:var(--accent);font-weight:700;padding:0 6px;min-height:28px}
+/* a video */
+.jtabs{position:sticky;top:calc(env(safe-area-inset-top) + 58px);z-index:4;background:var(--bg);padding:8px 0 10px;margin-top:-8px}
+video.big{width:100%;border-radius:16px;background:#000;display:block;aspect-ratio:16/9}video.tall{max-width:300px;margin:0 auto;aspect-ratio:9/16}
+.dl{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;font-weight:600;min-height:54px}.dl:last-child{border:0}.dl span{flex:1}.dl small{display:block;color:var(--mut);font-weight:400}.dl svg{color:var(--accent)}
+.thumb{width:100%;border-radius:14px;display:block;margin-bottom:6px}
+.ytf{border-bottom:1px solid var(--line);padding:14px 0}.ytf:last-child{border:0}.ytf .h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}.cp{border:0;border-radius:12px;background:var(--soft);font-weight:700;padding:8px 16px;min-height:44px;flex:none}
+.ytf p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}.ytf p.long{max-height:130px;overflow:auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}summary{padding:14px 16px;font-weight:700;cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;min-height:54px}summary::-webkit-details-marker{display:none}summary span{flex:1}summary small{font-weight:400;color:var(--mut)}summary .i{width:20px;height:20px;transition:transform .2s}details[open] summary .i{transform:rotate(90deg)}details>div{padding:0 16px 16px}
+textarea{font-size:16px;line-height:1.6;min-height:110px;resize:vertical}
+ol,ul{margin:0;padding-left:22px}li{margin:6px 0}
+.spin{width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--gold);border-radius:50%;animation:s 1s linear infinite;display:inline-block;vertical-align:middle;flex:none}@keyframes s{to{transform:rotate(360deg)}}
+.toast{position:fixed;left:50%;bottom:calc(var(--safe) + 96px);transform:translateX(-50%);background:var(--navy);color:#fff;border:1px solid var(--gold);padding:11px 18px;border-radius:14px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30;max-width:90%;text-align:center}.toast.show{opacity:1}
+.sheet{position:fixed;inset:0;background:rgba(5,9,17,.6);z-index:20;display:flex;align-items:flex-end;justify-content:center}.sheet>div{background:var(--card);width:100%;max-width:720px;border-radius:22px 22px 0 0;padding:20px 16px calc(var(--safe) + 20px)}.sheet h2{overflow-wrap:anywhere;font-size:18px}.sheet .btn{margin-top:12px}
+.login{max-width:400px;margin:8vh auto 0;text-align:center}.login .card{text-align:left}.login img{width:76px;border-radius:18px;margin-bottom:12px}
+@media (min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.spin{animation-duration:3s}}
 </style>
 </head>
 <body>
-<header><img src="/assets/logo-white.png" alt="GoSpotGuide"><h1>Studio</h1><button id="refresh" aria-label="রিফ্রেশ">↻</button></header>
+<header class="top home" id="top"></header>
 <main id="app"></main>
-<div class="toast" id="toast"></div>
+<nav class="tabs" id="tabs" aria-label="মেনু" hidden></nav>
+<div id="act"></div>
+<div class="toast" id="toast" role="status"></div>
 <script>
 "use strict";
-const $ = (s, el = document) => el.querySelector(s);
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const app = $("#app");
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const STATUS = { done: "✅ তৈরি", running: "⏳ তৈরি হচ্ছে", starting: "⏳ শুরু হচ্ছে", failed: "❌ সমস্যা", idle: "—" };
-const VOICES = [["george", "George — ব্রিটিশ, ডকুমেন্টারি (ডিফল্ট)"], ["lewis", "Lewis — ব্রিটিশ, গভীর"], ["michael", "Michael — আমেরিকান, উষ্ণ"], ["adam", "Adam — আমেরিকান"], ["onyx", "Onyx — আমেরিকান, ভারী"], ["fenrir", "Fenrir — আমেরিকান, জোরালো"]];
+const ls = { get: (k, d = "") => { try { return localStorage.getItem(k) ?? d; } catch { return d; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+const I = (n) => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${{
+  home: '<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>', film: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5l5 2.5-5 2.5z"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>', gear: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>', next: '<path d="M9 5l7 7-7 7"/>', re: '<path d="M20 11a8 8 0 1 0-2 6"/><path d="M20 5v6h-6"/>', pin: '<path d="M12 21s7-6 7-11.5a7 7 0 1 0-14 0C5 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21h15"/>', play: '<path d="M8 5l11 7-11 7z" fill="currentColor"/>', stop: '<rect x="7" y="7" width="10" height="10" fill="currentColor"/>',
+  down: '<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>', help: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.700M12 17h.01"/>' }[n]}</svg>`;
+const STATUS = { done: "তৈরি", running: "তৈরি হচ্ছে", starting: "শুরু হচ্ছে", failed: "সমস্যা", idle: "অপেক্ষায়" };
+const VOICES = [["george", "George", "ব্রিটিশ · ডকুমেন্টারি, সবচেয়ে মানানসই"], ["lewis", "Lewis", "ব্রিটিশ · গভীর"], ["michael", "Michael", "আমেরিকান · উষ্ণ"], ["adam", "Adam", "আমেরিকান · স্বাভাবিক"], ["onyx", "Onyx", "আমেরিকান · ভারী"], ["fenrir", "Fenrir", "আমেরিকান · জোরালো"]];
 const OLD_VOICE = { norman: "george", john: "lewis", joe: "michael", bryce: "adam" };
-const SCENE_BN = { intro: "শুরু", see: "যা মিস করবেন না", next: "টিপস ও কাছের জায়গা", history: "ইতিহাস", today: "বর্তমান অবস্থা", visit: "কীভাবে যাবেন", end: "শেষ ও সূত্র", history2: "ইতিহাস ২", history3: "ইতিহাস ৩", history4: "ইতিহাস ৪", history5: "ইতিহাস ৫", short: "Short ভিডিওর তথ্য", cta: "Short-এর শেষ (চ্যানেল)", title: "শুরু", ancient: "প্রাচীন যুগ",
+const FORMATS = [["both", "দুটোই", "একবারে দুই মাপের ভিডিও"], ["wide", "YouTube ভিডিও", "চওড়া (16:9), পুরো গল্প"], ["short", "Short / Reels / TikTok", "খাড়া (9:16), ১ মিনিটের কম"]];
+const SPEEDS = [["1.0", "দ্রুত"], ["1.2", "স্বাভাবিক"], ["1.4", "ধীর"]];
+const REG = { riyadh: "রিয়াদ", makkah: "মক্কা", madinah: "মদিনা", eastern: "পূর্বাঞ্চল", asir: "আসির", qassim: "কাসিম", tabuk: "তাবুক", hail: "হাইল", jazan: "জাজান", najran: "নাজরান", bahah: "বাহা", "northern-borders": "উত্তর সীমান্ত", jawf: "জাওফ" };
+const SCENE_BN = { intro: "শুরু", see: "যা মিস করবেন না", next: "টিপস ও কাছের জায়গা", history: "ইতিহাস", today: "বর্তমান অবস্থা", visit: "কীভাবে যাবেন", end: "শেষ ও সূত্র", history2: "ইতিহাস ২", history3: "ইতিহাস ৩", history4: "ইতিহাস ৪", history5: "ইতিহাস ৫", short: "Short ভিডিওর তথ্য", cta: "Short-এর শেষ", title: "শুরু", ancient: "প্রাচীন যুগ",
   y1727: "১৭২৭", y1818: "১৮১৮", y1902: "১৯০২", unify: "একীকরণ", y1932: "১৯৩২", y1938: "১৯৩৮", unesco: "UNESCO", modern: "NEOM ও ই-ভিসা", today2: "আজ" };
-let timer = null, SPOTS = null;
+const VOICE_URL = "https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/studio/voices/";
+let timer = null, tick = null, SPOTS = null, MEDIA = {}, JOBS = null;
 
-function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 2600); }
+let toastT; function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove("show"), 2800); }
 function bn(n) { return String(n).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]); }
 function ago(t) {
   const s = (Date.now() - Date.parse(t)) / 1000;
@@ -94,81 +141,161 @@ function ago(t) {
   if (s < 86400) return bn(Math.round(s / 3600)) + " ঘণ্টা আগে";
   return new Date(t).toLocaleDateString("bn-BD", { day: "numeric", month: "short" });
 }
+const mb = (n) => bn((n / 1e6).toFixed(1)) + " MB";
+const busy = (s) => s === "running" || s === "starting";
 async function api(path, opts = {}) {
-  const r = await fetch("/studio/api/" + path, { credentials: "same-origin", ...opts,
-    headers: opts.body ? { "content-type": "application/json" } : {} });
+  let r; try { r = await fetch("/studio/api/" + path, { credentials: "same-origin", ...opts, headers: opts.body ? { "content-type": "application/json" } : {} }); }
+  catch { throw new Error("ইন্টারনেট নেই"); }
   const d = await r.json().catch(() => ({ ok: false }));
   if (r.status === 401 && d.error === "login") { showLogin(); throw new Error("login"); }
   if (r.status === 503 && d.error === "setup") { showSetup(); throw new Error("setup"); }
   if (!d.ok) throw new Error(d.error || "error");
   return d;
 }
-function showSetup() {
-  app.innerHTML = `<div class="card"><h2>সেটআপ বাকি</h2><p>Cloudflare-এ <b>STUDIO_PASSWORD</b> আর <b>GITHUB_TOKEN</b> secret দুটো এখনো বসানো হয়নি।</p></div>`;
+const quiet = (e) => e.message === "login" || e.message === "setup";
+
+// ---------- the site's photos (same file the website uses) and the list of spots ----------
+window.TG = { registerMedia: (c, m) => { if (c === "saudi-arabia") MEDIA = m.spots || {}; } };
+const mediaReady = new Promise((ok) => { const s = document.createElement("script"); s.src = "/data/saudi-arabia/media.js"; s.onload = s.onerror = ok; document.head.append(s); });
+let spotsP = null;
+function loadSpots() { return spotsP = spotsP || api("spots").then((d) => { SPOTS = d.spots; }).catch((e) => { spotsP = null; throw e; }); }
+// same rule as the video tool: owner and visitor photos, public domain, CC BY and CC BY-SA
+function usable(m) { const l = (m.license || "").trim(); return m.credit === "Shared by site owner" || l === "Used with permission" || /^(public domain|cc0)$/i.test(l) || /^CC BY(-SA)? \d/i.test(l); }
+const pics = (id) => (MEDIA[id] || []).map((m, i) => ({ ...m, n: i + 1, ok: usable(m) }));
+const url1 = (p) => "/" + encodeURI(p).replace(/['()]/g, (c) => "%" + c.charCodeAt(0).toString(16));
+function pic(id, icon = "pin") { const m = pics(id)[0]; return m ? `<div class="pic" style="background-image:url('${esc(url1(m.thumb || m.src))}')"></div>` : `<div class="pic">${I(icon)}</div>`; }
+const spotByTitle = (t) => (SPOTS || []).find((s) => s.name === t);
+
+// ---------- frame: top bar, tabs ----------
+function frame({ title = "", back = "", tab = "", tabs = true, refresh = false } = {}) {
+  clearInterval(timer); clearInterval(tick); stopVoice(); $("#act").innerHTML = "";
+  const top = $("#top"); top.className = "top" + (title ? "" : " home");
+  top.innerHTML = (back !== "" ? `<a class="icb" href="${back}" aria-label="পেছনে">${I("back")}</a>` : "") + (title ? `<h1 class="t">${esc(title)}</h1>` : `<img src="/assets/logo-white.png" alt="GoSpotGuide"><h1 class="t">Studio</h1>`)
+    + (refresh ? `<button class="icb" id="refresh" aria-label="রিফ্রেশ">${I("re")}</button>` : "");
+  if (refresh) $("#refresh").onclick = () => route();
+  $("#tabs").hidden = !tabs;
+  $("#tabs").innerHTML = [["home", "#", "home", "হোম"], ["videos", "#videos", "film", "ভিডিও"], ["new", "#new", "plus", "নতুন"], ["more", "#more", "gear", "সেটিংস"], ["help", "#help", "help", "সাহায্য"]]
+    .map(([k, h, ic, t]) => `<a href="${h}" class="${k === tab ? "on" : ""} ${k === "new" ? "plus" : ""}" ${k === tab ? 'aria-current="page"' : ""}>${k === "new" ? `<b>${I(ic)}</b>` : I(ic)}${t}${k === "videos" ? `<span class="dot" id="dot" hidden></span>` : ""}</a>`).join("");
+  badge(); window.scrollTo(0, 0);
 }
+function badge() { const n = (JOBS || []).filter((j) => busy(j.status)).length, d = $("#dot"); if (d) { d.hidden = !n; d.textContent = bn(n); } }
+function showSetup() { frame({ tabs: false }); app.innerHTML = `<div class="card"><h2>সেটআপ বাকি</h2><p>Cloudflare-এ <b>STUDIO_PASSWORD</b> আর <b>GITHUB_TOKEN</b> secret দুটো এখনো বসানো হয়নি।</p></div>`; }
 function showLogin() {
-  clearInterval(timer);
-  app.innerHTML = `<div class="card"><h2>লগইন</h2>
-    <form id="lf"><label for="pw">পাসওয়ার্ড</label><input id="pw" type="password" autocomplete="current-password" required>
-    <button class="btn">ঢুকুন</button><div class="err" id="le"></div></form></div>`;
+  frame({ tabs: false });
+  app.innerHTML = `<div class="login"><img src="/assets/icon-192.png" alt=""><h2>GoSpotGuide Studio</h2><p class="hint" style="margin:4px 0 18px">আপনার ভিডিও বানানোর জায়গা</p>
+    <form class="card" id="lf"><label for="pw"><b>পাসওয়ার্ড</b></label><input id="pw" type="password" autocomplete="current-password" required style="margin:8px 0 12px">
+    <button class="btn gold">ঢুকুন</button><div class="err" id="le" role="alert"></div></form></div>`;
   $("#lf").onsubmit = async (e) => {
     e.preventDefault(); $("#le").textContent = "";
     try { await api("login", { method: "POST", body: JSON.stringify({ password: $("#pw").value }) }); route(); }
-    catch (err) { $("#le").textContent = err.message === "locked" ? "অনেকবার ভুল হয়েছে — ১৫ মিনিট পর চেষ্টা করুন" : "পাসওয়ার্ড ভুল"; }
+    catch (err) { $("#le").textContent = err.message === "locked" ? "অনেকবার ভুল হয়েছে। ১৫ মিনিট পর চেষ্টা করুন।" : err.message === "wrong" ? "পাসওয়ার্ড ভুল" : "হয়নি: " + err.message; }
   };
 }
 
-// ---------- list ----------
-async function showList() {
-  clearInterval(timer);
-  app.innerHTML = `<div class="card"><h2>ভিডিওগুলো</h2><div id="jl"><div class="empty"><span class="spin"></span></div></div></div>
-    <a class="fab" href="#new">＋ নতুন ভিডিও</a>`;
+// ---------- jobs ----------
+const seen = {};
+async function loadJobs() {
+  const { jobs } = await api("jobs");
+  for (const j of jobs) { if (busy(seen[j.n]) && !busy(j.status)) toast(j.status === "done" ? `✅ তৈরি: ${j.title}` : `❌ সমস্যা: ${j.title}`); seen[j.n] = j.status; }
+  JOBS = jobs; badge(); return jobs;
+}
+// how long a render has been going: known when it was started on this phone, else from the first request
+const started = (n, created, made) => Number(ls.get("run-" + n)) || (made ? 0 : Date.parse(created));
+function progress(n, created, made) {
+  const at = started(n, created, made); if (!at) return { pct: 30, text: "৫–১৫ মিনিট লাগে" };
+  const m = Math.max(0, (Date.now() - at) / 60000);
+  return { pct: Math.round(94 * (1 - Math.exp(-m / 6))) + 3, text: m < 1 ? "এইমাত্র শুরু হয়েছে" : `${bn(Math.round(m))} মিনিট হয়েছে · সাধারণত ৫–১৫ মিনিট লাগে` };
+}
+function jobRow(j) {
+  const s = spotByTitle(j.title);
+  return `<a class="item" href="#job/${j.n}">${j.kind === "history" ? `<div class="pic">${I("book")}</div>` : pic(s ? s.id : "")}<div class="n"><span>${j.kind === "history" ? "সৌদি আরবের ইতিহাস" : esc(j.title)}</span><small>${s ? esc(s.city) + " · " : ""}${ago(j.created)}</small></div><span class="chip ${j.status}">${STATUS[j.status]}</span></a>`;
+}
+const SPIN = `<div class="empty"><span class="spin"></span></div>`;
+
+async function showHome() {
+  frame({ tab: "home", refresh: true });
+  app.innerHTML = `<div class="quick"><a class="a" href="#new/1">${I("pin")}<span>একটা স্পটের ভিডিও<small>৮৯০+ স্পট থেকে বাছুন</small></span></a>
+    <a class="b" href="#new/history">${I("book")}<span>সৌদি আরবের ইতিহাস<small>১৭২৭ থেকে আজ</small></span></a></div><div id="hb">${SPIN}</div>`;
+  let last = "";
   const load = async () => {
-    try {
-      const { jobs } = await api("jobs");
-      $("#jl").innerHTML = jobs.length ? jobs.map((j) => `<a class="job" href="#job/${j.n}">
-        <div class="t">${esc(j.title)}<div class="d">${j.kind === "history" ? "ইতিহাস" : "স্পট"} · #${bn(j.n)} · ${ago(j.created)}</div></div>
-        <span class="chip ${j.status}">${STATUS[j.status]}</span></a>`).join("")
-        : `<div class="empty">এখনো কোনো ভিডিও নেই।<br>নিচের “নতুন ভিডিও” চাপুন।</div>`;
-    } catch (e) { if (e.message !== "login" && e.message !== "setup") $("#jl").innerHTML = `<div class="err">লোড হয়নি: ${esc(e.message)}</div>`; }
+    try { await Promise.all([loadJobs(), loadSpots(), mediaReady]); } catch (e) { if (!quiet(e) && !last) { $("#hb").innerHTML = `<div class="err">লোড হয়নি: ${esc(e.message)}</div><button class="btn" id="rt">আবার চেষ্টা করুন</button>`; $("#rt").onclick = route; } return; }
+    if (location.hash.length > 1 || !$("#hb")) return;
+    const live = JOBS.filter((j) => busy(j.status)), cnt = (f) => bn(JOBS.filter(f).length);
+    const made = new Set(JOBS.map((j) => j.title)), own = (s) => (MEDIA[s.id] || []).some((m) => m.credit === "Shared by site owner");
+    const sug = SPOTS.filter((s) => own(s) && !made.has(s.name)).concat(SPOTS.filter((s) => !own(s) && !made.has(s.name) && pics(s.id).filter((m) => m.ok).length >= 4)).slice(0, 12);
+    const html = live.map((j) => { const p = progress(j.n, j.created); return `<a class="card live" style="margin:14px 0 0" href="#job/${j.n}"><div style="display:flex;gap:10px;align-items:center"><span class="spin"></span><b style="flex:1">${esc(j.title)}</b><span class="chip ${j.status}">${STATUS[j.status]}</span></div><div class="bar"><i style="width:${p.pct}%"></i></div><div class="hint">${p.text}। অ্যাপ বন্ধ করলেও কাজ চলবে।</div></a>`; }).join("")
+      + `<div class="stats"><a href="#videos"><b>${cnt((j) => j.status === "done")}</b>তৈরি</a><a href="#videos/live"><b>${cnt((j) => busy(j.status))}</b>চলছে</a><a href="#videos/failed"><b>${cnt((j) => j.status === "failed")}</b>সমস্যা</a></div>`
+      + `<div class="sec"><h2>সাম্প্রতিক ভিডিও</h2><a href="#videos">সব দেখুন</a></div>` + (JOBS.slice(0, 4).map(jobRow).join("") || `<div class="card empty">এখনো কোনো ভিডিও নেই। ওপরের বাটন চেপে প্রথমটা বানান।</div>`)
+      + (sug.length ? `<div class="sec"><h2>এগুলোর ভিডিও বানাতে পারেন</h2></div><p class="hint" style="margin:-6px 2px 10px">ছবি আছে, কিন্তু ভিডিও হয়নি</p><div class="hs">${sug.map((s) => `<button class="sug" data-make="${esc(s.id)}">${pic(s.id)}${esc(short(s.name))}</button>`).join("")}</div>` : "");
+    if (html !== last) { const x = $(".hs") && $(".hs").scrollLeft; $("#hb").innerHTML = last = html; if (x) $(".hs").scrollLeft = x; }
   };
-  await load();
-  timer = setInterval(load, 20000);
+  await load(); if ($("#hb")) timer = setInterval(load, 20000);
+}
+const short = (n) => n.replace(/\s*\([^)]*\)/g, "").trim() || n;
+
+async function showVideos(f0) {
+  frame({ title: "আমার ভিডিও", tab: "videos", refresh: true });
+  let f = f0 || "all", q = "", last = "";
+  app.innerHTML = `<input type="search" id="vq" placeholder="ভিডিও খুঁজুন" aria-label="ভিডিও খুঁজুন"><div class="filters" id="vf"></div><div id="vl">${SPIN}</div>`;
+  const F = [["all", "সব", () => true], ["done", "তৈরি", (j) => j.status === "done"], ["live", "চলছে", (j) => busy(j.status)], ["failed", "সমস্যা", (j) => j.status === "failed"]];
+  const draw = () => {
+    if (!JOBS || !$("#vl")) return;
+    $("#vf").innerHTML = F.map(([k, t, fn]) => `<button class="f ${k === f ? "on" : ""}" data-f="${k}" aria-pressed="${k === f}">${t} ${bn(JOBS.filter(fn).length)}</button>`).join("");
+    const l = JOBS.filter(F.find((x) => x[0] === f)[2]).filter((j) => (j.title + " " + ((spotByTitle(j.title) || {}).city || "")).toLowerCase().includes(q));
+    const html = l.map(jobRow).join("") || `<div class="card empty">${JOBS.length ? "এখানে কিছু নেই" : "এখনো কোনো ভিডিও নেই"}</div>`;
+    if (html !== last) $("#vl").innerHTML = last = html;
+  };
+  $("#vf").onclick = (e) => { const b = e.target.closest("[data-f]"); if (b) { f = b.dataset.f; draw(); } };
+  $("#vq").oninput = () => { q = $("#vq").value.trim().toLowerCase(); draw(); };
+  const load = async () => { try { await Promise.all([loadJobs(), loadSpots(), mediaReady]); draw(); } catch (e) { if (!quiet(e) && !last && $("#vl")) $("#vl").innerHTML = `<div class="err">লোড হয়নি: ${esc(e.message)}</div>`; } };
+  draw(); await load(); if ($("#vl")) timer = setInterval(load, 20000);
 }
 
-// ---------- new ----------
-function settingsForm(s = {}) {
-  let v = s.voice || localStorage.getItem("voice") || "george"; v = OLD_VOICE[v] || v;
-  const sp = s.speed || localStorage.getItem("speed") || "1.2";
-  const f = s.format || "both";
-  return `<label>কোন ভিডিও বানাবে?</label>
-    <div class="seg">${[["both", "দুটোই"], ["wide", "🖥️ YouTube"], ["short", "📱 Short"]].map(([k, t]) =>
-      `<label><input type="radio" name="format" value="${k}" ${f === k ? "checked" : ""}>${t}</label>`).join("")}</div>
-    <label for="voice">কণ্ঠ</label>
-    <select id="voice">${VOICES.map(([k, t]) => `<option value="${k}" ${v === k ? "selected" : ""}>${t}</option>`).join("")}</select>
-    <label for="speed">গতি: <span id="spv">${sp}</span> <span class="hint">(বেশি = ধীরে)</span></label>
-    <input id="speed" type="range" min="0.9" max="1.6" step="0.1" value="${sp}" style="width:100%">`;
+// ---------- choices shared by "new" and "make again" ----------
+function defaults() { const v = ls.get("voice", "george"); return { voice: OLD_VOICE[v] || v, speed: ls.get("speed", "1.2"), format: ls.get("format", "both") }; }
+const near = (sp) => SPEEDS.reduce((a, b) => Math.abs(b[0] - sp) < Math.abs(a[0] - sp) ? b : a)[0];
+let au = null; function stopVoice() { if (au) { au.pause(); au = null; } $$(".play").forEach((b) => b.innerHTML = I("play")); }
+function choicesHtml(c, withFormat = true) {
+  return (withFormat ? `<h3>কোন মাপের ভিডিও?</h3>` + FORMATS.map(([k, t, d]) => `<button type="button" class="opt ${c.format === k ? "on" : ""}" data-c="format" data-v="${k}" aria-pressed="${c.format === k}"><span class="n">${t}<small>${d}</small></span><i class="r"></i></button>`).join("") + `<div style="height:22px"></div>` : "")
+    + `<h3>কার কণ্ঠে?</h3><p class="hint">▶ চেপে নমুনা শুনুন</p>` + VOICES.map(([k, t, d]) => `<div class="vo"><button type="button" class="opt ${c.voice === k ? "on" : ""}" data-c="voice" data-v="${k}" aria-pressed="${c.voice === k}"><span class="n">${t}<small>${d}</small></span><i class="r"></i></button><button type="button" class="play" data-play="${k}" aria-label="${t}-এর নমুনা শুনুন">${I("play")}</button></div>`).join("")
+    + `<div style="height:22px"></div><h3>কথার গতি</h3><div class="seg">${SPEEDS.map(([k, t]) => `<button type="button" data-c="speed" data-v="${k}" class="${near(c.speed) === k ? "on" : ""}" aria-pressed="${near(c.speed) === k}">${t}</button>`).join("")}</div>`;
 }
-function readSettings() {
-  const voice = $("#voice").value, speed = $("#speed").value;
-  try { localStorage.setItem("voice", voice); localStorage.setItem("speed", speed); } catch {}
-  return { format: (document.querySelector("input[name=format]:checked") || {}).value || "both", voice, speed };
+function wireChoices(box, c, changed = () => {}) {
+  box.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-c]"), p = e.target.closest("[data-play]");
+    if (b) { c[b.dataset.c] = b.dataset.v; $$(`[data-c=${b.dataset.c}]`, box).forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); }); changed(); }
+    if (p) { const was = au && au.k === p.dataset.play; stopVoice(); if (was) return; au = new Audio(VOICE_URL + p.dataset.play + ".mp3"); au.k = p.dataset.play; p.innerHTML = I("stop"); au.onended = stopVoice; au.play().catch((x) => { if (x.name !== "AbortError") { stopVoice(); toast("নমুনা চালানো যায়নি"); } }); }
+  });
 }
+
 // ---------- photos and the person's own files ----------
 const MAX_MB = 95, MAX_FILES = 12;
-function mediaForm(photos = "", kept = 0) {
-  return `<label for="photos">সাইটের কোন ছবি (ঐচ্ছিক)</label><input id="photos" type="text" inputmode="numeric" value="${esc(photos)}" placeholder="যেমন 1,3 — খালি রাখলে সব">
-    <div class="hint">স্পটের পেজে ছবিগুলো যে ক্রমে আছে, নম্বর সেই ক্রমে। ছবি না থাকলে ম্যাপ দেখাবে।</div>
-    ${kept ? `<label class="keep"><input type="checkbox" id="keep" checked> আগে আপলোড করা ${bn(kept)}টা ফাইলও রাখুন</label>` : ""}
-    <label for="up">নিজের ছবি বা ভিডিও যোগ করুন (ঐচ্ছিক)</label>
-    <label class="btn light pickf">＋ ছবি / ভিডিও বাছুন<input id="up" type="file" accept="image/*,video/*" multiple></label>
-    <div id="upl"></div>
-    <div class="hint">আপনার ফাইল আর সাইটের ছবি পালা করে দেখাবে। কিছু না দিলে শুধু সাইটের ছবি দিয়ে ভিডিও হবে। প্রতিটা ভিডিওর প্রথম ৬০ সেকেন্ড পর্যন্ত নেওয়া হয়, তার শব্দ বাদ যায়। একটা ভিডিও ${bn(MAX_MB)} MB-র কম হতে হবে। শুধু নিজের তোলা বা অনুমতি নেওয়া ফাইল দিন, Google-এর ছবি নয়।</div>`;
+let UP = [], KEEP = false;
+const isVid = (f) => /^video\/(mp4|quicktime|x-m4v)$/.test(f.type) || /\.(mp4|mov|m4v)$/i.test(f.name);
+function mediaHtml(id, kept = 0) {
+  const P = pics(id), good = P.filter((m) => m.ok);
+  return `<h3>সাইটের ছবি</h3>` + (good.length ? `<p class="hint">যেগুলো চান না সেগুলোতে চাপ দিয়ে বাদ দিন</p><div class="grid" id="sp"></div>` : `<div class="card hint" style="margin:0">এই স্পটের ব্যবহার করার মতো ছবি সাইটে নেই। নিজের ছবি না দিলে ভিডিওতে ম্যাপ দেখাবে।</div>`)
+    + `<div style="height:22px"></div><h3>নিজের ছবি ও ভিডিও</h3>` + (kept ? `<button type="button" class="opt ${KEEP ? "on" : ""}" id="keep" aria-pressed="${KEEP}" style="margin:0 0 10px"><span class="n">আগের ${bn(kept)}টা ফাইল রাখুন<small>আগের বার আপলোড করা</small></span><i class="r"></i></button>` : "")
+    + `<div class="grid" id="upl"></div><label class="btn pickf">${I("plus")} ফোন থেকে বাছুন<input id="up" type="file" accept="image/*,video/*" multiple aria-label="ফোন থেকে ছবি বা ভিডিও বাছুন"></label>
+    <p class="hint" style="margin-top:10px">সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল। ভিডিও ${bn(MAX_MB)} MB-র কম, প্রথম ৬০ সেকেন্ড নেওয়া হয়, শব্দ বাদ যায়। শুধু নিজের তোলা বা অনুমতি নেওয়া ফাইল দিন।</p>`;
 }
-let UP = [];
-function wireMedia() {
-  UP = []; const inp = $("#up"); if (!inp) return;
-  const draw = () => { $("#upl").innerHTML = UP.map((f, i) => `<div class="upf"><span>${isVid(f) ? "🎬" : "🖼️"} ${esc(f.name)} · ${bn((f.size / 1e6).toFixed(1))} MB</span><button type="button" data-rm="${i}" aria-label="বাদ দিন">✕</button></div>`).join(""); };
+// d.off = numbers of site photos left out. Returned as the bot wants it: "" = all, else "1,3"
+function photosValue(id, off) { const g = pics(id).filter((m) => m.ok); return off.size ? g.filter((m) => !off.has(m.n)).map((m) => m.n).join(",") : ""; }
+function offFrom(id, photos) { const on = new Set(String(photos || "").split(",").map(Number).filter(Boolean)); return new Set(on.size ? pics(id).filter((m) => m.ok && !on.has(m.n)).map((m) => m.n) : []); }
+function wireMedia(id, off) {
+  const inp = $("#up"); if (!inp) return;
+  const P = pics(id), sp = $("#sp");
+  const dsp = () => { if (sp) sp.innerHTML = P.map((m) => `<button type="button" class="ph ${m.ok && !off.has(m.n) ? "on" : ""}" data-n="${m.n}" ${m.ok ? "" : "disabled"} aria-pressed="${m.ok && !off.has(m.n)}" aria-label="ছবি ${bn(m.n)}"><img loading="lazy" alt="" src="${esc(url1(m.thumb || m.src))}">${m.ok ? `<span class="m">${off.has(m.n) ? "" : "✓"}</span>` : `<span class="no">লাইসেন্সে নেওয়া যায় না</span>`}</button>`).join(""); };
+  dsp();
+  if (sp) sp.onclick = (e) => {
+    const b = e.target.closest("[data-n]"); if (!b) return; const n = Number(b.dataset.n), t = new Set(off);
+    t.has(n) ? t.delete(n) : t.add(n);
+    if (P.filter((m) => m.ok && !t.has(m.n)).length < 1) return toast("অন্তত একটা ছবি রাখুন");
+    if (photosValue(id, t).length > 20) return toast("এত ছবি একসাথে বাছা যায় না। আরও কয়েকটা বাদ দিন, অথবা সব রাখুন।");
+    off.clear(); t.forEach((x) => off.add(x)); dsp();
+  };
+  const draw = () => { $("#upl").innerHTML = UP.map((f, i) => { f._u = f._u || URL.createObjectURL(f); return `<div class="ph on">${isVid(f) ? `<video muted playsinline preload="metadata" src="${f._u}#t=0.1"></video>` : `<img alt="" src="${f._u}">`}<button type="button" class="x" data-rm="${i}" aria-label="${esc(f.name)} বাদ দিন">✕</button><span class="sz">${isVid(f) ? "🎬 " : ""}${mb(f.size)}</span></div>`; }).join(""); };
+  draw();
   inp.onchange = () => {
     for (const f of inp.files) {
       if (UP.length >= MAX_FILES) { toast(`সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল`); break; }
@@ -178,9 +305,9 @@ function wireMedia() {
     }
     inp.value = ""; draw();
   };
-  $("#upl").onclick = (e) => { const b = e.target.closest("[data-rm]"); if (b) { UP.splice(Number(b.dataset.rm), 1); draw(); } };
+  $("#upl").onclick = (e) => { const b = e.target.closest("[data-rm]"); if (b) { const [f] = UP.splice(Number(b.dataset.rm), 1); URL.revokeObjectURL(f._u); draw(); } };
+  if ($("#keep")) $("#keep").onclick = () => { KEEP = !KEEP; $("#keep").classList.toggle("on", KEEP); $("#keep").setAttribute("aria-pressed", KEEP); };
 }
-const isVid = (f) => /^video\/(mp4|quicktime|x-m4v)$/.test(f.type) || /\.(mp4|mov|m4v)$/i.test(f.name);
 // photos are made smaller on the phone (saves data, removes the location stored in the photo)
 async function shrink(f) {
   const u = URL.createObjectURL(f);
@@ -203,7 +330,7 @@ function send(path, blob, onp) {
 }
 // returns the upload set's name for the job; earlier = the set already on the job, kept = names in it
 async function uploadAll(btn, earlier = "", kept = []) {
-  const keep = $("#keep") && $("#keep").checked;
+  const keep = KEEP;
   if (!UP.length) return earlier ? (keep ? earlier : "none") : undefined;
   if (keep && kept.length + UP.length > MAX_FILES) throw new Error(`আগেরগুলোসহ সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল দেওয়া যায়`);
   const label = btn.textContent;
@@ -226,135 +353,182 @@ async function uploadAll(btn, earlier = "", kept = []) {
     return media;
   } finally { btn.textContent = label; }
 }
-function wireSpeed() { const r = $("#speed"); if (r) r.oninput = () => { $("#spv").textContent = r.value; }; }
 
-async function showNew() {
-  clearInterval(timer);
-  app.innerHTML = `<div class="card"><h2>নতুন ভিডিও</h2>
-    <label>ধরন</label>
-    <div class="seg"><label><input type="radio" name="job" value="spot" checked>📍 একটা স্পট</label><label><input type="radio" name="job" value="history">📜 সৌদি আরবের ইতিহাস</label></div>
-    <div id="spotbox"><label for="q">স্পটের লিংক পেস্ট করুন, অথবা নাম লিখে খুঁজুন</label>
-      <input id="q" type="search" placeholder="gospotguide.com/saudi-arabia/hegra/  বা  Hegra" autocomplete="off">
-      <div class="hint">সাইটে স্পটের পেজ খুলে লিংক কপি করে এখানে দিন, স্পট আপনা-আপনি বেছে নেওয়া হবে।</div>
-      <div class="list" id="res"></div><div class="picked" id="picked"></div>
-      ${mediaForm()}</div>
-    ${settingsForm()}
-    <button class="btn gold" id="go">ভিডিও বানান</button><div class="err" id="ne"></div>
-    <a class="btn light" href="#">বাতিল</a></div>`;
-  wireSpeed(); wireMedia();
-  let picked = null;
-  const box = $("#spotbox");
-  document.querySelectorAll("input[name=job]").forEach((r) => r.onchange = () => { box.style.display = r.value === "spot" && r.checked ? "" : (r.checked ? "none" : box.style.display); });
-  try { if (!SPOTS) SPOTS = (await api("spots")).spots; } catch (e) { if (e.message === "login") return; }
-  const res = $("#res");
-  const pick = (s) => {
-    picked = s;
-    $("#picked").textContent = "✓ " + s.name + "  ·  " + s.city; $("#picked").style.display = "block"; res.style.display = "none"; $("#q").value = "";
-  };
-  $("#q").oninput = () => {
-    const raw = $("#q").value.trim();
-    // a pasted page link (also inside shared text): gospotguide.com/saudi-arabia/<spot-id>/
-    const m = raw.match(/gospotguide\.com\/([a-z-]+)\/([a-z0-9-]+)/i);
-    if (m) {
-      if (!SPOTS) { res.innerHTML = `<div class="empty">তালিকা লোড হচ্ছে…</div>`; res.style.display = "block"; return; }
-      const s = m[1].toLowerCase() === "saudi-arabia" && SPOTS.find((x) => x.id === m[2].toLowerCase());
-      if (s) { pick(s); return; }
-      res.innerHTML = `<div class="empty">এই লিংকের স্পট পাওয়া যায়নি (এখন শুধু সৌদি আরবের স্পট)</div>`; res.style.display = "block"; return;
+// ---------- a new video, step by step ----------
+let D = null;   // the draft; it survives moving between steps and tabs
+function draft(job = "spot", spot = null) { UP = []; KEEP = false; D = { job, spot, off: new Set(), ...defaults() }; }
+function bar(next, label, back, fn) {
+  $("#act").innerHTML = `<div class="act"><div class="err" id="ne" role="alert" hidden></div><div>${back ? `<a class="btn back" href="${back}">পেছনে</a>` : ""}<button class="btn gold" id="nx" ${next ? "" : "disabled"}>${label}</button></div></div>`;
+  $("#nx").onclick = fn;
+}
+const stepsBar = (n, all) => `<div class="steps" role="img" aria-label="ধাপ ${bn(n)}, মোট ${bn(all)}">${Array.from({ length: all }, (_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join("")}</div>`;
+
+async function showPick() {
+  if (!D || D.job !== "spot") draft();
+  frame({ title: "নতুন ভিডিও", back: "#", tabs: false });
+  let reg = "", all = false;
+  app.innerHTML = stepsBar(1, 4) + `<h2 class="q">কোন জায়গার ভিডিও?</h2><p class="hint">নাম লিখুন, অথবা সাইটের লিংক পেস্ট করুন</p>
+    <input type="search" id="q" style="margin-top:12px" placeholder="যেমন: Hegra" aria-label="স্পট খুঁজুন" autocomplete="off" autocapitalize="off">
+    <div class="filters" id="rf"></div><div id="res">${SPIN}</div>`;
+  bar(!!D.spot, "পরের ধাপ", "", () => { location.hash = "#new/2"; });
+  try { await Promise.all([loadSpots(), mediaReady]); } catch (e) { if (!quiet(e) && $("#res")) $("#res").innerHTML = `<div class="err">স্পটের তালিকা আসেনি: ${esc(e.message)}</div>`; return; }
+  if (!$("#res")) return;
+  const row = (s) => { const n = pics(s.id).filter((m) => m.ok).length; const on = D.spot && D.spot.id === s.id; return `<button class="item" data-id="${esc(s.id)}" aria-pressed="${on}" style="${on ? "border:2px solid var(--gold)" : ""}">${pic(s.id)}<div class="n"><span>${esc(s.name)}</span><small>${esc(s.city)} · ${REG[s.region] || esc(s.region)}</small></div><span class="chip ${n ? "done" : "idle"}">${n ? bn(n) + " ছবি" : "ম্যাপ"}</span></button>`; };
+  const draw = () => {
+    const raw = $("#q").value.trim(), link = raw.match(/gospotguide\.com\/([a-z-]+)(?:\/([a-z0-9-]+))?/i);
+    $("#rf").innerHTML = [["", "সব প্রভিন্স"], ...Object.entries(REG)].map(([k, t]) => `<button class="f ${k === reg ? "on" : ""}" data-r="${k}" aria-pressed="${k === reg}">${t}</button>`).join("");
+    if (link) {
+      const s = link[2] && link[1].toLowerCase() === "saudi-arabia" && SPOTS.find((x) => x.id === link[2].toLowerCase());
+      if (s) { pickSpot(s); $("#q").value = ""; return draw(); }
+      $("#res").innerHTML = `<div class="card empty">${link[2] ? "এই লিংকের স্পট পাওয়া যায়নি। এখন শুধু সৌদি আরবের স্পট হয়।" : "এটা পুরো লিংক নয়। স্পটের পেজে গিয়ে “Copy link” চেপে আনুন।"}</div>`; return;
     }
     const q = raw.toLowerCase();
-    if (q.length < 2 || !SPOTS) { res.style.display = "none"; return; }
-    const hits = SPOTS.filter((s) => (s.name + " " + s.city + " " + s.id).toLowerCase().includes(q)).slice(0, 30);
-    res.innerHTML = hits.map((s) => `<button data-id="${esc(s.id)}">${esc(s.name)}<br><small>${esc(s.city)} · ${esc(s.region)}</small></button>`).join("") || `<div class="empty">পাওয়া যায়নি</div>`;
-    res.style.display = "block";
+    let l = SPOTS.filter((s) => (!reg || s.region === reg) && (s.name + " " + s.city + " " + s.id).toLowerCase().includes(q));
+    if (!q) l = l.slice().sort((a, b) => (pics(b.id).length > 0) - (pics(a.id).length > 0));      // places with photos first
+    if (D.spot && !q) l = [D.spot, ...l.filter((s) => s.id !== D.spot.id)];
+    const cut = all ? 1e9 : 25;
+    $("#res").innerHTML = `<p class="hint" style="margin:0 2px 8px">${bn(l.length)}টা স্পট</p>` + l.slice(0, cut).map(row).join("") + (l.length > cut ? `<button class="btn" id="more">আরও দেখুন</button>` : "") + (l.length ? "" : `<div class="card empty">পাওয়া যায়নি। বানান বদলে বা ইংরেজিতে লিখে দেখুন।</div>`);
   };
-  if ($("#q").value.trim()) $("#q").oninput();
-  res.onclick = (e) => {
-    const b = e.target.closest("button[data-id]"); if (!b) return;
-    pick(SPOTS.find((s) => s.id === b.dataset.id));
+  const pickSpot = (s) => { if (!D.spot || D.spot.id !== s.id) D.off = new Set(); D.spot = s; $("#nx").disabled = false; };
+  $("#q").oninput = () => { all = false; draw(); };
+  $("#rf").onclick = (e) => { const b = e.target.closest("[data-r]"); if (b) { reg = b.dataset.r; all = false; const x = $("#rf").scrollLeft; draw(); $("#rf").scrollLeft = x; } };
+  $("#res").onclick = (e) => {
+    if (e.target.closest("#more")) { all = true; return draw(); }
+    const b = e.target.closest("[data-id]"); if (b) { pickSpot(SPOTS.find((s) => s.id === b.dataset.id)); location.hash = "#new/2"; }
   };
-  $("#go").onclick = async () => {
-    const job = document.querySelector("input[name=job]:checked").value;
-    if (job === "spot" && !picked) { $("#ne").textContent = "একটা স্পট বেছে নিন"; return; }
-    $("#go").disabled = true; $("#ne").textContent = "";
+  draw();
+}
+async function showPhotos() {
+  if (!D || !D.spot) return void location.replace("#new/1");
+  frame({ title: short(D.spot.name), back: "#new/1", tabs: false });
+  await mediaReady; if (location.hash !== "#new/2") return;
+  app.innerHTML = stepsBar(2, 4) + `<h2 class="q">কোন ছবিগুলো থাকবে?</h2><p class="hint" style="margin-bottom:18px">না বদলালেও চলবে, সব ছবি এমনিতেই নেওয়া আছে</p>` + mediaHtml(D.spot.id);
+  wireMedia(D.spot.id, D.off);
+  bar(true, "পরের ধাপ", "#new/1", () => { location.hash = "#new/3"; });
+}
+function showStyle() {
+  if (!D || (D.job === "spot" && !D.spot)) return void location.replace("#new/1");
+  const h = D.job === "history", b = h ? "#" : "#new/2";
+  frame({ title: h ? "সৌদি আরবের ইতিহাস" : short(D.spot.name), back: b, tabs: false });
+  app.innerHTML = (h ? stepsBar(1, 2) : stepsBar(3, 4)) + `<h2 class="q">কেমন হবে?</h2><p class="hint" style="margin-bottom:18px">আগের পছন্দ মনে রাখা আছে</p><div id="ch">${choicesHtml(D)}</div>`;
+  wireChoices($("#ch"), D);
+  bar(true, "পরের ধাপ", b, () => { location.hash = "#new/4"; });
+}
+function showReview() {
+  if (!D || (D.job === "spot" && !D.spot)) return void location.replace("#new/1");
+  const h = D.job === "history", P = h ? [] : pics(D.spot.id).filter((m) => m.ok), n = P.length - D.off.size;
+  frame({ title: "শেষবার দেখে নিন", back: "#new/3", tabs: false });
+  const row = (t, v, to) => `<div><dt>${t}</dt><dd>${v}</dd>${to ? `<a class="edit" href="${to}" style="text-decoration:none">বদলান</a>` : ""}</div>`;
+  app.innerHTML = (h ? stepsBar(2, 2) : stepsBar(4, 4)) + (h ? "" : pic(D.spot.id).replace('class="pic"', 'class="pic" id="cov"')) + `<div class="card" style="margin-top:14px"><dl>`
+    + (h ? row("বিষয়", "সৌদি আরবের ইতিহাস") : row("স্পট", esc(D.spot.name), "#new/1") + row("ছবি", (P.length ? `সাইটের ${bn(n)}টা` : UP.length ? "" : "ছবি নেই, ম্যাপ দেখাবে") + (UP.length ? `${P.length ? " + " : ""}নিজের ${bn(UP.length)}টা` : ""), "#new/2"))
+    + row("ভিডিও", FORMATS.find((x) => x[0] === D.format)[1], "#new/3") + row("কণ্ঠ", VOICES.find((x) => x[0] === D.voice)[1], "#new/3") + row("গতি", SPEEDS.find((x) => x[0] === near(D.speed))[1], "#new/3") + `</dl></div>
+    <p class="hint">তৈরি হতে সাধারণত ৫–১৫ মিনিট লাগে। শুরু হওয়ার পর অ্যাপ বন্ধ করলেও কাজ চলবে।${UP.length ? " <b>তবে আপলোড শেষ না হওয়া পর্যন্ত অ্যাপ খোলা রাখুন।</b>" : ""}</p>`;
+  if ($("#cov")) $("#cov").style.cssText += ";width:100%;height:190px;border-radius:18px";
+  bar(true, "🎬 ভিডিও বানান", "#new/3", async () => {
+    const go = $("#nx"), ne = $("#ne"); go.disabled = true; ne.hidden = true; const back = $(".act .back"); if (back) back.hidden = true;
     try {
-      const body = { job, ...readSettings() };
-      if (job === "spot") { body.spot = picked.id; const ph = $("#photos").value.trim(); if (ph) body.photos = ph; body.media = await uploadAll($("#go")); }
+      const body = { job: D.job, format: D.format, voice: D.voice, speed: D.speed };
+      for (const k of ["format", "voice", "speed"]) ls.set(k, D[k]);
+      if (!h) { body.spot = D.spot.id; const ph = photosValue(D.spot.id, D.off); if (ph) body.photos = ph; body.media = await uploadAll(go); }
+      go.textContent = "পাঠানো হচ্ছে…";
       const d = await api("new", { method: "POST", body: JSON.stringify(body) });
-      location.hash = "#job/" + d.n;
-    } catch (e) { $("#go").disabled = false; if (e.message !== "login") $("#ne").textContent = "হয়নি: " + e.message; }
-  };
+      ls.set("run-" + d.n, Date.now()); seen[d.n] = "starting"; D = null; UP = []; toast("শুরু হয়েছে"); location.replace("#job/" + d.n);
+    } catch (e) { if (quiet(e) || !go.isConnected) return; go.disabled = false; go.textContent = "🎬 আবার চেষ্টা করুন"; if (back) back.hidden = false; ne.hidden = false; ne.textContent = "হয়নি: " + e.message; }
+  });
 }
 
-// ---------- one job ----------
-function scriptToText(script) {
-  return script.map(([k, lines]) => `[${k}]  # ${SCENE_BN[k] || ""}\n` + lines.join("\n")).join("\n\n");
-}
-function textToScript(t) {
-  const out = []; let cur = null;
-  for (const raw of t.split("\n")) {
-    const line = raw.trim();
-    const m = line.match(/^\[([a-z0-9_]+)\]/i);
-    if (m) { cur = [m[1], []]; out.push(cur); continue; }
-    if (line && cur) cur[1].push(line);
-  }
-  return out.filter((x) => x[1].length);
-}
+// ---------- one video ----------
 function fileUrl(f, t, name) { return `/studio/api/file/${f.id}?t=${t}` + (name ? `&name=${encodeURIComponent(name)}` : ""); }
-
+const FILE_BN = { "thumbnail.jpg": ["থাম্বনেইল", "YouTube-এর জন্য"], "thumbnail-short.jpg": ["Short-এর থাম্বনেইল", "খাড়া ছবি"], "subtitles.srt": ["সাবটাইটেল", "YouTube-এ আপলোড করুন"], "subtitles-short.srt": ["Short-এর সাবটাইটেল", ""], "youtube.txt": ["সব লেখা একসাথে", "টাইটেল, বিবরণ, ট্যাগ"] };
 async function showJob(n) {
-  clearInterval(timer);
-  app.innerHTML = `<div class="card"><div class="empty"><span class="spin"></span></div></div>`;
-  let lastStatus = null;
-  const load = async () => {
-    let j;
-    try { j = (await api("job/" + n)).job; } catch (e) { return; }
-    if (j.status === lastStatus && j.status !== "running" && j.status !== "starting" && lastStatus !== null) return;
-    lastStatus = j.status;
-    const busy = j.status === "running" || j.status === "starting";
-    const f = j.files || {};
-    const vids = Object.keys(f).filter((k) => k.endsWith(".mp4")).sort((a, b) => (a.includes("short") ? 1 : 0) - (b.includes("short") ? 1 : 0));
-    let html = `<div class="card"><h2>${esc(j.title)}</h2>
-      <div class="status">${busy ? `<span class="spin"></span> ${STATUS[j.status]} — ৫–১৫ মিনিট লাগে, পেজ খোলা রাখতে হবে না`
-        : `<span class="chip ${j.status}">${STATUS[j.status]}</span>${j.made ? `<span class="hint">${ago(j.made)}</span>` : ""}`}</div>
-      ${j.status === "failed" ? `<div class="err">${esc(j.failText)}</div>${j.failLink ? `<a class="small" href="${esc(j.failLink)}" target="_blank" rel="noopener">বিস্তারিত</a>` : ""}` : ""}
-      </div>`;
-    if (vids.length) {
-      html += `<div class="card"><h2>ভিডিও</h2>` + vids.map((k) => `<p class="hint">${k.includes("short") ? "📱 Short (9:16)" : "🖥️ YouTube (16:9)"}</p>
-        <video class="${k.includes("short") ? "tall" : ""}" controls playsinline preload="metadata" src="${fileUrl(f[k], "mp4")}"></video>
-        <div class="dl"><a data-dl="${esc(k)}" data-size="${f[k].size}" href="${fileUrl(f[k], "mp4", k)}">⬇ ${esc(k)} (${bn((f[k].size / 1e6).toFixed(1))} MB)</a></div>`).join("") + `
-        <div class="dl">${["thumbnail.jpg", "thumbnail-short.jpg", "subtitles.srt", "subtitles-short.srt", "youtube.txt"].filter((k) => f[k]).map((k) =>
-          `<a data-dl="${k}" data-size="${f[k].size}" href="${fileUrl(f[k], k.split(".").pop(), k)}">⬇ ${k}</a>`).join("")}</div>
-        ${f["thumbnail.jpg"] ? `<p class="hint">থাম্বনেইল</p><img class="thumb" alt="" src="${fileUrl(f["thumbnail.jpg"], "jpg")}">` : ""}</div>`;
-    }
-    if (j.youtube) {
-      const y = j.youtube;
-      html += `<div class="card"><h2>📺 YouTube-এর লেখা</h2>` + [["টাইটেল", y.title], ["Short-এর টাইটেল", y.shorts_title], ["বিবরণ", y.description], ["ট্যাগ", y.tags]]
-        .map(([t, v], i) => `<div class="ytf"><b>${t}</b><pre id="yt${i}">${esc(v)}</pre><button class="btn light" data-copy="yt${i}">কপি</button></div>`).join("") + `</div>`;
-    }
-    html += `<div class="card"><h2>আবার বানান</h2>
-      ${j.script ? `<label for="sc">ভয়েসের লেখা (প্রতি লাইনে একটা বাক্য)</label><textarea id="sc">${esc(scriptToText(j.script))}</textarea>
-        <div class="hint">[ ] চিহ্নের লাইনগুলো দৃশ্যের নাম — ওগুলো বদলাবেন না। লেখা ইংরেজিতে রাখুন।</div>` : `<p class="hint">প্রথম ভিডিও তৈরি হলে এখানে ভয়েসের লেখা এডিট করতে পারবেন।</p>`}
-      ${settingsForm(j.settings)}
-      ${j.settings.job === "spot" ? mediaForm(j.settings.photos === "all" ? "" : j.settings.photos, (j.uploads || []).length) : ""}
-      <button class="btn gold" id="again" ${busy ? "disabled" : ""}>আবার বানান</button><div class="err" id="ae"></div></div>
-      <a class="btn light" href="#">← সব ভিডিও</a>`;
-    app.innerHTML = html;
-    wireSpeed(); wireMedia();
-    app.querySelectorAll("[data-copy]").forEach((b) => b.onclick = async () => {
-      try { await navigator.clipboard.writeText($("#" + b.dataset.copy).textContent); toast("কপি হয়েছে"); } catch { toast("কপি হয়নি — হাতে সিলেক্ট করুন"); }
-    });
+  frame({ title: "ভিডিও", back: "#videos", tab: "videos", refresh: true });
+  app.innerHTML = SPIN;
+  let shown = null, tab = "video", j = null;
+  const here = () => location.hash === "#job/" + n;
+  const draw = () => {
+    const f = j.files || {}, live = busy(j.status), isH = j.settings.job === "history";
+    const s = (SPOTS || []).find((x) => x.id === j.settings.spot);
+    $("#top .t").textContent = isH ? "সৌদি আরবের ইতিহাস" : short(j.title);
+    const vids = Object.keys(f).filter((k) => k.endsWith(".mp4")).sort((a, b) => a.includes("short") - b.includes("short"));
+    const state = live ? `<div class="card"><div style="display:flex;gap:10px;align-items:center"><span class="spin"></span><b>${vids.length ? "নতুন করে বানানো হচ্ছে" : "ভিডিও তৈরি হচ্ছে"}</b></div><div class="bar"><i id="pb"></i></div><div class="hint" id="pt"></div><p class="hint" style="margin-top:6px">অ্যাপ বন্ধ করতে পারেন, পরে এসে দেখুন।${vids.length ? " নিচে আগের ভিডিওটা আছে।" : ""}</p></div>`
+      : j.status === "failed" ? `<div class="card"><span class="chip failed">সমস্যা হয়েছে</span><p style="margin-top:8px;overflow-wrap:anywhere">${esc(j.failText.replace(/^❌\s*(সমস্যা হয়েছে।?)?\s*/, "").replace(/\s*(আবার চালাতে কমেন্টে লিখুন: আবার)?\s*—\s*বিস্তারিত:.*$/s, ""))}</p><p class="hint" style="margin-top:6px">“বদলান” ট্যাবে গিয়ে আবার বানান। বারবার হলে স্ক্রিনশট রেখে দিন।</p>${/^https:\/\/github\.com\//.test(j.failLink) ? `<a class="btn" style="margin-top:10px" href="${esc(j.failLink)}" target="_blank" rel="noopener">বিস্তারিত দেখুন</a>` : ""}</div>` : "";
+    const video = vids.length ? vids.map((k) => { const sh = k.includes("short"); return `<div class="card"><h3>${sh ? "Short / Reels / TikTok" : "YouTube ভিডিও"}</h3><video class="big ${sh ? "tall" : ""}" controls playsinline preload="metadata" ${f[sh ? "thumbnail-short.jpg" : "thumbnail.jpg"] ? `poster="${fileUrl(f[sh ? "thumbnail-short.jpg" : "thumbnail.jpg"], "jpg")}"` : ""} src="${fileUrl(f[k], "mp4")}"></video><a class="btn gold" style="margin-top:12px" data-dl="${esc(k)}" data-size="${f[k].size}" href="${fileUrl(f[k], "mp4", k)}">${I("down")} ফোনে নামান · ${mb(f[k].size)}</a></div>`; }).join("")
+        + `<div class="card"><h3>অন্য ফাইল</h3>${f["thumbnail.jpg"] ? `<img class="thumb" alt="থাম্বনেইল" loading="lazy" src="${fileUrl(f["thumbnail.jpg"], "jpg")}">` : ""}${Object.keys(FILE_BN).filter((k) => f[k]).map((k) => `<a class="dl" data-dl="${k}" data-size="${f[k].size}" href="${fileUrl(f[k], k.split(".").pop(), k)}"><span>${FILE_BN[k][0]}<small>${FILE_BN[k][1]}</small></span>${I("down")}</a>`).join("")}</div>`
+      : live ? "" : `<div class="card empty">এখনো কোনো ভিডিও নেই</div>`;
+    const v = OLD_VOICE[j.settings.voice] || j.settings.voice || "george";
+    const info = `<div class="card"><h3>তথ্য</h3><dl>${isH ? "" : `<div><dt>স্পট</dt><dd>${esc(j.title)}</dd></div>`}${s ? `<div><dt>জায়গা</dt><dd>${esc(s.city)} · ${REG[s.region] || esc(s.region)}</dd></div>` : ""}<div><dt>কণ্ঠ</dt><dd>${esc((VOICES.find((x) => x[0] === v) || [0, v])[1])}</dd></div>${j.made ? `<div><dt>তৈরি</dt><dd>${ago(j.made)}</dd></div>` : ""}<div><dt>নম্বর</dt><dd>#${bn(j.n)}</dd></div></dl>${s ? `<a class="btn" style="margin-top:10px" target="_blank" rel="noopener" href="/saudi-arabia/${esc(s.id)}/">সাইটে স্পটের পেজ দেখুন</a>` : ""}</div>`;
+    const y = j.youtube, tail = y ? y.description.trim().split("\n") : [], tags = y ? (tail[tail.length - 1].startsWith("#") ? tail[tail.length - 1].replace(/[^\p{L}\p{N}\s#]/gu, "") : "") : "", plan = y ? tail.find((x) => x.startsWith("Plan your visit:")) || "" : "";
+    const post = y ? `<div class="card"><h3>YouTube ভিডিও</h3>${[["টাইটেল", y.title], ["বিবরণ", y.description], ["ট্যাগ", y.tags]].map(cp).join("")}</div>
+      <div class="card"><h3>YouTube Short</h3>${[["Short-এর টাইটেল", y.shorts_title]].map(cp).join("")}</div>
+      <div class="card"><h3>Facebook ও TikTok</h3>${[["ক্যাপশন", [y.shorts_title.replace(/\s*#Shorts\b/i, ""), plan, tags].filter(Boolean).join("\n\n")]].map(cp).join("")}</div>
+      <details><summary><span>YouTube-এ কীভাবে দেবেন?</span>${I("next")}</summary><div><ol><li>“ভিডিও” ট্যাব থেকে ভিডিও আর থাম্বনেইল ফোনে নামান।</li><li>YouTube অ্যাপে ＋ চেপে ভিডিওটা বাছুন।</li><li>এখান থেকে টাইটেল আর বিবরণ কপি করে বসান।</li><li>থাম্বনেইল আর সাবটাইটেল YouTube Studio থেকে যোগ করুন।</li></ol></div></details>` : `<div class="card empty">ভিডিও তৈরি হলে টাইটেল, বিবরণ আর ক্যাপশন এখানে আসবে</div>`;
+    const edit = live ? `<div class="card empty">ভিডিও তৈরি হচ্ছে। শেষ হলে এখানে বদলাতে পারবেন।</div>`
+      : `<p class="hint" style="margin:0 2px 12px">যেটা বদলাতে চান শুধু সেটা খুলুন, তারপর নিচের বাটন চাপুন।</p>`
+      + (j.script ? `<details id="dsc"><summary><span>ভয়েসের লেখা<br><small>কী বলবে, ইংরেজিতে</small></span>${I("next")}</summary><div id="scs"><p class="hint" style="margin-bottom:12px">প্রতি লাইনে একটা বাক্য। কোনো ঘর খালি করলে ওই অংশ বাদ যাবে।</p>${j.script.map(([k, l], i) => `<label for="sc${i}"><b>${SCENE_BN[k] || esc(k)}</b></label><textarea id="sc${i}" data-k="${esc(k)}" rows="${Math.min(9, l.length * 2 + 1)}" style="margin:6px 0 16px">${esc(l.join("\n"))}</textarea>`).join("")}</div></details>` : "")
+      + (isH ? "" : `<details id="dme"><summary><span>ছবি ও ভিডিও<br><small>কোন ছবি থাকবে, নিজের ফাইল</small></span>${I("next")}</summary><div>${mediaHtml(j.settings.spot, (j.uploads || []).length)}</div></details>`)
+      + `<details><summary><span>কণ্ঠ, গতি ও মাপ<br><small>${esc((VOICES.find((x) => x[0] === v) || [0, v])[1])}</small></span>${I("next")}</summary><div id="ech">${choicesHtml(c)}</div></details><div class="err" id="ae" role="alert"></div><button class="btn gold" id="again" style="margin-top:14px">আবার বানান</button>`;
+    app.innerHTML = `<div class="jtabs"><div class="seg" role="tablist">${[["video", "ভিডিও"], ["post", "পোস্টের লেখা"], ["edit", "বদলান"]].map(([k, t]) => `<button role="tab" data-t="${k}">${t}</button>`).join("")}</div></div>${state}<section data-p="video">${video}${info}</section><section data-p="post">${post}</section><section data-p="edit">${edit}</section>`;
+    const go = (t) => { tab = t; stopVoice(); $$("[data-t]").forEach((b) => { b.classList.toggle("on", b.dataset.t === t); b.setAttribute("aria-selected", b.dataset.t === t); }); $$("[data-p]").forEach((x) => x.hidden = x.dataset.p !== t); if (t !== "video") $$("video.big").forEach((x) => x.pause()); };
+    $(".jtabs").onclick = (e) => { const b = e.target.closest("[data-t]"); if (b) { go(b.dataset.t); window.scrollTo(0, 0); } }; go(tab);
+    const pt = () => { if (!$("#pb")) return; const p = progress(n, j.created0 || new Date().toISOString(), j.made); $("#pb").style.width = p.pct + "%"; $("#pt").textContent = p.text; };
+    clearInterval(tick); if (live) { pt(); tick = setInterval(pt, 5000); return; }
+    if (!isH) wireMedia(j.settings.spot, off);
+    wireChoices($("#ech"), c);
     $("#again").onclick = async () => {
-      $("#again").disabled = true; $("#ae").textContent = "";
-      const body = readSettings();
-      if ($("#sc")) { const s = textToScript($("#sc").value); if (!s.length) { $("#ae").textContent = "লেখা খালি"; $("#again").disabled = false; return; } body.script = s; }
-      if ($("#photos")) body.photos = $("#photos").value.trim();
-      try { if ($("#up")) body.media = await uploadAll($("#again"), j.settings.media && j.settings.media !== "none" ? j.settings.media : "", j.uploads || []);
-        await api(`job/${n}/update`, { method: "POST", body: JSON.stringify(body) }); toast("শুরু হয়েছে"); lastStatus = null; load(); }
-      catch (e) { $("#again").disabled = false; if (e.message !== "login") $("#ae").textContent = e.message === "script" ? "লেখার ফরম্যাট ঠিক নেই" : "হয়নি: " + e.message; }
+      const b = $("#again"), ae = $("#ae"); b.disabled = true; ae.textContent = "";
+      try {
+        const body = { format: c.format, voice: c.voice, speed: c.speed };
+        if (j.script) { body.script = $$("#scs textarea").map((x) => [x.dataset.k, x.value.split("\n").map((l) => l.trim()).filter(Boolean)]).filter((x) => x[1].length); if (!body.script.length) throw new Error("ভয়েসের লেখা খালি");
+          if (body.script.some((x) => x[1].length > 12)) throw new Error("এক ঘরে সর্বোচ্চ ১২টা লাইন রাখা যায়"); if (body.script.some((x) => x[1].some((l) => l.length > 400))) throw new Error("একটা লাইন অনেক লম্বা, ভেঙে দুই লাইন করুন"); }
+        if (!isH) { body.photos = photosValue(j.settings.spot, off); body.media = await uploadAll(b, j.settings.media && j.settings.media !== "none" ? j.settings.media : "", j.uploads || []); }
+        b.textContent = "পাঠানো হচ্ছে…";
+        await api(`job/${n}/update`, { method: "POST", body: JSON.stringify(body) });
+        ls.set("run-" + n, Date.now()); seen[n] = "starting"; UP = []; toast("শুরু হয়েছে"); tab = "video"; shown = null; if (here()) { app.innerHTML = SPIN; window.scrollTo(0, 0); load(); }
+      } catch (e) { if (quiet(e)) return; b.disabled = false; b.textContent = "আবার বানান"; ae.textContent = e.message === "script" ? "লেখার ফরম্যাট ঠিক নেই" : "হয়নি: " + e.message; }
     };
   };
-  await load();
-  timer = setInterval(load, 15000);
+  let c = null, off = null, cpN = 0; const texts = {};
+  function cp([t, v]) { const id = "c" + cpN++; texts[id] = v; return `<div class="ytf"><div class="h"><b>${t}</b><button class="cp" data-copy="${id}">কপি</button></div><p class="${v.length > 240 ? "long" : ""}" id="${id}">${esc(v)}</p></div>`; }
+  app.onclick = async (e) => { const b = e.target.closest("[data-copy]"); if (!b) return; try { await navigator.clipboard.writeText(texts[b.dataset.copy]); b.textContent = "✓ হয়েছে"; setTimeout(() => { b.textContent = "কপি"; }, 1800); } catch { toast("কপি হয়নি, লেখাটা চেপে ধরে কপি করুন"); } };
+  const load = async () => {
+    try { const [d] = await Promise.all([api("job/" + n), mediaReady, loadSpots().catch((e) => { if (quiet(e)) throw e; })]); if (!here()) return; j = d.job; }
+    catch (e) { if (!quiet(e) && shown === null && here()) { app.innerHTML = `<div class="card empty">লোড হয়নি: ${esc(e.message)}<button class="btn" style="margin-top:14px" id="rt">আবার চেষ্টা করুন</button></div>`; $("#rt").onclick = route; } return; }
+    j.created0 = ((JOBS || []).find((x) => x.n === Number(n)) || {}).created;
+    const key = busy(j.status) ? "busy" : j.status + j.made;      // redraw only when something changed: typed text and a playing video stay
+    if (key === shown) return;
+    if (shown === "busy") toast(j.status === "done" ? "✅ ভিডিও তৈরি" : "❌ সমস্যা হয়েছে");
+    shown = key; seen[n] = j.status; UP = []; KEEP = (j.uploads || []).length > 0;
+    const v = OLD_VOICE[j.settings.voice] || j.settings.voice; c = { ...defaults(), format: j.settings.format || "both" }; if (v) c.voice = v; if (j.settings.speed) c.speed = j.settings.speed;
+    off = offFrom(j.settings.spot, j.settings.photos === "all" ? "" : j.settings.photos);
+    draw();
+  };
+  if (!JOBS) await loadJobs().catch(() => {}); if (!here()) return;
+  await load(); if (here() && !$("#pw")) timer = setInterval(load, 15000);
+}
+
+// ---------- settings and help ----------
+function showMore() {
+  frame({ title: "সেটিংস", tab: "more" });
+  const c = defaults(), look = ls.get("look");
+  app.innerHTML = `<div class="card"><h3>অ্যাপের রং</h3><div class="seg" id="lk">${[["", "ফোনের মতো"], ["light", "সাদা"], ["dark", "কালো"]].map(([k, t]) => `<button data-l="${k}" class="${look === k ? "on" : ""}" aria-pressed="${look === k}">${t}</button>`).join("")}</div></div>
+    <div class="sec"><h2>আমার পছন্দ</h2></div><p class="hint" style="margin:-6px 2px 12px">নতুন ভিডিওতে এগুলো আগে থেকেই বাছা থাকবে</p><div class="card" id="ch">${choicesHtml(c)}</div>
+    <button class="btn" id="out">লগআউট</button>`;
+  $("#lk").onclick = (e) => { const b = e.target.closest("[data-l]"); if (!b) return; ls.set("look", b.dataset.l); if (b.dataset.l) document.documentElement.dataset.look = b.dataset.l; else delete document.documentElement.dataset.look; $$("#lk button").forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); }); };
+  wireChoices($("#ch"), c, () => { for (const k of ["voice", "speed", "format"]) ls.set(k, c[k]); });
+  $("#out").onclick = async () => { try { await api("logout"); } catch {} JOBS = null; D = null; showLogin(); };
+}
+function showHelp() {
+  frame({ title: "সাহায্য", tab: "help" });
+  app.innerHTML = [["কীভাবে ভিডিও বানাব?", `<ol><li>নিচের হলুদ ＋ চাপুন।</li><li>জায়গা বাছুন, নাম লিখে বা সাইটের লিংক দিয়ে।</li><li>ছবি দেখে নিন, চাইলে নিজের ছবি বা ভিডিও যোগ করুন।</li><li>কণ্ঠ আর মাপ বাছুন, তারপর “ভিডিও বানান”।</li></ol>`],
+    ["কতক্ষণ লাগে?", `<p>সাধারণত ৫–১৫ মিনিট। বড় ভিডিওতে বেশি লাগতে পারে। শুরু হওয়ার পর অ্যাপ বন্ধ রাখলেও কাজ চলে।</p>`],
+    ["ফোনে কীভাবে সেভ করব?", `<p>ভিডিও খুলে “ফোনে নামান” চাপুন। iPhone-এ নামা শেষ হলে “সেভ করুন” চেপে <b>Save Video</b> বাছলে Photos-এ যাবে।</p>`],
+    ["ভয়েসের কথা বদলানো যায়?", `<p>হ্যাঁ। ভিডিও খুলে “বদলান” ট্যাবে “ভয়েসের লেখা” খুলুন। ইংরেজিতে লিখুন, প্রতি লাইনে একটা বাক্য। তারপর “আবার বানান”।</p>`],
+    ["কোন ছবি দেওয়া যাবে?", `<p>নিজের তোলা, অথবা যার ছবি তার অনুমতি নেওয়া। Google বা অন্যের পেজের ছবি দেবেন না, তাতে কপিরাইট সমস্যা হয়। কারও মুখ থাকলে তার অনুমতি নিন।</p>`],
+    ["ভালো ভিডিওর জন্য কেমন ক্লিপ?", `<ul><li>৫–১০ সেকেন্ডের কয়েকটা ক্লিপ</li><li>ফোন ধীরে ঘোরান, হাত স্থির রাখুন</li><li>YouTube-এর জন্য ফোন আড়াআড়ি, Short-এর জন্য খাড়া ধরুন</li><li>সকাল বা বিকেলের আলো সবচেয়ে ভালো</li></ul>`],
+    ["মসজিদের ভিডিওতে মিউজিক হয়?", `<p>না। মসজিদ ও ইসলামিক জায়গায় কোনো বাদ্যযন্ত্র থাকে না, শুধু পরিবেশের হালকা শব্দ।</p>`],
+    ["“সমস্যা” দেখালে কী করব?", `<p>ভিডিওটা খুলে “বদলান” ট্যাব থেকে “আবার বানান” চাপুন। বারবার হলে স্ক্রিনশট নিয়ে রাখুন।</p>`],
+    ["অ্যাপের মতো ফোনে রাখব কীভাবে?", `<p>iPhone: Safari-তে খুলে Share → <b>Add to Home Screen</b>।<br>Android: Chrome-এ ⋮ → <b>Add to Home screen</b>।</p>`]]
+    .map(([q, a]) => `<details><summary><span>${q}</span>${I("next")}</summary><div>${a}</div></details>`).join("");
 }
 
 // ---------- saving files on iPhone / iPad ----------
@@ -366,12 +540,12 @@ async function saveFile(url, name, size) {
   const ctl = new AbortController(), el = document.createElement("div");
   el.className = "sheet";
   el.innerHTML = `<div role="dialog" aria-modal="true" aria-label="ফাইল সেভ"><h2>${esc(name)}</h2><div class="bar"><i></i></div>
-    <div class="hint" aria-live="polite">নামছে…</div><button class="btn gold" hidden>সেভ করুন</button><button class="btn light">বন্ধ করুন</button></div>`;
+    <div class="hint" aria-live="polite">নামছে…</div><button class="btn gold">সেভ করুন</button><button class="btn light">বন্ধ করুন</button></div>`;
   document.body.append(el);
   const [save, close] = el.querySelectorAll("button"), hint = $(".hint", el), bar = $(".bar i", el);
   save.style.display = "none";
   close.onclick = () => { ctl.abort(); el.remove(); };
-  const mb = (n) => bn((n / 1e6).toFixed(1));
+  const num = (n) => bn((n / 1e6).toFixed(1));
   try {
     const r = await fetch(url, { credentials: "same-origin", signal: ctl.signal });
     if (r.status === 401) { el.remove(); showLogin(); return; }
@@ -380,7 +554,7 @@ async function saveFile(url, name, size) {
     for (;;) {
       const { done, value } = await rd.read(); if (done) break;
       parts.push(value); got += value.length;
-      bar.style.width = Math.min(100, got / size * 100) + "%"; hint.textContent = `নামছে… ${mb(got)} / ${mb(size)} MB`;
+      bar.style.width = Math.min(100, got / size * 100) + "%"; hint.textContent = `নামছে… ${num(got)} / ${num(size)} MB`;
     }
     if (got !== size) throw new Error("incomplete");
     const file = new File(parts, name, { type: MIME[name.split(".").pop()] || "application/octet-stream" });
@@ -394,20 +568,28 @@ async function saveFile(url, name, size) {
   } catch (e) { if (e.name !== "AbortError") hint.textContent = "নামানো যায়নি। বন্ধ করে আবার চেষ্টা করুন।"; }
 }
 app.addEventListener("click", (e) => {
+  const mk = e.target.closest("[data-make]");
+  if (mk) { draft("spot", SPOTS.find((s) => s.id === mk.dataset.make)); location.hash = "#new/2"; return; }
   const a = e.target.closest("a[data-dl]");
   if (!a || !IOS || !navigator.canShare) return;
   e.preventDefault(); saveFile(a.href, a.dataset.dl, Number(a.dataset.size));
 });
 
 function route() {
-  const h = location.hash;
-  let m;
-  if (h === "#new") return showNew();
+  const h = location.hash; let m; app.onclick = null;
+  if (h === "#new") return void location.replace("#new/1");
+  if (h === "#new/1") return showPick();
+  if (h === "#new/history") { draft("history"); return void location.replace("#new/3"); }
+  if (h === "#new/2") return showPhotos();
+  if (h === "#new/3") return showStyle();
+  if (h === "#new/4") return showReview();
+  if (h === "#more") return showMore();
+  if (h === "#help") return showHelp();
+  if ((m = h.match(/^#videos(?:\/(live|failed))?$/))) return showVideos(m[1]);
   if ((m = h.match(/^#job\/(\d+)$/))) return showJob(m[1]);
-  return showList();
+  return showHome();
 }
 window.addEventListener("hashchange", route);
-$("#refresh").onclick = () => route();
 route();
 </script>
 </body>

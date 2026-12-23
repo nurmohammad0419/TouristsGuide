@@ -11,6 +11,11 @@ Editing the narration and pressing "আবার বানান" posts a commen
 Extra photos and clips chosen in Studio go (photos made smaller on the phone first) through the Worker to a release
 `upload-...` in the bot repo; the job line `media: upload-...` tells the bot to use them. Limits: 12 files, 95 MB each.
 
+The page works like an app: tabs at the bottom (home, videos, new, settings, help), a four-step maker (place → photos → style →
+check) and a page per video (watch and save, text to post, change and make again). Site photos and their licences come from
+`/data/saudi-arabia/media.js`; `usable()` in the page must follow `safe_photos()` in `tools/video/common.py`.
+`voices/*.mp3` are short samples of each voice, made with `tools/video/sound.py`.
+
 ## Setup (one time)
 
 1. Create the private repo `gospotguide-video-bot` and copy everything in `studio/bot/` into it.
