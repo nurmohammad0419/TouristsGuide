@@ -840,7 +840,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'souq-twaheen', name: 'Souq Twaheen ("Windmill Souq"), Tabuk', nativeName: 'سوق الطواحين',
       region: 'tabuk', city: 'Tabuk', categories: ['heritage'],
-      coords: [28.3825, 36.5585],
+      coords: [28.3821619, 36.558703],
       tagline: 'A decades-old traditional souq in Tabuk\'s old town, a gathering place for both city and Bedouin shoppers.',
       overview: ['Souq Twaheen is a long-standing traditional market in Tabuk\'s old town quarter (al-Balda al-Atiqa), described by local press as a historic landmark of the Tabuk region. Shops sell sadu weaving and tent/goat-hair house supplies, camel gear and horse saddles, swords and daggers, household items, coffee and tea utensils, and foods such as aqit, honey, ghee, groats, harees, flour, rice, coffee and cardamom.'],
       history: ['Has retained its position in Tabuk\'s old town for decades, historically also serving as a gathering place for news exchange between residents and travellers; part of the same old-quarter cluster as Tabuk Castle and the Al-Tawbah Mosque.'],
