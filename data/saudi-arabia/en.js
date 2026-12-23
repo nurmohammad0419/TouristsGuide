@@ -1324,7 +1324,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.3271, 35.8032], wiki: 'https://saudipedia.com/en/jabal-al-safinah',
       tagline: 'A wind-carved sandstone outcrop in the Hisma Desert, covered in 2,600-year-old inscriptions.',
       overview: [
-        'Jabal Al-Safinah ("Ship Mountain") is a sandstone formation in the Hisma Desert, about 80 km west of Tabuk city, eroded by wind and water into a shape resembling a ship anchored on the sand.',
+        'Jabal Al-Safinah ("Ship Mountain") is a sandstone formation in the Hisma Desert, about 80 km west of Tabuk city, eroded by wind and water into a shape resembling a ship anchored on the sand. Tour operators also list it as "Ship Rock" (صخرة السفينة) in the Bajdah Desert.',
         'Its rock faces carry a dense layer of ancient writing: Thamudic inscriptions dating back more than 2,600 years, pre-Islamic Arabic writings, and early Islamic-era inscriptions in the Madani and early Kufic scripts (undotted, dating to the first century of the Hijra). The site also carries Hismaic-script inscriptions — a dialect connected letter-by-letter in a style similar to Nabataean and resembling the Safaitic script — and is cited as one of the first places where early Arabic inscriptions were discovered.'
       ],
       history: ['Part of the wider Hisma Desert/Jibal Hisma range, a corridor long used by Thamudic, Nabataean and early Arab travellers; its inscriptions span millennia of use before and after the rise of Islam.'],
@@ -1334,20 +1334,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU)', road: 'About 80 km west of Tabuk city, in the Hisma Desert.', transport: 'Car or 4x4; a local guide is recommended for navigation.' },
       bestTime: 'October – April', duration: '1–2 hours', dress: 'Sturdy shoes, sun protection.', tips: ['Do not touch or scratch the inscriptions.', 'Combine with other Hisma Desert/Jibal Hisma sites on the same trip.']
-    },
-    {
-      id: 'ship-rock-bajdah', name: 'Ship Rock (Bajdah Desert)', nativeName: 'صخرة السفينة',
-      region: 'tabuk', city: 'Tabuk', categories: ['nature', 'archaeology'],
-      approx: true, coords: [28.3427, 35.8104],
-      tagline: 'A sandstone-and-limestone tower in the Bajdah Desert, a couple of kilometres from Jabal Al-Safinah.',
-      overview: ['A free-standing rock formation in the Bajdah Desert (Tabuk region, near the NEOM area), its stacked, prow-like shape giving it the same "ship" nickname as the nearby Jabal Al-Safinah. Travel accounts describe a tower of sandstone and limestone roughly 50 m high and mention petroglyphs on its surface, though neither the exact height nor the content and age of the carvings are documented in any scholarly or heritage-authority source we could find — treat those details as unconfirmed until verified locally.'],
-      history: ['Documented mainly in tour-operator listings and travel blogs rather than academic or Heritage Commission sources; its relationship to the better-documented Jabal Al-Safinah inscriptions a few kilometres away is unclear.'],
-      religious: null,
-      highlights: ['Ship-shaped sandstone/limestone tower', 'Reported (unverified) petroglyphs', 'Near Jabal Al-Safinah in the same desert cluster'],
-      hours: { summary: 'Open at all times — remote desert site', details: [], note: 'No facilities on site; a 4x4 and local guide are recommended.' },
-      tickets: { required: false, price: 'Free', how: ['No booking; usually visited with a local guide or desert tour.'], links: [] },
-      gettingThere: { airport: 'Tabuk (TUU)', road: 'Bajdah Desert, a few km from Jabal Al-Safinah, west of Tabuk city.', transport: 'Car or 4x4; a local guide is recommended for navigation.' },
-      bestTime: 'October – April', duration: '30–45 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Combine with Jabal Al-Safinah on the same desert trip.', 'Confirm current access with a local guide before heading out.']
     },
     {
       id: 'mushroom-rock-wadi-dam', name: 'Mushroom Rock, Wadi Dam (Tabuk)', nativeName: 'صخرة المشروم',
@@ -1363,9 +1349,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       highlights: ['Mushroom-shaped rock on a narrow stem', 'Honeycomb weathering in red sandstone', 'Open desert setting with sandstone hills behind', 'Good light in the late afternoon'],
       hours: { summary: 'Open at all times — open desert', details: [], note: 'No facilities on site.' },
       tickets: { required: false, price: 'Free', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'Tabuk (TUU)', road: 'Wadi Dam area off the Darb Alawi track, west of Tabuk city; about 12 km from Ship Rock and Jabal Al-Safinah.', transport: 'Car or 4x4 on desert tracks.' },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Wadi Dam area off the Darb Alawi track, west of Tabuk city; about 12 km from Jabal Al-Safinah.', transport: 'Car or 4x4 on desert tracks.' },
       bestTime: 'October – April, late afternoon', duration: '20–30 minutes', dress: 'Sturdy shoes, sun protection.',
-      tips: ['Do not climb on the rock — the narrow base makes the formation fragile.', 'Combine with Ship Rock and Jabal Al-Safinah in the same desert area.', 'Carry water; there is no shade or shop nearby.']
+      tips: ['Do not climb on the rock — the narrow base makes the formation fragile.', 'Combine with Jabal Al-Safinah in the same desert area.', 'Carry water; there is no shade or shop nearby.']
     },
     {
       id: 'bajdah-wildlife-reserve', name: 'Bajdah Wildlife Reserve (NEOM Nature Reserve)', nativeName: 'محمية بجدة للحياة الفطرية',
@@ -1382,7 +1368,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       hours: { summary: 'Typically open mornings, closing mid-afternoon (hours vary)', details: [], note: 'Confirm current opening hours and access rules with NEOM or a local tour operator before visiting — access to NEOM reserve areas can change.' },
       tickets: { required: false, price: 'Free to enter; most visitors arrive via a guided 4x4 tour', how: ['Usually visited as part of a guided Bajdah/Hisma Desert day tour or overnight camp booked from Tabuk.'], links: [{ label: 'NEOM Nature', url: 'https://www.neom.com/en-us/nature' }] },
       gettingThere: { airport: 'Tabuk (TUU)', road: 'Bajdah, in the NEOM area of north-west Tabuk Province.', transport: '4x4 required for the sandy terrain; a local guide is strongly recommended, and offline maps help as network signal can be weak.' },
-      bestTime: 'October – April', duration: 'Half day to full day', dress: 'Sturdy shoes, sun protection, a warm layer for cool desert mornings.', tips: ['Book a 4x4 tour rather than attempting the sandy tracks solo.', 'Combine with Jabal Al-Safinah and Ship Rock in the same NEOM desert area.']
+      bestTime: 'October – April', duration: 'Half day to full day', dress: 'Sturdy shoes, sun protection, a warm layer for cool desert mornings.', tips: ['Book a 4x4 tour rather than attempting the sandy tracks solo.', 'Combine with Jabal Al-Safinah in the same NEOM desert area.']
     },
     {
       id: 'six-senses-southern-dunes', name: 'Six Senses Southern Dunes, The Red Sea', nativeName: 'سيكس سينسز ساذرن ديونز',
