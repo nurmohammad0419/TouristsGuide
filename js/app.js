@@ -808,9 +808,7 @@
     if (lb2) { const open = $('#langSwitcher').classList.toggle('open'); lb2.setAttribute('aria-expanded', open); }
     else if (!e.target.closest('.lang')) $('#langSwitcher').classList.remove('open');
     if (e.target.closest('[data-share]')) {
-      const done = () => toast(t('common.copied'));
-      if (navigator.share) navigator.share({ title: document.title, url: location.href }).catch(() => {});
-      else if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, done);
+      copyText(location.origin + location.pathname);
     }
     if (e.target.closest('#navLinks a')) document.body.classList.remove('menu-open');
   });
@@ -912,11 +910,32 @@
     }
     delete s._lite;
   }
+  function copyText(text) {
+    const done = () => toast(t('common.copied'));
+    const old = () => { // browsers without clipboard access
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.readOnly = true; ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+      let ok = false; try { ok = document.execCommand('copy'); } catch (_) {}
+      ta.remove();
+      if (ok) done(); else window.prompt(t('common.copyLink'), text);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, old); else old();
+  }
+  // Pages open without a reload, so the page's own address in <head> has to follow.
+  // iPhone's Share > Copy uses it: left behind, it gave the address of the first page opened.
+  function syncAddress() {
+    const c = $('link[rel="canonical"]'); if (!c) return;
+    const url = new URL(location.pathname.replace(/\/?$/, '/'), c.href).href;
+    c.href = url;
+    const og = $('meta[property="og:url"]'); if (og) og.content = url;
+  }
   let cleanup = [];
   let lastCountry = null;
   async function route() {
     cleanup.forEach((f) => f()); cleanup = [];
     maps.forEach((m) => m.remove()); maps = [];
+    syncAddress();
     const app = $('#app');
     hydrating = firstRoute && !!app.firstElementChild && !app.querySelector(':scope > .loader');
     const st = history.state;
