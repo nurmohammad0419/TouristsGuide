@@ -166,7 +166,8 @@ def encode(frame_fn, size, total, wav, out, label=''):
     """size = logical size; the video is K times larger (1920x1080 / 1080x1920 at K=1.5)."""
     W, H = px(size[0]), px(size[1])
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-i', str(wav), '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-maxrate', '10M', '-bufsize', '20M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
+                           '-i', str(wav), '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
+                           '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-maxrate', '10M', '-bufsize', '20M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
                            '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', str(out)], stdin=subprocess.PIPE)
     n = int(total * FPS)
     for i in range(n):

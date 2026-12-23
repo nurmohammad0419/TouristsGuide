@@ -52,5 +52,9 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
 - Photos: the spot page's own photos: the owner's, public-domain/CC0, CC BY and CC BY-SA, credited on screen, in the end
   card and in the YouTube text. A video with CC BY-SA photos is itself shared under CC BY-SA 4.0 (said in the end card and
   the YouTube text); use `--photos` to leave them out. A visitor's photo is credited with their name. GFDL and NC/ND photos are never used.
+- The Short keeps the place in view: a landscape picture fills the top two thirds and glides sideways, the words sit below it, long
+  sentences are shown a few words at a time, and nothing is drawn where YouTube / TikTok / Facebook put their buttons.
+- Colours: pictures are never graded. Photos are converted to sRGB (iPhone photos are Display P3), videos are written and tagged as
+  BT.709. Nature and coast spots get a neutral shade behind the words, no gold dust and no warm flash.
 - Uploaded files (`--media`): up to 60 seconds of a clip, without its sound, cut into shots that take turns with the page's photos. Only own or permitted material.
 - Map: Natural Earth (public domain). Background pad: generated in code; no third-party music.

@@ -10,10 +10,10 @@ Usage (from the repo root):
 Every sentence comes from the spot's own fields in data/saudi-arabia/en.js. Pictures: the spot page's own photos (owner,
 public domain / CC0, CC BY and CC BY-SA, credited on screen) and, with --media DIR, uploaded photos and video clips.
 """
-import argparse, json, math, os, re, subprocess, sys, tempfile
+import argparse, io, json, math, os, re, subprocess, sys, tempfile
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageFilter, ImageOps
+from PIL import Image, ImageCms, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, site_media,
@@ -287,33 +287,50 @@ def logo_h(h):
     return logo.resize((int(logo.width * px(h) / logo.height), px(h)), Image.LANCZOS)
 def lw(im): return im.width / K
 
+NATURAL = bool(_cats & {'nature', 'coast'})      # landscapes keep their own colours: neutral shade, no gold dust, no warm flash
+TINT = (12, 13, 14) if NATURAL else NAVY
+PANEL = 872        # tall video: a landscape picture fills the top 872 of 1280, the words go below it
+SUB_Y = 985        # tall video: centre of the subtitles, above the buttons of YouTube / TikTok / Facebook
+
+def open_photo(path):
+    """The photo in normal (sRGB) colours. iPhone photos are Display P3: without converting they look washed out."""
+    im = ImageOps.exif_transpose(Image.open(path)); icc = im.info.get('icc_profile')
+    if icc and im.mode in ('RGB', 'RGBA'):
+        try: im = ImageCms.profileToProfile(im.convert('RGB'), ImageCms.ImageCmsProfile(io.BytesIO(icc)), ImageCms.createProfile('sRGB'))
+        except Exception: pass
+    return im.convert('RGB')
+
 class Layout:
     def __init__(self, W, H, sl=(), plan=None):
         self.film = plan or {}; self.key = ''
         self.W, self.H = W, H; self.vert = H > W; self.slides = list(sl); self.now = 0.0
         self.LX = 60 if self.vert else 80
         self.MAXW = W - 120 if self.vert else 640
-        self.TOP = int(H * 0.40) if self.vert else 120   # where the text block starts
+        self.TOP = PANEL - 36 if self.vert else 120   # where the text block starts
         self.photos_ok = bool(PH)
         if not PH and not self.vert: self.MAXW = 560
         self.photos = {}; self.clips = {}
         for n in sorted({n for _, _, n in self.slides}):
-            if 'clip' in PH[n]: self.clips[n] = self.clip_frames(PH[n])
-            else: self.photos[n] = cover(ImageOps.exif_transpose(Image.open(PH[n]['path'])).convert('RGB'), px(W * 1.18), px(H * 1.18))
+            if 'clip' in PH[n]: self.clips[n] = self.clip_frames(PH[n], n)
+            else:
+                im = open_photo(PH[n]['path'])
+                if self.vert and im.width / im.height > 0.72: self.photos[n] = self.panel(n, im)
+                else: self.photos[n] = cover(im, px(W * 1.18), px(H * 1.18))
         self.blur = None
         if self.slides:
             n = self.slides[0][2]
             first = self.photos[n] if n in self.photos else Image.open(self.clips[n][0]).convert('RGB')
-            self.blur = Image.blend(cover(first, px(W), px(H)).filter(ImageFilter.GaussianBlur(px(16))), canvas(W, H, NAVY), 0.55)
+            self.blur = Image.blend(cover(first, px(W), px(H)).filter(ImageFilter.GaussianBlur(px(16))), canvas(W, H, TINT), 0.55)
         g = Image.new('L', (W, H), 0); gp = g.load()
         for y in range(H):
             for x in range(0, W, 4):
-                if self.vert: a = max(0.0, min(1.0, (y - H * 0.18) / (H * 0.32))) ** 1.2 * 235
-                else: a = max(0.0, 1 - x / (W * 0.62)) ** 1.3 * 225
-                a = max(a, max(0.0, (y - H * 0.78) / (H * 0.22)) * 190)
+                if self.vert: a = inout((y - H * 0.56) / (H * 0.16)) * 160      # full-height pictures: only the lower part
+                else:
+                    a = max(0.0, 1 - x / (W * 0.62)) ** 1.3 * (195 if NATURAL else 225)
+                    a = max(a, max(0.0, (y - H * 0.78) / (H * 0.22)) * (140 if NATURAL else 190))
                 for k in range(4):
                     if x + k < W: gp[x + k, y] = int(a)
-        self.grad = Image.composite(Image.new('RGB', (W, H), NAVY), Image.new('RGB', (W, H), (0, 0, 0)), g)
+        self.grad = Image.composite(Image.new('RGB', (W, H), TINT), Image.new('RGB', (W, H), (0, 0, 0)), g)
         self.grad = self.grad.resize((px(W), px(H)), Image.BILINEAR); g = g.resize((px(W), px(H)), Image.BILINEAR)
         self.gmask = g
         self.starts = set()
@@ -324,12 +341,26 @@ class Layout:
         mh = int((LAT1 - LAT0) * ky) + 12
         self.mini = (mw + 12, mh, kx, ky)
 
-    def clip_frames(self, m):
+    def panel(self, n, im):
+        """Tall video, landscape picture: ready for a slow pan. Below it the same picture goes on, dark and out of focus."""
+        if not hasattr(self, 'under'):
+            self.under = {}; c = 1 - np.clip((np.arange(px(PANEL)) / px(PANEL) - 0.86) / 0.14, 0, 1) ** 1.5
+            self.edge = Image.fromarray(np.repeat((c * 255)[:, None], px(self.W), 1).astype('uint8'))
+        low = im.crop((0, im.height // 2, im.width, im.height))
+        self.under[n] = Image.blend(cover(low.resize((90, 160), Image.LANCZOS).filter(ImageFilter.GaussianBlur(9)), px(self.W), px(self.H)), canvas(self.W, self.H, (12, 13, 14)), 0.55)
+        if im.width / im.height > 2.6: w = int(im.height * 2.6); im = im.crop(((im.width - w) // 2, 0, (im.width + w) // 2, im.height))
+        return im.resize((round(im.width * px(PANEL) / im.height), px(PANEL)), Image.LANCZOS)
+
+    def clip_frames(self, m, n):
         """Uploaded clip -> cropped frames on disk (its own sound is not used). Phone HDR is converted to normal colour."""
         self._tmp = getattr(self, '_tmp', []); td = tempfile.TemporaryDirectory(); self._tmp.append(td)
-        w, h = px(self.W), px(self.H)
+        w, h = px(self.W), px(self.H); one = td.name + '/one.png'
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f"{m['from']:.3f}", '-i', str(m['path']), '-frames:v', '1', one], capture_output=True)
+        if self.vert and os.path.exists(one):
+            im = Image.open(one).convert('RGB')
+            if im.width / im.height > 0.72: h = px(PANEL); self.panel(n, im)
         vf = ('zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,' if m['hdr'] else '') + \
-             f'fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}'
+             f'fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},scale=out_color_matrix=bt601:out_range=pc,format=yuvj420p'      # what a JPEG means by its colours
         r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f"{m['from']:.3f}", '-i', str(m['path']), '-t', str(m['clip']), '-an', '-vf', vf, '-q:v', '2', td.name + '/%04d.jpg'],
                            capture_output=True, text=True)
         fr = sorted(Path(td.name).glob('*.jpg'))
@@ -367,7 +398,7 @@ class Layout:
             nxt = self.slides[i + 1][0] if i + 1 < len(self.slides) else None
             if nxt is not None and nxt - e < 0.05 and self.now > e - 0.7 and not any(abs(e - x) < 0.05 for x in self.starts):
                 q = (self.now - e + 0.7) / 0.7; img = Image.blend(self.picture(i, 0.05 * q * q), self.picture(i + 1), inout(q))   # leans in, then gives way
-            if PLACE == 'desert' and not sacred: film.dust(img, W, H, self.now)
+            if PLACE == 'desert' and not sacred and not NATURAL: film.dust(img, W, H, self.now)
             return img
         if not self.slides:
             if not hasattr(self, '_map'): self._map = self.map_bg()
@@ -378,15 +409,28 @@ class Layout:
     def picture(self, i, lean=0.0):
         W, H = self.W, self.H; s, e, idx = self.slides[i]
         if idx in self.clips:
-            fr = self.clips[idx]; return Image.open(fr[min(len(fr) - 1, max(0, int((self.now - s) * FPS)))]).convert('RGB')
+            fr = self.clips[idx]; im = Image.open(fr[min(len(fr) - 1, max(0, int((self.now - s) * FPS)))]).convert('RGB')
+            if self.vert and im.height < px(H) - 2: out = self.under[idx].copy(); out.paste(im, (0, 0), self.edge); return out
+            if self.vert: im.paste(self.grad, (0, 0), self.gmask)
+            return im
         im = self.photos[idx]; p = min(1, max(0, (self.now - s + 0.6) / (e - s + 0.6)))
+        if self.vert and idx in getattr(self, 'under', {}):
+            z = 1.0 + 0.05 * p + lean; ch = im.height / z; cw = px(W) / z
+            room = max(0, min(im.width - cw, px(90) * (e - s + 0.6)))      # glides across the place, at a calm speed
+            cx = im.width / 2 + room * (p - 0.5) * (1 if i % 2 == 0 else -1); cy = im.height / 2
+            cw = min(cw, im.width); cx = min(im.width - cw / 2, max(cw / 2, cx))
+            out = self.under[idx].copy()
+            out.paste(im.resize((px(W), px(PANEL)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)), (0, 0), self.edge)
+            return out
         # the second time round a photo comes back as a closer shot, so it feels like a new one
         z, hy = (1.50 - 0.12 * p, (-0.08, 0.06)[i // len(PH) // 2 % 2]) if i // len(PH) % 2 else ((1.02 + 0.12 * p) if i % 4 < 2 else (1.14 - 0.10 * p), 0)
         z += lean                                      # camera moves take turns: in, in, pull back, rise
         cw, ch = im.width / 1.18 / z * 1.0, im.height / 1.18 / z
         dx = (0, 0.05, -0.05, 0)[i % 4] * im.width * (p - .5); hy += (-0.02, 0, 0, 0.05)[i % 4] * (0.5 - p)
         cx, cy = im.width / 2 + dx, im.height / 2 + hy * im.height
-        return im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+        im = im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+        if self.vert: im.paste(self.grad, (0, 0), self.gmask)
+        return im
 
     def shade_bottom(self, img):
         if not hasattr(self, '_sb'):
@@ -395,10 +439,11 @@ class Layout:
         img.paste(NAVY, (0, 0) + img.size, self._sb)
 
     def shade(self, img):
+        if self.vert: return                           # done picture by picture, see picture()
         img.paste(self.grad, (0, 0), self.gmask)
 
     def minimap(self, img, a, t):
-        if a <= 0 or not self.slides: return
+        if a <= 0 or not self.slides or self.vert: return      # the tall video keeps its picture free
         mw, mh, kx, ky = self.mini
         layer = canvas(mw, mh, (0, 0, 0, 0), 'RGBA'); d = SD(layer)
         d.rounded_rectangle((0, 0, mw - 1, mh - 1), 14, fill=NAVY + (int(225 * a),))
@@ -438,7 +483,7 @@ def block(d, L, y, s, font, fill, a, maxw=None, lh=None):
 def sc_intro(L, t, dur, m):
     img = L.kb(t / max(dur, 1)); L.shade(img)
     fl = t - ((m[-1] - 0.15) if len(m) > 1 else 99)
-    if 0 <= fl < 0.45 and not sacred: img = Image.blend(img, Image.new('RGB', img.size, (255, 244, 222)), 0.20 * (1 - fl / 0.45) ** 2)   # the light lifts as the name lands
+    if 0 <= fl < 0.45 and not sacred and not NATURAL: img = Image.blend(img, Image.new('RGB', img.size, (255, 244, 222)), 0.20 * (1 - fl / 0.45) ** 2)   # the light lifts as the name lands
     d = SD(img); a = ease((t - 0.3) / 0.8)
     reg = REGIONS.get(S.get('region'), {}).get('name', '')
     chip(d, L.LX, L.TOP + 20 * (1 - a), (S.get('city') or reg).upper()[:40] + ('  ·  ' + reg.upper() if S.get('city') and reg and S.get('city') not in reg else ''),
@@ -446,7 +491,7 @@ def sc_intro(L, t, dur, m):
     # the name lands with the "This is ..." line (last intro sentence); the tagline (spoken first) shows before it
     tn = (m[-1] - 0.15) if len(m) > 1 else 0.6
     b = ease((t - tn) / 0.7)
-    fs = 80 if not L.vert else 76
+    fs = 80 if not L.vert else 66
     while fs > 40 and len(wrap(d, S['name'], F('InterDisplay-Black', fs), L.MAXW)) > 2: fs -= 6
     y = block(d, L, L.TOP + 60 + int(24 * (1 - b)), S['name'], F('InterDisplay-Black', fs), WHITE, b)
     c = ease((t - tn - 0.5) / 0.8)
@@ -454,7 +499,8 @@ def sc_intro(L, t, dur, m):
     # before the name: the tagline as a big hook line where the name will be, then it gives way to the name
     hk = ease((t - 0.3) / 0.6) * (1 - ease((t - tn + 0.35) / 0.35)) if len(m) > 1 else 0
     if hk > 0 and S.get('tagline'):
-        block(d, L, L.TOP + 60 - int(10 * (1 - hk)), S['tagline'], F('InterDisplay-Bold', 48 if not L.vert else 50), WHITE, hk, lh=60 if not L.vert else 62)
+        block(d, L, L.TOP + 60 - int(10 * (1 - hk)), S['tagline'], F('InterDisplay-Bold', 48 if not L.vert else 42), WHITE, hk, lh=60 if not L.vert else 54)
+    if L.vert: L.credit(d); L.corner_logo(img); return img      # the picture stays the main thing
     y = block(d, L, y + 10, S.get('tagline', ''), F('Inter-Medium', 26 if not L.vert else 28), WHITE, ease((t - tn - 0.4) / 0.8) if len(m) > 1 else ease((t - 1.6) / 0.8))
     x = L.LX
     for cid in (S.get('categories') or [])[:3]:
@@ -518,14 +564,12 @@ def sc_next(L, t, dur, m):
     return img
 
 def sc_short(L, t, dur, m):
+    """The spoken words are in the subtitles, so only a small heading is added and the place itself stays in view."""
     tx = TEXT.get('short') or []
-    if len(tx) < 2 or tx[0] != KNOW: return sc_history(L, t, dur, m, 0, 'IN SHORT')
-    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
-    label(d, L, L.TOP, 'ONE THING TO KNOW FIRST', ease((t - 0.2) / 0.6))
-    fs = 50
-    while fs > 32 and len(wrap(d, tx[1], F('InterDisplay-Bold', fs), L.MAXW)) > 5: fs -= 3
-    y = block(d, L, L.TOP + 34, tx[1], F('InterDisplay-Bold', fs), WHITE, ease((t - m[1] + 0.1) / 0.5)) + 16
-    cards(d, L, y, [x for x in (S.get('highlights') or [])[:2]], t, m[min(2, len(m) - 1)], step=2.0)
+    img = L.kb(t / max(dur, 1)); d = SD(img)
+    know = len(tx) > 1 and tx[0] == KNOW; sw = m[2] - 0.35 if know and len(m) > 2 else 0      # then the place's name takes over
+    if know: label(d, L, L.TOP + 20, 'ONE THING TO KNOW FIRST', ease((t - 0.2) / 0.6) * (1 - ease((t - sw) / 0.3) if sw else 1))
+    if not know or (sw and t > sw + 0.3): label(d, L, L.TOP + 20, SHORT.upper()[:44], ease((t - sw - 0.3) / 0.5))
     L.credit(d); L.corner_logo(img)
     return img
 
@@ -625,8 +669,23 @@ def where_lines():
     la, lo = S['coords']; small = 'Map location is approximate' if S.get('approx') else f'{abs(la):.2f}° N   {abs(lo):.2f}° E'
     return ('WHERE IT LIES', big, (reg + ', Saudi Arabia') if reg and reg not in big else 'Saudi Arabia', small)
 
+def bites(subs, most=72):
+    """Tall video: a long sentence is shown a few words at a time, so it never covers the picture."""
+    out = []
+    for s, e, tx in subs:
+        words = tx.split(); n = max(1, math.ceil(len(tx) / most)); goal = len(tx) / n; parts, cur = [], []
+        for w in words:
+            cur.append(w)
+            if len(parts) < n - 1 and len(' '.join(cur)) >= goal - 3: parts.append(cur); cur = []
+        if cur: parts.append(cur)
+        tot = sum(len(w) + 2 for w in words) or 1; at = s
+        for i, p in enumerate(parts):
+            to = at + (e - s) * sum(len(w) + 2 for w in p) / tot
+            out.append((at, to if i == len(parts) - 1 else to - 0.4, ' '.join(p))); at = to
+    return out
+
 def make_frame(L, P):
-    scenes, subs, _a, TOTAL = P; fly = L.film.get('fly')
+    scenes, subs, _a, TOTAL = P; subs = bites(subs) if L.vert else subs; fly = L.film.get('fly')
     L.starts = {sc[1] for sc in scenes[1:] if film.transition_to(sc[0], sacred) in ('sand', 'sweep', 'dip')}
     def scene_at(t):
         for i, sc in enumerate(scenes):
@@ -653,7 +712,7 @@ def make_frame(L, P):
         if t < 0.5: img = Image.blend(Image.new('RGB', img.size), img, t / 0.5)
         if t > TOTAL - 1.0: img = Image.blend(img, Image.new('RGB', img.size), min(1, (t - (TOTAL - 1.0)) / 1.0))
         if subs_on and k not in ('intro', 'cta'):   # these scenes already show their words on screen
-            if L.vert: draw_sub(img, t, subs, font_size=27, maxw=620, bottom=70)
+            if L.vert: draw_sub(img, t, subs, font_size=33, maxw=610, center_y=1096 if fly and fly[0] - 0.3 <= t < fly[1] else SUB_Y)
             else: draw_sub(img, t, subs)
         return img
     return fr
