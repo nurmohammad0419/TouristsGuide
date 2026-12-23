@@ -82,6 +82,7 @@ input[type=text],input[type=password],input[type=search],select,textarea{width:1
 .ph .m{position:absolute;right:6px;top:6px;width:26px;height:26px;border-radius:50%;background:rgba(11,18,32,.6);border:2px solid #fff;color:var(--navy);display:grid;place-items:center;font-size:14px;font-weight:800}.ph.on .m{background:var(--gold)}.ph:not(.on) img{opacity:.55}
 .ph:disabled{cursor:default}.ph .no{position:absolute;inset:auto 0 0 0;background:rgba(11,18,32,.82);color:#fff;font-size:11px;padding:3px;text-align:center}
 .ph .x{position:absolute;right:4px;top:4px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(11,18,32,.8);color:#fff}.ph .sz{position:absolute;left:0;right:0;bottom:0;background:rgba(11,18,32,.7);color:#fff;font-size:11px;text-align:center;padding:2px}
+.free{margin:16px 0 0}.free form{display:flex;gap:8px}.free form .btn{width:auto;flex:none}.free .ph{aspect-ratio:auto;text-align:left}.free .ph img{aspect-ratio:4/3;height:auto;opacity:1!important}.free .grid{grid-template-columns:repeat(2,1fr)}.free .ph small{display:block;padding:5px 7px 7px;font-size:12px;line-height:1.35;color:var(--mut);overflow-wrap:anywhere}.free .ph.on{outline:3px solid var(--gold)}.free .ph:not(.on) .m{color:#fff}.free .ph .spin{position:absolute;right:6px;top:6px}
 .pickf{position:relative;margin-top:12px;overflow:hidden}.pickf input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;font-size:60px}
 .act{position:fixed;left:0;right:0;bottom:0;z-index:7;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(var(--safe) + 10px)}.act>div{max-width:692px;margin:0 auto;display:flex;gap:10px}.act .btn+.btn{margin:0}.act .btn.back{flex:0 0 100px}.act .err{max-width:692px;margin:0 auto 8px}
 dl{margin:0}dl div{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}dl div:last-child{border:0}dt{color:var(--mut);flex:0 0 92px}dd{margin:0;flex:1;font-weight:600;overflow-wrap:anywhere}
@@ -93,7 +94,7 @@ video.big{width:100%;border-radius:16px;background:#000;display:block;aspect-rat
 .thumb{width:100%;border-radius:14px;display:block;margin-bottom:6px}
 .ytf{border-bottom:1px solid var(--line);padding:14px 0}.ytf:last-child{border:0}.ytf .h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}.cp{border:0;border-radius:12px;background:var(--soft);font-weight:700;padding:8px 16px;min-height:44px;flex:none}
 .ytf p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}.ytf p.long{max-height:130px;overflow:auto}
-details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}summary{padding:14px 16px;font-weight:700;cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;min-height:54px}summary::-webkit-details-marker{display:none}summary span{flex:1}summary small{font-weight:400;color:var(--mut)}summary .i{width:20px;height:20px;transition:transform .2s}details[open] summary .i{transform:rotate(90deg)}details>div{padding:0 16px 16px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}summary{padding:14px 16px;font-weight:700;cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;min-height:54px}summary::-webkit-details-marker{display:none}summary span{flex:1}summary small{font-weight:400;color:var(--mut)}summary .i{width:20px;height:20px;transition:transform .2s}details[open]>summary .i{transform:rotate(90deg)}details>div{padding:0 16px 16px}
 textarea{font-size:16px;line-height:1.6;min-height:110px;resize:vertical}
 ol,ul{margin:0;padding-left:22px}li{margin:6px 0}
 .spin{width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--gold);border-radius:50%;animation:s 1s linear infinite;display:inline-block;vertical-align:middle;flex:none}@keyframes s{to{transform:rotate(360deg)}}
@@ -164,6 +165,7 @@ function usable(m) { const l = (m.license || "").trim(); return m.credit === "Sh
 const pics = (id) => (MEDIA[id] || []).map((m, i) => ({ ...m, n: i + 1, ok: usable(m) }));
 const url1 = (p) => "/" + encodeURI(p).replace(/['()]/g, (c) => "%" + c.charCodeAt(0).toString(16));
 function pic(id, icon = "pin") { const m = pics(id)[0]; return m ? `<div class="pic" style="background-image:url('${esc(url1(m.thumb || m.src))}')"></div>` : `<div class="pic">${I(icon)}</div>`; }
+const spotById = (id) => (SPOTS || []).find((s) => s.id === id);
 const spotByTitle = (t) => (SPOTS || []).find((s) => s.name === t);
 
 // ---------- frame: top bar, tabs ----------
@@ -277,7 +279,10 @@ function mediaHtml(id, kept = 0) {
   return `<h3>সাইটের ছবি</h3>` + (good.length ? `<p class="hint">যেগুলো চান না সেগুলোতে চাপ দিয়ে বাদ দিন</p><div class="grid" id="sp"></div><button type="button" class="btn" id="spall" style="margin-top:10px"></button><p class="hint" id="spn" style="margin-top:8px" hidden>সাইটের কোনো ছবি থাকবে না। নিচে নিজের ছবি বা ভিডিও দিন, না দিলে ভিডিওতে শুধু ম্যাপ দেখাবে।</p>` : `<div class="card hint" style="margin:0">এই স্পটের ব্যবহার করার মতো ছবি সাইটে নেই। নিজের ছবি না দিলে ভিডিওতে ম্যাপ দেখাবে।</div>`)
     + `<div style="height:22px"></div><h3>নিজের ছবি ও ভিডিও</h3>` + (kept ? `<button type="button" class="opt ${KEEP ? "on" : ""}" id="keep" aria-pressed="${KEEP}" style="margin:0 0 10px"><span class="n">আগের ${bn(kept)}টা ফাইল রাখুন<small>আগের বার আপলোড করা</small></span><i class="r"></i></button>` : "")
     + `<div class="grid" id="upl"></div><label class="btn pickf">${I("plus")} ফোন থেকে বাছুন<input id="up" type="file" accept="image/*,video/*" multiple aria-label="ফোন থেকে ছবি বা ভিডিও বাছুন"></label>
-    <p class="hint" style="margin-top:10px">সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল। ভিডিও ${bn(MAX_MB)} MB-র কম, প্রথম ৬০ সেকেন্ড নেওয়া হয়, শব্দ বাদ যায়। শুধু নিজের তোলা বা অনুমতি নেওয়া ফাইল দিন।</p>`;
+    <p class="hint" style="margin-top:10px">সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল। ভিডিও ${bn(MAX_MB)} MB-র কম, প্রথম ৬০ সেকেন্ড নেওয়া হয়, শব্দ বাদ যায়। শুধু নিজের তোলা বা অনুমতি নেওয়া ফাইল দিন।</p>
+    <details class="free" id="free"><summary><span>ফ্রি ছবি খুঁজুন<br><small>ঐচ্ছিক · নিজের ছবি না থাকলে</small></span>${I("next")}</summary><div>
+    <p class="hint" style="margin-bottom:10px">Wikimedia Commons-এর বৈধ ছবি। যিনি তুলেছেন তার নাম ভিডিওতে নিজে থেকেই বসবে। আপনি না বাছলে কিছু যোগ হবে না।</p>
+    <form id="ff"><input type="search" id="fq" aria-label="ফ্রি ছবি খুঁজুন" value="${esc(short((spotById(id) || {}).name || ""))}"><button class="btn gold">খুঁজুন</button></form><div id="fr" aria-live="polite"></div></div></details>`;
 }
 // off = numbers of site photos left out. Returned as the bot wants it: "" = all, "0" = none, else "1,3"
 function photosValue(id, off) { const g = pics(id).filter((m) => m.ok); if (g.length && g.every((m) => off.has(m.n))) return "0"; return off.size ? g.filter((m) => !off.has(m.n)).map((m) => m.n).join(",") : ""; }
@@ -305,7 +310,8 @@ function wireMedia(id, off) {
     }
     inp.value = ""; draw();
   };
-  $("#upl").onclick = (e) => { const b = e.target.closest("[data-rm]"); if (b) { const [f] = UP.splice(Number(b.dataset.rm), 1); URL.revokeObjectURL(f._u); draw(); } };
+  $("#upl").onclick = (e) => { const b = e.target.closest("[data-rm]"); if (b) { const [f] = UP.splice(Number(b.dataset.rm), 1); URL.revokeObjectURL(f._u); draw(); marks(); } };
+  const marks = wireFree(id, draw);
   if ($("#keep")) $("#keep").onclick = () => { KEEP = !KEEP; $("#keep").classList.toggle("on", KEEP); $("#keep").setAttribute("aria-pressed", KEEP); };
 }
 // photos are made smaller on the phone (saves data, removes the location stored in the photo)
@@ -336,7 +342,7 @@ async function uploadAll(btn, earlier = "", kept = []) {
   const label = btn.textContent;
   try {
     btn.textContent = "ফাইল প্রস্তুত হচ্ছে…";
-    const blobs = []; for (const f of UP) blobs.push(isVid(f) ? f : await shrink(f));
+    const blobs = []; for (const f of UP) blobs.push(isVid(f) ? f : f._cr ? await withCredit(await shrink(f), f._cr) : await shrink(f));
     const media = keep ? earlier : (await api("upload", { method: "POST" })).media;
     const start = keep ? Math.max(0, ...kept.map((x) => parseInt(x.slice(1), 10))) : 0;
     const total = blobs.reduce((a, b) => a + b.size, 0); let done = 0;
@@ -354,6 +360,55 @@ async function uploadAll(btn, earlier = "", kept = []) {
   } finally { btn.textContent = label; }
 }
 
+// ---------- free photos from Wikimedia Commons (only when the person opens this part and picks one) ----------
+// Allowed: public domain, CC0, CC BY, CC BY-SA. The name, licence and page travel inside the JPEG (comment "gsg:{...}"),
+// and the video tool shows them on screen and in the YouTube text.
+const plain = (h) => new DOMParser().parseFromString(String(h || ""), "text/html").body.textContent.replace(/\s+/g, " ").trim();
+async function searchFree(q) {
+  const u = "https://commons.wikimedia.org/w/api.php?" + new URLSearchParams({ action: "query", format: "json", origin: "*", generator: "search", gsrnamespace: 6, gsrlimit: 40, gsrsearch: q + " filetype:bitmap",
+    prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiurlwidth: 330, iiextmetadatafilter: "LicenseShortName|Artist" });
+  const r = await fetch(u, { credentials: "omit", referrerPolicy: "no-referrer" });
+  if (r.status === 429) throw new Error("Wikimedia এখন ব্যস্ত, এক মিনিট পর আবার চাপুন");
+  if (!r.ok) throw new Error("খোঁজা যায়নি (" + r.status + ")");
+  const d = await r.json();
+  return Object.values((d.query || {}).pages || {}).sort((a, b) => a.index - b.index).map((p) => {
+    const i = (p.imageinfo || [])[0] || {}, x = i.extmetadata || {}, lic = plain((x.LicenseShortName || {}).value), who = plain((x.Artist || {}).value).replace(/\s*\(.*$/, "");
+    return { title: p.title, w: i.width, h: i.height, mime: i.mime, thumb: i.thumburl, page: i.descriptionurl, lic, who: who.length > 40 ? who.slice(0, 39).trim() + "…" : who,
+      big: i.width > 1920 && /\/330px-/.test(i.thumburl || "") ? i.thumburl.replace("/330px-", "/1920px-") : i.url };
+  }).filter((p) => /^image\/(jpeg|png|webp)$/.test(p.mime) && p.thumb && Math.max(p.w, p.h) >= 1200 && p.w / p.h < 3 && usable({ license: p.lic }));
+}
+async function withCredit(blob, cr) {
+  const s = "gsg:" + JSON.stringify(cr).replace(/[^\x20-\x7e]/g, (c) => "\\u" + c.charCodeAt(0).toString(16).padStart(4, "0")), n = s.length + 2, h = new Uint8Array(n + 2);
+  h.set([255, 254, n >> 8, n & 255]); for (let i = 0; i < s.length; i++) h[i + 4] = s.charCodeAt(i);
+  return new Blob([blob.slice(0, 2), h, blob.slice(2)], { type: "image/jpeg" });
+}
+function wireFree(id, draw) {
+  let L = []; const fr = $("#fr"), has = (p) => UP.find((f) => f._cr && f._cr.page === p.page);
+  const marks = () => $$("[data-fp]", fr).forEach((b) => { const on = !!has(L[b.dataset.fp]); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); $(".m", b).textContent = on ? "✓" : "+"; });
+  $("#ff").onsubmit = async (e) => {
+    e.preventDefault(); const q = $("#fq").value.trim(); if (q.length < 2) return; $("#fq").blur(); fr.innerHTML = SPIN;
+    try {
+      const mine = new Set((MEDIA[id] || []).map((m) => decodeURIComponent((m.page || "").split("/File:")[1] || "").replace(/_/g, " ")));
+      L = (await searchFree(q)).filter((p) => !mine.has(p.title.replace(/^File:/, ""))); if (!fr.isConnected) return;
+      fr.innerHTML = L.length ? `<p class="hint" style="margin-top:12px">${bn(L.length)}টা ছবি পাওয়া গেছে। <b>আগে দেখে নিন এটা সত্যিই ওই জায়গা কি না।</b> প্রতিটা ছবিতে প্রায় ১–২ MB নেট লাগে।</p><div class="grid">${L.map((p, i) => `<button type="button" class="ph" data-fp="${i}" aria-pressed="false" aria-label="${esc(p.title.replace(/^File:/, ""))}"><img loading="lazy" alt="" src="${esc(p.thumb)}"><span class="m">+</span><small>${esc(p.title.replace(/^File:|\.\w+$/g, "").slice(0, 70))}<br>${esc(p.who || "নাম নেই")} · ${esc(p.lic)} · ${bn(p.w)}×${bn(p.h)}</small></button>`).join("")}</div>`
+        : `<div class="empty">ব্যবহারযোগ্য নতুন ছবি পাওয়া যায়নি। ইংরেজি বা আরবি অন্য নাম, অথবা শহরের নাম দিয়ে দেখুন।</div>`; marks();
+    } catch (x) { if (fr.isConnected) fr.innerHTML = `<div class="err">${esc(x instanceof TypeError ? "ইন্টারনেট নেই, অথবা Wikimedia খোলা যাচ্ছে না" : x.message)}</div>`; }
+  };
+  fr.onclick = async (e) => {
+    const b = e.target.closest("[data-fp]"); if (!b || b.disabled) return; const p = L[b.dataset.fp], old = has(p);
+    if (old) { UP.splice(UP.indexOf(old), 1); URL.revokeObjectURL(old._u); draw(); return marks(); }
+    if (UP.length >= MAX_FILES) return toast(`সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল`);
+    b.disabled = true; $(".m", b).hidden = true; b.insertAdjacentHTML("beforeend", `<span class="spin"></span>`); const list = UP;
+    try {
+      const r = await fetch(p.big, { credentials: "omit", referrerPolicy: "no-referrer" }); if (!r.ok) throw new Error(r.status === 429 ? "Wikimedia এখন ব্যস্ত, একটু পরে আবার চাপুন" : "ছবিটা নামেনি");
+      const f = new File([await r.blob()], p.title.replace(/^File:/, ""), { type: p.mime }); f._cr = { credit: p.who, license: p.lic, page: p.page };
+      if (UP !== list || !b.isConnected) return;
+      if (UP.length < MAX_FILES) { UP.push(f); draw(); toast("যোগ হয়েছে"); }
+    } catch (x) { toast(x instanceof TypeError ? "ছবিটা নামেনি, আবার চেষ্টা করুন" : x.message); }
+    finally { b.disabled = false; $(".m", b).hidden = false; $(".spin", b).remove(); marks(); }
+  };
+  return marks;
+}
 // ---------- a new video, step by step ----------
 let D = null;   // the draft; it survives moving between steps and tabs
 function draft(job = "spot", spot = null) { UP = []; KEEP = false; D = { job, spot, off: new Set(), ...defaults() }; }

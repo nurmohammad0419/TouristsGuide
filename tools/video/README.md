@@ -58,5 +58,6 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
   BT.709. Nature and coast spots get a neutral shade behind the words, no gold dust and no warm flash.
 - Wikimedia Commons photos are fetched in full size while rendering (`bigger()`), checked against the site's copy, which is the fallback. `--photos 0` = none of the page's photos.
 - Sharpness: photos smaller than the frame are enlarged and their edges sharpened (`crisp()`); original files uploaded in Studio (up to 2560 px) stay sharper.
+- Free photos picked in Studio (Wikimedia Commons, optional) are uploaded files with their credit in the JPEG comment (`gsg:{credit, license, page}`), see `free_credit()`.
 - Uploaded files (`--media`): up to 60 seconds of a clip, without its sound, cut into shots that take turns with the page's photos. Only own or permitted material.
 - Map: Natural Earth (public domain). Background pad: generated in code; no third-party music.

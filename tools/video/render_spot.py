@@ -20,7 +20,7 @@ from PIL import Image, ImageCms, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, site_media,
-                    safe_photos, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
+                    safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
 from sound import VOICE_NOTE
 import film
 
@@ -285,6 +285,14 @@ def probe(path):
     j = json.loads(r.stdout or '{}')
     if r.returncode or not j.get('streams'): raise SystemExit(f'cannot read uploaded video {path.name}')
     return float(j['format'].get('duration') or 0), j['streams'][0].get('color_transfer') in ('arib-std-b67', 'smpte2084')
+def free_credit(f):
+    """A free photo picked in Studio carries its photographer, licence and page inside the file (JPEG comment "gsg:{...}").
+    It is credited like the page's photos; without a licence we may use, the video is not made."""
+    c = Image.open(f).info.get('comment') or b''; c = c if isinstance(c, bytes) else c.encode()
+    if not c.startswith(b'gsg:'): return {'upload': True}
+    m = {k: re.sub(r'\s+', ' ', str(v)).strip()[:300] for k, v in json.loads(c[4:]).items() if k in ('credit', 'license', 'page')}
+    if is_owner(m) or is_visitor(m) or not safe_photos([m], sharealike=True) or not m.get('page', '').startswith('https://commons.wikimedia.org/'): raise SystemExit(f'free photo without a usable licence: {f.name}')
+    print('free photo:', f.name, credit_line(m)); return m
 if A.media:
     ups = []     # one list of shots per file
     for f_ in sorted(Path(A.media).iterdir()):
@@ -293,7 +301,7 @@ if A.media:
             sec, hdr = probe(f_)
             sec = max(0.5, min(CLIP_MAX, sec)); n_ = max(1, round(sec / SHOT))
             ups.append([{'path': f_, 'upload': True, 'clip': sec / n_, 'from': i * sec / n_, 'hdr': hdr} for i in range(n_)])
-        elif ext in ('.jpg', '.jpeg', '.png', '.webp'): ups.append([{'path': f_, 'upload': True}])
+        elif ext in ('.jpg', '.jpeg', '.png', '.webp'): ups.append([{'path': f_, **free_credit(f_)}])
     print('uploaded files:', len(ups))
     # own shots and the page's photos take turns: own, page, own, page ... (first shot of every file, then the second ones)
     own = [u[i] for i in range(max(map(len, ups), default=0)) for u in ups if i < len(u)]
@@ -339,6 +347,8 @@ def crisp(im, scale):
     if scale <= 1.05: return im
     k = min(1.0, (scale - 1) / 0.35)
     return im.filter(ImageFilter.UnsharpMask(radius=0.75 * scale + 0.35, percent=int(60 + 65 * k), threshold=2))
+
+OTHER = re.compile('[\u0590-\u1fff]')       # names in Arabic and other scripts that Inter does not have
 
 class Layout:
     def __init__(self, W, H, sl=(), plan=None):
@@ -501,7 +511,8 @@ class Layout:
         if not self.slides: return
         s = credit_line(PH[self.slides[self.slide()][2]])
         if not s: return
-        xy, f, an = ((self.W - 24, self.H - 18), F('Inter-Medium', 14), 'rd') if self.vert else ((self.W - 36, 70), F('Inter-Medium', 14), 'ra')
+        f = AR(13) if OTHER.search(s) else F('Inter-Medium', 14)
+        xy, an = ((self.W - 24, self.H - 18), 'rd') if self.vert else ((self.W - 36, 70), 'ra')
         w = d.textlength(s, font=f); y = xy[1] - 18 if self.vert else xy[1]
         d.rounded_rectangle((xy[0] - w - 8, y - 3, xy[0] + 8, y + 20), 6, fill=(0, 0, 0, 120))
         text(d, xy, s, f, WHITE, 0.95, an)
@@ -694,7 +705,7 @@ def sc_end(L, t, dur, m):
     src.append('Voice: ' + VOICE_NOTE + '  ·  Music & sound: original, made by GoSpotGuide')
     for i, s_ in enumerate(src[:12]):
         kk = ease((t - 1.0 - i * 0.25) / 0.5)
-        f = F('Inter-Regular', 18)
+        f = AR(16) if OTHER.search(s_) else F('Inter-Regular', 18)
         for ln in wrap(d, s_, f, mw): text(d, (sx, y), ln, f, WHITE if i == 0 else MUTED, kk); y += 24
         y += 8
     return img
