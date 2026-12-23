@@ -191,7 +191,7 @@ function buildHome() {
     // The site's publisher, with only facts the site itself shows: name, home page, logo.
     jsonLd: [
       { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GoSpotGuide', url: canonical, publisher: { '@id': ORG_ID } },
-      { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: 'GoSpotGuide', url: canonical, logo: abs('/assets/icon-512.png') }
+      { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: 'GoSpotGuide', url: canonical, logo: abs('/assets/icon-512.png'), sameAs: (CFG.social || []).map((x) => x.url) }
     ]
   }));
   registerUrl('/');

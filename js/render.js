@@ -217,6 +217,19 @@
     };
   }
 
+  // Links to GoSpotGuide's Facebook, YouTube and TikTok pages (js/config.js: social)
+  const SOCIAL_ICON = {
+    facebook: 'M13.6 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.6 1.6-1.6h1.7V3.4c-.3 0-1.3-.1-2.4-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.6V13h2.8v8z',
+    youtube: 'M21.6 7.6a2.6 2.6 0 0 0-1.8-1.9C18.2 5.3 12 5.3 12 5.3s-6.2 0-7.8.4a2.6 2.6 0 0 0-1.8 1.9A27 27 0 0 0 2 12a27 27 0 0 0 .4 4.4 2.6 2.6 0 0 0 1.8 1.9c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.9A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.4zM10 15V9l5.2 3z',
+    tiktok: 'M16.5 3h-3.1v12.3a2.5 2.5 0 1 1-2.5-2.5c.3 0 .5 0 .7.1V9.7a5.7 5.7 0 1 0 4.9 5.6V9.1a7 7 0 0 0 4 1.3V7.3a4 4 0 0 1-4-4.3z'
+  };
+  function socialLinks(CFG) {
+    return (CFG.social || []).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="GoSpotGuide on ${esc(x.label)}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${SOCIAL_ICON[x.id] || ''}"/></svg><span>${esc(x.label)}</span></a>`).join('');
+  }
+  const followBlock = (ctx) => ((ctx.CFG.social || []).length ? `<h2 class="reveal">${esc(ctx.t('footer.follow'))}</h2>
+          <p class="reveal">${esc(ctx.t('footer.followText'))}</p>
+          <div class="social social--page reveal">${socialLinks(ctx.CFG)}</div>` : '');
+
   function renderAbout(ctx) {
     const { t, esc, icon } = ctx;
     const html = `
@@ -238,6 +251,7 @@
           <h2 class="reveal">${esc(t('about.contactTitle'))}</h2>
           <p class="reveal">${esc(t('about.contact'))}</p>
           <p class="reveal"><a class="btn btn--primary" href="/contact/">${esc(t('about.contactCta'))} ${icon.arrow}</a></p>
+          ${followBlock(ctx)}
         </div>
       </section>`;
     return { title: 'About — GoSpotGuide', description: t('about.subtitle'), html };
@@ -259,6 +273,7 @@
           ${(L.sections || []).map(([h, paras]) => `
             <h2 class="reveal">${esc(h)}</h2>
             ${paras.map((p) => `<p class="reveal">${esc(p)}</p>`).join('')}`).join('')}
+          ${key === 'contact' ? followBlock(ctx) : ''}
         </div>
       </section>`;
     return { title: `${L.title} — GoSpotGuide`, description: L.intro || L.title, html };
@@ -723,5 +738,5 @@
     return { title: `${t('nav.plan')} — ${data.name} — GoSpotGuide`, description: fitMeta(t('plan.metaDescription', { country: data.name, regions: rlabLower(data, true) })), html };
   }
 
-  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
+  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, socialLinks, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
 });

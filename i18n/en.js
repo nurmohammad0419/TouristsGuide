@@ -139,7 +139,7 @@ window.TG_I18N.en = {
       weather: 'October – March is the best season. In summer, visit outdoor spots early morning or after sunset.'
     }
   },
-  footer: { useful: 'Useful links', more: 'More',
+  footer: { useful: 'Useful links', more: 'More', follow: 'Follow us', followText: 'Short videos and full stories about the places in this guide.',
     about: 'GoSpotGuide is an independent travel guide. Content is for planning purposes; always check official sources.',
     made: 'Built with care for travellers.'
   },

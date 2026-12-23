@@ -460,7 +460,7 @@ def sc_cta(L, t, dur, m):
     b = ease((t - 0.5) / 0.6)
     text(d, (L.W / 2, cy - 40), 'Watch the full story', F('InterDisplay-Bold', 54 if L.vert else 50), WHITE, b, 'mm')
     text(d, (L.W / 2, cy + 22), 'on our channel', F('InterDisplay-Bold', 54 if L.vert else 50), GOLD, b, 'mm')
-    c = ease((t - 1.1) / 0.6); f = F('Inter-Bold', 26); s_ = 'GoSpotGuide  ·  YouTube  ·  Facebook'
+    c = ease((t - 1.1) / 0.6); f = F('Inter-Bold', 26); s_ = '@gospotguide  ·  YouTube  ·  Facebook  ·  TikTok'
     w = d.textlength(s_, font=f) + 60
     d.rounded_rectangle((L.W / 2 - w / 2, cy + 90, L.W / 2 + w / 2, cy + 148), 29, fill=GOLD + (int(255 * c),))
     text(d, (L.W / 2, cy + 119), s_, f, NAVY, c, 'mm')
@@ -516,6 +516,8 @@ def sc_end(L, t, dur, m):
     l = L.logo_b.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * k))); img.paste(l, P((L.LX, top + 20 * (1 - k))), l)
     text(d, (L.LX, top + 100), 'gospotguide.com', F('InterDisplay-Bold', 54), GOLD, k)
     y = block(d, L, top + 172, f'/saudi-arabia/{A.spot}/', F('Inter-Medium', 24), MUTED, k)
+    y = block(d, L, y + 14, '@gospotguide', F('Inter-Bold', 26), WHITE, k)
+    y = block(d, L, y, 'YouTube  ·  Facebook  ·  TikTok', F('Inter-Medium', 24), WHITE, k)
     a = ease((t - 0.8) / 0.6)
     y += 30
     sx, mw = (L.LX, L.MAXW) if L.vert else (640, L.W - 640 - 60)   # wide: sources in a column on the right

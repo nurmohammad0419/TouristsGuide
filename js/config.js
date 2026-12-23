@@ -48,6 +48,13 @@ window.TG_CONFIG = {
     }
   },
 
+  // GoSpotGuide's own pages: shown in the footer, on About and Contact, and given to search engines
+  social: [
+    { id: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/gospotguide' },
+    { id: 'youtube', label: 'YouTube', url: 'https://www.youtube.com/@gospotguide' },
+    { id: 'tiktok', label: 'TikTok', url: 'https://www.tiktok.com/@gospotguide' }
+  ],
+
   languages: [
     { code: 'en', label: 'English', short: 'EN', dir: 'ltr' }
     // { code: 'bn', label: 'বাংলা', short: 'BN', dir: 'ltr' },

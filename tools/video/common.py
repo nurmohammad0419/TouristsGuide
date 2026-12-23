@@ -198,6 +198,7 @@ def write_youtube(out_dir, title, shorts_title, summary, chapters, sources, tags
         desc.append('')
     desc += list(extra_lines)
     desc += [f'Plan your visit: {link}', '', 'Sources:'] + [f'- {s}' for s in sources]
+    desc += ['', 'Follow GoSpotGuide:', 'YouTube: https://www.youtube.com/@gospotguide', 'Facebook: https://www.facebook.com/gospotguide', 'TikTok: https://www.tiktok.com/@gospotguide']
     desc += ['', 'Opening hours, tickets and prices can change. Check official sources before you travel.', '',
              ' '.join('#' + re.sub(r'\W', '', re.sub(r'\(.*?\)', '', t)) for t in tags[:5])]
     data = {'title': title[:100], 'shorts_title': shorts_title[:100], 'description': '\n'.join(desc)[:4900],

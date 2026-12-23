@@ -181,6 +181,7 @@
       <div class="footer__brand">
         <a href="/" class="brand"><img src="/assets/logo-white.png" alt="GoSpotGuide" class="brand__logo"></a>
         <p>${esc(t('footer.about'))}</p>
+        <div class="social">${TG_RENDER.socialLinks(CFG)}</div>
       </div>
       <div class="footer__col"><h4>${t('nav.countries')}</h4>${CFG.countries.map((c) => c.status === 'live' ? `<a href="/${c.id}/">${c.flag} ${esc(c.name)}</a>` : `<span class="muted">${c.flag} ${esc(c.name)} · ${t('common.comingSoon')}</span>`).join('')}</div>
       <div class="footer__col"><h4>${t('footer.more')}</h4><a href="/about/">${t('about.title')}</a><a href="/contact/">${t('legal.contact.title')}</a></div>
