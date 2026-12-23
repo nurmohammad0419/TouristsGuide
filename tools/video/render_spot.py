@@ -10,7 +10,10 @@ Usage (from the repo root):
 Every sentence comes from the spot's own fields in data/saudi-arabia/en.js. Pictures: the spot page's own photos (owner,
 public domain / CC0, CC BY and CC BY-SA, credited on screen) and, with --media DIR, uploaded photos and video clips.
 """
-import argparse, io, json, math, os, re, subprocess, sys, tempfile
+import argparse, io, json, math, os, re, subprocess, sys, tempfile, time
+from urllib.parse import quote, unquote
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageCms, ImageFilter, ImageOps
@@ -234,8 +237,47 @@ for m_ in media:
     if m_ not in PH: print('photo not used (licence):', m_['src'], m_.get('license'))
 if A.photos:
     pick = [int(x) - 1 for x in A.photos.split(',') if x.strip().isdigit()]
-    PH = [media[i] for i in pick if 0 <= i < len(media) and media[i] in PH] or PH
-PH = [dict(m_, path=ROOT / m_['src']) for m_ in PH]
+    if A.photos.strip() == '0': PH = []          # none of the page's photos: only the uploaded ones (or the map)
+    else: PH = [media[i] for i in pick if 0 <= i < len(media) and media[i] in PH] or PH
+def open_photo(path):
+    """The photo in normal (sRGB) colours. iPhone photos are Display P3: without converting they look washed out."""
+    im = ImageOps.exif_transpose(Image.open(path)); icc = im.info.get('icc_profile')
+    if icc and im.mode in ('RGB', 'RGBA'):
+        try: im = ImageCms.profileToProfile(im.convert('RGB'), ImageCms.ImageCmsProfile(io.BytesIO(icc)), ImageCms.createProfile('sRGB'))
+        except Exception: pass
+    return im.convert('RGB')
+
+_busy = [0]
+def fetch(u):
+    """One file from Commons, politely: a pause between files, one longer wait when told to slow down, then no more asking."""
+    if _busy[0] >= 2: raise OSError('server busy, not asked again')
+    for turn in (0, 1):
+        time.sleep(1.5)
+        try:
+            with urlopen(Request(u, headers={'User-Agent': 'site-video-tool/1.0 (single photo download)'}), timeout=25) as r: _busy[0] = 0; return r.read(40_000_000)
+        except HTTPError as x:
+            if x.code != 429: raise
+            if turn: _busy[0] += 1; raise
+            w = x.headers.get('Retry-After') or ''; time.sleep(min(30, int(w)) if w.isdigit() else 12)
+
+def bigger(m):
+    """The full-size original of a Wikimedia Commons photo (the site keeps a small copy). Same file, same credit and licence.
+    Any problem (no network, busy server, another picture under that name now) -> the site's copy is used."""
+    here = ROOT / m['src']; name = re.search(r'commons\.wikimedia\.org/wiki/File:([^?#]+)', m.get('page') or '')
+    if not name: return here
+    to = OUT / 'big' / (here.parent.name + '-' + here.stem + '.jpg')
+    try:
+        if not to.exists():
+            to.parent.mkdir(exist_ok=True)
+            u = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + quote(unquote(name[1])) + '?width=3840'
+            im = open_photo(io.BytesIO(fetch(u))); old = Image.open(here).convert('RGB')
+            if im.width < old.width * 1.15 or abs(im.width / im.height / (old.width / old.height) - 1) > 0.03: raise ValueError('not larger, or cropped differently')
+            a, b = (np.asarray(x.convert('L').resize((24, 24))).astype(float).ravel() for x in (im, old))
+            if np.corrcoef(a, b)[0, 1] < 0.93: raise ValueError('a different picture')
+            im.thumbnail((3840, 3840)); im.save(to, quality=93)
+        print('larger original:', m['src'], Image.open(to).size); return to
+    except Exception as x: print('site copy used:', m['src'], str(x)[:80]); return here
+PH = [dict(m_, path=bigger(m_)) for m_ in PH]
 CLIP_MAX, SHOT = 60.0, 7.0   # seconds used from an uploaded clip, cut into shots of about this length
 def probe(path):
     r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=color_transfer:format=duration', '-of', 'json', str(path)],
@@ -291,14 +333,6 @@ NATURAL = bool(_cats & {'nature', 'coast'})      # landscapes keep their own col
 TINT = (12, 13, 14) if NATURAL else NAVY
 PANEL = 872        # tall video: a landscape picture fills the top 872 of 1280, the words go below it
 SUB_Y = 985        # tall video: centre of the subtitles, above the buttons of YouTube / TikTok / Facebook
-
-def open_photo(path):
-    """The photo in normal (sRGB) colours. iPhone photos are Display P3: without converting they look washed out."""
-    im = ImageOps.exif_transpose(Image.open(path)); icc = im.info.get('icc_profile')
-    if icc and im.mode in ('RGB', 'RGBA'):
-        try: im = ImageCms.profileToProfile(im.convert('RGB'), ImageCms.ImageCmsProfile(io.BytesIO(icc)), ImageCms.createProfile('sRGB'))
-        except Exception: pass
-    return im.convert('RGB')
 
 def crisp(im, scale):
     """Site photos are about 1600 px wide or less, so a full-HD picture has to enlarge them; this brings the edges back (no new detail)."""

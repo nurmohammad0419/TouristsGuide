@@ -274,23 +274,23 @@ let UP = [], KEEP = false;
 const isVid = (f) => /^video\/(mp4|quicktime|x-m4v)$/.test(f.type) || /\.(mp4|mov|m4v)$/i.test(f.name);
 function mediaHtml(id, kept = 0) {
   const P = pics(id), good = P.filter((m) => m.ok);
-  return `<h3>সাইটের ছবি</h3>` + (good.length ? `<p class="hint">যেগুলো চান না সেগুলোতে চাপ দিয়ে বাদ দিন</p><div class="grid" id="sp"></div>` : `<div class="card hint" style="margin:0">এই স্পটের ব্যবহার করার মতো ছবি সাইটে নেই। নিজের ছবি না দিলে ভিডিওতে ম্যাপ দেখাবে।</div>`)
+  return `<h3>সাইটের ছবি</h3>` + (good.length ? `<p class="hint">যেগুলো চান না সেগুলোতে চাপ দিয়ে বাদ দিন</p><div class="grid" id="sp"></div><button type="button" class="btn" id="spall" style="margin-top:10px"></button><p class="hint" id="spn" style="margin-top:8px" hidden>সাইটের কোনো ছবি থাকবে না। নিচে নিজের ছবি বা ভিডিও দিন, না দিলে ভিডিওতে শুধু ম্যাপ দেখাবে।</p>` : `<div class="card hint" style="margin:0">এই স্পটের ব্যবহার করার মতো ছবি সাইটে নেই। নিজের ছবি না দিলে ভিডিওতে ম্যাপ দেখাবে।</div>`)
     + `<div style="height:22px"></div><h3>নিজের ছবি ও ভিডিও</h3>` + (kept ? `<button type="button" class="opt ${KEEP ? "on" : ""}" id="keep" aria-pressed="${KEEP}" style="margin:0 0 10px"><span class="n">আগের ${bn(kept)}টা ফাইল রাখুন<small>আগের বার আপলোড করা</small></span><i class="r"></i></button>` : "")
     + `<div class="grid" id="upl"></div><label class="btn pickf">${I("plus")} ফোন থেকে বাছুন<input id="up" type="file" accept="image/*,video/*" multiple aria-label="ফোন থেকে ছবি বা ভিডিও বাছুন"></label>
     <p class="hint" style="margin-top:10px">সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল। ভিডিও ${bn(MAX_MB)} MB-র কম, প্রথম ৬০ সেকেন্ড নেওয়া হয়, শব্দ বাদ যায়। শুধু নিজের তোলা বা অনুমতি নেওয়া ফাইল দিন।</p>`;
 }
-// d.off = numbers of site photos left out. Returned as the bot wants it: "" = all, else "1,3"
-function photosValue(id, off) { const g = pics(id).filter((m) => m.ok); return off.size ? g.filter((m) => !off.has(m.n)).map((m) => m.n).join(",") : ""; }
-function offFrom(id, photos) { const on = new Set(String(photos || "").split(",").map(Number).filter(Boolean)); return new Set(on.size ? pics(id).filter((m) => m.ok && !on.has(m.n)).map((m) => m.n) : []); }
+// off = numbers of site photos left out. Returned as the bot wants it: "" = all, "0" = none, else "1,3"
+function photosValue(id, off) { const g = pics(id).filter((m) => m.ok); if (g.length && g.every((m) => off.has(m.n))) return "0"; return off.size ? g.filter((m) => !off.has(m.n)).map((m) => m.n).join(",") : ""; }
+function offFrom(id, photos) { if (String(photos).trim() === "0") return new Set(pics(id).filter((m) => m.ok).map((m) => m.n)); const on = new Set(String(photos || "").split(",").map(Number).filter(Boolean)); return new Set(on.size ? pics(id).filter((m) => m.ok && !on.has(m.n)).map((m) => m.n) : []); }
 function wireMedia(id, off) {
   const inp = $("#up"); if (!inp) return;
   const P = pics(id), sp = $("#sp");
-  const dsp = () => { if (sp) sp.innerHTML = P.map((m) => `<button type="button" class="ph ${m.ok && !off.has(m.n) ? "on" : ""}" data-n="${m.n}" ${m.ok ? "" : "disabled"} aria-pressed="${m.ok && !off.has(m.n)}" aria-label="ছবি ${bn(m.n)}"><img loading="lazy" alt="" src="${esc(url1(m.thumb || m.src))}">${m.ok ? `<span class="m">${off.has(m.n) ? "" : "✓"}</span>` : `<span class="no">লাইসেন্সে নেওয়া যায় না</span>`}</button>`).join(""); };
+  const dsp = () => { if (sp) sp.innerHTML = P.map((m) => `<button type="button" class="ph ${m.ok && !off.has(m.n) ? "on" : ""}" data-n="${m.n}" ${m.ok ? "" : "disabled"} aria-pressed="${m.ok && !off.has(m.n)}" aria-label="ছবি ${bn(m.n)}"><img loading="lazy" alt="" src="${esc(url1(m.thumb || m.src))}">${m.ok ? `<span class="m">${off.has(m.n) ? "" : "✓"}</span>` : `<span class="no">লাইসেন্সে নেওয়া যায় না</span>`}</button>`).join(""); const none = P.every((m) => !m.ok || off.has(m.n)); if ($("#spall")) { $("#spall").textContent = none ? "সাইটের সব ছবি রাখুন" : "সাইটের সব ছবি বাদ দিন"; $("#spn").hidden = !none; } };
   dsp();
+  if ($("#spall")) $("#spall").onclick = () => { const none = P.every((m) => !m.ok || off.has(m.n)); off.clear(); if (!none) P.forEach((m) => { if (m.ok) off.add(m.n); }); dsp(); };
   if (sp) sp.onclick = (e) => {
     const b = e.target.closest("[data-n]"); if (!b) return; const n = Number(b.dataset.n), t = new Set(off);
     t.has(n) ? t.delete(n) : t.add(n);
-    if (P.filter((m) => m.ok && !t.has(m.n)).length < 1) return toast("অন্তত একটা ছবি রাখুন");
     if (photosValue(id, t).length > 20) return toast("এত ছবি একসাথে বাছা যায় না। আরও কয়েকটা বাদ দিন, অথবা সব রাখুন।");
     off.clear(); t.forEach((x) => off.add(x)); dsp();
   };
@@ -420,7 +420,7 @@ function showReview() {
   frame({ title: "শেষবার দেখে নিন", back: "#new/3", tabs: false });
   const row = (t, v, to) => `<div><dt>${t}</dt><dd>${v}</dd>${to ? `<a class="edit" href="${to}" style="text-decoration:none">বদলান</a>` : ""}</div>`;
   app.innerHTML = (h ? stepsBar(2, 2) : stepsBar(4, 4)) + (h ? "" : pic(D.spot.id).replace('class="pic"', 'class="pic" id="cov"')) + `<div class="card" style="margin-top:14px"><dl>`
-    + (h ? row("বিষয়", "সৌদি আরবের ইতিহাস") : row("স্পট", esc(D.spot.name), "#new/1") + row("ছবি", (P.length ? `সাইটের ${bn(n)}টা` : UP.length ? "" : "ছবি নেই, ম্যাপ দেখাবে") + (UP.length ? `${P.length ? " + " : ""}নিজের ${bn(UP.length)}টা` : ""), "#new/2"))
+    + (h ? row("বিষয়", "সৌদি আরবের ইতিহাস") : row("স্পট", esc(D.spot.name), "#new/1") + row("ছবি", (n ? `সাইটের ${bn(n)}টা` : UP.length ? "" : "ছবি নেই, ম্যাপ দেখাবে") + (UP.length ? `${n ? " + " : ""}নিজের ${bn(UP.length)}টা` : ""), "#new/2"))
     + row("ভিডিও", FORMATS.find((x) => x[0] === D.format)[1], "#new/3") + row("কণ্ঠ", VOICES.find((x) => x[0] === D.voice)[1], "#new/3") + row("গতি", SPEEDS.find((x) => x[0] === near(D.speed))[1], "#new/3") + `</dl></div>
     <p class="hint">তৈরি হতে সাধারণত ৫–১৫ মিনিট লাগে। শুরু হওয়ার পর অ্যাপ বন্ধ করলেও কাজ চলবে।${UP.length ? " <b>তবে আপলোড শেষ না হওয়া পর্যন্ত অ্যাপ খোলা রাখুন।</b>" : ""}</p>`;
   if ($("#cov")) $("#cov").style.cssText += ";width:100%;height:190px;border-radius:18px";
@@ -523,6 +523,7 @@ function showHelp() {
     ["কতক্ষণ লাগে?", `<p>সাধারণত ৫–১৫ মিনিট। বড় ভিডিওতে বেশি লাগতে পারে। শুরু হওয়ার পর অ্যাপ বন্ধ রাখলেও কাজ চলে।</p>`],
     ["ফোনে কীভাবে সেভ করব?", `<p>ভিডিও খুলে “ফোনে নামান” চাপুন। iPhone-এ নামা শেষ হলে “সেভ করুন” চেপে <b>Save Video</b> বাছলে Photos-এ যাবে।</p>`],
     ["ভয়েসের কথা বদলানো যায়?", `<p>হ্যাঁ। ভিডিও খুলে “বদলান” ট্যাবে “ভয়েসের লেখা” খুলুন। ইংরেজিতে লিখুন, প্রতি লাইনে একটা বাক্য। তারপর “আবার বানান”।</p>`],
+    ["ভিডিও আরও শার্প হবে কীভাবে?", `<p>ফোনের গ্যালারির আসল ছবি দিন। WhatsApp বা Facebook থেকে নামানো ছবি আগেই ছোট হয়ে যায়। চাইলে সাইটের ছবি বাদ দিয়ে শুধু নিজের ছবি রাখতে পারেন।</p>`],
     ["কোন ছবি দেওয়া যাবে?", `<p>নিজের তোলা, অথবা যার ছবি তার অনুমতি নেওয়া। Google বা অন্যের পেজের ছবি দেবেন না, তাতে কপিরাইট সমস্যা হয়। কারও মুখ থাকলে তার অনুমতি নিন।</p>`],
     ["ভালো ভিডিওর জন্য কেমন ক্লিপ?", `<ul><li>৫–১০ সেকেন্ডের কয়েকটা ক্লিপ</li><li>ফোন ধীরে ঘোরান, হাত স্থির রাখুন</li><li>YouTube-এর জন্য ফোন আড়াআড়ি, Short-এর জন্য খাড়া ধরুন</li><li>সকাল বা বিকেলের আলো সবচেয়ে ভালো</li></ul>`],
     ["মসজিদের ভিডিওতে মিউজিক হয়?", `<p>না। মসজিদ ও ইসলামিক জায়গায় কোনো বাদ্যযন্ত্র থাকে না, শুধু পরিবেশের হালকা শব্দ।</p>`],
