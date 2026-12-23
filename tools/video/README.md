@@ -56,5 +56,6 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
   sentences are shown a few words at a time, and nothing is drawn where YouTube / TikTok / Facebook put their buttons.
 - Colours: pictures are never graded. Photos are converted to sRGB (iPhone photos are Display P3), videos are written and tagged as
   BT.709. Nature and coast spots get a neutral shade behind the words, no gold dust and no warm flash.
+- Sharpness: photos smaller than the frame are enlarged and their edges sharpened (`crisp()`); original files uploaded in Studio (up to 2560 px) stay sharper.
 - Uploaded files (`--media`): up to 60 seconds of a clip, without its sound, cut into shots that take turns with the page's photos. Only own or permitted material.
 - Map: Natural Earth (public domain). Background pad: generated in code; no third-party music.

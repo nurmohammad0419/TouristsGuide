@@ -300,6 +300,12 @@ def open_photo(path):
         except Exception: pass
     return im.convert('RGB')
 
+def crisp(im, scale):
+    """Site photos are about 1600 px wide or less, so a full-HD picture has to enlarge them; this brings the edges back (no new detail)."""
+    if scale <= 1.05: return im
+    k = min(1.0, (scale - 1) / 0.35)
+    return im.filter(ImageFilter.UnsharpMask(radius=0.75 * scale + 0.35, percent=int(60 + 65 * k), threshold=2))
+
 class Layout:
     def __init__(self, W, H, sl=(), plan=None):
         self.film = plan or {}; self.key = ''
@@ -315,7 +321,7 @@ class Layout:
             else:
                 im = open_photo(PH[n]['path'])
                 if self.vert and im.width / im.height > 0.72: self.photos[n] = self.panel(n, im)
-                else: self.photos[n] = cover(im, px(W * 1.18), px(H * 1.18))
+                else: self.photos[n] = crisp(cover(im, px(W * 1.18), px(H * 1.18)), max(px(W) / im.width, px(H) / im.height) * 1.18)
         self.blur = None
         if self.slides:
             n = self.slides[0][2]
@@ -349,7 +355,7 @@ class Layout:
         low = im.crop((0, im.height // 2, im.width, im.height))
         self.under[n] = Image.blend(cover(low.resize((90, 160), Image.LANCZOS).filter(ImageFilter.GaussianBlur(9)), px(self.W), px(self.H)), canvas(self.W, self.H, (12, 13, 14)), 0.55)
         if im.width / im.height > 2.6: w = int(im.height * 2.6); im = im.crop(((im.width - w) // 2, 0, (im.width + w) // 2, im.height))
-        return im.resize((round(im.width * px(PANEL) / im.height), px(PANEL)), Image.LANCZOS)
+        return crisp(im.resize((round(im.width * px(PANEL) / im.height), px(PANEL)), Image.LANCZOS), px(PANEL) / im.height)
 
     def clip_frames(self, m, n):
         """Uploaded clip -> cropped frames on disk (its own sound is not used). Phone HDR is converted to normal colour."""
@@ -423,7 +429,7 @@ class Layout:
             out.paste(im.resize((px(W), px(PANEL)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)), (0, 0), self.edge)
             return out
         # the second time round a photo comes back as a closer shot, so it feels like a new one
-        z, hy = (1.50 - 0.12 * p, (-0.08, 0.06)[i // len(PH) // 2 % 2]) if i // len(PH) % 2 else ((1.02 + 0.12 * p) if i % 4 < 2 else (1.14 - 0.10 * p), 0)
+        z, hy = (1.32 - 0.12 * p, (-0.08, 0.06)[i // len(PH) // 2 % 2]) if i // len(PH) % 2 else ((1.02 + 0.12 * p) if i % 4 < 2 else (1.14 - 0.10 * p), 0)
         z += lean                                      # camera moves take turns: in, in, pull back, rise
         cw, ch = im.width / 1.18 / z * 1.0, im.height / 1.18 / z
         dx = (0, 0.05, -0.05, 0)[i % 4] * im.width * (p - .5); hy += (-0.02, 0, 0, 0.05)[i % 4] * (0.5 - p)
