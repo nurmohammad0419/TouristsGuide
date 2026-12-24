@@ -1709,6 +1709,862 @@ TG.registerCountry('uae', 'en', {
       bestTime: 'November – March', duration: 'Overnight',
       dress: 'Light, loose clothing, closed shoes, hat and sunscreen. Bring a warm layer for winter evenings.',
       tips: ['Do not turn up without a reservation; there is a gate on the access road.']
+    },
+    {
+      id: 'al-fahidi-fort-museum', name: 'Al Fahidi Fort Museum (formerly Dubai Museum)', nativeName: 'متحف حصن الفهيدي',
+      region: 'dubai', city: 'Bur Dubai', categories: ['heritage', 'museums'], featured: true,
+      coords: [25.2635, 55.2972], wiki: 'https://en.wikipedia.org/wiki/Dubai_Museum',
+      tagline: 'Dubai\'s oldest building, reopened in November 2026.',
+      overview: [
+        'Coral-stone walls and three corner towers guard the oldest surviving building in the city. Closed for about six years, it has reopened with six main galleries and more than 700 objects, partly in a new space 16.5 metres underground.',
+        'It tells how a small port on the Creek became a world city, using old objects next to modern displays.'
+      ],
+      history: [
+        'The fort was built around 1787 to defend the town. It served as the Ruler\'s home, a garrison and a prison before becoming Dubai Museum in 1971.',
+        'After redevelopment it reopened on 26 November 2026 under its original name.'
+      ],
+      religious: null,
+      highlights: ['Original fort walls and courtyard', 'Underground galleries', 'Coins Museum included in the ticket'],
+      hours: { summary: 'Daily 10:00 – 20:00', details: [], note: 'Newly reopened; check for changes before you go.' },
+      tickets: { required: true, price: 'AED 25, including the nearby Coins Museum', how: ['Buy at the entrance or through Dubai Culture.'], links: [{ label: 'Dubai Culture', url: 'https://dubaiculture.gov.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Fahidi Street, Bur Dubai.', transport: 'Dubai Metro Green Line: Sharaf DG or Al Ghubaiba station, about 10 minutes on foot.' },
+      bestTime: 'November – March', duration: '1–1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Walk on to the Al Fahidi quarter, the Textile Souk and the abra station, all within ten minutes.']
+    },
+    {
+      id: 'al-fahidi-historical-neighbourhood', name: 'Al Fahidi Historical Neighbourhood', nativeName: 'حي الفهيدي التاريخي',
+      region: 'dubai', city: 'Bur Dubai', categories: ['heritage'], featured: true,
+      coords: [25.2642, 55.3002], wiki: 'https://en.wikipedia.org/wiki/Al_Fahidi_Historical_Neighbourhood',
+      tagline: 'Wind towers, courtyards and quiet lanes by the Creek.',
+      overview: [
+        'Narrow sandy-coloured lanes wind between restored merchant houses with wind towers, the natural air conditioning of the old Gulf. Inside are small museums, galleries, cafés and guesthouses.',
+        'The Sheikh Mohammed Centre for Cultural Understanding hosts Emirati meals here where you can ask any question about local life.'
+      ],
+      history: [
+        'Merchants from the Bastak area of Persia settled here from the late 19th century and built in coral, gypsum and palm wood. Part of the quarter was pulled down in the 1980s before the rest was saved and restored.'
+      ],
+      religious: null,
+      highlights: ['Wind towers', 'Part of the old city wall', 'Cultural breakfasts and lunches', 'Coffee Museum and Coins Museum'],
+      hours: { summary: 'Daily 7:00 – 20:00; shops and museums keep their own hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Centre for Cultural Understanding', url: 'https://cultures.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Bur Dubai, on the Creek beside Al Seef.', transport: 'Dubai Metro Green Line: Sharaf DG station, about 10 minutes on foot.' },
+      bestTime: 'November – March', duration: '1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Come early in the morning for empty lanes and soft light.', 'Book cultural meals ahead; they cost about AED 130–160.']
+    },
+    {
+      id: 'coffee-museum-dubai', name: 'Coffee Museum', nativeName: 'متحف القهوة',
+      region: 'dubai', city: 'Bur Dubai', categories: ['museums'],
+      coords: [25.2637, 55.3001], wiki: 'https://en.wikipedia.org/wiki/Coffee_Museum',
+      tagline: 'Roasters, grinders and a fresh cup in an old house.',
+      overview: [
+        'Two floors of an old courtyard house trace coffee from Ethiopia and Yemen to the rest of the world, with antique grinders, roasting pans and pots.',
+        'Staff roast and brew in different styles on the ground floor.'
+      ],
+      history: [
+        'Coffee has been the sign of welcome in Arabian homes for centuries. This private collection opened in 2014.'
+      ],
+      religious: null,
+      highlights: ['Live roasting and brewing', 'Antique grinders and pots'],
+      hours: { summary: 'Sunday – Thursday 9:00 – 17:00; closed Friday', details: [], note: 'Saturday opening is unclear. Call +971 4 353 8777.' },
+      tickets: { required: 'partial', price: 'Free, or about AED 10 with samples (sources differ)', how: ['Pay at the door if asked.'], links: [{ label: 'Official site', url: 'https://coffeemuseum.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Inside the Al Fahidi Historical Neighbourhood.', transport: 'Dubai Metro Green Line: Sharaf DG station, about 10 minutes on foot.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '30–45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Good gift shop for beans and pots.']
+    },
+    {
+      id: 'coins-museum-dubai', name: 'Coins Museum', nativeName: 'متحف المسكوكات',
+      region: 'dubai', city: 'Bur Dubai', categories: ['museums'],
+      coords: [25.2646, 55.2998],
+      tagline: 'A thousand years of trade in small metal discs.',
+      overview: [
+        'Eight small rooms show rare coins from across the Islamic world and beyond, with magnifiers and screens to help you read them.',
+        'It is a short visit, best combined with the fort.'
+      ],
+      history: [
+        'The collection shows how far traders reached, from early Islamic mints to the money used in the Emirates before the dirham was introduced in 1973.'
+      ],
+      religious: null,
+      highlights: ['Early Islamic coins', 'Money used in the Gulf before the dirham'],
+      hours: { summary: 'Check at Al Fahidi Fort Museum', details: [], note: '' },
+      tickets: { required: true, price: 'Included in the AED 25 fort ticket', how: ['Buy the ticket at Al Fahidi Fort Museum.'], links: [{ label: 'Dubai Culture', url: 'https://dubaiculture.gov.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Fahidi Historical Neighbourhood, near the Diwan Mosque.', transport: 'Dubai Metro Green Line: Sharaf DG station, about 10 minutes on foot.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '30 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Visit on the same day as the fort to use one ticket.']
+    },
+    {
+      id: 'al-shindagha-museum', name: 'Al Shindagha Museum', nativeName: 'متحف الشندغة',
+      region: 'dubai', city: 'Bur Dubai', categories: ['museums', 'heritage'], featured: true,
+      coords: [25.2664, 55.2895], wiki: 'https://en.wikipedia.org/wiki/Al_Shindagha_Museum',
+      tagline: 'A whole restored waterfront of houses turned into one museum.',
+      overview: [
+        'Dozens of traditional houses at the mouth of the Creek now form one of the largest heritage museums in the region, with pavilions on perfume, pearl diving, traditional medicine, the sea and life in the desert.',
+        'The Perfume House, with its smelling stations, and the Creek film are the favourites.'
+      ],
+      history: [
+        'Shindagha was where Dubai\'s rulers lived, watching over the entrance to the Creek. The museum opened in stages from 2019.'
+      ],
+      religious: null,
+      highlights: ['Perfume House', 'Dubai Creek: Birth of a City', 'Waterfront walk'],
+      hours: { summary: 'Daily 10:00 – 20:00; last entry 19:00', details: [], note: '' },
+      tickets: { required: true, price: 'AED 50 adults, AED 20 students; under 5s free', how: ['One ticket covers all open pavilions for the day.'], links: [{ label: 'Official site', url: 'https://alshindagha.dubaiculture.gov.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Shindagha, Bur Dubai, at the mouth of the Creek.', transport: 'Dubai Metro Green Line: Al Ghubaiba station, a few minutes on foot.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Start at the visitor centre for a map; some pavilions may be closed.', 'Come before sunset and stay for the Creek lights.']
+    },
+    {
+      id: 'saeed-al-maktoum-house', name: 'Sheikh Saeed Al Maktoum House', nativeName: 'بيت الشيخ سعيد آل مكتوم',
+      region: 'dubai', city: 'Bur Dubai', categories: ['heritage'],
+      coords: [25.2679, 55.29], wiki: 'https://en.wikipedia.org/wiki/Saeed_Al_Maktoum_House',
+      status: 'check',
+      notice: 'The house is part of the Al Shindagha Museum area, but we found conflicting information on whether visitors can currently go inside. Ask at the Al Shindagha visitor centre. The outside and the waterfront are always open.',
+      tagline: 'The ruler\'s home beside the water.',
+      overview: [
+        'A large courtyard house with four wind towers and carved teak screens, once home to the Ruler of Dubai and his family, looks straight onto the Creek.',
+        'It is one of the finest examples of traditional building in the city.'
+      ],
+      history: [
+        'It was built in 1896 by Sheikh Maktoum bin Hasher so that he could watch ships entering the Creek. Sheikh Saeed, who ruled from 1912 to 1958, lived here with his family.'
+      ],
+      religious: null,
+      highlights: ['Four wind towers', 'Creek-side courtyard'],
+      hours: { summary: 'Not confirmed', details: [], note: '' },
+      tickets: { required: 'partial', price: 'If open, covered by the Al Shindagha Museum ticket', how: ['Ask at the museum visitor centre.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Shindagha waterfront, Bur Dubai.', transport: 'Dubai Metro Green Line: Al Ghubaiba station, a few minutes on foot.' },
+      bestTime: 'November – March', duration: '30 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Photograph it from the water by taking an abra.']
+    },
+    {
+      id: 'saruq-al-hadid-museum', name: 'Saruq Al Hadid Archaeology Museum', nativeName: 'متحف ساروق الحديد للآثار',
+      region: 'dubai', city: 'Bur Dubai', categories: ['archaeology', 'museums'],
+      coords: [25.2669, 55.2899], wiki: 'https://en.wikipedia.org/wiki/Saruq_Al_Hadid_Archaeology_Museum',
+      status: 'check',
+      notice: 'The museum no longer has its own official page and appears to have become part of Al Shindagha Museum. We could not confirm its hours or ticket. Ask at the Al Shindagha visitor centre.',
+      tagline: 'Iron Age gold from a site found from the air.',
+      overview: [
+        'Arrowheads, daggers, gold rings and beads come from Saruq Al Hadid, a metal-working centre in the desert south of Dubai about 3,000 years ago.',
+        'One gold ring found there inspired the logo of Expo 2020 Dubai.'
+      ],
+      history: [
+        'Sheikh Mohammed bin Rashid noticed unusual patterns in the dunes from a helicopter in 2002, and digging has continued since. The museum opened in 2016 in a 1928 house.'
+      ],
+      religious: null,
+      highlights: ['Gold jewellery and bronze snakes', 'The ring behind the Expo logo'],
+      hours: { summary: 'Not confirmed', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Not confirmed; ask at Al Shindagha Museum', how: ['Ask at the museum visitor centre.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Shindagha, Bur Dubai.', transport: 'Dubai Metro Green Line: Al Ghubaiba station.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The excavation site itself is in the desert and is not open to the public.']
+    },
+    {
+      id: 'crossroads-of-civilizations-museum', name: 'Crossroads of Civilizations Museum', nativeName: 'متحف ملتقى الحضارات',
+      region: 'dubai', city: 'Bur Dubai', categories: ['museums'],
+      approx: true, coords: [25.2668, 55.2905], wiki: 'https://en.wikipedia.org/wiki/Crossroads_of_Civilizations_Museum',
+      tagline: 'A private collection from Babylon to the Holy Land.',
+      overview: [
+        'This private museum in Shindagha displays ancient objects, weapons, manuscripts and maps showing how the Gulf was linked to Mesopotamia, Persia, India and Europe.',
+        'A historic textile that once covered the Kaaba\'s door is among its best-known pieces.'
+      ],
+      history: [
+        'It was founded by the Emirati collector Ahmed Obaid Al Mansoori and opened in 2014 in a restored 1950s family house.'
+      ],
+      religious: null,
+      highlights: ['Kaaba textile', 'Old maps and manuscripts'],
+      hours: { summary: 'Daily, about 9:00 – 20:00', details: [], note: 'The museum\'s own pages give slightly different hours.' },
+      tickets: { required: true, price: 'AED 30; under 10s free', how: ['Buy at the door.'], links: [{ label: 'Official site', url: 'https://www.themuseum.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Khaleej Road, Al Shindagha.', transport: 'Dubai Metro Green Line: Al Ghubaiba station, a few minutes on foot.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The owner or a guide is often there to explain the pieces.']
+    },
+    {
+      id: 'etihad-museum', name: 'Etihad Museum & Union House', nativeName: 'متحف الاتحاد',
+      region: 'dubai', city: 'Jumeirah', categories: ['museums', 'heritage'],
+      coords: [25.2414, 55.2693], wiki: 'https://en.wikipedia.org/wiki/Etihad_Museum',
+      tagline: 'The spot where seven emirates became one country.',
+      overview: [
+        'The white, curved entrance is shaped like the manuscript of the UAE\'s constitution, with columns like the pens that signed it. Below ground, interactive galleries cover the years around 1971.',
+        'Outside stands Union House, the round glass building where the agreement was signed, restored to look as it did that day.'
+      ],
+      history: [
+        'On 2 December 1971 the rulers met here, raised the new flag and formed the United Arab Emirates. The museum opened to visitors in January 2017.'
+      ],
+      religious: null,
+      highlights: ['Union House', 'Giant flagpole', 'Rulers\' personal belongings and passports'],
+      hours: { summary: 'Daily 10:00 – 20:00; last entry 19:00', details: [], note: '' },
+      tickets: { required: true, price: 'AED 25 adults, AED 10 students', how: ['Buy online or at the door.'], links: [{ label: 'Official site', url: 'https://etihadmuseum.dubaiculture.gov.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah Street at 2nd December Street.', transport: 'Dubai Metro Red Line: Max station, then a short taxi ride.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Free tours usually run in the afternoon.', 'Jumeirah Mosque is about 10 minutes\' walk away.']
+    },
+    {
+      id: 'al-ahmadiya-school-heritage-house', name: 'Al Ahmadiya School & Heritage House', nativeName: 'مدرسة الأحمدية وبيت التراث',
+      region: 'dubai', city: 'Deira', categories: ['heritage', 'museums'],
+      coords: [25.2686, 55.2948], wiki: 'https://en.wikipedia.org/wiki/Al-Ahmadiya_School',
+      status: 'closed',
+      notice: 'Dubai Culture lists both buildings as closed for renovation, with no reopening date (checked December 2026). You can still see them from the lane near the Gold Souk.',
+      tagline: 'Dubai\'s first school and a pearl merchant\'s home.',
+      overview: [
+        'Two neighbouring courtyard buildings in Al Ras show how a well-off family lived and how their sons studied a century ago.',
+        'When open, they have original rooms, classroom scenes and carved plaster panels.'
+      ],
+      history: [
+        'Heritage House was built in 1890. Pearl merchant Sheikh Ahmed bin Dalmouk founded the school in 1912; it taught until 1958 and became a museum in the 1990s.'
+      ],
+      religious: null,
+      highlights: ['Carved gypsum panels', 'Courtyard with wind tower'],
+      hours: { summary: 'Closed for renovation', details: [], note: '' },
+      tickets: { required: false, price: 'Closed at present', how: ['Dubai Culture: 800 33222.'], links: [{ label: 'Dubai Culture', url: 'https://dubaiculture.gov.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Ras, Deira, behind the Gold Souk.', transport: 'Dubai Metro Green Line: Al Ras station, about 7 minutes on foot.' },
+      bestTime: 'November – March', duration: '15 minutes from outside',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Visit the Women\'s Museum nearby instead.']
+    },
+    {
+      id: 'womens-museum-dubai', name: 'Women\'s Museum (Bait Al Banat)', nativeName: 'متحف المرأة - بيت البنات',
+      region: 'dubai', city: 'Deira', categories: ['museums', 'heritage'],
+      coords: [25.2716, 55.2986], wiki: 'https://en.wikipedia.org/wiki/Women%27s_Museum,_Dubai',
+      tagline: 'The story of Emirati women, in the "house of the girls".',
+      overview: [
+        'Hidden in the lanes of the Gold Souk, this small museum looks at the women who helped shape the country, from poets and teachers to traders and politicians.',
+        'The poetry room, on Ousha bint Khalifa, known as the "girl of the Arabs", is a highlight.'
+      ],
+      history: [
+        'The house was known as Bait Al Banat after unmarried women who once lived here. Professor Rafia Ghubash opened it as a museum in 2012.'
+      ],
+      religious: null,
+      highlights: ['Poet Ousha bint Khalifa room', 'Historic documents signed by women'],
+      hours: { summary: 'About 10:00 – 18:00; Friday unconfirmed', details: [], note: 'The museum says daily; Dubai Culture says closed Friday.' },
+      tickets: { required: true, price: 'AED 20', how: ['Pay at the door.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Deira, near the Gold Souk and Naif.', transport: 'Dubai Metro Green Line: Al Ras station, about 10 minutes on foot.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The entrance is easy to miss; follow the signs from the Gold Souk.']
+    },
+    {
+      id: 'naif-museum', name: 'Naif Museum', nativeName: 'متحف نايف',
+      region: 'dubai', city: 'Deira', categories: ['museums', 'heritage'],
+      coords: [25.2729, 55.3058], wiki: 'https://en.wikipedia.org/wiki/Naif_Museum',
+      status: 'check',
+      notice: 'We could not confirm current opening hours for this small police museum. Call Dubai Police or ask at the station gate before making a special trip.',
+      tagline: 'A fort that was Dubai\'s first police station and prison.',
+      overview: [
+        'Inside Naif police station, a small museum shows uniforms, weapons and photographs from the early days of Dubai Police.'
+      ],
+      history: [
+        'A guard tower was built here in 1939 on the edge of the old town. The Dubai Police force was founded in the fort in 1956.'
+      ],
+      religious: null,
+      highlights: ['Early uniforms and weapons', 'Restored fort tower'],
+      hours: { summary: 'Not confirmed; usually closed at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Naif, Deira.', transport: 'Dubai Metro Green Line: Baniyas Square station, about 10 minutes on foot.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '20–30 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Naif Souk, next door, is a busy market for clothes and abayas.']
+    },
+    {
+      id: 'dubai-creek-abra', name: 'Dubai Creek & Abra Ride', nativeName: 'خور دبي ورحلة العبرة',
+      region: 'dubai', city: 'Deira & Bur Dubai', categories: ['heritage', 'coast'], featured: true,
+      approx: true, coords: [25.2667, 55.2965], wiki: 'https://en.wikipedia.org/wiki/Dubai_Creek',
+      tagline: 'Cross old Dubai by wooden boat for one dirham.',
+      overview: [
+        'Small wooden abras chug back and forth all day between Bur Dubai and Deira, carrying workers, shoppers and visitors for one dirham.',
+        'From the water you see dhows loaded with goods for Iran and East Africa, wind towers on one side and the souks on the other.'
+      ],
+      history: [
+        'The Creek is the reason Dubai exists. It sheltered pearl boats and traders, and dredging in the early 1960s let bigger ships in and set off the city\'s growth.'
+      ],
+      religious: null,
+      highlights: ['AED 1 abra crossing', 'Dhow wharf in Deira', 'Sunset from the water'],
+      hours: { summary: 'Daily, from early morning to around midnight', details: [], note: '' },
+      tickets: { required: true, price: 'AED 1 per crossing; private hire costs more', how: ['Pay the boatman in cash. Carry coins.'], links: [{ label: 'RTA marine transport', url: 'https://www.rta.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Abra stations beside the Textile Souk (Bur Dubai) and the Spice Souk (Deira).', transport: 'Dubai Metro Green Line: Al Ghubaiba or Al Ras station.' },
+      bestTime: 'Late afternoon to sunset', duration: '10 minutes to 1 hour',
+      dress: 'Casual and comfortable.',
+      tips: ['Step in and out carefully; there are no rails.', 'Pair it with the Textile, Spice and Gold souks for the best free half-day in Dubai.']
+    },
+    {
+      id: 'majlis-umm-al-sheif', name: 'Majlis Ghorfat Umm Al Sheif', nativeName: 'مجلس غرفة أم الشيف',
+      region: 'dubai', city: 'Jumeirah', categories: ['heritage'],
+      coords: [25.1867, 55.2308], wiki: 'https://en.wikipedia.org/wiki/Majlis_Ghorfat_Umm_Al_Sheef',
+      tagline: 'The summer room where modern Dubai was planned.',
+      overview: [
+        'A two-storey house of coral and gypsum sits in a small palm garden among Jumeirah\'s villas, with an open upstairs majlis that catches the sea breeze.',
+        'Rugs, coffee pots, rifles and old radios are left as they might have been in the 1960s.'
+      ],
+      history: [
+        'Built in 1955 as the summer retreat of Sheikh Rashid bin Saeed Al Maktoum, it was where he received visitors and talked over plans for the city.'
+      ],
+      religious: null,
+      highlights: ['Upstairs majlis', 'Garden with falaj channels'],
+      hours: { summary: 'Monday – Friday 7:30 – 15:30; closed at weekends', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Small or no fee; not published', how: ['Carry a little cash.'], links: [{ label: 'Dubai Culture', url: 'https://dubaiculture.gov.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Tawaash Street, Jumeirah 3.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'November – March', duration: '30 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Ten minutes from Kite Beach by taxi.']
+    },
+    {
+      id: 'jumeirah-archaeological-site', name: 'Jumeirah Archaeological Site', nativeName: 'موقع جميرا الأثري',
+      region: 'dubai', city: 'Jumeirah', categories: ['archaeology'],
+      coords: [25.1966, 55.2416], wiki: 'https://en.wikipedia.org/wiki/Jumeirah_Archaeological_Site',
+      tagline: 'A caravan stop from the Abbasid age, among seaside villas.',
+      overview: [
+        'Low stone walls mark a mosque, a caravanserai, houses and a small market from a settlement on the trade road between Iraq and Oman.',
+        'A small visitor centre shows pottery, glass and coins from the dig.'
+      ],
+      history: [
+        'The settlement was busy around the 9th to 11th centuries, in the Abbasid period, and was first excavated in 1969.'
+      ],
+      religious: null,
+      highlights: ['Foundations of an early mosque', 'Caravanserai'],
+      hours: { summary: 'Usually daytime on weekdays', details: [], note: 'Hours are not clearly published; contact Dubai Culture on 800 33222.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Dubai Culture', url: 'https://dubaiculture.gov.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah 2, behind Jumeirah Beach Road.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'November – March', duration: '30–45 minutes',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['There is little shade, so go in the morning.']
+    },
+    {
+      id: 'al-sufouh-archaeological-site', name: 'Al Sufouh Archaeological Site', nativeName: 'موقع الصفوح الأثري',
+      region: 'dubai', city: 'Al Sufouh', categories: ['archaeology'],
+      coords: [25.1111, 55.1747], wiki: 'https://en.wikipedia.org/wiki/Al_Sufouh_Archaeological_Site',
+      status: 'check',
+      notice: 'This is a fenced research site, and we could not confirm any public opening hours. Contact Dubai Culture before going.',
+      tagline: 'A 4,000-year-old tomb hidden between towers.',
+      overview: [
+        'Near Dubai Marina, a round stone tomb and burial pits survive from the Bronze Age.',
+        'It is of interest mainly to people who already love archaeology.'
+      ],
+      history: [
+        'The site belongs to the Umm an-Nar period, about 2500–2000 BC. Excavations in the 1990s found pottery, beads and human remains.'
+      ],
+      religious: null,
+      highlights: ['Umm an-Nar period tomb'],
+      hours: { summary: 'Not confirmed', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Sufouh 1, near Dubai Internet City.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'November – March', duration: '20 minutes',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['See finds of the same age at Al Shindagha Museum.']
+    },
+    {
+      id: 'jumeirah-mosque', name: 'Jumeirah Mosque', nativeName: 'مسجد جميرا',
+      region: 'dubai', city: 'Jumeirah', categories: ['religious', 'heritage'], muslimSite: true, featured: true,
+      coords: [25.2341, 55.2655], wiki: 'https://en.wikipedia.org/wiki/Jumeirah_Mosque',
+      tagline: 'Open doors, open minds — and any question allowed.',
+      overview: [
+        'Built in white stone in the Fatimid style of Cairo, with two minarets and a large central dome, this is one of the most photographed mosques in Dubai.',
+        'Friendly guided visits explain how Muslims pray and what the Five Pillars mean, followed by questions over coffee, dates and Emirati snacks.'
+      ],
+      history: [
+        'Sheikh Rashid bin Saeed Al Maktoum commissioned the mosque, which opened in 1979. It was the first in Dubai to welcome visitors of other faiths.'
+      ],
+      religious: ['An active mosque. Muslims may enter to pray at any prayer time; other visitors join the guided visit.'],
+      highlights: ['Guided cultural visit', 'Fatimid-style stone carving', 'Beautifully lit at night'],
+      hours: { summary: 'Guided visits Saturday – Thursday at 10:00 and 14:00; none on Friday', details: [], note: '' },
+      tickets: { required: true, price: 'AED 55 for the guided visit; free for prayer', how: ['No booking needed; registration opens 30 minutes before.'], links: [{ label: 'Official site', url: 'https://www.jumeirahmosque.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah Beach Road, Jumeirah 1.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5 hours',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['Clothing can be borrowed at the entrance.', 'Arrive early for a good place near the speaker.']
+    },
+    {
+      id: 'iranian-mosque-bur-dubai', name: 'Ali ibn Abi Talib (Iranian) Mosque', nativeName: 'مسجد علي بن أبي طالب',
+      region: 'dubai', city: 'Bur Dubai', categories: ['religious', 'heritage'], muslimSite: true,
+      coords: [25.2642, 55.2947],
+      tagline: 'A glowing blue-tiled front beside the Textile Souk.',
+      overview: [
+        'Turquoise, blue and gold tiles cover the front and dome of this small mosque used by the Iranian community, in the middle of the old market streets.',
+        'Most visitors admire it from outside.'
+      ],
+      history: [
+        'It is one of the older community mosques of Bur Dubai and recalls the long links between the Creek and the Persian coast.'
+      ],
+      religious: ['An active Shia mosque. The interior is for worshippers; ask politely before going in.'],
+      highlights: ['Persian tilework'],
+      hours: { summary: 'Outside visible at all times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Ali bin Abi Talib Street, by the Textile Souk.', transport: 'Dubai Metro Green Line: Al Ghubaiba station, about 8 minutes on foot.' },
+      bestTime: 'Morning light', duration: '10–15 minutes',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['Do not photograph worshippers.', 'Another tiled Iranian mosque stands beside the Iranian Hospital in Satwa.']
+    },
+    {
+      id: 'al-farooq-mosque-dubai', name: 'Al Farooq Omar bin Al Khattab Mosque', nativeName: 'مسجد ومركز الفاروق عمر بن الخطاب',
+      region: 'dubai', city: 'Al Safa', categories: ['religious'], muslimSite: true,
+      coords: [25.171, 55.233], wiki: 'https://en.wikipedia.org/wiki/Al_Farooq_Omar_Bin_Al_Khattab_Mosque',
+      tagline: 'Istanbul\'s Blue Mosque, reimagined in Dubai.',
+      overview: [
+        'Twenty-one domes and four slim minarets, each 55 metres high, follow the Ottoman style of Istanbul\'s Blue Mosque, with hand-painted decoration and Moroccan carved plaster inside.',
+        'The Islamic centre next door runs tours, a library and lessons.'
+      ],
+      history: [
+        'First built in 1986, the mosque was rebuilt on a larger scale and reopened in 2011.'
+      ],
+      religious: ['One of the largest mosques in Dubai, open for all prayers.'],
+      highlights: ['Painted central dome', 'Guided tours in English and Arabic'],
+      hours: { summary: 'Tours by booking, several times in the morning and at 14:30 and 16:15', details: [], note: '' },
+      tickets: { required: false, price: 'No price published', how: ['Book through the centre\'s online form or call +971 4 394 4448.'], links: [{ label: 'Official site', url: 'https://www.alfarooqcentre.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Safa 1, just off Sheikh Zayed Road.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['Photography is allowed inside; ask your guide first.']
+    },
+    {
+      id: 'burj-khalifa', name: 'Burj Khalifa', nativeName: 'برج خليفة',
+      region: 'dubai', city: 'Downtown Dubai', categories: ['modern'], featured: true,
+      coords: [25.197, 55.2741], wiki: 'https://en.wikipedia.org/wiki/Burj_Khalifa',
+      tagline: 'The tallest building on Earth, 828 metres high.',
+      overview: [
+        'Fast lifts take you to the decks on levels 124 and 125, or higher to level 148 and the lounge on levels 152–154. On a clear day you see the desert, the Palm and the coast far below.',
+        'At ground level the tower rises from a lake where the Dubai Fountain dances in the evening.'
+      ],
+      history: [
+        'Construction began in 2004 and the tower opened on 4 January 2010, named after Sheikh Khalifa bin Zayed. The three-winged plan was inspired by a desert flower.'
+      ],
+      religious: null,
+      highlights: ['Outdoor deck on level 124', 'Level 148 deck', 'Light shows on the façade'],
+      hours: { summary: 'Decks daily 10:00 – 21:00; last entry about 20:15', details: [], note: 'Another official page lists longer hours; follow your ticket.' },
+      tickets: { required: true, price: 'From about AED 189 (levels 124–125); from AED 399 with level 148', how: ['Book online for a date and time. Sunset slots cost more and sell out.'], links: [{ label: 'Official tickets', url: 'https://www.burjkhalifa.ae/en/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Downtown Dubai. The deck entrance is inside The Dubai Mall, lower ground floor.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then an air-conditioned walkway of about 15 minutes.' },
+      bestTime: 'Early morning for clear air, or sunset; November – March', duration: '1.5–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Book several days ahead for sunset.', 'For photos of the tower itself, go to Burj Park or Souk Al Bahar bridge.']
+    },
+    {
+      id: 'dubai-fountain', name: 'The Dubai Fountain', nativeName: 'نافورة دبي',
+      region: 'dubai', city: 'Downtown Dubai', categories: ['modern', 'entertainment'], featured: true,
+      coords: [25.1951, 55.2752], wiki: 'https://en.wikipedia.org/wiki/Dubai_Fountain',
+      tagline: 'Water jets dancing at the foot of the Burj Khalifa.',
+      overview: [
+        'Jets shoot high into the air in time with Arabic, classical and pop music on the lake beside the Dubai Mall. Each show lasts a few minutes and watching from the promenade is free.',
+        'You can get closer on a floating walkway or from a wooden boat on the lake.'
+      ],
+      history: [
+        'It opened in 2009. After five months of renovation it returned in October 2025, and new water sculptures were being added during 2026.'
+      ],
+      religious: null,
+      highlights: ['Free shows from the promenade', 'Lake boat ride', 'Floating boardwalk'],
+      hours: { summary: 'Shows at 13:00 and 13:30 (Friday 14:00 and 14:30), then every 30 minutes from 18:00 to 23:00', details: [], note: 'Shows can be paused for works, wind or official mourning.' },
+      tickets: { required: 'partial', price: 'Free; boardwalk about AED 25, lake ride about AED 75', how: ['Buy extras at the lake or online.'], links: [{ label: 'Emaar page', url: 'https://www.emaar.com/en/what-we-do/entertainment/the-dubai-fountain/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Between The Dubai Mall and Souk Al Bahar.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then the mall walkway.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '30–60 minutes',
+      dress: 'Casual and comfortable.',
+      tips: ['The bridge to Souk Al Bahar has a fine view; come 15 minutes early.']
+    },
+    {
+      id: 'museum-of-the-future', name: 'Museum of the Future', nativeName: 'متحف المستقبل',
+      region: 'dubai', city: 'Trade Centre', categories: ['museums', 'modern'],
+      coords: [25.2191, 55.2819], wiki: 'https://en.wikipedia.org/wiki/Museum_of_the_Future',
+      status: 'closed',
+      notice: 'The museum closed on 1 September 2026 to replace its exhibitions. Its official pages say it will reopen in the first quarter of 2027; no exact date has been published. The building can still be admired from outside.',
+      tagline: 'A silver ring written over in Arabic poetry.',
+      overview: [
+        'The stainless-steel ring without a single supporting column is one of the most striking buildings in the world. The Arabic calligraphy cut into it forms the windows and quotes Sheikh Mohammed bin Rashid on the future.',
+        'Inside, visitors used to travel to an imagined 2071. New exhibitions are being built.'
+      ],
+      history: [
+        'Designed by Killa Design, it opened on 22 February 2022.'
+      ],
+      religious: null,
+      highlights: ['Calligraphy façade', 'Lit up after dark'],
+      hours: { summary: 'Temporarily closed until the first quarter of 2027', details: [], note: '' },
+      tickets: { required: false, price: 'Not on sale at present', how: ['Watch the official site for the reopening date.'], links: [{ label: 'Official site', url: 'https://www.museumofthefuture.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Sheikh Zayed Road, near the Trade Centre.', transport: 'Dubai Metro Red Line: Emirates Towers station, with a footbridge to the museum.' },
+      bestTime: 'After sunset for photos', duration: '20 minutes from outside',
+      dress: 'Casual and comfortable.',
+      tips: ['The footbridge from the metro gives one of the best views.', 'Do not buy tickets from resellers while it is closed.']
+    },
+    {
+      id: 'burj-al-arab', name: 'Burj Al Arab', nativeName: 'برج العرب',
+      region: 'dubai', city: 'Umm Suqeim', categories: ['modern'],
+      coords: [25.1413, 55.1853], wiki: 'https://en.wikipedia.org/wiki/Burj_Al_Arab',
+      status: 'closed',
+      notice: 'The hotel closed in April 2026 for a restoration of about 18 months, with reopening expected around October 2027 according to Gulf News and The National. The beaches nearby still give the classic view.',
+      tagline: 'The white sail that put Dubai on the map.',
+      overview: [
+        'Shaped like the sail of a dhow, the 321-metre hotel stands on its own small island just off Jumeirah Beach.',
+        'While it is closed for restoration, enjoy it from the public beach at Umm Suqeim or from Souk Madinat Jumeirah.'
+      ],
+      history: [
+        'It opened in December 1999 and quickly became the symbol of modern Dubai.'
+      ],
+      religious: null,
+      highlights: ['View from Sunset Beach', 'Night lighting'],
+      hours: { summary: 'Closed for restoration until about October 2027', details: [], note: '' },
+      tickets: { required: false, price: 'Tours are not running', how: ['Check the hotel website for reopening news.'], links: [{ label: 'Hotel site', url: 'https://www.jumeirah.com/en/stay/dubai/burj-al-arab-jumeirah' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah Street, Umm Suqeim 3.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Sunset', duration: '30 minutes from outside',
+      dress: 'Casual and comfortable.',
+      tips: ['Sunset Beach, just north of the hotel, has the best free view.']
+    },
+    {
+      id: 'ain-dubai', name: 'Ain Dubai', nativeName: 'عين دبي',
+      region: 'dubai', city: 'Bluewaters Island', categories: ['modern', 'entertainment'],
+      coords: [25.08, 55.1238], wiki: 'https://en.wikipedia.org/wiki/Ain_Dubai',
+      status: 'check',
+      notice: 'Information conflicts. The official site lists daily opening hours, but the wheel was reported closed in March 2026 and we found no announcement of its reopening. Call 800 2629464 on the day before you go or buy.',
+      tagline: 'The tallest observation wheel in the world.',
+      overview: [
+        'The wheel stands 250 metres high on Bluewaters Island, and a full turn takes about 38 minutes in an air-conditioned cabin.',
+        'It has opened and closed several times since it was built, so treat it as a bonus rather than the reason for your trip.'
+      ],
+      history: [
+        'It opened in October 2021, stopped in March 2022 for long works and began turning for visitors again in late 2024.'
+      ],
+      religious: null,
+      highlights: ['View over the Marina and the Palm', 'Lit wheel at night'],
+      hours: { summary: 'Officially 10:00 – 21:00 daily, but not confirmed', details: [], note: '' },
+      tickets: { required: true, price: 'From about AED 145 when running', how: ['Confirm that it is turning before you pay.'], links: [{ label: 'Official site', url: 'https://www.aindubai.com/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Bluewaters Island, by bridge from Sheikh Zayed Road or on foot from JBR.', transport: 'Dubai Tram to JBR, then the footbridge.' },
+      bestTime: 'Sunset', duration: '1 hour',
+      dress: 'Casual and comfortable.',
+      tips: ['Bluewaters is worth a walk even if the wheel is not turning.']
+    },
+    {
+      id: 'dubai-frame', name: 'Dubai Frame', nativeName: 'برواز دبي',
+      region: 'dubai', city: 'Zabeel', categories: ['modern'], featured: true,
+      coords: [25.2355, 55.3004], wiki: 'https://en.wikipedia.org/wiki/Dubai_Frame',
+      tagline: 'Old Dubai through one side, new Dubai through the other.',
+      overview: [
+        'A golden picture frame 150 metres high stands between the old and new parts of the city. The bridge along the top has a strip of glass floor you can walk across.',
+        'Small exhibitions show the fishing-village past and an imagined future.'
+      ],
+      history: [
+        'The design by Fernando Donis won a 2009 competition, and the Frame opened to visitors in January 2018.'
+      ],
+      religious: null,
+      highlights: ['Glass floor at 150 metres', 'Two contrasting views'],
+      hours: { summary: 'Daily 8:00 – 21:00', details: [], note: '' },
+      tickets: { required: true, price: 'AED 50 adults, AED 20 children aged 3–12; under 3s free', how: ['Buy online or at the entrance.'], links: [{ label: 'Official site', url: 'https://www.dubaiframe.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Zabeel Park, Gate 4. Free parking.', transport: 'Dubai Metro Red Line: Max or Al Jafiliya station, then a short taxi ride.' },
+      bestTime: 'Early morning or an hour before sunset', duration: '1–1.5 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Excellent value compared with the taller decks.', 'Dubai Garden Glow is in the same park.']
+    },
+    {
+      id: 'palm-jumeirah-the-view', name: 'Palm Jumeirah & The View at The Palm', nativeName: 'نخلة جميرا وذا فيو',
+      region: 'dubai', city: 'Palm Jumeirah', categories: ['modern', 'coast'], featured: true,
+      coords: [25.114, 55.1398], wiki: 'https://en.wikipedia.org/wiki/Palm_Jumeirah',
+      tagline: 'The palm-shaped island you can only understand from above.',
+      overview: [
+        'Hotels, villas and beach clubs line the trunk, fronds and crescent of the most famous man-made island in the world.',
+        'From the ground it looks like an ordinary smart district. The View, on level 52 of the Palm Tower, is where the shape appears.'
+      ],
+      history: [
+        'Work began in 2001 using dredged sand and rock, and the first residents moved in in 2006–2007. The View opened in 2021.'
+      ],
+      religious: null,
+      highlights: ['Deck at 240 metres', 'Palm Monorail', 'Boardwalk on the crescent'],
+      hours: { summary: 'The View daily 9:00 – 19:00', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Island free; The View from AED 115 adults, AED 80 children', how: ['Book online; the higher level 54 deck costs more.'], links: [{ label: 'The View', url: 'https://www.theviewpalm.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'The View entrance is in Palm Jumeirah Mall (formerly Nakheel Mall).', transport: 'Dubai Tram to Palm Jumeirah, then the Palm Monorail (from AED 5).' },
+      bestTime: 'Late afternoon on a clear day', duration: '2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['The monorail does not run along the crescent; take a taxi for hotels out there.']
+    },
+    {
+      id: 'atlantis-aquaventure', name: 'Atlantis The Palm & Aquaventure', nativeName: 'أتلانتس النخلة وأكوافنتشر',
+      region: 'dubai', city: 'Palm Jumeirah', categories: ['entertainment', 'modern'],
+      coords: [25.1311, 55.1184], wiki: 'https://en.wikipedia.org/wiki/Atlantis,_The_Palm',
+      tagline: 'One of the world\'s largest water parks, on the tip of the Palm.',
+      overview: [
+        'Aquaventure has record-breaking slides, rapids and a private beach. Inside the pink hotel, the Lost World Aquarium has some 65,000 sea animals among mock ruins.',
+        'Hotel guests enter the water park free; everyone else can buy a day pass.'
+      ],
+      history: [
+        'The resort opened in September 2008 and the water park was greatly enlarged in 2021. Its neighbour Atlantis The Royal opened in 2023.'
+      ],
+      religious: null,
+      highlights: ['Over a hundred slides and attractions', 'Lost World Aquarium', 'Private beach'],
+      hours: { summary: 'Water park daily from 10:00 to about 18:00, depending on the season; aquarium 11:00 – 20:00', details: [], note: '' },
+      tickets: { required: true, price: 'Water park from about AED 345; aquarium from about AED 105', how: ['Buy online; prices vary by date.'], links: [{ label: 'Official site', url: 'https://www.atlantis.com/dubai' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Crescent of Palm Jumeirah.', transport: 'Palm Monorail to Atlantis Aquaventure station.' },
+      bestTime: 'October – May', duration: 'Full day',
+      dress: 'Swimwear and a towel. Modest swimwear, including burkinis, is welcome.',
+      tips: ['Anyone over 1.2 m needs an adult ticket.', 'Arrive at opening time for the big slides.']
+    },
+    {
+      id: 'dubai-marina', name: 'Dubai Marina', nativeName: 'مرسى دبي',
+      region: 'dubai', city: 'Dubai Marina', categories: ['modern', 'coast'], featured: true,
+      approx: true, coords: [25.0786, 55.1402], wiki: 'https://en.wikipedia.org/wiki/Dubai_Marina',
+      tagline: 'A canal of yachts between walls of glass towers.',
+      overview: [
+        'A 3-km channel dug in from the sea is lined with skyscrapers, cafés and a 7-km walkway that is busiest after dark.',
+        'Dinner cruises, water taxis and the Dubai Ferry leave from here, and the beach at JBR is a short walk away.'
+      ],
+      history: [
+        'Until the late 1990s this was empty shore. The first towers were finished in 2003, and the twisted Cayan Tower followed in 2013.'
+      ],
+      religious: null,
+      highlights: ['Marina Walk', 'Dhow and yacht cruises', 'XLine zip line over the water'],
+      hours: { summary: 'Always open', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Free; cruises and activities are paid', how: ['Compare cruise prices online before booking on the spot.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Off Sheikh Zayed Road, about 30 minutes from Downtown.', transport: 'Dubai Metro Red Line: DMCC or Sobha Realty stations, or Dubai Tram.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '2–3 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['A trip on the RTA water taxi or ferry costs far less than a private cruise.']
+    },
+    {
+      id: 'jbr-the-walk', name: 'JBR, The Walk & The Beach', nativeName: 'جي بي آر والممشى',
+      region: 'dubai', city: 'Dubai Marina', categories: ['coast', 'modern'],
+      approx: true, coords: [25.0778, 55.1335], wiki: 'https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence',
+      tagline: 'A public beach with a kilometre of cafés behind it.',
+      overview: [
+        'Soft sand, clear shallow water and views of Ain Dubai make this the liveliest free beach in the city. Behind it, The Walk is a street of cafés, shops and stalls.',
+        'Water sports, a floating play park and an outdoor cinema are all close by.'
+      ],
+      history: [
+        'The Jumeirah Beach Residence towers were completed in 2007, and the low-rise shopping area called The Beach opened in 2014.'
+      ],
+      religious: null,
+      highlights: ['Free public beach', 'Camel rides and water sports', 'Evening street life'],
+      hours: { summary: 'Always open; swim in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Beside Dubai Marina. Parking fills up at weekends.', transport: 'Dubai Tram to JBR 1 or JBR 2.' },
+      bestTime: 'October – May', duration: 'Half a day',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Come on a weekday morning for space on the sand.']
+    },
+    {
+      id: 'bluewaters-island', name: 'Bluewaters Island & Madame Tussauds', nativeName: 'جزيرة بلووترز ومدام توسو',
+      region: 'dubai', city: 'Bluewaters Island', categories: ['modern', 'entertainment'],
+      coords: [25.0799, 55.1219], wiki: 'https://en.wikipedia.org/wiki/Bluewaters_Island',
+      tagline: 'Waterfront dining under a giant wheel.',
+      overview: [
+        'A small man-made island of restaurants, shops and flats, linked to JBR by a footbridge, with Ain Dubai at its centre.',
+        'Madame Tussauds Dubai has more than 70 wax figures of stars from the Arab world, Bollywood, Hollywood and sport, with the mirror-filled illusion City next door.'
+      ],
+      history: [
+        'The island was built from 2013 and opened in stages from 2018. Madame Tussauds arrived in October 2021 as the first in the Gulf.'
+      ],
+      religious: null,
+      highlights: ['Madame Tussauds', 'Sea-view restaurants', 'Footbridge to JBR'],
+      hours: { summary: 'Island always open; Madame Tussauds daily, times vary', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Island free; Madame Tussauds about AED 165, combination ticket from AED 180', how: ['Online tickets are cheapest.'], links: [{ label: 'Madame Tussauds', url: 'https://www.madametussauds.com/dubai/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Direct bridge from Sheikh Zayed Road; paid parking.', transport: 'Dubai Tram to JBR, then the footbridge.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '2–3 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Walk over the bridge at sunset for photos of the wheel.']
+    },
+    {
+      id: 'expo-city-dubai', name: 'Expo City Dubai & Terra', nativeName: 'مدينة إكسبو دبي وتيرّا',
+      region: 'dubai', city: 'Expo City', categories: ['modern', 'museums'],
+      coords: [24.9609, 55.1507], wiki: 'https://en.wikipedia.org/wiki/Expo_City_Dubai',
+      tagline: 'The best of the World Expo, kept for good.',
+      overview: [
+        'The domed Al Wasl Plaza, the upside-down waterfall and several famous pavilions remain from Expo 2020 in a car-free district.',
+        'Terra, the Sustainability Pavilion, takes you under a forest and into the ocean to look at how we use the planet.'
+      ],
+      history: [
+        'Expo 2020 Dubai was held from October 2021 to March 2022. The site reopened as Expo City in October 2022 and hosted the COP28 climate conference in 2023.'
+      ],
+      religious: null,
+      highlights: ['Al Wasl dome and projections', 'Surreal water feature', 'Terra pavilion'],
+      hours: { summary: 'Grounds open daily; Terra daily 10:00 – 18:00, last entry 17:30', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Grounds free; Terra AED 100 adults, AED 80 children', how: ['Buy online or at the pavilion.'], links: [{ label: 'Official site', url: 'https://www.expocitydubai.com/en/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Off the E311, about 40 minutes from Downtown.', transport: 'Dubai Metro Red Line: Expo City Dubai station (end of the line).' },
+      bestTime: 'November – March', duration: '3 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Check the events page: Al Wasl Plaza often has winter markets and shows.']
+    },
+    {
+      id: 'dubai-opera', name: 'Dubai Opera', nativeName: 'دبي أوبرا',
+      region: 'dubai', city: 'Downtown Dubai', categories: ['modern', 'entertainment'],
+      coords: [25.1957, 55.2719], wiki: 'https://en.wikipedia.org/wiki/Dubai_Opera',
+      tagline: 'A glass dhow for opera, ballet and jazz.',
+      overview: [
+        'The 2,000-seat hall is shaped like a traditional dhow and can change from theatre to concert hall to flat banquet floor.',
+        'The season runs from ballet and opera to comedy and Arabic music, and backstage tours are offered.'
+      ],
+      history: [
+        'It opened in August 2016 with a performance by Plácido Domingo.'
+      ],
+      religious: null,
+      highlights: ['Dhow-shaped architecture', 'Rooftop view of the fountain'],
+      hours: { summary: 'On show days; box office daily 11:00 – 20:00', details: [], note: '' },
+      tickets: { required: true, price: 'Shows from about AED 185', how: ['Book on the official site only; it warns of fake sellers.'], links: [{ label: 'Official site', url: 'https://www.dubaiopera.com/en-US/home' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Opera District, Downtown Dubai.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then a short taxi ride.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2–3 hours',
+      dress: 'Smart casual or formal; no shorts or sandals.',
+      tips: ['Latecomers may have to wait outside until a break.']
+    },
+    {
+      id: 'mohammed-bin-rashid-library', name: 'Mohammed Bin Rashid Library', nativeName: 'مكتبة محمد بن راشد',
+      region: 'dubai', city: 'Al Jaddaf', categories: ['museums', 'modern'],
+      coords: [25.2209, 55.3438], wiki: 'https://en.wikipedia.org/wiki/Mohammed_Bin_Rashid_Library',
+      tagline: 'A giant open book on the bank of the Creek.',
+      overview: [
+        'Shaped like the wooden stand that holds a Qur\'an, the seven-storey library holds more than a million printed and digital books and nine themed collections.',
+        'The Treasures exhibition shows rare Qur\'ans, atlases and manuscripts.'
+      ],
+      history: [
+        'It opened in June 2022 as one of the largest libraries in the region.'
+      ],
+      religious: null,
+      highlights: ['Treasures of the Library', 'Creek-side café and views'],
+      hours: { summary: 'Monday – Saturday 9:00 – 21:00, Friday from 14:00; closed Sunday', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['Bring ID; some exhibitions may need a booking.'], links: [{ label: 'Official site', url: 'https://mbrl.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Jaddaf waterfront.', transport: 'Dubai Metro Green Line: Creek station, a few minutes on foot.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Jameel Arts Centre is about 15 minutes away on foot.']
+    },
+    {
+      id: 'sky-views-dubai', name: 'Sky Views Dubai', nativeName: 'سكاي فيوز دبي',
+      region: 'dubai', city: 'Downtown Dubai', categories: ['modern', 'entertainment'],
+      coords: [25.2015, 55.2707],
+      tagline: 'A glass slide down the outside of a skyscraper.',
+      overview: [
+        'At 219.5 metres, this bridge between two towers has a glass floor, a glass slide from one level to the next and a harness walk around the edge.',
+        'It gives the best close-up view of the Burj Khalifa.'
+      ],
+      history: [
+        'It opened in 2021 in the Address Sky View towers.'
+      ],
+      religious: null,
+      highlights: ['Glass slide', 'Edge Walk', 'Head-on view of the Burj Khalifa'],
+      hours: { summary: 'Daily 10:00 – 20:00', details: [], note: '' },
+      tickets: { required: true, price: 'AED 89 adults, AED 69 children, slide included; Edge Walk AED 499', how: ['Book online.'], links: [{ label: 'Official site', url: 'https://www.skyviewsdubai.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Address Sky View hotel, Downtown.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, connected by walkway.' },
+      bestTime: 'An hour before sunset', duration: '1 hour',
+      dress: 'Trousers rather than a skirt, because of the glass floor.',
+      tips: ['Weight and height limits apply to the slide and the Edge Walk.']
+    },
+    {
+      id: 'alserkal-avenue', name: 'Alserkal Avenue', nativeName: 'السركال أفنيو',
+      region: 'dubai', city: 'Al Quoz', categories: ['museums', 'modern'],
+      coords: [25.1419, 55.2256], wiki: 'https://en.wikipedia.org/wiki/Alserkal_Avenue',
+      tagline: 'Warehouses full of art, coffee and independent film.',
+      overview: [
+        'A group of industrial warehouses in Al Quoz has become the heart of the city\'s art scene, with contemporary galleries, studios, a chocolate maker, cafés and Cinema Akil, an independent cinema.',
+        'Wandering is free, and there is usually something new to see.'
+      ],
+      history: [
+        'The Alserkal family turned a marble factory site into an arts district from 2008 and doubled it in 2015.'
+      ],
+      religious: null,
+      highlights: ['Contemporary galleries', 'Cinema Akil', 'Weekend farmers\' market'],
+      hours: { summary: 'Most venues about 10:00 – 19:00; many galleries close on Sunday or Monday', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://alserkal.online/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Street 8, Al Quoz 1.', transport: 'Dubai Metro Red Line: Onpassive station, then a short taxi ride.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Quoz Arts Fest, usually in January, is the best time to come.']
+    },
+    {
+      id: 'jameel-arts-centre', name: 'Jameel Arts Centre', nativeName: 'مركز جميل للفنون',
+      region: 'dubai', city: 'Al Jaddaf', categories: ['museums'],
+      coords: [25.229, 55.3406], wiki: 'https://en.wikipedia.org/wiki/Jameel_Arts_Centre',
+      tagline: 'Free contemporary art between desert gardens and the Creek.',
+      overview: [
+        'White cube galleries and seven small desert gardens hold changing exhibitions by artists from the Middle East, Asia and Africa.',
+        'There is a good library, a shop and a respected restaurant on the waterfront.'
+      ],
+      history: [
+        'It was opened in November 2018 by the independent organisation Art Jameel.'
+      ],
+      religious: null,
+      highlights: ['Changing exhibitions', 'Desert plant gardens', 'Creek-side sculpture park'],
+      hours: { summary: 'Wednesday – Monday from 10:00, Friday from 12:00; closed Tuesday', details: [], note: 'Closing time is given as 18:00 on one official page and 20:00 on another.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://jameelartscentre.org/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jaddaf Waterfront.', transport: 'Dubai Metro Green Line: Al Jadaf station, 12 minutes on foot.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Check in at the welcome desk; entry is free.']
+    },
+    {
+      id: 'dubai-design-district', name: 'Dubai Design District (d3)', nativeName: 'حي دبي للتصميم',
+      region: 'dubai', city: 'Business Bay', categories: ['modern', 'shopping'],
+      coords: [25.1883, 55.2975], wiki: 'https://en.wikipedia.org/wiki/Dubai_Design_District',
+      tagline: 'Where the city\'s designers work and show.',
+      overview: [
+        'Studios, concept stores, showrooms and cafés fill a modern campus with changing public art and murals.',
+        'It is quiet on ordinary days and packed during Dubai Design Week in November.'
+      ],
+      history: [
+        'The district was launched in 2013 and its first buildings opened in 2015.'
+      ],
+      religious: null,
+      highlights: ['Regional fashion and furniture labels', 'Street art and installations'],
+      hours: { summary: 'Always open; shops mostly 10:00 – 22:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://dubaidesigndistrict.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Off the Al Khail Road, near Business Bay.', transport: 'Bus D03, or taxi from the Burj Khalifa/Dubai Mall metro station.' },
+      bestTime: 'November, for Design Week', duration: '1–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Come on a weekday, when the showrooms are open.']
+    },
+    {
+      id: 'city-walk-green-planet', name: 'City Walk & The Green Planet', nativeName: 'سيتي ووك وذا غرين بلانيت',
+      region: 'dubai', city: 'Al Wasl', categories: ['shopping', 'entertainment'],
+      coords: [25.2065, 55.2606], wiki: 'https://en.wikipedia.org/wiki/City_Walk_(Dubai)',
+      tagline: 'Open-air streets, murals and a rainforest in a box.',
+      overview: [
+        'City Walk is an outdoor shopping district with wide pavements, street art and family restaurants.',
+        'Inside The Green Planet, a four-storey indoor rainforest grows around a giant man-made tree, with sloths, birds, monkeys and more than 3,000 plants and animals.'
+      ],
+      history: [
+        'City Walk opened in stages from 2013, and The Green Planet followed in 2016.'
+      ],
+      religious: null,
+      highlights: ['Indoor rainforest with sloths', 'Wall murals', 'Coca-Cola Arena concerts next door'],
+      hours: { summary: 'City Walk daily, about 10:00 – 22:00; The Green Planet 10:00 – 18:00', details: [], note: '' },
+      tickets: { required: 'partial', price: 'City Walk free; The Green Planet about AED 175 adults, AED 150 children', how: ['Buy dated tickets online.'], links: [{ label: 'The Green Planet', url: 'https://www.thegreenplanetdubai.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Safa Street, Al Wasl.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then a short taxi ride.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2–3 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['It is warm and humid inside the dome, so dress lightly.']
+    },
+    {
+      id: 'j1-beach-la-mer', name: 'J1 Beach & La Mer', nativeName: 'جي ون بيتش ولا مير',
+      region: 'dubai', city: 'Jumeirah', categories: ['coast', 'modern'],
+      coords: [25.2271, 55.2563],
+      tagline: 'The former La Mer, reborn as a line of beach clubs.',
+      overview: [
+        'The southern part of the old La Mer has been rebuilt as J1 Beach, with licensed restaurants and beach clubs on the sand.',
+        'It is a stylish and expensive place aimed at adults. Families looking for a simple beach day will be happier at Kite Beach or JBR.'
+      ],
+      history: [
+        'La Mer opened in 2017 as a colourful beach district. Its south end closed in 2022 for rebuilding and opened gradually as J1 Beach from October 2024.'
+      ],
+      religious: null,
+      highlights: ['Beachfront restaurants', 'Sunset views'],
+      hours: { summary: 'Restaurants mostly from midday until late', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Beach clubs charge entry or a minimum spend', how: ['Reserve in advance at weekends.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah 1, off Jumeirah Beach Road.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'October – May', duration: 'Half a day',
+      dress: 'Smart beachwear; cover up to and from the car.',
+      tips: ['Older guides still describe La Mer\'s murals and playgrounds; most of that has gone.']
+    },
+    {
+      id: 'queen-elizabeth-2-dubai', name: 'Queen Elizabeth 2 (QE2)', nativeName: 'الملكة إليزابيث 2',
+      region: 'dubai', city: 'Mina Rashid', categories: ['heritage', 'modern'],
+      coords: [25.2623, 55.281], wiki: 'https://en.wikipedia.org/wiki/Queen_Elizabeth_2',
+      tagline: 'The great ocean liner, now a floating hotel.',
+      overview: [
+        'The famous Cunard liner is moored for good at Mina Rashid. A guided tour goes through the bridge, grand lounges and cabins, and there is a small exhibition near the lobby.',
+        'You can also stay the night, have afternoon tea or see a show in the ship\'s theatre.'
+      ],
+      history: [
+        'Launched by Queen Elizabeth II in 1967, the ship sailed more than five million miles before retiring to Dubai in November 2008. It opened as a hotel in 2018.'
+      ],
+      religious: null,
+      highlights: ['Captain\'s bridge', '1960s design', 'Afternoon tea'],
+      hours: { summary: 'Tours run daily at set times', details: [], note: '' },
+      tickets: { required: true, price: 'Legacy Tour AED 85; tour with afternoon tea AED 215', how: ['Book online a day ahead.'], links: [{ label: 'Official site', url: 'https://www.qe2.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Mina Rashid, Bur Dubai.', transport: 'Dubai Metro Green Line: Al Ghubaiba station, then a short taxi ride.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5–2 hours',
+      dress: 'Smart casual.',
+      tips: ['The tour has stairs and is not suitable for wheelchairs.']
     }
   ]
 });
