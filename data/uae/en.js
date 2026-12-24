@@ -72,6 +72,7 @@ TG.registerCountry('uae', 'en', {
   unesco: [
     { name: 'Cultural Sites of Al Ain (Hafit, Hili, Bidaa Bint Saud and Oases Areas)', year: 2011, spot: 'al-ain-oasis' },
     { name: 'Faya Palaeolandscape', year: 2025, spot: 'mleiha-faya' },
+    { name: 'Wadi Wurayah', year: 2026, spot: 'wadi-wurayah' }
   ],
 
   categories: {
@@ -4735,6 +4736,1212 @@ TG.registerCountry('uae', 'en', {
       bestTime: 'November – March', duration: '1–2 hours',
       dress: 'Modest clothing: shoulders and knees covered.',
       tips: ['Boats for the Musandam coast leave from the Dibba area; take your passport.']
+    },
+    {
+      id: 'ajman-museum', name: 'Ajman Museum (Ajman Fort)', nativeName: 'متحف عجمان',
+      region: 'ajman', city: 'Ajman', categories: ['museums', 'heritage'], featured: true,
+      coords: [25.4134, 55.4453], wiki: 'https://en.wikipedia.org/wiki/Ajman_Museum',
+      tagline: 'A fort that was home, then police station, then museum.',
+      overview: [
+        'Wind towers, carved doors and coral walls surround a courtyard full of old boats and palm-frond huts. Rooms show weapons, manuscripts, a traditional market, pearl diving and police history.',
+        'Pottery and jewellery from graves at Al Muwaihat go back about 5,000 years.'
+      ],
+      history: [
+        'The fort dates from the 18th century and was the Ruler\'s residence until 1970. It became a museum about ten years later.'
+      ],
+      religious: null,
+      highlights: ['Wind tower', 'Finds from Al Muwaihat', 'Recreated old souq'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 14:30 – 20:00', details: [], note: 'Call 06 711 6675 before a Friday or holiday visit.' },
+      tickets: { required: 'partial', price: 'Ajman announced free entry to all its museums until the end of 2026; a small fee may return in 2027', how: ['Ask at the entrance.'], links: [{ label: 'Visit Ajman', url: 'https://visit-ajman.ae/en/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Central square, Al Bustan.', transport: 'Buses from Dubai and Sharjah, then a short taxi ride.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The Gold Souq and Saleh Souq are close by.']
+    },
+    {
+      id: 'al-zorah-nature-reserve', name: 'Al Zorah Nature Reserve', nativeName: 'محمية الزوراء الطبيعية',
+      region: 'ajman', city: 'Al Zorah', categories: ['nature', 'coast'], featured: true,
+      coords: [25.4328, 55.4878], wiki: 'https://en.wikipedia.org/wiki/Al_Zorah',
+      tagline: 'Paddle through mangroves ten minutes from the city.',
+      overview: [
+        'A tidal creek winds through a million square metres of natural mangroves. About 58 kinds of birds have been seen here, including flamingos, herons and egrets.',
+        'The water is calm, so guided kayak trips suit beginners.'
+      ],
+      history: [
+        'The reserve is part of the Al Zorah waterfront, which has a marina, beaches and an 18-hole golf course. It has been a Ramsar wetland site since 2016.'
+      ],
+      religious: null,
+      highlights: ['Guided kayaking', 'Flamingos in winter'],
+      hours: { summary: 'Open area; tours by booking', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Reserve free; kayak tours are paid', how: ['Book with a licensed operator listed by Visit Ajman.'], links: [{ label: 'Visit Ajman', url: 'https://visit-ajman.ae/en/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'North of Ajman city, off Al Ittihad Street.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Early morning or sunset, October – April', duration: '2 hours',
+      dress: 'Swimwear and a towel. Modest swimwear, including burkinis, is welcome.',
+      tips: ['Trips depend on the tide, so check the time when booking.']
+    },
+    {
+      id: 'ajman-corniche-beach', name: 'Ajman Corniche & Beach', nativeName: 'كورنيش وشاطئ عجمان',
+      region: 'ajman', city: 'Ajman', categories: ['coast'],
+      coords: [25.4193, 55.4428], wiki: 'https://en.wikipedia.org/wiki/Ajman',
+      tagline: 'White sand and an easy evening walk.',
+      overview: [
+        'A four-kilometre promenade with a sandy public beach, cafés and shisha places. Families picnic on the sand at weekends and there is a sheltered pool for swimming.'
+      ],
+      history: [
+        'Al Murabbaa Watchtower on the seafront was built in the 1930s to guard the town and restored in 2000.'
+      ],
+      religious: null,
+      highlights: ['Public beach', 'Al Murabbaa Watchtower'],
+      hours: { summary: 'Always open; swim in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Humaid bin Rashid Al Nuaimi Street.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Quieter and cheaper than the beaches in Dubai.']
+    },
+    {
+      id: 'ajman-dhow-yard', name: 'Ajman Dhow Yard', nativeName: 'حوض بناء السفن في عجمان',
+      region: 'ajman', city: 'Ajman', categories: ['heritage'],
+      approx: true, coords: [25.4085, 55.456],
+      tagline: 'Wooden ships still built by eye and hand.',
+      overview: [
+        'On the north bank of the creek, craftsmen shape large wooden dhows with simple tools and few drawings. The yard also makes fibreglass racing boats.'
+      ],
+      history: [
+        'Dhows carried pearls, dates and timber for centuries. This is one of the largest dhow-building yards left in the world.'
+      ],
+      religious: null,
+      highlights: ['Boats in every stage of building'],
+      hours: { summary: 'Working yard; best on weekday mornings', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ajman', url: 'https://visit-ajman.ae/en/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'North side of Ajman Creek, across from the Fish Market. The map pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'November – March', duration: '30–45 minutes',
+      dress: 'Closed shoes; there are nails and tools on the ground.',
+      tips: ['It is a place of work: ask before entering or taking photos.']
+    },
+    {
+      id: 'sheikh-zayed-mosque-ajman', name: 'Sheikh Zayed Mosque, Ajman', nativeName: 'مسجد الشيخ زايد عجمان',
+      region: 'ajman', city: 'Ajman', categories: ['religious'], muslimSite: true,
+      approx: true, coords: [25.409, 55.472],
+      tagline: 'White marble with blue and gold domes.',
+      overview: [
+        'One of the largest mosques in Ajman has a white exterior, decorated domes and tall minarets. It is most beautiful when it is lit after sunset.'
+      ],
+      history: [
+        'It opened in 2018 and is named after Sheikh Zayed bin Sultan, the first President of the UAE.'
+      ],
+      religious: ['An active Friday mosque, open to Muslims for all prayers. Other visitors should ask permission before going in.'],
+      highlights: ['Painted domes', 'Evening lighting'],
+      hours: { summary: 'Open for the five daily prayers', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Khalifa bin Zayed Street. The map pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'After sunset', duration: '30 minutes',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['Avoid the Friday noon prayer if you only want to look.']
+    },
+    {
+      id: 'masfout-museum-castle', name: 'Masfout Museum & Castle', nativeName: 'متحف وقلعة مصفوت',
+      region: 'ajman', city: 'Masfout', categories: ['museums', 'heritage'],
+      coords: [24.8198, 56.0977], wiki: 'https://en.wikipedia.org/wiki/Masfout',
+      tagline: 'Mountain history in one of the world\'s best tourism villages.',
+      overview: [
+        'In a cool valley near Hatta, a restored fort tells the story of the area from the Stone Age to the union of the Emirates. A small castle looks down from the hill at the edge of the village.',
+        'The area has walking trails, honey farms and quiet roads for cycling.'
+      ],
+      history: [
+        'The castle was built in the 19th century and restored in the late 1940s. In 2025 UN Tourism named Masfout one of its Best Tourism Villages.'
+      ],
+      religious: null,
+      highlights: ['Museum in the old fort', 'Hilltop castle', 'Mountain trails'],
+      hours: { summary: 'Daily 8:00 – 20:00; Friday 8:00 – 12:00 and 15:00 – 20:00', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Ajman announced free entry to all its museums until the end of 2026; a small fee may return in 2027', how: ['Ask at the entrance.'], links: [{ label: 'Visit Ajman', url: 'https://visit-ajman.ae/en/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'About 90 minutes from Ajman, close to Hatta. Use a route that stays inside the UAE.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Combine it with Hatta, 10 minutes away.']
+    },
+    {
+      id: 'al-manama-museum', name: 'Al Manama Museum & Fort', nativeName: 'متحف وحصن المنامة',
+      region: 'ajman', city: 'Al Manama', categories: ['museums', 'heritage'],
+      approx: true, coords: [25.3266, 55.9929],
+      tagline: 'A palm-shaded fort in Ajman\'s inland oasis.',
+      overview: [
+        'Seven large rooms display weapons, Bedouin jewellery and handicrafts inside a 20th-century fort with a guard tower and well.',
+        'The white-stone Hassa Buweid Castle, built in 1976, stands on a hill in a nearby village.'
+      ],
+      history: [
+        'The fort dates from the time of Sheikh Rashid bin Humaid Al Nuaimi, who ruled from 1928 to 1981. The museum was formally opened in October 2026.'
+      ],
+      religious: null,
+      highlights: ['Bedouin silver', 'Falaj-watered palms', 'Hassa Buweid Castle'],
+      hours: { summary: 'About 8:00 – 17:00; not officially confirmed', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Ajman announced free entry to all its museums until the end of 2026; a small fee may return in 2027', how: ['Ask at the entrance.'], links: [{ label: 'Visit Ajman', url: 'https://visit-ajman.ae/en/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'About one hour from Ajman city by the E88. The map pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['This Manama is a town in Ajman, not the capital of Bahrain.']
+    },
+    {
+      id: 'city-centre-ajman', name: 'City Centre Ajman', nativeName: 'سيتي سنتر عجمان',
+      region: 'ajman', city: 'Al Jurf', categories: ['shopping', 'entertainment'],
+      coords: [25.3997, 55.4791], wiki: 'https://en.wikipedia.org/wiki/City_Centre_Ajman',
+      tagline: 'The emirate\'s main mall.',
+      overview: [
+        'Fashion, electronics, a large Carrefour, a cinema and a children\'s play centre in one place.'
+      ],
+      history: [
+        'It opened in 1998 and has since been enlarged and renewed.'
+      ],
+      religious: null,
+      highlights: ['Hypermarket', 'Cinema'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and until midnight at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.citycentreajman.com/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Jurf, off the E11.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Parking is easier in the morning.']
+    },
+    {
+      id: 'ajman-fish-market', name: 'Ajman Fish Market', nativeName: 'سوق السمك عجمان',
+      region: 'ajman', city: 'Al Rashidiya', categories: ['shopping'],
+      coords: [25.4004, 55.4535],
+      tagline: 'A loud auction at six, then grilled fish.',
+      overview: [
+        'The day\'s catch is laid out near the creek, and small kitchens nearby will clean, spice and grill what you buy.'
+      ],
+      history: [
+        'Fishing has fed Ajman for centuries, and the evening auction keeps the old way of selling alive.'
+      ],
+      religious: null,
+      highlights: ['Evening auction from 18:00', 'Fish grilled to order'],
+      hours: { summary: 'Daily 7:00 – 13:30 and 17:00 – 22:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ajman', url: 'https://visit-ajman.ae/en/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Rashid bin Saeed Al Maktoum Street, by the creek.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Evening', duration: '1 hour',
+      dress: 'Closed shoes; the floor is wet.',
+      tips: ['Parking is hard to find, so arrive before the auction.']
+    },
+    {
+      id: 'saleh-souq', name: 'Saleh Souq', nativeName: 'سوق صالح',
+      region: 'ajman', city: 'Al Nakhil', categories: ['shopping', 'heritage'],
+      approx: true, coords: [25.4143, 55.4437],
+      tagline: 'Palm-frond roofs and patient tailors.',
+      overview: [
+        'This rebuilt traditional market has timber beams and small shops for cloth, clothes, pashminas and gifts. It is known for tailoring.'
+      ],
+      history: [
+        'The market has been widened and restored as part of a heritage walk from the Corniche to Ajman Museum.'
+      ],
+      religious: null,
+      highlights: ['Tailors and textiles', 'Evening atmosphere'],
+      hours: { summary: 'Morning and evening; liveliest after sunset', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ajman', url: 'https://visit-ajman.ae/en/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Humaid bin Rashid Al Nuaimi Street. The map pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Bargaining is normal here.']
+    },
+    {
+      id: 'umm-al-quwain-museum', name: 'Umm Al Quwain National Museum (Al Ali Fort)', nativeName: 'متحف أم القيوين الوطني',
+      region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['museums', 'heritage'], featured: true,
+      coords: [25.5842, 55.5707], wiki: 'https://en.wikipedia.org/wiki/Umm_Al_Quwain_Fort',
+      tagline: 'The old ruler\'s fort at the tip of the peninsula.',
+      overview: [
+        'Rooms around a courtyard hold weapons, furniture and important finds from Ed-Dur and Tell Abraq, including coins, glass and jewellery.',
+        'The streets around it still have a few ruined coral houses.'
+      ],
+      history: [
+        'The fort was built in 1768, when the town grew up around it. It was the Ruler\'s home until 1969, then a police station, and opened as a museum in 2000.'
+      ],
+      religious: null,
+      highlights: ['Finds from Ed-Dur', 'Ruler\'s majlis'],
+      hours: { summary: 'Not officially published', details: [], note: 'Call the Department of Tourism and Archaeology on 06 765 6665 first.' },
+      tickets: { required: 'partial', price: 'About AED 4–5 in older guides', how: ['Pay at the entrance.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Old town. Umm Al Quwain is about 40 minutes from Dubai by the E11 or E311.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Go on a weekday morning.']
+    },
+    {
+      id: 'ed-dur', name: 'Ed-Dur', nativeName: 'موقع الدور الأثري',
+      region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['archaeology'],
+      coords: [25.5222, 55.6261], wiki: 'https://en.wikipedia.org/wiki/Ed-Dur',
+      status: 'check',
+      notice: 'This is a protected archaeological site without regular opening hours. Ask the Department of Tourism and Archaeology on 06 765 6665 about access before you go.',
+      tagline: 'A Roman-era port with a temple to the sun.',
+      overview: [
+        'Low walls, tombs, a square fort and a small temple mark one of the largest ancient towns on the Gulf coast. Roman glass and coins show how widely it traded.'
+      ],
+      history: [
+        'It flourished in the 1st century BC and 1st century AD and was linked with Mleiha inland. It is on the UAE\'s tentative list for UNESCO.'
+      ],
+      religious: null,
+      highlights: ['Temple of the sun god Shamash', 'Square fort'],
+      hours: { summary: 'By arrangement', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Beside the E11, facing Khor Al Beidah.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '45 minutes',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['See the finds in the Umm Al Quwain museum.']
+    },
+    {
+      id: 'tell-abraq', name: 'Tell Abraq', nativeName: 'تل أبرق',
+      region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['archaeology'],
+      coords: [25.4875, 55.552], wiki: 'https://en.wikipedia.org/wiki/Tell_Abraq',
+      status: 'check',
+      notice: 'The site is fenced and research continues here. We could not confirm public opening hours.',
+      tagline: 'Two thousand years of life in one mound.',
+      overview: [
+        'A tall mound on the border with Sharjah hides a massive round fortress tower and a communal tomb where hundreds of people were buried.'
+      ],
+      history: [
+        'People lived here from about 2500 to 300 BC. It was once on the coast and traded with Mesopotamia, Bahrain and the Indus Valley.'
+      ],
+      religious: null,
+      highlights: ['Bronze Age tower', 'Umm an-Nar period tomb'],
+      hours: { summary: 'Not confirmed', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Near the E11, on the border with Sharjah.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '30 minutes',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Finds are shown in the museums of Umm Al Quwain and Sharjah.']
+    },
+    {
+      id: 'falaj-al-mualla-fort', name: 'Falaj Al Mualla Fort', nativeName: 'حصن فلج المعلا',
+      region: 'umm-al-quwain', city: 'Falaj Al Mualla', categories: ['heritage', 'museums'],
+      coords: [25.352, 55.8502], wiki: 'https://en.wikipedia.org/wiki/Falaj_Al_Mualla',
+      tagline: 'Guardian of an oasis between red dunes.',
+      overview: [
+        'Two round and two square towers stand at the corners of this well-restored fort, with three watchtowers nearby. Inside is a small museum about the oasis.'
+      ],
+      history: [
+        'It was built in the 19th century to protect farms watered by the falaj.'
+      ],
+      religious: null,
+      highlights: ['Four corner towers', 'Watchtowers in the palm groves'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 14:00 and 15:00 – 20:00; Friday 15:00 – 20:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['Phone 06 748 5381.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'About 45 km from Umm Al Quwain city by the E55.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The road crosses beautiful red dunes.']
+    },
+    {
+      id: 'al-sinniyah-island', name: 'Al Sinniyah Island', nativeName: 'جزيرة السينية',
+      region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['nature', 'archaeology'], featured: true,
+      coords: [25.6057, 55.6083], wiki: 'https://en.wikipedia.org/wiki/Al_Sinniyah_Island',
+      tagline: 'Gazelles, cormorants and a Christian monastery older than most mosques.',
+      overview: [
+        'The largest island of the emirate shelters gazelles, turtles and one of the biggest colonies of Socotra cormorants in the country.',
+        'Archaeologists have found a monastery and a pearling town here. You need a boat to reach it, and there are no shops or toilets.'
+      ],
+      history: [
+        'The monastery dates from the late 6th to mid-8th century. The pearling town next to it, announced in 2023, is the oldest known in the Gulf.'
+      ],
+      religious: null,
+      highlights: ['Birds and gazelles', 'Monastery and pearling town'],
+      hours: { summary: 'Daily in daylight', details: [], note: 'Excavation areas may be closed.' },
+      tickets: { required: 'partial', price: 'Island free; boat trips are paid', how: ['Ask the Umm Al Quwain Marine Club, 06 766 6644.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'By boat from Umm Al Quwain.', transport: 'Boat trip with a local club.' },
+      bestTime: 'November – March', duration: 'Half a day',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Take water, sun protection and shoes for wading.', 'Keep away from nesting birds.']
+    },
+    {
+      id: 'khor-al-beidah', name: 'Khor Al Beidah Mangroves', nativeName: 'خور البيضاء',
+      region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['nature', 'coast'],
+      approx: true, coords: [25.545, 55.62],
+      tagline: 'A shallow lagoon full of birds and silence.',
+      overview: [
+        'Mangroves, mudflats and sandbanks spread between the mainland and the islands. Kayaks and paddle boards can be hired, and thousands of wading birds rest here in winter.'
+      ],
+      history: [
+        'The lagoon fed people for thousands of years. A 7,000-year-old fishing camp was found on nearby Akab Island.'
+      ],
+      religious: null,
+      highlights: ['Kayaking', 'Crab plover and flamingos'],
+      hours: { summary: 'Open area; trips by booking', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Free; kayak hire is paid', how: ['Book with a local water-sports centre.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Umm Al Quwain is about 40 minutes from Dubai by the E11 or E311. The map pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Swimwear and a towel. Modest swimwear, including burkinis, is welcome.',
+      tips: ['Plan around high tide; at low tide you may have to walk your kayak.']
+    },
+    {
+      id: 'dreamland-aqua-park', name: 'Dreamland Aqua Park', nativeName: 'دريم لاند أكوا بارك',
+      region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['entertainment'],
+      coords: [25.5893, 55.6598], wiki: 'https://en.wikipedia.org/wiki/Dreamland_Aqua_Park',
+      tagline: 'Old-school slides, big lawns and low prices.',
+      overview: [
+        'One of the oldest and largest water parks in the country has more than 30 rides, a wave pool, a high-salinity pool and shady gardens for picnics.'
+      ],
+      history: [
+        'It has been a family favourite since the 1990s.'
+      ],
+      religious: null,
+      highlights: ['Kamikaze slide', 'Lazy river', 'Overnight camping'],
+      hours: { summary: 'About 10:00 – 18:00', details: [], note: 'Hours vary by season and some days are for women or families only. Check first.' },
+      tickets: { required: true, price: 'From about AED 150–200; often discounted online', how: ['Compare the official site with ticket sellers.'], links: [{ label: 'Official site', url: 'https://www.dreamlanduae.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'E11, north of Umm Al Quwain.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'October – May', duration: 'Full day',
+      dress: 'Swimwear and a towel. Modest swimwear, including burkinis, is welcome.',
+      tips: ['Weekdays are very quiet.']
+    },
+    {
+      id: 'umm-al-quwain-corniche', name: 'Umm Al Quwain Corniche', nativeName: 'كورنيش أم القيوين',
+      region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['coast'],
+      coords: [25.5846, 55.5576], wiki: 'https://en.wikipedia.org/wiki/Umm_Al_Quwain',
+      tagline: 'The calmest seafront in the Emirates.',
+      overview: [
+        'A long walkway, soft sand and a few cafés face the open sea on the west side of the peninsula. It is a place to slow down.'
+      ],
+      history: [
+        'The town\'s name is often explained as "mother of two powers", for its strength on land and at sea.'
+      ],
+      religious: null,
+      highlights: ['Quiet public beach', 'Sunset'],
+      hours: { summary: 'Always open; swim in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Umm Al Quwain is about 40 minutes from Dubai by the E11 or E311.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Late afternoon', duration: '1–2 hours',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['There are few lifeguards, so stay near the shore.']
+    },
+    {
+      id: 'jebel-jais', name: 'Jebel Jais', nativeName: 'جبل جيس',
+      region: 'ras-al-khaimah', city: 'Jebel Jais', categories: ['nature', 'entertainment'], featured: true,
+      coords: [25.937, 56.1406], wiki: 'https://en.wikipedia.org/wiki/Jebel_Jais',
+      tagline: 'The highest road, the coolest air and the biggest view in the UAE.',
+      overview: [
+        'A smooth road bends up the country\'s highest mountain, usually about 10 °C cooler than the coast. The Viewing Deck Park has terraces, telescopes and cafés, and Red Rock BBQ serves food with a view.',
+        'After a long closure in 2026 the mountain partly reopened on 8 December. You must book and show your confirmation at the checkpoint.'
+      ],
+      history: [
+        'The peak, at 1,934 metres, lies on the border with Oman. The road was built in the 2000s and 2010s, and the zip line opened in 2018.'
+      ],
+      religious: null,
+      highlights: ['Jais Viewing Deck Park', 'Bear Grylls Explorers Camp', 'Mountain road'],
+      hours: { summary: 'Viewing Deck Park daily 8:00 – 19:00 (from 14 December 2026)', details: [], note: 'Advance booking only. Camping is not allowed.' },
+      tickets: { required: true, price: 'Viewing Deck Park AED 20', how: ['Book online before you set out; cars without a booking are turned back.'], links: [{ label: 'Visit Jebel Jais', url: 'https://visitjebeljais.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'About 1 hour from Ras Al Khaimah city, 2 hours from Dubai.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'October – April', duration: 'Half a day',
+      dress: 'Warm jacket in winter; closed shoes.',
+      tips: ['Fog and rain can close the road; check the forecast.']
+    },
+    {
+      id: 'jais-flight', name: 'Jais Flight Zip Line', nativeName: 'جيس فلايت',
+      region: 'ras-al-khaimah', city: 'Jebel Jais', categories: ['entertainment'],
+      approx: true, coords: [25.9365, 56.1412], wiki: 'https://en.wikipedia.org/wiki/Jebel_Jais_Flight',
+      status: 'closed',
+      notice: 'Closed. When Jebel Jais partly reopened on 8 December 2026, the zip lines, the Sky Tour and the Jais Sledder stayed closed and no reopening date had been given.',
+      tagline: 'The longest zip line in the world, at rest for now.',
+      overview: [
+        'The line is 2.83 km long, and riders used to fly face down at up to 150 km/h above the valleys.'
+      ],
+      history: [
+        'It opened in February 2018 and entered the Guinness World Records.'
+      ],
+      religious: null,
+      highlights: ['2.83-km zip line'],
+      hours: { summary: 'Closed until further notice', details: [], note: '' },
+      tickets: { required: false, price: 'Not on sale at present', how: ['Watch the Visit Jebel Jais website.'], links: [{ label: 'Visit Jebel Jais', url: 'https://visitjebeljais.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Jebel Jais.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'October – April', duration: '2 hours when open',
+      dress: 'Sports clothes and closed shoes.',
+      tips: ['Do not buy from resellers until the operator confirms a date.']
+    },
+    {
+      id: 'national-museum-ras-al-khaimah', name: 'National Museum of Ras Al Khaimah', nativeName: 'متحف رأس الخيمة الوطني',
+      region: 'ras-al-khaimah', city: 'Ras Al Khaimah', categories: ['museums', 'heritage'], featured: true,
+      coords: [25.7944, 55.9452], wiki: 'https://en.wikipedia.org/wiki/National_Museum_of_Ras_Al_Khaimah',
+      tagline: 'Seven thousand years inside the rulers\' old fort.',
+      overview: [
+        'The fort\'s rooms show the trading city of Julfar, silver, weapons, shells and daily life. A wind tower still cools one of the upper rooms.',
+        'Restoration goes on in stages, so one or two rooms may be shut.'
+      ],
+      history: [
+        'The fort was rebuilt after British forces destroyed the town\'s defences in 1819–1820. It was the Al Qasimi family\'s home until 1964, then a police headquarters and prison, and became a museum in 1987. Renewed galleries opened in November 2025.'
+      ],
+      religious: null,
+      highlights: ['Julfar and archaeology galleries', 'Madbasa (date syrup store)', 'Traditional silver'],
+      hours: { summary: 'Tuesday – Sunday 8:00 – 18:00; last entry 17:30; closed Monday', details: [], note: '' },
+      tickets: { required: true, price: 'AED 5 adults, AED 2 children', how: ['Pay at the entrance.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Al Hisn Road, Old Town.', transport: 'Bus from Dubai (Union) to Ras Al Khaimah, then taxi.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The old Mohammed bin Salem Mosque is close by.']
+    },
+    {
+      id: 'dhayah-fort', name: 'Dhayah Fort', nativeName: 'قلعة ضاية',
+      region: 'ras-al-khaimah', city: 'Al Rams', categories: ['heritage', 'archaeology'], featured: true,
+      coords: [25.8843, 56.0606], wiki: 'https://en.wikipedia.org/wiki/Dhayah_Fort',
+      tagline: '239 steps to the best view in the north.',
+      overview: [
+        'The last hill fort in the UAE stands on a cone of rock between palm gardens, mountains and the sea. A stepped path climbs to its two small towers.'
+      ],
+      history: [
+        'In December 1819 a few hundred local people held out here for days against a British force. The mud-brick fort was restored in the late 1990s and is on the UAE\'s tentative list for UNESCO.'
+      ],
+      religious: null,
+      highlights: ['Sunset view', 'Bronze Age tombs at the foot of the hill'],
+      hours: { summary: 'Daylight only; there is no lighting', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'About 25 minutes north of Ras Al Khaimah city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'An hour before sunset', duration: '1 hour',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['The steps are uneven and there is no shade; carry water.']
+    },
+    {
+      id: 'al-jazirah-al-hamra', name: 'Al Jazirah Al Hamra Heritage Village', nativeName: 'الجزيرة الحمراء',
+      region: 'ras-al-khaimah', city: 'Al Jazirah Al Hamra', categories: ['heritage'], featured: true,
+      approx: true, coords: [25.706, 55.799], wiki: 'https://en.wikipedia.org/wiki/Al_Jazirah_Al_Hamra',
+      tagline: 'A pearling town that everyone left.',
+      overview: [
+        'Empty coral-stone houses, a mosque, a fort and a merchant\'s house with a wind tower stand as they were in the 1960s. It is the best-preserved pearling village on the Gulf.',
+        'Parts have been restored, and an art festival fills the lanes every winter.'
+      ],
+      history: [
+        'The Zaab tribe lived here by pearls, fishing and trade. Most families moved away between 1968 and 1971. It is on the UAE\'s tentative list for UNESCO.'
+      ],
+      religious: null,
+      highlights: ['Merchant\'s house with wind tower', 'Old mosque', 'Ras Al Khaimah Art Festival'],
+      hours: { summary: 'Open access; visit 8:00 – 18:00 in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Off the E11, near Al Hamra Mall. The map pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'November – March', duration: '1–1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Do not climb walls or enter unstable houses.', 'Local stories of ghosts add to the atmosphere.']
+    },
+    {
+      id: 'shimal-shebas-palace', name: 'Shimal & Sheba\'s Palace', nativeName: 'شمل وقصر الزباء',
+      region: 'ras-al-khaimah', city: 'Shimal', categories: ['archaeology', 'heritage'],
+      coords: [25.8185, 56.0336], wiki: 'https://en.wikipedia.org/wiki/Shimal',
+      tagline: 'A hilltop palace with a legend attached.',
+      overview: [
+        'A rough path climbs to the ruins of a medieval palace and water tank above the palm gardens. In the plain below lie more than a hundred prehistoric tombs.'
+      ],
+      history: [
+        'People call it the palace of the Queen of Sheba or Queen Zenobia, but it was built for the rulers of Julfar in the Middle Ages. The tombs are far older, from the Umm an-Nar and Wadi Suq periods.'
+      ],
+      religious: null,
+      highlights: ['Palace ruins and cistern', 'Wadi Suq tombs'],
+      hours: { summary: 'Open site; visit in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Shimal village, 15 minutes north-east of the city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['The path is steep and unmarked. Do not go alone.']
+    },
+    {
+      id: 'al-falayah', name: 'Al Falayah', nativeName: 'الفلية',
+      region: 'ras-al-khaimah', city: 'Al Falayah', categories: ['heritage'],
+      coords: [25.7403, 55.98], wiki: 'https://en.wikipedia.org/wiki/Al_Falayah_Fort',
+      status: 'check',
+      notice: 'We could not confirm regular opening hours. The site can be seen from outside; ask the National Museum of Ras Al Khaimah about visits.',
+      tagline: 'Where the treaty that made the Trucial States was signed.',
+      overview: [
+        'A summer residence of the Al Qasimi family with a tower, a mosque and palm gardens stands quietly inland from the city.'
+      ],
+      history: [
+        'In January 1820 the General Maritime Treaty between Britain and the Gulf sheikhs was signed here, shaping the region for the next 150 years.'
+      ],
+      religious: null,
+      highlights: ['Historic mosque', 'Watchtower'],
+      hours: { summary: 'Not confirmed', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'South of Ras Al Khaimah city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '30 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Combine it with Saqr Park.']
+    },
+    {
+      id: 'julfar', name: 'Julfar', nativeName: 'جلفار',
+      region: 'ras-al-khaimah', city: 'Ras Al Khaimah', categories: ['archaeology'],
+      approx: true, coords: [25.818, 55.978], wiki: 'https://en.wikipedia.org/wiki/Julfar',
+      status: 'check',
+      notice: 'There is little to see above ground and no visitor centre. The finds are in the National Museum of Ras Al Khaimah.',
+      tagline: 'The lost port of the navigator Ibn Majid.',
+      overview: [
+        'Under low mounds near the shore north of the city lies one of the great ports of the medieval Gulf, known for pearls and trade with India and China.'
+      ],
+      history: [
+        'It was at its height from the 14th to the 16th century. The famous navigator Ahmad ibn Majid is said to have been born here.'
+      ],
+      religious: null,
+      highlights: ['Site of a historic port'],
+      hours: { summary: 'Open ground; parts are fenced', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'North of Ras Al Khaimah city. The map pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '20 minutes',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Go to the museum first to understand the site.']
+    },
+    {
+      id: 'sheikh-zayed-mosque-ras-al-khaimah', name: 'Sheikh Zayed Mosque, Ras Al Khaimah', nativeName: 'مسجد الشيخ زايد رأس الخيمة',
+      region: 'ras-al-khaimah', city: 'Ras Al Khaimah', categories: ['religious'], muslimSite: true,
+      approx: true, coords: [25.7755, 55.94],
+      tagline: 'Domes and minarets beside the lagoon.',
+      overview: [
+        'One of the largest mosques in the emirate stands by the Qawasim Corniche and is a landmark on the waterfront at night.'
+      ],
+      history: [
+        'It is named after Sheikh Zayed bin Sultan, the founding President of the UAE.'
+      ],
+      religious: ['An active Friday mosque, open to Muslims for all prayers. Other visitors should ask permission before going in.'],
+      highlights: ['Reflection in the lagoon'],
+      hours: { summary: 'Open for the five daily prayers', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Dafan Al Khor, near Al Qawasim Corniche. The map pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'After sunset', duration: '30 minutes',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['Walk along the corniche afterwards.']
+    },
+    {
+      id: 'mohammed-bin-salem-mosque', name: 'Mohammed bin Salem Mosque', nativeName: 'مسجد محمد بن سالم',
+      region: 'ras-al-khaimah', city: 'Old Town', categories: ['religious', 'heritage'], muslimSite: true,
+      coords: [25.8004, 55.9484],
+      tagline: 'Coral pillars from the age of the pearl fleets.',
+      overview: [
+        'The oldest mosque in the city has a low roof on rows of thick pillars built from coral stone and beach rock. It was carefully restored and is used for prayer.'
+      ],
+      history: [
+        'It dates from the late 18th century, on the site of an even earlier mosque.'
+      ],
+      religious: ['An active mosque in simple Gulf style, open to Muslims for prayer.'],
+      highlights: ['Coral-stone columns'],
+      hours: { summary: 'Open at prayer times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Old Town, near the National Museum.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '20 minutes',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['Visit together with the museum.']
+    },
+    {
+      id: 'suwaidi-pearl-farm', name: 'Suwaidi Pearl Farm', nativeName: 'مزرعة لآلئ السويدي',
+      region: 'ras-al-khaimah', city: 'Al Rams', categories: ['heritage', 'nature'],
+      approx: true, coords: [25.879, 56.025],
+      tagline: 'Open an oyster in the grandson of a pearl diver\'s floating house.',
+      overview: [
+        'A boat takes you through mangroves to a floating platform where guides explain how divers worked and how pearls are grown today. You see an oyster opened.'
+      ],
+      history: [
+        'Abdulla Al Suwaidi set up the farm in memory of his grandfather, one of the last pearl divers of Ras Al Khaimah.'
+      ],
+      religious: null,
+      highlights: ['Boat ride below the mountains', 'Oyster opening'],
+      hours: { summary: 'By booking only', details: [], note: '' },
+      tickets: { required: true, price: 'Price on booking', how: ['Book through the farm\'s website.'], links: [{ label: 'Suwaidi Pearls', url: 'https://www.suwaidipearls.ae/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Al Rams jetty. The map pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1.5–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Combine it with Dhayah Fort nearby.']
+    },
+    {
+      id: 'wadi-shawka', name: 'Wadi Shawka', nativeName: 'وادي شوكة',
+      region: 'ras-al-khaimah', city: 'Shawka', categories: ['nature'], featured: true,
+      coords: [25.1055, 56.0429], wiki: 'https://en.wikipedia.org/wiki/Shawka',
+      tagline: 'Easy mountain trails, pools and a small dam.',
+      overview: [
+        'Marked walking and mountain-bike trails start beside the dam and lead over rocky hills. After rain, natural pools fill the valley.',
+        'Picnic shelters, a playground and small shops make it easy for families.'
+      ],
+      history: [
+        'The valley has old farms, an Islamic-era fort and graves from the Iron Age.'
+      ],
+      religious: null,
+      highlights: ['Hiking and biking trails', 'Pools after rain'],
+      hours: { summary: 'Always open; hike in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'About 1 hour 15 minutes from Dubai by the E102 or E84.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '3 hours',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Leave at once if rain begins: floods come very quickly.', 'Entering valleys during rain can bring heavy fines.']
+    },
+    {
+      id: 'wadi-bih', name: 'Wadi Bih', nativeName: 'وادي البيح',
+      region: 'ras-al-khaimah', city: 'Wadi Bih', categories: ['nature'],
+      coords: [25.835, 56.1238], wiki: 'https://en.wikipedia.org/wiki/Wadi_Bih',
+      status: 'check',
+      notice: 'The old road through to Dibba crosses Oman and is closed to most foreign visitors at the checkpoint. The lower valley in Ras Al Khaimah is normally open, but check locally.',
+      tagline: 'High cliffs and old stone villages.',
+      overview: [
+        'Tall limestone walls line this dry valley. Hikers go up old donkey paths to abandoned mountain villages and terraces.'
+      ],
+      history: [
+        'For centuries it was the main way across the mountains between the Gulf and Dibba.'
+      ],
+      religious: null,
+      highlights: ['Limestone gorge', 'Old mountain villages'],
+      hours: { summary: 'Always open; visit in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Below the Jebel Jais road.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: 'Half a day',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Go with a guide on the long trails; phone signal is poor.']
+    },
+    {
+      id: 'khatt-springs', name: 'Khatt Springs', nativeName: 'عيون خت',
+      region: 'ras-al-khaimah', city: 'Khatt', categories: ['nature'],
+      coords: [25.6177, 56.0117], wiki: 'https://en.wikipedia.org/wiki/Khatt',
+      tagline: 'Naturally hot water at the foot of the mountains.',
+      overview: [
+        'Warm mineral water of about 40 °C feeds separate bathing pools for men and women. A hotel and spa stand on the hill above.'
+      ],
+      history: [
+        'The springs have watered palm gardens here for thousands of years, and many ancient tombs are nearby.'
+      ],
+      religious: null,
+      highlights: ['Hot mineral pools', 'Palm gardens'],
+      hours: { summary: 'Daily; hours not confirmed', details: [], note: '' },
+      tickets: { required: true, price: 'Small entry fee; amount not confirmed', how: ['Pay at the entrance.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'About 20 minutes south-east of Ras Al Khaimah city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest swimwear.',
+      tips: ['Limit your time in hot water, and ask a doctor first if you have heart problems or are pregnant.']
+    },
+    {
+      id: 'al-marjan-island', name: 'Al Marjan Island', nativeName: 'جزيرة المرجان',
+      region: 'ras-al-khaimah', city: 'Al Marjan Island', categories: ['coast', 'modern'],
+      coords: [25.6811, 55.7433], wiki: 'https://en.wikipedia.org/wiki/Al_Marjan_Island',
+      tagline: 'Four coral-shaped islands of beach resorts.',
+      overview: [
+        'Big family resorts line white beaches on this man-made group of islands. It also hosts the famous New Year\'s Eve fireworks of Ras Al Khaimah.'
+      ],
+      history: [
+        'The islands reach about 4.5 km into the sea and were built from the 2000s. A very large resort, Wynn Al Marjan Island, is under construction.'
+      ],
+      religious: null,
+      highlights: ['Hotel beaches', 'New Year fireworks'],
+      hours: { summary: 'Always open', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Free; hotel beaches sell day passes', how: ['Ask the hotel.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Off the E11, 20 minutes from the city.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'October – May', duration: 'Half a day',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Expect building work in some parts.']
+    },
+    {
+      id: 'flamingo-beach-rak', name: 'Flamingo Beach', nativeName: 'شاطئ الفلامنجو',
+      region: 'ras-al-khaimah', city: 'Ras Al Khaimah', categories: ['coast', 'nature'],
+      coords: [25.7644, 55.9133],
+      tagline: 'A free beach with real pink neighbours.',
+      overview: [
+        'Shallow, calm water and lifeguards make this a good family beach. Flamingos often feed in the mangroves beside it, and you can hire kayaks.'
+      ],
+      history: [
+        'The mangroves of Mina Al Arab next door are a protected coastal wetland.'
+      ],
+      religious: null,
+      highlights: ['Lifeguards and cafés', 'Flamingos'],
+      hours: { summary: 'Daily 6:00 – 20:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Between the city and Al Hamra Village.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'October – May', duration: '2–3 hours',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Watch the flamingos from a distance.']
+    },
+    {
+      id: 'al-qawasim-corniche', name: 'Al Qawasim Corniche', nativeName: 'كورنيش القواسم',
+      region: 'ras-al-khaimah', city: 'Ras Al Khaimah', categories: ['coast', 'entertainment'],
+      coords: [25.7772, 55.937],
+      tagline: 'The city\'s evening walk, beside the lagoon.',
+      overview: [
+        'Three kilometres of paths, lawns, cafés and food trucks follow the lagoon, with mountains on the horizon and a giant flagpole.'
+      ],
+      history: [
+        'It is named after the Al Qasimi (Qawasim) family, who made this coast a sea power in the 18th century.'
+      ],
+      religious: null,
+      highlights: ['Cafés by the water', 'Mountain views'],
+      hours: { summary: 'Always open', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Centre of Ras Al Khaimah.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '1–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Bicycles and small boats can be hired in the evening.']
+    },
+    {
+      id: 'al-wadi-desert', name: 'Al Wadi Desert Reserve', nativeName: 'محمية الوادي الصحراوية',
+      region: 'ras-al-khaimah', city: 'Al Wadi', categories: ['nature'],
+      coords: [25.5847, 55.8347],
+      tagline: 'Oryx, gazelles and falcons among ghaf trees.',
+      overview: [
+        'A private reserve of about 500 hectares around the Ritz-Carlton resort protects oryx and gazelles. Guests and visitors with a booking can join nature drives, camel rides and falcon displays.'
+      ],
+      history: [
+        'The resort and reserve opened in the late 2000s to bring back native animals and trees.'
+      ],
+      religious: null,
+      highlights: ['Arabian oryx', 'Falcon show'],
+      hours: { summary: 'By booking through the hotel', details: [], note: '' },
+      tickets: { required: true, price: 'Activities are paid; price on booking', how: ['Contact the Ritz-Carlton, Al Wadi Desert.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Off the E611, 20 minutes from the city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Light, loose clothing, closed shoes, hat and sunscreen. Bring a warm layer for winter evenings.',
+      tips: ['Without a hotel or activity booking you cannot enter.']
+    },
+    {
+      id: 'saqr-park', name: 'Saqr Park', nativeName: 'حديقة صقر',
+      region: 'ras-al-khaimah', city: 'Al Digdaga', categories: ['nature', 'entertainment'],
+      coords: [25.7036, 55.9711],
+      tagline: 'Lawns, pedal boats and rides for small children.',
+      overview: [
+        'A big family park with a lake, playgrounds, arcades and barbecue places.'
+      ],
+      history: [
+        'It was opened in 1991 by Sheikh Saqr bin Mohammed Al Qasimi, Ruler from 1948 to 2010.'
+      ],
+      religious: null,
+      highlights: ['Boating lake', 'Playgrounds'],
+      hours: { summary: 'Daily, mainly afternoon and evening', details: [], note: '' },
+      tickets: { required: true, price: 'Small entry fee; amount not confirmed', how: ['Pay at the gate.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Airport Road.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'November – March', duration: '2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Fridays and Saturdays are the busiest.']
+    },
+    {
+      id: 'al-hamra-mall', name: 'Al Hamra Mall', nativeName: 'الحمرا مول',
+      region: 'ras-al-khaimah', city: 'Al Jazirah Al Hamra', categories: ['shopping'],
+      coords: [25.683, 55.7817],
+      tagline: 'Handy shops for the beach resorts.',
+      overview: [
+        'Shops, a supermarket, cinema and cafés close to the hotels of Al Hamra and Al Marjan Island.'
+      ],
+      history: [
+        'It was built to serve the Al Hamra Village homes, golf course and hotels.'
+      ],
+      religious: null,
+      highlights: ['Supermarket and cinema'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'E11, Al Hamra.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['The abandoned pearling village is five minutes away.']
+    },
+    {
+      id: 'manar-mall', name: 'Manar Mall', nativeName: 'منار مول',
+      region: 'ras-al-khaimah', city: 'Ras Al Khaimah', categories: ['shopping', 'entertainment'],
+      coords: [25.7849, 55.9657], wiki: 'https://en.wikipedia.org/wiki/Manar_Mall',
+      tagline: 'The city\'s main mall, by the mangroves.',
+      overview: [
+        'Shops, a cinema, a hypermarket and family entertainment, with a waterfront side facing the mangroves.'
+      ],
+      history: [
+        'It is one of the longest-running malls in the emirate and has been extended over the years.'
+      ],
+      religious: null,
+      highlights: ['Waterfront cafés', 'Children\'s play areas'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and later at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Al Muntasir Road.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['The mangrove walk opposite is pleasant at sunset.']
+    },
+    {
+      id: 'al-naeem-mall', name: 'Al Naeem Mall', nativeName: 'النعيم مول',
+      region: 'ras-al-khaimah', city: 'Ras Al Khaimah', categories: ['shopping'],
+      coords: [25.7923, 55.9671],
+      tagline: 'Everyday shopping near the old town.',
+      overview: [
+        'A mid-size mall with fashion, electronics, a supermarket and a food court, used mostly by local families.'
+      ],
+      history: [
+        'Al Nakheel, the district around it, has long been the main shopping area of the city.'
+      ],
+      religious: null,
+      highlights: ['Supermarket', 'Food court'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Bin Dhaher Street, Al Nakheel.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Al Nakheel\'s small shops outside are cheaper for clothes and shoes.']
+    },
+    {
+      id: 'ras-al-khaimah-old-souq', name: 'Al Kuwait Street Old Souq', nativeName: 'سوق شارع الكويت القديم',
+      region: 'ras-al-khaimah', city: 'Old Town', categories: ['shopping', 'heritage'],
+      approx: true, coords: [25.793, 55.947],
+      tagline: 'Tailors, spices and no tourist prices.',
+      overview: [
+        'Small shops in the streets of the old town sell cloth, spices, kitchen goods and gold. It is an ordinary working market with friendly people.'
+      ],
+      history: [
+        'The street is one of the oldest shopping areas in the city; its buildings are mostly from the 1960s and 1970s.'
+      ],
+      religious: null,
+      highlights: ['Tailors and textiles', 'Cheap local food'],
+      hours: { summary: 'Morning and evening; many shops close in the afternoon and on Friday morning', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Old Town, near the National Museum. The map pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Combine it with the museum and the fish market.']
+    },
+    {
+      id: 'wadi-wurayah', name: 'Wadi Wurayah', nativeName: 'وادي الوريعة',
+      region: 'fujairah', city: 'Wadi Wurayah', categories: ['nature'], unesco: true, featured: true,
+      coords: [25.4001, 56.2507], wiki: 'https://en.wikipedia.org/wiki/Wadi_Wurayah',
+      tagline: 'A waterfall that never dries, now a World Heritage Site.',
+      overview: [
+        'Springs keep water flowing all year in this mountain valley, home to rare fish, dragonflies, toads and hundreds of plants.',
+        'You cannot simply drive in. Small guided groups are taken during the hiking season to protect the valley.'
+      ],
+      history: [
+        'The valley became the country\'s first mountain protected area in 2009 and closed to the public in 2013. Guided visits began in January 2026, and UNESCO added it to the World Heritage List on 25 July 2026, the first natural site in the UAE.'
+      ],
+      religious: null,
+      highlights: ['Year-round waterfall', 'Rare freshwater life'],
+      hours: { summary: 'Guided tours only, mainly from October to spring', details: [], note: '' },
+      tickets: { required: true, price: 'From AED 300 per person', how: ['Book the "Explore Wadi Wurayah" tour with Fujairah Holidays. Places are limited.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'About 45 km north of Fujairah city.', transport: 'Your tour operator will give the meeting point.' },
+      bestTime: 'November – March', duration: 'Half a day',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Old guides describe swimming and camping here; that is no longer allowed.']
+    },
+    {
+      id: 'al-bidya-mosque', name: 'Al Bidya Mosque', nativeName: 'مسجد البدية',
+      region: 'fujairah', city: 'Al Bidya', categories: ['religious', 'heritage'], muslimSite: true, featured: true,
+      coords: [25.4391, 56.3538], wiki: 'https://en.wikipedia.org/wiki/Al_Badiyah_Mosque',
+      tagline: 'Four small domes, one pillar and more than four centuries of prayer.',
+      overview: [
+        'The oldest mosque still standing in the UAE is tiny: a single pillar holds up four stepped domes of mud and stone. Light comes through small carved openings.',
+        'Two watchtowers on the hill behind it give a fine view over palms and sea.'
+      ],
+      history: [
+        'It is also called the Ottoman Mosque. Tests on its foundations date it to about 1599, although older dates are also quoted. It was restored and reopened in 2003.'
+      ],
+      religious: ['An active mosque, used for daily prayers.'],
+      highlights: ['Unique four-domed roof', 'Watchtowers above'],
+      hours: { summary: 'Daily 8:00 – 18:00', details: [], note: 'Outside prayer times. Listed by Fujairah Tourism; hours change in Ramadan and on holidays.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Coast road, 35 km north of Fujairah city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'Morning', duration: '30–45 minutes',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['Robes and headscarves are usually lent at the entrance.']
+    },
+    {
+      id: 'sheikh-zayed-mosque-fujairah', name: 'Sheikh Zayed Mosque, Fujairah', nativeName: 'مسجد الشيخ زايد الفجيرة',
+      region: 'fujairah', city: 'Fujairah', categories: ['religious'], muslimSite: true, featured: true,
+      coords: [25.1263, 56.3274], wiki: 'https://en.wikipedia.org/wiki/Sheikh_Zayed_Mosque,_Fujairah',
+      tagline: 'The second-largest mosque in the country.',
+      overview: [
+        'White granite and marble, 65 domes and tall minarets rise against the mountains. The mosque and its courtyards can hold about 28,000 worshippers.'
+      ],
+      history: [
+        'It opened in 2015 and is named after the founding President of the UAE.'
+      ],
+      religious: ['An active Friday mosque, open to Muslims for all prayers.'],
+      highlights: ['Mountain backdrop', 'Night lighting'],
+      hours: { summary: 'Visits daily 9:00 – 18:00 outside prayer times', details: [], note: 'Listed by Fujairah Tourism; hours change in Ramadan and on holidays.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'City centre. Fujairah city is about 1 hour 30 minutes from Dubai by the E84.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      bestTime: 'Sunset', duration: '45 minutes',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['Non-Muslim visitors should ask staff where they may go.']
+    },
+    {
+      id: 'fujairah-fort', name: 'Fujairah Fort', nativeName: 'قلعة الفجيرة',
+      region: 'fujairah', city: 'Fujairah', categories: ['heritage'], featured: true,
+      coords: [25.1386, 56.3371], wiki: 'https://en.wikipedia.org/wiki/Fujairah_Fort',
+      tagline: 'Golden towers on a rock above the old town.',
+      overview: [
+        'Round and square towers grow out of a rocky mound over the ruins of the old village. It is one of the oldest and most handsome forts in the country.'
+      ],
+      history: [
+        'It was built around the 16th century. A British warship shelled it in 1925 and destroyed three towers; it was later restored.'
+      ],
+      religious: null,
+      highlights: ['Views to sea and mountains', 'Restored houses at its foot'],
+      hours: { summary: 'Daily 8:00 – 18:00', details: [], note: 'Listed by Fujairah Tourism; hours change in Ramadan and on holidays.' },
+      tickets: { required: 'partial', price: 'Free or a small fee; not officially published', how: ['Carry a little cash.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Al Kalaa Road. Fujairah city is about 1 hour 30 minutes from Dubai by the E84.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      bestTime: 'Late afternoon', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Walk to the museum, five minutes away.']
+    },
+    {
+      id: 'fujairah-museum', name: 'Fujairah Museum', nativeName: 'متحف الفجيرة',
+      region: 'fujairah', city: 'Fujairah', categories: ['museums', 'archaeology'],
+      coords: [25.1349, 56.3396], wiki: 'https://en.wikipedia.org/wiki/Fujairah_Museum',
+      tagline: 'Soapstone, silver and stories of the east coast.',
+      overview: [
+        'Archaeology halls show soapstone vessels, copper and pottery from local graves. Heritage halls cover farming, fishing, crafts, clothes and weapons.'
+      ],
+      history: [
+        'A small display began in a library in 1969; the museum opened in November 1991.'
+      ],
+      religious: null,
+      highlights: ['Bronze and Iron Age finds', 'Model palm-frond house'],
+      hours: { summary: 'Daily 8:00 – 18:00', details: [], note: 'Listed by Fujairah Tourism; hours change in Ramadan and on holidays.' },
+      tickets: { required: 'partial', price: 'About AED 5 in recent guides', how: ['Pay at the entrance.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Al Sharqi Road, near the fort.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Fujairah Heritage Village is a short drive away.']
+    },
+    {
+      id: 'al-bithnah-fort', name: 'Al Bithnah Fort', nativeName: 'حصن البثنة',
+      region: 'fujairah', city: 'Al Bithnah', categories: ['heritage', 'archaeology'],
+      coords: [25.1868, 56.2377], wiki: 'https://en.wikipedia.org/wiki/Al_Bithnah_Fort',
+      tagline: 'The gatekeeper of Wadi Ham.',
+      overview: [
+        'A simple, strong mud-brick fort stands among palms in the narrow valley that joins the coast with the interior.'
+      ],
+      history: [
+        'It was probably built in the 18th century to control the pass. An Iron Age tomb and carved stones found nearby show that the route is thousands of years old.'
+      ],
+      religious: null,
+      highlights: ['Palm gardens', 'Mountain pass scenery'],
+      hours: { summary: 'Daily 8:00 – 18:00', details: [], note: 'Listed by Fujairah Tourism; hours change in Ramadan and on holidays.' },
+      tickets: { required: 'partial', price: 'Free or a small fee; not officially published', how: ['Carry a little cash.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Off the E89 between Masafi and Fujairah, 13 km from the city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '30–45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The last part of the road is a rough track.']
+    },
+    {
+      id: 'al-hayl-castle', name: 'Al Hayl Fort & Village', nativeName: 'قلعة الحيل',
+      region: 'fujairah', city: 'Al Hayl', categories: ['heritage'],
+      coords: [25.1036, 56.2872], wiki: 'https://en.wikipedia.org/wiki/Al_Hayl_Castle',
+      tagline: 'A ruler\'s mountain house in a silent valley.',
+      overview: [
+        'The restored palace, with a watchtower on the hill above it, looks over ruined stone houses and old farm terraces.'
+      ],
+      history: [
+        'It was built around 1830 as a residence of the ruling Al Sharqi family. Rock carvings can be found in the valley.'
+      ],
+      religious: null,
+      highlights: ['Hilltop watchtower', 'Old village'],
+      hours: { summary: 'Daytime', details: [], note: 'Inside opening is not confirmed.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'About 20 minutes from Fujairah city, into the mountains.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1 hour',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['A guard is often there and may show you round.']
+    },
+    {
+      id: 'awhala-fort', name: 'Awhala Fort', nativeName: 'قلعة أوحلة',
+      region: 'fujairah', city: 'Awhala', categories: ['heritage', 'archaeology'],
+      coords: [24.9079, 56.3036], wiki: 'https://en.wikipedia.org/wiki/Awhala',
+      status: 'check',
+      notice: 'We could not confirm opening hours. Treat this as a stop to see from outside.',
+      tagline: 'A fort built on top of an Iron Age fort.',
+      overview: [
+        'Near the Oman border, a restored mud-brick fort stands inside the walls of a much larger and older fortress.'
+      ],
+      history: [
+        'The outer walls are about 3,000 years old; the present fort is from the 18th or 19th century.'
+      ],
+      religious: null,
+      highlights: ['Iron Age walls'],
+      hours: { summary: 'Not confirmed', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'South-west of Kalba, about 40 minutes from Fujairah city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '30 minutes',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Carry your passport or Emirates ID; you are close to the border.']
+    },
+    {
+      id: 'ain-al-madhab-heritage-village', name: 'Ain Al Madhab & Fujairah Heritage Village', nativeName: 'عين المضب وقرية الفجيرة التراثية',
+      region: 'fujairah', city: 'Madhab', categories: ['nature', 'heritage'],
+      coords: [25.1412, 56.3165], wiki: 'https://en.wikipedia.org/wiki/Ain_Al_Madhab',
+      tagline: 'A spring garden with mountains all round.',
+      overview: [
+        'A picnic park surrounds an old mineral spring at the foot of the mountains. The Heritage Village beside it shows palm-frond houses, boats, wells and tools.'
+      ],
+      history: [
+        'The spring watered the first farms of the town. The Heritage Village opened in 1996.'
+      ],
+      religious: null,
+      highlights: ['Mineral spring', 'Traditional houses'],
+      hours: { summary: 'Park 10:00 – 22:00; Heritage Village 8:00 – 18:00', details: [], note: 'We could not confirm whether the bathing pools are open.' },
+      tickets: { required: 'partial', price: 'Free or a small fee; not officially published', how: ['Carry a little cash.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'North-west edge of Fujairah city.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      bestTime: 'November – March', duration: '1–1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Good for a family picnic at the end of the day.']
+    },
+    {
+      id: 'snoopy-island', name: 'Snoopy Island', nativeName: 'جزيرة سنوبي',
+      region: 'fujairah', city: 'Al Aqah', categories: ['coast', 'nature'], featured: true,
+      coords: [25.4926, 56.3635], wiki: 'https://en.wikipedia.org/wiki/Snoopy_Island',
+      tagline: 'Swim out to turtles and reef sharks.',
+      overview: [
+        'The rock looks like the cartoon dog asleep on his kennel. It is the best-known snorkelling place in the country, with corals, turtles, rays and harmless blacktip reef sharks.'
+      ],
+      history: [
+        'Local people know it as Jazirat Al Ghubbah; divers gave it the cartoon name.'
+      ],
+      religious: null,
+      highlights: ['Snorkelling from the beach', 'Sea turtles'],
+      hours: { summary: 'Daylight', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Beach access through hotels with a day pass', how: ['Buy at the hotel or join a boat trip.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'On the coast road north of Fujairah city. About 45 minutes from the city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'March – May and September – November', duration: 'Half a day',
+      dress: 'Swimwear and a towel. Modest swimwear, including burkinis, is welcome.',
+      tips: ['Wear fins or water shoes and do not stand on the coral.', 'Check the sea conditions before swimming out.']
+    },
+    {
+      id: 'al-aqah-beach', name: 'Al Aqah Beach', nativeName: 'شاطئ العقة',
+      region: 'fujairah', city: 'Al Aqah', categories: ['coast'],
+      coords: [25.5138, 56.3662], wiki: 'https://en.wikipedia.org/wiki/Al_Aqah',
+      tagline: 'Resorts, reefs and mountains behind the sand.',
+      overview: [
+        'A long golden beach on the Gulf of Oman is lined with resorts and dive centres. Diving here is the best in the UAE.'
+      ],
+      history: [
+        'It grew from a fishing village into a resort area from the late 1970s.'
+      ],
+      religious: null,
+      highlights: ['Diving courses', 'Quiet sand'],
+      hours: { summary: 'Always open; swim in daylight', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Public parts free; hotels sell day passes', how: ['Ask the hotel.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'On the coast road north of Fujairah city. About 50 minutes from the city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'October – May', duration: 'Half to full day',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Winter waves can be strong; look for warning flags.']
+    },
+    {
+      id: 'dibba-al-fujairah', name: 'Dibba Al Fujairah Beach & Harbour', nativeName: 'شاطئ وميناء دبا الفجيرة',
+      region: 'fujairah', city: 'Dibba Al Fujairah', categories: ['coast', 'heritage'],
+      approx: true, coords: [25.605, 56.285], wiki: 'https://en.wikipedia.org/wiki/Dibba_Al-Fujairah',
+      tagline: 'Fishing boats, wide sand and the gate to Musandam.',
+      overview: [
+        'A quiet beach and a busy small harbour lie beneath the high cliffs of Musandam. Dhow trips go north to bays for swimming and dolphin watching.'
+      ],
+      history: [
+        'Dibba was a famous market town before Islam and saw one of the battles that followed the Prophet Muhammad\'s death, in 632–633.'
+      ],
+      religious: null,
+      highlights: ['Dhow cruises', 'Dibba Fort'],
+      hours: { summary: 'Beach always open; Dibba Fort listed 9:00 – 18:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'About 1 hour 15 minutes north of Fujairah city. The map pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: 'Half a day',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Boat trips enter Omani waters: bring your passport and ask the operator about permits.']
+    },
+    {
+      id: 'wadi-al-taween', name: 'Wadi Al Tawiyean', nativeName: 'وادي الطويين',
+      region: 'fujairah', city: 'Al Tawiyean', categories: ['nature'],
+      coords: [25.5645, 56.0751],
+      tagline: 'A green mountain valley beside a big dam.',
+      overview: [
+        'Farms, pools and wild oleander line this valley in the north of the emirate. The dam lake fills after good winter rain.'
+      ],
+      history: [
+        'The area has old watchtowers and falaj channels that still water the palm gardens.'
+      ],
+      religious: null,
+      highlights: ['Dam and lake after rain', 'Mountain drive'],
+      hours: { summary: 'Always open; visit in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Between Ras Al Khaimah and Dibba by the E87.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Never enter the valley or swim at the dam during or after rain.']
+    },
+    {
+      id: 'fujairah-corniche', name: 'Fujairah Corniche & Umbrella Beach', nativeName: 'كورنيش الفجيرة وشاطئ المظلات',
+      region: 'fujairah', city: 'Fujairah', categories: ['coast'],
+      approx: true, coords: [25.145, 56.357],
+      tagline: 'The city\'s long, easy seafront.',
+      overview: [
+        'Walking and cycling paths, beach umbrellas, playgrounds and cafés run beside the Gulf of Oman, with tankers waiting on the horizon.'
+      ],
+      history: [
+        'Fujairah is the only emirate entirely on the east coast, and its port is among the largest ship-fuelling harbours in the world.'
+      ],
+      religious: null,
+      highlights: ['Sunrise over the sea', 'Beach cafés'],
+      hours: { summary: 'Always open; swim in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'East side of the city. The map pin is approximate.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Come for sunrise, which you cannot see over the sea on the Dubai side.']
+    },
+    {
+      id: 'fujairah-adventure-park', name: 'Fujairah Adventure Park', nativeName: 'حديقة الفجيرة للمغامرات',
+      region: 'fujairah', city: 'Fujairah', categories: ['entertainment', 'nature'],
+      approx: true, coords: [25.145, 56.312],
+      tagline: 'Bike trails, climbing and a rope course at the foot of the mountains.',
+      overview: [
+        'Mountain-bike tracks, a pump track, an action tower, a children\'s zone and hiking routes suit both families and serious riders.'
+      ],
+      history: [
+        'The park was created to promote mountain biking and outdoor sport in the emirate.'
+      ],
+      religious: null,
+      highlights: ['Mountain-bike trails', 'Action tower', 'Children\'s zone'],
+      hours: { summary: 'About 10:00 – 18:00; later at weekends', details: [], note: 'Sources disagree on hours; check before you go.' },
+      tickets: { required: true, price: 'Activity packages from about AED 120–150', how: ['Book online or at the park.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Madhab area. The map pin is approximate.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      bestTime: 'November – March', duration: '2–4 hours',
+      dress: 'Sports clothes and closed shoes.',
+      tips: ['Bikes and helmets can be hired.']
+    },
+    {
+      id: 'friday-market-masafi', name: 'Friday Market, Masafi', nativeName: 'سوق الجمعة مسافي',
+      region: 'fujairah', city: 'Masafi', categories: ['shopping'], featured: true,
+      coords: [25.2923, 56.1134], wiki: 'https://en.wikipedia.org/wiki/Masafi',
+      tagline: 'Open every day, whatever its name says.',
+      overview: [
+        'Roadside stalls stretch along the mountain highway with carpets, pottery, plants, toys, honey and fresh mangoes in season.'
+      ],
+      history: [
+        'It started as a few farmers selling to weekend drivers and grew into a landmark. Masafi, next door, gave its name to the famous bottled water.'
+      ],
+      religious: null,
+      highlights: ['Carpets and clay pots', 'Local fruit and honey'],
+      hours: { summary: 'Daily, morning to late evening', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'On the Al Dhaid–Masafi road (E88).', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '30–60 minutes',
+      dress: 'Casual and comfortable.',
+      tips: ['Start at about half the first price and pay cash.', 'Masafi Fort, 5 km away, is listed as open 8:00 – 18:00.']
+    },
+    {
+      id: 'city-centre-fujairah', name: 'City Centre Fujairah', nativeName: 'سيتي سنتر الفجيرة',
+      region: 'fujairah', city: 'Fujairah', categories: ['shopping', 'entertainment'],
+      coords: [25.1256, 56.3022], wiki: 'https://en.wikipedia.org/wiki/City_Centre_Fujairah',
+      tagline: 'The east coast\'s biggest mall.',
+      overview: [
+        'More than a hundred shops, Carrefour, a cinema and a Magic Planet play centre.'
+      ],
+      history: [
+        'It opened in April 2012.'
+      ],
+      religious: null,
+      highlights: ['Cinema', 'Play centre'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and until midnight at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.citycentrefujairah.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Sheikh Hamad bin Abdullah Road, at the city entrance.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Stock up here before a day at the beach.']
+    },
+    {
+      id: 'lulu-mall-fujairah', name: 'LuLu Mall Fujairah', nativeName: 'لولو مول الفجيرة',
+      region: 'fujairah', city: 'Fujairah', categories: ['shopping'],
+      coords: [25.1193, 56.3285],
+      tagline: 'Good-value shopping near the grand mosque.',
+      overview: [
+        'A large LuLu hypermarket with bakery and ready meals, plus fashion shops, a food court and a play area.'
+      ],
+      history: [
+        'LuLu is a retail group founded in Abu Dhabi, known across the Gulf for its hypermarkets.'
+      ],
+      religious: null,
+      highlights: ['Hypermarket', 'Affordable food court'],
+      hours: { summary: 'Daily, usually 9:00 – midnight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'City centre, near Sheikh Zayed Mosque.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['The hot-food counter is a cheap, clean lunch stop.']
     }
   ]
 });
