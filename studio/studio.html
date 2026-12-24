@@ -157,7 +157,7 @@ const quiet = (e) => e.message === "login" || e.message === "setup";
 
 // ---------- the site's photos (same file the website uses) and the list of spots ----------
 window.TG = { registerMedia: (c, m) => { if (c === "saudi-arabia") MEDIA = m.spots || {}; } };
-const mediaReady = new Promise((ok) => { const s = document.createElement("script"); s.src = "/data/saudi-arabia/media.js"; s.onload = s.onerror = ok; document.head.append(s); });
+const mediaReady = new Promise((ok) => { const s = document.createElement("script"); s.src = "/data/saudi-arabia/media.js?h=" + Math.floor(Date.now() / 36e5); s.onload = s.onerror = ok; document.head.append(s); });
 let spotsP = null;
 function loadSpots() { return spotsP = spotsP || api("spots").then((d) => { SPOTS = d.spots; }).catch((e) => { spotsP = null; throw e; }); }
 // same rule as the video tool: owner and visitor photos, public domain, CC BY and CC BY-SA

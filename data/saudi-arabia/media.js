@@ -1129,20 +1129,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   },
   {
-   "src": "assets/photos/wadi-disah/u2.webp",
-   "thumb": "assets/photos/wadi-disah/u2-sm.webp",
-   "credit": "Shared by site owner",
-   "license": "",
-   "page": ""
-  },
-  {
-   "src": "assets/photos/wadi-disah/u3.webp",
-   "thumb": "assets/photos/wadi-disah/u3-sm.webp",
-   "credit": "Shared by site owner",
-   "license": "",
-   "page": ""
-  },
-  {
    "src": "assets/photos/wadi-disah/u4.webp",
    "thumb": "assets/photos/wadi-disah/u4-sm.webp",
    "credit": "Shared by site owner",
