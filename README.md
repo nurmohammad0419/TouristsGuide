@@ -59,7 +59,7 @@ js/app.js               router (History API, clean paths), search, maps, lightbo
 i18n/en.js, i18n/ar.js   interface text (English, Arabic)
 i18n/text/              translated country text (source for /ar/ pages)
 data/<country>/en.js    all content for that country (English)
-data/<country>/media.js photos for each spot (Wikimedia Commons)
+data/<country>/media.js photos for each spot (Wikimedia Commons, NASA, Copernicus Sentinel-2 satellite views)
 data/<country>/plan.js  Trip Planner rules (optional)
 assets/photos/<spot-id>/  downloaded photos + -sm thumbnails
 tools/build.js          SSG build: generates dist/ (every page as real static HTML)

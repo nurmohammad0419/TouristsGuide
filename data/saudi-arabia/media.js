@@ -4324,6 +4324,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Prof. Mortel",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/43714545@N06/50225204356"
+  },
+  {
+   "src": "assets/photos/harrat-khaybar-volcanoes/1.webp",
+   "thumb": "assets/photos/harrat-khaybar-volcanoes/1-sm.webp",
+   "credit": "NASA, International Space Station (2008), cropped",
+   "license": "Public domain",
+   "page": "https://images.nasa.gov/details/iss016e034524"
   }
  ],
  "alula-oasis-trail": [
@@ -4575,6 +4582,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Ali Lajami",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/199903594@N07/53683334937"
+  },
+  {
+   "src": "assets/photos/ummahat-islands-resorts/1.webp",
+   "thumb": "assets/photos/ummahat-islands-resorts/1-sm.webp",
+   "credit": "NASA, International Space Station (2021), cropped",
+   "license": "Public domain",
+   "page": "https://images.nasa.gov/details/iss066e091657"
   }
  ],
  "art-street-abha": [
@@ -4632,6 +4646,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Prof. Mortel",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/43714545@N06/50224748886"
+  },
+  {
+   "src": "assets/photos/great-nafud-desert/1.webp",
+   "thumb": "assets/photos/great-nafud-desert/1-sm.webp",
+   "credit": "NASA, International Space Station (2020), cropped",
+   "license": "Public domain",
+   "page": "https://images.nasa.gov/details/iss064e006308"
   }
  ],
  "qandal-mangrove-forest": [
@@ -5576,4 +5597,490 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://commons.wikimedia.org/wiki/File:2%D8%A8%D9%8A%D9%88%D8%AA_%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D8%B3%D8%A9.jpg"
   }
  ],
+ "sharma-beach-neom": [
+  {
+   "src": "assets/photos/sharma-beach-neom/1.webp",
+   "thumb": "assets/photos/sharma-beach-neom/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=28.0&lng=35.19&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-11-30T00%3A00%3A00.000Z&toTime=2026-11-30T23%3A59%3A59.999Z"
+  }
+ ],
+ "sindalah-island": [
+  {
+   "src": "assets/photos/sindalah-island/1.webp",
+   "thumb": "assets/photos/sindalah-island/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=28.047&lng=34.713&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-11-30T00%3A00%3A00.000Z&toTime=2026-11-30T23%3A59%3A59.999Z"
+  }
+ ],
+ "amaala-triple-bay": [
+  {
+   "src": "assets/photos/amaala-triple-bay/1.webp",
+   "thumb": "assets/photos/amaala-triple-bay/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.644&lng=36.225&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-08-09T00%3A00%3A00.000Z&toTime=2026-08-09T23%3A59%3A59.999Z"
+  }
+ ],
+ "oyster-island-yanbu": [
+  {
+   "src": "assets/photos/oyster-island-yanbu/1.webp",
+   "thumb": "assets/photos/oyster-island-yanbu/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=23.99&lng=38.2&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-05T00%3A00%3A00.000Z&toTime=2025-10-05T23%3A59%3A59.999Z"
+  }
+ ],
+ "mahd-al-dhahab-ancient-mine": [
+  {
+   "src": "assets/photos/mahd-al-dhahab-ancient-mine/1.webp",
+   "thumb": "assets/photos/mahd-al-dhahab-ancient-mine/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=23.504&lng=40.862&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-06-09T00%3A00%3A00.000Z&toTime=2025-06-09T23%3A59%3A59.999Z"
+  }
+ ],
+ "ras-qarayyah-port": [
+  {
+   "src": "assets/photos/ras-qarayyah-port/1.webp",
+   "thumb": "assets/photos/ras-qarayyah-port/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.931&lng=50.13&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-08-16T00%3A00%3A00.000Z&toTime=2026-08-16T23%3A59%3A59.999Z"
+  }
+ ],
+ "khor-al-udayd": [
+  {
+   "src": "assets/photos/khor-al-udayd/1.webp",
+   "thumb": "assets/photos/khor-al-udayd/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.61&lng=51.4&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-09-15T00%3A00%3A00.000Z&toTime=2026-09-15T23%3A59%3A59.999Z"
+  }
+ ],
+ "thaj-archaeological-city": [
+  {
+   "src": "assets/photos/thaj-archaeological-city/1.webp",
+   "thumb": "assets/photos/thaj-archaeological-city/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.872&lng=48.715&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-02-20T00%3A00%3A00.000Z&toTime=2026-02-20T23%3A59%3A59.999Z"
+  }
+ ],
+ "ras-mishab-port": [
+  {
+   "src": "assets/photos/ras-mishab-port/1.webp",
+   "thumb": "assets/photos/ras-mishab-port/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=28.11&lng=48.63&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-06-10T00%3A00%3A00.000Z&toTime=2026-06-10T23%3A59%3A59.999Z"
+  }
+ ],
+ "tandaha-dam": [
+  {
+   "src": "assets/photos/tandaha-dam/1.webp",
+   "thumb": "assets/photos/tandaha-dam/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=18.313&lng=42.88&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-09-29T00%3A00%3A00.000Z&toTime=2025-09-29T23%3A59%3A59.999Z"
+  }
+ ],
+ "king-fahad-dam-bisha": [
+  {
+   "src": "assets/photos/king-fahad-dam-bisha/1.webp",
+   "thumb": "assets/photos/king-fahad-dam-bisha/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=19.69&lng=42.489&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-05-12T00%3A00%3A00.000Z&toTime=2026-05-12T23%3A59%3A59.999Z"
+  }
+ ],
+ "kadambal-island": [
+  {
+   "src": "assets/photos/kadambal-island/1.webp",
+   "thumb": "assets/photos/kadambal-island/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=17.892&lng=41.69&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-26T00%3A00%3A00.000Z&toTime=2025-10-26T23%3A59%3A59.999Z"
+  }
+ ],
+ "wadi-al-rummah": [
+  {
+   "src": "assets/photos/wadi-al-rummah/1.webp",
+   "thumb": "assets/photos/wadi-al-rummah/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.19&lng=43.985&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-08-05T00%3A00%3A00.000Z&toTime=2025-08-05T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-hutaymah-crater": [
+  {
+   "src": "assets/photos/al-hutaymah-crater/1.webp",
+   "thumb": "assets/photos/al-hutaymah-crater/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.988&lng=42.247&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-08-08T00%3A00%3A00.000Z&toTime=2026-08-08T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-shanan-volcanic-villages": [
+  {
+   "src": "assets/photos/al-shanan-volcanic-villages/1.webp",
+   "thumb": "assets/photos/al-shanan-volcanic-villages/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=27.175&lng=42.444&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-22T00%3A00%3A00.000Z&toTime=2025-10-22T23%3A59%3A59.999Z"
+  }
+ ],
+ "ras-tarfah-site": [
+  {
+   "src": "assets/photos/ras-tarfah-site/1.webp",
+   "thumb": "assets/photos/ras-tarfah-site/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=17.04&lng=42.365&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-26T00%3A00%3A00.000Z&toTime=2025-10-26T23%3A59%3A59.999Z"
+  }
+ ],
+ "farasan-archaeological-cluster": [
+  {
+   "src": "assets/photos/farasan-archaeological-cluster/1.webp",
+   "thumb": "assets/photos/farasan-archaeological-cluster/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=16.72&lng=42.09&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-26T00%3A00%3A00.000Z&toTime=2025-10-26T23%3A59%3A59.999Z"
+  }
+ ],
+ "jabal-al-qahar": [
+  {
+   "src": "assets/photos/jabal-al-qahar/1.webp",
+   "thumb": "assets/photos/jabal-al-qahar/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=17.629&lng=42.913&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-01-01T00%3A00%3A00.000Z&toTime=2026-01-01T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-shuqaiq-beach": [
+  {
+   "src": "assets/photos/al-shuqaiq-beach/1.webp",
+   "thumb": "assets/photos/al-shuqaiq-beach/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=17.712&lng=42.008&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-26T00%3A00%3A00.000Z&toTime=2025-10-26T23%3A59%3A59.999Z"
+  }
+ ],
+ "harrat-kishb-volcanic-field": [
+  {
+   "src": "assets/photos/harrat-kishb-volcanic-field/1.webp",
+   "thumb": "assets/photos/harrat-kishb-volcanic-field/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=22.917&lng=41.3&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-11-08T00%3A00%3A00.000Z&toTime=2025-11-08T23%3A59%3A59.999Z"
+  }
+ ],
+ "afif-volcanic-hills": [
+  {
+   "src": "assets/photos/afif-volcanic-hills/1.webp",
+   "thumb": "assets/photos/afif-volcanic-hills/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=23.676&lng=43.13&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-02-21T00%3A00%3A00.000Z&toTime=2026-02-21T23%3A59%3A59.999Z"
+  }
+ ],
+ "uruq-al-mundafin": [
+  {
+   "src": "assets/photos/uruq-al-mundafin/1.webp",
+   "thumb": "assets/photos/uruq-al-mundafin/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=18.438&lng=45.476&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-02-10T00%3A00%3A00.000Z&toTime=2026-02-10T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-amar-mine": [
+  {
+   "src": "assets/photos/al-amar-mine/1.webp",
+   "thumb": "assets/photos/al-amar-mine/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=23.781&lng=45.071&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-05-01T00%3A00%3A00.000Z&toTime=2026-05-01T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-ghat-escarpment-landmarks": [
+  {
+   "src": "assets/photos/al-ghat-escarpment-landmarks/1.webp",
+   "thumb": "assets/photos/al-ghat-escarpment-landmarks/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.025&lng=44.95&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-10-18T00%3A00%3A00.000Z&toTime=2026-10-18T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-ghat-national-park": [
+  {
+   "src": "assets/photos/al-ghat-national-park/1.webp",
+   "thumb": "assets/photos/al-ghat-national-park/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.962&lng=45.035&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-10-18T00%3A00%3A00.000Z&toTime=2026-10-18T23%3A59%3A59.999Z"
+  }
+ ],
+ "jabal-qatan-stone-structures": [
+  {
+   "src": "assets/photos/jabal-qatan-stone-structures/1.webp",
+   "thumb": "assets/photos/jabal-qatan-stone-structures/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.01&lng=42.33&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-11-21T00%3A00%3A00.000Z&toTime=2026-11-21T23%3A59%3A59.999Z"
+  }
+ ],
+ "wadi-al-janabeen-dam-park": [
+  {
+   "src": "assets/photos/wadi-al-janabeen-dam-park/1.webp",
+   "thumb": "assets/photos/wadi-al-janabeen-dam-park/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=19.902&lng=41.712&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-04-02T00%3A00%3A00.000Z&toTime=2026-04-02T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-hariq-dam": [
+  {
+   "src": "assets/photos/al-hariq-dam/1.webp",
+   "thumb": "assets/photos/al-hariq-dam/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=23.665&lng=46.43&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-01-29T00%3A00%3A00.000Z&toTime=2026-01-29T23%3A59%3A59.999Z"
+  }
+ ],
+ "abqaiq-oil-field": [
+  {
+   "src": "assets/photos/abqaiq-oil-field/1.webp",
+   "thumb": "assets/photos/abqaiq-oil-field/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.936&lng=49.671&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-09-28T00%3A00%3A00.000Z&toTime=2026-09-28T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-wajh-old-town": [
+  {
+   "src": "assets/photos/al-wajh-old-town/1.webp",
+   "thumb": "assets/photos/al-wajh-old-town/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.232&lng=36.46&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-08-09T00%3A00%3A00.000Z&toTime=2026-08-09T23%3A59%3A59.999Z"
+  }
+ ],
+ "silver-sands-jeddah": [
+  {
+   "src": "assets/photos/silver-sands-jeddah/1.webp",
+   "thumb": "assets/photos/silver-sands-jeddah/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=21.773&lng=39.06&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-11-01T00%3A00%3A00.000Z&toTime=2026-11-01T23%3A59%3A59.999Z"
+  }
+ ],
+ "salwa-border-crossing": [
+  {
+   "src": "assets/photos/salwa-border-crossing/1.webp",
+   "thumb": "assets/photos/salwa-border-crossing/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.741&lng=50.757&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-11-29T00%3A00%3A00.000Z&toTime=2025-11-29T23%3A59%3A59.999Z"
+  }
+ ],
+ "yanbu-al-nakhl-oasis-forts": [
+  {
+   "src": "assets/photos/yanbu-al-nakhl-oasis-forts/1.webp",
+   "thumb": "assets/photos/yanbu-al-nakhl-oasis-forts/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.317&lng=38.433&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-05T00%3A00%3A00.000Z&toTime=2025-10-05T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-hait-fadak": [
+  {
+   "src": "assets/photos/al-hait-fadak/1.webp",
+   "thumb": "assets/photos/al-hait-fadak/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.986&lng=40.472&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-05-17T00%3A00%3A00.000Z&toTime=2026-05-17T23%3A59%3A59.999Z"
+  }
+ ],
+ "aqdah-valley": [
+  {
+   "src": "assets/photos/aqdah-valley/1.webp",
+   "thumb": "assets/photos/aqdah-valley/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=27.516&lng=41.601&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-06-24T00%3A00%3A00.000Z&toTime=2026-06-24T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-samra-park": [
+  {
+   "src": "assets/photos/al-samra-park/1.webp",
+   "thumb": "assets/photos/al-samra-park/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=27.522&lng=41.723&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-06-24T00%3A00%3A00.000Z&toTime=2026-06-24T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-bad-settlement-ruins": [
+  {
+   "src": "assets/photos/al-bad-settlement-ruins/1.webp",
+   "thumb": "assets/photos/al-bad-settlement-ruins/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=28.48&lng=35.01&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-11-30T00%3A00%3A00.000Z&toTime=2026-11-30T23%3A59%3A59.999Z"
+  }
+ ],
+ "bada-oasis-sites": [
+  {
+   "src": "assets/photos/bada-oasis-sites/1.webp",
+   "thumb": "assets/photos/bada-oasis-sites/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.845&lng=36.917&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-08-09T00%3A00%3A00.000Z&toTime=2026-08-09T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-shaq-canyon": [
+  {
+   "src": "assets/photos/al-shaq-canyon/1.webp",
+   "thumb": "assets/photos/al-shaq-canyon/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=28.064&lng=35.912&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-07-27T00%3A00%3A00.000Z&toTime=2025-07-27T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-sirrayn-archaeological-port": [
+  {
+   "src": "assets/photos/al-sirrayn-archaeological-port/1.webp",
+   "thumb": "assets/photos/al-sirrayn-archaeological-port/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=19.901&lng=40.558&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-27T00%3A00%3A00.000Z&toTime=2025-10-27T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-shuaibah-historic-port": [
+  {
+   "src": "assets/photos/al-shuaibah-historic-port/1.webp",
+   "thumb": "assets/photos/al-shuaibah-historic-port/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=20.689&lng=39.53&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-27T00%3A00%3A00.000Z&toTime=2025-10-27T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-qunfudhah-historic-port": [
+  {
+   "src": "assets/photos/al-qunfudhah-historic-port/1.webp",
+   "thumb": "assets/photos/al-qunfudhah-historic-port/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=19.126&lng=41.079&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-05-02T00%3A00%3A00.000Z&toTime=2026-05-02T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-jar-archaeological-port": [
+  {
+   "src": "assets/photos/al-jar-archaeological-port/1.webp",
+   "thumb": "assets/photos/al-jar-archaeological-port/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=23.651&lng=38.519&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-05T00%3A00%3A00.000Z&toTime=2025-10-05T23%3A59%3A59.999Z"
+  }
+ ],
+ "north-riyadh-geopark": [
+  {
+   "src": "assets/photos/north-riyadh-geopark/1.webp",
+   "thumb": "assets/photos/north-riyadh-geopark/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.151&lng=45.951&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-07-15T00%3A00%3A00.000Z&toTime=2025-07-15T23%3A59%3A59.999Z"
+  }
+ ],
+ "huraymila-national-park": [
+  {
+   "src": "assets/photos/huraymila-national-park/1.webp",
+   "thumb": "assets/photos/huraymila-national-park/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.066&lng=46.052&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-07-18T00%3A00%3A00.000Z&toTime=2025-07-18T23%3A59%3A59.999Z"
+  }
+ ],
+ "red-sand-dunes-muzahmiyya": [
+  {
+   "src": "assets/photos/red-sand-dunes-muzahmiyya/1.webp",
+   "thumb": "assets/photos/red-sand-dunes-muzahmiyya/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.365&lng=46.361&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-01-29T00%3A00%3A00.000Z&toTime=2026-01-29T23%3A59%3A59.999Z"
+  }
+ ],
+ "rawdat-al-khararah": [
+  {
+   "src": "assets/photos/rawdat-al-khararah/1.webp",
+   "thumb": "assets/photos/rawdat-al-khararah/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.407&lng=46.246&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-07-18T00%3A00%3A00.000Z&toTime=2025-07-18T23%3A59%3A59.999Z"
+  }
+ ],
+ "ash-shuara-jabal-thahlan": [
+  {
+   "src": "assets/photos/ash-shuara-jabal-thahlan/1.webp",
+   "thumb": "assets/photos/ash-shuara-jabal-thahlan/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.218&lng=44.124&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-08-05T00%3A00%3A00.000Z&toTime=2026-08-05T23%3A59%3A59.999Z"
+  }
+ ],
+ "wadi-mawan-canyon": [
+  {
+   "src": "assets/photos/wadi-mawan-canyon/1.webp",
+   "thumb": "assets/photos/wadi-mawan-canyon/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=23.91&lng=46.942&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-01-29T00%3A00%3A00.000Z&toTime=2026-01-29T23%3A59%3A59.999Z"
+  }
+ ],
+ "ibex-reserve-hotat": [
+  {
+   "src": "assets/photos/ibex-reserve-hotat/1.webp",
+   "thumb": "assets/photos/ibex-reserve-hotat/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=23.422&lng=46.497&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-07-23T00%3A00%3A00.000Z&toTime=2025-07-23T23%3A59%3A59.999Z"
+  }
+ ],
+ "al-awshaziyah-salt-lake": [
+  {
+   "src": "assets/photos/al-awshaziyah-salt-lake/1.webp",
+   "thumb": "assets/photos/al-awshaziyah-salt-lake/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.05&lng=44.14&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-07-26T00%3A00%3A00.000Z&toTime=2026-07-26T23%3A59%3A59.999Z"
+  }
+ ],
+ "ras-tanura-heritage": [
+  {
+   "src": "assets/photos/ras-tanura-heritage/1.webp",
+   "thumb": "assets/photos/ras-tanura-heritage/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.69&lng=50.09&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-02-22T00%3A00%3A00.000Z&toTime=2026-02-22T23%3A59%3A59.999Z"
+  }
+ ],
+ "mount-ayr": [
+  {
+   "src": "assets/photos/mount-ayr/1.webp",
+   "thumb": "assets/photos/mount-ayr/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.374&lng=39.582&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-11-26T00%3A00%3A00.000Z&toTime=2026-11-26T23%3A59%3A59.999Z"
+  }
+ ],
+ "moses-altar": [
+  {
+   "src": "assets/photos/moses-altar/1.webp",
+   "thumb": "assets/photos/moses-altar/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=28.585&lng=35.379&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-07-13T00%3A00%3A00.000Z&toTime=2025-07-13T23%3A59%3A59.999Z"
+  }
+ ]
 } });
