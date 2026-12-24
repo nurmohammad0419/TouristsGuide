@@ -1727,7 +1727,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Original fort walls and courtyard', 'Underground galleries', 'Coins Museum included in the ticket'],
       hours: { summary: 'Daily 10:00 – 20:00', details: [], note: 'Newly reopened; check for changes before you go.' },
       tickets: { required: true, price: 'AED 25, including the nearby Coins Museum', how: ['Buy at the entrance or through Dubai Culture.'], links: [{ label: 'Dubai Culture', url: 'https://dubaiculture.gov.ae/en' }] },
-      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Fahidi Street, Bur Dubai.', transport: 'Dubai Metro Green Line: Sharaf DG or Al Ghubaiba station, about 10 minutes on foot.' },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Fahidi Street, Bur Dubai.', transport: 'Dubai Metro Green Line: Al Fahidi (also signed Sharaf DG) or Al Ghubaiba station, about 10 minutes on foot.' },
       bestTime: 'November – March', duration: '1–1.5 hours',
       dress: 'Modest clothing: shoulders and knees covered.',
       tips: ['Walk on to the Al Fahidi quarter, the Textile Souk and the abra station, all within ten minutes.']
@@ -1748,7 +1748,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Wind towers', 'Part of the old city wall', 'Cultural breakfasts and lunches', 'Coffee Museum and Coins Museum'],
       hours: { summary: 'Daily 7:00 – 20:00; shops and museums keep their own hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Centre for Cultural Understanding', url: 'https://cultures.ae/' }] },
-      gettingThere: { airport: 'Dubai International (DXB)', road: 'Bur Dubai, on the Creek beside Al Seef.', transport: 'Dubai Metro Green Line: Sharaf DG station, about 10 minutes on foot.' },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Bur Dubai, on the Creek beside Al Seef.', transport: 'Dubai Metro Green Line: Al Fahidi (also signed Sharaf DG) station, about 10 minutes on foot.' },
       bestTime: 'November – March', duration: '1.5 hours',
       dress: 'Modest clothing: shoulders and knees covered.',
       tips: ['Come early in the morning for empty lanes and soft light.', 'Book cultural meals ahead; they cost about AED 130–160.']
@@ -1769,7 +1769,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Live roasting and brewing', 'Antique grinders and pots'],
       hours: { summary: 'Sunday – Thursday 9:00 – 17:00; closed Friday', details: [], note: 'Saturday opening is unclear. Call +971 4 353 8777.' },
       tickets: { required: 'partial', price: 'Free, or about AED 10 with samples (sources differ)', how: ['Pay at the door if asked.'], links: [{ label: 'Official site', url: 'https://coffeemuseum.ae/' }] },
-      gettingThere: { airport: 'Dubai International (DXB)', road: 'Inside the Al Fahidi Historical Neighbourhood.', transport: 'Dubai Metro Green Line: Sharaf DG station, about 10 minutes on foot.' },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Inside the Al Fahidi Historical Neighbourhood.', transport: 'Dubai Metro Green Line: Al Fahidi (also signed Sharaf DG) station, about 10 minutes on foot.' },
       bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '30–45 minutes',
       dress: 'Modest clothing: shoulders and knees covered.',
       tips: ['Good gift shop for beans and pots.']
@@ -1790,7 +1790,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Early Islamic coins', 'Money used in the Gulf before the dirham'],
       hours: { summary: 'Check at Al Fahidi Fort Museum', details: [], note: '' },
       tickets: { required: true, price: 'Included in the AED 25 fort ticket', how: ['Buy the ticket at Al Fahidi Fort Museum.'], links: [{ label: 'Dubai Culture', url: 'https://dubaiculture.gov.ae/en' }] },
-      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Fahidi Historical Neighbourhood, near the Diwan Mosque.', transport: 'Dubai Metro Green Line: Sharaf DG station, about 10 minutes on foot.' },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Fahidi Historical Neighbourhood, near the Diwan Mosque.', transport: 'Dubai Metro Green Line: Al Fahidi (also signed Sharaf DG) station, about 10 minutes on foot.' },
       bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '30 minutes',
       dress: 'Modest clothing: shoulders and knees covered.',
       tips: ['Visit on the same day as the fort to use one ticket.']
@@ -1899,7 +1899,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Union House', 'Giant flagpole', 'Rulers\' personal belongings and passports'],
       hours: { summary: 'Daily 10:00 – 20:00; last entry 19:00', details: [], note: '' },
       tickets: { required: true, price: 'AED 25 adults, AED 10 students', how: ['Buy online or at the door.'], links: [{ label: 'Official site', url: 'https://etihadmuseum.dubaiculture.gov.ae/en' }] },
-      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah Street at 2nd December Street.', transport: 'Dubai Metro Red Line: Max station, then a short taxi ride.' },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah Street at 2nd December Street.', transport: 'Dubai Metro Red Line: Max station (formerly Al Jafiliya), then a short taxi ride.' },
       bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5 hours',
       dress: 'Modest clothing: shoulders and knees covered.',
       tips: ['Free tours usually run in the afternoon.', 'Jumeirah Mosque is about 10 minutes\' walk away.']
@@ -2246,7 +2246,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Glass floor at 150 metres', 'Two contrasting views'],
       hours: { summary: 'Daily 8:00 – 21:00', details: [], note: '' },
       tickets: { required: true, price: 'AED 50 adults, AED 20 children aged 3–12; under 3s free', how: ['Buy online or at the entrance.'], links: [{ label: 'Official site', url: 'https://www.dubaiframe.ae/en' }] },
-      gettingThere: { airport: 'Dubai International (DXB)', road: 'Zabeel Park, Gate 4. Free parking.', transport: 'Dubai Metro Red Line: Max or Al Jafiliya station, then a short taxi ride.' },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Zabeel Park, Gate 4. Free parking.', transport: 'Dubai Metro Red Line: Max station (formerly Al Jafiliya), then a short taxi ride.' },
       bestTime: 'Early morning or an hour before sunset', duration: '1–1.5 hours',
       dress: 'Casual and comfortable.',
       tips: ['Excellent value compared with the taller decks.', 'Dubai Garden Glow is in the same park.']
@@ -2565,6 +2565,1171 @@ TG.registerCountry('uae', 'en', {
       bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5–2 hours',
       dress: 'Smart casual.',
       tips: ['The tour has stairs and is not suitable for wheelchairs.']
+    },
+    {
+      id: 'global-village-dubai', name: 'Global Village', nativeName: 'القرية العالمية',
+      region: 'dubai', city: 'Dubailand', categories: ['entertainment', 'shopping'], featured: true,
+      coords: [25.0688, 55.3068], wiki: 'https://en.wikipedia.org/wiki/Global_Village_(Dubai)',
+      tagline: 'Shop and eat your way around the world in one winter evening.',
+      overview: [
+        'Every winter dozens of country pavilions open here, selling honey from Yemen, carpets from Iran, crafts from Africa and sweets from Türkiye. Around them are street food stalls, stage shows and a funfair.',
+        'It is cheap to enter, loud, colourful and loved by local families.'
+      ],
+      history: [
+        'It began in 1997 as a row of kiosks on the Creek and moved to its present site in 2005. Season 31 opened on 14 October 2026 and runs until May 2027.'
+      ],
+      religious: null,
+      highlights: ['Country pavilions', 'Street food', 'Fireworks on selected nights', 'Carnival rides'],
+      hours: { summary: 'Season only: Sunday – Wednesday 16:00 – midnight; Thursday – Saturday 16:00 – 1:00', details: ['Tuesdays are for families, couples and women, except on public holidays'], note: 'Closed in summer.' },
+      tickets: { required: true, price: 'AED 25 (Monday – Thursday) or AED 30 (any day); under 3s and over 65s free', how: ['Buy in the app, online or at the gate; the price is the same.'], links: [{ label: 'Official site', url: 'https://www.globalvillage.ae/en' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Sheikh Mohammed bin Zayed Road (E311), exit 37. Free and paid parking.', transport: 'RTA buses run from several metro stations in season; check the route on the RTA site.' },
+      bestTime: 'Weekday evenings, November – March', duration: '4 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Bargain at the stalls; first prices are high.', 'Leave before the closing rush or expect a long queue out of the car park.']
+    },
+    {
+      id: 'dubai-miracle-garden', name: 'Dubai Miracle Garden', nativeName: 'دبي ميراكل جاردن',
+      region: 'dubai', city: 'Dubailand', categories: ['entertainment', 'nature'], featured: true,
+      coords: [25.0597, 55.2446], wiki: 'https://en.wikipedia.org/wiki/Dubai_Miracle_Garden',
+      tagline: 'Millions of flowers shaped into castles, hearts and an A380.',
+      overview: [
+        'A garden of 72,000 square metres where flowers cover houses, giant animals and a full-size Emirates A380. New designs appear every season.',
+        'It opens only in the cooler months.'
+      ],
+      history: [
+        'It opened on Valentine\'s Day 2013. Season 15 started on 8 October 2026 and is due to run until the end of May 2027.'
+      ],
+      religious: null,
+      highlights: ['Emirates A380 covered in flowers', 'Heart tunnel', 'Floating lady'],
+      hours: { summary: 'Season only: daily 9:00 – 21:00; last entry 20:30', details: [], note: '' },
+      tickets: { required: true, price: 'AED 100 adults, AED 80 children aged 3–12, plus 5% VAT', how: ['Buy online. A combined ticket with the Butterfly Garden saves money.'], links: [{ label: 'Official site', url: 'https://www.dubaimiraclegarden.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Barsha South 3. Parking on site.', transport: 'Metro to Mall of the Emirates, then bus 105 in season, or a 10–15 minute taxi ride.' },
+      bestTime: 'December – March, late afternoon', duration: '2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Come near opening time for photos without crowds.']
+    },
+    {
+      id: 'dubai-butterfly-garden', name: 'Dubai Butterfly Garden', nativeName: 'حديقة الفراشات دبي',
+      region: 'dubai', city: 'Dubailand', categories: ['nature', 'entertainment'],
+      coords: [25.0621, 55.2463], wiki: 'https://en.wikipedia.org/wiki/Dubai_Butterfly_Garden',
+      tagline: 'Thousands of butterflies in cool indoor domes, all year.',
+      overview: [
+        'Butterflies of dozens of species fly free in a set of climate-controlled domes and often land on visitors.',
+        'It is right beside the Miracle Garden and, unlike it, stays open in summer.'
+      ],
+      history: [
+        'It opened in 2015 as the first indoor butterfly garden in the region.'
+      ],
+      religious: null,
+      highlights: ['Walk-through domes', 'Butterfly museum'],
+      hours: { summary: 'Daily 9:00 – 18:00; last entry 30 minutes before closing', details: [], note: '' },
+      tickets: { required: true, price: 'AED 70 adults, AED 50 children, plus 5% VAT', how: ['Buy online or at the door.'], links: [{ label: 'Official site', url: 'https://www.dubaimiraclegarden.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Barsha South 3, beside the Miracle Garden.', transport: 'Metro to Mall of the Emirates, then taxi.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Bright colours attract the butterflies.',
+      tips: ['Do not touch their wings; let them come to you.']
+    },
+    {
+      id: 'dubai-garden-glow', name: 'Dubai Garden Glow', nativeName: 'دبي جاردن جلو',
+      region: 'dubai', city: 'Zabeel', categories: ['entertainment'],
+      coords: [25.229, 55.2961], wiki: 'https://en.wikipedia.org/wiki/Dubai_Garden_Glow',
+      tagline: 'Giant lit sculptures and roaring dinosaurs in Zabeel Park.',
+      overview: [
+        'Glowing animals, flowers and landmarks light up after dark, beside a dinosaur park with moving, roaring models.',
+        'In 2026 it is inside Zabeel Park at Gate 3, right next to the Dubai Frame.'
+      ],
+      history: [
+        'It opened in 2015 and was rebuilt with new themes each season.'
+      ],
+      religious: null,
+      highlights: ['Fantasy Park lights', 'Moving dinosaurs'],
+      hours: { summary: 'Daily 15:00 – 21:00', details: [], note: '' },
+      tickets: { required: true, price: 'About AED 73.50 for both parks', how: ['Buy online or at the gate.'], links: [{ label: 'Official site', url: 'https://dubaigardenglow.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Zabeel Park, Gate 3.', transport: 'Dubai Metro Red Line: Max station.' },
+      bestTime: 'After sunset', duration: '1.5–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Do the Dubai Frame at sunset and then walk here.']
+    },
+    {
+      id: 'dubai-safari-park', name: 'Dubai Safari Park', nativeName: 'دبي سفاري بارك',
+      region: 'dubai', city: 'Al Warqa', categories: ['nature', 'entertainment'], featured: true,
+      coords: [25.1793, 55.4516], wiki: 'https://en.wikipedia.org/wiki/Dubai_Safari_Park',
+      tagline: 'More than 3,000 animals and a drive-through safari.',
+      overview: [
+        'Six zones across 119 hectares recreate African savannah, Asian forest and Arabian desert, with daily talks, a children\'s farm and a guided safari in a closed vehicle.',
+        'Lions, elephants, giraffes and hippos live here alongside rare Arabian animals.'
+      ],
+      history: [
+        'The park opened in December 2017 and took in the animals of the old Dubai Zoo in Jumeirah, which had closed that year.'
+      ],
+      religious: null,
+      highlights: ['Explorer Safari Tour', 'African Village', 'Arabian desert animals'],
+      hours: { summary: 'Season only (since 12 October 2026): daily 9:00 – 18:00; last entry 17:00', details: [], note: 'Closed in the hottest months.' },
+      tickets: { required: true, price: 'AED 50; AED 117 with the 35-minute safari tour; under 3s free', how: ['Buy online.'], links: [{ label: 'Official site', url: 'https://dubaisafari.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Warqa 5, off the E311. Parking on site.', transport: 'Car or taxi; no metro station nearby.' },
+      bestTime: 'Morning, November – March', duration: '4 hours',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Take the safari tour first; the last one leaves in mid-afternoon.']
+    },
+    {
+      id: 'img-worlds-of-adventure', name: 'IMG Worlds of Adventure', nativeName: 'آي إم جي عالم من المغامرات',
+      region: 'dubai', city: 'Dubailand', categories: ['entertainment'],
+      coords: [25.0814, 55.3181], wiki: 'https://en.wikipedia.org/wiki/IMG_Worlds_of_Adventure',
+      tagline: 'Marvel heroes, cartoon stars and dinosaurs under one roof.',
+      overview: [
+        'One of the biggest indoor theme parks in the world, with zones for Marvel, Cartoon Network and the Lost Valley, where a roller coaster shoots out through the wall into the desert.',
+        'It is fully air-conditioned.'
+      ],
+      history: [
+        'It opened in August 2016.'
+      ],
+      religious: null,
+      highlights: ['Velociraptor coaster', 'Marvel zone', 'Dinosaur boat ride'],
+      hours: { summary: 'Sunday – Thursday 12:00 – 22:00; Friday – Saturday 12:00 – 23:00', details: [], note: '' },
+      tickets: { required: true, price: 'AED 365', how: ['Buy online; look for resident and family offers.'], links: [{ label: 'Official site', url: 'https://imgworlds.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Sheikh Mohammed bin Zayed Road (E311), next to Global Village. Free parking.', transport: 'Car or taxi; no metro station nearby.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '5–6 hours',
+      dress: 'Comfortable clothes and closed shoes. Loose items must be stored on the big rides.',
+      tips: ['Ride limits depend on height, not age.', 'Weekdays have short queues.']
+    },
+    {
+      id: 'motiongate-dubai', name: 'Motiongate Dubai', nativeName: 'موشنجيت دبي',
+      region: 'dubai', city: 'Dubai Parks and Resorts', categories: ['entertainment'],
+      coords: [24.9217, 55.0029], wiki: 'https://en.wikipedia.org/wiki/Motiongate_Dubai',
+      tagline: 'Step into the films: 27 rides from Hollywood studios.',
+      overview: [
+        'Rides and shows based on films by DreamWorks, Lionsgate and Columbia Pictures, plus a gentle Smurfs Village for small children.',
+        'The DreamWorks area is indoors; the big coasters are outside.'
+      ],
+      history: [
+        'It opened in December 2016. After a closure in 2026 it reopened in October 2026.'
+      ],
+      religious: null,
+      highlights: ['John Wick: Open Contract coaster', 'DreamWorks indoor zone', 'Smurfs Village'],
+      hours: { summary: 'December 2026: Sunday – Thursday 11:00 – 20:00; Friday – Saturday 11:00 – 21:00', details: [], note: 'Check the park calendar for your date.' },
+      tickets: { required: true, price: 'Price depends on date', how: ['Buy online through the park site.'], links: [{ label: 'Official site', url: 'https://www.dubaiparksandresorts.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Dubai Parks and Resorts, Sheikh Zayed Road (E11), about 35 minutes south of Dubai Marina. Free parking.', transport: 'Bus DPR1 from Ibn Battuta metro station, or taxi.' },
+      bestTime: 'November – March', duration: '5 hours',
+      dress: 'Comfortable clothes and closed shoes. Loose items must be stored on the big rides.',
+      tips: ['Combine two parks on one ticket if you start early.']
+    },
+    {
+      id: 'legoland-dubai', name: 'Legoland Dubai & Water Park', nativeName: 'ليجولاند دبي',
+      region: 'dubai', city: 'Dubai Parks and Resorts', categories: ['entertainment'],
+      coords: [24.9188, 55.0122], wiki: 'https://en.wikipedia.org/wiki/Legoland_Dubai',
+      tagline: 'Sixty million bricks, made for children aged two to twelve.',
+      overview: [
+        'Gentle coasters, building tables and Miniland, a shaded model of Middle Eastern landmarks made of Lego, including the Burj Khalifa.',
+        'The water park next door lets children build their own raft. There is also a Legoland hotel.'
+      ],
+      history: [
+        'The parks opened in 2016–2017 as the first Legoland in the Middle East, and reopened on 7 October 2026 after a closure.'
+      ],
+      religious: null,
+      highlights: ['Miniland', 'Driving school', 'Build-a-raft river'],
+      hours: { summary: 'Theme park about 11:00 – 20:00; water park 10:00 – 17:30', details: [], note: 'Check the calendar for your date.' },
+      tickets: { required: true, price: 'AED 295 online for one park (AED 330 at the gate); AED 355 for both', how: ['Book at least a day ahead for the online price. Under 3s free.'], links: [{ label: 'Official site', url: 'https://www.legoland.com/dubai/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Dubai Parks and Resorts, Sheikh Zayed Road (E11), about 35 minutes south of Dubai Marina. Free parking.', transport: 'Bus DPR1 from Ibn Battuta metro station, or taxi.' },
+      bestTime: 'November – March', duration: '5–6 hours',
+      dress: 'Comfortable clothes and closed shoes. Loose items must be stored on the big rides.',
+      tips: ['Bring swimwear and a change of clothes for the splash areas.']
+    },
+    {
+      id: 'real-madrid-world', name: 'Real Madrid World', nativeName: 'ريال مدريد وورلد',
+      region: 'dubai', city: 'Dubai Parks and Resorts', categories: ['entertainment'],
+      coords: [24.9221, 55.0101], wiki: 'https://en.wikipedia.org/wiki/Real_Madrid_World',
+      tagline: 'The first theme park built around a football club.',
+      overview: [
+        'Coasters, skill games, a museum of trophies and shows celebrate the Spanish club.',
+        'It suits football fans and families; the rides are fewer than at Motiongate next door.'
+      ],
+      history: [
+        'It opened in April 2024 on the site of Bollywood Parks Dubai, which had closed in 2023.'
+      ],
+      religious: null,
+      highlights: ['Hala Madrid wooden coaster', 'Football skill zones', 'Club museum'],
+      hours: { summary: 'December 2026: Sunday – Thursday 12:00 – 21:00; Friday – Saturday 12:00 – 22:00', details: [], note: '' },
+      tickets: { required: true, price: 'From about AED 295 (indicative)', how: ['Buy online through Dubai Parks and Resorts.'], links: [{ label: 'Official site', url: 'https://www.dubaiparksandresorts.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Dubai Parks and Resorts, Sheikh Zayed Road (E11), about 35 minutes south of Dubai Marina. Free parking.', transport: 'Bus DPR1 from Ibn Battuta metro station, or taxi.' },
+      bestTime: 'November – March', duration: '3–4 hours',
+      dress: 'Comfortable clothes and closed shoes. Loose items must be stored on the big rides.',
+      tips: ['Older guides and maps still show Bollywood Parks here.']
+    },
+    {
+      id: 'wild-wadi-waterpark', name: 'Wild Wadi Waterpark', nativeName: 'حديقة وايلد وادي المائية',
+      region: 'dubai', city: 'Umm Suqeim', categories: ['entertainment'],
+      coords: [25.1396, 55.1894], wiki: 'https://en.wikipedia.org/wiki/Wild_Wadi_Water_Park',
+      tagline: 'Classic slides with a view of the Burj Al Arab.',
+      overview: [
+        'About 30 rides follow the story of Juha, a character from Arabian folk tales. The Jumeirah Sceirah drop slide reaches 80 km/h.',
+        'It is smaller than Aquaventure, which means less walking and often shorter queues.'
+      ],
+      history: [
+        'It opened in 1999 and was the city\'s first big water park.'
+      ],
+      religious: null,
+      highlights: ['Jumeirah Sceirah', 'Wave pool', 'Lazy river'],
+      hours: { summary: 'Daily 10:00 – 18:00; Saturday until 22:00', details: [], note: '' },
+      tickets: { required: true, price: 'From AED 199', how: ['Buy online.'], links: [{ label: 'Official site', url: 'https://www.wildwadi.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah Street, opposite the Burj Al Arab.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'October – May', duration: '4–5 hours',
+      dress: 'Swimwear and a towel. Modest swimwear, including burkinis, is welcome.',
+      tips: ['Some works were reported in this resort area in 2026; check that all rides are open.']
+    },
+    {
+      id: 'dubai-aquarium-underwater-zoo', name: 'Dubai Aquarium & Underwater Zoo', nativeName: 'دبي أكواريوم وحديقة الحيوانات المائية',
+      region: 'dubai', city: 'Downtown Dubai', categories: ['entertainment', 'nature'],
+      coords: [25.1977, 55.2788], wiki: 'https://en.wikipedia.org/wiki/Dubai_Aquarium_and_Underwater_Zoo',
+      tagline: 'Sharks and rays behind one of the world\'s biggest windows.',
+      overview: [
+        'A 10-million-litre tank in the middle of The Dubai Mall holds hundreds of sharks and rays. A ticket takes you through the tunnel and up to the zoo with penguins and a giant crocodile.',
+        'You can see the main window from the mall for free.'
+      ],
+      history: [
+        'It opened with the mall in November 2008.'
+      ],
+      religious: null,
+      highlights: ['48-metre tunnel', 'Penguin Cove', 'Shark dives and glass-bottom boat'],
+      hours: { summary: 'Daily, about 10:00 or 11:00 – 21:00; last entry 20:15', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Window free; tickets from AED 199', how: ['Buy online.'], links: [{ label: 'Official site', url: 'https://www.thedubaiaquarium.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Ground floor, The Dubai Mall.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then an air-conditioned walkway of about 15 minutes.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['If you have little time, the free view is still impressive.']
+    },
+    {
+      id: 'ski-dubai', name: 'Ski Dubai', nativeName: 'سكي دبي',
+      region: 'dubai', city: 'Al Barsha', categories: ['entertainment'], featured: true,
+      coords: [25.1174, 55.1981], wiki: 'https://en.wikipedia.org/wiki/Ski_Dubai',
+      tagline: 'Real snow, five slopes and penguins — inside a mall.',
+      overview: [
+        'Five runs, the longest 400 metres, are covered in real snow kept a few degrees below freezing. Beginners can take lessons.',
+        'The Snow Park has sledging, a chairlift ride and a daily penguin march.'
+      ],
+      history: [
+        'It opened in December 2005 as the first indoor ski slope in the Middle East.'
+      ],
+      religious: null,
+      highlights: ['Ski slopes and lessons', 'Penguin encounters', 'Snow Park for children'],
+      hours: { summary: 'From 10:00 on weekdays and 9:00 at weekends until late evening', details: [], note: '' },
+      tickets: { required: true, price: 'Two-hour slope pass AED 240; Snow Park from AED 249', how: ['Prices include warm clothing and equipment.'], links: [{ label: 'Official site', url: 'https://www.skidxb.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Inside Mall of the Emirates.', transport: 'Dubai Metro Red Line: Mall of the Emirates station, connected by walkway.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2–3 hours',
+      dress: 'Warm jackets and trousers are provided; bring gloves, socks and a hat.',
+      tips: ['Diners in the mall restaurants can watch the skiers for free.']
+    },
+    {
+      id: 'dubai-ice-rink', name: 'Dubai Ice Rink', nativeName: 'حلبة دبي للتزلج',
+      region: 'dubai', city: 'Downtown Dubai', categories: ['entertainment'],
+      coords: [25.1964, 55.2798], wiki: 'https://en.wikipedia.org/wiki/Dubai_Ice_Rink',
+      tagline: 'Olympic-size ice in the middle of the mall.',
+      overview: [
+        'Public sessions of 90 minutes run all day on the ground floor of The Dubai Mall, with skating aids for children and lessons for beginners.'
+      ],
+      history: [
+        'It opened with the mall in 2008 and is also used for shows and ice hockey.'
+      ],
+      religious: null,
+      highlights: ['Skate hire included', 'Penguin skating aids for children'],
+      hours: { summary: 'Daily sessions from 10:00 to 23:45', details: [], note: '' },
+      tickets: { required: true, price: 'About AED 130 by day, AED 150 in the evening', how: ['Buy online or at the rink.'], links: [{ label: 'Official site', url: 'https://www.dubaiicerink.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Ground floor, The Dubai Mall.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then an air-conditioned walkway of about 15 minutes.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5–2 hours',
+      dress: 'Long trousers and long socks; bring a jacket.',
+      tips: ['Children under 100 cm cannot skate.']
+    },
+    {
+      id: 'deep-dive-dubai', name: 'Deep Dive Dubai', nativeName: 'ديب دايف دبي',
+      region: 'dubai', city: 'Nad Al Sheba', categories: ['entertainment'],
+      coords: [25.1278, 55.2951], wiki: 'https://en.wikipedia.org/wiki/Deep_Dive_Dubai',
+      tagline: 'Swim through a sunken city in a 60-metre-deep pool.',
+      overview: [
+        'The world\'s deepest swimming pool for diving hides an abandoned city on its floor, with flats, a library and a garage to explore under water.',
+        'You do not have to be a diver: snorkelling and a guided walk on a shallow ledge are open to beginners.'
+      ],
+      history: [
+        'It opened in July 2021 and holds 14 million litres of fresh water.'
+      ],
+      religious: null,
+      highlights: ['Sunken city', 'Beginner dives with an instructor', 'Viewing windows in the café'],
+      hours: { summary: 'By booking', details: [], note: '' },
+      tickets: { required: true, price: 'Snorkelling AED 400; beginner scuba from about AED 1,800', how: ['Book online in advance.'], links: [{ label: 'Official site', url: 'https://www.deepdivedubai.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Nad Al Sheba 1, near Meydan.', transport: 'Car or taxi; no metro station nearby.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2–3 hours',
+      dress: 'Swimwear and a towel. Modest swimwear, including burkinis, is welcome.',
+      tips: ['Do not fly within the time your instructor advises after a scuba dive.']
+    },
+    {
+      id: 'aya-universe-wafi', name: 'AYA Universe', nativeName: 'آيا يونيفرس',
+      region: 'dubai', city: 'Umm Hurair', categories: ['entertainment', 'museums'],
+      coords: [25.2296, 55.3183],
+      tagline: 'Twelve glowing rooms at the edge of an invented galaxy.',
+      overview: [
+        'Mirrors, light, sound and touch-sensitive floors turn a series of rooms into rivers of stars, floating orbs and glowing gardens.',
+        'It is popular for photographs and a good way to spend a hot afternoon.'
+      ],
+      history: [
+        'It opened in late 2022 in Wafi City.'
+      ],
+      religious: null,
+      highlights: ['The River', 'Harmonia', 'Flora garden'],
+      hours: { summary: 'Sunday – Thursday 10:00 – 22:00; Friday – Saturday until midnight; last entry an hour before closing', details: [], note: '' },
+      tickets: { required: true, price: 'AED 135; under 3s free', how: ['Buy online or at the door.'], links: [{ label: 'Official site', url: 'https://www.aya-universe.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Level 1, Wafi City mall.', transport: 'Dubai Metro Green Line: Dubai Healthcare City station, 6 minutes on foot.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–1.5 hours',
+      dress: 'Trousers are best because of the mirrored floors.',
+      tips: ['Flashing lights may affect people with epilepsy.']
+    },
+    {
+      id: 'arte-museum-dubai', name: 'ARTE Museum Dubai', nativeName: 'آرتي ميوزيم دبي',
+      region: 'dubai', city: 'Downtown Dubai', categories: ['museums', 'entertainment'],
+      coords: [25.1975, 55.2792],
+      tagline: 'Waves, flowers and waterfalls made of light.',
+      overview: [
+        'This Korean digital art museum fills dark halls with moving images of nature, scent and music on the theme "Eternal Nature".',
+        'A tea bar projects flowers into your cup.'
+      ],
+      history: [
+        'It opened in The Dubai Mall in 2024 as a branch of the original museum on Jeju Island.'
+      ],
+      religious: null,
+      highlights: ['Giant wave room', 'Live drawing wall for children'],
+      hours: { summary: 'Daily 10:00 – midnight; last entry 23:00', details: [], note: '' },
+      tickets: { required: true, price: 'AED 149 adults, AED 79 children; often discounted', how: ['Check online offers first.'], links: [{ label: 'Official site', url: 'https://ae.artemuseum.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Level 2, The Dubai Mall.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then an air-conditioned walkway of about 15 minutes.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Late evenings are quietest.']
+    },
+    {
+      id: 'kite-beach', name: 'Kite Beach', nativeName: 'كايت بيتش',
+      region: 'dubai', city: 'Umm Suqeim', categories: ['coast'], featured: true,
+      coords: [25.163, 55.2067], wiki: 'https://en.wikipedia.org/wiki/Kite_Beach',
+      tagline: 'Free sand, food trucks and the Burj Al Arab on the horizon.',
+      overview: [
+        'More than two kilometres of clean public beach with a running track, volleyball nets, a skate park and well-loved burger and coffee stands.',
+        'Kitesurfers gather at the northern end when the wind is up.'
+      ],
+      history: [
+        'Kitesurfers gave the beach its name, and it was developed with paths and cafés in the 2010s.'
+      ],
+      religious: null,
+      highlights: ['Running track', 'Water sports', 'Sunset over the sea'],
+      hours: { summary: 'Always open; services in daytime and evening', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Umm Suqeim 1, off Jumeirah Street. Parking fills up at weekends.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'October – May', duration: '2–4 hours',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Swim between the flags.', 'Nearby Sunset Beach has lights for night swimming.']
+    },
+    {
+      id: 'al-mamzar-beach-park', name: 'Al Mamzar Beach Park', nativeName: 'حديقة شاطئ الممزر',
+      region: 'dubai', city: 'Al Mamzar', categories: ['coast', 'nature'],
+      coords: [25.3227, 55.3474], wiki: 'https://en.wikipedia.org/wiki/Al_Mamzar_Beach_Park',
+      tagline: 'Five quiet beaches and shady lawns near Sharjah.',
+      overview: [
+        'A peninsula park of 106 hectares with five beaches, three pools, palm trees, barbecue areas and chalets to hire by the day.',
+        'It is cheaper and calmer than the beaches further south.'
+      ],
+      history: [
+        'The municipality opened the park in 1994 between the open sea and the Mamzar lagoon.'
+      ],
+      religious: null,
+      highlights: ['Sheltered swimming', 'Picnic lawns', 'Women-only days'],
+      hours: { summary: 'Monday – Thursday 6:00 – 22:00; Friday – Sunday until 23:00', details: ['Monday and Wednesday are for women and children only'], note: '' },
+      tickets: { required: true, price: 'AED 5 per person or AED 30 per car', how: ['Pay at the gate.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Mamzar, on the border with Sharjah.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'October – May', duration: 'Half a day',
+      dress: 'Swimwear on the beach only; cover up when you leave the sand.',
+      tips: ['Men should avoid Mondays and Wednesdays.']
+    },
+    {
+      id: 'zabeel-park', name: 'Zabeel Park', nativeName: 'حديقة زعبيل',
+      region: 'dubai', city: 'Zabeel', categories: ['nature'],
+      coords: [25.2353, 55.2979], wiki: 'https://en.wikipedia.org/wiki/Zabeel_Park',
+      tagline: 'Forty-seven green hectares between the towers.',
+      overview: [
+        'A large lawn and lake park with jogging tracks, a skate park, barbecue areas and skyline views. The Dubai Frame and Garden Glow are inside its fence.'
+      ],
+      history: [
+        'It opened in 2005 on land from the old Zabeel palace area.'
+      ],
+      religious: null,
+      highlights: ['Boating lake', 'Skyline views', 'Weekend markets in winter'],
+      hours: { summary: 'Monday – Thursday 8:00 – 22:00; Friday – Sunday until 23:00', details: [], note: '' },
+      tickets: { required: true, price: 'AED 5; under 2s free', how: ['Pay at the gate.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Between Al Karama and Sheikh Zayed Road.', transport: 'Dubai Metro Red Line: Max station, 10 minutes on foot.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Bring a picnic; barbecues are allowed only in marked areas.']
+    },
+    {
+      id: 'dubai-creek-park', name: 'Creek Park & Dubai Dolphinarium', nativeName: 'حديقة الخور',
+      region: 'dubai', city: 'Umm Hurair', categories: ['nature', 'entertainment'],
+      coords: [25.2409, 55.3259], wiki: 'https://en.wikipedia.org/wiki/Creek_Park',
+      tagline: 'A long green riverbank for picnics and pedal bikes.',
+      overview: [
+        'The park follows the Creek for more than two kilometres with gardens, playgrounds and bike hire.',
+        'Children\'s City, a hands-on science museum, and the Dubai Dolphinarium are inside and have their own tickets.'
+      ],
+      history: [
+        'It opened in 1994 and was one of the first big parks in the city.'
+      ],
+      religious: null,
+      highlights: ['Creek views', 'Children\'s City', 'Botanical garden'],
+      hours: { summary: 'Monday – Thursday 8:00 – 22:00; Friday – Sunday until 23:00', details: ['Dolphinarium closed Tuesday'], note: '' },
+      tickets: { required: true, price: 'AED 5; Children\'s City AED 15 adults, AED 10 children', how: ['Pay at the gates. Free parking.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Umm Hurair 2, between Garhoud and Maktoum bridges.', transport: 'Dubai Metro Green Line: Dubai Healthcare City station, 10 minutes on foot.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Some galleries in Children\'s City are being renewed.']
+    },
+    {
+      id: 'mushrif-park', name: 'Mushrif National Park', nativeName: 'حديقة مشرف الوطنية',
+      region: 'dubai', city: 'Mushrif', categories: ['nature'],
+      coords: [25.216, 55.4607], wiki: 'https://en.wikipedia.org/wiki/Mushrif_Park',
+      tagline: 'Dubai\'s biggest forest, with trails and zip lines.',
+      overview: [
+        'Ghaf trees shade a 749-hectare natural park with a 9.7-km hiking trail, mountain-bike tracks, pools and horse riding.',
+        'Aventura, a treetop zip-line park, is a favourite with older children.'
+      ],
+      history: [
+        'Set up in 1974, it is one of the oldest parks in the city and protects the ghaf, the national tree of the UAE.'
+      ],
+      religious: null,
+      highlights: ['Hiking and mountain-bike trails', 'Aventura zip lines', 'Wild gazelles and birds'],
+      hours: { summary: 'Monday – Thursday 6:00 – 22:00; Friday – Sunday until 23:00', details: [], note: '' },
+      tickets: { required: true, price: 'AED 3 per person or AED 10 per car; activities extra', how: ['Pay at the gate.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Airport Road (D89), beyond Mirdif.', transport: 'Car or taxi; no metro station nearby.' },
+      bestTime: 'November – March', duration: '2–4 hours',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Start trails early; there is shade but it is still warm.']
+    },
+    {
+      id: 'quranic-park-dubai', name: 'Quranic Park', nativeName: 'الحديقة القرآنية',
+      region: 'dubai', city: 'Al Khawaneej', categories: ['religious', 'nature'],
+      coords: [25.2396, 55.4729], wiki: 'https://en.wikipedia.org/wiki/Quranic_Park',
+      tagline: 'Gardens grown from the plants named in the Qur\'an.',
+      overview: [
+        'Twelve orchards and a glass house grow plants mentioned in the Qur\'an and the Sunnah, such as fig, olive, pomegranate and date.',
+        'The Cave of Miracles tells stories of the prophets with light and sound, and a lake in the middle recalls the parting of the sea.'
+      ],
+      history: [
+        'Dubai Municipality opened the park in March 2019 to present the Islamic view of plants and healing to visitors of all backgrounds.'
+      ],
+      religious: ['The displays explain verses that mention plants, fruit and the miracles of the prophets. People of all faiths are welcome.'],
+      highlights: ['Glass House', 'Cave of Miracles', 'Lake and evening lights'],
+      hours: { summary: 'October – March daily 9:00 – 21:00', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Park free; Cave and Glass House AED 5 each', how: ['Pay by card or nol card.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Khawaneej 1.', transport: 'Car or taxi; no metro station nearby.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Come near sunset and stay for the lights.']
+    },
+    {
+      id: 'ras-al-khor-wildlife-sanctuary', name: 'Ras Al Khor Wildlife Sanctuary', nativeName: 'محمية رأس الخور للحياة الفطرية',
+      region: 'dubai', city: 'Ras Al Khor', categories: ['nature'],
+      coords: [25.1929, 55.3258], wiki: 'https://en.wikipedia.org/wiki/Ras_Al_Khor',
+      status: 'check',
+      notice: 'Dubai Municipality announced a temporary closure in July 2025 for a two-phase development, with the first phase due by the end of 2026. Its pages still show visiting hours, so call +971 4 221 5555 before you go.',
+      tagline: 'Pink flamingos with the Burj Khalifa behind them.',
+      overview: [
+        'Where the Creek ends, salt flats, lagoons and mangroves shelter thousands of birds in the middle of the city. Flamingos are the stars of the winter months.',
+        'Visitors watch from small wooden hides with telescopes.'
+      ],
+      history: [
+        'It has been protected since 1985 and became the first Ramsar wetland site in the UAE in 2007.'
+      ],
+      religious: null,
+      highlights: ['Greater flamingos', 'Bird hides'],
+      hours: { summary: 'If open: October – March 7:30 – 17:30; April – September 6:00 – 18:00', details: [], note: 'Only about 15 people may be in a hide at once.' },
+      tickets: { required: false, price: 'No fee published', how: ['Groups need a permit.'], links: [{ label: 'Dubai Municipality', url: 'https://www.dm.gov.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Ras Al Khor Road, near the E44.', transport: 'Car or taxi; no metro station nearby.' },
+      bestTime: 'Early morning at low tide, November – March', duration: '45 minutes',
+      dress: 'Casual and comfortable.',
+      tips: ['Bring binoculars and keep quiet in the hide.']
+    },
+    {
+      id: 'al-qudra-lakes', name: 'Al Qudra Lakes & Love Lake', nativeName: 'بحيرات القدرة وبحيرة الحب',
+      region: 'dubai', city: 'Al Qudra', categories: ['nature'], featured: true,
+      coords: [24.8348, 55.376], wiki: 'https://en.wikipedia.org/wiki/Al_Qudra_Lakes',
+      tagline: 'Desert lakes, sunrise birds and an 86-km cycle track.',
+      overview: [
+        'Man-made lakes among low dunes draw flamingos, ducks and eagles, and families come to picnic and camp.',
+        'Love Lake, a few minutes away, is shaped like two joined hearts. Cyclists use the smooth track that loops through the desert.'
+      ],
+      history: [
+        'The lakes were dug in the desert reserve of Saih Al Salam in the 2010s and soon attracted more than a hundred species of birds.'
+      ],
+      religious: null,
+      highlights: ['Sunrise and sunset over the water', 'Al Qudra cycle track', 'Love Lake'],
+      hours: { summary: 'Always open', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'About 45 minutes from Downtown by Al Qudra Road (D63).', transport: 'Car or taxi; arrange the return, because taxis are rare out there.' },
+      bestTime: 'November – March', duration: 'Half a day',
+      dress: 'Light, loose clothing, closed shoes, hat and sunscreen. Bring a warm layer for winter evenings.',
+      tips: ['Light barbecues in a container, not on the sand, and take your rubbish away.', 'Ordinary cars can use the packed sand tracks; stay off soft sand.']
+    },
+    {
+      id: 'al-marmoom-reserve', name: 'Al Marmoom Desert Conservation Reserve', nativeName: 'محمية المرموم الصحراوية',
+      region: 'dubai', city: 'Al Marmoom', categories: ['nature'],
+      coords: [24.743, 55.4046], wiki: 'https://en.wikipedia.org/wiki/Al_Marmoom_Desert_Conservation_Reserve',
+      tagline: 'Unfenced desert covering a tenth of Dubai.',
+      overview: [
+        'Oryx, gazelles and more than two hundred kinds of birds live in the largest unfenced reserve in the country. Al Qudra Lakes and a huge solar park lie within it.',
+        'Licensed companies offer camel rides, dune drives and overnight camps. In season you can watch camel racing nearby.'
+      ],
+      history: [
+        'It was announced as a reserve in 2018. Finds at Saruq Al Hadid, inside the area, show people worked metal here 3,000 years ago.'
+      ],
+      religious: null,
+      highlights: ['Arabian oryx', 'Camel racing at Al Marmoom track in winter', 'Stargazing'],
+      hours: { summary: 'Always open; activities by booking', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Free to enter; tours are paid', how: ['Use a licensed desert tour company.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'About 50 minutes south of Dubai by the D63 and E77.', transport: 'Car or taxi; no metro station nearby.' },
+      bestTime: 'November – March', duration: 'Half a day or overnight',
+      dress: 'Light, loose clothing, closed shoes, hat and sunscreen. Bring a warm layer for winter evenings.',
+      tips: ['Camel races are held on winter mornings and entry is free.']
+    },
+    {
+      id: 'dubai-desert-conservation-reserve', name: 'Dubai Desert Conservation Reserve', nativeName: 'محمية دبي الصحراوية',
+      region: 'dubai', city: 'Al Ain Road', categories: ['nature'], featured: true,
+      coords: [24.8621, 55.6465], wiki: 'https://en.wikipedia.org/wiki/Dubai_Desert_Conservation_Reserve',
+      tagline: 'The gentle way to see the desert and its wildlife.',
+      overview: [
+        'In this fenced reserve of 225 square kilometres you can see Arabian oryx, sand gazelles and foxes in natural dunes, without noisy dune bashing.',
+        'Only a few approved companies may bring visitors, on drives, camel walks and dinners under the stars.'
+      ],
+      history: [
+        'It was set up in 2002–2003 as the country\'s first national park, building on the reserve around Al Maha resort, where oryx were brought back to the wild.'
+      ],
+      religious: null,
+      highlights: ['Arabian oryx herds', 'Quiet dunes', 'Traditional camp dinners'],
+      hours: { summary: 'By guided tour only', details: [], note: '' },
+      tickets: { required: true, price: 'Tours from about AED 250 to well over AED 1,000', how: ['Book with an approved operator; hotel pick-up is usually included.'], links: [{ label: 'Official site', url: 'https://www.ddcr.org/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Off the Dubai–Al Ain road (E66), about 45–60 minutes from the city.', transport: 'Pick-up by the tour company.' },
+      bestTime: 'November – March', duration: 'Half a day',
+      dress: 'Light, loose clothing, closed shoes, hat and sunscreen. Bring a warm layer for winter evenings.',
+      tips: ['Ask whether the tour really goes into the reserve; many "desert safaris" use other land.']
+    },
+    {
+      id: 'hatta-dam', name: 'Hatta Dam & Kayaking', nativeName: 'سد حتا',
+      region: 'dubai', city: 'Hatta', categories: ['nature', 'entertainment'], featured: true,
+      coords: [24.7836, 56.1145], wiki: 'https://en.wikipedia.org/wiki/Hatta_Dam',
+      tagline: 'Green-blue water between bare red mountains.',
+      overview: [
+        'Paddle a kayak, pedal boat or water bike on a mountain lake 90 minutes from the skyscrapers. The dam wall is decorated with a huge mural of the country\'s founders.',
+        'You can also walk up to viewpoints or drive on to the wooden boardwalks at Leem Lake.'
+      ],
+      history: [
+        'The dam was built in the 1990s to supply water and power to the area. A pumped-storage hydropower station has been added above it.'
+      ],
+      religious: null,
+      highlights: ['Kayaking', 'Dam mural', 'Mountain views'],
+      hours: { summary: 'Kayak centre daily 7:00 – 21:00', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Dam free; single kayak AED 75, double AED 150', how: ['No booking needed for small groups.'], links: [{ label: 'Hatta Kayak', url: 'https://www.hattakayak.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Hatta is about 1 hour 30 minutes from central Dubai. Use a route that stays inside the UAE and does not pass through Oman.', transport: 'Car is best; there are daily buses from Dubai to Hatta and local buses between the sights.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Swimwear and a towel. Modest swimwear, including burkinis, is welcome.',
+      tips: ['Swimming in the lake is forbidden.', 'Arrive before 10:00 at weekends.']
+    },
+    {
+      id: 'hatta-heritage-village', name: 'Hatta Heritage Village & Watchtowers', nativeName: 'قرية حتا التراثية',
+      region: 'dubai', city: 'Hatta', categories: ['heritage'],
+      coords: [24.7959, 56.1192], wiki: 'https://en.wikipedia.org/wiki/Hatta_Heritage_Village',
+      tagline: 'A mountain village of stone, mud and palm.',
+      overview: [
+        'Around thirty restored houses, a mosque and a fort show how people lived in this valley, with displays on weapons, poetry and dates.',
+        'Two round towers on the hills above can be reached on foot and give a fine view of the palm gardens.'
+      ],
+      history: [
+        'The village is thought to go back several centuries. The Juma Mosque, from 1780, is the oldest building in Hatta, and the fort was built in 1896.'
+      ],
+      religious: null,
+      highlights: ['Hatta Fort', 'Juma Mosque of 1780', 'Two watchtowers'],
+      hours: { summary: 'Usually daytime; shorter on Friday', details: [], note: 'We could not find current official hours. Check locally.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Hatta is about 1 hour 30 minutes from central Dubai. Use a route that stays inside the UAE and does not pass through Oman.', transport: 'Car is best; there are daily buses from Dubai to Hatta and local buses between the sights.' },
+      bestTime: 'November – March', duration: '1–1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The Honeybee Garden (AED 50) and Hatta Hill Park are close by.']
+    },
+    {
+      id: 'hatta-wadi-hub', name: 'Hatta Wadi Hub', nativeName: 'حتا وادي هب',
+      region: 'dubai', city: 'Hatta', categories: ['entertainment', 'nature'],
+      coords: [24.814, 56.1599],
+      tagline: 'Zip lines, water slides and bike trails in the mountains.',
+      overview: [
+        'This outdoor centre is the base for zorbing, archery, giant swings, pony rides and 52 km of mountain-bike trails graded by colour.',
+        'Trailers, dome tents and lodges nearby let you stay the night under the stars.'
+      ],
+      history: [
+        'It opened in 2018 as part of a plan to develop Hatta. The 2026–27 season started on 28 September 2026.'
+      ],
+      religious: null,
+      highlights: ['Mountain-bike trails', 'Water jump slides', 'Winter festival events'],
+      hours: { summary: 'Season only, about late September to May; daily', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Entry free; activities from AED 15', how: ['Pay per activity or buy a pass.'], links: [{ label: 'Visit Hatta', url: 'https://www.visithatta.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Hatta is about 1 hour 30 minutes from central Dubai. Use a route that stays inside the UAE and does not pass through Oman.', transport: 'Car is best; there are daily buses from Dubai to Hatta and local buses between the sights.' },
+      bestTime: 'November – March', duration: 'Half a day',
+      dress: 'Sports clothes and closed shoes.',
+      tips: ['Winter festivals in Hatta usually run from December into early January.']
+    },
+    {
+      id: 'dubai-mall', name: 'The Dubai Mall', nativeName: 'دبي مول',
+      region: 'dubai', city: 'Downtown Dubai', categories: ['shopping', 'entertainment'], featured: true,
+      coords: [25.197, 55.279], wiki: 'https://en.wikipedia.org/wiki/The_Dubai_Mall',
+      tagline: 'More than 1,200 shops, an aquarium and a dinosaur.',
+      overview: [
+        'One of the most visited places on Earth, with more than 1,200 shops, from Fashion Avenue\'s luxury houses to high-street chains, plus an aquarium, ice rink, cinema and Chinatown.',
+        'It is also the way in to the Burj Khalifa deck and the fountain, so nearly every visitor ends up here.'
+      ],
+      history: [
+        'It opened in November 2008, and the Fashion Avenue wing was doubled in 2018.'
+      ],
+      religious: null,
+      highlights: ['Fashion Avenue', 'Dubai Dino, a 155-million-year-old diplodocus', 'Aquarium window', 'Human waterfall sculpture'],
+      hours: { summary: 'Daily, usually 10:00 – midnight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://thedubaimall.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Financial Centre Road, Downtown. Four hours of free parking on weekdays, six from Friday to Sunday.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then an air-conditioned walkway of about 15 minutes.' },
+      bestTime: 'Weekday mornings', duration: '3 hours to a full day',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Use the mall app\'s map; it is easy to get lost.', 'Ask for a tax-free form if you spend AED 250 or more in one shop that takes part in the VAT refund scheme.']
+    },
+    {
+      id: 'mall-of-the-emirates', name: 'Mall of the Emirates', nativeName: 'مول الإمارات',
+      region: 'dubai', city: 'Al Barsha', categories: ['shopping', 'entertainment'], featured: true,
+      coords: [25.118, 55.2004], wiki: 'https://en.wikipedia.org/wiki/Mall_of_the_Emirates',
+      tagline: 'Luxury brands with a ski slope attached.',
+      overview: [
+        'About 600 shops, two hotels, a theatre and Ski Dubai make this the main rival to The Dubai Mall, and many people find it easier to walk around.',
+        'It is strong on fashion, home goods and beauty, with a very large Carrefour.'
+      ],
+      history: [
+        'It opened in September 2005 and is being expanded with new shops and entertainment.'
+      ],
+      religious: null,
+      highlights: ['Ski Dubai', 'Fashion Dome', 'Large cinema'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and until midnight at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.malloftheemirates.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Sheikh Zayed Road, Al Barsha. Four hours of free parking on weekdays, free at weekends.', transport: 'Dubai Metro Red Line: Mall of the Emirates station, connected by walkway.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '3 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Have lunch at a window table overlooking the slope.', 'Ask for a tax-free form if you spend AED 250 or more in one shop that takes part in the VAT refund scheme.']
+    },
+    {
+      id: 'ibn-battuta-mall', name: 'Ibn Battuta Mall', nativeName: 'ابن بطوطة مول',
+      region: 'dubai', city: 'Jebel Ali', categories: ['shopping'],
+      coords: [25.0446, 55.1206], wiki: 'https://en.wikipedia.org/wiki/Ibn_Battuta_Mall',
+      tagline: 'Shop through six countries of a 14th-century traveller.',
+      overview: [
+        'Each of the six courts is decorated after a land visited by the great Moroccan explorer: China, India, Persia, Egypt, Tunisia and Andalusia. The tiled Persian dome is the most beautiful.',
+        'Prices are moderate and there are small displays about his journeys.'
+      ],
+      history: [
+        'It opened in 2005 and is named after Ibn Battuta, who set out from Tangier in 1325 and travelled for almost 30 years.'
+      ],
+      religious: null,
+      highlights: ['Persia Court dome', 'Chinese junk ship', 'Ibn Battuta exhibits'],
+      hours: { summary: 'Sunday – Thursday 10:00 – 22:00; Friday – Saturday until midnight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.ibnbattutamall.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Sheikh Zayed Road, Jebel Ali. Free parking.', transport: 'Dubai Metro Red Line: Ibn Battuta station, connected to the mall.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['A good stop on the way to Dubai Parks and Resorts.']
+    },
+    {
+      id: 'dubai-festival-city-mall', name: 'Dubai Festival City Mall', nativeName: 'دبي فستيفال سيتي مول',
+      region: 'dubai', city: 'Festival City', categories: ['shopping', 'entertainment'],
+      coords: [25.2219, 55.3526], wiki: 'https://en.wikipedia.org/wiki/Dubai_Festival_City',
+      tagline: 'Creek-side shopping with a free laser and water show.',
+      overview: [
+        'About 400 shops, including a big IKEA, sit beside the Creek with the skyline across the water.',
+        'The IMAGINE show uses lasers, fountains and flames, and is free to watch from the promenade.'
+      ],
+      history: [
+        'The mall opened in 2007 and the IMAGINE show set two Guinness World Records in 2016.'
+      ],
+      religious: null,
+      highlights: ['IMAGINE light show', 'Waterfront restaurants'],
+      hours: { summary: 'Monday – Thursday 10:00 – 22:00; Friday – Sunday until midnight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.dubaifestivalcitymall.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Festival City, on the Deira side of the Creek.', transport: 'Boat from Al Jaddaf marine station, bus or taxi.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '2–3 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Check show times on the mall site before you go.']
+    },
+    {
+      id: 'dubai-hills-mall', name: 'Dubai Hills Mall', nativeName: 'دبي هيلز مول',
+      region: 'dubai', city: 'Dubai Hills Estate', categories: ['shopping', 'entertainment'],
+      coords: [25.1017, 55.2399],
+      tagline: 'A bright new mall with a roller coaster inside.',
+      overview: [
+        'About 600 shops and restaurants fill this easy-to-walk mall, popular with families who live nearby.',
+        'The Storm Coaster is a fast vertical-launch roller coaster built into the building.'
+      ],
+      history: [
+        'It opened in February 2022.'
+      ],
+      religious: null,
+      highlights: ['The Storm Coaster', 'Cinema and hypermarket'],
+      hours: { summary: 'Daily 10:00 – midnight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.dubaihillsmall.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Umm Suqeim Road and Al Khail Road.', transport: 'Car or taxi; no metro station nearby.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Quieter than the older big malls.']
+    },
+    {
+      id: 'dubai-marina-mall', name: 'Dubai Marina Mall', nativeName: 'دبي مارينا مول',
+      region: 'dubai', city: 'Dubai Marina', categories: ['shopping'],
+      coords: [25.0766, 55.1402], wiki: 'https://en.wikipedia.org/wiki/Dubai_Marina_Mall',
+      tagline: 'A relaxed mall on the Marina waterfront.',
+      overview: [
+        'Around 130 shops, a cinema and restaurants with yacht views. It is a convenient stop while walking the Marina.',
+        'XLine, a zip line across the water, lands beside it.'
+      ],
+      history: [
+        'It opened in December 2008.'
+      ],
+      religious: null,
+      highlights: ['Waterfront restaurants', 'XLine zip line'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and until midnight at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.dubaimarinamall.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Al Marsa Street, Dubai Marina.', transport: 'Dubai Tram to Dubai Marina Mall.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '1–2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Three to four hours of free parking.']
+    },
+    {
+      id: 'palm-jumeirah-mall', name: 'Palm Jumeirah Mall (formerly Nakheel Mall)', nativeName: 'نخلة جميرا مول',
+      region: 'dubai', city: 'Palm Jumeirah', categories: ['shopping'],
+      coords: [25.114, 55.1383], wiki: 'https://en.wikipedia.org/wiki/Nakheel_Mall',
+      tagline: 'The Palm\'s own mall, under its tallest tower.',
+      overview: [
+        'Around 300 shops and restaurants, a cinema and a rooftop terrace at the centre of the Palm. The View observation deck is entered from here.'
+      ],
+      history: [
+        'It opened in November 2019 as Nakheel Mall and was renamed Palm Jumeirah Mall in September 2025.'
+      ],
+      religious: null,
+      highlights: ['Entrance to The View', 'Rooftop restaurants'],
+      hours: { summary: 'Sunday – Wednesday 10:00 – 22:00; Thursday – Saturday until midnight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Trunk of Palm Jumeirah. Free parking.', transport: 'Palm Monorail stops at the mall.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Taxi drivers may still know it as Nakheel Mall.']
+    },
+    {
+      id: 'city-centre-deira', name: 'City Centre Deira', nativeName: 'سيتي سنتر ديرة',
+      region: 'dubai', city: 'Deira', categories: ['shopping'],
+      coords: [25.2522, 55.3323], wiki: 'https://en.wikipedia.org/wiki/Deira_City_Centre',
+      tagline: 'Dubai\'s first great mall, five minutes from the airport.',
+      overview: [
+        'More than 300 shops with a very wide mix, from gold and carpets to high-street fashion, and a large Carrefour.',
+        'Close to the airport and on the metro, it is handy for last-minute shopping.'
+      ],
+      history: [
+        'It opened in 1995 and shaped the mall culture that followed.'
+      ],
+      religious: null,
+      highlights: ['Jewellery court', 'Hypermarket for dates and sweets'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and until midnight at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.citycentredeira.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Port Saeed, Deira. Three hours of free parking.', transport: 'Dubai Metro Red Line: City Centre Deira station, connected to the mall.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['The children\'s Magic Planet here was closed when we checked in December 2026.']
+    },
+    {
+      id: 'city-centre-mirdif', name: 'City Centre Mirdif', nativeName: 'سيتي سنتر مردف',
+      region: 'dubai', city: 'Mirdif', categories: ['shopping', 'entertainment'],
+      coords: [25.216, 55.4081], wiki: 'https://en.wikipedia.org/wiki/Mirdif_City_Centre',
+      tagline: 'The family mall where you can also sky-dive indoors.',
+      overview: [
+        'Over 400 shops plus iFLY, two wind tunnels where beginners can float on air, and play areas for children.'
+      ],
+      history: [
+        'It opened in March 2010 for the fast-growing eastern suburbs.'
+      ],
+      religious: null,
+      highlights: ['iFLY indoor skydiving', 'SuperPark indoor adventure'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and until midnight at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.citycentremirdif.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Sheikh Mohammed bin Zayed Road, Mirdif.', transport: 'Bus or taxi from Centrepoint metro station.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['iFLY starts at about AED 179.']
+    },
+    {
+      id: 'burjuman', name: 'BurJuman', nativeName: 'برجمان',
+      region: 'dubai', city: 'Bur Dubai', categories: ['shopping'],
+      coords: [25.2531, 55.3019], wiki: 'https://en.wikipedia.org/wiki/BurJuman',
+      tagline: 'A city-centre mall above a metro interchange.',
+      overview: [
+        'A mid-size mall with fashion, electronics, a cinema and a food court, right between old Bur Dubai and Karama.'
+      ],
+      history: [
+        'It opened in 1991 and was rebuilt and enlarged in the 2000s.'
+      ],
+      religious: null,
+      highlights: ['Direct metro access', 'Carrefour and cinema'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and until midnight at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.burjuman.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Khalid bin Al Waleed Road. Three hours of free parking.', transport: 'Dubai Metro Red and Green Lines: BurJuman station, inside the mall.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Useful cool stop between the old town and Karama.']
+    },
+    {
+      id: 'wafi-city', name: 'Wafi City & Khan Murjan Souk', nativeName: 'وافي سيتي وسوق خان مرجان',
+      region: 'dubai', city: 'Umm Hurair', categories: ['shopping'],
+      coords: [25.2288, 55.3192], wiki: 'https://en.wikipedia.org/wiki/Wafi_City',
+      tagline: 'Egyptian pyramids above, an Arab bazaar below.',
+      overview: [
+        'Statues of pharaohs, stained-glass pyramids and hieroglyphs decorate this unusual mall.',
+        'Under it, Khan Murjan recreates a covered market with crafts from across the Arab world around an open-air restaurant.'
+      ],
+      history: [
+        'The complex opened in 1991. Khan Murjan was modelled on a 14th-century market building in Baghdad.'
+      ],
+      religious: null,
+      highlights: ['Khan Murjan Souk', 'AYA Universe', 'Stained-glass pyramids'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.wafi.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Oud Metha Road, near the Raffles hotel.', transport: 'Dubai Metro Green Line: Dubai Healthcare City station, about 6 minutes on foot.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Khan Murjan is a comfortable place to buy crafts without heavy bargaining.']
+    },
+    {
+      id: 'mercato-mall', name: 'Mercato Shopping Mall', nativeName: 'مركاتو مول',
+      region: 'dubai', city: 'Jumeirah', categories: ['shopping'],
+      coords: [25.2164, 55.253], wiki: 'https://en.wikipedia.org/wiki/Mercato_Shopping_Mall',
+      tagline: 'A little Renaissance town on Jumeirah Beach Road.',
+      overview: [
+        'Painted façades and a glass roof make this small mall look like an Italian piazza. It has about 140 shops, a supermarket and a cinema.'
+      ],
+      history: [
+        'It opened in 2002.'
+      ],
+      religious: null,
+      highlights: ['Venetian-style interior', 'Friendly size'],
+      hours: { summary: 'Daily 10:00 – 22:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah Beach Road, Jumeirah 1. Free basement parking.', transport: 'Buses 8 and 88, or a 5–7 minute taxi ride from Financial Centre metro station.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Combine with Jumeirah Mosque and the beach.']
+    },
+    {
+      id: 'dragon-mart', name: 'Dragon Mart', nativeName: 'التنين مول',
+      region: 'dubai', city: 'International City', categories: ['shopping'],
+      coords: [25.1739, 55.4179], wiki: 'https://en.wikipedia.org/wiki/Dragon_Mart',
+      tagline: 'Four thousand Chinese shops in the shape of a dragon.',
+      overview: [
+        'The largest Chinese trading centre outside China sells furniture, lights, toys, tools, phones and almost anything else, at wholesale-like prices.',
+        'Dragon Mart 2 next door is a more normal mall with restaurants.'
+      ],
+      history: [
+        'The first building opened in 2004, 1.2 km long and curved like a dragon. Dragon Mart 2 followed in 2015.'
+      ],
+      religious: null,
+      highlights: ['Home goods and gadgets', 'Chinese food'],
+      hours: { summary: 'Daily, about 10:00 – 22:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.dragonmart.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Awir Road, International City.', transport: 'Bus 50, or taxi from Centrepoint metro station.' },
+      bestTime: 'Weekday mornings', duration: '2–3 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Bargain, check goods before you pay, and keep the receipt.']
+    },
+    {
+      id: 'outlet-village-dubai', name: 'The Outlet Village', nativeName: 'ذا أوتلت فيليج',
+      region: 'dubai', city: 'Dubai Parks and Resorts', categories: ['shopping'],
+      coords: [24.9127, 55.01],
+      tagline: 'Designer labels at lower prices, in a Tuscan-looking town.',
+      overview: [
+        'Indoor streets styled like the Italian hill town of San Gimignano sell last-season stock from international and luxury brands at reduced prices.'
+      ],
+      history: [
+        'It opened in 2016 beside Dubai Parks and Resorts.'
+      ],
+      religious: null,
+      highlights: ['Luxury outlet stores', 'Quiet and air-conditioned'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and until midnight at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.theoutletvillage.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Al Maktoum International (DWC)', road: 'Dubai Parks and Resorts, Sheikh Zayed Road (E11), about 35 minutes south of Dubai Marina. Free parking.', transport: 'Bus DPR1 from Ibn Battuta metro station, or taxi.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Compare with normal shop prices online; not every deal is a bargain.']
+    },
+    {
+      id: 'dubai-outlet-mall', name: 'Dubai Outlet Mall', nativeName: 'دبي أوتلت مول',
+      region: 'dubai', city: 'Al Ain Road', categories: ['shopping'],
+      coords: [25.0714, 55.4009], wiki: 'https://en.wikipedia.org/wiki/Dubai_Outlet_Mall',
+      tagline: 'Discount brands all year on the road to Al Ain.',
+      overview: [
+        'Sportswear, shoes, watches and fashion from over a thousand brands sell at a discount every day here, with a children\'s play centre.'
+      ],
+      history: [
+        'It opened in 2007 as the first outlet mall in the region and has been enlarged since.'
+      ],
+      religious: null,
+      highlights: ['Sports and shoe outlets', 'Free hotel shuttle'],
+      hours: { summary: 'Sunday – Thursday 10:00 – 22:00; Friday – Saturday until midnight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.dubaioutletmall.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Dubai–Al Ain Road (E66).', transport: 'Buses 66 and 67, or the mall\'s free shuttle.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2–3 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Easy to combine with a drive to Al Ain.']
+    },
+    {
+      id: 'nad-al-sheba-mall', name: 'Nad Al Sheba Mall', nativeName: 'ند الشبا مول',
+      region: 'dubai', city: 'Nad Al Sheba', categories: ['shopping'],
+      coords: [25.1597, 55.3701],
+      tagline: 'One of the city\'s newest neighbourhood malls.',
+      overview: [
+        'A local mall with more than a hundred shops, cafés, two supermarkets and a rooftop gym with padel courts.',
+        'It is useful if you are staying nearby rather than a destination in itself.'
+      ],
+      history: [
+        'It opened in April 2025.'
+      ],
+      religious: null,
+      highlights: ['Rooftop padel courts', 'Family play centres'],
+      hours: { summary: 'Monday – Thursday 10:00 – 22:00; Friday – Sunday until midnight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Nad Al Sheba 3. Free parking.', transport: 'Car or taxi; no metro station nearby.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Handy after a visit to Meydan or Dubai Safari Park.']
+    },
+    {
+      id: 'gold-souk-dubai', name: 'Dubai Gold Souk', nativeName: 'سوق الذهب',
+      region: 'dubai', city: 'Deira', categories: ['shopping', 'heritage'], featured: true,
+      coords: [25.27, 55.2981], wiki: 'https://en.wikipedia.org/wiki/Dubai_Gold_Souk',
+      tagline: 'Windows full of gold under a wooden roof.',
+      overview: [
+        'Hundreds of jewellers line a covered street in Deira, their windows filled with bridal necklaces, bangles and coins. The world\'s largest gold ring, weighing about 64 kg, is on display.',
+        'Purity is checked by the government, and prices follow the daily gold rate plus a charge for the work.'
+      ],
+      history: [
+        'Traders from India and Iran set up shops here in the early 20th century, and the souk grew quickly after the 1940s.'
+      ],
+      religious: null,
+      highlights: ['Najmat Taiba, the giant ring', 'Bridal jewellery', 'Nearby Perfume and Spice souks'],
+      hours: { summary: 'Most shops 10:00 – 22:00; some close in the afternoon and on Friday morning', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Ras, Deira.', transport: 'Dubai Metro Green Line: Gold Souq or Al Ras station, about 5 minutes on foot.' },
+      bestTime: 'After sunset', duration: '1 hour',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Check the day\'s gold rate first and bargain only on the making charge.', 'Refuse street sellers of copy watches and bags; they are illegal.']
+    },
+    {
+      id: 'spice-souk-dubai', name: 'Dubai Spice Souk', nativeName: 'سوق التوابل',
+      region: 'dubai', city: 'Deira', categories: ['shopping', 'heritage'], featured: true,
+      coords: [25.2675, 55.2971], wiki: 'https://en.wikipedia.org/wiki/Dubai_Spice_Souk',
+      tagline: 'Saffron, frankincense and dried limes by the sack.',
+      overview: [
+        'Narrow lanes beside the Creek smell of cardamom, rose petals, frankincense and Iranian saffron. Shopkeepers are happy to explain what everything is for.'
+      ],
+      history: [
+        'The market grew up beside the wharves where dhows brought spices from India, Iran and East Africa.'
+      ],
+      religious: null,
+      highlights: ['Saffron and dried rosebuds', 'Frankincense and burners'],
+      hours: { summary: 'About 8:00 – 21:00; closed during the day on Friday', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Ras, Deira, next to the abra station.', transport: 'Dubai Metro Green Line: Al Ras station, 8 minutes on foot.' },
+      bestTime: 'Morning or evening', duration: '30–45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Agree on the price per 100 grams before anything is weighed.', 'Very cheap "saffron" is usually safflower.']
+    },
+    {
+      id: 'perfume-souk-dubai', name: 'Dubai Perfume Souk', nativeName: 'سوق العطور',
+      region: 'dubai', city: 'Deira', categories: ['shopping', 'heritage'],
+      coords: [25.2691, 55.2993],
+      tagline: 'Oud, musk and attar mixed to your taste.',
+      overview: [
+        'Shops along Sikkat Al Khail Road sell Arabian oils, oud wood and incense, and many will blend a personal scent in a small bottle.'
+      ],
+      history: [
+        'Perfume is part of welcoming guests in Gulf homes, and Deira has long been where families come to buy it.'
+      ],
+      religious: null,
+      highlights: ['Oud oil and bakhoor', 'Custom blends'],
+      hours: { summary: 'About 10:00 – 22:00, with an afternoon break in some shops', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Sikkat Al Khail Road, near the Gold Souk.', transport: 'Dubai Metro Green Line: Gold Souq or Al Ras station.' },
+      bestTime: 'Evening', duration: '30–45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Oils contain no alcohol and are strong; one drop is enough.', 'Bargain politely.']
+    },
+    {
+      id: 'textile-souk-dubai', name: 'Textile Souk (Old Souk), Bur Dubai', nativeName: 'سوق المنسوجات بر دبي',
+      region: 'dubai', city: 'Bur Dubai', categories: ['shopping', 'heritage'],
+      coords: [25.2641, 55.2962],
+      tagline: 'Rolls of silk under wooden arches by the water.',
+      overview: [
+        'Indian and Pakistani traders sell saris, pashminas, cotton and embroidered slippers beneath a restored wooden roof.',
+        'Tailors nearby can copy a shirt or dress in a day or two.'
+      ],
+      history: [
+        'This side of the Creek was the centre of the Indian merchant community from the 19th century.'
+      ],
+      religious: null,
+      highlights: ['Fabrics and pashminas', 'Tailors', 'Abra station at the end of the street'],
+      hours: { summary: 'Morning and evening; many shops close in the afternoon', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Bur Dubai, between Al Fahidi Fort and the Creek.', transport: 'Dubai Metro Green Line: Al Ghubaiba station, 8 minutes on foot.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Sellers can be insistent; a smile and "no, thank you" is enough.']
+    },
+    {
+      id: 'gold-diamond-park', name: 'Gold & Diamond Park', nativeName: 'مجمع الذهب والألماس',
+      region: 'dubai', city: 'Al Quoz', categories: ['shopping'],
+      coords: [25.1256, 55.2086], wiki: 'https://en.wikipedia.org/wiki/Gold_and_Diamond_Park',
+      tagline: 'Quiet, cool jewellery shopping without the crowds.',
+      overview: [
+        'Around 95 jewellers sell and design gold and diamond pieces in a calm air-conditioned building. Many people come here for engagement rings.'
+      ],
+      history: [
+        'It opened in 2001 as a manufacturing and retail centre for jewellery.'
+      ],
+      religious: null,
+      highlights: ['Custom-made rings', 'Certified stones'],
+      hours: { summary: 'Usually 10:00 – 22:00', details: [], note: 'Hours are not published by the operator.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Sheikh Zayed Road, near Mall of the Emirates.', transport: 'Dubai Metro Red Line, then a short taxi ride.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Casual and comfortable.',
+      tips: ['Ask for a certificate with any diamond and compare two or three shops.']
+    },
+    {
+      id: 'souk-al-bahar', name: 'Souk Al Bahar', nativeName: 'سوق البحار',
+      region: 'dubai', city: 'Downtown Dubai', categories: ['shopping'],
+      coords: [25.1948, 55.277], wiki: 'https://en.wikipedia.org/wiki/Souk_Al_Bahar',
+      tagline: 'Arabian arches and the best fountain terraces.',
+      overview: [
+        'Stone arches and lanterns give this small mall the look of an old market. Restaurants with terraces over the lake are its main attraction.'
+      ],
+      history: [
+        'It opened in 2007 on the Old Town island beside the Burj Khalifa.'
+      ],
+      religious: null,
+      highlights: ['Terraces facing the Dubai Fountain', 'Craft and carpet shops'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00; restaurants later', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Downtown, across the bridge from The Dubai Mall. Paid parking.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then an air-conditioned walkway of about 15 minutes.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '1–2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Reserve a front-row terrace table well ahead for the evening shows.']
+    },
+    {
+      id: 'souk-madinat-jumeirah', name: 'Souk Madinat Jumeirah', nativeName: 'سوق مدينة جميرا',
+      region: 'dubai', city: 'Umm Suqeim', categories: ['shopping', 'modern'], featured: true,
+      coords: [25.1334, 55.1858], wiki: 'https://en.wikipedia.org/wiki/Madinat_Jumeirah',
+      tagline: 'Wind towers, canals and the Burj Al Arab in one frame.',
+      overview: [
+        'A modern souk built to look old, with about 75 shops for crafts and gifts, waterside restaurants and boats on the canals.',
+        'The view of the Burj Al Arab from its bridges is one of the most photographed in the city.'
+      ],
+      history: [
+        'The Madinat Jumeirah resort opened in 2004.'
+      ],
+      religious: null,
+      highlights: ['Canal-side dining', 'Theatre of Digital Art', 'Abra ride on the canals'],
+      hours: { summary: 'Shops daily 10:00 – 23:00; restaurants later', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Jumeirah Street, Al Sufouh. Parking AED 20 an hour, or free for three hours if you spend AED 100.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Sunset', duration: '2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Prices are higher than in the old souks; come for the setting.']
+    },
+    {
+      id: 'al-seef-dubai', name: 'Al Seef', nativeName: 'السيف',
+      region: 'dubai', city: 'Bur Dubai', categories: ['shopping', 'heritage'],
+      coords: [25.2607, 55.3091], wiki: 'https://en.wikipedia.org/wiki/Al_Seef',
+      tagline: 'A Creek promenade, half old town, half modern.',
+      overview: [
+        'Nearly two kilometres of waterfront with cafés and shops: one end built in traditional mud-and-wood style, the other in modern glass and steel.',
+        'It is a lovely evening walk with boats passing by.'
+      ],
+      history: [
+        'It opened in 2017 on the historic shoreline where pearl divers once came ashore. The buildings are new.'
+      ],
+      religious: null,
+      highlights: ['Creek-side cafés', 'Floating market boats', 'Traditional-style lanes'],
+      hours: { summary: 'Shops 10:00 – 22:00, later at weekends; promenade always open', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Bur Dubai, next to the Al Fahidi quarter. Free parking.', transport: 'Dubai Metro Green Line: Al Fahidi (also signed Sharaf DG) or BurJuman station, 10–15 minutes on foot.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '1–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['The Museum of Illusions here closed in August 2026.']
+    },
+    {
+      id: 'karama-market', name: 'Karama Market', nativeName: 'سوق الكرامة',
+      region: 'dubai', city: 'Al Karama', categories: ['shopping'],
+      coords: [25.2374, 55.3037], wiki: 'https://en.wikipedia.org/wiki/Al_Karama,_Dubai',
+      tagline: 'Low-cost souvenirs and brilliant cheap food.',
+      overview: [
+        'Small shops sell souvenirs, leather goods, clothes and household items at low prices, in one of the city\'s oldest residential districts.',
+        'The streets around it have some of the best Indian, Pakistani and Filipino restaurants in Dubai.'
+      ],
+      history: [
+        'Karama was built in the 1970s for the workers and families who were building the modern city.'
+      ],
+      religious: null,
+      highlights: ['Souvenirs', 'Wall murals', 'South Indian breakfasts'],
+      hours: { summary: 'About 10:00 – 22:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Karama, 18B Street.', transport: 'Dubai Metro Red Line: ADCB station, about 10 minutes on foot.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '1 hour',
+      dress: 'Casual and comfortable.',
+      tips: ['Copies of famous brands are illegal; do not buy them.', 'Bargain; half the first price is often fair.']
+    },
+    {
+      id: 'deira-waterfront-market', name: 'Waterfront Market, Deira', nativeName: 'سوق الواجهة البحرية',
+      region: 'dubai', city: 'Deira', categories: ['shopping'],
+      coords: [25.2919, 55.3236],
+      tagline: 'The city\'s great fish market, open day and night.',
+      overview: [
+        'Bright halls of fish, meat, fruit, vegetables, dates and spices replaced the old Deira fish market.',
+        'Choose your fish and have it cleaned and grilled on the spot.'
+      ],
+      history: [
+        'It opened in 2017 and took over from the fish market beside the Gold Souk.'
+      ],
+      religious: null,
+      highlights: ['Cooked-to-order seafood', 'Dates and spices'],
+      hours: { summary: 'Fish, meat, fruit and vegetables 24 hours; other shops from 10:00', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.waterfrontmarket.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Khaleej Road, Al Hamriya Port, Deira.', transport: 'Taxi or bus from Abu Hail metro station.' },
+      bestTime: 'Early morning', duration: '1 hour',
+      dress: 'Closed shoes; the floor is wet.',
+      tips: ['Agree the price for cleaning and cooking first.']
+    },
+    {
+      id: 'ripe-market-dubai', name: 'Ripe Market', nativeName: 'سوق رايب',
+      region: 'dubai', city: 'Umm Suqeim', categories: ['shopping', 'entertainment'],
+      approx: true, coords: [25.1165, 55.2005],
+      tagline: 'The weekend farmers\' market with something for every age.',
+      overview: [
+        'Local farmers, small brands, food stalls, a petting corner and live music on the lawns of the Police Academy park.'
+      ],
+      history: [
+        'It started as a small organic vegetable stall around 2011 and is now the best-known outdoor market in the city.'
+      ],
+      religious: null,
+      highlights: ['UAE-grown vegetables and honey', 'Handmade gifts', 'Children\'s activities'],
+      hours: { summary: 'Saturday and Sunday 9:00 – 21:00, 10 October 2026 – 2 May 2027', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Usually free or a small entry fee', how: ['Check the organiser\'s page before going.'], links: [{ label: 'Official site', url: 'https://www.ripeme.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Academy Park, Dubai Police Academy, Sheikh Zayed Road. The pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Weekend mornings, November – March', duration: '2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Mornings are best for fresh produce.']
     }
   ]
 });
