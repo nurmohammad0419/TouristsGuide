@@ -61,7 +61,7 @@ window.TG_CONFIG = {
 
   languages: [
     { code: 'en', label: 'English', short: 'EN', dir: 'ltr' },
-    { code: 'ar', label: 'العربية', short: 'ع', dir: 'rtl', countries: ['saudi-arabia'] }
+    { code: 'ar', label: 'العربية', short: 'ع', dir: 'rtl', countries: ['saudi-arabia', 'uae'] }
     // { code: 'bn', label: 'বাংলা', short: 'BN', dir: 'ltr', countries: [] },
   ],
 
@@ -94,7 +94,7 @@ window.TG_CONFIG = {
       region: 'Middle East',
       status: 'live',
       tagline: 'Desert forts, oasis farms and the tallest towers on Earth.',
-      ar: { name: 'الإمارات العربية المتحدة', tagline: 'حصون صحراوية وواحات وأعلى أبراج العالم (الدليل بالإنجليزية).' }
+      ar: { name: 'الإمارات العربية المتحدة', tagline: 'حصون صحراوية وواحات وأعلى أبراج العالم.' }
       // cover: add a photo path here once licensed photos are in assets/photos/
     },
     { id: 'egypt', name: 'Egypt', flag: '🇪🇬', region: 'Africa', status: 'soon', tagline: 'Pharaohs, the Nile and the Red Sea.', ar: { name: 'مصر', tagline: 'الفراعنة والنيل والبحر الأحمر.' } },
