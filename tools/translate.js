@@ -18,7 +18,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 
 // Values that are never shown as text.
-const SKIP = new Set(['id', 'url', 'region', 'categories', 'spot', 'wiki', 'nativeLang', 'nativeName', 'heroImage', 'icon', 'flag', 'status', 'coords', 'format', 'year']);
+const SKIP = new Set(['id', 'url', 'region', 'categories', 'spot', 'wiki', 'nativeLang', 'nativeName', 'heroImage', 'icon', 'flag', 'status', 'coords', 'format', 'year', 'required']);
 
 function load(cid, lang) {
   const dir = path.join(ROOT, 'i18n/text', cid, lang);
