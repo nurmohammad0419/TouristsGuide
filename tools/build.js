@@ -177,7 +177,10 @@ function breadcrumbLd(items) {
 
 /* ---------------- Build ---------------- */
 const urls = []; // { loc, lastmod }
-function registerUrl(loc, lastmod) { urls.push({ loc, lastmod: lastmod || new Date().toISOString().slice(0, 10) }); }
+const LASTMOD = require('./lastmod.js');
+const lastmod = LASTMOD.open();
+// The date moves only when the page's own content does (see tools/lastmod.js).
+function registerUrl(loc, content) { urls.push({ loc, lastmod: lastmod.date(loc, content) }); }
 
 const ORG_ID = abs('/#organization');
 
@@ -194,7 +197,7 @@ function buildHome() {
       { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: 'GoSpotGuide', url: canonical, logo: abs('/assets/icon-512.png'), sameAs: (CFG.social || []).map((x) => x.url) }
     ]
   }));
-  registerUrl('/');
+  registerUrl('/', LASTMOD.content.text(title, description, html));
 }
 
 function buildAbout() {
@@ -202,7 +205,7 @@ function buildAbout() {
   const { title, description, html } = TG_RENDER.renderAbout(ctx);
   const canonical = abs('/about/');
   writeFile('about/index.html', pageShell({ title, description, canonical, html }));
-  registerUrl('/about/');
+  registerUrl('/about/', LASTMOD.content.text(title, description, html));
 }
 
 const LEGAL_PAGES = { privacy: 'privacy', terms: 'terms', 'affiliate-disclosure': 'affiliate', contact: 'contact' };
@@ -212,7 +215,7 @@ function buildLegalPages() {
     const { title, description, html } = TG_RENDER.renderLegal(ctx, key);
     const canonical = abs(`/${slug}/`);
     writeFile(`${slug}/index.html`, pageShell({ title, description, canonical, html }));
-    registerUrl(`/${slug}/`);
+    registerUrl(`/${slug}/`, LASTMOD.content.text(title, description, html));
   });
 }
 
@@ -221,7 +224,7 @@ const ISO_COUNTRY = { 'saudi-arabia': 'SA', turkey: 'TR' };
 // seven regions are geographical, not administrative, so they stay a plain Place.
 const ADMIN_AREAS = new Set(['saudi-arabia']);
 
-function buildCountry(cid, store, dataMtime) {
+function buildCountry(cid, store) {
   const data = store.countries[cid + ':en'];
   const ctx = TG_RENDER.makeCtx(CFG, store, TG_I18N, 'en');
   const { title, description, html } = TG_RENDER.renderCountry(ctx, cid, data);
@@ -244,7 +247,7 @@ function buildCountry(cid, store, dataMtime) {
       breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }])
     ]
   }));
-  registerUrl(`/${cid}/`, dataMtime);
+  registerUrl(`/${cid}/`, LASTMOD.content.country(data));
 
   // Tour Plan page (static hero + a crawlable cluster/spot list; the
   // interactive wizard itself still hydrates client-side from js/planner.js).
@@ -255,7 +258,7 @@ function buildCountry(cid, store, dataMtime) {
       title: pt, description: pd, canonical: planCanonical, html: ph, social: countryImg,
       jsonLd: breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: 'Trip Planner', url: planCanonical }])
     }));
-    registerUrl(`/${cid}/plan/`, dataMtime);
+    registerUrl(`/${cid}/plan/`, store.planner[cid]);
   }
 
   // Umrah Planner: the guide is static and crawlable; the planner hydrates in the browser.
@@ -276,7 +279,7 @@ function buildCountry(cid, store, dataMtime) {
       // The page's own language (the menu and footer stay English).
       page = page.replace(/<html lang="[^"]*"/, `<html lang="${l.code}"`);
       writeFile(rel.slice(1) + 'index.html', page);
-      registerUrl(rel, dataMtime);
+      registerUrl(rel, [U.core, L]);
     });
   }
 
@@ -291,7 +294,7 @@ function buildCountry(cid, store, dataMtime) {
         breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: r.name, url: rCanonical }])
       ]
     }));
-    registerUrl(`/${cid}/${r.id}/`, dataMtime);
+    registerUrl(`/${cid}/${r.id}/`, LASTMOD.content.region(r, data, media));
   });
 
   // Every individual spot.
@@ -317,7 +320,7 @@ function buildCountry(cid, store, dataMtime) {
         breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: r.name || data.name, url: r.id ? abs(`/${cid}/${r.id}/`) : canonical }, { name: s.name, url: spotCanonical }])
       ]
     }));
-    registerUrl(`/${cid}/${s.id}/`, dataMtime);
+    registerUrl(`/${cid}/${s.id}/`, LASTMOD.content.spot(s, media));
   });
 
   console.log(`  ${cid}: 1 country page, ${store.planner[cid] ? 1 : 0} plan page, ${data.spots.length} spot pages`);
@@ -418,8 +421,7 @@ function main() {
 
   CFG.countries.filter((c) => c.status === 'live').forEach((c) => {
     const store = loadCountryData(c.id);
-    const mtime = fs.statSync(path.join(ROOT, 'data', c.id, 'en.js')).mtime.toISOString().slice(0, 10);
-    buildCountry(c.id, store, mtime);
+    buildCountry(c.id, store);
   });
 
   buildSitemap();
@@ -427,6 +429,7 @@ function main() {
   copyStaticDirs();
   CFG.countries.filter((c) => c.status === 'live').forEach((c) => writeLiteCountryData(c.id));
 
+  console.log(`  sitemap: ${lastmod.save()} pages changed since the last recorded build`);
   console.log(`\nBuilt ${urls.length} pages into dist/`);
 }
 
