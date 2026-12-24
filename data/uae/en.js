@@ -22,6 +22,7 @@ TG.registerCountry('uae', 'en', {
   subdivisionLabel: 'City or area',
   subdivisionLabelPlural: 'Cities and areas',
   flag: '🇦🇪',
+  heroImage: 'assets/photos/palm-jumeirah-the-view/1.webp',
   tagline: 'Desert forts, oasis farms and the tallest towers on Earth.',
 
   intro: [

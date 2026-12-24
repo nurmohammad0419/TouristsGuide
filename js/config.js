@@ -94,8 +94,8 @@ window.TG_CONFIG = {
       region: 'Middle East',
       status: 'live',
       tagline: 'Desert forts, oasis farms and the tallest towers on Earth.',
-      ar: { name: 'الإمارات العربية المتحدة', tagline: 'حصون صحراوية وواحات وأعلى أبراج العالم.' }
-      // cover: add a photo path here once licensed photos are in assets/photos/
+      ar: { name: 'الإمارات العربية المتحدة', tagline: 'حصون صحراوية وواحات وأعلى أبراج العالم.' },
+      cover: 'assets/photos/palm-jumeirah-the-view/1.webp'
     },
     { id: 'egypt', name: 'Egypt', flag: '🇪🇬', region: 'Africa', status: 'soon', tagline: 'Pharaohs, the Nile and the Red Sea.', ar: { name: 'مصر', tagline: 'الفراعنة والنيل والبحر الأحمر.' } },
     { id: 'malaysia', name: 'Malaysia', flag: '🇲🇾', region: 'Southeast Asia', status: 'soon', tagline: 'Rainforests, islands and skylines.', ar: { name: 'ماليزيا', tagline: 'غابات مطيرة وجزر وأفق من الأبراج.' } },
