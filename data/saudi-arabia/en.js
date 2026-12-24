@@ -9292,7 +9292,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [21.3500, 41.5500],
       tagline: 'An ancient paved route tied to the famous "Year of the Elephant" campaign.',
       overview: [
-        'Darb Al-Fil ("the Elephant Trail") is an ancient stone-paved route through Harrat Al-Buqum in Turubah Governorate, traditionally associated with the movement of Abraha\'s army and its war elephant during his campaign against Makkah, roughly a century before the birth of the Prophet ﷺ.',
+        'Darb Al-Fil ("the Elephant Trail") is an ancient stone-paved route through Harrat Al-Buqum in Turubah Governorate, traditionally associated with the movement of Abraha\'s army and its war elephant during his campaign against Makkah, around the time of the birth of the Prophet ﷺ.',
         'This campaign, commemorated in the Qur\'anic chapter Al-Fil ("The Elephant"), ended in the army\'s destruction before it could reach Makkah — an event that became one of the most famous episodes in pre-Islamic Arabian history and gave its name to this stretch of ancient road.'
       ],
       history: [
@@ -11314,17 +11314,17 @@ TG.registerCountry('saudi-arabia', 'en', {
       id: 'imam-ibn-abdulwahhab-huraymila', name: 'Imam Muhammad ibn Abd al-Wahhab\'s House & Mosque', nativeName: 'منزل ومسجد الإمام محمد بن عبدالوهاب',
       region: 'riyadh', city: 'Al Dirah, Huraymila', categories: ['heritage', 'religious'],
       coords: [25.1247, 46.1217], wiki: '',
-      tagline: 'The birthplace town of Islamic reformer Muhammad ibn Abd al-Wahhab, with his house and an 18th-century mosque.',
+      tagline: 'A town where Islamic reformer Muhammad ibn Abd al-Wahhab lived, with his house and an 18th-century mosque.',
       overview: [
-        'Huraymila is the birthplace of Sheikh Muhammad ibn Abd al-Wahhab, the 18th-century Islamic scholar whose reform movement, allied with the House of Saud, helped shape the religious and political foundations of the Saudi state.',
+        'Huraymila was an early home of Sheikh Muhammad ibn Abd al-Wahhab, the 18th-century Islamic scholar whose reform movement, allied with the House of Saud, helped shape the religious and political foundations of the Saudi state.',
         'His house, in Huraymila\'s old town, is a mud-brick residence of about 275 square metres built in 1738 (1152 Hijri). Nearby, the Sheikh Mohammed bin Abdul Wahab Mosque (also known as Al-Qarasha) in the Al Dirah area is a historic 18th-century mosque associated with him.',
       ],
       history: [
         'Muhammad ibn Abd al-Wahhab left Huraymila to pursue religious study and eventually formed an alliance with Muhammad ibn Saud in Diriyah in 1744, a partnership that laid the religious and political groundwork for the First Saudi State.',
-        'His birthplace and early home in Huraymila remain significant pilgrimage-adjacent heritage sites for understanding the intellectual origins of the Saudi state.',
+        'His early home and mosque in Huraymila remain significant heritage sites for understanding the intellectual origins of the Saudi state.',
       ],
       religious: null,
-      highlights: ['The house of Muhammad ibn Abd al-Wahhab (built 1738)', 'Sheikh Mohammed bin Abdul Wahab Mosque (Al-Qarasha), 18th century', 'The birthplace of a founding figure of the Saudi state'],
+      highlights: ['The house of Muhammad ibn Abd al-Wahhab (built 1738)', 'Sheikh Mohammed bin Abdul Wahab Mosque (Al-Qarasha), 18th century', 'An early home of a founding figure of the Saudi state'],
       hours: { summary: 'Viewable from outside; mosque open at prayer times', details: [], note: 'As historically significant sites, interior visits to the house may need prior arrangement through the local heritage authority.' },
       tickets: { required: false, price: 'Free', how: ['No ticket for exterior viewing or for the mosque.', 'Ask locally or through the Heritage Commission about arranging an interior visit to the house.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 90 km north-west of Riyadh to Huraymila\'s Al Dirah/old town area.', transport: 'A car is the practical way to reach Huraymila.' },
