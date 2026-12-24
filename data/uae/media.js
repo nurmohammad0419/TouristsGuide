@@ -36,6 +36,27 @@ TG.registerMedia('uae', { spots: {
  ],
  "ras-al-khor-wildlife-sanctuary": [
   {
+   "src": "assets/photos/ras-al-khor-wildlife-sanctuary/2.webp",
+   "thumb": "assets/photos/ras-al-khor-wildlife-sanctuary/2-sm.webp",
+   "credit": "Fariz Safarulla",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/39380272@N07/23959606252"
+  },
+  {
+   "src": "assets/photos/ras-al-khor-wildlife-sanctuary/3.webp",
+   "thumb": "assets/photos/ras-al-khor-wildlife-sanctuary/3-sm.webp",
+   "credit": "Fariz Safarulla",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/39380272@N07/24068012985"
+  },
+  {
+   "src": "assets/photos/ras-al-khor-wildlife-sanctuary/4.webp",
+   "thumb": "assets/photos/ras-al-khor-wildlife-sanctuary/4-sm.webp",
+   "credit": "Bigul Malayi",
+   "license": "CC0",
+   "page": "https://wordpress.org/photos/photo/36765b3d25/"
+  },
+  {
    "src": "assets/photos/ras-al-khor-wildlife-sanctuary/1.webp",
    "thumb": "assets/photos/ras-al-khor-wildlife-sanctuary/1-sm.webp",
    "credit": "NASA, International Space Station (2021), cropped",
@@ -108,6 +129,20 @@ TG.registerMedia('uae', { spots: {
  ],
  "al-ain-oasis": [
   {
+   "src": "assets/photos/al-ain-oasis/2.webp",
+   "thumb": "assets/photos/al-ain-oasis/2-sm.webp",
+   "credit": "samuelnabi",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/28309363@N07/14413602767"
+  },
+  {
+   "src": "assets/photos/al-ain-oasis/3.webp",
+   "thumb": "assets/photos/al-ain-oasis/3-sm.webp",
+   "credit": "nheidenbluth",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/29388991@N08/14444431266"
+  },
+  {
    "src": "assets/photos/al-ain-oasis/1.webp",
    "thumb": "assets/photos/al-ain-oasis/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -125,6 +160,20 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "liwa-oasis": [
+  {
+   "src": "assets/photos/liwa-oasis/2.webp",
+   "thumb": "assets/photos/liwa-oasis/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51973905017"
+  },
+  {
+   "src": "assets/photos/liwa-oasis/3.webp",
+   "thumb": "assets/photos/liwa-oasis/3-sm.webp",
+   "credit": "nickandmindymartin",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/126410234@N08/15371594753"
+  },
   {
    "src": "assets/photos/liwa-oasis/1.webp",
    "thumb": "assets/photos/liwa-oasis/1-sm.webp",
@@ -153,6 +202,27 @@ TG.registerMedia('uae', { spots: {
  ],
  "qasr-al-sarab-desert": [
   {
+   "src": "assets/photos/qasr-al-sarab-desert/2.webp",
+   "thumb": "assets/photos/qasr-al-sarab-desert/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974052517"
+  },
+  {
+   "src": "assets/photos/qasr-al-sarab-desert/3.webp",
+   "thumb": "assets/photos/qasr-al-sarab-desert/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51975627620"
+  },
+  {
+   "src": "assets/photos/qasr-al-sarab-desert/4.webp",
+   "thumb": "assets/photos/qasr-al-sarab-desert/4-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51975151558"
+  },
+  {
    "src": "assets/photos/qasr-al-sarab-desert/1.webp",
    "thumb": "assets/photos/qasr-al-sarab-desert/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -161,6 +231,20 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "yas-marina-circuit": [
+  {
+   "src": "assets/photos/yas-marina-circuit/2.webp",
+   "thumb": "assets/photos/yas-marina-circuit/2-sm.webp",
+   "credit": "Rob Alter",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/8962474@N05/5586349470"
+  },
+  {
+   "src": "assets/photos/yas-marina-circuit/3.webp",
+   "thumb": "assets/photos/yas-marina-circuit/3-sm.webp",
+   "credit": "Abdul Awaes",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/21578258@N07/5183097004"
+  },
   {
    "src": "assets/photos/yas-marina-circuit/1.webp",
    "thumb": "assets/photos/yas-marina-circuit/1-sm.webp",
@@ -198,6 +282,27 @@ TG.registerMedia('uae', { spots: {
  ],
  "al-mamzar-beach-park": [
   {
+   "src": "assets/photos/al-mamzar-beach-park/2.webp",
+   "thumb": "assets/photos/al-mamzar-beach-park/2-sm.webp",
+   "credit": "travelourplanet.com",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/63503049@N03/9713309614"
+  },
+  {
+   "src": "assets/photos/al-mamzar-beach-park/3.webp",
+   "thumb": "assets/photos/al-mamzar-beach-park/3-sm.webp",
+   "credit": "travelourplanet.com",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/63503049@N03/9713309364"
+  },
+  {
+   "src": "assets/photos/al-mamzar-beach-park/4.webp",
+   "thumb": "assets/photos/al-mamzar-beach-park/4-sm.webp",
+   "credit": "travelourplanet.com",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/63503049@N03/9713309906"
+  },
+  {
    "src": "assets/photos/al-mamzar-beach-park/1.webp",
    "thumb": "assets/photos/al-mamzar-beach-park/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -224,6 +329,20 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "khorfakkan-beach-corniche": [
+  {
+   "src": "assets/photos/khorfakkan-beach-corniche/2.webp",
+   "thumb": "assets/photos/khorfakkan-beach-corniche/2-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/50051394996"
+  },
+  {
+   "src": "assets/photos/khorfakkan-beach-corniche/3.webp",
+   "thumb": "assets/photos/khorfakkan-beach-corniche/3-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/50050824158"
+  },
   {
    "src": "assets/photos/khorfakkan-beach-corniche/1.webp",
    "thumb": "assets/photos/khorfakkan-beach-corniche/1-sm.webp",
@@ -252,6 +371,20 @@ TG.registerMedia('uae', { spots: {
  ],
  "al-rafisah-dam": [
   {
+   "src": "assets/photos/al-rafisah-dam/2.webp",
+   "thumb": "assets/photos/al-rafisah-dam/2-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/50051645477"
+  },
+  {
+   "src": "assets/photos/al-rafisah-dam/3.webp",
+   "thumb": "assets/photos/al-rafisah-dam/3-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/50050825513"
+  },
+  {
    "src": "assets/photos/al-rafisah-dam/1.webp",
    "thumb": "assets/photos/al-rafisah-dam/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -279,6 +412,27 @@ TG.registerMedia('uae', { spots: {
  ],
  "jebel-jais": [
   {
+   "src": "assets/photos/jebel-jais/2.webp",
+   "thumb": "assets/photos/jebel-jais/2-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/49553014018"
+  },
+  {
+   "src": "assets/photos/jebel-jais/3.webp",
+   "thumb": "assets/photos/jebel-jais/3-sm.webp",
+   "credit": "sunil",
+   "license": "CC0",
+   "page": "https://wordpress.org/photos/photo/913671eedc/"
+  },
+  {
+   "src": "assets/photos/jebel-jais/4.webp",
+   "thumb": "assets/photos/jebel-jais/4-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/50051395651"
+  },
+  {
    "src": "assets/photos/jebel-jais/1.webp",
    "thumb": "assets/photos/jebel-jais/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -296,6 +450,20 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "dubai-desert-conservation-reserve": [
+  {
+   "src": "assets/photos/dubai-desert-conservation-reserve/2.webp",
+   "thumb": "assets/photos/dubai-desert-conservation-reserve/2-sm.webp",
+   "credit": "Kesara Rathnayake (kesara.lk)",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/67322444@N00/54333810117"
+  },
+  {
+   "src": "assets/photos/dubai-desert-conservation-reserve/3.webp",
+   "thumb": "assets/photos/dubai-desert-conservation-reserve/3-sm.webp",
+   "credit": "Kesara Rathnayake (kesara.lk)",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/67322444@N00/54332568959"
+  },
   {
    "src": "assets/photos/dubai-desert-conservation-reserve/1.webp",
    "thumb": "assets/photos/dubai-desert-conservation-reserve/1-sm.webp",
@@ -360,6 +528,20 @@ TG.registerMedia('uae', { spots: {
  ],
  "al-aqah-beach": [
   {
+   "src": "assets/photos/al-aqah-beach/2.webp",
+   "thumb": "assets/photos/al-aqah-beach/2-sm.webp",
+   "credit": "Luca - 'Bluesky'",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/77109529@N00/1267201968"
+  },
+  {
+   "src": "assets/photos/al-aqah-beach/3.webp",
+   "thumb": "assets/photos/al-aqah-beach/3-sm.webp",
+   "credit": "Luca - 'Bluesky'",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/77109529@N00/1267200692"
+  },
+  {
    "src": "assets/photos/al-aqah-beach/1.webp",
    "thumb": "assets/photos/al-aqah-beach/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -386,6 +568,20 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "green-mubazzarah": [
+  {
+   "src": "assets/photos/green-mubazzarah/2.webp",
+   "thumb": "assets/photos/green-mubazzarah/2-sm.webp",
+   "credit": "Pedronet",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/40271931@N00/4181336793"
+  },
+  {
+   "src": "assets/photos/green-mubazzarah/3.webp",
+   "thumb": "assets/photos/green-mubazzarah/3-sm.webp",
+   "credit": "Pedronet",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/40271931@N00/4182102904"
+  },
   {
    "src": "assets/photos/green-mubazzarah/1.webp",
    "thumb": "assets/photos/green-mubazzarah/1-sm.webp",
@@ -459,6 +655,27 @@ TG.registerMedia('uae', { spots: {
  ],
  "global-village-dubai": [
   {
+   "src": "assets/photos/global-village-dubai/2.webp",
+   "thumb": "assets/photos/global-village-dubai/2-sm.webp",
+   "credit": "goodiesfirst",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/49215102@N00/11389740644"
+  },
+  {
+   "src": "assets/photos/global-village-dubai/3.webp",
+   "thumb": "assets/photos/global-village-dubai/3-sm.webp",
+   "credit": "goodiesfirst",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/49215102@N00/11389867703"
+  },
+  {
+   "src": "assets/photos/global-village-dubai/4.webp",
+   "thumb": "assets/photos/global-village-dubai/4-sm.webp",
+   "credit": "Augapfel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/47038415@N00/3250879664"
+  },
+  {
    "src": "assets/photos/global-village-dubai/1.webp",
    "thumb": "assets/photos/global-village-dubai/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -495,6 +712,20 @@ TG.registerMedia('uae', { spots: {
  ],
  "ferrari-world-abu-dhabi": [
   {
+   "src": "assets/photos/ferrari-world-abu-dhabi/2.webp",
+   "thumb": "assets/photos/ferrari-world-abu-dhabi/2-sm.webp",
+   "credit": "samuelnabi",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/28309363@N07/14364815421"
+  },
+  {
+   "src": "assets/photos/ferrari-world-abu-dhabi/3.webp",
+   "thumb": "assets/photos/ferrari-world-abu-dhabi/3-sm.webp",
+   "credit": "samuelnabi",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/28309363@N07/14181524538"
+  },
+  {
    "src": "assets/photos/ferrari-world-abu-dhabi/1.webp",
    "thumb": "assets/photos/ferrari-world-abu-dhabi/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -504,6 +735,27 @@ TG.registerMedia('uae', { spots: {
  ],
  "dubai-marina": [
   {
+   "src": "assets/photos/dubai-marina/2.webp",
+   "thumb": "assets/photos/dubai-marina/2-sm.webp",
+   "credit": "travelourplanet.com",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/63503049@N03/8973482776"
+  },
+  {
+   "src": "assets/photos/dubai-marina/3.webp",
+   "thumb": "assets/photos/dubai-marina/3-sm.webp",
+   "credit": "Christopher Combe Photography",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/79196871@N08/38531079010"
+  },
+  {
+   "src": "assets/photos/dubai-marina/4.webp",
+   "thumb": "assets/photos/dubai-marina/4-sm.webp",
+   "credit": "Studio Sarah Lou",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/86665756@N00/9222864003"
+  },
+  {
    "src": "assets/photos/dubai-marina/1.webp",
    "thumb": "assets/photos/dubai-marina/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -512,6 +764,13 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "al-majaz-waterfront": [
+  {
+   "src": "assets/photos/al-majaz-waterfront/2.webp",
+   "thumb": "assets/photos/al-majaz-waterfront/2-sm.webp",
+   "credit": "Fariz Safarulla",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/39380272@N07/40476487854"
+  },
   {
    "src": "assets/photos/al-majaz-waterfront/1.webp",
    "thumb": "assets/photos/al-majaz-waterfront/1-sm.webp",
@@ -540,6 +799,20 @@ TG.registerMedia('uae', { spots: {
  ],
  "dibba-al-hisn": [
   {
+   "src": "assets/photos/dibba-al-hisn/2.webp",
+   "thumb": "assets/photos/dibba-al-hisn/2-sm.webp",
+   "credit": "Indyblue",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/74807516@N00/39947025134"
+  },
+  {
+   "src": "assets/photos/dibba-al-hisn/3.webp",
+   "thumb": "assets/photos/dibba-al-hisn/3-sm.webp",
+   "credit": "Indyblue",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/74807516@N00/26785774568"
+  },
+  {
    "src": "assets/photos/dibba-al-hisn/1.webp",
    "thumb": "assets/photos/dibba-al-hisn/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -548,6 +821,13 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "kite-beach": [
+  {
+   "src": "assets/photos/kite-beach/2.webp",
+   "thumb": "assets/photos/kite-beach/2-sm.webp",
+   "credit": "too_old_for_swinging",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/134415343@N02/23302512793"
+  },
   {
    "src": "assets/photos/kite-beach/1.webp",
    "thumb": "assets/photos/kite-beach/1-sm.webp",
@@ -594,6 +874,13 @@ TG.registerMedia('uae', { spots: {
  ],
  "galleria-al-maryah-island": [
   {
+   "src": "assets/photos/galleria-al-maryah-island/2.webp",
+   "thumb": "assets/photos/galleria-al-maryah-island/2-sm.webp",
+   "credit": "Abdulla Al Muhairi",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/57866029@N00/52430542067"
+  },
+  {
    "src": "assets/photos/galleria-al-maryah-island/1.webp",
    "thumb": "assets/photos/galleria-al-maryah-island/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -621,11 +908,1257 @@ TG.registerMedia('uae', { spots: {
  ],
  "jbr-the-walk": [
   {
+   "src": "assets/photos/jbr-the-walk/2.webp",
+   "thumb": "assets/photos/jbr-the-walk/2-sm.webp",
+   "credit": "travelourplanet.com",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/63503049@N03/9710295611"
+  },
+  {
+   "src": "assets/photos/jbr-the-walk/3.webp",
+   "thumb": "assets/photos/jbr-the-walk/3-sm.webp",
+   "credit": "travelourplanet.com",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/63503049@N03/9710295471"
+  },
+  {
    "src": "assets/photos/jbr-the-walk/1.webp",
    "thumb": "assets/photos/jbr-the-walk/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.077&lng=55.13&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-05-22T00%3A00%3A00.000Z&toTime=2026-05-22T23%3A59%3A59.999Z"
+  }
+ ],
+ "sheikh-zayed-grand-mosque": [
+  {
+   "src": "assets/photos/sheikh-zayed-grand-mosque/1.webp",
+   "thumb": "assets/photos/sheikh-zayed-grand-mosque/1-sm.webp",
+   "credit": "Rod Waddington",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/64607715@N05/27645741602"
+  },
+  {
+   "src": "assets/photos/sheikh-zayed-grand-mosque/2.webp",
+   "thumb": "assets/photos/sheikh-zayed-grand-mosque/2-sm.webp",
+   "credit": "arripay",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/27466406@N00/8170577256"
+  },
+  {
+   "src": "assets/photos/sheikh-zayed-grand-mosque/3.webp",
+   "thumb": "assets/photos/sheikh-zayed-grand-mosque/3-sm.webp",
+   "credit": "arripay",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/27466406@N00/8170052485"
+  },
+  {
+   "src": "assets/photos/sheikh-zayed-grand-mosque/4.webp",
+   "thumb": "assets/photos/sheikh-zayed-grand-mosque/4-sm.webp",
+   "credit": "arripay",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/27466406@N00/8170412731"
+  }
+ ],
+ "louvre-abu-dhabi": [
+  {
+   "src": "assets/photos/louvre-abu-dhabi/1.webp",
+   "thumb": "assets/photos/louvre-abu-dhabi/1-sm.webp",
+   "credit": "a.canvas.of.light",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/96346885@N04/52568978389"
+  },
+  {
+   "src": "assets/photos/louvre-abu-dhabi/2.webp",
+   "thumb": "assets/photos/louvre-abu-dhabi/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51973929702"
+  },
+  {
+   "src": "assets/photos/louvre-abu-dhabi/3.webp",
+   "thumb": "assets/photos/louvre-abu-dhabi/3-sm.webp",
+   "credit": "jlcampbell104",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/104346167@N06/38505507436"
+  }
+ ],
+ "qasr-al-hosn": [
+  {
+   "src": "assets/photos/qasr-al-hosn/1.webp",
+   "thumb": "assets/photos/qasr-al-hosn/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51975052044"
+  },
+  {
+   "src": "assets/photos/qasr-al-hosn/2.webp",
+   "thumb": "assets/photos/qasr-al-hosn/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974770371"
+  },
+  {
+   "src": "assets/photos/qasr-al-hosn/3.webp",
+   "thumb": "assets/photos/qasr-al-hosn/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51973762502"
+  }
+ ],
+ "qasr-al-watan": [
+  {
+   "src": "assets/photos/qasr-al-watan/1.webp",
+   "thumb": "assets/photos/qasr-al-watan/1-sm.webp",
+   "credit": "www.wbayer.com - www.facebook.com/wbayercom",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/76319087@N08/53553612564"
+  },
+  {
+   "src": "assets/photos/qasr-al-watan/2.webp",
+   "thumb": "assets/photos/qasr-al-watan/2-sm.webp",
+   "credit": "www.wbayer.com - www.facebook.com/wbayercom",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/76319087@N08/53553472793"
+  },
+  {
+   "src": "assets/photos/qasr-al-watan/3.webp",
+   "thumb": "assets/photos/qasr-al-watan/3-sm.webp",
+   "credit": "www.wbayer.com - www.facebook.com/wbayercom",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/76319087@N08/53553721765"
+  }
+ ],
+ "heritage-village-abu-dhabi": [
+  {
+   "src": "assets/photos/heritage-village-abu-dhabi/1.webp",
+   "thumb": "assets/photos/heritage-village-abu-dhabi/1-sm.webp",
+   "credit": "lucadex",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/51288041@N00/2856745962"
+  },
+  {
+   "src": "assets/photos/heritage-village-abu-dhabi/2.webp",
+   "thumb": "assets/photos/heritage-village-abu-dhabi/2-sm.webp",
+   "credit": "miss_rogue",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/92544710@N00/3153403098"
+  }
+ ],
+ "abrahamic-family-house": [
+  {
+   "src": "assets/photos/abrahamic-family-house/1.webp",
+   "thumb": "assets/photos/abrahamic-family-house/1-sm.webp",
+   "credit": "boozieboozie",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/195239137@N02/52815203798"
+  },
+  {
+   "src": "assets/photos/abrahamic-family-house/2.webp",
+   "thumb": "assets/photos/abrahamic-family-house/2-sm.webp",
+   "credit": "boozieboozie",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/195239137@N02/52785100704"
+  }
+ ],
+ "wahat-al-karama": [
+  {
+   "src": "assets/photos/wahat-al-karama/1.webp",
+   "thumb": "assets/photos/wahat-al-karama/1-sm.webp",
+   "credit": "http://www.presidencia.gob.ec/",
+   "license": "Public domain",
+   "page": "https://www.flickr.com/photos/7965504@N03/54966672811"
+  }
+ ],
+ "founders-memorial-abu-dhabi": [
+  {
+   "src": "assets/photos/founders-memorial-abu-dhabi/1.webp",
+   "thumb": "assets/photos/founders-memorial-abu-dhabi/1-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/32047410998"
+  },
+  {
+   "src": "assets/photos/founders-memorial-abu-dhabi/2.webp",
+   "thumb": "assets/photos/founders-memorial-abu-dhabi/2-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/32047411488"
+  }
+ ],
+ "emirates-palace": [
+  {
+   "src": "assets/photos/emirates-palace/1.webp",
+   "thumb": "assets/photos/emirates-palace/1-sm.webp",
+   "credit": "Luca - 'Bluesky'",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/77109529@N00/344381362"
+  },
+  {
+   "src": "assets/photos/emirates-palace/2.webp",
+   "thumb": "assets/photos/emirates-palace/2-sm.webp",
+   "credit": "quixpeed",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/57576666@N07/8643117823"
+  },
+  {
+   "src": "assets/photos/emirates-palace/3.webp",
+   "thumb": "assets/photos/emirates-palace/3-sm.webp",
+   "credit": "Zselosz",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/43678165@N05/4250200603"
+  }
+ ],
+ "observation-deck-300-etihad-towers": [
+  {
+   "src": "assets/photos/observation-deck-300-etihad-towers/1.webp",
+   "thumb": "assets/photos/observation-deck-300-etihad-towers/1-sm.webp",
+   "credit": "Christoph Derndorfer",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/14184479@N02/24481468882"
+  }
+ ],
+ "capital-gate": [
+  {
+   "src": "assets/photos/capital-gate/1.webp",
+   "thumb": "assets/photos/capital-gate/1-sm.webp",
+   "credit": "DjordjeR",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/47508852@N02/19053072309"
+  },
+  {
+   "src": "assets/photos/capital-gate/2.webp",
+   "thumb": "assets/photos/capital-gate/2-sm.webp",
+   "credit": "Se.By.",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/78051511@N03/7717949100"
+  }
+ ],
+ "yas-waterworld": [
+  {
+   "src": "assets/photos/yas-waterworld/1.webp",
+   "thumb": "assets/photos/yas-waterworld/1-sm.webp",
+   "credit": "Studio Sarah Lou",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/86665756@N00/8637345849"
+  },
+  {
+   "src": "assets/photos/yas-waterworld/2.webp",
+   "thumb": "assets/photos/yas-waterworld/2-sm.webp",
+   "credit": "Studio Sarah Lou",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/86665756@N00/8631535321"
+  }
+ ],
+ "emirates-park-zoo": [
+  {
+   "src": "assets/photos/emirates-park-zoo/1.webp",
+   "thumb": "assets/photos/emirates-park-zoo/1-sm.webp",
+   "credit": "shankar s.",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/77742560@N06/15821657874"
+  },
+  {
+   "src": "assets/photos/emirates-park-zoo/2.webp",
+   "thumb": "assets/photos/emirates-park-zoo/2-sm.webp",
+   "credit": "pelican",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/85936780@N00/15605867868"
+  },
+  {
+   "src": "assets/photos/emirates-park-zoo/3.webp",
+   "thumb": "assets/photos/emirates-park-zoo/3-sm.webp",
+   "credit": "pelican",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/85936780@N00/15171836243"
+  }
+ ],
+ "yas-mall": [
+  {
+   "src": "assets/photos/yas-mall/1.webp",
+   "thumb": "assets/photos/yas-mall/1-sm.webp",
+   "credit": "ToGa Wanderings",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/69031678@N00/16040773013"
+  },
+  {
+   "src": "assets/photos/yas-mall/2.webp",
+   "thumb": "assets/photos/yas-mall/2-sm.webp",
+   "credit": "Abdulla Al Muhairi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/57866029@N00/31722875208"
+  }
+ ],
+ "abu-dhabi-mall": [
+  {
+   "src": "assets/photos/abu-dhabi-mall/1.webp",
+   "thumb": "assets/photos/abu-dhabi-mall/1-sm.webp",
+   "credit": "knowbeme",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/142011119@N03/27703436282"
+  },
+  {
+   "src": "assets/photos/abu-dhabi-mall/2.webp",
+   "thumb": "assets/photos/abu-dhabi-mall/2-sm.webp",
+   "credit": "Abdulla Al Muhairi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/57866029@N00/11909367196"
+  }
+ ],
+ "marina-mall-abu-dhabi": [
+  {
+   "src": "assets/photos/marina-mall-abu-dhabi/1.webp",
+   "thumb": "assets/photos/marina-mall-abu-dhabi/1-sm.webp",
+   "credit": "Masaru Kamikura",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/20119192@N00/3944330328"
+  },
+  {
+   "src": "assets/photos/marina-mall-abu-dhabi/2.webp",
+   "thumb": "assets/photos/marina-mall-abu-dhabi/2-sm.webp",
+   "credit": "*_*",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/22539273@N00/15858296767"
+  }
+ ],
+ "al-wahda-mall": [
+  {
+   "src": "assets/photos/al-wahda-mall/1.webp",
+   "thumb": "assets/photos/al-wahda-mall/1-sm.webp",
+   "credit": "shazzandrob",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/23803811@N07/7031211425"
+  },
+  {
+   "src": "assets/photos/al-wahda-mall/2.webp",
+   "thumb": "assets/photos/al-wahda-mall/2-sm.webp",
+   "credit": "Abdulla Al Muhairi",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/57866029@N00/52105650027"
+  }
+ ],
+ "al-jahili-fort": [
+  {
+   "src": "assets/photos/al-jahili-fort/1.webp",
+   "thumb": "assets/photos/al-jahili-fort/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51973835422"
+  },
+  {
+   "src": "assets/photos/al-jahili-fort/2.webp",
+   "thumb": "assets/photos/al-jahili-fort/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974844071"
+  },
+  {
+   "src": "assets/photos/al-jahili-fort/3.webp",
+   "thumb": "assets/photos/al-jahili-fort/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974917093"
+  }
+ ],
+ "al-ain-palace-museum": [
+  {
+   "src": "assets/photos/al-ain-palace-museum/1.webp",
+   "thumb": "assets/photos/al-ain-palace-museum/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974829441"
+  },
+  {
+   "src": "assets/photos/al-ain-palace-museum/2.webp",
+   "thumb": "assets/photos/al-ain-palace-museum/2-sm.webp",
+   "credit": "www.traveljunction.com",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/128012202@N05/16427672870"
+  },
+  {
+   "src": "assets/photos/al-ain-palace-museum/3.webp",
+   "thumb": "assets/photos/al-ain-palace-museum/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51973821087"
+  }
+ ],
+ "al-ain-zoo": [
+  {
+   "src": "assets/photos/al-ain-zoo/1.webp",
+   "thumb": "assets/photos/al-ain-zoo/1-sm.webp",
+   "credit": "pelican",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/85936780@N00/7540549928"
+  },
+  {
+   "src": "assets/photos/al-ain-zoo/2.webp",
+   "thumb": "assets/photos/al-ain-zoo/2-sm.webp",
+   "credit": "pelican",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/85936780@N00/7540569316"
+  }
+ ],
+ "al-ain-camel-market": [
+  {
+   "src": "assets/photos/al-ain-camel-market/1.webp",
+   "thumb": "assets/photos/al-ain-camel-market/1-sm.webp",
+   "credit": "nheidenbluth",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/29388991@N08/14467534115"
+  },
+  {
+   "src": "assets/photos/al-ain-camel-market/2.webp",
+   "thumb": "assets/photos/al-ain-camel-market/2-sm.webp",
+   "credit": "nheidenbluth",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/29388991@N08/14464176011"
+  },
+  {
+   "src": "assets/photos/al-ain-camel-market/3.webp",
+   "thumb": "assets/photos/al-ain-camel-market/3-sm.webp",
+   "credit": "nheidenbluth",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/29388991@N08/14466377054"
+  }
+ ],
+ "hili-fun-city": [
+  {
+   "src": "assets/photos/hili-fun-city/1.webp",
+   "thumb": "assets/photos/hili-fun-city/1-sm.webp",
+   "credit": "milst1",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/9036889@N06/25436337444"
+  }
+ ],
+ "liwa-forts": [
+  {
+   "src": "assets/photos/liwa-forts/1.webp",
+   "thumb": "assets/photos/liwa-forts/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51975477200"
+  },
+  {
+   "src": "assets/photos/liwa-forts/2.webp",
+   "thumb": "assets/photos/liwa-forts/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974920841"
+  },
+  {
+   "src": "assets/photos/liwa-forts/3.webp",
+   "thumb": "assets/photos/liwa-forts/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974916116"
+  }
+ ],
+ "emirates-national-auto-museum": [
+  {
+   "src": "assets/photos/emirates-national-auto-museum/1.webp",
+   "thumb": "assets/photos/emirates-national-auto-museum/1-sm.webp",
+   "credit": "Pedronet",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/40271931@N00/4185554414"
+  },
+  {
+   "src": "assets/photos/emirates-national-auto-museum/2.webp",
+   "thumb": "assets/photos/emirates-national-auto-museum/2-sm.webp",
+   "credit": "Abdulla Al Muhairi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/57866029@N00/6948668631"
+  },
+  {
+   "src": "assets/photos/emirates-national-auto-museum/3.webp",
+   "thumb": "assets/photos/emirates-national-auto-museum/3-sm.webp",
+   "credit": "Abdulla Al Muhairi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/57866029@N00/6948610371"
+  }
+ ],
+ "al-fahidi-fort-museum": [
+  {
+   "src": "assets/photos/al-fahidi-fort-museum/1.webp",
+   "thumb": "assets/photos/al-fahidi-fort-museum/1-sm.webp",
+   "credit": "Enygmatic-Halycon",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/92546124@N00/11147213474"
+  },
+  {
+   "src": "assets/photos/al-fahidi-fort-museum/2.webp",
+   "thumb": "assets/photos/al-fahidi-fort-museum/2-sm.webp",
+   "credit": "waitscm",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/78341140@N00/16452170737"
+  },
+  {
+   "src": "assets/photos/al-fahidi-fort-museum/3.webp",
+   "thumb": "assets/photos/al-fahidi-fort-museum/3-sm.webp",
+   "credit": "Rob Young",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/76562640@N00/8667298481"
+  }
+ ],
+ "al-fahidi-historical-neighbourhood": [
+  {
+   "src": "assets/photos/al-fahidi-historical-neighbourhood/1.webp",
+   "thumb": "assets/photos/al-fahidi-historical-neighbourhood/1-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/44992062055"
+  },
+  {
+   "src": "assets/photos/al-fahidi-historical-neighbourhood/2.webp",
+   "thumb": "assets/photos/al-fahidi-historical-neighbourhood/2-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/44992058165"
+  },
+  {
+   "src": "assets/photos/al-fahidi-historical-neighbourhood/3.webp",
+   "thumb": "assets/photos/al-fahidi-historical-neighbourhood/3-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/44992057425"
+  }
+ ],
+ "coffee-museum-dubai": [
+  {
+   "src": "assets/photos/coffee-museum-dubai/1.webp",
+   "thumb": "assets/photos/coffee-museum-dubai/1-sm.webp",
+   "credit": "scotted400",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/30557460@N05/46952647082"
+  }
+ ],
+ "al-shindagha-museum": [
+  {
+   "src": "assets/photos/al-shindagha-museum/1.webp",
+   "thumb": "assets/photos/al-shindagha-museum/1-sm.webp",
+   "credit": "Se.By.",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/78051511@N03/7674716814"
+  }
+ ],
+ "saeed-al-maktoum-house": [
+  {
+   "src": "assets/photos/saeed-al-maktoum-house/1.webp",
+   "thumb": "assets/photos/saeed-al-maktoum-house/1-sm.webp",
+   "credit": "www.mgaylard.co.uk and thanks for looking",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/16564965@N04/53880376050"
+  }
+ ],
+ "jumeirah-mosque": [
+  {
+   "src": "assets/photos/jumeirah-mosque/1.webp",
+   "thumb": "assets/photos/jumeirah-mosque/1-sm.webp",
+   "credit": "PhareannaH[berhabuk]",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/12461962@N03/3216054008"
+  },
+  {
+   "src": "assets/photos/jumeirah-mosque/2.webp",
+   "thumb": "assets/photos/jumeirah-mosque/2-sm.webp",
+   "credit": "pjf.id.au",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/92134758@N00/3655575895"
+  },
+  {
+   "src": "assets/photos/jumeirah-mosque/3.webp",
+   "thumb": "assets/photos/jumeirah-mosque/3-sm.webp",
+   "credit": "gavinsblog",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/71461162@N00/48805267"
+  }
+ ],
+ "burj-khalifa": [
+  {
+   "src": "assets/photos/burj-khalifa/1.webp",
+   "thumb": "assets/photos/burj-khalifa/1-sm.webp",
+   "credit": "*_*",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/22539273@N00/15193770373"
+  },
+  {
+   "src": "assets/photos/burj-khalifa/2.webp",
+   "thumb": "assets/photos/burj-khalifa/2-sm.webp",
+   "credit": "*_*",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/22539273@N00/15627274629"
+  },
+  {
+   "src": "assets/photos/burj-khalifa/3.webp",
+   "thumb": "assets/photos/burj-khalifa/3-sm.webp",
+   "credit": "mckaysavage",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/56796376@N00/5374367940"
+  }
+ ],
+ "dubai-fountain": [
+  {
+   "src": "assets/photos/dubai-fountain/1.webp",
+   "thumb": "assets/photos/dubai-fountain/1-sm.webp",
+   "credit": "arripay",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/27466406@N00/8204092480"
+  },
+  {
+   "src": "assets/photos/dubai-fountain/2.webp",
+   "thumb": "assets/photos/dubai-fountain/2-sm.webp",
+   "credit": "Cory M. Grenier",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/26087974@N05/11387138185"
+  },
+  {
+   "src": "assets/photos/dubai-fountain/3.webp",
+   "thumb": "assets/photos/dubai-fountain/3-sm.webp",
+   "credit": "akasped",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/26736723@N00/15795939749"
+  }
+ ],
+ "museum-of-the-future": [
+  {
+   "src": "assets/photos/museum-of-the-future/1.webp",
+   "thumb": "assets/photos/museum-of-the-future/1-sm.webp",
+   "credit": "ccnull.de Bilddatenbank",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/115225894@N07/54313880810"
+  },
+  {
+   "src": "assets/photos/museum-of-the-future/2.webp",
+   "thumb": "assets/photos/museum-of-the-future/2-sm.webp",
+   "credit": "Simon_sees",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/39551170@N02/52070688089"
+  }
+ ],
+ "burj-al-arab": [
+  {
+   "src": "assets/photos/burj-al-arab/1.webp",
+   "thumb": "assets/photos/burj-al-arab/1-sm.webp",
+   "credit": "BPPrice",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/73082817@N03/8336727405"
+  },
+  {
+   "src": "assets/photos/burj-al-arab/2.webp",
+   "thumb": "assets/photos/burj-al-arab/2-sm.webp",
+   "credit": "Arch_Sam",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/132084522@N05/17102708077"
+  },
+  {
+   "src": "assets/photos/burj-al-arab/3.webp",
+   "thumb": "assets/photos/burj-al-arab/3-sm.webp",
+   "credit": "Jackie L Chan",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/35034364511@N01/224081487"
+  }
+ ],
+ "ain-dubai": [
+  {
+   "src": "assets/photos/ain-dubai/1.webp",
+   "thumb": "assets/photos/ain-dubai/1-sm.webp",
+   "credit": "markwatkin",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/15630848@N04/37832170594"
+  }
+ ],
+ "dubai-frame": [
+  {
+   "src": "assets/photos/dubai-frame/1.webp",
+   "thumb": "assets/photos/dubai-frame/1-sm.webp",
+   "credit": "Ashwin Kumar",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/34501870@N00/30368072718"
+  },
+  {
+   "src": "assets/photos/dubai-frame/2.webp",
+   "thumb": "assets/photos/dubai-frame/2-sm.webp",
+   "credit": "HyunJaePark",
+   "license": "Public domain",
+   "page": "https://www.flickr.com/photos/49952487@N08/28046624018"
+  },
+  {
+   "src": "assets/photos/dubai-frame/3.webp",
+   "thumb": "assets/photos/dubai-frame/3-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/44101342410"
+  }
+ ],
+ "dubai-opera": [
+  {
+   "src": "assets/photos/dubai-opera/1.webp",
+   "thumb": "assets/photos/dubai-opera/1-sm.webp",
+   "credit": "Francisco Anzola",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10345599@N03/49110938316"
+  },
+  {
+   "src": "assets/photos/dubai-opera/2.webp",
+   "thumb": "assets/photos/dubai-opera/2-sm.webp",
+   "credit": "heyexplorer.com",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/193462636@N06/51374624577"
+  }
+ ],
+ "alserkal-avenue": [
+  {
+   "src": "assets/photos/alserkal-avenue/1.webp",
+   "thumb": "assets/photos/alserkal-avenue/1-sm.webp",
+   "credit": "siska maria eviline",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/63803822@N06/23604995246"
+  }
+ ],
+ "dubai-miracle-garden": [
+  {
+   "src": "assets/photos/dubai-miracle-garden/1.webp",
+   "thumb": "assets/photos/dubai-miracle-garden/1-sm.webp",
+   "credit": "oiva_eskola",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/8107050@N02/26412631345"
+  },
+  {
+   "src": "assets/photos/dubai-miracle-garden/2.webp",
+   "thumb": "assets/photos/dubai-miracle-garden/2-sm.webp",
+   "credit": "oiva_eskola",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/8107050@N02/26412629035"
+  },
+  {
+   "src": "assets/photos/dubai-miracle-garden/3.webp",
+   "thumb": "assets/photos/dubai-miracle-garden/3-sm.webp",
+   "credit": "Dennis S. Hurd",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43296902@N00/51955183545"
+  }
+ ],
+ "dubai-butterfly-garden": [
+  {
+   "src": "assets/photos/dubai-butterfly-garden/1.webp",
+   "thumb": "assets/photos/dubai-butterfly-garden/1-sm.webp",
+   "credit": "oiva_eskola",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/8107050@N02/26678422881"
+  },
+  {
+   "src": "assets/photos/dubai-butterfly-garden/2.webp",
+   "thumb": "assets/photos/dubai-butterfly-garden/2-sm.webp",
+   "credit": "www.wbayer.com - www.facebook.com/wbayercom",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/76319087@N08/53529387702"
+  }
+ ],
+ "dubai-garden-glow": [
+  {
+   "src": "assets/photos/dubai-garden-glow/1.webp",
+   "thumb": "assets/photos/dubai-garden-glow/1-sm.webp",
+   "credit": "Rob Young",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/76562640@N00/40419592655"
+  },
+  {
+   "src": "assets/photos/dubai-garden-glow/2.webp",
+   "thumb": "assets/photos/dubai-garden-glow/2-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/32046104378"
+  }
+ ],
+ "motiongate-dubai": [
+  {
+   "src": "assets/photos/motiongate-dubai/1.webp",
+   "thumb": "assets/photos/motiongate-dubai/1-sm.webp",
+   "credit": "milst1",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/9036889@N06/39180644980"
+  },
+  {
+   "src": "assets/photos/motiongate-dubai/2.webp",
+   "thumb": "assets/photos/motiongate-dubai/2-sm.webp",
+   "credit": "Roller Coaster Philosophy",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/32916425@N04/40417876090"
+  }
+ ],
+ "wild-wadi-waterpark": [
+  {
+   "src": "assets/photos/wild-wadi-waterpark/1.webp",
+   "thumb": "assets/photos/wild-wadi-waterpark/1-sm.webp",
+   "credit": "Studio Sarah Lou",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/86665756@N00/7576465234"
+  },
+  {
+   "src": "assets/photos/wild-wadi-waterpark/2.webp",
+   "thumb": "assets/photos/wild-wadi-waterpark/2-sm.webp",
+   "credit": "Studio Sarah Lou",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/86665756@N00/7576505474"
+  }
+ ],
+ "dubai-aquarium-underwater-zoo": [
+  {
+   "src": "assets/photos/dubai-aquarium-underwater-zoo/1.webp",
+   "thumb": "assets/photos/dubai-aquarium-underwater-zoo/1-sm.webp",
+   "credit": "jurvetson",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/44124348109@N01/41887968121"
+  }
+ ],
+ "ski-dubai": [
+  {
+   "src": "assets/photos/ski-dubai/1.webp",
+   "thumb": "assets/photos/ski-dubai/1-sm.webp",
+   "credit": "neekoh.fi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/45592569@N06/5607438621"
+  },
+  {
+   "src": "assets/photos/ski-dubai/2.webp",
+   "thumb": "assets/photos/ski-dubai/2-sm.webp",
+   "credit": "Lars Plougmann",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/75062596@N00/339389740"
+  }
+ ],
+ "dubai-ice-rink": [
+  {
+   "src": "assets/photos/dubai-ice-rink/1.webp",
+   "thumb": "assets/photos/dubai-ice-rink/1-sm.webp",
+   "credit": "oiva_eskola",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/8107050@N02/16317627849"
+  }
+ ],
+ "aya-universe-wafi": [
+  {
+   "src": "assets/photos/aya-universe-wafi/1.webp",
+   "thumb": "assets/photos/aya-universe-wafi/1-sm.webp",
+   "credit": "www.wbayer.com - www.facebook.com/wbayercom",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/76319087@N08/53530515993"
+  },
+  {
+   "src": "assets/photos/aya-universe-wafi/2.webp",
+   "thumb": "assets/photos/aya-universe-wafi/2-sm.webp",
+   "credit": "www.wbayer.com - www.facebook.com/wbayercom",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/76319087@N08/53530323136"
+  }
+ ],
+ "zabeel-park": [
+  {
+   "src": "assets/photos/zabeel-park/1.webp",
+   "thumb": "assets/photos/zabeel-park/1-sm.webp",
+   "credit": "kathrin_mezger",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/26094756@N04/8234958561"
+  },
+  {
+   "src": "assets/photos/zabeel-park/2.webp",
+   "thumb": "assets/photos/zabeel-park/2-sm.webp",
+   "credit": "kathrin_mezger",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/26094756@N04/8236023994"
+  }
+ ],
+ "hatta-wadi-hub": [
+  {
+   "src": "assets/photos/hatta-wadi-hub/1.webp",
+   "thumb": "assets/photos/hatta-wadi-hub/1-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/49816330767"
+  },
+  {
+   "src": "assets/photos/hatta-wadi-hub/2.webp",
+   "thumb": "assets/photos/hatta-wadi-hub/2-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/49816020831"
+  }
+ ],
+ "dubai-mall": [
+  {
+   "src": "assets/photos/dubai-mall/1.webp",
+   "thumb": "assets/photos/dubai-mall/1-sm.webp",
+   "credit": "SJByles",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/37748462@N07/5319122159"
+  }
+ ],
+ "mall-of-the-emirates": [
+  {
+   "src": "assets/photos/mall-of-the-emirates/1.webp",
+   "thumb": "assets/photos/mall-of-the-emirates/1-sm.webp",
+   "credit": "travelourplanet.com",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/63503049@N03/8973609608"
+  }
+ ],
+ "ibn-battuta-mall": [
+  {
+   "src": "assets/photos/ibn-battuta-mall/1.webp",
+   "thumb": "assets/photos/ibn-battuta-mall/1-sm.webp",
+   "credit": "justDONQUE.images",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/24236150@N04/4453750100"
+  },
+  {
+   "src": "assets/photos/ibn-battuta-mall/2.webp",
+   "thumb": "assets/photos/ibn-battuta-mall/2-sm.webp",
+   "credit": "Bryn Pinzgauer",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/12394349@N06/6817008793"
+  }
+ ],
+ "dubai-festival-city-mall": [
+  {
+   "src": "assets/photos/dubai-festival-city-mall/1.webp",
+   "thumb": "assets/photos/dubai-festival-city-mall/1-sm.webp",
+   "credit": "goodiesfirst",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/49215102@N00/7797140798"
+  }
+ ],
+ "dubai-marina-mall": [
+  {
+   "src": "assets/photos/dubai-marina-mall/1.webp",
+   "thumb": "assets/photos/dubai-marina-mall/1-sm.webp",
+   "credit": "*_*",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/22539273@N00/15250723453"
+  },
+  {
+   "src": "assets/photos/dubai-marina-mall/2.webp",
+   "thumb": "assets/photos/dubai-marina-mall/2-sm.webp",
+   "credit": "olekvi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/29931407@N00/5604176432"
+  }
+ ],
+ "city-centre-deira": [
+  {
+   "src": "assets/photos/city-centre-deira/1.webp",
+   "thumb": "assets/photos/city-centre-deira/1-sm.webp",
+   "credit": "olekvi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/29931407@N00/5603581921"
+  }
+ ],
+ "burjuman": [
+  {
+   "src": "assets/photos/burjuman/1.webp",
+   "thumb": "assets/photos/burjuman/1-sm.webp",
+   "credit": "Dennis S. Hurd",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43296902@N00/51689351014"
+  }
+ ],
+ "dragon-mart": [
+  {
+   "src": "assets/photos/dragon-mart/1.webp",
+   "thumb": "assets/photos/dragon-mart/1-sm.webp",
+   "credit": "olekvi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/29931407@N00/5604255072"
+  },
+  {
+   "src": "assets/photos/dragon-mart/2.webp",
+   "thumb": "assets/photos/dragon-mart/2-sm.webp",
+   "credit": "Ahmed Rabea",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/62204521@N00/168499129"
+  }
+ ],
+ "outlet-village-dubai": [
+  {
+   "src": "assets/photos/outlet-village-dubai/1.webp",
+   "thumb": "assets/photos/outlet-village-dubai/1-sm.webp",
+   "credit": "Kesara Rathnayake (kesara.lk)",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/67322444@N00/54439256569"
+  }
+ ],
+ "gold-souk-dubai": [
+  {
+   "src": "assets/photos/gold-souk-dubai/1.webp",
+   "thumb": "assets/photos/gold-souk-dubai/1-sm.webp",
+   "credit": "Rob Young",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/76562640@N00/8668422526"
+  },
+  {
+   "src": "assets/photos/gold-souk-dubai/2.webp",
+   "thumb": "assets/photos/gold-souk-dubai/2-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/44992009615"
+  },
+  {
+   "src": "assets/photos/gold-souk-dubai/3.webp",
+   "thumb": "assets/photos/gold-souk-dubai/3-sm.webp",
+   "credit": "buggolo",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/87863966@N00/3035718380"
+  }
+ ],
+ "spice-souk-dubai": [
+  {
+   "src": "assets/photos/spice-souk-dubai/1.webp",
+   "thumb": "assets/photos/spice-souk-dubai/1-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/32033807008"
+  },
+  {
+   "src": "assets/photos/spice-souk-dubai/2.webp",
+   "thumb": "assets/photos/spice-souk-dubai/2-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/45855190222"
+  },
+  {
+   "src": "assets/photos/spice-souk-dubai/3.webp",
+   "thumb": "assets/photos/spice-souk-dubai/3-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/30965913077"
+  }
+ ],
+ "textile-souk-dubai": [
+  {
+   "src": "assets/photos/textile-souk-dubai/1.webp",
+   "thumb": "assets/photos/textile-souk-dubai/1-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/44992080785"
+  },
+  {
+   "src": "assets/photos/textile-souk-dubai/2.webp",
+   "thumb": "assets/photos/textile-souk-dubai/2-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/44992074545"
+  }
+ ],
+ "souk-al-bahar": [
+  {
+   "src": "assets/photos/souk-al-bahar/1.webp",
+   "thumb": "assets/photos/souk-al-bahar/1-sm.webp",
+   "credit": "*_*",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/22539273@N00/15811293841"
+  },
+  {
+   "src": "assets/photos/souk-al-bahar/2.webp",
+   "thumb": "assets/photos/souk-al-bahar/2-sm.webp",
+   "credit": "neekoh.fi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/45592569@N06/5607446371"
+  }
+ ],
+ "souk-madinat-jumeirah": [
+  {
+   "src": "assets/photos/souk-madinat-jumeirah/1.webp",
+   "thumb": "assets/photos/souk-madinat-jumeirah/1-sm.webp",
+   "credit": "Edgardo W. Olivera",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/124137421@N04/36006613051"
+  },
+  {
+   "src": "assets/photos/souk-madinat-jumeirah/2.webp",
+   "thumb": "assets/photos/souk-madinat-jumeirah/2-sm.webp",
+   "credit": "travelourplanet.com",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/63503049@N03/8973610328"
+  },
+  {
+   "src": "assets/photos/souk-madinat-jumeirah/3.webp",
+   "thumb": "assets/photos/souk-madinat-jumeirah/3-sm.webp",
+   "credit": "*_*",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/22539273@N00/15851758236"
+  }
+ ],
+ "al-seef-dubai": [
+  {
+   "src": "assets/photos/al-seef-dubai/1.webp",
+   "thumb": "assets/photos/al-seef-dubai/1-sm.webp",
+   "credit": "Ankur Panchbudhe",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28747587@N00/45180801524"
+  },
+  {
+   "src": "assets/photos/al-seef-dubai/2.webp",
+   "thumb": "assets/photos/al-seef-dubai/2-sm.webp",
+   "credit": "anoldent",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/8563790@N08/51828286109"
+  }
+ ],
+ "karama-market": [
+  {
+   "src": "assets/photos/karama-market/1.webp",
+   "thumb": "assets/photos/karama-market/1-sm.webp",
+   "credit": "Dennis S. Hurd",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43296902@N00/51695629070"
+  }
+ ],
+ "ripe-market-dubai": [
+  {
+   "src": "assets/photos/ripe-market-dubai/1.webp",
+   "thumb": "assets/photos/ripe-market-dubai/1-sm.webp",
+   "credit": "Abdulla Al Muhairi",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/57866029@N00/24521707733"
+  }
+ ],
+ "sharjah-museum-islamic-civilization": [
+  {
+   "src": "assets/photos/sharjah-museum-islamic-civilization/1.webp",
+   "thumb": "assets/photos/sharjah-museum-islamic-civilization/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974085037"
+  }
+ ],
+ "sharjah-art-museum": [
+  {
+   "src": "assets/photos/sharjah-art-museum/1.webp",
+   "thumb": "assets/photos/sharjah-art-museum/1-sm.webp",
+   "credit": "jensimon7",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/13152980@N00/876519695"
+  },
+  {
+   "src": "assets/photos/sharjah-art-museum/2.webp",
+   "thumb": "assets/photos/sharjah-art-museum/2-sm.webp",
+   "credit": "jensimon7",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/13152980@N00/877237372"
+  }
+ ],
+ "al-mahatta-museum": [
+  {
+   "src": "assets/photos/al-mahatta-museum/1.webp",
+   "thumb": "assets/photos/al-mahatta-museum/1-sm.webp",
+   "credit": "Support your local Air Museum! (HawkeyeUK)",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/65001151@N03/21952089026"
+  },
+  {
+   "src": "assets/photos/al-mahatta-museum/2.webp",
+   "thumb": "assets/photos/al-mahatta-museum/2-sm.webp",
+   "credit": "HawkeyeUK - Support your local Air Museum!",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/65001151@N03/21815557959"
+  }
+ ],
+ "al-noor-mosque-sharjah": [
+  {
+   "src": "assets/photos/al-noor-mosque-sharjah/1.webp",
+   "thumb": "assets/photos/al-noor-mosque-sharjah/1-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/40757351474"
+  }
+ ],
+ "al-qasba": [
+  {
+   "src": "assets/photos/al-qasba/1.webp",
+   "thumb": "assets/photos/al-qasba/1-sm.webp",
+   "credit": "Francisco Anzola",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10345599@N03/51415706156"
+  }
+ ],
+ "blue-souk-sharjah": [
+  {
+   "src": "assets/photos/blue-souk-sharjah/1.webp",
+   "thumb": "assets/photos/blue-souk-sharjah/1-sm.webp",
+   "credit": "Infomastern",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/55856449@N04/8277680329"
+  },
+  {
+   "src": "assets/photos/blue-souk-sharjah/2.webp",
+   "thumb": "assets/photos/blue-souk-sharjah/2-sm.webp",
+   "credit": "Infomastern",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/55856449@N04/8279824426"
+  }
+ ],
+ "souq-al-jubail": [
+  {
+   "src": "assets/photos/souq-al-jubail/1.webp",
+   "thumb": "assets/photos/souq-al-jubail/1-sm.webp",
+   "credit": "Gabby Canonizado 02 (New account)",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/58227652@N02/27335573707"
+  }
+ ],
+ "sahara-centre-sharjah": [
+  {
+   "src": "assets/photos/sahara-centre-sharjah/1.webp",
+   "thumb": "assets/photos/sahara-centre-sharjah/1-sm.webp",
+   "credit": "milst1",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/9036889@N06/26015810236"
+  },
+  {
+   "src": "assets/photos/sahara-centre-sharjah/2.webp",
+   "thumb": "assets/photos/sahara-centre-sharjah/2-sm.webp",
+   "credit": "milst1",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/9036889@N06/25975375561"
+  }
+ ],
+ "falaj-al-mualla-fort": [
+  {
+   "src": "assets/photos/falaj-al-mualla-fort/1.webp",
+   "thumb": "assets/photos/falaj-al-mualla-fort/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51975456565"
+  },
+  {
+   "src": "assets/photos/falaj-al-mualla-fort/2.webp",
+   "thumb": "assets/photos/falaj-al-mualla-fort/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974973868"
+  },
+  {
+   "src": "assets/photos/falaj-al-mualla-fort/3.webp",
+   "thumb": "assets/photos/falaj-al-mualla-fort/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974895751"
+  }
+ ],
+ "sheikh-zayed-mosque-fujairah": [
+  {
+   "src": "assets/photos/sheikh-zayed-mosque-fujairah/1.webp",
+   "thumb": "assets/photos/sheikh-zayed-mosque-fujairah/1-sm.webp",
+   "credit": "ST33VO",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/94299816@N00/9220627829"
+  }
+ ],
+ "snoopy-island": [
+  {
+   "src": "assets/photos/snoopy-island/1.webp",
+   "thumb": "assets/photos/snoopy-island/1-sm.webp",
+   "credit": "Shalika999",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10414946@N02/52756816649"
   }
  ]
 } });
