@@ -34,6 +34,10 @@ loadScriptIntoGlobal(path.join(ROOT, 'i18n/en.js'));
 const TG_RENDER = require(path.join(ROOT, 'js/render.js'));
 const CFG = global.TG_CONFIG;
 const TG_I18N = global.TG_I18N;
+const { translate } = require('./translate.js');
+// Languages other than English: their pages are built under /<code>/.
+const EXTRA_LANGS = CFG.languages.filter((l) => l.code !== CFG.defaultLang);
+EXTRA_LANGS.forEach((l) => loadScriptIntoGlobal(path.join(ROOT, 'i18n', l.code + '.js')));
 
 function loadCountryData(cid) {
   const store = { countries: {}, media: {}, planner: {}, umrah: {} };
@@ -134,11 +138,46 @@ function siteImage() {
 
 const SHELL = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 
+/* The shell in another language: its texts, direction, UI strings file and font. */
+const shells = { en: SHELL };
+function shellFor(code) {
+  if (shells[code]) return shells[code];
+  const L = CFG.languages.find((l) => l.code === code);
+  const u = TG_I18N[code].ui;
+  const swaps = [
+    ['<html lang="en" dir="ltr"', `<html lang="${code}" dir="${L.dir}"`],
+    ['<a href="/" class="brand" aria-label="GoSpotGuide home">', `<a href="/${code}/" class="brand" aria-label="${u.homeLink}">`],
+    ['aria-label="Main"', `aria-label="${u.mainNav}"`],
+    ['aria-label="Search" title="Search (/)"', `aria-label="${u.search}" title="${u.searchTitle}"`],
+    ['aria-label="Saved spots and plans" title="Saved spots and plans"', `aria-label="${u.savedAll}" title="${u.savedAll}"`],
+    ['aria-label="Toggle theme" title="Toggle theme"', `aria-label="${u.theme}" title="${u.theme}"`],
+    ['aria-label="Menu"', `aria-label="${u.menu}"`],
+    ['<h3>Saved</h3>', `<h3>${u.saved}</h3>`],
+    ['data-saved-close aria-label="Close"', `data-saved-close aria-label="${u.close}"`],
+    ['aria-modal="true" aria-label="Search"', `aria-modal="true" aria-label="${u.search}"`],
+    ['data-lb="close" aria-label="Close"', `data-lb="close" aria-label="${u.close}"`],
+    ['aria-label="Previous"', `aria-label="${u.previous}"`],
+    ['aria-label="Next"', `aria-label="${u.next}"`],
+    ['aria-label="Back to top"', `aria-label="${u.top}"`]
+  ];
+  let out = SHELL;
+  swaps.forEach(([a, b]) => { if (out.split(a).length !== 2) throw new Error(`index.html: expected once: ${a}`); out = out.replace(a, () => b); });
+  out = out.replace(/( *)<script src="\/i18n\/en\.js(\?v=\d+)"><\/script>\n/, (m, sp, v) => `${m}${sp}<script src="/i18n/${code}.js${v}"></script>\n`);
+  if (code === 'ar') out = out.replace('&display=swap"', '&family=Tajawal:wght@400;500;700;800&display=swap"');
+  return (shells[code] = out);
+}
+// <link rel="alternate" hreflang> set for a page that exists in several languages: [[code, path], ...].
+function alternates(pairs) {
+  return pairs.length < 2 ? undefined : pairs.map(([lang, p]) => ({ lang, href: abs(p) })).concat([{ lang: 'x-default', href: abs(pairs[0][1]) }]);
+}
+// Home, About and the legal pages exist in every language.
+const everyLang = (p) => alternates([['en', p], ...EXTRA_LANGS.map((l) => [l.code, `/${l.code}${p}`])]);
+
 /* Assemble a full page from the shell template: swap <title>, inject SEO
  * head tags where <!--SEO_HEAD--> is, and drop the rendered body between the
  * <!--APP_CONTENT--> markers. */
-function pageShell({ title, description, canonical, html, social, jsonLd, hreflang }) {
-  let out = SHELL.replace(/<title>.*?<\/title>/, `<title>${title.replace(/</g, '&lt;')}</title>`);
+function pageShell({ title, description, canonical, html, social, jsonLd, hreflang, lang, noindex }) {
+  let out = shellFor(lang || 'en').replace(/<title>.*?<\/title>/, `<title>${title.replace(/</g, '&lt;')}</title>`);
   out = out.replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${escAttr(description || '')}">`);
   out = out.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${canonical}">`);
 
@@ -160,6 +199,7 @@ function pageShell({ title, description, canonical, html, social, jsonLd, hrefla
     ...(img ? [`<meta name="twitter:image" content="${imgUrl}">`] : [])
   ];
   (hreflang || []).forEach((h) => headExtras.push(`<link rel="alternate" hreflang="${h.lang}" href="${h.href}">`));
+  if (noindex) headExtras.push('<meta name="robots" content="noindex, follow">');
   if (jsonLd) headExtras.push(`<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`);
 
   out = out.replace('<!--SEO_HEAD-->', headExtras.join('\n  '));
@@ -184,38 +224,41 @@ function registerUrl(loc, content) { urls.push({ loc, lastmod: lastmod.date(loc,
 
 const ORG_ID = abs('/#organization');
 
-function buildHome() {
-  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, 'en');
+function buildHome(lang) {
+  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, lang);
+  const rel = ctx.url.home();
   const { title, description, html } = TG_RENDER.renderHome(ctx);
-  const canonical = abs('/');
-  writeFile('index.html', pageShell({
-    title, description, canonical, html,
+  const canonical = abs(rel);
+  writeFile(rel.slice(1) + 'index.html', pageShell({
+    title, description, canonical, html, lang, hreflang: everyLang('/'),
     social: siteImage(),
     // The site's publisher, with only facts the site itself shows: name, home page, logo.
     jsonLd: [
-      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GoSpotGuide', url: canonical, publisher: { '@id': ORG_ID } },
-      { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: 'GoSpotGuide', url: canonical, logo: abs('/assets/icon-512.png'), sameAs: (CFG.social || []).map((x) => x.url) }
+      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'GoSpotGuide', url: canonical, ...(lang === 'en' ? {} : { inLanguage: lang }), publisher: { '@id': ORG_ID } },
+      { '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: 'GoSpotGuide', url: abs('/'), logo: abs('/assets/icon-512.png'), sameAs: (CFG.social || []).map((x) => x.url) }
     ]
   }));
-  registerUrl('/', LASTMOD.content.text(title, description, html));
+  registerUrl(rel, LASTMOD.content.text(title, description, html));
 }
 
-function buildAbout() {
-  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, 'en');
+function buildAbout(lang) {
+  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, lang);
+  const rel = ctx.url.about();
   const { title, description, html } = TG_RENDER.renderAbout(ctx);
-  const canonical = abs('/about/');
-  writeFile('about/index.html', pageShell({ title, description, canonical, html }));
-  registerUrl('/about/', LASTMOD.content.text(title, description, html));
+  const canonical = abs(rel);
+  writeFile(rel.slice(1) + 'index.html', pageShell({ title, description, canonical, html, lang, hreflang: everyLang('/about/') }));
+  registerUrl(rel, LASTMOD.content.text(title, description, html));
 }
 
 const LEGAL_PAGES = { privacy: 'privacy', terms: 'terms', 'affiliate-disclosure': 'affiliate', contact: 'contact' };
-function buildLegalPages() {
-  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, 'en');
+function buildLegalPages(lang) {
+  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, lang);
   Object.entries(LEGAL_PAGES).forEach(([slug, key]) => {
     const { title, description, html } = TG_RENDER.renderLegal(ctx, key);
-    const canonical = abs(`/${slug}/`);
-    writeFile(`${slug}/index.html`, pageShell({ title, description, canonical, html }));
-    registerUrl(`/${slug}/`, LASTMOD.content.text(title, description, html));
+    const rel = ctx.url.legal(slug);
+    const canonical = abs(rel);
+    writeFile(rel.slice(1) + 'index.html', pageShell({ title, description, canonical, html, lang, hreflang: everyLang(`/${slug}/`) }));
+    registerUrl(rel, LASTMOD.content.text(title, description, html));
   });
 }
 
@@ -224,11 +267,25 @@ const ISO_COUNTRY = { 'saudi-arabia': 'SA', turkey: 'TR' };
 // seven regions are geographical, not administrative, so they stay a plain Place.
 const ADMIN_AREAS = new Set(['saudi-arabia']);
 
-function buildCountry(cid, store) {
-  const data = store.countries[cid + ':en'];
-  const ctx = TG_RENDER.makeCtx(CFG, store, TG_I18N, 'en');
+// Translated data of a country (tools/translate.js), or null.
+const translated = new Map();
+function countryIn(cid, lang, store) {
+  const key = cid + ':' + lang;
+  if (!translated.has(key)) { const x = translate(cid, lang, store.countries[cid + ':en']); translated.set(key, x && x.data); }
+  return translated.get(key);
+}
+const langsOf = (cid) => EXTRA_LANGS.filter((l) => (l.countries || []).includes(cid));
+
+function buildCountry(cid, store, lang) {
+  const en = lang === 'en';
+  const data = en ? store.countries[cid + ':en'] : countryIn(cid, lang, store);
+  const ctx = TG_RENDER.makeCtx(CFG, store, TG_I18N, lang);
+  const url = ctx.url, HOME = { name: en ? 'Home' : ctx.t('nav.home'), url: abs(url.home()) };
+  const write = (rel, page) => writeFile(rel.slice(1) + 'index.html', pageShell({ lang, ...page }));
+  // The same page in each language it is ready in. A spot counts once all its text is translated.
+  const alt = (rel, spotId) => alternates([['en', rel], ...langsOf(cid).filter((l) => !spotId || !isPartial(cid, l.code, store, spotId)).map((l) => [l.code, `/${l.code}${rel}`])]);
   const { title, description, html } = TG_RENDER.renderCountry(ctx, cid, data);
-  const canonical = abs(`/${cid}/`);
+  const canonical = abs(url.country(cid));
   const heroImg = data.heroImage || ctx.cover(cid, data.spots[0].id);
   const media = store.media[cid];
   // Country image: the existing cover (also the last fallback for provinces and spots).
@@ -240,18 +297,18 @@ function buildCountry(cid, store) {
     return socialImage(src, photoAlt(data, media, src, r.name)) || countryImg;
   };
   const imgUrl = (img) => (img ? abs('/' + img.src) : undefined);
-  writeFile(`${cid}/index.html`, pageShell({
-    title, description, canonical, html, social: countryImg,
+  write(url.country(cid), {
+    title, description, canonical, html, social: countryImg, hreflang: alt(`/${cid}/`),
     jsonLd: [
       { '@context': 'https://schema.org', '@type': 'TouristDestination', name: data.name, description: data.tagline, url: canonical, image: imgUrl(countryImg) },
-      breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }])
+      breadcrumbLd([HOME, { name: data.name, url: canonical }])
     ]
-  }));
-  registerUrl(`/${cid}/`, LASTMOD.content.country(data));
+  });
+  registerUrl(url.country(cid), LASTMOD.content.country(data));
 
   // Tour Plan page (static hero + a crawlable cluster/spot list; the
   // interactive wizard itself still hydrates client-side from js/planner.js).
-  if (store.planner[cid]) {
+  if (en && store.planner[cid]) {
     const { title: pt, description: pd, html: ph } = TG_RENDER.renderPlanPage(ctx, cid, data, true);
     const planCanonical = abs(`/${cid}/plan/`);
     writeFile(`${cid}/plan/index.html`, pageShell({
@@ -266,17 +323,19 @@ function buildCountry(cid, store) {
   if (U && U.core && (CFG.countries.find((c) => c.id === cid) || {}).umrah) {
     const TG_UMRAH = require(path.join(ROOT, 'js/umrah.js'));
     const langs = U.core.langs.filter((l) => U.langs[l.code]);
-    const alt = langs.map((l) => ({ lang: l.code, href: abs(TG_UMRAH.pageUrl(cid, l.code)) })).concat([{ lang: 'x-default', href: abs(TG_UMRAH.pageUrl(cid, 'en')) }]);
+    const ualt = langs.map((l) => ({ lang: l.code, href: abs(TG_UMRAH.pageUrl(cid, l.code)) })).concat([{ lang: 'x-default', href: abs(TG_UMRAH.pageUrl(cid, 'en')) }]);
     const umrahImg = socialImage(ctx.cover(cid, 'masjid-al-haram'), 'Masjid al-Haram, Makkah') || countryImg;
-    langs.forEach((l) => {
+    // Its languages are its own (five of them); a page in one of the site's
+    // languages gets that language's menu, footer and spot names.
+    langs.filter((l) => (en ? !langsOf(cid).some((x) => x.code === l.code) : l.code === lang)).forEach((l) => {
       const L = U.langs[l.code];
       const { title: ut, description: ud, html: uh } = TG_UMRAH.renderPage(ctx, cid, data, U.core, L);
       const rel = TG_UMRAH.pageUrl(cid, l.code);
       let page = pageShell({
-        title: ut, description: ud, canonical: abs(rel), html: uh, social: umrahImg, hreflang: alt,
-        jsonLd: breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: L.meta.crumb, url: abs(rel) }])
+        lang, title: ut, description: ud, canonical: abs(rel), html: uh, social: umrahImg, hreflang: ualt,
+        jsonLd: breadcrumbLd([HOME, { name: data.name, url: canonical }, { name: L.meta.crumb, url: abs(rel) }])
       });
-      // The page's own language (the menu and footer stay English).
+      // The page's own language (its menu and footer may be English).
       page = page.replace(/<html lang="[^"]*"/, `<html lang="${l.code}"`);
       writeFile(rel.slice(1) + 'index.html', page);
       registerUrl(rel, [U.core, L]);
@@ -286,30 +345,31 @@ function buildCountry(cid, store) {
   // Every province/region page.
   data.regions.forEach((r) => {
     const { title: rt, description: rd, html: rh } = TG_RENDER.renderProvince(ctx, cid, data, r);
-    const rCanonical = abs(`/${cid}/${r.id}/`);
-    writeFile(`${cid}/${r.id}/index.html`, pageShell({
-      title: rt, description: rd, canonical: rCanonical, html: rh, social: provinceImg(r),
+    const rCanonical = abs(url.province(cid, r.id));
+    write(url.province(cid, r.id), {
+      title: rt, description: rd, canonical: rCanonical, html: rh, social: provinceImg(r), hreflang: alt(`/${cid}/${r.id}/`),
       jsonLd: [
         { '@context': 'https://schema.org', '@type': ADMIN_AREAS.has(cid) ? 'AdministrativeArea' : 'Place', name: r.name, description: r.description, url: rCanonical, containedInPlace: { '@type': 'Country', name: data.name, url: canonical } },
-        breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: r.name, url: rCanonical }])
+        breadcrumbLd([HOME, { name: data.name, url: canonical }, { name: r.name, url: rCanonical }])
       ]
-    }));
-    registerUrl(`/${cid}/${r.id}/`, LASTMOD.content.region(r, data, media));
+    });
+    registerUrl(url.province(cid, r.id), LASTMOD.content.region(r, data, media));
   });
 
   // Every individual spot.
   data.spots.forEach((s) => {
     const r = data.regions.find((x) => x.id === s.region) || {};
     const { title: st, description: sd, html: sh } = TG_RENDER.renderSpot(ctx, cid, data, s);
-    const spotCanonical = abs(`/${cid}/${s.id}/`);
+    const spotCanonical = abs(url.spot(cid, s.id));
     // Spot image: its own first photo, else its province image, else the country image.
     const own = socialImage((ctx.media(cid, s.id)[0] || {}).src, [s.name, r.name, data.name].filter(Boolean).join(', '));
     const social = own || (r.id ? provinceImg(r) : countryImg);
     // JSON-LD image: only the spot's own photo. The fallback above suits a share
     // preview but would claim another place's photo shows this one, so leave it out.
     const spotImg = imgUrl(own);
-    writeFile(`${cid}/${s.id}/index.html`, pageShell({
-      title: st, description: sd, canonical: spotCanonical, html: sh, social,
+    // A page that is still partly in English is for visitors only: search engines get the English one.
+    write(url.spot(cid, s.id), {
+      title: st, description: sd, canonical: spotCanonical, html: sh, social, noindex: !!s.partial, hreflang: s.partial ? undefined : alt(`/${cid}/${s.id}/`, s.id),
       jsonLd: [
         {
           '@context': 'https://schema.org', '@type': 'TouristAttraction',
@@ -317,13 +377,21 @@ function buildCountry(cid, store) {
           address: { '@type': 'PostalAddress', addressLocality: s.city, addressRegion: r.name, addressCountry: ISO_COUNTRY[cid] || undefined },
           geo: { '@type': 'GeoCoordinates', latitude: s.coords[0], longitude: s.coords[1] }
         },
-        breadcrumbLd([{ name: 'Home', url: abs('/') }, { name: data.name, url: canonical }, { name: r.name || data.name, url: r.id ? abs(`/${cid}/${r.id}/`) : canonical }, { name: s.name, url: spotCanonical }])
+        breadcrumbLd([HOME, { name: data.name, url: canonical }, { name: r.name || data.name, url: r.id ? abs(url.province(cid, r.id)) : canonical }, { name: s.name, url: spotCanonical }])
       ]
-    }));
-    registerUrl(`/${cid}/${s.id}/`, LASTMOD.content.spot(s, media));
+    });
+    if (s.partial) partialPages++; else registerUrl(url.spot(cid, s.id), LASTMOD.content.spot(s, media));
   });
 
-  console.log(`  ${cid}: 1 country page, ${store.planner[cid] ? 1 : 0} plan page, ${data.spots.length} spot pages`);
+  const part = data.spots.filter((s) => s.partial).length;
+  console.log(`  ${cid} (${lang}): 1 country page, ${en && store.planner[cid] ? 1 : 0} plan page, ${data.spots.length} spot pages${part ? ` (${part} still partly in English: noindex, not in the sitemap)` : ''}`);
+}
+let partialPages = 0;
+const partialSpots = new Map();
+function isPartial(cid, lang, store, id) {
+  const key = cid + ':' + lang;
+  if (!partialSpots.has(key)) partialSpots.set(key, new Set(countryIn(cid, lang, store).spots.filter((s) => s.partial).map((s) => s.id)));
+  return partialSpots.get(key).has(id);
 }
 
 function buildSitemap() {
@@ -373,7 +441,9 @@ function copyStaticDirs() {
   ['css', 'js', 'assets', 'data', 'i18n', 'CNAME'].forEach((name) => {
     const src = path.join(ROOT, name);
     if (!fs.existsSync(src)) return;
-    fs.cpSync(src, path.join(DIST, name), { recursive: true, filter: name === 'assets' ? keep : undefined });
+    // i18n/text holds the translation sources; the site gets data/<country>/<lang>.js made from them.
+    const text = path.join(ROOT, 'i18n/text');
+    fs.cpSync(src, path.join(DIST, name), { recursive: true, filter: name === 'assets' ? keep : (p) => p !== text });
   });
   console.log(`  photos: left out ${skipped} unreferenced JPG originals (${(skippedBytes / 1e6).toFixed(1)} MB); they stay in assets/photos/`);
   // Safety net: every referenced local photo that exists in the repo must exist in dist/.
@@ -388,15 +458,9 @@ function copyStaticDirs() {
  * which every country, province and spot page has to download first.
  * The source files in data/ stay complete; only dist/ changes. */
 const SPOT_DETAIL_FIELDS = ['overview', 'history', 'gettingThere', 'tips', 'religious', 'dress'];
-function writeLiteCountryData(cid) {
-  const dir = path.join(ROOT, 'data', cid);
-  fs.readdirSync(dir).filter((f) => /^[a-z]{2}\.js$/.test(f)).forEach((f) => {
-    const lang = f.slice(0, 2);
-    let captured = null;
-    global.TG = { registerCountry: (id, l, data) => { captured = { id, l, data }; }, registerMedia() {}, registerPlanner() {} };
-    loadScriptIntoGlobal(path.join(dir, f));
-    if (!captured) return;
-    const data = JSON.parse(JSON.stringify(captured.data));
+function writeLiteCountryData(cid, store) {
+  ['en', ...langsOf(cid).map((l) => l.code)].forEach((lang) => {
+    const data = JSON.parse(JSON.stringify(lang === 'en' ? store.countries[cid + ':en'] : countryIn(cid, lang, store)));
     const spotDir = path.join(DIST, 'data', cid, lang, 'spots');
     mkdirp(spotDir);
     (data.spots || []).forEach((s) => {
@@ -406,8 +470,8 @@ function writeLiteCountryData(cid) {
       s._lite = 1;
       fs.writeFileSync(path.join(spotDir, s.id + '.json'), JSON.stringify(detail));
     });
-    fs.writeFileSync(path.join(DIST, 'data', cid, f),
-      `TG.registerCountry(${JSON.stringify(captured.id)},${JSON.stringify(captured.l)},${JSON.stringify(data)});\n`);
+    fs.writeFileSync(path.join(DIST, 'data', cid, lang + '.js'),
+      `TG.registerCountry(${JSON.stringify(cid)},${JSON.stringify(lang)},${JSON.stringify(data)});\n`);
   });
 }
 
@@ -415,22 +479,21 @@ function main() {
   fs.rmSync(DIST, { recursive: true, force: true });
   mkdirp(DIST);
 
-  buildHome();
-  buildAbout();
-  buildLegalPages();
+  ['en', ...EXTRA_LANGS.map((l) => l.code)].forEach((lang) => { buildHome(lang); buildAbout(lang); buildLegalPages(lang); });
 
-  CFG.countries.filter((c) => c.status === 'live').forEach((c) => {
-    const store = loadCountryData(c.id);
-    buildCountry(c.id, store);
+  const live = CFG.countries.filter((c) => c.status === 'live').map((c) => ({ id: c.id, store: loadCountryData(c.id) }));
+  live.forEach(({ id, store }) => {
+    buildCountry(id, store, 'en');
+    langsOf(id).forEach((l) => buildCountry(id, store, l.code));
   });
 
   buildSitemap();
   buildRobots();
   copyStaticDirs();
-  CFG.countries.filter((c) => c.status === 'live').forEach((c) => writeLiteCountryData(c.id));
+  live.forEach(({ id, store }) => writeLiteCountryData(id, store));
 
   console.log(`  sitemap: ${lastmod.save()} pages changed since the last recorded build`);
-  console.log(`\nBuilt ${urls.length} pages into dist/`);
+  console.log(`\nBuilt ${urls.length + partialPages} pages into dist/`);
 }
 
 main();

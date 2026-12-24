@@ -11,15 +11,19 @@ window.TG_I18N.en = {
     area: 'Area', population: 'Population', governorates: 'Governorates', disputed: 'Verification pending', openMap: 'Open in Google Maps',
     official: 'Official website', bookNow: 'Book tickets', free: 'Free', required: 'Required', partly: 'Partly required', closed: 'Temporarily closed', checkStatus: 'Check status before visiting', notRequired: 'Not required',
     sortBy: 'Sort', sortFeatured: 'Featured', sortAZ: 'A – Z', sortRegion: 'By {region}', unesco: 'UNESCO',
-    muslimsOnly: 'Muslims only', muslimSite: 'Muslim sacred site', photos: 'photos', photoCredit: 'Photos are openly licensed — open any photo to see its author, licence and source',
+    muslimsOnly: 'Muslims only', muslimSite: 'Muslim sacred site', photos: '{n} photos', photoCredit: 'Photos are openly licensed — open any photo to see its author, licence and source',
     lastReviewed: 'Information last reviewed', disclaimer: 'Opening hours, prices and booking rules change often — always confirm on the official link before you travel.',
     showAll: 'Show all', showLess: 'Show less', copyLink: 'Copy link', copied: 'Link copied!', km2: 'km²', grid: 'Grid', list: 'List',
     saveSpot: 'Save to my trip', savedSpots: 'Saved spots', addedToSaved: 'Added to your saved spots', removedFromSaved: 'Removed from saved spots', noSavedSpots: 'No saved spots yet. Tap the bookmark icon on any spot to shortlist it here.',
-    prev: 'Previous', next: 'Next'
+    prev: 'Previous', next: 'Next',
+    sep: ', ', live: '● Live', onThisPage: 'On this page', openPhoto: 'Open photo {n}', source: 'Source', wikipedia: '(Wikipedia)',
+    million: 'M', millionShort: 'M', populationM: 'Population (M)', km: 'km', m: 'm',
+    moreLanguages: 'More languages coming soon', rights: 'All rights reserved.', mapOffline: 'Map unavailable offline.', notFound: 'Page not found.'
   },
   home: {
+    pageTitle: 'GoSpotGuide — Explore Countries, Spot by Spot',
     eyebrow: 'Travel guides, spot by spot',
-    title: 'Discover the world\'s most remarkable places',
+    title: 'Discover the world\'s most remarkable places', titleEm: 'remarkable',
     subtitle: 'Deep, reliable guides for every country: history, faith, photos, opening hours and exactly how to get tickets.',
     cta: 'Start with {country}', countriesTitle: 'Choose a country', countriesSub: 'Live guides below; more countries on the way.',
     featureTitle: 'Everything you need for each spot',
@@ -33,12 +37,14 @@ window.TG_I18N.en = {
     ]
   },
   country: {
+    pageTitle: '{name} Travel Guide — GoSpotGuide',
     atAGlance: 'At a glance', overviewTitle: 'Country overview', factsTitle: 'Key facts',
     divisionsTitle: 'Administrative divisions', divisionsSub: '{regions} and their {units}',
     provinces: 'Regions', governoratesTotal: 'Governorates', spotsTitle: 'Tourist spots', spotsSub: 'Every spot we cover, with full details',
-    mapTitle: 'Spots on the map', travelTitle: 'Before you go', unescoTitle: 'UNESCO World Heritage Sites', inThisProvince: 'tourist spots in this {region}',
+    mapTitle: 'Spots on the map', travelTitle: 'Before you go', unescoTitle: 'UNESCO World Heritage Sites', inThisProvince: '{n} tourist spots in this {region}', nSpots: '{n} Tourist Spots',
     seeGovernorates: 'Show {units}', hideGovernorates: 'Hide {units}', regionalCapital: 'Regional capital',
     inclDisputed: 'incl. {n} pending verification', nDisputed: '{n} pending verification', adminSources: 'Sources',
+    populationNote: 'Population figures are approximate (2022 census).', capitalNote: 'Each {region} is also administered from its regional capital, which is not counted as a separate {unit}.',
     disputedNote: 'The total of {total} {units} includes {n} entries ({names}) that some official Saudi sources list and others omit; they are kept and marked “Verification pending” until an official source confirms them.'
   },
   send: {
@@ -62,11 +68,12 @@ window.TG_I18N.en = {
     nearestAirport: 'Nearest airport', byRoad: 'By road', publicTransport: 'Public transport', tips: 'Travel tips',
     bestTime: 'Best time to visit', duration: 'Time needed', dressCode: 'Dress code & etiquette', location: 'Location',
     morePlaces: 'More places in', related: 'You may also like', nearby: 'Nearby spots', nearbyIn: 'Nearby spots in {place}', quickInfo: 'Quick info', links: 'Useful links',
-    nonMuslimNote: 'Access note', noticeTitle: 'Important notice', approxLocation: 'Map pin shows the approximate area'
+    nonMuslimNote: 'Access note', noticeTitle: 'Important notice', approxLocation: 'Map pin shows the approximate area',
+    partialNote: 'Some details on this page are still in English while we translate them.'
   },
   province: {
     history: 'History', districts: 'Districts & {units}', districtsSub: 'Districts with at least one tourist spot are highlighted below.',
-    districtSpots: '{n} spots', districtCapital: 'Regional capital',
+    districtSpots: '{n} spots', districtCapital: 'Regional capital', spotsTitle: 'Tourist Spots By  {name}',
     area: 'Area', areaNote: 'A development area, not an official governorate'
   },
   plan: {
@@ -141,9 +148,10 @@ window.TG_I18N.en = {
   },
   footer: { useful: 'Useful links', more: 'More', follow: 'Follow us', followText: 'Short videos and full stories about the places in this guide.',
     about: 'GoSpotGuide is an independent travel guide. Content is for planning purposes; always check official sources.',
-    made: 'Built with care for travellers.'
+    made: 'Built with care for travellers.', onSocial: 'GoSpotGuide on {label}'
   },
   about: {
+    pageTitle: 'About — GoSpotGuide',
     title: 'About GoSpotGuide',
     eyebrow: 'An independent travel guide project',
     subtitle: 'Deep, honest, spot-by-spot travel information — built to help travellers plan with confidence.',

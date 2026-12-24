@@ -8,14 +8,21 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const fmt = (n, d = 0) => Number(n).toLocaleString(state.lang === 'en' ? 'en-US' : state.lang, { maximumFractionDigits: d, minimumFractionDigits: d });
+  const fmt = (n, d = 0) => TG_RENDER.fmt(n, d, state.lang);
 
   /* ---------------- State & i18n ---------------- */
   const state = {
-    lang: (() => { try { return localStorage.getItem('tg-lang') || CFG.defaultLang; } catch (e) { return CFG.defaultLang; } })(),
+    // Each language has its own addresses (/ar/...), so the address decides. A
+    // link to a page in another language is a normal page load (see the click
+    // handler), which means one open page never changes its language.
+    lang: TG_RENDER.pathLang(CFG, location.pathname),
     filters: { q: '', region: 'all', cat: 'all', sort: 'featured', view: 'grid' }
   };
-  if (!CFG.languages.some((l) => l.code === state.lang)) state.lang = CFG.defaultLang;
+  const LANG = CFG.languages.find((l) => l.code === state.lang);
+  const U = TG_RENDER.makeUrl(CFG, state.lang);
+  const cName = (c) => TG_RENDER.cName(c, state.lang);
+  // Language of a country's data: English where this language has no pages for it.
+  const dataLang = (cid) => (state.lang === CFG.defaultLang || (LANG.countries || []).includes(cid) ? state.lang : 'en');
 
   // t('some.key') or t('some.key', { country: 'Türkiye' }) to fill {tokens} in the string
   function t(path, vars) {
@@ -42,21 +49,22 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612242000'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612242200'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
 
   async function loadCountry(id) {
-    const key = id + ':' + state.lang;
+    const lang = dataLang(id);
+    const key = id + ':' + lang;
     if (store.countries[key]) return store.countries[key];
     if (!store.loading[key]) {
       store.loading[key] = (async () => {
-        const jobs = [loadScript(`/data/${id}/${state.lang}.js`)];
+        const jobs = [loadScript(`/data/${id}/${lang}.js`)];
         if (!store.media[id]) jobs.push(loadScript(`/data/${id}/media.js`));
         if (!store.planner[id]) jobs.push(loadScript(`/data/${id}/plan.js`));
         await Promise.all(jobs);
-        if (!store.countries[key] && state.lang !== 'en') await loadScript(`/data/${id}/en.js`);
+        if (!store.countries[key] && lang !== 'en') await loadScript(`/data/${id}/en.js`);
       })();
     }
     await store.loading[key];
@@ -155,40 +163,40 @@
   /* ---------------- Chrome: nav, footer, language, theme ---------------- */
   function renderChrome(country) {
     if (country) document.body.dataset.country = country; else delete document.body.dataset.country;
-    const links = [`<a href="/" data-nav="home">${t('nav.home')}</a>`];
-    CFG.countries.filter((c) => c.status === 'live').forEach((c) => links.push(`<a href="/${c.id}/" data-nav="${c.id}">${c.flag} ${esc(c.name)}</a>`));
+    const links = [`<a href="${U.home()}" data-nav="home">${t('nav.home')}</a>`];
+    CFG.countries.filter((c) => c.status === 'live').forEach((c) => links.push(`<a href="${U.country(c.id)}" data-nav="${c.id}">${c.flag} ${esc(cName(c))}</a>`));
     if (country) {
-      links.push(`<a href="/${country}/" data-jump="spots">${t('nav.spots')}</a>`);
-      links.push(`<a href="/${country}/" data-jump="map">${t('nav.map')}</a>`);
-      if (store.planner[country]) links.push(`<a href="/${country}/plan/" class="nav__cta">🗓️ ${t('nav.plan')}</a>`);
-      if ((CFG.countries.find((c) => c.id === country) || {}).umrah) links.push(`<a href="/${country}/umrah/" class="nav__cta nav__cta--umrah">🕋 ${t('nav.umrah')}</a>`);
+      links.push(`<a href="${U.country(country)}" data-jump="spots">${t('nav.spots')}</a>`);
+      links.push(`<a href="${U.country(country)}" data-jump="map">${t('nav.map')}</a>`);
+      if (store.planner[country]) links.push(`<a href="${U.plan(country)}" class="nav__cta">🗓️ ${t('nav.plan')}</a>`);
+      if ((CFG.countries.find((c) => c.id === country) || {}).umrah) links.push(`<a href="${U.umrah(country)}" class="nav__cta nav__cta--umrah">🕋 ${t('nav.umrah')}</a>`);
     }
     $('#navLinks').innerHTML = links.join('');
 
-    const cur = CFG.languages.find((l) => l.code === state.lang);
+    const cur = LANG;
     $('#langSwitcher').innerHTML = `
       <button class="lang__btn" aria-haspopup="listbox" aria-expanded="false">🌐 <span>${cur.short}</span></button>
-      <ul class="lang__menu" role="listbox">${CFG.languages.map((l) => `<li><button data-lang="${l.code}" class="${l.code === state.lang ? 'active' : ''}">${esc(l.label)}</button></li>`).join('')}
-        <li class="lang__soon">More languages coming soon</li></ul>`;
+      <ul class="lang__menu" role="listbox">${CFG.languages.map((l) => `<li><a href="${TG_RENDER.langUrl(CFG, location.pathname, l.code)}" hreflang="${l.code}" lang="${l.code}" class="${l.code === state.lang ? 'active' : ''}">${esc(l.label)}</a></li>`).join('')}
+        <li class="lang__soon">${t('common.moreLanguages')}</li></ul>`;
     document.documentElement.lang = state.lang;
     document.documentElement.dir = cur.dir || 'ltr';
     $('#searchInput').placeholder = t('common.searchPlaceholder');
 
     // "Useful" links belong to whichever country is open; the home page shows none.
-    const cdata = country ? (store.countries[country + ':' + state.lang] || store.countries[country + ':en']) : null;
+    const cdata = country ? (store.countries[country + ':' + dataLang(country)] || store.countries[country + ':en']) : null;
     const links2 = ((cdata && cdata.travel) || []).map((x) => x.link).filter(Boolean).slice(0, 4);
     $('#footer').innerHTML = `
       <div class="footer__brand">
-        <a href="/" class="brand"><img src="/assets/logo-white.png" alt="GoSpotGuide" class="brand__logo"></a>
+        <a href="${U.home()}" class="brand"><img src="/assets/logo-white.png" alt="GoSpotGuide" class="brand__logo"></a>
         <p>${esc(t('footer.about'))}</p>
-        <div class="social">${TG_RENDER.socialLinks(CFG)}</div>
+        <div class="social">${TG_RENDER.socialLinks(CFG, t)}</div>
       </div>
-      <div class="footer__col"><h4>${t('nav.countries')}</h4>${CFG.countries.map((c) => c.status === 'live' ? `<a href="/${c.id}/">${c.flag} ${esc(c.name)}</a>` : `<span class="muted">${c.flag} ${esc(c.name)} · ${t('common.comingSoon')}</span>`).join('')}</div>
-      <div class="footer__col"><h4>${t('footer.more')}</h4><a href="/about/">${t('about.title')}</a><a href="/contact/">${t('legal.contact.title')}</a></div>
+      <div class="footer__col"><h4>${t('nav.countries')}</h4>${CFG.countries.map((c) => c.status === 'live' ? `<a href="${U.country(c.id)}">${c.flag} ${esc(cName(c))}</a>` : `<span class="muted">${c.flag} ${esc(cName(c))} · ${t('common.comingSoon')}</span>`).join('')}</div>
+      <div class="footer__col"><h4>${t('footer.more')}</h4><a href="${U.about()}">${t('about.title')}</a><a href="${U.legal('contact')}">${t('legal.contact.title')}</a></div>
       ${links2.length ? `<div class="footer__col"><h4>${t('footer.useful')}</h4>${links2.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>` : ''}
       <div class="footer__bottom">
-        <span>© ${new Date().getFullYear()} GoSpotGuide. All rights reserved. · ${esc(t('footer.made'))}</span>
-        <span class="footer__legal"><a href="/privacy/">${t('legal.privacy.title')}</a><a href="/terms/">${t('legal.terms.title')}</a><a href="/affiliate-disclosure/">${t('legal.affiliate.title')}</a></span>
+        <span>© ${new Date().getFullYear()} GoSpotGuide. ${t('common.rights')} · ${esc(t('footer.made'))}</span>
+        <span class="footer__legal"><a href="${U.legal('privacy')}">${t('legal.privacy.title')}</a><a href="${U.legal('terms')}">${t('legal.terms.title')}</a><a href="${U.legal('affiliate-disclosure')}">${t('legal.affiliate.title')}</a></span>
         <span class="muted">${esc(t('common.photoCredit'))}</span>
       </div>`;
   }
@@ -207,8 +215,8 @@
       }
       return true;
     });
-    if (f.sort === 'az') list = list.slice().sort((a, b) => a.name.localeCompare(b.name));
-    else if (f.sort === 'region') list = list.slice().sort((a, b) => a.region.localeCompare(b.region) || a.name.localeCompare(b.name));
+    if (f.sort === 'az') list = list.slice().sort((a, b) => a.name.localeCompare(b.name, state.lang));
+    else if (f.sort === 'region') list = list.slice().sort((a, b) => a.region.localeCompare(b.region) || a.name.localeCompare(b.name, state.lang));
     else list = list.slice().sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
     return list;
   }
@@ -395,7 +403,7 @@
   const GL_STYLE = 'https://tiles.openfreemap.org/styles/liberty';
   const GL_ATTR = '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
   const OSM_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
-  const EN_LABEL = ['coalesce', ['get', 'name:en'], ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']];
+  const EN_LABEL = ['coalesce', ...(state.lang === 'en' ? [] : [['get', 'name:' + state.lang]]), ['get', 'name:en'], ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']];
   let glReady = null;
   function loadExt(src) {
     return new Promise((resolve) => {
@@ -465,7 +473,7 @@
   let maps = [];
   function initMap(elId, cid, data, spots, zoom) {
     const el = document.getElementById(elId);
-    if (!el || !window.L) { if (el) el.innerHTML = '<div class="empty">Map unavailable offline.</div>'; return; }
+    if (!el || !window.L) { if (el) el.innerHTML = `<div class="empty">${t('common.mapOffline')}</div>`; return; }
     const dark = document.documentElement.getAttribute('data-theme') === 'dark';
     const map = L.map(el, { scrollWheelZoom: false, attributionControl: true });
     addBaseLayer(map);
@@ -473,7 +481,7 @@
     spots.forEach((s) => {
       const cat = data.categories[s.categories[0]] || { icon: '📍' };
       const m = L.marker(s.coords, { icon: L.divIcon({ className: 'pin', html: `<span><i>${cat.icon}</i></span>`, iconSize: [36, 36], iconAnchor: [18, 34] }) }).addTo(map);
-      m.bindPopup(`<div class="popup">${img(cover(cid, s.id), s.name, '', '', 500)}<b>${esc(s.name)}</b><small>${esc(s.city)}</small>${spots.length > 1 ? `<a href="/${cid}/${s.id}/">${t('common.viewDetails')} →</a>` : `<a href="${mapsUrl(s.coords)}" target="_blank" rel="noopener">${t('common.openMap')} →</a>`}</div>`);
+      m.bindPopup(`<div class="popup">${img(cover(cid, s.id), s.name, '', '', 500)}<b>${esc(s.name)}</b><small>${esc(s.city)}</small>${spots.length > 1 ? `<a href="${U.spot(cid, s.id)}">${t('common.viewDetails')} ${LANG.dir === 'rtl' ? '←' : '→'}</a>` : `<a href="${mapsUrl(s.coords)}" target="_blank" rel="noopener">${t('common.openMap')} ${LANG.dir === 'rtl' ? '←' : '→'}</a>`}</div>`);
       bounds.push(s.coords);
     });
     if (spots.length === 1) map.setView(spots[0].coords, zoom || 10);
@@ -495,7 +503,7 @@
     const io = new IntersectionObserver((ents) => ents.forEach((e) => {
       if (!e.isIntersecting) return; io.unobserve(e.target);
       const el = e.target, end = +el.dataset.count, dec = +el.dataset.dec || 0, compact = el.dataset.fmt === 'compact';
-      const show = (v) => { el.textContent = compact ? (v >= 1e6 ? fmt(v / 1e6, 2) + 'M' : fmt(Math.round(v))) : fmt(v, dec); };
+      const show = (v) => { el.textContent = compact ? (v >= 1e6 ? fmt(v / 1e6, 2) + t('common.millionShort') : fmt(Math.round(v))) : fmt(v, dec); };
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) return show(end);
       const t0 = performance.now(), dur = 1600;
       const step = (now) => { const p = Math.min(1, (now - t0) / dur); show(end * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(step); };
@@ -534,7 +542,7 @@
         if (!list.length || location.pathname !== page) return;
         const start = gal.length;
         list.forEach((p) => gal.push(p));
-        const imgTag = (p, i) => `<button class="gallery__item ${i === 0 ? 'gallery__item--wide' : ''}" data-lb-index="${i}" aria-label="Open photo ${i + 1}"><img src="/${esc(i === 0 ? p.src : p.thumb)}" alt="${esc(s.name)}" loading="lazy" decoding="async"></button>`;
+        const imgTag = (p, i) => `<button class="gallery__item ${i === 0 ? 'gallery__item--wide' : ''}" data-lb-index="${i}" aria-label="${t('common.openPhoto', { n: i + 1 })}"><img src="/${esc(i === 0 ? p.src : p.thumb)}" alt="${esc(s.name)}" loading="lazy" decoding="async"></button>`;
         let grid = $('#b-gallery .gallery');
         if (!grid) {
           // Spot had no photo: use the first visitor photo as the page photo too.
@@ -543,7 +551,7 @@
           const box = $('#visitorGallery');
           if (box) {
             const h2 = box.parentElement && box.parentElement.querySelector('h2');
-            if (h2) h2.innerHTML = `${esc(t('spot.gallery'))} <small class="muted">${gal.length} ${esc(t('common.photos'))}</small>`;
+            if (h2) h2.innerHTML = `${esc(t('spot.gallery'))} <small class="muted">${esc(t('common.photos', { n: gal.length }))}</small>`;
             box.outerHTML = `<div class="gallery"></div><p class="send-photo-line"><button class="link" type="button" data-send-photo>📷 ${esc(t('send.small'))}</button></p>`;
             $$('#b-gallery [data-send-photo]').forEach((b) => b.addEventListener('click', () => openSendPhoto(cid, s)));
           }
@@ -679,7 +687,7 @@
     const full = /^(https?:)?\//.test(g.src) ? g.src : '/' + g.src;
     $('#lbImg').src = full; $('#lbImg').alt = lb.title;
     $('#lbImg').onerror = function () { this.onerror = null; this.src = full; };
-    $('#lbCap').innerHTML = `<span>${lb.i + 1} / ${lb.list.length}</span> ${g.credit ? esc(g.credit) + ' · ' : ''}${g.license ? esc(g.license) + ' · ' : ''}${g.page ? `<a href="${esc(g.page)}" target="_blank" rel="noopener">Source</a>` : ''}`;
+    $('#lbCap').innerHTML = `<span>${lb.i + 1} / ${lb.list.length}</span> ${g.credit ? esc(g.credit) + ' · ' : ''}${g.license ? esc(g.license) + ' · ' : ''}${g.page ? `<a href="${esc(g.page)}" target="_blank" rel="noopener">${t('common.source')}</a>` : ''}`;
   }
   function closeLb() { $('#lightbox').hidden = true; document.body.classList.remove('locked'); }
   function lbPrev() { lb.i = (lb.i - 1 + lb.list.length) % lb.list.length; showLb(); }
@@ -717,17 +725,17 @@
     q = q.trim().toLowerCase();
     const out = [];
     CFG.countries.filter((c) => c.status === 'live').forEach((c) => {
-      const d = store.countries[c.id + ':' + state.lang] || store.countries[c.id + ':en']; if (!d) return;
+      const d = store.countries[c.id + ':' + dataLang(c.id)] || store.countries[c.id + ':en']; if (!d) return;
       d.spots.forEach((s) => {
         const r = d.regions.find((x) => x.id === s.region) || {};
         const hay = [s.name, s.nativeName, s.city, r.name, s.tagline, d.name].join(' ').toLowerCase();
         if (!q || hay.includes(q)) out.push({ c, d, s, r });
       });
-      d.regions.forEach((r) => { if (q && (r.name + ' ' + r.capital).toLowerCase().includes(q)) out.unshift({ c, d, region: r }); });
+      d.regions.forEach((r) => { if (q && (r.name + ' ' + r.capital + (state.lang === 'en' ? '' : ' ' + r.nativeName)).toLowerCase().includes(q)) out.unshift({ c, d, region: r }); });
     });
     $('#searchResults').innerHTML = out.slice(0, 40).map((o, i) => o.region
-      ? `<li><a href="/${o.c.id}/" data-region-jump="${o.region.id}" class="${i === 0 ? 'hl' : ''}"><span class="sr__thumb">🗺️</span><span><b>${esc(o.region.name)}</b><small>${rlab(o.d)} · ${esc(o.d.name)}</small></span></a></li>`
-      : `<li><a href="/${o.c.id}/${o.s.id}/" class="${i === 0 ? 'hl' : ''}"><span class="sr__thumb">${img(cover(o.c.id, o.s.id), '', '', '', 330)}</span><span><b>${esc(o.s.name)}</b><small>${esc(o.s.city)} · ${esc(o.r.name)} · ${o.c.flag}</small></span></a></li>`).join('')
+      ? `<li><a href="${U.country(o.c.id)}" data-region-jump="${o.region.id}" class="${i === 0 ? 'hl' : ''}"><span class="sr__thumb">🗺️</span><span><b>${esc(o.region.name)}</b><small>${rlab(o.d)} · ${esc(o.d.name)}</small></span></a></li>`
+      : `<li><a href="${U.spot(o.c.id, o.s.id)}" class="${i === 0 ? 'hl' : ''}"><span class="sr__thumb">${img(cover(o.c.id, o.s.id), '', '', '', 330)}</span><span><b>${esc(o.s.name)}</b><small>${esc(o.s.city)} · ${esc(o.r.name)} · ${o.c.flag}</small></span></a></li>`).join('')
       || `<li class="empty">${t('common.noResults')}</li>`;
   }
   $('#searchInput').addEventListener('input', (e) => runSearch(e.target.value));
@@ -788,6 +796,7 @@
     } else {
       const a = e.target.closest('a[href]');
       if (a && a.hasAttribute('data-plan-link')) return; // the browser opens saved plans itself
+      if (a && a.target !== '_blank' && a.origin === location.origin && TG_RENDER.pathLang(CFG, a.pathname) !== state.lang) return; // so does a page in another language
       // In-page links (#section): scroll there without a history entry, because
       // a fragment change fires popstate, which would redraw the page.
       if (a && /^#[\w-]+$/.test(a.getAttribute('href'))) {
@@ -802,8 +811,6 @@
       }
     }
     if (e.target.closest('[data-open-search]')) openSearch();
-    const lang = e.target.closest('[data-lang]');
-    if (lang) { state.lang = lang.dataset.lang; try { localStorage.setItem('tg-lang', state.lang); } catch (_) {} route(); }
     const lb2 = e.target.closest('.lang__btn');
     if (lb2) { const open = $('#langSwitcher').classList.toggle('open'); lb2.setAttribute('aria-expanded', open); }
     else if (!e.target.closest('.lang')) $('#langSwitcher').classList.remove('open');
@@ -863,15 +870,14 @@
   let hydrating = false;
   let popped = false;
   let restoring = null;
-  // On that first English render the new markup is normally identical to the
+  // On that first render the new markup is normally identical to the
   // pre-rendered page, so the page already on screen is kept (only handlers
-  // are bound to it) instead of being rebuilt. Anything else (another
-  // language, a page whose markup differs, later in-app navigation) is
-  // rendered from scratch as before.
+  // are bound to it) instead of being rebuilt. Anything else (a page
+  // whose markup differs, later in-app navigation) is rendered from scratch.
   let prerendered = null; // #app markup as the page was served, set once below
   function keepPrerendered(app, html) {
     const pre = prerendered; prerendered = null;
-    if (state.lang !== 'en' || pre === null) return false;
+    if (pre === null) return false;
     const tpl = document.createElement('template');
     tpl.innerHTML = html; // same parser and serializer as the snapshot
     if (tpl.innerHTML.trim() !== pre) return false;
@@ -900,8 +906,8 @@
   async function loadSpotDetail(cid, s) {
     if (!s._lite) return;
     try {
-      const lang = store.countries[cid + ':' + state.lang] ? state.lang : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612242000`);
+      const lang = store.countries[cid + ':' + dataLang(cid)] ? dataLang(cid) : 'en';
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612242200`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {
@@ -943,6 +949,7 @@
     popped = false;
     firstRoute = false;
     const parts = location.pathname.replace(/^\/|\/$/g, '').split('/').filter(Boolean);
+    if (parts[0] === state.lang) parts.shift(); // /ar/...
     try {
       if (parts[0] === 'about') {
         renderChrome(null);
@@ -955,7 +962,7 @@
       } else if (parts[0] && CFG.countries.find((c) => c.id === parts[0] && c.status === 'live')) {
         const cid = parts[0];
         renderChrome(cid);
-        if (!store.countries[cid + ':' + state.lang] && !hydrating) app.innerHTML = '<div class="loader"><span></span></div>';
+        if (!store.countries[cid + ':' + dataLang(cid)] && !hydrating) app.innerHTML = '<div class="loader"><span></span></div>';
         const data = await loadCountry(cid);
         if (!data) throw new Error('notfound');
         renderChrome(cid); // again: the Tour Plan link depends on plan.js, which has only just loaded
@@ -990,9 +997,9 @@
       }
     } catch (err) {
       console.error(err);
-      app.innerHTML = `<section class="section notfound"><div class="container"><h1>404</h1><p>Page not found.</p><a class="btn btn--primary" href="/">${t('nav.home')}</a></div></section>`;
+      app.innerHTML = `<section class="section notfound"><div class="container"><h1>404</h1><p>${t('common.notFound')}</p><a class="btn btn--primary" href="${U.home()}">${t('nav.home')}</a></div></section>`;
     }
-    $$('#navLinks a').forEach((a) => a.classList.toggle('active', !a.dataset.jump && (location.pathname + '/').startsWith(a.getAttribute('href')) && (a.getAttribute('href') !== '/' || parts.length === 0)));
+    $$('#navLinks a').forEach((a) => a.classList.toggle('active', !a.dataset.jump && (location.pathname + '/').startsWith(a.getAttribute('href')) && (a.getAttribute('href') !== U.home() || parts.length === 0)));
     observeReveal();
     if (restoring && restoring.y != null) {
       const y = restoring.y;

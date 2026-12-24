@@ -134,9 +134,9 @@ svg { flex-shrink: 0; }
 .lang__btn:hover { background: rgba(127, 127, 127, .16); }
 .lang__menu { position: absolute; inset-inline-end: 0; top: 48px; min-width: 200px; list-style: none; margin: 0; padding: 6px; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius-sm); box-shadow: var(--shadow-lg); opacity: 0; pointer-events: none; transform: translateY(-6px); transition: .2s var(--ease); }
 .lang.open .lang__menu { opacity: 1; pointer-events: auto; transform: none; }
-.lang__menu button { width: 100%; text-align: start; padding: 9px 12px; border-radius: 8px; }
-.lang__menu button:hover, .lang__menu button.active { background: var(--bg-2); }
-.lang__menu button.active::after { content: ' ✓'; color: var(--accent); }
+.lang__menu a { display: block; text-align: start; padding: 9px 12px; border-radius: 8px; }
+.lang__menu a:hover, .lang__menu a.active { background: var(--bg-2); }
+.lang__menu a.active::after { content: ' ✓'; color: var(--accent); }
 .lang__soon { padding: 8px 12px; font-size: .78rem; color: var(--muted); border-top: 1px solid var(--border); margin-top: 4px; }
 
 /* ================= BUTTONS / CHIPS ================= */
@@ -1078,3 +1078,23 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
 .social a:hover { border-color: var(--gold); color: var(--gold); }
 .social svg { width: 20px; height: 20px; flex-shrink: 0; }
 .social--page a { color: var(--text); border-color: var(--border); background: var(--surface); }
+
+/* ---------------- Arabic and other right-to-left pages ---------------- */
+html[lang="ar"] body, html[lang="ar"] button, html[lang="ar"] input, html[lang="ar"] select, html[lang="ar"] textarea { font-family: 'Tajawal', 'Inter', system-ui, sans-serif; }
+html[lang="ar"] :is(h1, h2, h3, h4), html[lang="ar"] .hero__title { font-family: 'Tajawal', 'Inter', system-ui, sans-serif; letter-spacing: 0; line-height: 1.3; }
+html[lang="ar"] .hero__title em { font-style: normal; }
+html[lang="ar"] .eyebrow, html[lang="ar"] small, html[lang="ar"] .chip, html[lang="ar"] .badge { letter-spacing: 0; text-transform: none; }
+html[lang="ar"] [lang="en"][dir="ltr"] { font-family: 'Inter', system-ui, sans-serif; text-align: left; }
+[dir="rtl"] .ticks li[dir="ltr"] { text-align: left; }
+[dir="rtl"] .ticks li[dir="ltr"], [dir="rtl"] .steps li[dir="ltr"] { unicode-bidi: isolate; }
+[dir="rtl"] .timeline li::after { left: auto; right: 0; }
+[dir="rtl"] .chip--disputed em { margin-left: 0; margin-right: .25em; }
+[dir="rtl"] .link:hover svg, [dir="rtl"] .region__spots:hover svg { transform: translateX(-4px); }
+[dir="rtl"] .ticks--tips li::before { right: 12px; }
+[dir="rtl"] .to-top { right: auto; left: 22px; }
+[dir="rtl"] .sp-modal__x { right: auto; left: 14px; }
+[dir="rtl"] .lightbox, [dir="rtl"] .map { direction: ltr; }
+[dir="rtl"] .lightbox figcaption, [dir="rtl"] .leaflet-popup-content { direction: rtl; }
+[dir="rtl"] .leaflet-popup-content { text-align: right; }
+html[lang="ar"] :is(.visit__big, .pager b, .hero__native) { font-family: 'Tajawal', 'Inter', system-ui, sans-serif; }
+html[lang="ar"] .spot-card__media .ph::after { content: '📷  الصورة قريبًا'; }

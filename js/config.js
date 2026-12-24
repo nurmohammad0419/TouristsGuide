@@ -3,9 +3,13 @@
  * ---------------------------------------------------------------
  * HOW TO ADD A NEW LANGUAGE
  *   1. Copy i18n/en.js to i18n/<code>.js and translate the strings.
- *   2. Add the language below (set dir: 'rtl' for Arabic, Urdu, ...).
- *   3. Optionally translate country content: data/<country>/<code>.js
- *      (if a country file is missing for a language, English is used).
+ *   2. Add the language below (dir: 'rtl' for Arabic, Urdu, ...), with the
+ *      countries that have pages in it. Its pages live under /<code>/...;
+ *      links to any other country go to that country's English pages.
+ *   3. Translate the country text: i18n/text/<country>/<code>/*.json maps each
+ *      English string to its translation. tools/translate.js merges them at
+ *      build time; a string that is missing (or whose English has changed
+ *      since) is shown in English until it is translated again.
  *
  * HOW TO ADD A NEW COUNTRY
  *   1. Create data/<country-id>/en.js (copy saudi-arabia/en.js as a template).
@@ -21,13 +25,13 @@ window.TG_CONFIG = {
   // Set `enabled: false` to hide a button site-wide.
   affiliates: {
     tours: {
-      label: 'Book Guided Tour & Tickets',
+      label: 'Book Guided Tour & Tickets', labels: { ar: 'احجز جولة مع مرشد وتذاكر' },
       // Klook search: works for Saudi Arabia and Türkiye spots (checked Dec 2026).
       urlTemplate: 'https://www.klook.com/search/result/?query={query}',
       enabled: true
     },
     hotels: {
-      label: 'Find Hotels Nearby',
+      label: 'Find Hotels Nearby', labels: { ar: 'ابحث عن فنادق قريبة' },
       urlTemplate: 'https://www.booking.com/searchresults.html?ss={query}',
       enabled: true
     }
@@ -56,9 +60,9 @@ window.TG_CONFIG = {
   ],
 
   languages: [
-    { code: 'en', label: 'English', short: 'EN', dir: 'ltr' }
-    // { code: 'bn', label: 'বাংলা', short: 'BN', dir: 'ltr' },
-    // { code: 'ar', label: 'العربية', short: 'AR', dir: 'rtl' },
+    { code: 'en', label: 'English', short: 'EN', dir: 'ltr' },
+    { code: 'ar', label: 'العربية', short: 'ع', dir: 'rtl', countries: ['saudi-arabia'] }
+    // { code: 'bn', label: 'বাংলা', short: 'BN', dir: 'ltr', countries: [] },
   ],
 
   countries: [
@@ -69,6 +73,7 @@ window.TG_CONFIG = {
       region: 'Middle East',
       status: 'live',
       tagline: 'Holy cities, Nabataean tombs, coral seas and endless dunes.',
+      ar: { name: 'السعودية', tagline: 'مدن مقدسة ومقابر نبطية وبحار مرجانية وكثبان بلا نهاية.' },
       umrah: true, // Umrah Planner at /saudi-arabia/umrah/ (data/saudi-arabia/umrah/)
       cover: 'assets/photos/hegra/1.webp'
     },
@@ -79,12 +84,13 @@ window.TG_CONFIG = {
       region: 'Europe / Asia',
       status: 'live',
       tagline: 'Two continents, ten thousand years of cities, and a coastline that never ends.',
+      ar: { name: 'تركيا', tagline: 'قارتان وعشرة آلاف عام من المدن وساحل لا ينتهي (الدليل بالإنجليزية).' },
       cover: 'assets/photos/cappadocia-goreme/e1.webp'
     },
-    { id: 'egypt', name: 'Egypt', flag: '🇪🇬', region: 'Africa', status: 'soon', tagline: 'Pharaohs, the Nile and the Red Sea.' },
-    { id: 'malaysia', name: 'Malaysia', flag: '🇲🇾', region: 'Southeast Asia', status: 'soon', tagline: 'Rainforests, islands and skylines.' },
-    { id: 'bangladesh', name: 'Bangladesh', flag: '🇧🇩', region: 'South Asia', status: 'soon', tagline: 'Rivers, mangroves and the longest beach.' },
-    { id: 'uae', name: 'United Arab Emirates', flag: '🇦🇪', region: 'Middle East', status: 'soon', tagline: 'Desert meets the future.' }
+    { id: 'egypt', name: 'Egypt', flag: '🇪🇬', region: 'Africa', status: 'soon', tagline: 'Pharaohs, the Nile and the Red Sea.', ar: { name: 'مصر', tagline: 'الفراعنة والنيل والبحر الأحمر.' } },
+    { id: 'malaysia', name: 'Malaysia', flag: '🇲🇾', region: 'Southeast Asia', status: 'soon', tagline: 'Rainforests, islands and skylines.', ar: { name: 'ماليزيا', tagline: 'غابات مطيرة وجزر وأفق من الأبراج.' } },
+    { id: 'bangladesh', name: 'Bangladesh', flag: '🇧🇩', region: 'South Asia', status: 'soon', tagline: 'Rivers, mangroves and the longest beach.', ar: { name: 'بنغلاديش', tagline: 'أنهار وغابات مانغروف وأطول شاطئ.' } },
+    { id: 'uae', name: 'United Arab Emirates', flag: '🇦🇪', region: 'Middle East', status: 'soon', tagline: 'Desert meets the future.', ar: { name: 'الإمارات العربية المتحدة', tagline: 'حيث تلتقي الصحراء بالمستقبل.' } }
   ],
 
   // "Send your photo" on spot pages. Photos go to the gospotguide-photos

@@ -29,7 +29,8 @@
       return vars && typeof str === 'string' ? str.replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? vars[k] : m)) : str;
     };
   }
-  function fmt(n, d, lang) { return Number(n).toLocaleString(lang === 'en' ? 'en-US' : lang, { maximumFractionDigits: d || 0, minimumFractionDigits: d || 0 }); }
+  // Arabic pages use the same 0-9 digits as the texts.
+  function fmt(n, d, lang) { return Number(n).toLocaleString(lang === 'en' || lang === 'ar' ? 'en-US' : lang, { maximumFractionDigits: d || 0, minimumFractionDigits: d || 0 }); }
 
   const rlab = (d, plural) => (plural ? (d && d.regionLabelPlural) || 'Provinces' : (d && d.regionLabel) || 'Province');
   const rlabLower = (d, plural) => rlab(d, plural).toLowerCase();
@@ -51,7 +52,7 @@
   const META_MAX = 160;
   const ABBR = /\b(c|ca|St|Dr|Mt|Mr|Mrs|No|approx|e\.g|i\.e|vs|Jr)\.$/;
   function sentences(text) {
-    return String(text || '').trim().split(/(?<=[.!?])\s+(?=[A-Z0-9"“‘(ÇŞÖÜİĞ])/).reduce((acc, p) => {
+    return String(text || '').trim().split(/(?<=[.!?؟])\s+(?=[A-Z0-9"“‘(ÇŞÖÜİĞ\u0621-\u064A])/).reduce((acc, p) => {
       if (acc.length && ABBR.test(acc[acc.length - 1])) acc[acc.length - 1] += ' ' + p; else if (p) acc.push(p);
       return acc;
     }, []);
@@ -64,20 +65,21 @@
     for (const sen of sentences(s)) { const next = out ? `${out} ${sen}` : sen; if (next.length > META_MAX) break; out = next; }
     if (out) return out;
     const head = s.slice(0, META_MAX - 1);
-    let i = Math.max(head.lastIndexOf(', '), head.lastIndexOf('; '), head.lastIndexOf(': '));
+    let i = Math.max(...[', ', '; ', ': ', '، ', '؛ '].map((x) => head.lastIndexOf(x)));
     // In a list ending "…, X and Y", cut before " and Y" rather than dropping X too (not after an Oxford ", and").
     const j = head.lastIndexOf(' and ');
     if (j > i && !head.startsWith('and ', i + 2)) i = j;
     return i >= META_MAX * 0.6 ? head.slice(0, i) + '…' : clip(s, META_MAX - 1);
   }
   // Spot: the tagline, then whole sentences of the first overview paragraph, then the location, while they fit.
-  function spotMeta(data, s, r) {
+  function spotMeta(data, s, r, sep) {
     // A first overview paragraph that already fits (70–160 characters) stays as it was.
-    const ov0 = String((s.overview && s.overview[0]) || '').trim();
+    // (A page whose long text is not translated yet uses only its translated tagline and place.)
+    const ov0 = s.partial ? '' : String((s.overview && s.overview[0]) || '').trim();
     if (ov0.length >= 70 && ov0.length <= META_MAX) return ov0;
     let d = String(s.tagline || '').trim();
-    for (const sen of sentences((s.overview || [])[0])) { if (`${d} ${sen}`.length > META_MAX) break; d = d ? `${d} ${sen}` : sen; }
-    const place = [...new Set([s.city, r && r.name, data.name].filter(Boolean).map((x) => String(x).trim()))].join(', ') + '.';
+    for (const sen of sentences(ov0)) { if (`${d} ${sen}`.length > META_MAX) break; d = d ? `${d} ${sen}` : sen; }
+    const place = [...new Set([s.city, r && r.name, data.name].filter(Boolean).map((x) => String(x).trim()))].join(sep || ', ') + '.';
     if (d && `${d} ${place}`.length <= META_MAX) d = `${d} ${place}`;
     return fitMeta(d || (s.overview && s.overview[0]));
   }
@@ -117,16 +119,18 @@
   // spot page. Each one is fully configurable from js/config.js (label, URL
   // template, enabled flag) so swapping affiliate programs never needs a
   // code change here.
+  // On translated pages nativeName holds the English name (see tools/translate.js),
+  // because the booking sites search in English.
   function affiliateCta(ctx, s, r, data) {
     const aff = ctx.CFG && ctx.CFG.affiliates;
     if (!aff) return '';
-    const query = encodeURIComponent([s.name, s.city, r.name, data.name].filter(Boolean).join(', '));
+    const query = encodeURIComponent((ctx.lang === 'en' ? [s.name, s.city, r.name, data.name] : [s.nativeName, s.cityEn, r.nativeName, data.nativeName]).filter(Boolean).join(', '));
     return ['tours', 'hotels'].map((key) => {
       const a = aff[key];
       if (!a || !a.enabled) return '';
       const raw = a.urlTemplate.replace('{query}', query);
       const href = typeof ctx.CFG.affLink === 'function' ? ctx.CFG.affLink(key, raw) : raw;
-      return `<a class="btn btn--ghost btn--block" href="${esc(href)}" target="_blank" rel="noopener noreferrer sponsored">${esc(a.label)}</a>`;
+      return `<a class="btn btn--ghost btn--block" href="${esc(href)}" target="_blank" rel="noopener noreferrer sponsored">${esc((a.labels || {})[ctx.lang] || a.label)}</a>`;
     }).join('');
   }
   function haversine(a, b) {
@@ -153,23 +157,28 @@
       .replace(/\b(al|ad|adh|az|as|ar)[-\s]/g, '')
       .replace(/[ً-ٟ'’]/g, '');
   }
+  // Translated data keeps the English names in r.en and s.cityEn: matching always
+  // uses English, and only the name that is shown (and its note) is translated.
   function provinceDistricts(data, r) {
+    const E = r.en || r;
+    const label = {};
+    [r.capital, ...r.governorates, ...(r.areas || [])].forEach((n, i) => { label[[E.capital, ...E.governorates, ...(E.areas || [])][i]] = n; });
     const names = [];
     const seen = new Set();
-    const areas = new Set((r.areas || []).map(normDistrict));
-    [r.capital, ...r.governorates, ...(r.areas || [])].forEach((n) => {
+    const areas = new Set((E.areas || []).map(normDistrict));
+    [E.capital, ...E.governorates, ...(E.areas || [])].forEach((n) => {
       const key = normDistrict(n);
       if (seen.has(key)) return;
       seen.add(key);
       names.push(n);
     });
     const spots = data.spots.filter((s) => s.region === r.id);
-    const cities = spots.map((s) => ({ s, norms: String(s.city || '').split(',').map((p) => normDistrict(p)).filter(Boolean) }));
+    const cities = spots.map((s) => ({ s, norms: String(s.cityEn || s.city || '').split(',').map((p) => normDistrict(p)).filter(Boolean) }));
     return names.map((name) => {
       const key = normDistrict(name);
       const matches = cities.filter((c) => c.norms.some((n) => n === key || n.includes(key) || key.includes(n)));
       const history = r.districtNotes && (r.districtNotes[name] || r.districtNotes[key]);
-      return { name, isCapital: name === r.capital, isArea: areas.has(key), count: matches.length, spots: matches.map((m) => m.s), history };
+      return { name: label[name], isCapital: name === E.capital, isArea: areas.has(key), count: matches.length, spots: matches.map((m) => m.s), history };
     }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
   }
   const ticketLabel = (r, t) => r === true ? t('common.required') : r === 'partial' ? t('common.partly') : t('common.notRequired');
@@ -192,14 +201,44 @@
 
   // Clean, SEO-friendly paths. Country ids ('saudi-arabia', 'turkey') are
   // used as-is for the URL segment — they are already lowercase and hyphenated.
-  const url = {
-    home: () => '/',
-    about: () => '/about/',
-    country: (cid) => `/${cid}/`,
-    province: (cid, rid) => `/${cid}/${rid}/`,
-    spot: (cid, sid) => `/${cid}/${sid}/`,
-    plan: (cid) => `/${cid}/plan/`
-  };
+  // Other languages have their own pages under /<code>/ (Arabic: /ar/saudi-arabia/...).
+  // A country without pages in that language is linked in English.
+  function makeUrl(CFG, lang) {
+    const L = ((CFG && CFG.languages) || []).find((l) => l.code === lang) || {};
+    const pre = !lang || lang === CFG.defaultLang ? '' : `/${lang}`;
+    const has = (cid) => (pre && (L.countries || []).includes(cid) ? pre : '');
+    return {
+      home: () => pre + '/',
+      about: () => pre + '/about/',
+      legal: (slug) => `${pre}/${slug}/`,
+      country: (cid) => `${has(cid)}/${cid}/`,
+      province: (cid, rid) => `${has(cid)}/${cid}/${rid}/`,
+      spot: (cid, sid) => `${has(cid)}/${cid}/${sid}/`,
+      plan: (cid) => `/${cid}/plan/`,
+      umrah: (cid) => `/${cid}/umrah/${pre ? lang + '/' : ''}`
+    };
+  }
+  // The language of a path: /ar/... and the Umrah Planner in that language.
+  function pathLang(CFG, path) {
+    const p = String(path || '').split(/[?#]/)[0].split('/').filter(Boolean);
+    const known = (c) => c && c !== CFG.defaultLang && CFG.languages.some((l) => l.code === c);
+    return known(p[0]) ? p[0] : p[1] === 'umrah' && known(p[2]) ? p[2] : CFG.defaultLang;
+  }
+  // The same page in another language, or the closest page that exists there.
+  function langUrl(CFG, path, lang) {
+    const p = String(path || '').split('/').filter(Boolean);
+    if (p[0] === pathLang(CFG, path)) p.shift();
+    const u = makeUrl(CFG, lang), L = CFG.languages.find((l) => l.code === lang) || {};
+    if (!p.length) return u.home();
+    if (!CFG.countries.some((c) => c.id === p[0])) return `${lang === CFG.defaultLang ? '' : '/' + lang}/${p[0]}/`;
+    if (p[1] === 'umrah') return u.umrah(p[0]);
+    if (lang !== CFG.defaultLang && !(L.countries || []).includes(p[0])) return u.home();
+    if (p[1] === 'plan') return lang === CFG.defaultLang ? u.plan(p[0]) : u.country(p[0]);
+    return p[1] ? u.spot(p[0], p[1]) : u.country(p[0]);
+  }
+  // Country name and tagline from js/config.js in the page's language.
+  const cName = (c, lang) => ((c || {})[lang] || {}).name || (c || {}).name;
+  const cTag = (c, lang) => ((c || {})[lang] || {}).tagline || (c || {}).tagline;
 
   function media(store, cid, sid) { return ((store.media[cid] || {}).spots || {})[sid] || []; }
   function cover(store, cid, sid) { return (media(store, cid, sid)[0] || {}).src || ''; }
@@ -207,8 +246,13 @@
   /* ctx = { CFG, store, lang, TG_I18N } built once per (language) by the caller. */
   function makeCtx(CFG, store, TG_I18N, lang) {
     const t = makeT(TG_I18N, lang);
+    const rtl = ((CFG.languages || []).find((l) => l.code === lang) || {}).dir === 'rtl';
+    // Text still in English on a translated page reads left to right.
+    const ltr = (s) => (lang === 'en' || !s || (String(s).match(/[A-Za-z]/g) || []).length <= (String(s).match(/[\u0600-\u06FF]/g) || []).length ? '' : ' lang="en" dir="ltr"');
     return {
-      CFG, store, lang, t, esc, img, icon, url,
+      CFG, store, lang, t, rtl, ltr, esc, img, url: makeUrl(CFG, lang),
+      icon: rtl ? Object.assign({}, icon, { arrow: icon.arrow.replace('M5 12h14M13 6l6 6-6 6', 'M19 12H5M11 6l-6 6 6 6') }) : icon,
+      cName: (c) => cName(c, lang), cTag: (c) => cTag(c, lang),
       fmt: (n, d) => fmt(n, d, lang),
       mapsUrl, ticketLabel: (r) => ticketLabel(r, t), ticketClass,
       rlab: (d, p) => rlab(d, p), rlabLower: (d, p) => rlabLower(d, p),
@@ -223,15 +267,15 @@
     youtube: 'M21.6 7.6a2.6 2.6 0 0 0-1.8-1.9C18.2 5.3 12 5.3 12 5.3s-6.2 0-7.8.4a2.6 2.6 0 0 0-1.8 1.9A27 27 0 0 0 2 12a27 27 0 0 0 .4 4.4 2.6 2.6 0 0 0 1.8 1.9c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.9A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.4zM10 15V9l5.2 3z',
     tiktok: 'M16.5 3h-3.1v12.3a2.5 2.5 0 1 1-2.5-2.5c.3 0 .5 0 .7.1V9.7a5.7 5.7 0 1 0 4.9 5.6V9.1a7 7 0 0 0 4 1.3V7.3a4 4 0 0 1-4-4.3z'
   };
-  function socialLinks(CFG) {
-    return (CFG.social || []).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="GoSpotGuide on ${esc(x.label)}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${SOCIAL_ICON[x.id] || ''}"/></svg><span>${esc(x.label)}</span></a>`).join('');
+  function socialLinks(CFG, t) {
+    return (CFG.social || []).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="${esc(t('footer.onSocial', { label: x.label }))}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${SOCIAL_ICON[x.id] || ''}"/></svg><span>${esc(x.label)}</span></a>`).join('');
   }
   const followBlock = (ctx) => ((ctx.CFG.social || []).length ? `<h2 class="reveal">${esc(ctx.t('footer.follow'))}</h2>
           <p class="reveal">${esc(ctx.t('footer.followText'))}</p>
-          <div class="social social--page reveal">${socialLinks(ctx.CFG)}</div>` : '');
+          <div class="social social--page reveal">${socialLinks(ctx.CFG, ctx.t)}</div>` : '');
 
   function renderAbout(ctx) {
-    const { t, esc, icon } = ctx;
+    const { t, esc, icon, url } = ctx;
     const html = `
       <section class="section" style="padding-top:calc(var(--nav-h, 72px) + 48px)">
         <div class="container" style="max-width:760px">
@@ -250,11 +294,11 @@
 
           <h2 class="reveal">${esc(t('about.contactTitle'))}</h2>
           <p class="reveal">${esc(t('about.contact'))}</p>
-          <p class="reveal"><a class="btn btn--primary" href="/contact/">${esc(t('about.contactCta'))} ${icon.arrow}</a></p>
+          <p class="reveal"><a class="btn btn--primary" href="${url.legal('contact')}">${esc(t('about.contactCta'))} ${icon.arrow}</a></p>
           ${followBlock(ctx)}
         </div>
       </section>`;
-    return { title: 'About — GoSpotGuide', description: t('about.subtitle'), html };
+    return { title: t('about.pageTitle'), description: t('about.subtitle'), html };
   }
 
   // Privacy Policy / Terms of Service / Affiliate Disclosure / Contact Us —
@@ -280,7 +324,7 @@
   }
 
   function renderHome(ctx) {
-    const { CFG, t, esc, img, icon, url } = ctx;
+    const { CFG, t, esc, img, icon, url, cName, cTag } = ctx;
     const live = CFG.countries.find((c) => c.status === 'live');
     const html = `
       <section class="hero hero--home">
@@ -289,10 +333,10 @@
         <div class="hero__orbs"><i></i><i></i><i></i></div>
         <div class="container hero__content">
           <span class="eyebrow reveal">${esc(t('home.eyebrow'))}</span>
-          <h1 class="hero__title reveal">${esc(t('home.title')).replace('remarkable', '<em>remarkable</em>')}</h1>
+          <h1 class="hero__title reveal">${esc(t('home.title')).replace(t('home.titleEm'), (m) => `<em>${m}</em>`)}</h1>
           <p class="hero__sub reveal">${esc(t('home.subtitle'))}</p>
           <div class="hero__cta reveal">
-            <a class="btn btn--primary" href="${url.country(live.id)}">${live.flag} ${esc(t('home.cta', { country: live.name }))} ${icon.arrow}</a>
+            <a class="btn btn--primary" href="${url.country(live.id)}">${live.flag} ${esc(t('home.cta', { country: cName(live) }))} ${icon.arrow}</a>
             <button class="btn btn--glass" data-open-search>${t('common.searchPlaceholder')}</button>
           </div>
         </div>
@@ -305,10 +349,10 @@
           <div class="country-grid country-grid--live">
             ${CFG.countries.filter((c) => c.status === 'live').map((c, i) => `
               <a class="country-card country-card--live reveal" style="--d:${i * 60}ms" href="${url.country(c.id)}">
-                ${img(c.cover, c.name, 'country-card__img', '', 1280)}
+                ${img(c.cover, cName(c), 'country-card__img', '', 1280)}
                 <div class="country-card__body">
-                  <span class="chip chip--live">● Live</span>
-                  <h3>${c.flag} ${esc(c.name)}</h3><p>${esc(c.tagline)}</p>
+                  <span class="chip chip--live">${t('common.live')}</span>
+                  <h3>${c.flag} ${esc(cName(c))}</h3><p>${esc(cTag(c))}</p>
                   <span class="link">${t('common.exploreCountry')} ${icon.arrow}</span>
                 </div>
               </a>`).join('')}
@@ -317,7 +361,7 @@
             ${CFG.countries.filter((c) => c.status !== 'live').map((c, i) => `
               <div class="country-card reveal" style="--d:${i * 60}ms">
                 <div class="country-card__flag">${c.flag}</div>
-                <div class="country-card__body"><span class="chip">${t('common.comingSoon')}</span><h3>${esc(c.name)}</h3><p>${esc(c.tagline)}</p></div>
+                <div class="country-card__body"><span class="chip">${t('common.comingSoon')}</span><h3>${esc(cName(c))}</h3><p>${esc(cTag(c))}</p></div>
               </div>`).join('')}
           </div>
         </div>
@@ -331,7 +375,7 @@
           </div>
         </div>
       </section>`;
-    return { title: 'GoSpotGuide — Explore Countries, Spot by Spot', description: t('home.subtitle'), html };
+    return { title: t('home.pageTitle'), description: t('home.subtitle'), html };
   }
 
   function spotCard(ctx, cid, data, s, i, distKm) {
@@ -358,10 +402,10 @@
           <div class="spot-card__body">
             <span class="spot-card__loc">${icon.pin} ${esc(s.city)} · ${esc(r.name || '')}</span>
             <h3>${esc(s.name)}</h3>
-            <p>${esc(s.tagline)}</p>
+            <p${ctx.ltr(s.tagline)}>${esc(s.tagline)}</p>
             <div class="spot-card__meta">
-              <span title="${t('spot.hours')}">${icon.clock} ${esc(clip(s.hours.summary.split(';')[0].split('(')[0].trim(), 34))}</span>
-              ${typeof distKm === 'number' ? `<span class="pill pill--info">${icon.pin} ${distKm < 1 ? Math.round(distKm * 1000) + ' m' : distKm.toFixed(distKm < 10 ? 1 : 0) + ' km'}</span>` : `<span class="pill pill--${ticketClass(s.tickets.required)}">${icon.ticket} ${esc(clip(s.tickets.price.split('(')[0].split(';')[0].split('·')[0].trim(), 24))}</span>`}
+              <span title="${t('spot.hours')}">${icon.clock} ${esc(clip(s.hours.summary.split(/[;؛]/)[0].split('(')[0].trim(), 34))}</span>
+              ${typeof distKm === 'number' ? `<span class="pill pill--info">${icon.pin} ${distKm < 1 ? Math.round(distKm * 1000) + ' ' + t('common.m') : distKm.toFixed(distKm < 10 ? 1 : 0) + ' ' + t('common.km')}</span>` : `<span class="pill pill--${ticketClass(s.tickets.required)}">${icon.ticket} ${esc(clip(s.tickets.price.split('(')[0].split(/[;؛]/)[0].split('·')[0].trim(), 24))}</span>`}
             </div>
           </div>
         </a>
@@ -389,7 +433,7 @@
           <h1 class="hero__title reveal">${esc(data.name)}</h1>
           <p class="hero__sub reveal">${esc(data.tagline)}</p>
           <div class="hero__cta reveal">
-            <button class="btn btn--primary" data-jump="spots">${data.spots.length} ${t('nav.spots')} ${icon.arrow}</button>
+            <button class="btn btn--primary" data-jump="spots">${t('country.nSpots', { n: data.spots.length })} ${icon.arrow}</button>
             <button class="btn btn--glass" data-jump="map">${t('nav.map')}</button>
             ${ctx.store.planner[cid] ? `<a class="btn btn--glass" href="${url.plan(cid)}">🗓️ ${t('nav.plan')}</a>` : ''}
           </div>
@@ -459,7 +503,7 @@
                 <dl class="region__stats">
                   <div><dt>${t('common.capital')}</dt><dd>${esc(r.capital)}</dd></div>
                   <div><dt>${t('common.area')}</dt><dd>${fmt(r.area)} ${t('common.km2')}</dd></div>
-                  <div><dt>${t('common.population')}</dt><dd>≈ ${fmt(r.population, r.population < 1 ? 2 : 1)} M</dd></div>
+                  <div><dt>${t('common.population')}</dt><dd>≈ ${fmt(r.population, r.population < 1 ? 2 : 1)} ${t('common.million')}</dd></div>
                   <div><dt>${esc(units)}</dt><dd>${r.governorates.length}${rd.size ? ` <small>(${t('country.nDisputed', { n: rd.size })})</small>` : ''}</dd></div>
                 </dl>
                 <details class="region__govs"><summary>${t('country.seeGovernorates', { units: esc(units.toLowerCase()) })} (${r.governorates.length})</summary>
@@ -467,10 +511,10 @@
                     ? `<span class="chip chip--disputed" title="${esc(t('common.disputed') + ': ' + rd.get(g))}">${esc(g)} <em>${t('common.disputed')}</em></span>`
                     : `<span class="chip">${esc(g)}</span>`)).join('')}</div>
                 </details>
-                <a class="region__spots" href="${url.province(cid, r.id)}">${countBy(r.id)} ${t('country.inThisProvince', { region: rlabLower(data) })} ${icon.arrow}</a>
+                <a class="region__spots" href="${url.province(cid, r.id)}">${t('country.inThisProvince', { n: countBy(r.id), region: rlabLower(data) })} ${icon.arrow}</a>
               </article>`; }).join('')}
           </div>
-          <p class="note">Population figures are approximate (2022 census).${data.admin && data.admin.capitalCounted === false ? ` Each ${esc(rlabLower(data))} is also administered from its regional capital, which is not counted as a separate ${esc(units.toLowerCase().replace(/s$/, ''))}.` : ''}${disputed.size ? ` ${t('country.disputedNote', { total: govTotal, units: esc(units.toLowerCase()), n: disputed.size, names: [...disputed.keys()].map(esc).join(', ') })}` : ''}${data.admin && (data.admin.sources || []).length ? ` ${t('country.adminSources')}: ${data.admin.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a>`).join('; ')}.` : ''}</p>
+          <p class="note">${t('country.populationNote')}${data.admin && data.admin.capitalCounted === false ? ` ${t('country.capitalNote', { region: esc(rlabLower(data)), unit: esc(units.toLowerCase().replace(/s$/, '')) })}` : ''}${disputed.size ? ` ${t('country.disputedNote', { total: govTotal, units: esc(units.toLowerCase()), n: disputed.size, names: [...disputed.keys()].map(esc).join(t('common.sep')) })}` : ''}${data.admin && (data.admin.sources || []).length ? ` ${t('country.adminSources')}: ${data.admin.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a>`).join('; ')}.` : ''}</p>
         </div>
       </section>
 
@@ -515,7 +559,7 @@
           <p class="note">⚠️ ${esc(t('common.disclaimer'))} · ${t('common.lastReviewed')}: ${esc(data.meta.lastReviewed)}</p>
         </div>
       </section>`;
-    return { title: `${data.name} Travel Guide — GoSpotGuide`, description: data.tagline, html };
+    return { title: t('country.pageTitle', { name: data.name }), description: data.tagline, html };
   }
 
   function renderProvince(ctx, cid, data, r) {
@@ -533,7 +577,7 @@
           <p class="hero__sub reveal">${esc(r.description)}</p>
         </div>
         <div class="stats container">
-          <div class="stat reveal"><b>${fmt(r.population, r.population < 1 ? 2 : 1)}</b><span>${t('common.population')} (M)</span></div>
+          <div class="stat reveal"><b>${fmt(r.population, r.population < 1 ? 2 : 1)}</b><span>${t('common.populationM')}</span></div>
           <div class="stat reveal"><b>${fmt(r.area)}</b><span>${t('common.area')}</span></div>
           <div class="stat reveal"><b>${r.governorates.length}</b><span>${esc(ulab(data, true))}${disputedMap(data, r.id).size ? ` (${t('country.nDisputed', { n: disputedMap(data, r.id).size })})` : ''}</span></div>
           <div class="stat reveal"><b>${spots.length}</b><span>${t('nav.spots')}</span></div>
@@ -568,7 +612,7 @@
       <section class="section" id="provinceSpots">
         <div class="container">
           <div class="section__head reveal">
-            <h2 id="provinceSpotsTitle">${t('nav.spots')} ${t('common.sortRegion', { region: '' }).split(':')[0]} ${esc(r.name)}</h2>
+            <h2 id="provinceSpotsTitle">${t('province.spotsTitle', { name: esc(r.name) })}</h2>
           </div>
           <div class="spot-grid" id="provinceSpotGrid">${spots.slice(0, PROVINCE_SPOT_PAGE).map((s, i) => spotCard(ctx, cid, data, s, i)).join('') || `<div class="empty">${t('common.noResults')}</div>`}</div>
           ${spots.length > PROVINCE_SPOT_PAGE ? `<div class="load-more-wrap reveal"><button type="button" class="btn btn--ghost" id="provinceLoadMore" data-region="${esc(r.id)}" data-shown="${PROVINCE_SPOT_PAGE}">${t('common.loadMore', { n: spots.length - PROVINCE_SPOT_PAGE })}</button></div>` : ''}
@@ -578,7 +622,8 @@
   }
 
   function renderSpot(ctx, cid, data, s) {
-    const { t, esc, img, icon, media, mapsUrl, ticketLabel, ticketClass, url } = ctx;
+    const { t, esc, img, icon, media, mapsUrl, ticketLabel, ticketClass, url, ltr, rtl } = ctx;
+    const li = (h) => `<li${ltr(h)}>${esc(h)}</li>`;
     const r = data.regions.find((x) => x.id === s.region) || {};
     const gal = media(cid, s.id);
     const idx = data.spots.findIndex((x) => x.id === s.id);
@@ -588,7 +633,7 @@
     const T = s.tickets;
     const saveKey = `${cid}:${s.id}`;
     const sec = (id, title, body, cls) => body ? `<section class="block ${cls || ''} reveal" id="b-${id}"><h2>${title}</h2>${body}</section>` : '';
-    const paras = (arr) => (arr && arr.length ? arr.map((p) => `<p>${esc(p)}</p>`).join('') : '');
+    const paras = (arr) => (arr && arr.length ? arr.map((p) => `<p${ltr(p)}>${esc(p)}</p>`).join('') : '');
     const toc = [['overview', t('spot.overview')], ['history', t('spot.history')], s.religious && ['religious', t('spot.religious')], ['highlights', t('spot.highlights')], gal.length && ['gallery', t('spot.gallery')], ['visiting', t('spot.visiting')], ['getting', t('spot.gettingThere')], ['tips', t('spot.tips')]].filter(Boolean);
 
     const html = `
@@ -607,8 +652,8 @@
           </div>
           <h1 class="hero__title reveal">${esc(s.name)}</h1>
           ${s.nativeName ? `<p class="hero__native reveal"><bdi lang="${esc(data.nativeLang || '')}">${esc(s.nativeName)}</bdi></p>` : ''}
-          <p class="hero__sub reveal">${esc(s.tagline)}</p>
-          <p class="hero__loc reveal">${icon.pin} ${esc(s.city)}, ${esc(r.name)}</p>
+          <p class="hero__sub reveal"${ltr(s.tagline)}>${esc(s.tagline)}</p>
+          <p class="hero__loc reveal">${icon.pin} ${esc(s.city)}${t('common.sep')}${esc(r.name)}</p>
         </div>
       </section>
 
@@ -621,7 +666,7 @@
               <li>${icon.ticket}<div><small>${t('spot.ticketRequired')}</small><b><span class="pill pill--${ticketClass(T.required)}">${ticketLabel(T.required)}</span> ${esc(T.price)}</b></div></li>
               <li>${icon.hour}<div><small>${t('spot.duration')}</small><b>${esc(s.duration)}</b></div></li>
               <li>${icon.cal}<div><small>${t('spot.bestTime')}</small><b>${esc(s.bestTime)}</b></div></li>
-              <li>${icon.pin}<div><small>${t('spot.location')}</small><b>${esc(s.city)}, ${esc(r.name)}</b>${s.approx ? `<em class="approx">${t('spot.approxLocation')}</em>` : ''}</div></li>
+              <li>${icon.pin}<div><small>${t('spot.location')}</small><b>${esc(s.city)}${t('common.sep')}${esc(r.name)}</b>${s.approx ? `<em class="approx">${t('spot.approxLocation')}</em>` : ''}</div></li>
             </ul>
             ${T.links && T.links[0] ? `<a class="btn btn--primary btn--block" href="${esc(T.links[0].url)}" target="_blank" rel="noopener noreferrer sponsored">${icon.ticket} ${T.required ? t('common.bookNow') : esc(T.links[0].label)}</a>` : ''}
             ${affiliateCta(ctx, s, r, data)}
@@ -629,20 +674,20 @@
             <button class="btn btn--ghost btn--block" data-share>${icon.share} ${t('common.copyLink')}</button>
             <button class="btn btn--ghost btn--block" data-bookmark="${esc(saveKey)}" aria-pressed="false"><span class="bm-ic">${icon.bookmark}</span> ${t('common.saveSpot')}</button>
           </div>
-          <nav class="toc glass-card" aria-label="On this page">
+          <nav class="toc glass-card" aria-label="${t('common.onThisPage')}">
             ${toc.map(([id, l]) => `<button data-to="b-${id}">${esc(l)}</button>`).join('')}
           </nav>
         </aside>
 
         <article class="spot-main">
-          ${s.notice ? `<div class="callout ${s.status === 'check' ? 'callout--check' : 'callout--closed'} reveal" role="alert"><b>${s.status === 'check' ? '⚠️' : '⛔'} ${t('spot.noticeTitle')}:</b> ${esc(s.notice)}</div>` : ''}
+          ${s.partial ? `<div class="callout reveal">🌐 ${t('spot.partialNote')}</div>` : ''}${s.notice ? `<div class="callout ${s.status === 'check' ? 'callout--check' : 'callout--closed'} reveal" role="alert"><b>${s.status === 'check' ? '⚠️' : '⛔'} ${t('spot.noticeTitle')}:</b> ${esc(s.notice)}</div>` : ''}
           ${s.access ? `<div class="callout callout--warn reveal"><b>☪️ ${t('spot.nonMuslimNote')}:</b> ${esc(s.access)}</div>` : ''}
           ${sec('overview', t('spot.overview'), paras(s.overview))}
           ${sec('history', t('spot.history'), paras(s.history))}
           ${s.religious ? sec('religious', '🕌 ' + t('spot.religious'), paras(s.religious), 'block--faith') : ''}
-          ${sec('highlights', t('spot.highlights'), `<ul class="ticks">${(s.highlights || []).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>`)}
-          ${gal.length ? sec('gallery', `${t('spot.gallery')} <small class="muted">${gal.length} ${t('common.photos')}</small>`, `
-            <div class="gallery">${gal.map((g, i) => `<button class="gallery__item ${i === 0 ? 'gallery__item--wide' : ''}" data-lb-index="${i}" aria-label="Open photo ${i + 1}">${img(g.src, s.name, '', '', i === 0 ? 1280 : 500)}</button>`).join('')}</div>
+          ${sec('highlights', t('spot.highlights'), `<ul class="ticks">${(s.highlights || []).map(li).join('')}</ul>`)}
+          ${gal.length ? sec('gallery', `${t('spot.gallery')} <small class="muted">${t('common.photos', { n: gal.length })}</small>`, `
+            <div class="gallery">${gal.map((g, i) => `<button class="gallery__item ${i === 0 ? 'gallery__item--wide' : ''}" data-lb-index="${i}" aria-label="${t('common.openPhoto', { n: i + 1 })}">${img(g.src, s.name, '', '', i === 0 ? 1280 : 500)}</button>`).join('')}</div>
             <p class="note">${esc(t('common.photoCredit'))}</p>
             <p class="send-photo-line"><button class="link" type="button" data-send-photo>📷 ${esc(t('send.small'))}</button></p>`) : sec('gallery', `📷 ${t('send.noPhotoTitle')}`, `
             <div class="send-photo" id="visitorGallery">
@@ -655,15 +700,15 @@
               <div class="visit__card">
                 <h3>${icon.clock} ${t('spot.hours')}</h3>
                 <p class="visit__big">${esc(s.hours.summary)}</p>
-                ${s.hours.details && s.hours.details.length ? `<ul class="dots">${s.hours.details.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>` : ''}
-                ${s.hours.note ? `<p class="muted small">ℹ️ ${esc(s.hours.note)}</p>` : ''}
+                ${s.hours.details && s.hours.details.length ? `<ul class="dots">${s.hours.details.map(li).join('')}</ul>` : ''}
+                ${s.hours.note ? `<p class="muted small"${ltr(s.hours.note)}>ℹ️ ${esc(s.hours.note)}</p>` : ''}
               </div>
               <div class="visit__card">
                 <h3>${icon.ticket} ${t('spot.tickets')}</h3>
                 <div class="visit__row"><span>${t('spot.ticketRequired')}</span><span class="pill pill--${ticketClass(T.required)}">${ticketLabel(T.required)}</span></div>
                 <div class="visit__row"><span>${t('spot.price')}</span><b>${esc(T.price)}</b></div>
                 <h4>${t('spot.howToBook')}</h4>
-                <ol class="steps">${T.how.map((h) => `<li>${esc(h)}</li>`).join('')}</ol>
+                <ol class="steps">${T.how.map(li).join('')}</ol>
                 ${T.links && T.links.length ? `<div class="btn-row">${T.links.map((l) => `<a class="btn btn--primary btn--sm" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer sponsored">${esc(l.label)} ${icon.ext}</a>`).join('')}</div>` : ''}
               </div>
             </div>
@@ -672,19 +717,19 @@
           ${sec('getting', t('spot.gettingThere'), `
             <div class="route">
               <div>${icon.plane}<div><small>${t('spot.nearestAirport')}</small><p>${esc(s.gettingThere.airport)}</p></div></div>
-              <div>${icon.car}<div><small>${t('spot.byRoad')}</small><p>${esc(s.gettingThere.road)}</p></div></div>
+              <div>${icon.car}<div><small>${t('spot.byRoad')}</small><p${ltr(s.gettingThere.road)}>${esc(s.gettingThere.road)}</p></div></div>
               <div>${icon.bus}<div><small>${t('spot.publicTransport')}</small><p>${esc(s.gettingThere.transport)}</p></div></div>
             </div>
             <div class="map map--sm" id="spotMap"></div>`)}
 
           ${sec('tips', t('spot.tips'), `
             ${s.dress ? `<div class="callout"><b>👗 ${t('spot.dressCode')}:</b> ${esc(s.dress)}</div>` : ''}
-            <ul class="ticks ticks--tips">${(s.tips || []).map((h) => `<li>${esc(h)}</li>`).join('')}</ul>
-            ${s.wiki ? `<p><a class="link" href="${esc(s.wiki)}" target="_blank" rel="noopener">${t('common.readMore')} (Wikipedia) ${icon.ext}</a></p>` : ''}`)}
+            <ul class="ticks ticks--tips">${(s.tips || []).map(li).join('')}</ul>
+            ${s.wiki ? `<p><a class="link" href="${esc(s.wiki)}" target="_blank" rel="noopener">${t('common.readMore')} ${t('common.wikipedia')} ${icon.ext}</a></p>` : ''}`)}
 
           <nav class="pager reveal">
-            <a href="${url.spot(cid, prev.id)}"><small>← ${t('common.prev')}</small><b>${esc(prev.name)}</b></a>
-            <a href="${url.spot(cid, next.id)}" class="pager__next"><small>${t('common.next')} →</small><b>${esc(next.name)}</b></a>
+            <a href="${url.spot(cid, prev.id)}"><small>${rtl ? '→' : '←'} ${t('common.prev')}</small><b>${esc(prev.name)}</b></a>
+            <a href="${url.spot(cid, next.id)}" class="pager__next"><small>${t('common.next')} ${rtl ? '←' : '→'}</small><b>${esc(next.name)}</b></a>
           </nav>
         </article>
       </div>
@@ -695,7 +740,7 @@
           <div class="spot-grid">${nearby.map((n, i) => spotCard(ctx, cid, data, n.s, i, n.d)).join('')}</div>
         </div>
       </section>` : ''}`;
-    return { title: spotTitle(data, s), description: spotMeta(data, s, r), html };
+    return { title: spotTitle(data, s), description: spotMeta(data, s, r, t('common.sep')), html };
   }
 
   // Tour Plan page: the wizard itself is inherently interactive (user picks
@@ -738,5 +783,5 @@
     return { title: `${t('nav.plan')} — ${data.name} — GoSpotGuide`, description: fitMeta(t('plan.metaDescription', { country: data.name, regions: rlabLower(data, true) })), html };
   }
 
-  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, url, media, cover, makeCtx, socialLinks, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
+  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, makeUrl, pathLang, langUrl, cName, media, cover, makeCtx, socialLinks, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
 });

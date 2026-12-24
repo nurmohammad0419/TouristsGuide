@@ -54,7 +54,8 @@ js/render.js            shared page templates — used by the browser (js/app.js
                         AND by tools/build.js in Node, so pre-rendered HTML and
                         client-rendered HTML are always identical
 js/app.js               router (History API, clean paths), search, maps, lightbox
-i18n/en.js              interface text (English)
+i18n/en.js, i18n/ar.js   interface text (English, Arabic)
+i18n/text/              translated country text (source for /ar/ pages)
 data/<country>/en.js    all content for that country (English)
 data/<country>/media.js photos for each spot (Wikimedia Commons)
 data/<country>/plan.js  Trip Planner rules (optional)
@@ -92,12 +93,13 @@ budget), so its static page pre-renders the hero plus a plain list of the
 country's itinerary clusters/spots for crawlers; the step-by-step wizard
 still only runs once `js/planner.js` loads in the browser.
 
-Multilingual pages (e.g. a future `i18n/bn.js`) are supported by the same
-build: add the language in `js/config.js`, and `tools/build.js` will need a
-small loop added over `CFG.languages` to also emit `/<lang>/...` paths with
-`hreflang` alternates — the `pageShell()` helper already accepts an
-`hreflang` list, it's just not looped over multiple languages yet since
-only English exists today.
+Other languages have their own pages under `/<code>/` (Arabic: `/ar/...`),
+built by the same script for the languages in `js/config.js`. The country text
+comes from `i18n/text/<country>/<code>/*.json`, which maps each English string
+to its translation (`tools/translate.js`); anything not translated yet, or whose
+English has changed since, is shown in English. A spot page that is still partly
+in English is `noindex` and left out of the sitemap until it is complete.
+`node tools/ar-check.js` reports what is missing.
 
 ## Adding content
 - **Add or edit a spot:** add or edit an object in `spots` in `data/<country>/en.js`. The template comment at the top of that file lists the fields.
@@ -130,7 +132,7 @@ only English exists today.
   - tickets: an empty price, "Required" shown next to an unconfirmed price, "Required" with no link or instructions, and "Not required" with a paid price;
   - UNESCO: spots flagged `unesco` but not linked from the list, list entries without a spot or pointing at an unflagged spot, duplicates, and the UNESCO stat against the list length;
   - after a build, every internal `href`/`src`, canonical, `og:url`/`og:image` and sitemap URL in `dist/` resolves to a real file, with no duplicate sitemap URLs.
-- **Add a language:** copy `i18n/en.js` to `i18n/<code>.js` and translate it. Add the language to `languages` in `js/config.js` and a `<script>` tag in `index.html`. For translated content, create `data/<country>/<code>.js`. If that file is missing, the site falls back to English.
+- **Add a language:** copy `i18n/en.js` to `i18n/<code>.js` and translate it. Add the language to `languages` in `js/config.js` with the `countries` it covers, and put the translated texts in `i18n/text/<country>/<code>/*.json`.
 
 ### Writing a country's plan.js
 `js/planner.js` contains no country-specific text. Each `data/<country>/plan.js` supplies:
