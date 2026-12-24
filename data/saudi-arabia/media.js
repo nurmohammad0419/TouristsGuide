@@ -5887,6 +5887,34 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "yanbu-al-nakhl-oasis-forts": [
   {
+   "src": "assets/photos/yanbu-al-nakhl-oasis-forts/2.webp",
+   "thumb": "assets/photos/yanbu-al-nakhl-oasis-forts/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51281612962"
+  },
+  {
+   "src": "assets/photos/yanbu-al-nakhl-oasis-forts/3.webp",
+   "thumb": "assets/photos/yanbu-al-nakhl-oasis-forts/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51282528748"
+  },
+  {
+   "src": "assets/photos/yanbu-al-nakhl-oasis-forts/4.webp",
+   "thumb": "assets/photos/yanbu-al-nakhl-oasis-forts/4-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51283068724"
+  },
+  {
+   "src": "assets/photos/yanbu-al-nakhl-oasis-forts/5.webp",
+   "thumb": "assets/photos/yanbu-al-nakhl-oasis-forts/5-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51283068209"
+  },
+  {
    "src": "assets/photos/yanbu-al-nakhl-oasis-forts/1.webp",
    "thumb": "assets/photos/yanbu-al-nakhl-oasis-forts/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -6081,6 +6109,240 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=28.585&lng=35.379&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-07-13T00%3A00%3A00.000Z&toTime=2025-07-13T23%3A59%3A59.999Z"
+  }
+ ],
+ "muhaires-palace": [
+  {
+   "src": "assets/photos/muhaires-palace/1.webp",
+   "thumb": "assets/photos/muhaires-palace/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50620546001"
+  },
+  {
+   "src": "assets/photos/muhaires-palace/2.webp",
+   "thumb": "assets/photos/muhaires-palace/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50620655767"
+  },
+  {
+   "src": "assets/photos/muhaires-palace/3.webp",
+   "thumb": "assets/photos/muhaires-palace/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50620547786"
+  }
+ ],
+ "imam-ibn-abdulwahhab-huraymila": [
+  {
+   "src": "assets/photos/imam-ibn-abdulwahhab-huraymila/1.webp",
+   "thumb": "assets/photos/imam-ibn-abdulwahhab-huraymila/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51754793453"
+  },
+  {
+   "src": "assets/photos/imam-ibn-abdulwahhab-huraymila/2.webp",
+   "thumb": "assets/photos/imam-ibn-abdulwahhab-huraymila/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51755189924"
+  },
+  {
+   "src": "assets/photos/imam-ibn-abdulwahhab-huraymila/3.webp",
+   "thumb": "assets/photos/imam-ibn-abdulwahhab-huraymila/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51753717457"
+  }
+ ],
+ "old-marat-khalid-bin-walid-well": [
+  {
+   "src": "assets/photos/old-marat-khalid-bin-walid-well/1.webp",
+   "thumb": "assets/photos/old-marat-khalid-bin-walid-well/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50569898901"
+  },
+  {
+   "src": "assets/photos/old-marat-khalid-bin-walid-well/2.webp",
+   "thumb": "assets/photos/old-marat-khalid-bin-walid-well/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50569757826"
+  },
+  {
+   "src": "assets/photos/old-marat-khalid-bin-walid-well/3.webp",
+   "thumb": "assets/photos/old-marat-khalid-bin-walid-well/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50569003803"
+  }
+ ],
+ "historic-tharmada": [
+  {
+   "src": "assets/photos/historic-tharmada/1.webp",
+   "thumb": "assets/photos/historic-tharmada/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50570031692"
+  },
+  {
+   "src": "assets/photos/historic-tharmada/2.webp",
+   "thumb": "assets/photos/historic-tharmada/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50569034283"
+  },
+  {
+   "src": "assets/photos/historic-tharmada/3.webp",
+   "thumb": "assets/photos/historic-tharmada/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50569041628"
+  },
+  {
+   "src": "assets/photos/historic-tharmada/4.webp",
+   "thumb": "assets/photos/historic-tharmada/4-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50569043958"
+  }
+ ],
+ "najran-pre-islamic-inscriptions": [
+  {
+   "src": "assets/photos/najran-pre-islamic-inscriptions/1.webp",
+   "thumb": "assets/photos/najran-pre-islamic-inscriptions/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51564374958"
+  },
+  {
+   "src": "assets/photos/najran-pre-islamic-inscriptions/2.webp",
+   "thumb": "assets/photos/najran-pre-islamic-inscriptions/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51565065850"
+  },
+  {
+   "src": "assets/photos/najran-pre-islamic-inscriptions/3.webp",
+   "thumb": "assets/photos/najran-pre-islamic-inscriptions/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51564355368"
+  }
+ ],
+ "souq-al-janabi": [
+  {
+   "src": "assets/photos/souq-al-janabi/1.webp",
+   "thumb": "assets/photos/souq-al-janabi/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50404025193"
+  }
+ ],
+ "al-dayer-fortress-villages": [
+  {
+   "src": "assets/photos/al-dayer-fortress-villages/1.webp",
+   "thumb": "assets/photos/al-dayer-fortress-villages/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50404481481"
+  },
+  {
+   "src": "assets/photos/al-dayer-fortress-villages/2.webp",
+   "thumb": "assets/photos/al-dayer-fortress-villages/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50403774718"
+  },
+  {
+   "src": "assets/photos/al-dayer-fortress-villages/3.webp",
+   "thumb": "assets/photos/al-dayer-fortress-villages/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50403767518"
+  }
+ ],
+ "al-qout-hofuf": [
+  {
+   "src": "assets/photos/al-qout-hofuf/1.webp",
+   "thumb": "assets/photos/al-qout-hofuf/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50620451761"
+  },
+  {
+   "src": "assets/photos/al-qout-hofuf/2.webp",
+   "thumb": "assets/photos/al-qout-hofuf/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50620560367"
+  },
+  {
+   "src": "assets/photos/al-qout-hofuf/3.webp",
+   "thumb": "assets/photos/al-qout-hofuf/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50620493852"
+  }
+ ],
+ "desert-rock-resort": [
+  {
+   "src": "assets/photos/desert-rock-resort/1.webp",
+   "thumb": "assets/photos/desert-rock-resort/1-sm.webp",
+   "credit": "Ali Lajami",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/199903594@N07/54431803870"
+  }
+ ],
+ "wadi-al-aqiq-madinah": [
+  {
+   "src": "assets/photos/wadi-al-aqiq-madinah/1.webp",
+   "thumb": "assets/photos/wadi-al-aqiq-madinah/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50226206122"
+  },
+  {
+   "src": "assets/photos/wadi-al-aqiq-madinah/2.webp",
+   "thumb": "assets/photos/wadi-al-aqiq-madinah/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50225338233"
+  },
+  {
+   "src": "assets/photos/wadi-al-aqiq-madinah/3.webp",
+   "thumb": "assets/photos/wadi-al-aqiq-madinah/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50225308718"
+  }
+ ],
+ "al-barrah-historic-village": [
+  {
+   "src": "assets/photos/al-barrah-historic-village/1.webp",
+   "thumb": "assets/photos/al-barrah-historic-village/1-sm.webp",
+   "credit": "Pedronet",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/40271931@N00/3977559869"
+  }
+ ],
+ "bab-makkah-souq-alalawi": [
+  {
+   "src": "assets/photos/bab-makkah-souq-alalawi/1.webp",
+   "thumb": "assets/photos/bab-makkah-souq-alalawi/1-sm.webp",
+   "credit": "Francisco Anzola",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/10345599@N03/51564952800"
+  },
+  {
+   "src": "assets/photos/bab-makkah-souq-alalawi/2.webp",
+   "thumb": "assets/photos/bab-makkah-souq-alalawi/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50703487276"
   }
  ]
 } });
