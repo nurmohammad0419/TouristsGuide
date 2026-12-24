@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import (K, px, P as PP, canvas, SD, HERE, ROOT, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, RED, AMBER, F, AR, ease, inout, text, wrap, chip,
+from common import (K, px, P as PP, canvas, SD, HERE, ROOT, NAVY, NAVY2, ACCENT, WHITE, MUTED, GREEN, RED, AMBER, F, AR, ease, inout, text, wrap, chip,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, VOICES)
 
 ap = argparse.ArgumentParser()
@@ -71,7 +71,7 @@ def territory(img, centers, color, alpha=0.55):
 def draw_map(img, a=1.0, draw_p=1.0, fill=True):
     d = SD(img)
     if fill: d.polygon(PTS, fill=(255, 255, 255, int(14 * a)))
-    if draw_p >= 1: d.line(PTS + [PTS[0]], fill=GOLD + (int(255 * a),), width=3, joint='curve')
+    if draw_p >= 1: d.line(PTS + [PTS[0]], fill=ACCENT + (int(255 * a),), width=3, joint='curve')
     elif draw_p > 0:
         upto = draw_p * L[-1]; seg = [PTS[0]]
         for i in range(1, len(PTS)):
@@ -79,9 +79,9 @@ def draw_map(img, a=1.0, draw_p=1.0, fill=True):
             else:
                 p0, p1 = PTS[i - 1], PTS[i]; f_ = (upto - L[i - 1]) / max(L[i] - L[i - 1], 1e-6)
                 seg.append((p0[0] + (p1[0] - p0[0]) * f_, p0[1] + (p1[1] - p0[1]) * f_)); break
-        if len(seg) > 1: d.line(seg, fill=GOLD + (255,), width=3, joint='curve')
+        if len(seg) > 1: d.line(seg, fill=ACCENT + (255,), width=3, joint='curve')
 
-def pin(img, ll, label, a, t=0, color=GOLD, side='r', pulse=True, size=7, lab_font=None):
+def pin(img, ll, label, a, t=0, color=ACCENT, side='r', pulse=True, size=7, lab_font=None):
     if a <= 0: return
     d = SD(img); x, y = proj(ll)
     if pulse:
@@ -147,14 +147,14 @@ def timeline(img, pos, a, force=False):
     if a <= 0: return
     d = SD(img); y = 50
     d.line((TLX[0], y, TLX[-1], y), fill=(255, 255, 255, int(60 * a)), width=2)
-    d.line((TLX[0], y, TLX[0] + (TLX[-1] - TLX[0]) * pos / (len(TL) - 1), y), fill=GOLD + (int(255 * a),), width=3)
+    d.line((TLX[0], y, TLX[0] + (TLX[-1] - TLX[0]) * pos / (len(TL) - 1), y), fill=ACCENT + (int(255 * a),), width=3)
     for i, (x, lab) in enumerate(zip(TLX, TL)):
         on = i <= pos + 0.01
         r = 5 if on else 4
-        d.ellipse((x - r, y - r, x + r, y + r), fill=(GOLD if on else (90, 100, 120)) + (int(255 * a),))
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(ACCENT if on else (90, 100, 120)) + (int(255 * a),))
         text(d, (x, y + 14), lab, F('Inter-SemiBold' if on else 'Inter-Regular', 14), WHITE if on else MUTED, a * (1 if on else 0.8), 'ma')
     cx = TLX[0] + (TLX[-1] - TLX[0]) * pos / (len(TL) - 1)
-    d.ellipse((cx - 9, y - 9, cx + 9, y + 9), outline=GOLD + (int(255 * a),), width=3)
+    d.ellipse((cx - 9, y - 9, cx + 9, y + 9), outline=ACCENT + (int(255 * a),), width=3)
 
 # ---------- left panel ----------
 def left(img, t, year, title, sub=None, a0=0.0, year_a=None):
@@ -163,7 +163,7 @@ def left(img, t, year, title, sub=None, a0=0.0, year_a=None):
     if year:
         fs = 104
         while d.textlength(year, font=F('InterDisplay-Black', fs)) > 540: fs -= 4
-        text(d, (80 - 30 * (1 - ya), 120 + (104 - fs) * 0.8), year, F('InterDisplay-Black', fs), GOLD, ya)
+        text(d, (80 - 30 * (1 - ya), 120 + (104 - fs) * 0.8), year, F('InterDisplay-Black', fs), ACCENT, ya)
     ta = ease((t - a0 - 0.3) / 0.7)
     y = 250
     for ln in wrap(d, title, F('InterDisplay-Bold', 42), 550):
@@ -188,7 +188,7 @@ def sc_title(t, dur, m):
     img = bg(); draw_map(img, 1, ease(t / 3.0), fill=t > 2.6)
     d = SD(img)
     a = ease((t - 0.3) / 0.9); text(d, (80 - 30 * (1 - a), 250), 'SAUDI ARABIA', F('InterDisplay-Black', 76), WHITE, a)
-    b = ease((t - 0.8) / 0.9); text(d, (82, 345), 'The Story of a Kingdom', F('InterDisplay-Medium', 40), GOLD, b)
+    b = ease((t - 0.8) / 0.9); text(d, (82, 345), 'The Story of a Kingdom', F('InterDisplay-Medium', 40), ACCENT, b)
     c = ease((t - 1.5) / 0.9); text(d, (82, 410), 'المملكة العربية السعودية', _ar(30), MUTED, c)
     put_logo(img, logo_s, (W - (logo_s.width / K) - 40, 30), ease(t))
     return img
@@ -206,14 +206,14 @@ def sc_ancient(t, dur, m):
     else:
         tt = t - s2 + 0.2
         left(img, tt, '7th century', 'Islam emerges in Makkah and Madinah', None, 0)
-        pin(img, MAK, 'Makkah', ease(tt / 0.6), t, color=GREEN, side='l')
-        pin(img, MAD, 'Madinah', ease((tt - 0.5) / 0.6), t, color=GREEN, side='l')
+        pin(img, MAK, 'Makkah', ease(tt / 0.6), t, color=WHITE, side='l')
+        pin(img, MAD, 'Madinah', ease((tt - 0.5) / 0.6), t, color=WHITE, side='l')
     return img
 
 def sc_1727(t, dur, m):
     img = bg()
     r = REG_R * 2.6 * ease((t - m[2]) / 2.5) if t > m[2] else 0
-    territory(img, [(DIR, max(r, 60 * ease((t - 1) / 1)))], GOLD, 0.35)
+    territory(img, [(DIR, max(r, 60 * ease((t - 1) / 1)))], ACCENT, 0.35)
     draw_map(img); timeline(img, 0, ease(t / 0.6))
     pin(img, DIR, 'Diriyah', ease((t - 0.8) / 0.6), t)
     y = left(img, t, '1727', 'The First Saudi State', 'Founded in Diriyah by Imam Muhammad bin Saud', 0.2)
@@ -229,10 +229,10 @@ def sc_1727(t, dur, m):
 def sc_1818(t, dur, m):
     img = bg()
     r = REG_R * 2.6 * (1 - ease((t - 1.2) / 2.0))
-    territory(img, [(DIR, max(r, 0))], GOLD, 0.35)
+    territory(img, [(DIR, max(r, 0))], ACCENT, 0.35)
     draw_map(img); timeline(img, 0 + ease(t / 1.0), 1)
     destroyed = ease((t - 2.0) / 0.6)
-    col = tuple(int(GOLD[i] * (1 - destroyed) + RED[i] * destroyed) for i in range(3))
+    col = tuple(int(ACCENT[i] * (1 - destroyed) + RED[i] * destroyed) for i in range(3))
     if t < m[1]: pin(img, DIR, 'Diriyah', 1, t, color=col)
     else: pin(img, RIY, 'Riyadh', ease((t - m[1]) / 0.6), t)
     left(img, t, '1818', 'Diriyah destroyed', 'Ottoman-Egyptian forces end the first Saudi state', 0.2)
@@ -244,7 +244,7 @@ def sc_1818(t, dur, m):
 
 def sc_1902(t, dur, m):
     img = bg()
-    territory(img, [(RIY, 70 * ease((t - m[1]) / 1.5))], GOLD, 0.35)
+    territory(img, [(RIY, 70 * ease((t - m[1]) / 1.5))], ACCENT, 0.35)
     draw_map(img); timeline(img, 1 + ease(t / 1.0), 1)
     pin(img, RIY, 'Riyadh · Masmak Fort', 1, t)
     y = left(img, t, '1902', 'Masmak Fort recaptured', 'Abdulaziz Al Saud retakes Riyadh in a night raid', 0.2)
@@ -263,7 +263,7 @@ def sc_unify(t, dur, m):
     for (yr, nm, dr, ll), st in zip(UNI, ts):
         k = ease((t - st) / 1.4)
         if k > 0: cs.append((ll, REG_R * k))
-    territory(img, cs, GOLD, 0.35)
+    territory(img, cs, ACCENT, 0.35)
     draw_map(img); timeline(img, 2 + ease(t / 1.0), 1)
     pin(img, RIY, 'Riyadh', 1, t, pulse=False)
     cur = None
@@ -280,7 +280,7 @@ def sc_unify(t, dur, m):
         k = ease((t - st) / 0.6)
         if k <= 0: continue
         d.rounded_rectangle((80 + 30 * (1 - k), y, 560 + 30 * (1 - k), y + 56), 12, fill=NAVY2 + (int(255 * k),))
-        text(d, (100 + 30 * (1 - k), y + 28), yr, F('InterDisplay-Bold', 26), GOLD, k, 'lm')
+        text(d, (100 + 30 * (1 - k), y + 28), yr, F('InterDisplay-Bold', 26), ACCENT, k, 'lm')
         text(d, (190 + 30 * (1 - k), y + 28), nm, F('Inter-SemiBold', 24), WHITE, k, 'lm')
         text(d, (540 + 30 * (1 - k), y + 28), dr, F('Inter-Regular', 18), MUTED, k, 'rm')
         y += 66
@@ -293,7 +293,7 @@ def sc_1932(t, dur, m):
     draw_map(img); timeline(img, 3 + ease(t / 1.0), 1)
     d = SD(img)
     y = left(img, t, '1932', 'Kingdom of Saudi Arabia', 'Proclaimed on 23 September 1932', 0.2)
-    text(d, (80, y + 6), 'المملكة العربية السعودية', _ar(28), GOLD, ease((t - 1.6) / 0.7))
+    text(d, (80, y + 6), 'المملكة العربية السعودية', _ar(28), ACCENT, ease((t - 1.6) / 0.7))
     a = ease((t - m[1] - 1.0) / 0.6); b = ease((t - m[1] - 3.2) / 0.6)
     if a > 0: chip(d, 80, y + 70, 'Founding Day · 22 February', F('Inter-Bold', 19), a)
     if b > 0: chip(d, 80, y + 124, 'National Day · 23 September', F('Inter-Bold', 19), b, bg=GREEN, fg=WHITE)
@@ -335,13 +335,13 @@ def sc_unesco(t, dur, m):
     else:
         tt = t - m[1] + 0.2
         a = ease(tt / 0.6)
-        text(d, (80, 120), '8', F('InterDisplay-Black', 104), GOLD, a)
+        text(d, (80, 120), '8', F('InterDisplay-Black', 104), ACCENT, a)
         text(d, (150, 150), 'UNESCO World', F('InterDisplay-Bold', 34), WHITE, a)
         text(d, (150, 192), 'Heritage Sites', F('InterDisplay-Bold', 34), WHITE, a)
         for i, (nm, yr, sid) in enumerate(UN):
             k = ease((tt - 0.2 - i * 0.18) / 0.5)
             yy = 262 + i * 40
-            text(d, (80, yy), str(yr), F('InterDisplay-Bold', 22), GOLD, k)
+            text(d, (80, yy), str(yr), F('InterDisplay-Bold', 22), ACCENT, k)
             text(d, (150, yy), nm, F('Inter-Medium', 22), WHITE, k)
             if sid: pin(img, LL(sid), None, k, t, size=6, pulse=False)
     return img
@@ -371,22 +371,22 @@ def sc_today(t, dur, m):
         lo = c[1]; ap = 1.0 + (lo - LON0) / (LON1 - LON0) * 3.0
         a = ease((t - ap) / 0.5)
         if a > 0:
-            x, y = proj((c[1], c[0])); d.ellipse((x - 2.3, y - 2.3, x + 2.3, y + 2.3), fill=GOLD + (int(190 * a),))
+            x, y = proj((c[1], c[0])); d.ellipse((x - 2.3, y - 2.3, x + 2.3, y + 2.3), fill=ACCENT + (int(190 * a),))
     left(img, t, 'Vision 2030', 'Investing in tourism, culture and heritage', None, 0.2)
     for i, (v, lab) in enumerate(STATS):
         st = m[1] - 0.4 + i * 0.5; k = ease((t - st) / 0.6)
         if k <= 0: continue
         n = int(round(v * ease((t - st) / 1.2)))
         x = 80 + (i % 2) * 270; y = 380 + (i // 2) * 105
-        d.rounded_rectangle((x, y, x + 250, y + 90), 14, fill=NAVY2 + (int(255 * k),), outline=GOLD + (int(160 * k),), width=2)
-        text(d, (x + 18, y + 10), str(n), F('InterDisplay-Black', 40), GOLD, k)
+        d.rounded_rectangle((x, y, x + 250, y + 90), 14, fill=NAVY2 + (int(255 * k),), outline=ACCENT + (int(160 * k),), width=2)
+        text(d, (x + 18, y + 10), str(n), F('InterDisplay-Black', 40), ACCENT, k)
         text(d, (x + 18, y + 60), lab, F('Inter-Medium', 17), WHITE, k)
     return img
 
 def sc_end(t, dur, m):
     img = bg(); d = SD(img)
     a = ease((t - 0.2) / 0.6)
-    text(d, (100, 70), 'SOURCES', F('Inter-Bold', 20), GOLD, a)
+    text(d, (100, 70), 'SOURCES', F('Inter-Bold', 20), ACCENT, a)
     src = ['GoSpotGuide — Saudi Arabia country & province pages', 'Compiled from public sources incl. Wikipedia, UNESCO World Heritage Centre', 'and the Saudi Tourism Authority (VisitSaudi)',
            'Photos via Wikimedia Commons: Radosław Botev (CC BY 3.0 PL), Francisco Anzola (CC BY 2.0),', 'Richard Mortel (CC BY 2.0) · Map: Natural Earth (public domain)', 'Voice: Kokoro TTS (Apache 2.0) · Music & sound: original, made by GoSpotGuide']
     for i, s in enumerate(src):
@@ -395,7 +395,7 @@ def sc_end(t, dur, m):
     k = ease((t - m[1] + 0.3) / 0.8)
     if k > 0:
         put_logo(img, logo_b, (100, int(350 + 20 * (1 - k))), k)
-        text(d, (100, 440), 'gospotguide.com', F('InterDisplay-Bold', 54), GOLD, k)
+        text(d, (100, 440), 'gospotguide.com', F('InterDisplay-Bold', 54), ACCENT, k)
         text(d, (100, 508), 'Explore Saudi Arabia, one place at a time', F('Inter-Medium', 24), MUTED, k)
     return img
 
@@ -439,23 +439,23 @@ def timeline_v(img, pos, a):
     if a <= 0: return
     d = SD(img); y = 56
     d.line((TLXV[0], y, TLXV[-1], y), fill=(255, 255, 255, int(60 * a)), width=2)
-    d.line((TLXV[0], y, TLXV[0] + (TLXV[-1] - TLXV[0]) * pos / (len(TL) - 1), y), fill=GOLD + (int(255 * a),), width=3)
+    d.line((TLXV[0], y, TLXV[0] + (TLXV[-1] - TLXV[0]) * pos / (len(TL) - 1), y), fill=ACCENT + (int(255 * a),), width=3)
     for i, (x, lab) in enumerate(zip(TLXV, TL)):
         on = i <= pos + 0.01
-        d.ellipse((x - 4, y - 4, x + 4, y + 4), fill=(GOLD if on else (90, 100, 120)) + (int(255 * a),))
+        d.ellipse((x - 4, y - 4, x + 4, y + 4), fill=(ACCENT if on else (90, 100, 120)) + (int(255 * a),))
         text(d, (x, y + 12), lab.replace('1913–25', '1913–'), F('Inter-SemiBold' if on else 'Inter-Regular', 12), WHITE if on else MUTED, a * (1 if on else 0.8), 'ma')
     cx = TLXV[0] + (TLXV[-1] - TLXV[0]) * pos / (len(TL) - 1)
-    d.ellipse((cx - 8, y - 8, cx + 8, y + 8), outline=GOLD + (int(255 * a),), width=3)
+    d.ellipse((cx - 8, y - 8, cx + 8, y + 8), outline=ACCENT + (int(255 * a),), width=3)
 
 def sc_end_v(t, dur, m):
     img = canvas(VW, VH, NAVY); d = SD(img)
     k = ease((t - 0.2) / 0.8)
     put_logo(img, logo_b, (60, int(170 + 20 * (1 - k))), k)
-    text(d, (60, 270), 'gospotguide.com', F('InterDisplay-Bold', 54), GOLD, k)
+    text(d, (60, 270), 'gospotguide.com', F('InterDisplay-Bold', 54), ACCENT, k)
     text(d, (60, 340), 'Explore Saudi Arabia,', F('Inter-Medium', 28), WHITE, k)
     text(d, (60, 378), 'one place at a time', F('Inter-Medium', 28), WHITE, k)
     a = ease((t - 0.8) / 0.6)
-    text(d, (60, 480), 'SOURCES', F('Inter-Bold', 20), GOLD, a)
+    text(d, (60, 480), 'SOURCES', F('Inter-Bold', 20), ACCENT, a)
     src = ['GoSpotGuide: Saudi Arabia country & province pages', 'Compiled from public sources incl. Wikipedia, UNESCO World Heritage Centre and the Saudi Tourism Authority (VisitSaudi)',
            'Photos via Wikimedia Commons: Radosław Botev (CC BY 3.0 PL), Francisco Anzola (CC BY 2.0), Richard Mortel (CC BY 2.0)', 'Map: Natural Earth (public domain)',
            'Voice: Kokoro TTS (Apache 2.0) · Music & sound: original, made by GoSpotGuide']

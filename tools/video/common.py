@@ -8,8 +8,10 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 PHOTOS = ROOT / 'assets' / 'photos'
 FPS = 24
-NAVY = (11, 18, 32); NAVY2 = (19, 29, 48); GOLD = (240, 185, 90); WHITE = (255, 255, 255); MUTED = (160, 170, 190)
-GREEN = (31, 157, 107); RED = (214, 88, 64); AMBER = (232, 140, 40)
+NAVY = (11, 18, 32); NAVY2 = (19, 29, 48); WHITE = (255, 255, 255); MUTED = (160, 170, 190)
+FLAG = (0, 108, 53)          # Saudi flag green #006C35: filled chips and buttons, with white words
+ACCENT = (56, 196, 112)      # the same green, lighter: words, lines and pins on the dark background
+GREEN = (0, 145, 72); RED = (214, 88, 64); AMBER = (232, 140, 40)
 
 import sound
 VOICES = list(sound.VOICES) + list(sound.ALIASES)   # accepted --voice values (old Piper names map to Kokoro voices)
@@ -88,7 +90,7 @@ def wrap(d, s, font, maxw):
         else: cur = (cur + ' ' + w_).strip()
     return out + [cur]
 
-def chip(d, x, y, s, font, a, bg=GOLD, fg=NAVY, pad=(16, 8)):
+def chip(d, x, y, s, font, a, bg=FLAG, fg=WHITE, pad=(16, 8)):
     w = d.textlength(s, font=font); h = font.size + pad[1] * 2
     if a <= 0: return w + pad[0] * 2
     d.rounded_rectangle((x, y, x + w + pad[0] * 2, y + h), radius=h // 2, fill=bg + (int(255 * a),))
@@ -103,7 +105,7 @@ def cover(img, w, h):
     return im.crop((l, t, l + w, t + h))
 
 def subtitle(img, t, subs, font_size=26, maxw=1000, bottom=34, center_y=None):
-    """Draw the sentence being spoken; words turn gold as they are said (timing estimated from word length).
+    """Draw the sentence being spoken; words turn green as they are said (timing estimated from word length).
     bottom = gap below the box; center_y = put the box centred on this y instead."""
     W, H = img.size[0] / K, img.size[1] / K
     for s, e, txt in subs:
@@ -123,7 +125,7 @@ def subtitle(img, t, subs, font_size=26, maxw=1000, bottom=34, center_y=None):
                 x = W / 2 - d.textlength(l, font=f) / 2
                 for w in l.split():
                     on = t >= times[min(wi, len(times) - 1)]
-                    text(d, (x, y0 + i * lh), w, f, GOLD if on else WHITE, a, 'la'); x += d.textlength(w + ' ', font=f); wi += 1
+                    text(d, (x, y0 + i * lh), w, f, ACCENT if on else WHITE, a, 'la'); x += d.textlength(w + ' ', font=f); wi += 1
 
 # ---------- narration ----------
 def synth(out_dir, key, sentences, voice, speed):

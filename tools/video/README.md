@@ -54,8 +54,9 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
   the YouTube text); use `--photos` to leave them out. A visitor's photo is credited with their name. GFDL and NC/ND photos are never used.
 - The Short keeps the place in view: a landscape picture fills the top two thirds and glides sideways, the words sit below it, long
   sentences are shown a few words at a time, and nothing is drawn where YouTube / TikTok / Facebook put their buttons.
+- Accent colour: Saudi green (`ACCENT` for words and lines, `FLAG` #006C35 for filled chips), set in `common.py`.
 - Colours: pictures are never graded. Photos are converted to sRGB (iPhone photos are Display P3), videos are written and tagged as
-  BT.709. Nature and coast spots get a neutral shade behind the words, no gold dust and no warm flash.
+  BT.709. Nature and coast spots get a neutral shade behind the words, no coloured dust and no warm flash.
 - Wikimedia Commons photos are fetched in full size while rendering (`bigger()`), checked against the site's copy, which is the fallback. `--photos 0` = none of the page's photos.
 - Sharpness: photos smaller than the frame are enlarged and their edges sharpened (`crisp()`); original files uploaded in Studio (up to 2560 px) stay sharper.
 - Free photos picked in Studio (Wikimedia Commons, optional) are uploaded files with their credit in the JPEG comment (`gsg:{credit, license, page}`), see `free_credit()`.

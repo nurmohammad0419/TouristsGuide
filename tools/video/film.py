@@ -2,7 +2,7 @@
 import math, re
 import numpy as np
 from PIL import Image
-from common import NAVY, GOLD, WHITE, MUTED, F, SD, K, P, px, canvas, ease, inout, text, wrap
+from common import NAVY, ACCENT, WHITE, MUTED, F, SD, K, P, px, canvas, ease, inout, text, wrap
 
 # ---------- transitions ----------
 _m = {}
@@ -21,12 +21,12 @@ def _base(size, grain):
     return _m[key]
 
 def wipe(a, b, p, grain):
-    """a gives way to b behind a soft moving edge with a faint gold glow (grain: a sand edge)."""
+    """a gives way to b behind a soft moving edge with a faint green glow (grain: a sand edge)."""
     base = _base(a.size, grain); soft = 26 if grain else 60; at = p * (255 + 2 * soft) - soft
     out = Image.composite(b, a, base.point([int(max(0, min(1, (at - v) / soft + 0.5)) * 255) for v in range(256)]))
     s = 34 if grain else 26
     glow = base.point([int(max(0, 1 - abs(at - v) / s) ** 2 * (90 if grain else 60)) for v in range(256)])
-    out.paste(GOLD, (0, 0) + out.size, glow); return out
+    out.paste(ACCENT, (0, 0) + out.size, glow); return out
 
 XF = {'sand': 1.0, 'sweep': 0.8, 'dip': 1.0, 'soft': 0.7}      # seconds
 def transition_to(key, sacred=False):
@@ -65,21 +65,21 @@ def dates(s):
     return out
 
 def draw_date(d, L, y, lab, k, out, passed, values, now):
-    """The date in large gold type and, when the story has several, a timeline in true order with a moving marker."""
+    """The date in large green type and, when the story has several, a timeline in true order with a moving marker."""
     if k <= 0 or out >= 1: return
     a = k * (1 - out); fs = 118 if not L.vert else 124
     while fs > 44 and d.textlength(lab, font=F('InterDisplay-Black', fs)) > L.MAXW: fs -= 4
-    text(d, (L.LX, y + int(26 * (1 - k))), lab, F('InterDisplay-Black', fs), GOLD, a)
+    text(d, (L.LX, y + int(26 * (1 - k))), lab, F('InterDisplay-Black', fs), ACCENT, a)
     y += int(fs * 1.28)
     vs = sorted(set(values))
     if len(vs) < 2:
-        d.rounded_rectangle((L.LX, y, L.LX + 180 * k, y + 5), 2, fill=GOLD + (int(255 * a),)); return
+        d.rounded_rectangle((L.LX, y, L.LX + 180 * k, y + 5), 2, fill=ACCENT + (int(255 * a),)); return
     w = min(L.MAXW, 560) - 12; X = lambda v: L.LX + 6 + w * vs.index(v) / (len(vs) - 1)
     d.line((L.LX + 6, y + 9, L.LX + 6 + w, y + 9), fill=WHITE + (int(90 * a),), width=2)
     for v in vs:
         r = 5; on = v in passed
-        d.ellipse((X(v) - r, y + 9 - r, X(v) + r, y + 9 + r), fill=(GOLD if on else MUTED) + (int((255 if on else 130) * a),))
-    r = 6 + 5 * k; d.ellipse((X(now) - r, y + 9 - r, X(now) + r, y + 9 + r), fill=WHITE + (int(255 * a),), outline=GOLD + (int(255 * a),), width=3)
+        d.ellipse((X(v) - r, y + 9 - r, X(v) + r, y + 9 + r), fill=(ACCENT if on else MUTED) + (int((255 if on else 130) * a),))
+    r = 6 + 5 * k; d.ellipse((X(now) - r, y + 9 - r, X(now) + r, y + 9 + r), fill=WHITE + (int(255 * a),), outline=ACCENT + (int(255 * a),), width=3)
 
 # ---------- the map flight ----------
 CITIES = [('Riyadh', 24.71, 46.68), ('Jeddah', 21.49, 39.19), ('Makkah', 21.42, 39.83), ('Madinah', 24.47, 39.61), ('Tabuk', 28.38, 36.57), ('Dammam', 26.43, 50.10),
@@ -101,10 +101,10 @@ def map_flight(L, t, fly, geo, bounds, spot, others, lines, approx=False):
     for g in range(30, 62, 2): x, _ = XY(la0, g); d.line((x, 0, x, H), fill=WHITE + (9,), width=1)
     for g in range(10, 40, 2): _, y = XY(g, lo0); d.line((0, y, W, y), fill=WHITE + (9,), width=1)
     pts = [XY(la, lo) for lo, la in geo]
-    d.polygon(pts, fill=(255, 255, 255, 16)); d.line(pts + [pts[0]], fill=GOLD + (230,), width=3)
+    d.polygon(pts, fill=(255, 255, 255, 16)); d.line(pts + [pts[0]], fill=ACCENT + (230,), width=3)
     for la, lo in others:
         x, y = XY(la, lo)
-        if -5 < x < W + 5 and -5 < y < H + 5: d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=GOLD + (60,))
+        if -5 < x < W + 5 and -5 < y < H + 5: d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=ACCENT + (60,))
     for nm, la, lo in CITIES:
         x, y = XY(la, lo); f = F('Inter-Medium', 15); w = d.textlength(nm, font=f)
         near = math.hypot(x - x0, y - y0)
@@ -114,15 +114,15 @@ def map_flight(L, t, fly, geo, bounds, spot, others, lines, approx=False):
     if land > 0:
         for i in range(2):
             ph = ((t * 0.55 + i * 0.5) % 1); r = 12 + 46 * ph
-            d.ellipse((x0 - r, y0 - r, x0 + r, y0 + r), outline=GOLD + (int(200 * (1 - ph) * land),), width=2)
+            d.ellipse((x0 - r, y0 - r, x0 + r, y0 + r), outline=ACCENT + (int(200 * (1 - ph) * land),), width=2)
     r = 6 + 7 * land; dy = -14 * (1 - land) if t > fly * 0.85 else 0
-    d.ellipse((x0 - r, y0 - r + dy, x0 + r, y0 + r + dy), fill=WHITE, outline=GOLD, width=4)
+    d.ellipse((x0 - r, y0 - r + dy, x0 + r, y0 + r + dy), fill=WHITE, outline=ACCENT, width=4)
     # the words: left on a wide picture, below the map on a tall one
     if L.vert: L.shade_bottom(img)
     else: img.paste(L.grad, (0, 0), L.gmask)
     d = SD(img); a = ease((t - 0.35) / 0.6); b = ease((t - 0.7) / 0.6)
     y = int(H * 0.60) if L.vert else 210
-    text(d, (L.LX, y), lines[0], F('Inter-Bold', 20), GOLD, a); y += 34
+    text(d, (L.LX, y), lines[0], F('Inter-Bold', 20), ACCENT, a); y += 34
     fs = 62
     while fs > 34 and len(wrap(d, lines[1], F('InterDisplay-Black', fs), min(L.MAXW, 520 if not L.vert else 600))) > 2: fs -= 4
     for ln in wrap(d, lines[1], F('InterDisplay-Black', fs), min(L.MAXW, 520 if not L.vert else 600)): text(d, (L.LX, y), ln, F('InterDisplay-Black', fs), WHITE, a); y += int(fs * 1.2)
@@ -138,4 +138,4 @@ def dust(img, W, H, t):
     for x, y, v, s, ph, al in _r:
         X = ((x + t * (0.006 + 0.016 * v)) % 1.04 - 0.02) * W; Y = ((y - t * (0.003 + 0.008 * s)) % 1.04 - 0.02) * H + 6 * math.sin(t * 0.6 + ph * 6.3)
         r = 0.7 + 1.5 * s; k = 0.55 + 0.45 * math.sin(t * (0.5 + v) + ph * 6.3)
-        d.ellipse((X - r, Y - r, X + r, Y + r), fill=(255, 226, 170, int((28 + 70 * al) * k)))
+        d.ellipse((X - r, Y - r, X + r, Y + r), fill=(214, 240, 224, int((28 + 70 * al) * k)))

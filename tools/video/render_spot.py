@@ -18,7 +18,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageCms, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, GOLD, WHITE, MUTED, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
+from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, ACCENT, WHITE, MUTED, FLAG, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, site_media,
                     safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
 from sound import VOICE_NOTE
@@ -337,7 +337,7 @@ def logo_h(h):
     return logo.resize((int(logo.width * px(h) / logo.height), px(h)), Image.LANCZOS)
 def lw(im): return im.width / K
 
-NATURAL = bool(_cats & {'nature', 'coast'})      # landscapes keep their own colours: neutral shade, no gold dust, no warm flash
+NATURAL = bool(_cats & {'nature', 'coast'})      # landscapes keep their own colours: neutral shade, no coloured dust, no warm flash
 TINT = (12, 13, 14) if NATURAL else NAVY
 PANEL = 872        # tall video: a landscape picture fills the top 872 of 1280, the words go below it
 SUB_Y = 985        # tall video: centre of the subtitles, above the buttons of YouTube / TikTok / Facebook
@@ -430,11 +430,11 @@ class Layout:
         others = [x['coords'] for x in data['spots'] if x['id'] != A.spot]
         for la, lo in others:
             x, y = x0 + (lo - LON0) * kx, y0 + (LAT1 - la) * ky
-            d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=GOLD + (70,))
-        d.line(pts + [pts[0]], fill=GOLD + (255,), width=3)
+            d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=ACCENT + (70,))
+        d.line(pts + [pts[0]], fill=ACCENT + (255,), width=3)
         la, lo = S['coords']; px, py = x0 + (lo - LON0) * kx, y0 + (LAT1 - la) * ky
-        for r, al in ((46, 30), (30, 60), (18, 110)): d.ellipse((px - r, py - r, px + r, py + r), fill=GOLD + (al,))
-        d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=WHITE, outline=GOLD, width=3)
+        for r, al in ((46, 30), (30, 60), (18, 110)): d.ellipse((px - r, py - r, px + r, py + r), fill=ACCENT + (al,))
+        d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=WHITE, outline=ACCENT, width=3)
         return img
 
     def slide(self):
@@ -498,11 +498,11 @@ class Layout:
         layer = canvas(mw, mh, (0, 0, 0, 0), 'RGBA'); d = SD(layer)
         d.rounded_rectangle((0, 0, mw - 1, mh - 1), 14, fill=NAVY + (int(225 * a),))
         pts = [(6 + (lo - LON0) * kx, 6 + (LAT1 - la) * ky) for lo, la in geo]
-        d.polygon(pts, fill=(255, 255, 255, int(20 * a)), outline=GOLD + (int(230 * a),))
+        d.polygon(pts, fill=(255, 255, 255, int(20 * a)), outline=ACCENT + (int(230 * a),))
         la, lo = S['coords']; px, py = 6 + (lo - LON0) * kx, 6 + (LAT1 - la) * ky
         ph = (t * 0.8) % 1; r = 6 + 10 * ph
-        d.ellipse((px - r, py - r, px + r, py + r), outline=GOLD + (int(255 * a * (1 - ph)),), width=2)
-        d.ellipse((px - 6, py - 6, px + 6, py + 6), fill=WHITE + (int(255 * a),), outline=GOLD + (int(255 * a),), width=2)
+        d.ellipse((px - r, py - r, px + r, py + r), outline=ACCENT + (int(255 * a * (1 - ph)),), width=2)
+        d.ellipse((px - 6, py - 6, px + 6, py + 6), fill=WHITE + (int(255 * a),), outline=ACCENT + (int(255 * a),), width=2)
         if self.vert: xy = (self.W - mw - 30, 90)
         else: xy = (self.W - mw - 36, self.H - mh - 130)
         img.paste(layer, P(xy), layer)
@@ -522,8 +522,8 @@ class Layout:
         img.paste(l, P((self.W - lw(l) - (30 if self.vert else 36), 30 if not self.vert else 36)), l)
 
 def label(d, L, y, s, a):
-    text(d, (L.LX, y), s, F('Inter-Bold', 18 if not L.vert else 20), GOLD, a)
-    if a > 0: d.rectangle((L.LX, y - 14, L.LX + 64 * a, y - 11), fill=GOLD + (int(255 * a),))
+    text(d, (L.LX, y), s, F('Inter-Bold', 18 if not L.vert else 20), ACCENT, a)
+    if a > 0: d.rectangle((L.LX, y - 14, L.LX + 64 * a, y - 11), fill=ACCENT + (int(255 * a),))
 
 def block(d, L, y, s, font, fill, a, maxw=None, lh=None):
     lh = lh or int(font.size * 1.28)
@@ -546,7 +546,7 @@ def sc_intro(L, t, dur, m):
     while fs > 40 and len(wrap(d, S['name'], F('InterDisplay-Black', fs), L.MAXW)) > 2: fs -= 6
     y = block(d, L, L.TOP + 60 + int(24 * (1 - b)), S['name'], F('InterDisplay-Black', fs), WHITE, b)
     c = ease((t - tn - 0.5) / 0.8)
-    if S.get('nativeName'): text(d, (L.LX, y + 6), S['nativeName'], AR(32), GOLD, c); y += 56
+    if S.get('nativeName'): text(d, (L.LX, y + 6), S['nativeName'], AR(32), ACCENT, c); y += 56
     # before the name: the tagline as a big hook line where the name will be, then it gives way to the name
     hk = ease((t - 0.3) / 0.6) * (1 - ease((t - tn + 0.35) / 0.35)) if len(m) > 1 else 0
     if hk > 0 and S.get('tagline'):
@@ -570,7 +570,7 @@ def cards(d, L, y, items, t, start, step=0.5):
         h = 20 + len(lines) * 30
         x = L.LX + 30 * (1 - k)
         d.rounded_rectangle((x, y, x + L.MAXW, y + h), 14, fill=NAVY + (int(200 * k),))
-        d.rectangle((x, y + 12, x + 5, y + h - 12), fill=GOLD + (int(255 * k),))
+        d.rectangle((x, y + 12, x + 5, y + h - 12), fill=ACCENT + (int(255 * k),))
         for j, ln in enumerate(lines): text(d, (x + 24, y + 10 + j * 30), ln, f, WHITE, k)
         y += h + 12
     return y
@@ -608,7 +608,7 @@ def sc_next(L, t, dur, m):
     img = L.blur.copy() if L.blur else canvas(L.W, L.H, NAVY); d = SD(img)
     a = ease((t - 0.1) / 0.6)
     y = int(L.H * 0.16) if L.vert else 100
-    text(d, (L.LX, y), 'BEFORE YOU GO', F('Inter-Bold', 20), GOLD, a)
+    text(d, (L.LX, y), 'BEFORE YOU GO', F('Inter-Bold', 20), ACCENT, a)
     y = block(d, L, y + 30, 'One more thing', F('InterDisplay-Black', 56 if L.vert else 60), WHITE, a) + 24
     for i, s_ in enumerate(TEXT['next']): y = cards(d, L, y, [clause(re.sub(r'^A useful tip\. ', 'Tip: ', s_))], t, m[min(i, len(m) - 1)] - 0.1)
     L.corner_logo(img)
@@ -632,11 +632,11 @@ def sc_cta(L, t, dur, m):
     img.paste(l, P((L.W / 2 - lw(l) / 2, cy - 210 + 20 * (1 - k))), l); d = SD(img)
     b = ease((t - 0.5) / 0.6)
     text(d, (L.W / 2, cy - 40), 'Watch the full story', F('InterDisplay-Bold', 54 if L.vert else 50), WHITE, b, 'mm')
-    text(d, (L.W / 2, cy + 22), 'on our channel', F('InterDisplay-Bold', 54 if L.vert else 50), GOLD, b, 'mm')
+    text(d, (L.W / 2, cy + 22), 'on our channel', F('InterDisplay-Bold', 54 if L.vert else 50), ACCENT, b, 'mm')
     c = ease((t - 1.1) / 0.6); f = F('Inter-Bold', 26); s_ = '@gospotguide  ·  YouTube  ·  Facebook  ·  TikTok'
     w = d.textlength(s_, font=f) + 60
-    d.rounded_rectangle((L.W / 2 - w / 2, cy + 90, L.W / 2 + w / 2, cy + 148), 29, fill=GOLD + (int(255 * c),))
-    text(d, (L.W / 2, cy + 119), s_, f, NAVY, c, 'mm')
+    d.rounded_rectangle((L.W / 2 - w / 2, cy + 90, L.W / 2 + w / 2, cy + 148), 29, fill=FLAG + (int(255 * c),))
+    text(d, (L.W / 2, cy + 119), s_, f, WHITE, c, 'mm')
     text(d, (L.W / 2, cy + 200), 'gospotguide.com', F('Inter-Medium', 26), MUTED, ease((t - 1.6) / 0.6), 'mm')
     return img
 
@@ -660,7 +660,7 @@ def sc_visit(L, t, dur, m):
     img = L.blur.copy() if L.blur else canvas(L.W, L.H, NAVY); d = SD(img)
     a = ease((t - 0.1) / 0.6)
     top = int(L.H * 0.16) if L.vert else 100
-    text(d, (L.LX, top), 'PLAN YOUR VISIT', F('Inter-Bold', 20), GOLD, a)
+    text(d, (L.LX, top), 'PLAN YOUR VISIT', F('Inter-Bold', 20), ACCENT, a)
     text(d, (L.LX, top + 30), 'Visiting tips', F('InterDisplay-Black', 56 if L.vert else 60), WHITE, a)
     tk = S.get('tickets') or {}; gt = S.get('gettingThere') or {}
     rows = [('TICKETS', tk.get('price')), ('BEST TIME', S.get('bestTime') and S['bestTime'] + (f"  ·  plan {S['duration']}" if S.get('duration') else '')),
@@ -675,8 +675,8 @@ def sc_visit(L, t, dur, m):
         if k > 0:
             xo = 40 * (1 - k)
             d.rounded_rectangle((L.LX + xo, y, L.LX + L.MAXW + xo, y + h), 16, fill=NAVY + (int(205 * k),))
-            d.rectangle((L.LX + xo, y + 14, L.LX + 6 + xo, y + h - 14), fill=GOLD + (int(255 * k),))
-            text(d, (L.LX + 28 + xo, y + 12), lab, F('Inter-Bold', 15), GOLD, k)
+            d.rectangle((L.LX + xo, y + 14, L.LX + 6 + xo, y + h - 14), fill=ACCENT + (int(255 * k),))
+            text(d, (L.LX + 28 + xo, y + 12), lab, F('Inter-Bold', 15), ACCENT, k)
             for j, ln in enumerate(lines): text(d, (L.LX + 28 + xo, y + 36 + j * 32), ln, f, WHITE, k)
         y += h + 14
     L.corner_logo(img)
@@ -687,7 +687,7 @@ def sc_end(L, t, dur, m):
     k = ease((t - 0.2) / 0.8)
     top = int(L.H * 0.12) if L.vert else 70
     l = L.logo_b.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * k))); img.paste(l, P((L.LX, top + 20 * (1 - k))), l)
-    text(d, (L.LX, top + 100), 'gospotguide.com', F('InterDisplay-Bold', 54), GOLD, k)
+    text(d, (L.LX, top + 100), 'gospotguide.com', F('InterDisplay-Bold', 54), ACCENT, k)
     y = block(d, L, top + 172, f'/saudi-arabia/{A.spot}/', F('Inter-Medium', 24), MUTED, k)
     y = block(d, L, y + 14, '@gospotguide', F('Inter-Bold', 26), WHITE, k)
     y = block(d, L, y, 'YouTube  ·  Facebook  ·  TikTok', F('Inter-Medium', 24), WHITE, k)
@@ -695,7 +695,7 @@ def sc_end(L, t, dur, m):
     y += 30
     sx, mw = (L.LX, L.MAXW) if L.vert else (640, L.W - 640 - 60)   # wide: sources in a column on the right
     if not L.vert: y = 76
-    text(d, (sx, y), 'SOURCES', F('Inter-Bold', 20), GOLD, a); y += 36
+    text(d, (sx, y), 'SOURCES', F('Inter-Bold', 20), ACCENT, a); y += 36
     src = ['GoSpotGuide: ' + S['name'] + ' page']
     if S.get('wiki'): src.append('Wikipedia')
     for ln in ((S.get('tickets') or {}).get('links') or [])[:2]: src.append(ln.get('label', ''))
