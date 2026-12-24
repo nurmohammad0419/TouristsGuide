@@ -1401,7 +1401,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'desert-rock-resort', name: 'Desert Rock Resort, The Red Sea', nativeName: 'ديزرت روك',
       region: 'tabuk', city: 'Umluj, Hanak', categories: ['modern'],
-      approx: true, coords: [25.5266, 37.0152],
+      approx: true, coords: [25.7129, 37.2393],
       tagline: 'A 64-key resort carved into the Hijaz mountains, with rooms set into the cliff face.',
       overview: ['Desert Rock is a mountain resort built into the Hijaz Mountains near Hanak, part of The Red Sea destination. It is the fifth resort to open there and Red Sea Global\'s third self-operated property, with 64 rooms set directly into the rock.'],
       history: ['Bookings opened December 2024, with guests arriving from around early 2025.'],
@@ -3093,7 +3093,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'umm-radmah-village-wells', name: 'Umm Radmah Historic Village & Wells', nativeName: 'قرية وآبار أم رضمة التاريخية',
       region: 'northern-borders', city: 'Rafha', categories: ['heritage', 'archaeology'],
-      approx: true, coords: [29.6214, 43.4917],
+      approx: true, coords: [28.6800, 44.6931],
       tagline: 'Deep stone-lined wells beside the site of a 1929 desert battle.',
       overview: [
         'Umm Radmah combines a cluster of deep, stone-lined wells with the site of a historic battlefield from 1929 (1348 AH) — part of the turbulent final years of King Abdulaziz\'s consolidation of the Arabian Peninsula, when clashes between the nascent Saudi state and the Ikhwan rebels (and related tribal forces) played out across the northern desert.',
@@ -7203,7 +7203,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'ras-tarfah-site', name: 'Ras Tarfah Archaeological Site', nativeName: 'موقع رأس طرفة الأثري',
       region: 'jazan', city: 'Sabya', categories: ['archaeology', 'coast'],
-      approx: true, coords: [17.1336, 42.3731],
+      approx: true, coords: [17.0144, 42.3733],
       tagline: 'A Red Sea headland site spanning South Arabian antiquity to the 13th century.',
       overview: ['Ras Tarfah is an archaeological site on a headland within the Red Sea near the Sabya coast, with remains dating from the civilisation of southern Arabia through the early Islamic period to as late as the 13th century.'],
       history: ['One of several multi-period coastal sites recorded along the Jazan Red Sea coast.'], religious: null,
@@ -9183,8 +9183,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'jabal-sali-ranyah', name: 'Jabal Sali (Selly Mountain)', nativeName: 'جبل سلي',
-      region: 'makkah', city: 'Ranyah', categories: ['nature', 'heritage'], approx: true,
-      coords: [21.2000, 42.3000],
+      region: 'makkah', city: 'Ranyah', categories: ['nature', 'heritage'],
+      coords: [21.2414, 43.0247],
       tagline: 'A volcanic-rock mountain immortalised in pre-Islamic Arabic poetry.',
       overview: [
         'Jabal Sali rises above Wadi Ranyah, a volcanic-rock mountain that holds a notable place in the oral and literary heritage of pre-Islamic Arabia, appearing by name in classical Arabic poetry of the period.',
@@ -10848,7 +10848,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'quwayiyah-poetic-landmarks', name: 'Jabal Sabha (Yadhbul) & Al-Dakhul wa Hawmal', nativeName: 'جبل صبحا (يذبل) والدخول وحومل',
       region: 'riyadh', city: 'Al-Quway\'iyah', categories: ['nature', 'heritage'],
-      approx: true, coords: [24.0, 45.1], wiki: '',
+      approx: true, coords: [23.2748, 44.6099], wiki: '',
       tagline: 'The mountain and the plain that opened Arabic poetry\'s most famous ode, the Mu\'allaqah of Imru\' al-Qais.',
       overview: [
         'Jabal Sabha, also known by its ancient name "Yadhbul", rises more than 1,524 metres — the highest peak in the Riyadh region — and appears under that name in the poetry of Imru\' al-Qais, one of pre-Islamic Arabia\'s most celebrated poets.',
@@ -11605,7 +11605,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'duhool-al-samman-caves', name: 'Duhool Al-Samman Caves (Shawayyah)', nativeName: 'دحول الصمان (شوية)',
       region: 'riyadh', city: 'Shawayyah, Rimah', categories: ['nature', 'archaeology'],
-      approx: true, coords: [25.56, 47.6], wiki: '',
+      approx: true, coords: [26.3676, 47.2442], wiki: '',
       tagline: 'Desert caves where researchers found evidence of a humid climate and fossils up to 8 million years old.',
       overview: [
         'Duhool Al-Samman is a cluster of desert caves near Shawayyah in Rimah governorate, part of the wider Al-Summan plateau that stretches across central and eastern Saudi Arabia.',
@@ -12650,7 +12650,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-zafir-heritage-village', name: 'Al-Zafir Heritage Village & Historic Mosque', nativeName: 'قرية الظفير التراثية ومسجدها التاريخي',
       region: 'bahah', city: 'Al-Bahah', categories: ['heritage'],
-      approx: true, coords: [19.95, 41.5],
+      approx: true, coords: [20.0039, 41.4730],
       tagline: 'One of Al-Bahah\'s oldest stone settlements, with an adjoining historic mosque.',
       overview: ['Al-Zafir is counted among the oldest settlements in Al-Bahah, a traditional stone village of the kind built across the Sarawat highlands for defence and shelter from the mountain climate. A historic mosque of old Islamic stone-and-wood architecture stands beside the village, serving the community for generations.'],
       history: ['Local tradition holds Al-Zafir to be one of the province\'s earliest permanent settlements; its mosque reflects the same vernacular stone-building tradition seen across Al-Bahah\'s hill villages.'],
@@ -13584,7 +13584,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'rawafah-qusayr-tamrah-ruins', name: 'Rawafah Temple, Tabuk Desert', nativeName: 'معبد روافة',
       region: 'tabuk', city: 'Tabuk', categories: ['archaeology'],
-      approx: true, coords: [28.4000, 36.4000],
+      approx: true, coords: [27.7520, 36.2266],
       tagline: 'A Roman-Nabataean temple with a bilingual inscription, alone in the desert.',
       overview: [
         'Rawafah Temple is a Roman-Nabataean temple ruin bearing a bilingual Greek–Nabataean inscription dated to 161–169 CE, evidence of the transition period after Rome annexed the Nabataean kingdom.'
@@ -13875,7 +13875,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'duba-tiryam-stone-circles', name: 'Tiryam Archaeological Site (Stone Circles)', nativeName: 'موقع تريم الأثري (الدوائر الحجرية)',
       region: 'tabuk', city: 'Duba', categories: ['archaeology'],
-      approx: true, coords: [27.4000, 35.8000],
+      approx: true, coords: [27.9269, 35.5105],
       tagline: 'Prehistoric stone circles alongside Hajj-route remains in Duba\'s desert hinterland.',
       overview: [
         'The Tiryam site preserves prehistoric stone circles together with features connected to the historic Hajj route through Duba\'s inland desert.'
@@ -14651,8 +14651,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'al-abla-historical-site', name: 'Al-Abla Historical Site, Bisha', nativeName: 'موقع العبلة التاريخي',
-      region: 'asir', city: 'Bisha', categories: ['archaeology', 'heritage'], approx: true,
-      coords: [19.9700, 42.5800],
+      region: 'asir', city: 'Bisha', categories: ['archaeology', 'heritage'],
+      coords: [20.1655, 41.9188],
       tagline: 'A historic site in Bisha\'s long-settled agricultural oasis.',
       overview: ['Al-Abla is a historical site within Bisha governorate, one of the oldest continuously farmed areas in the Asir–Najd borderlands, where settlement traces reflect the long agricultural history of the Wadi Bisha valley.'],
       history: ['Bisha\'s valley has supported settled agricultural communities for a very long span of history thanks to reliable groundwater, and Al-Abla is one of several sites across the governorate documenting this continuous settlement.'],
@@ -14660,7 +14660,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       highlights: ['Historical settlement remains', 'Part of Bisha\'s long-settled oasis history'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'Bisha Domestic Airport (BHH)', road: 'Within Bisha governorate.', transport: 'Car.' },
+      gettingThere: { airport: 'Bisha Domestic Airport (BHH)', road: 'On a white hill in upper Wadi Ranyah, in the west of Bisha governorate.', transport: 'Car.' },
       bestTime: 'October – April', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Combine with Tabalah Historic Center, also in Bisha governorate.']
     },
     {
@@ -15567,7 +15567,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-isawiyah-mosque', name: 'Al-Isawiyah Historic Mosque', nativeName: 'مسجد العيساوية الأثري',
       region: 'jawf', city: 'Qurayyat', categories: ['religious', 'heritage'], approx: true,
-      coords: [31.3800, 37.2800],
+      coords: [30.7161, 37.9803],
       tagline: 'A mid-20th-century black-stone mosque in Al-Qurayyat governorate.',
       overview: ['Al-Isawiyah Historic Mosque, built in 1375 AH (1955 CE) from black stone, is one of several surviving mid-20th-century black-basalt mosques scattered across Al-Qurayyat governorate, reflecting the local vernacular building tradition that used the area\'s abundant dark volcanic stone for religious as well as domestic and fortified architecture.'],
       history: ['Its 1955 construction places it alongside Al-Haditha Historic Mosque as part of the same generation of black-stone mosque-building in this governorate, built as local communities formalised permanent places of worship in the decades following Saudi unification.'],
