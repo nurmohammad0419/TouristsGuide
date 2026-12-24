@@ -12,6 +12,7 @@ Countries live on the site:
 |---|---|---|---|
 | 🇸🇦 Saudi Arabia | 896 | 13 provinces, 141 governorates | yes |
 | 🇹🇷 Türkiye | 88 | 7 regions, 81 provinces | yes |
+| 🇦🇪 United Arab Emirates | 278 | 7 emirates | yes |
 
 The Trip Planner wizard is per country and needs a `data/<country>/plan.js` file. Countries without one simply do not show the Trip Planner link.
 

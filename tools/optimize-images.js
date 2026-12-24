@@ -48,8 +48,8 @@ async function main() {
   // Rewrite image references to .webp, but only where a .webp twin now exists on disk
   // (so a reference to a photo outside assets/photos, or one that failed to convert, is left untouched).
   const targets = [
-    'data/saudi-arabia/media.js', 'data/turkey/media.js',
-    'data/saudi-arabia/en.js', 'data/turkey/en.js',
+    'data/saudi-arabia/media.js', 'data/turkey/media.js', 'data/uae/media.js',
+    'data/saudi-arabia/en.js', 'data/turkey/en.js', 'data/uae/en.js',
     'js/config.js'
   ].map((p) => path.join(ROOT, p));
   let replacements = 0;

@@ -23,7 +23,6 @@ TG.registerCountry('uae', 'en', {
   subdivisionLabelPlural: 'Cities and areas',
   flag: '🇦🇪',
   tagline: 'Desert forts, oasis farms and the tallest towers on Earth.',
-  heroImage: 'assets/photos/sheikh-zayed-grand-mosque/e1.webp',
 
   intro: [
     'The United Arab Emirates is a federation of seven emirates on the south-eastern corner of the Arabian Peninsula. In two generations it has gone from pearling villages and date farms to some of the most modern cities in the world, yet the forts, oases and wind towers of the older country are still here to visit.',
@@ -90,53 +89,64 @@ TG.registerCountry('uae', 'en', {
   regions: [
     {
       id: 'abu-dhabi', name: 'Abu Dhabi', nativeName: 'أبوظبي', capital: 'Abu Dhabi',
-      area: 'about 67,340 km²', population: 'about 4.1 million (2024)',
+      area: 67340, population: 4.1,
       description: 'The largest emirate and the seat of the federal capital holds world-class museums on Saadiyat, theme parks on Yas, the UNESCO-listed oases of Al Ain and the great dunes of Liwa.',
       history: ['The Bani Yas tribe moved from Liwa to the island of Abu Dhabi in the late 18th century, after fresh water was found there, and lived from pearling and fishing.', 'Oil exports began in 1962. Sheikh Zayed bin Sultan Al Nahyan became Ruler in 1966 and the first President of the UAE in 1971.'],
-      governorates: ['Abu Dhabi city', 'Saadiyat Island', 'Yas Island', 'Al Ain', 'Al Wathba', 'Madinat Zayed', 'Liwa', 'Dalma Island', 'Sir Bani Yas Island']
+      governorates: ['Saadiyat Island', 'Yas Island', 'Al Ain', 'Al Wathba', 'Madinat Zayed', 'Liwa', 'Dalma Island', 'Sir Bani Yas Island']
     },
     {
       id: 'dubai', name: 'Dubai', nativeName: 'دبي', capital: 'Dubai',
-      area: 'about 4,100 km²', population: 'about 4 million',
+      area: 4100, population: 4.0,
       description: 'The country\'s busiest city stretches from the souks and wind towers of the Creek to the Burj Khalifa, the Palm and the mountain dam of Hatta.',
       history: ['Dubai grew around its Creek, a natural harbour for pearl boats and traders. In 1833 the Al Maktoum family settled here, and the family has ruled the city ever since.', 'Low taxes drew merchants from Persia and India in the early 20th century. Oil was found in 1966, but trade, aviation and tourism built the modern city.'],
       governorates: ['Deira', 'Bur Dubai', 'Downtown Dubai', 'Jumeirah', 'Dubai Marina', 'Palm Jumeirah', 'Al Quoz', 'Dubailand', 'Al Qudra', 'Hatta']
     },
     {
       id: 'sharjah', name: 'Sharjah', nativeName: 'الشارقة', capital: 'Sharjah',
-      area: 'about 2,590 km²', population: 'about 1.8 million (2022)',
+      area: 2590, population: 1.8,
       description: 'The culture capital of the Emirates has the most museums, restored souks and coral-stone houses, plus the ancient landscape of Mleiha and a second coast at Khor Fakkan and Kalba.',
       history: ['Sharjah was the base of the Al Qasimi seafaring power in the 18th and 19th centuries, and in 1932 the first airport in what is now the UAE opened here.', 'UNESCO named it Cultural Capital of the Arab World in 1998, and it was World Book Capital in 2019. Alcohol is not sold in the emirate.'],
-      governorates: ['Sharjah city', 'Al Dhaid', 'Mleiha', 'Khor Fakkan', 'Kalba', 'Dibba Al Hisn', 'Al Hamriyah']
+      governorates: ['Al Dhaid', 'Mleiha', 'Khor Fakkan', 'Kalba', 'Dibba Al Hisn', 'Al Hamriyah']
     },
     {
       id: 'ajman', name: 'Ajman', nativeName: 'عجمان', capital: 'Ajman',
-      area: 'about 260 km²', population: 'about 500,000',
+      area: 260, population: 0.5,
       description: 'The smallest emirate keeps a relaxed beachfront, a fine fort museum and an archaeological site, with a mountain enclave at Masfout.',
       history: ['Fishing, pearling and boat-building supported the town, whose dhow yards were once among the biggest in the region.', 'Ajman was one of the founding emirates of the UAE in 1971.'],
-      governorates: ['Ajman city', 'Al Mowaihat', 'Al Zorah', 'Masfout', 'Al Manama']
+      governorates: ['Al Mowaihat', 'Al Zorah', 'Masfout', 'Al Manama']
     },
     {
       id: 'umm-al-quwain', name: 'Umm Al Quwain', nativeName: 'أم القيوين', capital: 'Umm Al Quwain',
-      area: 'about 720 km²', population: 'under 100,000',
+      area: 720, population: 0.1,
       description: 'The quietest emirate is a place of lagoons, mangroves and seabirds, with an old fort and two of the most important ancient sites on the Gulf coast.',
-      history: ['The Al Mualla family moved here from Siniyah Island in the 18th century when the island ran out of fresh water.', 'Remains at Tell Abraq and Ed-Dur show that the lagoon was a trading place thousands of years earlier.'],
-      governorates: ['Umm Al Quwain city', 'Siniyah Island', 'Ed-Dur', 'Falaj Al Mualla']
+      history: ['The Al Mualla family moved here from Sinniyah Island in the 18th century when the island ran out of fresh water.', 'Remains at Tell Abraq and Ed-Dur show that the lagoon was a trading place thousands of years earlier.'],
+      governorates: ['Sinniyah Island', 'Ed-Dur', 'Falaj Al Mualla']
     },
     {
       id: 'ras-al-khaimah', name: 'Ras Al Khaimah', nativeName: 'رأس الخيمة', capital: 'Ras Al Khaimah',
-      area: 'about 1,700 km²', population: 'about 400,000',
+      area: 1700, population: 0.4,
       description: 'Mountains, mangroves and history meet in the north, with the country\'s highest road at Jebel Jais, hilltop forts and an abandoned pearling village.',
       history: ['Under the name Julfar this was a famous medieval port that traded as far as China, and the navigator Ahmad ibn Majid is said to have come from here.', 'It was a centre of Al Qasimi sea power until British attacks in 1819, and joined the UAE in February 1972.'],
-      governorates: ['Ras Al Khaimah city', 'Al Jazirah Al Hamra', 'Al Rams', 'Dhayah', 'Khatt', 'Shawka', 'Wadi Shah', 'Jebel Jais']
+      governorates: ['Al Jazirah Al Hamra', 'Al Rams', 'Dhayah', 'Khatt', 'Shawka', 'Wadi Shah', 'Jebel Jais']
     },
     {
       id: 'fujairah', name: 'Fujairah', nativeName: 'الفجيرة', capital: 'Fujairah',
-      area: 'about 1,450 km²', population: 'about 300,000',
+      area: 1450, population: 0.3,
       description: 'The only emirate entirely on the Gulf of Oman side has mountain valleys, hot springs, snorkelling beaches and the oldest known mosque in the country.',
       history: ['Fujairah controlled the passes between the coast and the interior, and Portuguese forces built or used forts along this shore in the 16th and 17th centuries.', 'It was the last of the Trucial States to be recognised by Britain, in 1952.'],
-      governorates: ['Fujairah city', 'Dibba Al Fujairah', 'Al Aqah', 'Al Bidyah', 'Masafi', 'Al Bithnah', 'Awhala', 'Wadi Wurayah']
+      governorates: ['Dibba Al Fujairah', 'Al Aqah', 'Al Bidyah', 'Masafi', 'Al Bithnah', 'Awhala', 'Wadi Wurayah']
     }
+  ],
+
+  travel: [
+    { icon: '⚠️', title: 'Travel advice first', text: 'Governments changed their warnings for the UAE several times during 2026 because of the regional conflict. Read your own government\'s official page before you book and again before you fly, and make sure your insurance is valid under that advice.' },
+    { icon: '🛂', title: 'Visa', text: 'The Ministry of Foreign Affairs lists 90 nationalities as visa free, including GCC citizens, the EU, the UK, the USA, China and Japan. Others need a visa before they travel. Nationals of India, Indonesia, Vietnam, Thailand, the Philippines, Kenya and South Africa have a special 14-day or 60-day visa if they hold residence in certain countries. Foreign residents of other GCC states must apply online first. Passports must be valid for at least 6 months.', link: { label: 'Check your nationality (MoFA)', url: 'https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen' } },
+    { icon: '✈️', title: 'Getting in', text: 'Dubai (DXB) and Abu Dhabi (AUH) are the main gateways, and Sharjah (SHJ) is a base for low-cost airlines. Al Maktoum (DWC), Ras Al Khaimah (RKT) and Al Ain (AAN) have fewer flights.' },
+    { icon: '🚄', title: 'Getting around', text: 'Etihad Rail passenger trains link Abu Dhabi, Dubai, Al Dhaid and Fujairah, with fares from AED 39; Sharjah station is announced for 30 March 2027. The Dubai Metro and tram need a Nol card. Intercity buses connect the emirates, and official taxis are metered. A rental car is best for the desert, mountains and east coast.', link: { label: 'Etihad Rail', url: 'https://www.etihadrail.ae' } },
+    { icon: '🛍️', title: 'Shopping & tax refund', text: 'Ask for a tax-free form when you spend AED 250 or more in a shop that takes part in the refund scheme, and validate it at the airport before you check in your bags. In souks, bargaining is expected; in malls, prices are fixed.' },
+    { icon: '💳', title: 'Money', text: 'Cards and phone payments work almost everywhere. Keep some dirhams for souks, small cafés, abra boats and tips.' },
+    { icon: '🕌', title: 'Mosques & Ramadan', text: 'Muslims can pray in any mosque. Visitors of other faiths are welcome in the mosques that offer visits, outside prayer times. Many places shorten or move their opening hours in Ramadan, so check before you go.' },
+    { icon: '⛑️', title: 'Heat, sea & wadis', text: 'From June to September avoid outdoor sightseeing in the middle of the day. Swim only on beaches with lifeguards or calm water, and never enter a wadi during or after rain: floods arrive within minutes, and fines are high.' }
   ],
 
   spots: [

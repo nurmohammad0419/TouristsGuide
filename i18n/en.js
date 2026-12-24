@@ -165,7 +165,7 @@ window.TG_I18N.en = {
       'The site is under continuous expansion — new spots, corrected locations and fresh photos are added as they are verified.'
     ],
     scopeTitle: 'What\'s covered today',
-    scope: 'Saudi Arabia (all 13 provinces and their governorates) and Türkiye, with an interactive Trip Planner for building a visa-aware itinerary. More countries are planned.',
+    scope: 'Saudi Arabia (all 13 provinces and their governorates), Türkiye and the United Arab Emirates, with an interactive Trip Planner for building a visa-aware itinerary. More countries are planned.',
     contactTitle: 'Get in touch',
     contact: 'This is an independent, community-built project. If you have a correction, a location to verify, or your own photos to contribute, you can reach us by email at contact@gospotguide.com.',
     contactCta: 'Contact us'

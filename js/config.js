@@ -87,10 +87,19 @@ window.TG_CONFIG = {
       ar: { name: 'تركيا', tagline: 'قارتان وعشرة آلاف عام من المدن وساحل لا ينتهي (الدليل بالإنجليزية).' },
       cover: 'assets/photos/cappadocia-goreme/e1.webp'
     },
+    {
+      id: 'uae',
+      name: 'United Arab Emirates',
+      flag: '🇦🇪',
+      region: 'Middle East',
+      status: 'live',
+      tagline: 'Desert forts, oasis farms and the tallest towers on Earth.',
+      ar: { name: 'الإمارات العربية المتحدة', tagline: 'حصون صحراوية وواحات وأعلى أبراج العالم (الدليل بالإنجليزية).' }
+      // cover: add a photo path here once licensed photos are in assets/photos/
+    },
     { id: 'egypt', name: 'Egypt', flag: '🇪🇬', region: 'Africa', status: 'soon', tagline: 'Pharaohs, the Nile and the Red Sea.', ar: { name: 'مصر', tagline: 'الفراعنة والنيل والبحر الأحمر.' } },
     { id: 'malaysia', name: 'Malaysia', flag: '🇲🇾', region: 'Southeast Asia', status: 'soon', tagline: 'Rainforests, islands and skylines.', ar: { name: 'ماليزيا', tagline: 'غابات مطيرة وجزر وأفق من الأبراج.' } },
-    { id: 'bangladesh', name: 'Bangladesh', flag: '🇧🇩', region: 'South Asia', status: 'soon', tagline: 'Rivers, mangroves and the longest beach.', ar: { name: 'بنغلاديش', tagline: 'أنهار وغابات مانغروف وأطول شاطئ.' } },
-    { id: 'uae', name: 'United Arab Emirates', flag: '🇦🇪', region: 'Middle East', status: 'soon', tagline: 'Desert meets the future.', ar: { name: 'الإمارات العربية المتحدة', tagline: 'حيث تلتقي الصحراء بالمستقبل.' } }
+    { id: 'bangladesh', name: 'Bangladesh', flag: '🇧🇩', region: 'South Asia', status: 'soon', tagline: 'Rivers, mangroves and the longest beach.', ar: { name: 'بنغلاديش', tagline: 'أنهار وغابات مانغروف وأطول شاطئ.' } }
   ],
 
   // "Send your photo" on spot pages. Photos go to the gospotguide-photos

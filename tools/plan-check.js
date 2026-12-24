@@ -50,6 +50,23 @@ check('TR: family plan drops strenuous spots', 'turkey',
   'no Termessos': no(/Termessos/), 'no Saklıkent': no(/Saklıkent/), 'has result': has(/planResult/),
 });
 
+check('AE: visa-free nationality, AED, no religion step', 'uae',
+  'o=outside&n=GB&from=2027-01-10&to=2027-01-20&g=couple&st=balanced&tr=train&a=DXB&x=abudhabi,alain,sharjah&bl=comfort', {
+  'has result': has(/planResult/), 'AED budget': has(/AED [\d,]+/), 'visa-free verdict': has(/No visa needed before you travel/),
+  'no Nusuk': no(/Nusuk/i), 'no religion step': no(/name="religion"/), 'metro arrival': has(/Metro Red Line/),
+  'Etihad Rail link': has(/Etihad Rail/), 'no closed spots': no(/Museum of the Future|Burj Al Arab/),
+});
+check('AE: Indian with and without a qualifying permit', 'uae',
+  'o=outside&n=IN&r=GB&from=2027-01-10&to=2027-01-16&g=solo&st=balanced&tr=taxi&a=AUH&bl=eco', { 'qualifies': has(/You may qualify for the 14-day/) });
+check('AE: Indian living in Saudi Arabia needs a visa first', 'uae',
+  'o=outside&n=IN&r=SA&from=2027-01-10&to=2027-01-16&g=solo&st=balanced&tr=taxi&a=SHJ&bl=eco', { 'visa first': has(/Visa required before you travel/), 'GCC residents route': has(/GCC residents visa/) });
+check('AE: Bangladeshi needs a visa first', 'uae',
+  'o=outside&n=BD&from=2027-01-10&to=2027-01-16&g=family&st=relaxed&tr=car&idp=1&a=RKT&bl=eco', {
+  'visa first': has(/Visa required before you travel/), 'has result': has(/planResult/), 'family plan drops Dhayah climb': no(/dhayah-fort/),
+});
+check('AE: resident plan inside the country', 'uae',
+  'o=inside&cp=dubai&dp=fujairah,sharjah&from=2027-02-01&to=2027-02-06&g=friends&st=balanced&car=yes&bl=eco', { 'has result': has(/planResult/), 'Fujairah in plan': has(/Fujairah Fort/) });
+
 check('SA: muslim keeps Umrah/Nusuk/ihram', 'saudi-arabia',
   'o=outside&n=BD&f=muslim&from=2027-02-01&to=2027-02-12&g=couple&st=balanced&tr=taxi&a=MED&x=jeddah&bl=comfort', {
   'Nusuk present': has(/Nusuk/), 'Umrah permit': has(/Umrah permit/), 'ihram note': has(/ihram/i),
