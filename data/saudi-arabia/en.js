@@ -2193,7 +2193,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-fara-village-heritage-al-ais', name: 'Al-Fara Village Heritage: Qal\'at Al-Fara, Bir Hadaj & Al-Sanusiyah Mosque', nativeName: 'قرية الفرع بالعيص',
       region: 'madinah', city: 'Al-Ais', categories: ['heritage', 'archaeology'],
-      coords: [24.9730, 38.0564],
+      coords: [24.9758, 38.0711],
       tagline: 'A Lihyanite-era fort, a Nabataean-period well and a Sanusi-linked mosque, side by side.',
       overview: [
         'In the village of Al-Fara in Al-Ais governorate, three historic sites stand close together. Qal\'at Al-Fara (also called Qasr Al-Bint) is an ancient two-storey fort built of volcanic stone and gypsum, dating back to the Lihyanite period (1st millennium BCE), used to protect trade routes and farmland.',
@@ -4806,7 +4806,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'jawan-chamber-tomb', name: 'Jawan Chamber Tomb (Ain Jawan)', nativeName: 'مدفن جاوان الأثري',
       region: 'eastern', city: 'Qatif', categories: ['archaeology'],
-      coords: [26.7108, 49.9614],
+      approx: true, coords: [26.7108, 49.9614],
       tagline: 'A Hellenistic-Roman rock tomb unearthed by Aramco in 1952, with gold and ancient script.',
       overview: ['North of Safwa, the Jawan Chamber Tomb is an underground rock-cut tomb from the Hellenistic and early Roman periods (4th century BCE – 6th century CE), discovered during Aramco excavation work in 1952. Finds included ancient South Arabian (Musnad) script inscriptions, gold jewellery, and evidence of a multi-layered ancient settlement.'],
       history: ['Discovered in 1952 during Aramco exploration, the tomb\'s Musnad-script inscriptions and gold artefacts make it one of the Eastern Province\'s more significant archaeological finds, pointing to long-distance cultural and trade connections reaching into southern Arabia.'],
@@ -5554,7 +5554,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-musawkaf-market', name: 'Al-Musawkaf Market, Unaizah', nativeName: 'سوق المسوكف',
       region: 'qassim', city: 'Unaizah', categories: ['heritage'],
-      coords: [26.0950, 44.0050],
+      coords: [26.0891, 43.9669],
       tagline: 'A mock-castle heritage market built to commemorate Unaizah\'s historic 1970s souq.',
       overview: ['Al-Musawkaf Market, built in 1428 AH (c. 2007) on Al-Wahlan Avenue, commemorates an older Najdi market of the same name that functioned until the 1970s. Set in a mock-castle building covering about 5,000 m², it includes roughly 51 shops, a small museum and exhibition space, and hosts cultural events such as the Al-Hanaini Festival.'],
       history: ['Named for an original market removed in 1394 AH; rebuilt as a heritage souq in 1428 AH.'],
@@ -5623,7 +5623,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'wadi-al-rummah', name: 'Wadi Al-Rummah', nativeName: 'وادي الرمة',
       region: 'qassim', city: 'Buraidah / Unaizah', categories: ['nature'], featured: true,
-      coords: [26.2000, 43.9500],
+      coords: [26.1786, 43.985],
       tagline: 'The longest valley in the Arabian Peninsula, running through the heart of Qassim.',
       overview: ['Wadi Al-Rummah is the longest valley in Saudi Arabia and the Arabian Peninsula, commonly cited at around 600 km, running from near Madinah through Qassim (where part of its course is called Wadi Al-Qassim) into the Dahna desert. It divides Al-Qassim Province and, after heavy rain, turns green with vegetation and pooling water.'],
       history: ['Floods rarely but dramatically — geological studies suggest the valley flows at full capacity only about three times per century; its last major flood was in 2008.'],
@@ -6282,7 +6282,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-bukayriyah-maqsouras', name: 'Historic Maqsouras of Al-Bukayriyah: Al-Rajhi & Al-Yousef', nativeName: 'مقصورة الراجحي ومقصورة اليوسف',
       region: 'qassim', city: 'Al-Bukayriyah', categories: ['heritage'], approx: true,
-      coords: [26.1430, 43.6650],
+      coords: [26.1489, 43.6704],
       tagline: 'Two family fortress-palaces, one dating to 1776 with its own mosque and deep well.',
       overview: [
         'Maqsourat Al-Rajhi is a fortress complex built in 1190 AH (1776), including its own mosque and a historic deep well.',
@@ -9262,7 +9262,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'darb-al-fil', name: 'Darb Al-Fil (Ancient Elephant Trail)', nativeName: 'درب الفيل الأثري',
       region: 'makkah', city: 'Turubah', categories: ['heritage', 'archaeology'],
-      coords: [21.3500, 41.5500],
+      approx: true, coords: [21.3500, 41.5500],
       tagline: 'An ancient paved route tied to the famous "Year of the Elephant" campaign.',
       overview: [
         'Darb Al-Fil ("the Elephant Trail") is an ancient stone-paved route through Harrat Al-Buqum in Turubah Governorate, traditionally associated with the movement of Abraha\'s army and its war elephant during his campaign against Makkah, roughly a century before the birth of the Prophet ﷺ.',
@@ -10256,7 +10256,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-aflaj-mud-palaces', name: 'Historic Mud Palaces of Al-Aflaj', nativeName: 'قصور الأفلاج الطينية التاريخية',
       region: 'riyadh', city: 'Al-Aflaj', categories: ['heritage'],
-      coords: [22.1, 46.4], wiki: '',
+      approx: true, coords: [22.2929, 46.7172], wiki: '',
       tagline: 'A scattered group of mud-brick palace and fort ruins across Al-Aflaj\'s oasis villages.',
       overview: [
         'Beyond its springs and mosques, Al-Aflaj is dotted with the ruins of small mud-brick palaces and fortified houses (qusur) built by local families and rulers, each once the strongest building in its own village.',
@@ -12601,7 +12601,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-zafir-heritage-village', name: 'Al-Zafir Heritage Village & Historic Mosque', nativeName: 'قرية الظفير التراثية ومسجدها التاريخي',
       region: 'bahah', city: 'Al-Bahah', categories: ['heritage'],
-      coords: [19.95, 41.5],
+      approx: true, coords: [19.95, 41.5],
       tagline: 'One of Al-Bahah\'s oldest stone settlements, with an adjoining historic mosque.',
       overview: ['Al-Zafir is counted among the oldest settlements in Al-Bahah, a traditional stone village of the kind built across the Sarawat highlands for defence and shelter from the mountain climate. A historic mosque of old Islamic stone-and-wood architecture stands beside the village, serving the community for generations.'],
       history: ['Local tradition holds Al-Zafir to be one of the province\'s earliest permanent settlements; its mosque reflects the same vernacular stone-building tradition seen across Al-Bahah\'s hill villages.'],
@@ -15585,7 +15585,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'tabarjal-shuayb-hadraj', name: 'Tabarjal & Shu\'ayb Hadraj', nativeName: 'طبرجل وشعيب حدرج',
       region: 'jawf', city: 'Tabarjal', categories: ['heritage', 'nature'],
-      coords: [30.5, 38.2],
+      approx: true, coords: [30.5, 38.2],
       tagline: 'The ancient nomadic water source and early settlement at the heart of Tabarjal.',
       overview: ['Tabarjal itself grew up around Shu\'ayb Hadraj, a historic water source in Wadi Al-Sirhan that served nomadic herders and caravans long before the modern town developed, making the watercourse the founding reason for Tabarjal\'s location and its earliest settlement.'],
       history: ['Like much of Wadi Al-Sirhan, Tabarjal\'s site was chosen for reliable water in an otherwise arid desert corridor; Shu\'ayb Hadraj\'s role as an early water and settlement point places the town\'s origins within the same long tradition of oasis-and-wadi settlement that produced Sakaka, Dumat al-Jandal and Al-Qurayyat elsewhere in the province.'],
