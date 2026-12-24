@@ -9992,6 +9992,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       id: 'riyadh-zoo', name: 'Riyadh Zoo', nativeName: 'حديقة الحيوان بالرياض',
       region: 'riyadh', city: 'Riyadh', categories: ['nature', 'modern'],
       coords: [24.6768, 46.7374], wiki: 'https://en.wikipedia.org/wiki/Riyadh_Zoo',
+      status: 'closed',
+      notice: 'Riyadh Season announced that the zoo is temporarily closed for maintenance and development from 13 December 2026. No reopening date has been given. Check Riyadh Season or the zoo before travelling.',
       tagline: 'The capital\'s zoo, in the old Al-Malaz district.',
       overview: [
         'Riyadh Zoo covers about 22 hectares in Al-Malaz and holds mammals, birds and reptiles from Arabia, Africa and Asia, with shaded walkways and a small train around the grounds.',
@@ -10000,7 +10002,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       history: ['The collection began in 1957 as a royal menagerie and opened to the public in 1987. It has been renovated in stages since.'],
       religious: null,
       highlights: ['Arabian wildlife including oryx and gazelle', 'Big cats and primates', 'Reptile house', 'Internal train', 'Shaded picnic areas'],
-      hours: { summary: 'Open most days; closing day and family-only days vary', details: ['Some days are reserved for families', 'Longer evening hours in summer'], note: 'Check the current timetable before going — the schedule changes seasonally.' },
+      hours: { summary: 'Temporarily closed since 13 December 2026', details: ['When open: most days, with some days reserved for families', 'Longer evening hours in summer'], note: 'Check the current timetable before going — the schedule changes seasonally.' },
       tickets: { required: true, price: 'Low entry fee', how: ['Buy at the gate; tickets may also be sold online.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'Al-Malaz, east-central Riyadh.', transport: 'Taxi or ride-hailing; metro Line 2 serves Al-Malaz.' },
       bestTime: 'November – March; mornings or evenings', duration: '2–3 hours',
