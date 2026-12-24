@@ -5483,17 +5483,17 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes.', tips: ['Ask locally for directions — this is not a heavily signposted tourist site.']
     },
     {
-      id: 'al-moanis-village', name: 'Al-Moanis Village, Dhahran Al-Janoub', nativeName: 'قرية المعانس',
+      id: 'al-moanis-village', name: 'Al-Moanis Village (Al Al-Mu\'annis), Dhahran Al-Janoub', nativeName: 'قرية آل المؤنس التاريخية',
       region: 'asir', city: 'Dhahran Al-Janub', categories: ['heritage'],
       coords: [17.6514, 43.5342],
       tagline: 'A traditional multi-storey stone village on the edge of Wadi Al-Areen.',
-      overview: ['Al-Moanis is a traditional village in Dhahran Al-Janoub Governorate, about 150 km south-east of Abha, known for its stone castles and forts — some up to six storeys high. It has an upper section called Haydan and a lower section called Dar Al-Arak, both on the edge of Wadi Al-Areen.'],
-      history: ['One of several traditional stone-fort villages in Dhahran Al-Janoub Governorate.'], religious: null,
+      overview: ['Al-Moanis is a traditional village in Dhahran Al-Janoub Governorate, about 150 km south-east of Abha, known for its stone castles and forts — some up to six storeys high. It has an upper section called Haydan and a lower section called Dar Al-Arak, both on the edge of Wadi Al-Areen.', 'Its traditional stone houses reflect the settlement pattern of this southern borderland between Asir and Najran province.'],
+      history: ['One of several traditional stone-fort villages in Dhahran Al-Janoub Governorate. Villages along this stretch of southern Asir developed in close contact with Najran\'s trade and tribal networks, given the area\'s position on historic routes linking the two regions.'], religious: null,
       highlights: ['Multi-storey stone forts', 'Haydan and Dar Al-Arak sections', 'Wadi Al-Areen setting'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Abha International (AHB) or Najran (EAM)', road: 'About 150 km south-east of Abha, near the Najran border.', transport: 'Car.' },
-      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes.', tips: ['Can be combined with a trip toward Najran.']
+      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes.', tips: ['Can be combined with a trip toward Najran.', 'Combine with Al-Hawzah Heritage Village & Mosque.']
     },
 
     {
@@ -7024,17 +7024,17 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
 
     {
-      id: 'jazan-archaeology-museum', name: 'Jazan Museum of Archaeology and Heritage', nativeName: 'متحف جازان للآثار والتراث',
-      region: 'jazan', city: 'Jazan', categories: ['heritage', 'archaeology'],
+      id: 'jazan-archaeology-museum', name: 'Jazan Museum of Archaeology and Heritage (Jazan Regional Museum)', nativeName: 'متحف جازان للآثار والتراث',
+      region: 'jazan', city: 'Sabya', categories: ['heritage', 'archaeology'],
       coords: [17.1632, 42.6474],
       tagline: 'Finds from Neolithic flints to Islamic-era coins, beside the Al-Adrasah archaeological site.',
-      overview: ['The Jazan Museum of Archaeology and Heritage sits next to the Al-Adrasah archaeological site and displays a wide range of finds from the region, spanning from Neolithic flint tools to Islamic-period currency and other relics.'],
-      history: ['Run as part of the Jazan region heritage-preservation network alongside the Al-Adrasah site.'], religious: null,
+      overview: ['The Jazan Museum of Archaeology and Heritage, also called the Jazan Regional Museum, is in the town of Sabya and is the province\'s principal archaeology and heritage museum. It sits next to the Al-Adrasah archaeological site and displays a wide range of finds from the region, spanning from Neolithic flint tools to Islamic-period currency and other relics.'],
+      history: ['Founded in 1983. Run as part of the Jazan region heritage-preservation network alongside the Al-Adrasah site.'], religious: null,
       highlights: ['Neolithic stone tools', 'Islamic-era coins', 'Adjacent Al-Adrasah archaeological site'],
       hours: { summary: 'Check locally', details: [], note: '' },
       tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
-      gettingThere: { airport: 'King Abdullah bin Abdulaziz Airport, Jazan (GIZ)', road: 'Near the Sabya–Jazan road.', transport: 'Car.' },
-      bestTime: 'Year-round', duration: '45 minutes', dress: 'Casual.', tips: ['Combine with a wider Jazan city heritage day.']
+      gettingThere: { airport: 'King Abdullah bin Abdulaziz Airport, Jazan (GIZ)', road: 'In Sabya, near the Sabya–Jazan road.', transport: 'Car.' },
+      bestTime: 'Year-round', duration: '45 minutes', dress: 'Casual.', tips: ['A good first stop for context before visiting the region\'s archaeological sites.', 'Combine with the Sabya Heritage Museum and the Idrisid Palaces nearby.']
     },
     {
       id: 'zaylai-maritime-museum', name: "Zayla'i Maritime Museum, Farasan Island", nativeName: 'متحف الزيلعي البحري',
@@ -7520,21 +7520,21 @@ TG.registerCountry('saudi-arabia', 'en', {
       hours: { summary: 'Exteriors viewable in daylight hours', details: [], note: 'Confirm current interior access locally.' },
       tickets: { required: false, price: 'Free (exterior)', how: ['Ask locally about interior access.'], links: [] },
       gettingThere: { airport: 'King Abdullah bin Abdulaziz Airport, Jazan (GIZ)', road: 'Sabya Governorate.', transport: 'Car.' },
-      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes.', tips: ['Combine with the Jazan Regional Museum and Sabya Heritage Museum, both nearby.']
+      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes.', tips: ['Combine with the Jazan Museum of Archaeology and Heritage and the Sabya Heritage Museum, both nearby.']
     },
     {
-      id: 'sabya-museums-cluster', name: 'Jazan Regional Museum & the Heritage Sites of Sabya', nativeName: 'متحف جازان الإقليمي ومتحف تراث صبيا',
+      id: 'sabya-museums-cluster', name: 'Sabya Heritage Museum & Al-Maghlah Archaeological Site', nativeName: 'متحف تراث صبيا',
       region: 'jazan', city: 'Sabya', categories: ['heritage', 'archaeology'],
       approx: true, coords: [17.1500, 42.6333],
-      tagline: 'The province\'s main archaeology museum, plus a folk-heritage museum and a minor archaeological site, all in Sabya.',
-      overview: ['The Jazan Regional Museum, founded in 1983 in Sabya Governorate, is the province\'s principal archaeology and heritage museum, with collections spanning the region\'s pre-Islamic and Islamic past. Nearby, the smaller Sabya Heritage Museum displays local folk-heritage items, while Al-Maghlah Archaeological Site, an excavated area with ancient black pottery and stone grinding tools, adds a further layer to Sabya\'s already dense archaeological record (alongside Athar Archaeological City, the Idrisid Palaces, and the Al-Manarah/Al-Rayan sites).'],
+      tagline: 'A folk-heritage museum and a small archaeological site in Sabya.',
+      overview: ['The Sabya Heritage Museum displays local folk-heritage items, while Al-Maghlah Archaeological Site, an excavated area with ancient black pottery and stone grinding tools, adds a further layer to Sabya\'s already dense archaeological record (alongside Athar Archaeological City, the Idrisid Palaces, and the Al-Manarah/Al-Rayan sites).'],
       history: ['Sabya Governorate\'s concentration of museums and archaeological sites reflects its long role as a settled centre of the Jazan Tihama, from ancient trade settlements through the Idrisid Emirate to the present day.'],
       religious: null,
-      highlights: ['Jazan Regional Museum (est. 1983)', 'Sabya Heritage Museum folk collection', 'Al-Maghlah ancient pottery and grinding-stone finds'],
+      highlights: ['Sabya Heritage Museum folk collection', 'Al-Maghlah ancient pottery and grinding-stone finds'],
       hours: { summary: 'Museum hours vary — check locally', details: [], note: '' },
-      tickets: { required: false, price: 'Check locally', how: ['Contact the museums directly for current hours.'], links: [] },
+      tickets: { required: false, price: 'Check locally', how: ['Contact the museum directly for current hours.'], links: [] },
       gettingThere: { airport: 'King Abdullah bin Abdulaziz Airport, Jazan (GIZ)', road: 'Sabya Governorate.', transport: 'Car.' },
-      bestTime: 'October – April', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['A good first stop in Jazan for context before visiting the region\'s archaeological sites.']
+      bestTime: 'October – April', duration: '1 hour', dress: 'Modest clothes.', tips: ['Combine with the Jazan Museum of Archaeology and Heritage, which is also in Sabya and has its own page.']
     },
     {
       id: 'al-qubab-mosque', name: 'Al-Qubab Mosque, Abu \'Arish', nativeName: 'مسجد القباب / مسجد القبب',
@@ -8539,20 +8539,21 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'asham-archaeological-village', name: 'Asham Archaeological Village', nativeName: 'قرية عشم الأثرية',
       region: 'makkah', city: 'Al-Qunfudhah', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [19.3000, 41.2000],
-      tagline: 'An early Islamic gold-mining settlement in Wadi Qarma.',
+      coords: [19.5833, 41.2000],
+      tagline: 'An early Islamic gold-mining settlement and trade centre in Wadi Qarma.',
       overview: [
         'Asham was an early Islamic settlement built around gold mining in Wadi Qarma, with surviving ruins including a Friday mosque (jami\') and a substantial cemetery carrying dated Kufic-script tombstones.',
-        'The Kufic inscriptions found here, dated between 233 and 449 AH (roughly the 9th to 11th centuries CE), make Asham one of the more precisely dated early Islamic archaeological sites in the southern Hijaz.'
+        'The Kufic inscriptions found here, dated between 233 and 449 AH (roughly the 9th to 11th centuries CE), make Asham one of the more precisely dated early Islamic archaeological sites in the southern Hijaz.',
+        'The settlement grew from its mines into a prosperous trading centre during the Islamic era, a waypoint on the regional trade routes between the coast and the highlands.'
       ],
       history: [
         'Gold mining supported a settled community at Asham for an extended period in the early Islamic centuries, long enough to justify building a congregational mosque and maintaining a large burial ground.',
         'Many of the finest artefacts recovered from Asham, including its distinctive tombstones, are now displayed at the Al-Qunfudhah General Museum of Archaeology and Heritage.'
       ],
-      highlights: ['Early Islamic gold-mining settlement', 'Kufic tombstones dated 233–449 AH', 'Ruins of a historic Friday mosque'],
+      highlights: ['Early Islamic gold-mining settlement', 'Kufic tombstones dated 233–449 AH', 'Ruins of a historic Friday mosque', 'Ancient gold-mining remains'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'Remote site — plan travel time carefully.' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
-      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Wadi Qarma, Al-Qunfudhah Governorate.', transport: 'Car recommended — a remote, longer inland drive.' },
+      gettingThere: { airport: 'Al-Qunfudhah domestic airport, or Jeddah (JED)', road: 'Wadi Qarma, in the north-east of Al-Qunfudhah Governorate, inland from Al-Mudhaylif and near the border with Al-Bahah province.', transport: 'Car recommended — a remote, longer inland drive; a local guide is helpful.' },
       bestTime: 'Cooler months', duration: '45 minutes',
       dress: 'Casual, sturdy shoes.',
       tips: ['See the Al-Qunfudhah Museum first — many of Asham\'s best finds are displayed there rather than on site.']
@@ -12869,20 +12870,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '45–60 minutes', dress: 'Comfortable shoes.', tips: ['Ask locally for the clearest approach to each fort.']
     },
     {
-      id: 'asham-archaeological-site', name: 'Asham Archaeological Site', nativeName: 'موقع عشم الأثري',
-      region: 'bahah', city: 'Al-Mikhwah', categories: ['archaeology'],
-      coords: [19.583333, 41.2],
-      tagline: 'Ruins of an old gold-mining settlement and Islamic-era trade centre.',
-      overview: ['Asham was an ancient gold-mining settlement that grew into a prosperous trading centre during the Islamic era, in Al-Mikhwah Governorate. Its ruins preserve evidence of both the mining activity that first drew settlement here and the later commercial life that followed as the find grew into a waypoint on regional trade routes.'],
-      history: ['Gold mining in this part of Arabia dates back millennia in various forms; Asham\'s documented prosperity as a trading centre belongs to the Islamic era, when its mineral wealth and position on inland routes supported sustained settlement.'],
-      religious: null,
-      highlights: ['Ancient gold-mining remains', 'Islamic-era trading-centre ruins'],
-      hours: { summary: 'Open area, daylight hours', details: [], note: '' },
-      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'Al-Bahah (ABT)', road: 'Al-Mikhwah Governorate.', transport: 'Car; a local guide is recommended.' },
-      bestTime: 'October – April', duration: '45–60 minutes', dress: 'Comfortable walking shoes, sun protection.', tips: ['Combine with Thee Ain and the Shada mountains on an Al-Mikhwah day trip.']
-    },
-    {
       id: 'badr-al-muwala-museum', name: 'Badr Al-Muwala Museum', nativeName: 'متحف بدر الموالة',
       region: 'bahah', city: 'Al-Mikhwah', categories: ['heritage'],
       approx: true, coords: [19.7700, 41.2800],
@@ -13549,27 +13536,27 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Combine with the Tabuk Mud House Museum for a short private-museums tour of Tabuk town.']
     },
     {
-      id: 'rawafah-qusayr-tamrah-ruins', name: 'Remote Desert Ruins near Tabuk: Rawafah Temple & Qusayr Al-Tamrah', nativeName: 'معبد روافة وموقع قصير التمرة',
+      id: 'rawafah-qusayr-tamrah-ruins', name: 'Rawafah Temple, Tabuk Desert', nativeName: 'معبد روافة',
       region: 'tabuk', city: 'Tabuk', categories: ['archaeology'],
       approx: true, coords: [28.4000, 36.4000],
-      tagline: 'A Roman-Nabataean temple with a bilingual inscription, and a watchtower on an older caravan route.',
+      tagline: 'A Roman-Nabataean temple with a bilingual inscription, alone in the desert.',
       overview: [
-        'Rawafah Temple is a Roman-Nabataean temple ruin bearing a bilingual Greek–Nabataean inscription dated to 161–169 CE, evidence of the transition period after Rome annexed the Nabataean kingdom. Qusayr Al-Tamrah, in a separate but similarly remote part of the Tabuk desert, preserves the stone ruins of a watchtower that once overlooked the ancient Darb Al-Bakrah trade route.'
+        'Rawafah Temple is a Roman-Nabataean temple ruin bearing a bilingual Greek–Nabataean inscription dated to 161–169 CE, evidence of the transition period after Rome annexed the Nabataean kingdom.'
       ],
       history: [
-        'The Rawafah inscription, naming both Roman and Nabataean authorities, is an important source for understanding how Nabataean elites continued to hold local power after their kingdom became the Roman province of Arabia in 106 CE. Qusayr Al-Tamrah\'s watchtower reflects the older network of caravan routes that crossed this desert before and alongside the Roman-era road network.'
+        'The Rawafah inscription, naming both Roman and Nabataean authorities, is an important source for understanding how Nabataean elites continued to hold local power after their kingdom became the Roman province of Arabia in 106 CE.'
       ],
       religious: null,
       highlights: [
-        'Rawafah: 161–169 CE Greek–Nabataean bilingual inscription',
-        'Qusayr Al-Tamrah: stone watchtower ruins on the Darb Al-Bakrah route'
+        '161–169 CE Greek–Nabataean bilingual inscription',
+        'Isolated temple ruin in the desert'
       ],
-      hours: { summary: 'Open at all times — remote desert sites', details: [], note: 'No facilities; a 4x4 and local guide are recommended.' },
+      hours: { summary: 'Open at all times — remote desert site', details: [], note: 'No facilities; a 4x4 and local guide are recommended.' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'Tabuk (TUU)', road: 'Remote desert locations in Tabuk Province; exact routes are best arranged with a local guide.', transport: '4x4 with a local guide.' },
-      bestTime: 'October – April', duration: '1–2 hours each',
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'Remote desert location in Tabuk Province; the exact route is best arranged with a local guide.', transport: '4x4 with a local guide.' },
+      bestTime: 'October – April', duration: '1–2 hours',
       dress: 'Sturdy shoes, sun protection.',
-      tips: ['Best suited to visitors with a strong interest in archaeology; arrange a guide familiar with both sites.', 'Qusayr Al-Tamrah now has its own page with its exact location, about 15 km south of Tabuk city.']
+      tips: ['Best suited to visitors with a strong interest in archaeology; arrange a guide familiar with the site.', 'Qusayr Al-Tamrah, a separate ancient watch post about 15 km south of Tabuk city, has its own page.']
     },
     {
       id: 'qusayr-al-tamrah', name: 'Qusayr Al-Tamrah', nativeName: 'قصير التمرة',
@@ -14762,21 +14749,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       hours: { summary: 'Village viewable at any time; mosque open for prayer times', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Abha International (AHB) or Najran (EAM)', road: 'Within Dhahran Al-Janub governorate.', transport: 'Car.' },
-      bestTime: 'October – April', duration: '1 hour', dress: 'Modest, conservative clothing.', tips: ['Combine with Al-Mu\'annis Historical Village, also in Dhahran Al-Janub.']
-    },
-    {
-      id: 'al-muannis-historical-village', name: 'Al-Mu\'annis Historical Village, Dhahran Al-Janub', nativeName: 'قرية المعانس التاريخية',
-      region: 'asir', city: 'Dhahran Al-Janub', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [17.6648, 43.5224],
-      tagline: 'A stone-built historical village in southern Asir\'s Najran borderlands.',
-      overview: ['Al-Mu\'annis Historical Village preserves traditional stone houses from Dhahran Al-Janub governorate, reflecting the settlement pattern of this southern borderland between Asir and Najran province.'],
-      history: ['Villages along this stretch of southern Asir developed in close contact with Najran\'s trade and tribal networks, given the area\'s position on historic routes linking the two regions.'],
-      religious: null,
-      highlights: ['Traditional stone houses', 'Historical borderland settlement'],
-      hours: { summary: 'Daylight hours', details: [], note: '' },
-      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'Abha International (AHB) or Najran (EAM)', road: 'Within Dhahran Al-Janub governorate.', transport: 'Car.' },
-      bestTime: 'October – April', duration: '45 minutes', dress: 'Modest clothes.', tips: ['Combine with Al-Hawzah Heritage Village & Mosque.']
+      bestTime: 'October – April', duration: '1 hour', dress: 'Modest, conservative clothing.', tips: ['Combine with Al-Moanis Village, also in Dhahran Al-Janub.']
     },
     {
       id: 'al-subaykhah-paleolithic-site', name: 'Al-Subaykhah Lower Paleolithic Site, Tarib', nativeName: 'موقع السبيخة من العصر الحجري القديم',
