@@ -489,10 +489,10 @@ if A.still:
         frame_short(ts).save(OUT / f'still_{ts:05.1f}_short.jpg', quality=80)
     sys.exit()
 
-K = {sc[0]: sc for sc in scenes}
+SCN = {sc[0]: sc for sc in scenes}
 # deep swell on the opening title and the founding of the Kingdom; drum accent on 1932 and the oil discovery
-wav = mix_audio(OUT, audio, TOTAL, scenes, booms=[K[k][1] + 0.9 for k in ('title', 'y1932') if k in K],
-                hits=[K[k][1] + 0.9 for k in ('y1938', 'unesco') if k in K])
+wav = mix_audio(OUT, audio, TOTAL, scenes, booms=[SCN[k][1] + 0.9 for k in ('title', 'y1932') if k in SCN],
+                hits=[SCN[k][1] + 0.9 for k in ('y1938', 'unesco') if k in SCN])
 write_srt(subs, OUT / 'subtitles.srt')
 LABELS = {'title': 'Intro', 'ancient': 'Before the Kingdom', 'y1727': '1727: The First Saudi State', 'y1818': '1818: Diriyah destroyed',
           'y1902': '1902: Masmak Fort recaptured', 'unify': '1913–1925: Uniting the regions', 'y1932': '1932: Kingdom of Saudi Arabia',
