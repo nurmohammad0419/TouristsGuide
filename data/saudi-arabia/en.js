@@ -5388,6 +5388,24 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'June – September', duration: '1–2 hours', dress: 'Casual.', tips: ['Good family stop combining farm life with local heritage.']
     },
     {
+      id: 'seven-abha', name: 'SEVEN Abha', nativeName: 'سڤن أبها',
+      region: 'asir', city: 'Abha', categories: ['modern'],
+      coords: [18.237329, 42.643022],
+      tagline: 'A large indoor family entertainment centre near Abha airport, the first SEVEN destination to open.',
+      overview: [
+        'SEVEN Abha is an indoor entertainment complex between Abha and Khamis Mushait, a short distance from Abha International Airport. It was built by Saudi Entertainment Ventures (SEVEN), a company owned by Qiddiya Investment Company.',
+        'Attractions announced for the centre include Discovery Adventures with rope courses, climbing walls and zip lines, the Kawaken indoor rides, the Play-Doh Imagination Centre for children, Golfi mini golf, Cyber Bowling and Scene Cinema. Formula E Karting, an indoor electric karting track 428 metres long, opened later.'
+      ],
+      history: ['SEVEN Abha was inaugurated on 5 August 2026 as the first of 14 entertainment destinations the company plans in 13 Saudi cities. SEVEN Tabuk followed later the same month.'],
+      religious: null,
+      highlights: ['Discovery Adventures', 'Formula E Karting', 'Kawaken indoor rides', 'Play-Doh Imagination Centre', 'Mini golf, bowling and cinema'],
+      hours: { summary: 'Check the current hours on the official SEVEN site or app', details: [], note: 'Each attraction can have its own hours.' },
+      tickets: { required: true, price: 'Priced per attraction; Formula E Karting reported from SAR 95 (check current price)', how: ['Book each attraction on the SEVEN site or app.'], links: [{ label: 'SEVEN (official)', url: 'https://seven.sa' }] },
+      gettingThere: { airport: 'Abha International (AHB), a short drive', road: 'Between Abha and Khamis Mushait, near the airport.', transport: 'Car, taxi or ride-hailing.' },
+      bestTime: 'All year — it is fully indoors', duration: '3–5 hours', dress: 'Comfortable modest clothes and closed shoes for the active attractions.',
+      tips: ['Check age and height limits before booking, especially for karting.', 'A useful indoor option on rainy or foggy days in Abha.']
+    },
+    {
       id: 'jabal-khalaqah', name: 'Jabal Khalaqah, Billasmar', nativeName: 'جبل خلقة',
       region: 'asir', city: 'Al-Majaridah, Billasmar', categories: ['nature'],
       coords: [18.7825, 42.2281],
@@ -9717,6 +9735,26 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Book Falcon\'s Flight time slots online if the park offers them — it is the main draw.', 'Arrive at opening; the park has been very busy since launch.', 'Qiddiya is a long-term project — check what else has opened before you go.']
     },
     {
+      id: 'seven-al-hamra', name: 'SEVEN Al Hamra, Riyadh', nativeName: 'سڤن الحمراء',
+      region: 'riyadh', city: 'Riyadh', categories: ['modern'],
+      coords: [24.762219, 46.739839],
+      status: 'check',
+      notice: 'SEVEN Al Hamra was reported to have begun a trial opening on 18 December 2026. We could not find an official full opening date, so confirm which attractions are open, the hours and the tickets on the SEVEN site or app before going.',
+      tagline: 'Riyadh\'s large new SEVEN entertainment complex, reported in trial opening since December 2026.',
+      overview: [
+        'SEVEN Al Hamra is a large entertainment complex in the Al Hamra district of eastern Riyadh, where King Abdullah Road meets the Eastern Ring Road. It was built by Saudi Entertainment Ventures (SEVEN), a company owned by Qiddiya Investment Company.',
+        'The project was announced with about 168,000 m² of space. Reported attractions include Formula E Karting, a Transformers experience, indoor skydiving, climbing, surfing, bowling and cinema, with restaurants and shops.'
+      ],
+      history: ['The SAR 3.6 billion project is part of the company\'s plan for 14 entertainment destinations in 13 Saudi cities. SEVEN Abha and SEVEN Tabuk opened first, in August 2026.'],
+      religious: null,
+      highlights: ['Formula E Karting', 'Transformers experience', 'Indoor skydiving, climbing and surfing', 'Bowling and cinema', 'Restaurants and shops'],
+      hours: { summary: 'Trial opening — check the current hours on the official SEVEN site or app', details: [], note: 'Hours can change during the trial period.' },
+      tickets: { required: true, price: 'Not confirmed (check the official site)', how: ['Check the SEVEN site or app for what can be booked.'], links: [{ label: 'SEVEN (official)', url: 'https://seven.sa' }] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Junction of King Abdullah Road and the Eastern Ring Road, Al Hamra district.', transport: 'Riyadh Metro Red Line to Khalid Bin Al Waleed Road station, then on-demand bus or taxi.' },
+      bestTime: 'All year — the attractions are indoors', duration: '3–5 hours', dress: 'Comfortable modest clothes and closed shoes for the active attractions.',
+      tips: ['Check which attractions are open on your date before travelling.', 'Check age and height limits before booking.']
+    },
+    {
       id: 'kingdom-arena', name: 'Kingdom Arena', nativeName: 'كينغدوم أرينا',
       region: 'riyadh', city: 'Riyadh', categories: ['modern'],
       coords: [24.7789, 46.6059], wiki: 'https://en.wikipedia.org/wiki/Kingdom_Arena',
@@ -13571,6 +13609,24 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free', how: ['No ticket; the site itself is fenced.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU)', road: 'About 15 km south of Tabuk city.', transport: 'Car.' },
       bestTime: 'October – April', duration: '20–30 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['Read the information sign at the fence for the site\'s history.', 'A short trip from Tabuk city; combine with Tabuk Castle.']
+    },
+    {
+      id: 'seven-tabuk', name: 'SEVEN Tabuk', nativeName: 'سڤن تبوك',
+      region: 'tabuk', city: 'Tabuk', categories: ['modern'],
+      approx: true, coords: [28.3850, 36.5600],
+      tagline: 'A new indoor entertainment centre in Tabuk city with karting, bowling, mini golf and cinema.',
+      overview: [
+        'SEVEN Tabuk is a fully indoor entertainment centre on King Faisal Road in Tabuk city, made for families and young people and usable in any weather. It is run by Saudi Entertainment Ventures (SEVEN), a company owned by Qiddiya Investment Company.',
+        'Its attractions include Discovery Adventures, Hot Wheels E-Karting, Kawaken and Kawaken Junior, Golfi indoor golf, Cyber Bowling and Scene Cinema, along with restaurants and social areas.'
+      ],
+      history: ['Work on the project was announced in January 2023. The opening was announced on 16 August 2026, making it the second SEVEN destination in the Kingdom after SEVEN Abha.'],
+      religious: null,
+      highlights: ['Discovery Adventures', 'Hot Wheels E-Karting', 'Kawaken and Kawaken Junior', 'Golfi and Cyber Bowling', 'Scene Cinema'],
+      hours: { summary: 'Reported: weekdays 4:00 PM – midnight; weekends 4:00 PM – 1:00 AM', details: ['Scene Cinema: reported daily 4:00 PM – 3:30 AM'], note: 'One source lists 10:00 AM – 10:00 PM instead, so check the official SEVEN site or app before going.' },
+      tickets: { required: true, price: 'Priced per attraction (check current prices)', how: ['Book each attraction on the SEVEN site or app.'], links: [{ label: 'SEVEN (official)', url: 'https://seven.sa' }] },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'King Faisal Road, Tabuk city. The map pin here is only approximate — search for "سڤن تبوك" in your map app.', transport: 'Car, taxi or ride-hailing.' },
+      bestTime: 'All year — it is fully indoors', duration: '3–5 hours', dress: 'Comfortable modest clothes and closed shoes for the active attractions.',
+      tips: ['Check age and height limits before booking.', 'Visit Tabuk Castle and the old town in the morning, then come here in the evening.']
     },
     {
       id: 'tayma-ancient-qusur', name: 'Ancient Qusur (Fortified Houses) of Tayma', nativeName: 'قصور تيماء الأثرية',
