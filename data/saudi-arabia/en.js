@@ -2035,7 +2035,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'historic-al-nakheel-batn-nakhl', name: 'Historic Al-Nakheel (Batn Nakhl): Al-Qal\'ah Mosque, Dharah Tunnel & Old Antiquities', nativeName: 'النخيل التاريخية (بطن نخل)',
       region: 'madinah', city: 'Al-Hinakiyah', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [24.87, 40.28],
+      coords: [25.0658, 40.4417],
       tagline: 'The ancient heart of Al-Hinakiyah, once part of the region known as Batn Nakhl.',
       overview: [
         'Old Al-Nakheel, at the centre of what was historically called Batn Nakhl, preserves the ruins of an ancient settlement and traditional buildings that bear witness to centuries of caravan trade and farming in the area. Within it stands Al-Qal\'ah Historic Mosque, included in the Prince Mohammed bin Salman Project for the Development of Historic Mosques, alongside other traditional structures of old Al-Hinakiyah.',
@@ -2046,7 +2046,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       highlights: ['Al-Qal\'ah Historic Mosque', 'Old Al-Hinakiyah (Batn Nakhl) ruins', 'Dahl Al-Nakheel / Dharah Tunnel'],
       hours: { summary: 'Daylight hours', details: [], note: 'Approximate location.' },
       tickets: { required: false, price: 'Free', how: ['No booking needed.'], links: [] },
-      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'In and around Al-Hinakiyah town.', transport: 'Car.' },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'Al-Nakheel village, about 22 km north of Al-Hinakiyah town in a straight line; ask locally for the road.', transport: 'Car.' },
       bestTime: 'November – March', duration: '1–2 hours', dress: 'Modest clothes, sturdy shoes.', tips: ['Ask locally for the exact approach to the Dharah Tunnel — it sits in rough lava terrain.']
     },
     {
@@ -2760,7 +2760,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'hisma-desert', name: 'Hisma Desert', nativeName: 'صحراء حسمى',
       region: 'tabuk', city: 'Tabuk', categories: ['nature'],
-      approx: true, coords: [28.0000, 36.0000], 
+      approx: true, coords: [28.7717, 35.8465], 
       tagline: 'Sandstone towers and red sand — Arabia\'s answer to Wadi Rum.',
       overview: ['The Hisma is a vast sandstone plateau of towers, arches and canyons stretching from Tabuk towards Jordan\'s Wadi Rum, with ancient rock art and inscriptions.'],
       history: ['Nabataean and Thamudic inscriptions are found throughout the area, which lay on ancient caravan routes.'],
@@ -2768,7 +2768,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       highlights: ['Rock arches', 'Rock art', 'Desert camping'],
       hours: { summary: 'Open at all times', details: [], note: 'Remote area — go with a guide.' },
       tickets: { required: false, price: 'Free (tours paid)', how: ['Book with Tabuk tour operators.'], links: [] },
-      gettingThere: { airport: 'Tabuk (TUU)', road: 'West and south-west of Tabuk.', transport: '4x4.' },
+      gettingThere: { airport: 'Tabuk (TUU)', road: 'West and north-west of Tabuk.', transport: '4x4.' },
       bestTime: 'November – March', duration: 'Full day', dress: 'Desert gear.', tips: ['Nights are very cold in winter.']
     },
     {
@@ -4252,7 +4252,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'thumamah', name: 'Al-Thumamah National Park', nativeName: 'متنزه الثمامة',
       region: 'riyadh', city: 'Riyadh', categories: ['nature'],
-      approx: true, coords: [25.0700, 46.6600],
+      approx: true, coords: [25.1544, 46.6503],
       tagline: 'Desert park and camping area north of Riyadh.',
       overview: ['Thumamah is a large desert area north of Riyadh with sand dunes, acacia trees, campsites and spring wildflowers. It is a favourite winter escape for desert picnics and camping.'],
       history: ['Protected as a national park to restore native vegetation near the capital.'],
@@ -5814,8 +5814,8 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'buraydah-historic-markets', name: 'Historic Markets of Old Buraydah: Qubbat Rasheed, Al-Jardah & the Artisans\' Souq', nativeName: 'سوق قبة رشيد وسوق الجردة وسوق الحرفيين',
-      region: 'qassim', city: 'Buraidah', categories: ['heritage'], approx: true,
-      coords: [26.3310, 43.9820],
+      region: 'qassim', city: 'Buraidah', categories: ['heritage'],
+      coords: [26.3248, 43.9739],
       tagline: 'Three historic covered and open-air markets from old Buraydah.',
       overview: [
         'Qubbat Rasheed (the Rasheed Dome Market) was founded in 1206 AH (around 1791–92) by Amir Rashid bin Hujailan, making it one of the oldest covered markets in all of Najd.',
@@ -10912,7 +10912,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'quwayiyah-historic-villages', name: 'Historic Villages of Al-Quway\'iyah', nativeName: 'قرى القويعية التاريخية',
       region: 'riyadh', city: 'Al-Quway\'iyah', categories: ['heritage'],
-      approx: true, coords: [24.05, 45.25], wiki: '',
+      approx: true, coords: [24.0093, 45.1967], wiki: '',
       tagline: 'A heritage village and a settlement tied to one of pre-Islamic Arabia\'s most famous tribal wars.',
       overview: [
         'Mizail (Mizal) Heritage Village, near Al-Quway\'iyah, preserves traditional village architecture typical of this part of Najd.',
@@ -11062,7 +11062,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'qasr-hammam-heritage-villages', name: 'Qasr Hammam & Heritage Villages of Al-Sulayyil', nativeName: 'قصر حمام وقرى تمرة وخيران والحسي',
       region: 'riyadh', city: 'Al-Sulayyil', categories: ['heritage'],
-      approx: true, coords: [20.46, 45.57], wiki: '',
+      approx: true, coords: [20.8356, 45.8125], wiki: '',
       tagline: 'A historic palace and a cluster of traditional oasis villages across the governorate.',
       overview: [
         'Qasr Hammam is a historic palace in Al-Sulayyil governorate, standing alongside a group of traditional villages — Tamrah, Khayran and Al-Hisi — that preserve the oasis settlement pattern typical of this edge of the Najd plateau, near the gateway to the Rub\' al Khali.',
@@ -11708,7 +11708,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-safrat-inscriptions-bilad-wusta', name: 'Al-Safrat Rock Inscriptions & Al-Bilad Al-Wusta Village', nativeName: 'نقوش الصفرات وقرية البلاد الوسطى',
       region: 'riyadh', city: 'Al-Safrat, Thadig', categories: ['archaeology', 'heritage'],
-      approx: true, coords: [25.4178, 46.0516], wiki: '',
+      approx: true, coords: [25.3072, 46.0306], wiki: '',
       tagline: 'Ancient mountain inscriptions beside a farm-ringed traditional village.',
       overview: [
         'Al-Safrat preserves ancient inscriptions carved into the surrounding mountains, while nearby Al-Bilad Al-Wusta is a traditional heritage village surrounded by farms, together offering a picture of both ancient and more recent settlement in this part of Thadig governorate.',
@@ -13131,7 +13131,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'manhal-marasi-ghadfa', name: 'Manhal, Al-Marasi\' & Al-Ghadfa\', Al-Qura', nativeName: 'منحل والمراصع والغدفاء',
       region: 'bahah', city: 'Al-Qura', categories: ['heritage'],
-      approx: true, coords: [20.2600, 41.5600],
+      approx: true, coords: [20.3964, 41.3498],
       tagline: 'A group of small heritage villages and forts in Al-Qura Governorate.',
       overview: ['Manhal, Al-Marasi\' and Al-Ghadfa\' are a group of small traditional villages and forts in Al-Qura Governorate, representative of the scattered highland settlement pattern that fills in the spaces between the governorate\'s more prominent heritage sites.'],
       history: ['Reflects the same highland settlement-and-defence pattern found throughout Al-Qura Governorate and Al-Bahah Province.'],
@@ -15212,7 +15212,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'sharurah-desert-wells', name: 'Al-Wadiah, Jildah, Farjah, Arfajah & Ubar (Umm Al-Hadid) Desert Wells', nativeName: 'آبار الوديعة وجلدة وفرجة وعرفجة وأوبار أم الحديد',
       region: 'najran', city: 'Sharurah', categories: ['heritage', 'nature'], approx: true,
-      coords: [17.4000, 47.0500],
+      coords: [17.0809, 47.0913],
       tagline: 'A network of historic hand-dug desert wells around Sharurah, on the Rub\' al-Khali frontier.',
       overview: ['Sharurah governorate, at Najran province\'s southern frontier against the Rub\' al-Khali, is dotted with historic desert wells that sustained travellers and herders crossing this remote terrain: the Al-Wadiah Ancient Wells, seven hand-dug desert wells south of Sharurah; the Jildah, Farjah and Arfajah Wells along the border area; and the Ubar (Umm Al-Hadid) Wells, three wells arranged in a triangle and dug in 1904.'],
       history: ['These wells, most dug or deepened by hand over the past one to two centuries, formed the lifeline of routes crossing the edge of the Empty Quarter; the 1904 dating of the Ubar/Umm Al-Hadid wells is among the more precisely recorded dates for this remote well network.'],
