@@ -33,6 +33,7 @@ The Trip Planner wizard is per country and needs a `data/<country>/plan.js` file
 - Dark and light themes, glass styling, parallax heroes, scroll reveal effects and animated counters
 - Instant search (press `/` or `Ctrl+K`), filters by province and category, and sorting
 - Interactive Leaflet/OpenStreetMap maps for each country and spot
+- Many spot coordinates were checked against open map data: OpenStreetMap (© OpenStreetMap contributors, ODbL), GeoNames (CC BY 4.0) and Overture Maps places
 - Layouts for phone, tablet and desktop, with RTL support ready for Arabic or Urdu
 - **Trip Planner** wizard (`#/c/<country>/plan`): visa check by nationality/residence, dates, group type, transport and arrival airport → a day-by-day itinerary with bookings, documents, lodging areas and a budget. Generic logic lives in `js/planner.js`; every country-specific rule is in `data/<country>/plan.js`.
 - Plain HTML, CSS and JS with no build step. It runs from any static host (GitHub Pages, Netlify) or straight from `index.html`.

@@ -534,7 +534,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'abu-dhabi-corniche', name: 'Abu Dhabi Corniche & Beach', nativeName: 'كورنيش أبوظبي',
       region: 'abu-dhabi', city: 'Abu Dhabi', categories: ['coast'], featured: true,
-      approx: true, coords: [24.4744, 54.3405],
+      coords: [24.473021, 54.340084],
       tagline: 'Clean sand and a long seafront path in front of the skyline.',
       overview: [
         'The Corniche runs for about 8 km along the city\'s north-western shore, with separate lanes for walking and cycling, playgrounds, cafés and gardens.',
@@ -1877,7 +1877,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'crossroads-of-civilizations-museum', name: 'Crossroads of Civilizations Museum', nativeName: 'متحف ملتقى الحضارات',
       region: 'dubai', city: 'Bur Dubai', categories: ['museums'],
-      approx: true, coords: [25.2668, 55.2905], wiki: 'https://en.wikipedia.org/wiki/Crossroads_of_Civilizations_Museum',
+      coords: [25.267633, 55.288857], wiki: 'https://en.wikipedia.org/wiki/Crossroads_of_Civilizations_Museum',
       tagline: 'A private collection from Babylon to the Holy Land.',
       overview: [
         'This private museum in Shindagha displays ancient objects, weapons, manuscripts and maps showing how the Gulf was linked to Mesopotamia, Persia, India and Europe.',
@@ -2329,7 +2329,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'jbr-the-walk', name: 'JBR, The Walk & The Beach', nativeName: 'جي بي آر والممشى',
       region: 'dubai', city: 'Dubai Marina', categories: ['coast', 'modern'],
-      approx: true, coords: [25.0778, 55.1335], wiki: 'https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence',
+      coords: [25.076639, 55.132629], wiki: 'https://en.wikipedia.org/wiki/Jumeirah_Beach_Residence',
       tagline: 'A public beach with a kilometre of cafés behind it.',
       overview: [
         'Soft sand, clear shallow water and views of Ain Dubai make this the liveliest free beach in the city. Behind it, The Walk is a street of cafés, shops and stalls.',
@@ -4037,7 +4037,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'sharjah-discovery-centre', name: 'Sharjah Discovery Centre', nativeName: 'مركز الاستكشاف بالشارقة',
       region: 'sharjah', city: 'Airport Road', categories: ['museums', 'entertainment'],
-      approx: true, coords: [25.3172, 55.5235],
+      coords: [25.313888, 55.528592],
       status: 'closed',
       notice: 'Closed until further notice according to the Sharjah Museums Authority (checked November 2026). No reopening date has been given.',
       tagline: 'Learning through play, for children aged 3 to 12.',
@@ -4051,7 +4051,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Drive Town', 'Water World'],
       hours: { summary: 'Closed until further notice', details: [], note: '' },
       tickets: { required: false, price: 'Closed at present', how: ['Check the Museums Authority website.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
-      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Dhaid Road, near Sharjah International Airport. The pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Dhaid Road, near Sharjah International Airport.', transport: 'A car is needed; there is no useful public transport.' },
       bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours when open',
       dress: 'Casual and comfortable.',
       tips: ['Take children to the Science Museum or the aquarium instead.']
@@ -4079,7 +4079,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'house-of-wisdom-sharjah', name: 'House of Wisdom', nativeName: 'بيت الحكمة',
       region: 'sharjah', city: 'University City', categories: ['museums', 'modern'],
-      approx: true, coords: [25.3172, 55.4895], wiki: 'https://en.wikipedia.org/wiki/House_of_Wisdom_(Sharjah)',
+      coords: [25.318279, 55.505817], wiki: 'https://en.wikipedia.org/wiki/House_of_Wisdom_(Sharjah)',
       tagline: 'A floating roof over a library of the future.',
       overview: [
         'A huge flat roof seems to hover over a glass library with more than 300,000 books, quiet courtyards, a café and a machine that prints and binds a book while you wait.',
@@ -4092,7 +4092,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['The Scroll sculpture', 'Reading rooms around courtyards'],
       hours: { summary: 'About Monday – Thursday 8:00 – 20:00; Saturday – Sunday 10:00 – 19:00', details: [], note: 'Hours differ between sources and Friday opening is unclear. Call +971 6 594 0000.' },
       tickets: { required: false, price: 'Free', how: ['Some services need a membership.'], links: [{ label: 'Official site', url: 'https://houseofwisdom.ae/' }] },
-      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Near Sharjah International Airport. The pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Near Sharjah International Airport.', transport: 'Taxi or ride-hailing app.' },
       bestTime: 'Late afternoon light', duration: '1 hour',
       dress: 'Modest clothing: shoulders and knees covered.',
       tips: ['The café is a calm place to work.']
@@ -4202,7 +4202,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-majaz-waterfront', name: 'Al Majaz Waterfront', nativeName: 'واجهة المجاز المائية',
       region: 'sharjah', city: 'Al Majaz', categories: ['entertainment', 'nature'],
-      approx: true, coords: [25.3272, 55.3862], wiki: 'https://en.wikipedia.org/wiki/Al_Majaz_Waterfront',
+      coords: [25.327326, 55.387508], wiki: 'https://en.wikipedia.org/wiki/Al_Majaz_Waterfront',
       tagline: 'Sharjah\'s favourite evening out, beside a musical fountain.',
       overview: [
         'Restaurants, lawns, a mini-golf course, a children\'s splash park and a train line the edge of Khalid Lagoon. The fountain shoots water 100 metres high in evening shows.'
@@ -4262,7 +4262,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-heera-beach', name: 'Al Heera Beach', nativeName: 'شاطئ الحيرة',
       region: 'sharjah', city: 'Al Heera', categories: ['coast'],
-      approx: true, coords: [25.3915, 55.4175],
+      coords: [25.381378, 55.400742],
       tagline: 'Sharjah\'s remade seafront, long and family-friendly.',
       overview: [
         'Three and a half kilometres of beach with a walking and cycling path, restaurants, sports courts and play areas.'
@@ -4274,7 +4274,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Cycling track', 'Beach cafés'],
       hours: { summary: 'Always open; swim in daylight', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
-      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Sultan Al Awal Street, towards Ajman. The pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Sultan Al Awal Street, towards Ajman.', transport: 'Taxi or ride-hailing app.' },
       bestTime: 'November – March', duration: '2–3 hours',
       dress: 'Modest swimwear; bikinis are not allowed on public beaches in Sharjah.',
       tips: ['Come at sunset, when it is liveliest.']
@@ -4566,7 +4566,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'khorfakkan-fort-resistance-monument', name: 'Khor Fakkan Fort & Resistance Monument', nativeName: 'حصن خورفكان ونصب المقاومة',
       region: 'sharjah', city: 'Khor Fakkan', categories: ['heritage', 'museums'],
-      approx: true, coords: [25.3432, 56.3563],
+      coords: [25.320678, 56.340602],
       tagline: 'The town that stood up to a Portuguese fleet.',
       overview: [
         'Hisn Khor Fakkan is a museum about the east coast, from Bronze Age graves to the pearl and dhow trade. The nearby monument remembers the people killed when the Portuguese attacked in 1507.'
@@ -4578,7 +4578,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Finds from local tombs', 'Story of the 1507 invasion'],
       hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
       tickets: { required: 'partial', price: 'Fort AED 10 adults, AED 5 children; monument free', how: ['Buy at the door.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
-      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Near the south end of the bay. The pin is approximate. About 1 hour 15 minutes from Sharjah or Dubai by the Sharjah–Khor Fakkan road (E99) through the mountain tunnels.', transport: 'Intercity buses run from Sharjah to Khor Fakkan; a car is much more useful for the sights.' },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Near the south end of the bay. About 1 hour 15 minutes from Sharjah or Dubai by the Sharjah–Khor Fakkan road (E99) through the mountain tunnels.', transport: 'Intercity buses run from Sharjah to Khor Fakkan; a car is much more useful for the sights.' },
       bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
       dress: 'Modest clothing: shoulders and knees covered.',
       tips: ['The hike to Al Rabi Tower (2–3 hours) starts close by.']
@@ -4729,7 +4729,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'dibba-al-hisn', name: 'Dibba Al Hisn', nativeName: 'دبا الحصن',
       region: 'sharjah', city: 'Dibba Al Hisn', categories: ['heritage', 'coast'],
-      approx: true, coords: [25.6177, 56.2689], wiki: 'https://en.wikipedia.org/wiki/Dibba_Al-Hisn',
+      coords: [25.617744, 56.268933], wiki: 'https://en.wikipedia.org/wiki/Dibba_Al-Hisn',
       tagline: 'A small harbour town with a very long history.',
       overview: [
         'The smallest of the three towns called Dibba has a corniche, a fish market, a man-made island promenade and the remains of its old fort area.',
@@ -4832,7 +4832,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'sheikh-zayed-mosque-ajman', name: 'Sheikh Zayed Mosque, Ajman', nativeName: 'مسجد الشيخ زايد عجمان',
       region: 'ajman', city: 'Ajman', categories: ['religious'], muslimSite: true,
-      approx: true, coords: [25.409, 55.472],
+      coords: [25.416994, 55.489368],
       tagline: 'White marble with blue and gold domes.',
       overview: [
         'One of the largest mosques in Ajman has a white exterior, decorated domes and tall minarets. It is most beautiful when it is lit after sunset.'
@@ -4844,7 +4844,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Painted domes', 'Evening lighting'],
       hours: { summary: 'Open for the five daily prayers', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
-      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Khalifa bin Zayed Street. The map pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Khalifa bin Zayed Street.', transport: 'Taxi or ride-hailing app.' },
       bestTime: 'After sunset', duration: '30 minutes',
       dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
       tips: ['Avoid the Friday noon prayer if you only want to look.']
@@ -5060,7 +5060,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'khor-al-beidah', name: 'Khor Al Beidah Mangroves', nativeName: 'خور البيضاء',
       region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['nature', 'coast'],
-      approx: true, coords: [25.545, 55.62],
+      coords: [25.58772, 55.64298],
       tagline: 'A shallow lagoon full of birds and silence.',
       overview: [
         'Mangroves, mudflats and sandbanks spread between the mainland and the islands. Kayaks and paddle boards can be hired, and thousands of wading birds rest here in winter.'
@@ -5072,7 +5072,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Kayaking', 'Crab plover and flamingos'],
       hours: { summary: 'Open area; trips by booking', details: [], note: '' },
       tickets: { required: 'partial', price: 'Free; kayak hire is paid', how: ['Book with a local water-sports centre.'], links: [] },
-      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Umm Al Quwain is about 40 minutes from Dubai by the E11 or E311. The map pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Umm Al Quwain is about 40 minutes from Dubai by the E11 or E311.', transport: 'A car is needed; there is no useful public transport.' },
       bestTime: 'November – March', duration: '2–3 hours',
       dress: 'Swimwear and a towel. Modest swimwear, including burkinis, is welcome.',
       tips: ['Plan around high tide; at low tide you may have to walk your kayak.']
@@ -5141,7 +5141,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'jais-flight', name: 'Jais Flight Zip Line', nativeName: 'جيس فلايت',
       region: 'ras-al-khaimah', city: 'Jebel Jais', categories: ['entertainment'],
-      approx: true, coords: [25.9365, 56.1412], wiki: 'https://en.wikipedia.org/wiki/Jebel_Jais_Flight',
+      coords: [25.947197, 56.140435], wiki: 'https://en.wikipedia.org/wiki/Jebel_Jais_Flight',
       status: 'closed',
       notice: 'Closed. When Jebel Jais partly reopened on 8 December 2026, the zip lines, the Sky Tour and the Jais Sledder stayed closed and no reopening date had been given.',
       tagline: 'The longest zip line in the world, at rest for now.',
@@ -5204,7 +5204,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-jazirah-al-hamra', name: 'Al Jazirah Al Hamra Heritage Village', nativeName: 'الجزيرة الحمراء',
       region: 'ras-al-khaimah', city: 'Al Jazirah Al Hamra', categories: ['heritage'], featured: true,
-      approx: true, coords: [25.706, 55.799], wiki: 'https://en.wikipedia.org/wiki/Al_Jazirah_Al_Hamra',
+      coords: [25.708357, 55.791418], wiki: 'https://en.wikipedia.org/wiki/Al_Jazirah_Al_Hamra',
       tagline: 'A pearling town that everyone left.',
       overview: [
         'Empty coral-stone houses, a mosque, a fort and a merchant\'s house with a wind tower stand as they were in the 1960s. It is the best-preserved pearling village on the Gulf.',
@@ -5217,7 +5217,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Merchant\'s house with wind tower', 'Old mosque', 'Ras Al Khaimah Art Festival'],
       hours: { summary: 'Open access; visit 8:00 – 18:00 in daylight', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
-      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Off the E11, near Al Hamra Mall. The map pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Off the E11, near Al Hamra Mall.', transport: 'Taxi or ride-hailing app.' },
       bestTime: 'November – March', duration: '1–1.5 hours',
       dress: 'Modest clothing: shoulders and knees covered.',
       tips: ['Do not climb walls or enter unstable houses.', 'Local stories of ghosts add to the atmosphere.']
@@ -5289,7 +5289,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'sheikh-zayed-mosque-ras-al-khaimah', name: 'Sheikh Zayed Mosque, Ras Al Khaimah', nativeName: 'مسجد الشيخ زايد رأس الخيمة',
       region: 'ras-al-khaimah', city: 'Ras Al Khaimah', categories: ['religious'], muslimSite: true,
-      approx: true, coords: [25.7755, 55.94],
+      coords: [25.774235, 55.936249],
       tagline: 'Domes and minarets beside the lagoon.',
       overview: [
         'One of the largest mosques in the emirate stands by the Qawasim Corniche and is a landmark on the waterfront at night.'
@@ -5301,7 +5301,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Reflection in the lagoon'],
       hours: { summary: 'Open for the five daily prayers', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Visit Ras Al Khaimah', url: 'https://visitrasalkhaimah.com/' }] },
-      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Dafan Al Khor, near Al Qawasim Corniche. The map pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      gettingThere: { airport: 'Ras Al Khaimah International (RKT) or Dubai International (DXB)', road: 'Dafan Al Khor, near Al Qawasim Corniche.', transport: 'Taxi or ride-hailing app.' },
       bestTime: 'After sunset', duration: '30 minutes',
       dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
       tips: ['Walk along the corniche afterwards.']
@@ -5816,7 +5816,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'dibba-al-fujairah', name: 'Dibba Al Fujairah Beach & Harbour', nativeName: 'شاطئ وميناء دبا الفجيرة',
       region: 'fujairah', city: 'Dibba Al Fujairah', categories: ['coast', 'heritage'],
-      approx: true, coords: [25.605, 56.285], wiki: 'https://en.wikipedia.org/wiki/Dibba_Al-Fujairah',
+      coords: [25.606791, 56.290024], wiki: 'https://en.wikipedia.org/wiki/Dibba_Al-Fujairah',
       tagline: 'Fishing boats, wide sand and the gate to Musandam.',
       overview: [
         'A quiet beach and a busy small harbour lie beneath the high cliffs of Musandam. Dhow trips go north to bays for swimming and dolphin watching.'
@@ -5828,7 +5828,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Dhow cruises', 'Dibba Fort'],
       hours: { summary: 'Beach always open; Dibba Fort listed 9:00 – 18:00', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Fujairah Tourism', url: 'https://tourism.fujairah.ae/destinations' }] },
-      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'About 1 hour 15 minutes north of Fujairah city. The map pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'About 1 hour 15 minutes north of Fujairah city.', transport: 'A car is needed; there is no useful public transport.' },
       bestTime: 'November – March', duration: 'Half a day',
       dress: 'Swimwear on the beach only; cover up when you leave the sand.',
       tips: ['Boat trips enter Omani waters: bring your passport and ask the operator about permits.']
@@ -5856,7 +5856,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'fujairah-corniche', name: 'Fujairah Corniche & Umbrella Beach', nativeName: 'كورنيش الفجيرة وشاطئ المظلات',
       region: 'fujairah', city: 'Fujairah', categories: ['coast'],
-      approx: true, coords: [25.145, 56.357],
+      coords: [25.146237, 56.355367],
       tagline: 'The city\'s long, easy seafront.',
       overview: [
         'Walking and cycling paths, beach umbrellas, playgrounds and cafés run beside the Gulf of Oman, with tankers waiting on the horizon.'
@@ -5868,7 +5868,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Sunrise over the sea', 'Beach cafés'],
       hours: { summary: 'Always open; swim in daylight', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
-      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'East side of the city. The map pin is approximate.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'East side of the city.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
       bestTime: 'November – March', duration: '1–2 hours',
       dress: 'Swimwear on the beach only; cover up when you leave the sand.',
       tips: ['Come for sunrise, which you cannot see over the sea on the Dubai side.']
@@ -5876,7 +5876,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'fujairah-adventure-park', name: 'Fujairah Adventure Park', nativeName: 'حديقة الفجيرة للمغامرات',
       region: 'fujairah', city: 'Fujairah', categories: ['entertainment', 'nature'],
-      approx: true, coords: [25.145, 56.312],
+      coords: [25.136431, 56.299625],
       tagline: 'Bike trails, climbing and a rope course at the foot of the mountains.',
       overview: [
         'Mountain-bike tracks, a pump track, an action tower, a children\'s zone and hiking routes suit both families and serious riders.'
@@ -5888,7 +5888,7 @@ TG.registerCountry('uae', 'en', {
       highlights: ['Mountain-bike trails', 'Action tower', 'Children\'s zone'],
       hours: { summary: 'About 10:00 – 18:00; later at weekends', details: [], note: 'Sources disagree on hours; check before you go.' },
       tickets: { required: true, price: 'Activity packages from about AED 120–150', how: ['Book online or at the park.'], links: [] },
-      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Madhab area. The map pin is approximate.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Madhab area.', transport: 'Intercity bus E700 from Dubai or the Etihad Rail passenger train to Fujairah, then taxi.' },
       bestTime: 'November – March', duration: '2–4 hours',
       dress: 'Sports clothes and closed shoes.',
       tips: ['Bikes and helmets can be hired.']
