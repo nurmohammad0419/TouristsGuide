@@ -71,6 +71,7 @@ TG.registerCountry('uae', 'en', {
 
   unesco: [
     { name: 'Cultural Sites of Al Ain (Hafit, Hili, Bidaa Bint Saud and Oases Areas)', year: 2011, spot: 'al-ain-oasis' },
+    { name: 'Faya Palaeolandscape', year: 2025, spot: 'mleiha-faya' },
   ],
 
   categories: {
@@ -3730,6 +3731,1010 @@ TG.registerCountry('uae', 'en', {
       bestTime: 'Weekend mornings, November – March', duration: '2 hours',
       dress: 'Casual and comfortable.',
       tips: ['Mornings are best for fresh produce.']
+    },
+    {
+      id: 'mleiha-faya', name: 'Mleiha & the Faya Palaeolandscape', nativeName: 'مليحة ومشهد الفاية',
+      region: 'sharjah', city: 'Mleiha', categories: ['archaeology', 'nature'], unesco: true, featured: true,
+      coords: [25.1264, 55.8575], wiki: 'https://en.wikipedia.org/wiki/Mleiha_Archaeological_Centre',
+      tagline: 'Two hundred thousand years of people, in one stretch of desert.',
+      overview: [
+        'Stone tools at Jebel Faya show that humans lived here more than 200,000 years ago. Nearby are Bronze Age tombs, a pre-Islamic town and a fort, all set among red dunes and rocky ridges.',
+        'The Mleiha Archaeological Centre tells the story clearly and is the starting point for guided drives to Fossil Rock and Camel Rock, sandboarding and stargazing.'
+      ],
+      history: [
+        'Mleiha was a wealthy caravan town from about the 3rd century BC, burying horses with golden bridles beside their owners. The Faya Palaeolandscape was added to the UNESCO World Heritage List in July 2025.'
+      ],
+      religious: null,
+      highlights: ['Archaeological Centre built around a 4,000-year-old tomb', 'Fossil Rock and Camel Rock', 'Stargazing nights'],
+      hours: { summary: 'Sunday – Wednesday 9:00 – 19:00; Thursday – Saturday 9:00 – 21:00', details: [], note: '' },
+      tickets: { required: true, price: 'Museum about AED 25 adults, AED 15 children; tours cost more', how: ['Book on Discover Shurooq or call 06 802 1111.'], links: [{ label: 'Mleiha National Park', url: 'https://discovermleiha.ae/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'About 45–50 minutes from Sharjah city or Dubai by the E55 or E611.', transport: 'Car, or a transfer arranged with the centre.' },
+      bestTime: 'Late afternoon into the evening, November – March', duration: '3–5 hours',
+      dress: 'Light, loose clothing, closed shoes, hat and sunscreen. Bring a warm layer for winter evenings.',
+      tips: ['Book the sunset or stargazing tour a few days ahead.', 'Do not collect fossils or stones.']
+    },
+    {
+      id: 'heart-of-sharjah', name: 'Heart of Sharjah', nativeName: 'قلب الشارقة',
+      region: 'sharjah', city: 'Sharjah', categories: ['heritage'], featured: true,
+      coords: [25.3596, 55.3848], wiki: 'https://en.wikipedia.org/wiki/Heart_of_Sharjah',
+      tagline: 'The largest heritage restoration project in the region.',
+      overview: [
+        'Old coral-stone houses, souqs, mosques and the ruler\'s fort are being brought back to how they looked around the middle of the 20th century, before oil.',
+        'Several museums, art spaces and cafés are within a few minutes\' walk of each other.'
+      ],
+      history: [
+        'The long-term plan began in 2010 and works street by street. It is on the UAE\'s tentative list for UNESCO World Heritage.'
+      ],
+      religious: null,
+      highlights: ['Restored lanes and wind towers', 'Sharjah Heritage Days festival', 'Art Foundation galleries'],
+      hours: { summary: 'Streets always open; museums keep their own hours', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Corniche Street, next to Al Mureijah and Al Shuwaiheen.', transport: 'Intercity buses from Dubai stop at Al Jubail station, about 10 minutes away on foot.' },
+      bestTime: 'November – March', duration: 'Half a day',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Sharjah has a dress code: cover shoulders and knees in public.', 'Alcohol is not sold in the emirate.']
+    },
+    {
+      id: 'al-hisn-sharjah-fort', name: 'Al Hisn (Sharjah Fort)', nativeName: 'حصن الشارقة',
+      region: 'sharjah', city: 'Sharjah', categories: ['heritage', 'museums'],
+      coords: [25.3586, 55.3864], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Fort',
+      tagline: 'The ruler\'s fort, rebuilt stone by stone.',
+      overview: [
+        'A square fort of coral stone stands alone among bank towers. Its rooms show the ruling family\'s life, the old prison, weapons and films of the city as it was.'
+      ],
+      history: [
+        'The fort was built in 1823 as the home of the ruling Al Qasimi family. Much of it was pulled down in 1969–70; Sheikh Sultan bin Muhammad Al Qasimi stopped the work and later rebuilt it from his own notes and photographs. It opened as a museum in 1997 and again, after restoration, in 2015.'
+      ],
+      religious: null,
+      highlights: ['Al Mahalusa tower', 'Ruler\'s rooms', 'Archive films'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
+      tickets: { required: true, price: 'AED 10 adults, AED 5 children aged 2–12', how: ['Buy at the door. A Heritage Joint Ticket (AED 20) covers the old-town museums.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Heart of Sharjah, near the Corniche. Free museum parking.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Buy the joint ticket here first.']
+    },
+    {
+      id: 'bait-al-naboodah', name: 'Bait Al Naboodah', nativeName: 'بيت النابودة',
+      region: 'sharjah', city: 'Sharjah', categories: ['heritage', 'museums'],
+      coords: [25.358, 55.3843], wiki: 'https://en.wikipedia.org/wiki/Bait_Al_Naboodah',
+      tagline: 'A pearl merchant\'s home with columns of teak.',
+      overview: [
+        'Two floors of rooms surround a wide courtyard with carved plaster, painted ceilings and Greek-style wooden columns. Displays explain family life and the pearl trade.'
+      ],
+      history: [
+        'Built around 1845, it belonged to Obaid bin Eissa Al Shamsi, known as Al Naboodah, who traded pearls with India, Africa and France. It opened to visitors in 1995 and again after restoration in 2018.'
+      ],
+      religious: null,
+      highlights: ['Teak columns', 'Wind scoops in the walls'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
+      tickets: { required: true, price: 'AED 10 adults, AED 5 children aged 2–12', how: ['Buy at the door. A Heritage Joint Ticket (AED 20) covers the old-town museums.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Heart of Sharjah, near the Corniche. Free museum parking.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '30–45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Across the lane from Souq Al Arsah.']
+    },
+    {
+      id: 'sharjah-museum-islamic-civilization', name: 'Sharjah Museum of Islamic Civilization', nativeName: 'متحف الشارقة للحضارة الإسلامية',
+      region: 'sharjah', city: 'Sharjah', categories: ['museums', 'religious'], featured: true,
+      coords: [25.3649, 55.3893], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Museum_of_Islamic_Civilization',
+      tagline: 'Fourteen centuries of faith, science and art under a golden dome.',
+      overview: [
+        'More than 5,000 objects fill a grand former souq on the waterfront. One floor explains Islam and the Hajj and displays a piece of the Kaaba\'s covering; another shows astronomy, medicine and engineering; upstairs is Islamic art.',
+        'Look up inside the central dome: it is covered with a mosaic of the zodiac and night sky.'
+      ],
+      history: [
+        'The building opened as Souq Al Majarrah in 1987 and became this museum in June 2008.'
+      ],
+      religious: ['The Islamic Faith gallery explains the Five Pillars, the Qur\'an and the pilgrimage to Makkah in simple words.'],
+      highlights: ['Part of the Kaaba covering', 'Working models of historic inventions', 'Night-sky dome'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'In Ramadan it opens in the morning and again from 21:00, and entry is free.' },
+      tickets: { required: true, price: 'AED 10 adults, AED 5 children aged 2–12', how: ['Buy at the door.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Corniche Street, Al Majarrah.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The exhibition "Entwined Legacies", with the Shanghai Museum, runs until 9 May 2027.']
+    },
+    {
+      id: 'sharjah-art-museum', name: 'Sharjah Art Museum', nativeName: 'متحف الشارقة للفنون',
+      region: 'sharjah', city: 'Sharjah', categories: ['museums'],
+      coords: [25.3613, 55.3873], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Art_Museum',
+      tagline: 'Modern Arab painting, free for everyone.',
+      overview: [
+        'The permanent collection of modern and contemporary Arab art includes work by Abdulqader Al Rais, Louay Kayali and Faiq Hassan. Large temporary shows change through the year.',
+        'The museum is one of the main venues of the Sharjah Biennial.'
+      ],
+      history: [
+        'It opened in April 1997 beside the old quarter and reopened in December 2026 after a closure.'
+      ],
+      religious: null,
+      highlights: ['Modern Arab masters', 'Art library'],
+      hours: { summary: 'Saturday – Thursday 9:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 9:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Shuwaiheen, off Corniche Street.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Sharjah Art Foundation\'s galleries in Al Mureijah are a short walk away and also free.']
+    },
+    {
+      id: 'sharjah-calligraphy-museum', name: 'Sharjah Calligraphy Museum', nativeName: 'متحف الشارقة للخط',
+      region: 'sharjah', city: 'Sharjah', categories: ['museums'],
+      coords: [25.3578, 55.3845], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Calligraphy_Museum',
+      tagline: 'Arabic letters turned into art.',
+      overview: [
+        'Works in ink, wood and paint by calligraphers from the Arab world, Iran, Türkiye and beyond show how far one alphabet can be stretched.'
+      ],
+      history: [
+        'It opened in June 2002 in the old house of Hamad Al Midfa.'
+      ],
+      religious: null,
+      highlights: ['Classic and modern scripts', 'Hands-on activities for children'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
+      tickets: { required: 'partial', price: 'AED 10, or free when the museum announces it', how: ['Ask at the desk.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Heart of Sharjah, near the Corniche. Free museum parking.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '30 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Easy to combine with Bait Al Naboodah next door.']
+    },
+    {
+      id: 'sharjah-heritage-museum', name: 'Sharjah Heritage Museum', nativeName: 'متحف الشارقة للتراث',
+      region: 'sharjah', city: 'Sharjah', categories: ['museums', 'heritage'],
+      coords: [25.3576, 55.3847], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Heritage_Museum',
+      status: 'closed',
+      notice: 'Closed until further notice according to the Sharjah Museums Authority (checked November 2026). No reopening date has been given.',
+      tagline: 'Emirati customs, from weddings to folk medicine.',
+      overview: [
+        'When open, its galleries show clothes, jewellery, games, stories and beliefs from the coast, the desert and the mountains.'
+      ],
+      history: [
+        'It is one of the group of house-museums in the old quarter and moved to its present building in 2012.'
+      ],
+      religious: null,
+      highlights: ['Traditional dress and jewellery'],
+      hours: { summary: 'Closed until further notice', details: [], note: '' },
+      tickets: { required: false, price: 'Closed at present', how: ['See Bait Al Naboodah instead.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Heart of Sharjah, near the Corniche. Free museum parking.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '30 minutes when open',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The Heritage Joint Ticket is still valid for the other old-town museums.']
+    },
+    {
+      id: 'al-qasimia-school-museum', name: 'Al Qasimia School – Museum of Education', nativeName: 'المدرسة القاسمية - متحف التعليم',
+      region: 'sharjah', city: 'Sharjah', categories: ['museums', 'heritage'],
+      approx: true, coords: [25.3582, 55.3858],
+      tagline: 'Where formal schooling in Sharjah began.',
+      overview: [
+        'Old desks, books, photographs and the voices of former pupils bring back the first formal school in the emirate.'
+      ],
+      history: [
+        'The restored school opened as Sharjah\'s newest museum on 29 January 2025.'
+      ],
+      religious: null,
+      highlights: ['Restored classrooms', 'Pupils\' memories'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
+      tickets: { required: true, price: 'AED 10 adults, AED 5 children aged 2–12', how: ['Buy at the door. A Heritage Joint Ticket (AED 20) covers the old-town museums.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Heart of Sharjah, near the Corniche. Free museum parking.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '30 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Covered by the Heritage Joint Ticket. The map pin is approximate.']
+    },
+    {
+      id: 'souq-al-arsah', name: 'Souq Al Arsah', nativeName: 'سوق العرصة',
+      region: 'sharjah', city: 'Sharjah', categories: ['shopping', 'heritage'],
+      coords: [25.3585, 55.3837], wiki: 'https://en.wikipedia.org/wiki/Souq_Al_Arsah',
+      tagline: 'One of the oldest markets in the Emirates.',
+      overview: [
+        'Under a palm-frond roof, small shops with old wooden doors sell antiques, silver, coffee pots, daggers, pashminas and souvenirs.',
+        'It is quiet and relaxed, and there is a traditional coffee house for a rest.'
+      ],
+      history: [
+        'Camel caravans once unloaded in the open space (arsah) here, and goods were traded with Iran and India. The souq was restored in the 1990s.'
+      ],
+      religious: null,
+      highlights: ['Antiques and Bedouin silver', 'Old coffee house'],
+      hours: { summary: 'Usually 9:00 – 13:00 and 16:30 – 21:00; Friday evening only', details: [], note: 'Individual shops vary.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Heart of Sharjah, near the Corniche. Free museum parking.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Ask the age of an "antique"; many pieces are new. Bargain politely.']
+    },
+    {
+      id: 'sharjah-archaeology-museum', name: 'Sharjah Archaeology Museum', nativeName: 'متحف الشارقة للآثار',
+      region: 'sharjah', city: 'Sharjah', categories: ['museums', 'archaeology'],
+      coords: [25.3481, 55.4239], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Archaeology_Museum',
+      tagline: 'The golden bridle of Mleiha and far more.',
+      overview: [
+        'Finds from digs across the emirate are laid out in order, from Stone Age tools to the coming of Islam. The gold horse bridle from Mleiha is the star.',
+        'Models and films make it easy to follow, even for children.'
+      ],
+      history: [
+        'It opened in 1993 and moved here in May 1997. Excavations in Sharjah have been going on since 1973.'
+      ],
+      religious: null,
+      highlights: ['Gold bridle from Mleiha', 'Early South Arabian inscriptions', 'Little Archaeologist hall for children'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
+      tickets: { required: true, price: 'AED 10 adults, AED 5 children; AED 25 with the Science Museum', how: ['Buy at the door.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Rashid bin Saqr Al Qasimi Street, Al Abar, near Cultural Square.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1–1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['See it before you visit Mleiha.']
+    },
+    {
+      id: 'sharjah-science-museum', name: 'Sharjah Science Museum', nativeName: 'متحف الشارقة العلمي',
+      region: 'sharjah', city: 'Sharjah', categories: ['museums', 'entertainment'],
+      coords: [25.3496, 55.4249], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Science_Museum',
+      tagline: 'Push, pull and see what happens.',
+      overview: [
+        'Around fifty hands-on exhibits explain electricity, sound, movement and the human body, with live demonstrations and a small planetarium.'
+      ],
+      history: [
+        'It opened in 1996 next to the Archaeology Museum.'
+      ],
+      religious: null,
+      highlights: ['Live science shows', 'Interactive exhibits'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
+      tickets: { required: true, price: 'AED 25 adults, AED 15 children, joint with the Archaeology Museum', how: ['Buy at the door.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Abar, near Cultural Square.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Ask for the times of the demonstrations when you arrive.']
+    },
+    {
+      id: 'sharjah-aquarium-maritime-museum', name: 'Sharjah Aquarium & Maritime Museum', nativeName: 'مربى الشارقة للأحياء المائية والمتحف البحري',
+      region: 'sharjah', city: 'Al Khan', categories: ['museums', 'nature'], featured: true,
+      coords: [25.3307, 55.3586], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Aquarium',
+      tagline: 'Local sea life next door to the dhows that crossed it.',
+      overview: [
+        'The aquarium has 21 tanks with about a hundred species from the Gulf and the Gulf of Oman, including reef sharks, rays, seahorses and clownfish. It also nurses injured sea turtles.',
+        'The Maritime Museum beside it displays real wooden dhows, pearl divers\' tools and natural Gulf pearls.'
+      ],
+      history: [
+        'The aquarium opened in June 2008. The Maritime Museum began in the old quarter in 2003 and moved here in June 2009.'
+      ],
+      religious: null,
+      highlights: ['Walk-through tunnel', 'Shark feeding on some days', 'Traditional dhows', 'Gulf pearls'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Friday and Sunday hours differ between official pages; call +971 6 528 5288.' },
+      tickets: { required: true, price: 'Joint ticket AED 25 adults, AED 15 children; Maritime Museum alone AED 10', how: ['Buy at the door.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Meena Street, Al Khan.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Al Khan beach and Al Qasba are a short drive away.']
+    },
+    {
+      id: 'al-mahatta-museum', name: 'Al Mahatta Museum', nativeName: 'متحف المحطة',
+      region: 'sharjah', city: 'Sharjah', categories: ['museums', 'heritage'],
+      coords: [25.3459, 55.3959], wiki: 'https://en.wikipedia.org/wiki/Al_Mahatta_Museum',
+      status: 'closed',
+      notice: 'Closed until further notice according to the Sharjah Museums Authority (checked November 2026). No reopening date has been given.',
+      tagline: 'The first airport in the Emirates.',
+      overview: [
+        'The old airfield terminal, with its tower and hangar, holds early aeroplanes and explains how passengers stopped here on the way from London to India.'
+      ],
+      history: [
+        'Imperial Airways opened the airfield in 1932 with a fort-like rest house for its passengers. It worked until 1977; the main road beside it was once the runway.'
+      ],
+      religious: null,
+      highlights: ['Historic aircraft', '1930s rest house'],
+      hours: { summary: 'Closed until further notice', details: [], note: '' },
+      tickets: { required: false, price: 'Closed at present', how: ['Check the Museums Authority website.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'King Abdul Aziz Street, Al Qasimia.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour when open',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The building can still be seen from the street.']
+    },
+    {
+      id: 'sharjah-discovery-centre', name: 'Sharjah Discovery Centre', nativeName: 'مركز الاستكشاف بالشارقة',
+      region: 'sharjah', city: 'Airport Road', categories: ['museums', 'entertainment'],
+      approx: true, coords: [25.3172, 55.5235],
+      status: 'closed',
+      notice: 'Closed until further notice according to the Sharjah Museums Authority (checked November 2026). No reopening date has been given.',
+      tagline: 'Learning through play, for children aged 3 to 12.',
+      overview: [
+        'When open, children can drive small cars on a road, build a house, play with water and present the news in a TV studio.'
+      ],
+      history: [
+        'It opened in March 1999.'
+      ],
+      religious: null,
+      highlights: ['Drive Town', 'Water World'],
+      hours: { summary: 'Closed until further notice', details: [], note: '' },
+      tickets: { required: false, price: 'Closed at present', how: ['Check the Museums Authority website.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Dhaid Road, near Sharjah International Airport. The pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours when open',
+      dress: 'Casual and comfortable.',
+      tips: ['Take children to the Science Museum or the aquarium instead.']
+    },
+    {
+      id: 'sharjah-classic-cars-museum', name: 'Sharjah Classic Cars Museum', nativeName: 'متحف الشارقة للسيارات القديمة',
+      region: 'sharjah', city: 'Airport Road', categories: ['museums'],
+      coords: [25.318, 55.5258], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Classic_Car_Museum',
+      tagline: 'A hundred motor cars from the age of chrome.',
+      overview: [
+        'About a hundred cars, from the 1910s to the 1980s, shine in one big hall: Rolls-Royces, Mercedes, American cruisers and a few that belonged to the ruling family.'
+      ],
+      history: [
+        'It opened in 2008 beside the old-car club near the airport.'
+      ],
+      religious: null,
+      highlights: ['1934 Rolls-Royce Phantom', 'Cars from every decade of the 20th century'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'It was closed for maintenance for part of 2025; call before a special trip.' },
+      tickets: { required: true, price: 'About AED 10 adults, AED 5 children', how: ['Buy at the door.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Dhaid Road, next to Sharjah International Airport.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Casual and comfortable.',
+      tips: ['A good stop on the way to the Desert Park.']
+    },
+    {
+      id: 'house-of-wisdom-sharjah', name: 'House of Wisdom', nativeName: 'بيت الحكمة',
+      region: 'sharjah', city: 'University City', categories: ['museums', 'modern'],
+      approx: true, coords: [25.3172, 55.4895], wiki: 'https://en.wikipedia.org/wiki/House_of_Wisdom_(Sharjah)',
+      tagline: 'A floating roof over a library of the future.',
+      overview: [
+        'A huge flat roof seems to hover over a glass library with more than 300,000 books, quiet courtyards, a café and a machine that prints and binds a book while you wait.',
+        'Outside stands The Scroll, a tall spiral sculpture by Gerry Judah.'
+      ],
+      history: [
+        'Designed by Foster + Partners, it opened in December 2020 to mark Sharjah\'s year as UNESCO World Book Capital in 2019. The name recalls the great library of Baghdad.'
+      ],
+      religious: null,
+      highlights: ['The Scroll sculpture', 'Reading rooms around courtyards'],
+      hours: { summary: 'About Monday – Thursday 8:00 – 20:00; Saturday – Sunday 10:00 – 19:00', details: [], note: 'Hours differ between sources and Friday opening is unclear. Call +971 6 594 0000.' },
+      tickets: { required: false, price: 'Free', how: ['Some services need a membership.'], links: [{ label: 'Official site', url: 'https://houseofwisdom.ae/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Near Sharjah International Airport. The pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Late afternoon light', duration: '1 hour',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The café is a calm place to work.']
+    },
+    {
+      id: 'sharjah-planetarium', name: 'Sharjah Planetarium & Astronomy Academy', nativeName: 'أكاديمية الشارقة لعلوم وتكنولوجيا الفضاء والفلك',
+      region: 'sharjah', city: 'University City', categories: ['museums', 'entertainment'],
+      coords: [25.285, 55.4608], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Academy_for_Astronomy,_Space_Sciences_and_Technology',
+      tagline: 'One of the largest planetariums in the region.',
+      overview: [
+        'Shows on a giant dome take you through the planets and stars. Around it are exhibits on space and a garden about the cosmos and the Qur\'an, and there is an observatory.'
+      ],
+      history: [
+        'The centre opened in 2015 as part of the University of Sharjah.'
+      ],
+      religious: null,
+      highlights: ['Dome shows', 'Public observing nights'],
+      hours: { summary: 'Shows Monday – Thursday and Saturday at set times', details: [], note: 'Show times change; check the university page.' },
+      tickets: { required: true, price: 'About AED 20 adults, AED 10 children aged 4–12 (older listing)', how: ['Book on the University of Sharjah website.'], links: [{ label: 'Show times and booking', url: 'https://www.sharjah.ac.ae/Saasst/Planetarium-Showtime-Booking' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'University City.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5–2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Children under four are not admitted to shows.']
+    },
+    {
+      id: 'sharjah-mosque', name: 'Sharjah Mosque', nativeName: 'مسجد الشارقة',
+      region: 'sharjah', city: 'Al Tay', categories: ['religious'], muslimSite: true, featured: true,
+      coords: [25.241, 55.5705], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Mosque',
+      tagline: 'The largest mosque in the emirate, white against the desert.',
+      overview: [
+        'Domes, minarets and gardens spread over a huge site beside the Emirates Road. The complex can hold about 25,000 worshippers with its courtyards and gardens.',
+        'Visitors have their own gates, walkways, a small museum, a shop and a café with a view of the mosque.'
+      ],
+      history: [
+        'Work began in 2014 and Sheikh Sultan bin Muhammad Al Qasimi opened the mosque in May 2019.'
+      ],
+      religious: ['An active mosque. Muslims may join all prayers; visitors of other faiths are welcome in the visitor areas outside prayer times.'],
+      highlights: ['Central dome 45 metres high', 'Gold and stone calligraphy', 'Night lighting'],
+      hours: { summary: 'Open daily for prayer; visiting times outside prayers', details: [], note: 'We could not confirm a current tour timetable.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Junction of Emirates Road (E611) and Mleiha Road.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'Sunset', duration: '1 hour',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['It is on the way from Sharjah or Dubai to Mleiha.']
+    },
+    {
+      id: 'al-noor-mosque-sharjah', name: 'Al Noor Mosque', nativeName: 'مسجد النور',
+      region: 'sharjah', city: 'Al Majaz', categories: ['religious'], muslimSite: true,
+      coords: [25.3348, 55.3871], wiki: 'https://en.wikipedia.org/wiki/Al_Noor_Mosque_(Sharjah)',
+      tagline: 'Ottoman domes mirrored in Khalid Lagoon.',
+      overview: [
+        'Thirty-four domes rise in steps above the lagoon in the Turkish Ottoman style. In February, during the Sharjah Light Festival, the whole mosque becomes a screen of colour.'
+      ],
+      history: [
+        'It opened in 2005 and was the first mosque in Sharjah to offer regular visits for non-Muslims.'
+      ],
+      religious: ['An active mosque with room for about 1,800 worshippers.'],
+      highlights: ['Cascade of domes', 'Reflection in the lagoon'],
+      hours: { summary: 'Guided visits for non-Muslims at 10:00, usually Monday and Thursday', details: [], note: 'Days differ between sources; ask the Sharjah Centre for Cultural Communication.' },
+      tickets: { required: false, price: 'Free', how: ['Arrive 10 minutes early.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Buhaira Corniche, Al Majaz.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['Walk along the lagoon to Al Noor Island afterwards.']
+    },
+    {
+      id: 'king-faisal-mosque-sharjah', name: 'King Faisal Mosque', nativeName: 'مسجد الملك فيصل',
+      region: 'sharjah', city: 'Al Soor', categories: ['religious'], muslimSite: true,
+      coords: [25.3495, 55.3873], wiki: 'https://en.wikipedia.org/wiki/King_Faisal_Mosque,_Sharjah',
+      tagline: 'A gift from Saudi Arabia in the heart of the city.',
+      overview: [
+        'Its two slim minarets and wide prayer hall overlook Al Ittihad Square. Before Sharjah Mosque was built, it was the largest in the emirate, with room for about 16,000 people.'
+      ],
+      history: [
+        'It opened in 1987 and is named after King Faisal of Saudi Arabia, who is remembered for his support of the emirate.'
+      ],
+      religious: ['An active Friday mosque, open to Muslims for all prayers.'],
+      highlights: ['Large prayer hall', 'Islamic library'],
+      hours: { summary: 'Open for the five daily prayers', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'King Faisal Street, Al Ittihad Square.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '20–30 minutes',
+      dress: 'Modest: long, loose clothing covering arms and legs. Women also cover their hair. Shoes come off before the prayer hall.',
+      tips: ['The Blue Souk is a few minutes\' walk away.']
+    },
+    {
+      id: 'al-noor-island', name: 'Al Noor Island', nativeName: 'جزيرة النور',
+      region: 'sharjah', city: 'Al Majaz', categories: ['nature', 'entertainment'], featured: true,
+      coords: [25.3342, 55.3848], wiki: 'https://en.wikipedia.org/wiki/Al_Noor_Island',
+      tagline: 'Butterflies, sculpture and lights on a small green island.',
+      overview: [
+        'A footbridge leads to an island garden in Khalid Lagoon with sculptures, a literature pavilion and thousands of plants. The golden butterfly house has hundreds of tropical butterflies.',
+        'After dark the paths and trees are lit in changing colours.'
+      ],
+      history: [
+        'The island was landscaped and opened to visitors in 2015.'
+      ],
+      religious: null,
+      highlights: ['Butterfly House', 'Evening lights', 'Torus sculpture'],
+      hours: { summary: 'Daily 9:00 – 23:00 or later; Butterfly House until 18:00', details: [], note: '' },
+      tickets: { required: true, price: 'About AED 35 for the island, AED 50 with the Butterfly House', how: ['Buy at the bridge or online; prices are from resellers.'], links: [{ label: 'Official site', url: 'https://www.alnoorisland.ae/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Khalid Lagoon, Buhaira Corniche.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'An hour before sunset', duration: '1.5–2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Go before 18:00 to see the butterflies, then stay for the lights.']
+    },
+    {
+      id: 'al-majaz-waterfront', name: 'Al Majaz Waterfront', nativeName: 'واجهة المجاز المائية',
+      region: 'sharjah', city: 'Al Majaz', categories: ['entertainment', 'nature'],
+      approx: true, coords: [25.3272, 55.3862], wiki: 'https://en.wikipedia.org/wiki/Al_Majaz_Waterfront',
+      tagline: 'Sharjah\'s favourite evening out, beside a musical fountain.',
+      overview: [
+        'Restaurants, lawns, a mini-golf course, a children\'s splash park and a train line the edge of Khalid Lagoon. The fountain shoots water 100 metres high in evening shows.'
+      ],
+      history: [
+        'The park was rebuilt as a family waterfront in 2011–2012. An amphitheatre on a small island nearby opened in 2014.'
+      ],
+      religious: null,
+      highlights: ['Sharjah Fountain shows', 'Family restaurants', 'Splash park in warm months'],
+      hours: { summary: 'Always open; shows and restaurants in the evening', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Jamal Abdul Nasser Street, Khalid Lagoon.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['It hosts one of the main New Year fireworks in Sharjah.']
+    },
+    {
+      id: 'al-qasba', name: 'Al Qasba', nativeName: 'القصباء',
+      region: 'sharjah', city: 'Al Khan', categories: ['entertainment'],
+      coords: [25.3228, 55.3767], wiki: 'https://en.wikipedia.org/wiki/Al_Qasba',
+      tagline: 'A quiet canal with cafés and boat rides.',
+      overview: [
+        'Cafés, play areas and an art centre line a canal about one kilometre long that joins Khalid and Al Khan lagoons. Small boats take visitors along the water in the evening.'
+      ],
+      history: [
+        'The canal was dug and opened in the early 2000s. The big wheel that once stood here has moved to Al Montazah Parks.'
+      ],
+      religious: null,
+      highlights: ['Canal boats', 'Maraya Art Centre'],
+      hours: { summary: 'Always open; busiest from late afternoon', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Taawun Street area, near the Dubai border.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '1 hour',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Good for a calm dinner with children.']
+    },
+    {
+      id: 'al-montazah-parks', name: 'Al Montazah Parks', nativeName: 'حدائق المنتزه',
+      region: 'sharjah', city: 'Al Majaz', categories: ['entertainment'],
+      coords: [25.343, 55.3804], wiki: 'https://en.wikipedia.org/wiki/Al_Montazah_Amusement_and_Water_Park',
+      tagline: 'Rides, slides and the Eye of the Emirates wheel.',
+      overview: [
+        'A family amusement park and a small water park called Pearls Kingdom share an island in Khalid Lagoon, with gentle rides and good value for younger children.'
+      ],
+      history: [
+        'The park, once called Al Jazeera Park, was rebuilt and reopened under its new name in the 2010s.'
+      ],
+      religious: null,
+      highlights: ['Pearls Kingdom water park', 'Eye of the Emirates wheel'],
+      hours: { summary: 'Usually afternoons and evenings; water park in daytime', details: [], note: 'Hours change by season and some days are for women only. Check first.' },
+      tickets: { required: true, price: 'Price depends on day and age', how: ['Check the park\'s site for current offers.'], links: [{ label: 'Official site', url: 'https://www.almontazah.ae/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Arouba Street, Al Majaz.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '3–4 hours',
+      dress: 'Modest swimwear in the water park.',
+      tips: ['Older children may prefer the bigger parks in Dubai.']
+    },
+    {
+      id: 'al-heera-beach', name: 'Al Heera Beach', nativeName: 'شاطئ الحيرة',
+      region: 'sharjah', city: 'Al Heera', categories: ['coast'],
+      approx: true, coords: [25.3915, 55.4175],
+      tagline: 'Sharjah\'s remade seafront, long and family-friendly.',
+      overview: [
+        'Three and a half kilometres of beach with a walking and cycling path, restaurants, sports courts and play areas.'
+      ],
+      history: [
+        'The old shore of the Al Heera district, once home to poets and pearl divers, was redeveloped and opened in 2022–2023.'
+      ],
+      religious: null,
+      highlights: ['Cycling track', 'Beach cafés'],
+      hours: { summary: 'Always open; swim in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Sultan Al Awal Street, towards Ajman. The pin is approximate.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'November – March', duration: '2–3 hours',
+      dress: 'Modest swimwear; bikinis are not allowed on public beaches in Sharjah.',
+      tips: ['Come at sunset, when it is liveliest.']
+    },
+    {
+      id: 'wasit-wetland-centre', name: 'Wasit Wetland Centre', nativeName: 'مركز واسط للأراضي الرطبة',
+      region: 'sharjah', city: 'Wasit', categories: ['nature'],
+      coords: [25.366, 55.464], wiki: 'https://en.wikipedia.org/wiki/Wasit_Nature_Reserve',
+      tagline: 'Herons and flamingos behind glass in the middle of town.',
+      overview: [
+        'A former rubbish dump has become a wetland where hundreds of species of birds have been recorded. The low building, half underground, has long windows onto the aviaries and hides over the lakes.'
+      ],
+      history: [
+        'Sharjah cleaned and replanted the site and opened the centre in 2015. Its architecture won an Aga Khan Award in 2019.'
+      ],
+      religious: null,
+      highlights: ['Aviaries seen from a glass gallery', 'Bird hides'],
+      hours: { summary: 'Daily except Tuesday; hours vary by season', details: [], note: 'We could not confirm the current timetable. Check with the environment authority (EPAA).' },
+      tickets: { required: true, price: 'Small entry fee, about AED 15 adults', how: ['Pay at the desk.'], links: [{ label: 'Sharjah EPAA', url: 'https://epaa.shj.ae/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Ramtha, off Sheikh Mohammed bin Zayed Road.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Winter mornings', duration: '1–1.5 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Bring binoculars from November to March.']
+    },
+    {
+      id: 'sharjah-desert-park', name: 'Sharjah Desert Park & Arabia\'s Wildlife Centre', nativeName: 'منتزه الصحراء بالشارقة',
+      region: 'sharjah', city: 'Al Batayih', categories: ['nature', 'museums'], featured: true,
+      coords: [25.2836, 55.6966], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Desert_Park',
+      tagline: 'Meet the animals of Arabia, leopard included.',
+      overview: [
+        'Arabia\'s Wildlife Centre keeps more than 100 species native to the peninsula in indoor and outdoor areas, among them the very rare Arabian leopard, wolves, baboons, snakes and desert foxes.',
+        'One ticket also covers a natural history and botanical museum and a children\'s farm.'
+      ],
+      history: [
+        'The museum opened in 1995 and the wildlife centre in 1999. Its breeding programmes help to save endangered Arabian species.'
+      ],
+      religious: null,
+      highlights: ['Arabian leopards', 'Night-animal hall', 'Children\'s farm'],
+      hours: { summary: 'Saturday – Wednesday 9:00 – 17:30; Thursday from 11:00; Friday from 14:00; closed Tuesday', details: [], note: 'Hours are from recent visitor guides; confirm with EPAA.' },
+      tickets: { required: true, price: 'AED 15 adults, AED 5 aged 12–16; under 12s free', how: ['Pay at the gate; carry cash.'], links: [{ label: 'Sharjah EPAA', url: 'https://epaa.shj.ae/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Dhaid Road (E88), interchange 9, about 25 minutes from Sharjah.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '3 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['It is mostly indoors, so it works on hot days.']
+    },
+    {
+      id: 'sharjah-safari', name: 'Sharjah Safari', nativeName: 'سفاري الشارقة',
+      region: 'sharjah', city: 'Al Dhaid', categories: ['nature', 'entertainment'], featured: true,
+      coords: [25.2339, 55.9535], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Safari',
+      tagline: 'The largest safari park outside Africa.',
+      overview: [
+        'Eight square kilometres of planted savannah hold rhinos, giraffes, elephants, lions and more, arranged by African region. Guides drive you through in buses or private vehicles.',
+        'The basic ticket covers only a walk in the first area, so choose Silver or Gold to see the big animals.'
+      ],
+      history: [
+        'It opened in February 2022 in Al Bridi reserve, where thousands of African trees were planted.'
+      ],
+      religious: null,
+      highlights: ['White and black rhinos', 'Guided drives through African landscapes'],
+      hours: { summary: 'Season only (since 21 September 2026): daily 8:30 – 18:00', details: [], note: 'Closed in summer. The last safari drives leave in the early afternoon.' },
+      tickets: { required: true, price: 'From AED 40 (walk), AED 120 (Silver) and AED 275 (Gold); children less', how: ['Prices are from the last published list; check when booking.'], links: [{ label: 'Official site', url: 'https://sharjahsafari.ae/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Near Al Dhaid, about 45 minutes from Sharjah by the E88.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'Morning, November – March', duration: '4–5 hours',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Arrive before 11:00 to be sure of a safari drive.']
+    },
+    {
+      id: 'buhais-geology-park', name: 'Buhais Geology Park', nativeName: 'حديقة جبل بحيص الجيولوجية',
+      region: 'sharjah', city: 'Al Madam', categories: ['museums', 'nature', 'archaeology'],
+      coords: [25.0194, 55.7968], wiki: 'https://en.wikipedia.org/wiki/Buhais_Geology_Park',
+      tagline: 'Sea urchin-shaped domes on a 65-million-year-old seabed.',
+      overview: [
+        'Five shiny round pavilions, inspired by fossil sea urchins, explain how the mountains rose from the sea floor. A short walk outside passes real fossils and ancient graves.'
+      ],
+      history: [
+        'It opened in January 2020. The hill beside it has one of the oldest burial grounds in the country, used from the Stone Age.'
+      ],
+      religious: null,
+      highlights: ['Fossils in the rock', '3D film about the region\'s geology'],
+      hours: { summary: 'Daily except Monday or Tuesday; hours vary', details: [], note: 'We could not confirm the current closing day. Check with EPAA before driving out.' },
+      tickets: { required: true, price: 'Small entry fee, about AED 15 adults', how: ['Pay at the desk.'], links: [{ label: 'Sharjah EPAA', url: 'https://epaa.shj.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'E55, between Mleiha and Al Madam, about 50 minutes from Sharjah or Dubai.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1–1.5 hours',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Combine it with Mleiha, 15 minutes north.']
+    },
+    {
+      id: 'rain-room-sharjah', name: 'Rain Room', nativeName: 'غرفة المطر',
+      region: 'sharjah', city: 'Al Majarrah', categories: ['museums', 'entertainment'], featured: true,
+      coords: [25.3656, 55.3931], wiki: 'https://en.wikipedia.org/wiki/Rain_Room',
+      tagline: 'Walk through a downpour and stay dry.',
+      overview: [
+        'Sensors stop the falling water wherever you stand, so you move through a dark room of rain without getting wet. It is a work of art by the group Random International.'
+      ],
+      history: [
+        'After shows in London, New York and Shanghai, it found its first permanent home here in 2018, run by the Sharjah Art Foundation.'
+      ],
+      religious: null,
+      highlights: ['Timed visits in small groups'],
+      hours: { summary: 'Saturday – Thursday 9:00 – 21:00; Friday 16:00 – 22:00', details: [], note: 'Check for maintenance days when you book.' },
+      tickets: { required: true, price: 'AED 25 adults, AED 15 students', how: ['Book a time online; weekends sell out.'], links: [{ label: 'Sharjah Art Foundation', url: 'https://www.sharjahart.org/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Majarrah, near the Museum of Islamic Civilization.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '15–20 minutes inside',
+      dress: 'Light, plain colours; dark shiny clothes and heels can confuse the sensors.',
+      tips: ['Walk slowly, or you will get wet.']
+    },
+    {
+      id: 'blue-souk-sharjah', name: 'Blue Souk (Central Souq)', nativeName: 'السوق المركزي (السوق الأزرق)',
+      region: 'sharjah', city: 'Al Soor', categories: ['shopping'], featured: true,
+      coords: [25.3468, 55.3839], wiki: 'https://en.wikipedia.org/wiki/Central_Souq,_Sharjah',
+      tagline: 'Two blue-tiled halls full of gold and carpets.',
+      overview: [
+        'Six hundred shops fill two long buildings with blue tiles and wind towers. The ground floor is mostly gold; upstairs you find carpets, antiques, pashminas and curios.'
+      ],
+      history: [
+        'It was built in 1978 and appears on the five-dirham note.'
+      ],
+      religious: null,
+      highlights: ['Persian and Afghan carpets', 'Gold jewellery', 'Blue-tiled façade'],
+      hours: { summary: 'About 9:00 – 13:00 and 16:00 – 23:00; Friday from late afternoon', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Corniche Road, beside Khalid Lagoon.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '1–2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Carpet prices here are often lower than in Dubai. Take your time and bargain.']
+    },
+    {
+      id: 'souq-al-jubail', name: 'Souq Al Jubail', nativeName: 'سوق الجبيل',
+      region: 'sharjah', city: 'Al Jubail', categories: ['shopping'],
+      coords: [25.3495, 55.3794], wiki: 'https://en.wikipedia.org/wiki/Souq_Al_Jubail',
+      tagline: 'A clean, cool market for fish, fruit and dates.',
+      overview: [
+        'A large domed building brings the city\'s fish, meat, fruit and vegetable sellers under one air-conditioned roof. Prices are fair, and restaurants will cook your fish.'
+      ],
+      history: [
+        'It opened in 2015 to replace the older open markets near the port.'
+      ],
+      religious: null,
+      highlights: ['Dates and honey', 'Fresh Gulf fish'],
+      hours: { summary: 'Daily, morning until late evening', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Corniche Street, near Al Jubail bus station.', transport: 'Next to the main bus station, with buses to and from Dubai.' },
+      bestTime: 'Morning', duration: '45 minutes',
+      dress: 'Casual and comfortable.',
+      tips: ['Traders offer samples of dates; ask for the current season\'s crop.']
+    },
+    {
+      id: 'sahara-centre-sharjah', name: 'Sahara Centre', nativeName: 'صحارى سنتر',
+      region: 'sharjah', city: 'Al Nahda', categories: ['shopping', 'entertainment'],
+      coords: [25.2979, 55.3744], wiki: 'https://en.wikipedia.org/wiki/Sahara_Centre',
+      tagline: 'The big mall on the Dubai border.',
+      overview: [
+        'Hundreds of shops, a cinema and Adventureland, an indoor funfair, make this a favourite with families from both cities.'
+      ],
+      history: [
+        'It opened in 2002 and has been enlarged since.'
+      ],
+      religious: null,
+      highlights: ['Adventureland', 'Wide choice of food'],
+      hours: { summary: 'Monday – Thursday 10:00 – 23:00; Friday – Sunday until midnight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.saharacentre.com/' }] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Nahda Road. Four hours of free parking.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Avoid the border roads at rush hour.']
+    },
+    {
+      id: 'city-centre-al-zahia', name: 'City Centre Al Zahia', nativeName: 'سيتي سنتر الزاهية',
+      region: 'sharjah', city: 'Al Zahia', categories: ['shopping', 'entertainment'],
+      coords: [25.3169, 55.4557], wiki: 'https://en.wikipedia.org/wiki/City_Centre_Al_Zahia',
+      tagline: 'The largest mall in the northern emirates.',
+      overview: [
+        'Around 360 shops, a cinema, a big Carrefour and family attractions in a bright modern building.'
+      ],
+      history: [
+        'It opened in March 2021.'
+      ],
+      religious: null,
+      highlights: ['International fashion brands', 'Play areas for children'],
+      hours: { summary: 'Daily, usually 10:00 – 22:00 and later at weekends', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [{ label: 'Official site', url: 'https://www.citycentrealzahia.com/' }] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Sheikh Mohammed bin Zayed Road and University City Road.', transport: 'Taxi or ride-hailing app.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '2 hours',
+      dress: 'Casual, with shoulders and knees covered — the courteous standard in UAE malls.',
+      tips: ['Easy to reach on the way to the airport or University City.']
+    },
+    {
+      id: 'al-dhaid-fort-oasis', name: 'Al Dhaid Fort, Falaj & Souq Sharia\'t', nativeName: 'حصن الذيد وسوق شريعة الذيد',
+      region: 'sharjah', city: 'Al Dhaid', categories: ['heritage', 'museums', 'shopping'],
+      coords: [25.2833, 55.8833], wiki: 'https://en.wikipedia.org/wiki/Al_Dhaid',
+      tagline: 'An oasis town given back its fort, water channel and market.',
+      overview: [
+        'The restored fort is a small museum about the oasis, falconry and local traditions. Beside it run the old falaj channel and a new market built the traditional way, with 33 shops, cafés and a camel track.',
+        'The Al Dhaid Wildlife Museum, a short walk away, uses screens and virtual reality to explain desert animals.'
+      ],
+      history: [
+        'Al Dhaid grew around its falaj, a stop for caravans crossing the peninsula. The fort reopened in February 2022; the market, the wildlife museum and Al Mudarissa Tower opened on 7 February 2026.'
+      ],
+      religious: null,
+      highlights: ['Fort museum', 'Ancient falaj', 'Souq Sharia\'t Al Dhaid'],
+      hours: { summary: 'Fort: Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: [], note: 'Hours are from visitor guides.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'About 45 minutes from Sharjah by the E88.', transport: 'Etihad Rail passenger trains stop at Al Dhaid; a car is easiest.' },
+      bestTime: 'November – March', duration: '2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['A natural stop between Sharjah and the east coast.']
+    },
+    {
+      id: 'fili-fort-heritage', name: 'Fili Fort & Heritage Village', nativeName: 'حصن فيلي',
+      region: 'sharjah', city: 'Al Madam', categories: ['heritage', 'shopping'],
+      coords: [25.0053, 55.9233], wiki: 'https://en.wikipedia.org/wiki/Fili_Fort',
+      tagline: 'A caravan fort, newly restored, with a farm and souq.',
+      overview: [
+        'The fort guarded a water channel on the caravan route. After restoration you can see its tower, store rooms and a model of how the falaj worked. A heritage market and a petting farm are next to it.'
+      ],
+      history: [
+        'The project was opened on 15 February 2026. The fort has been on the ICESCO list of Islamic World heritage since 2024.'
+      ],
+      religious: null,
+      highlights: ['Falaj model', 'Heritage souq', 'Petting farm for children'],
+      hours: { summary: 'Not confirmed; usually morning and late afternoon', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB)', road: 'A new road links it with Al Watan Road (E84) near Mleiha.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Add it to a day in Mleiha.']
+    },
+    {
+      id: 'wadi-al-helo', name: 'Wadi Al Helo', nativeName: 'وادي الحلو',
+      region: 'sharjah', city: 'Wadi Al Helo', categories: ['heritage', 'nature', 'archaeology'],
+      coords: [24.9916, 56.2187], wiki: 'https://en.wikipedia.org/wiki/Wadi_Al_Helo',
+      tagline: 'The "sweet valley" where copper was once worked.',
+      overview: [
+        'A watchtower, stone houses and old farms sit in a mountain valley on the way to Kalba. Archaeologists found copper workshops here from the Bronze Age.',
+        'Rock carvings and old wells are scattered along the valley.'
+      ],
+      history: [
+        'Copper was melted here more than 4,000 years ago. The valley is a protected area and is on the UAE\'s tentative list for UNESCO.'
+      ],
+      religious: null,
+      highlights: ['Restored watchtower and village', 'Mountain scenery'],
+      hours: { summary: 'Open area; visit in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Sharjah–Kalba road (E102), before the long tunnel.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Never enter the valley floor when rain is forecast.']
+    },
+    {
+      id: 'khorfakkan-beach-corniche', name: 'Khor Fakkan Beach & Corniche', nativeName: 'شاطئ وكورنيش خورفكان',
+      region: 'sharjah', city: 'Khor Fakkan', categories: ['coast'], featured: true,
+      coords: [25.3615, 56.3487], wiki: 'https://en.wikipedia.org/wiki/Khor_Fakkan',
+      tagline: 'Three kilometres of golden sand below the mountains.',
+      overview: [
+        'A curved bay with calm blue water, lawns, play areas, cafés and a cycle path. Boats go out to Shark Island for snorkelling, and there are jet skis and parasailing.'
+      ],
+      history: [
+        'Khor Fakkan was a trading port described by medieval travellers. Portuguese ships attacked it in 1507. It belongs to Sharjah although Fujairah surrounds it.'
+      ],
+      religious: null,
+      highlights: ['Family beach', 'Boat trips and diving', 'Mountain backdrop'],
+      hours: { summary: 'Always open; swim in daylight', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'About 1 hour 15 minutes from Sharjah or Dubai by the Sharjah–Khor Fakkan road (E99) through the mountain tunnels.', transport: 'Intercity buses run from Sharjah to Khor Fakkan; a car is much more useful for the sights.' },
+      bestTime: 'October – May', duration: 'Half a day',
+      dress: 'Modest swimwear; bikinis are not allowed on the public beach.',
+      tips: ['Weekends are very busy; arrive before 10:00.']
+    },
+    {
+      id: 'khorfakkan-amphitheatre-waterfall', name: 'Khor Fakkan Amphitheatre & Waterfall', nativeName: 'مدرج وشلال خورفكان',
+      region: 'sharjah', city: 'Khor Fakkan', categories: ['modern', 'entertainment'],
+      coords: [25.368, 56.3473], wiki: 'https://en.wikipedia.org/wiki/Khorfakkan_Amphitheatre',
+      tagline: 'Roman-style arches facing the sea, with a waterfall beside them.',
+      overview: [
+        'A stone theatre with more than 3,500 seats looks over the bay. Next to it a 45-metre man-made waterfall runs down the mountain and is lit after dark.'
+      ],
+      history: [
+        'The complex opened in December 2020.'
+      ],
+      religious: null,
+      highlights: ['Evening lights on the waterfall', 'Concerts and shows in season'],
+      hours: { summary: 'Outside always visible; waterfall mostly in the evening', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Free to see; shows are ticketed', how: ['Check event dates before you travel.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'On Khor Fakkan Corniche. About 1 hour 15 minutes from Sharjah or Dubai by the Sharjah–Khor Fakkan road (E99) through the mountain tunnels.', transport: 'Intercity buses run from Sharjah to Khor Fakkan; a car is much more useful for the sights.' },
+      bestTime: 'Late afternoon and evening, November – March', duration: '30–45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The viewing windows at the top of the waterfall are open only at times.']
+    },
+    {
+      id: 'khorfakkan-fort-resistance-monument', name: 'Khor Fakkan Fort & Resistance Monument', nativeName: 'حصن خورفكان ونصب المقاومة',
+      region: 'sharjah', city: 'Khor Fakkan', categories: ['heritage', 'museums'],
+      approx: true, coords: [25.3432, 56.3563],
+      tagline: 'The town that stood up to a Portuguese fleet.',
+      overview: [
+        'Hisn Khor Fakkan is a museum about the east coast, from Bronze Age graves to the pearl and dhow trade. The nearby monument remembers the people killed when the Portuguese attacked in 1507.'
+      ],
+      history: [
+        'The old fort had disappeared by the 1980s; it was rebuilt and opened as a museum on 13 April 2019.'
+      ],
+      religious: null,
+      highlights: ['Finds from local tombs', 'Story of the 1507 invasion'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
+      tickets: { required: 'partial', price: 'Fort AED 10 adults, AED 5 children; monument free', how: ['Buy at the door.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Near the south end of the bay. The pin is approximate. About 1 hour 15 minutes from Sharjah or Dubai by the Sharjah–Khor Fakkan road (E99) through the mountain tunnels.', transport: 'Intercity buses run from Sharjah to Khor Fakkan; a car is much more useful for the sights.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1 hour',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The hike to Al Rabi Tower (2–3 hours) starts close by.']
+    },
+    {
+      id: 'al-rafisah-dam', name: 'Al Rafisah Dam', nativeName: 'سد الرفيصة',
+      region: 'sharjah', city: 'Khor Fakkan', categories: ['nature', 'entertainment'], featured: true,
+      coords: [25.3488, 56.3113], wiki: 'https://en.wikipedia.org/wiki/Al_Rafisah_Dam',
+      tagline: 'A jade-green lake in the mountains, with kayaks and ducks.',
+      overview: [
+        'Rent a kayak or pedal boat, walk the 730-metre lakeside path, or have lunch with a view of the bare mountains. There is a small waterfall, play areas and a stairway to a hilltop tower.',
+        'It is the start of the trail up to Al Suhub.'
+      ],
+      history: [
+        'The dam was built in the 1980s across Wadi Shie. The rest area opened in 2018–2019.'
+      ],
+      religious: null,
+      highlights: ['Boat hire', 'Lakeside restaurant', 'Migrating birds'],
+      hours: { summary: 'Daily; boats in daylight', details: [], note: '' },
+      tickets: { required: 'partial', price: 'Free; boats are paid', how: ['Pay at the jetty.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Beside the Sharjah–Khor Fakkan road, just before the town.', transport: 'Intercity buses run from Sharjah to Khor Fakkan; a car is much more useful for the sights.' },
+      bestTime: 'November – March', duration: '1.5–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Stop here early, before the weekend crowds.']
+    },
+    {
+      id: 'shees-park', name: 'Shees Park', nativeName: 'حديقة شيص',
+      region: 'sharjah', city: 'Shees', categories: ['nature'],
+      coords: [25.2931, 56.236], wiki: 'https://en.wikipedia.org/wiki/Shees_Park',
+      tagline: 'A green terrace garden in a mountain village.',
+      overview: [
+        'Steps climb through terraces to a viewpoint above the village, past a 25-metre man-made waterfall, picnic places and a play area.',
+        'An easy 1.8-km loop follows the old water channels and palm gardens of Wadi Shees.'
+      ],
+      history: [
+        'The park opened in 2020 next to the old village of Shees, which has been farmed for centuries.'
+      ],
+      religious: null,
+      highlights: ['Waterfall and terraces', 'Falaj and palm groves'],
+      hours: { summary: 'Daily, morning to late evening', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Off the Sharjah–Khor Fakkan road (E99), about an hour from Sharjah.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1–1.5 hours',
+      dress: 'Comfortable shoes, hat, water and sunscreen.',
+      tips: ['Respect the privacy of the village houses.']
+    },
+    {
+      id: 'al-suhub-rest-house', name: 'Al Suhub Rest House', nativeName: 'استراحة السحب',
+      region: 'sharjah', city: 'Khor Fakkan', categories: ['nature', 'modern'],
+      coords: [25.3605, 56.3239], wiki: 'https://en.wikipedia.org/wiki/Al_Suhub_Rest_House',
+      tagline: 'Coffee among the clouds, 600 metres up.',
+      overview: [
+        'A round, glass-walled building on a mountain top gives wide views over Khor Fakkan, the port and the Gulf of Oman. In winter, clouds sometimes drift below you.'
+      ],
+      history: [
+        'It opened in 2021 with a new road of about 5.6 km climbing up from the town.'
+      ],
+      religious: null,
+      highlights: ['Circular viewing terrace', 'Hiking trail from Al Rafisah Dam'],
+      hours: { summary: 'Daily, usually morning until late evening', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Steep but paved road from Khor Fakkan.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'Sunrise or before sunset', duration: '1 hour',
+      dress: 'Casual and comfortable.',
+      tips: ['Bring a jacket in winter; it is windy.', 'At busy times you may have to wait for the road to clear.']
+    },
+    {
+      id: 'bait-sheikh-saeed-kalba', name: 'Bait Sheikh Saeed bin Hamad Al Qasimi', nativeName: 'بيت الشيخ سعيد بن حمد القاسمي',
+      region: 'sharjah', city: 'Kalba', categories: ['heritage', 'museums'],
+      approx: true, coords: [25.0797, 56.3573],
+      tagline: 'A seaside ruler\'s house of the 1900s.',
+      overview: [
+        'The restored house of Kalba\'s former ruler has rooms around a courtyard with weapons, coins, instruments and household objects.'
+      ],
+      history: [
+        'It was built between 1898 and 1901, when Kalba was governed by its own branch of the Al Qasimi family.'
+      ],
+      religious: null,
+      highlights: ['Traditional wind-cooled rooms', 'Kalba Fort opposite'],
+      hours: { summary: 'Saturday – Thursday 8:00 – 20:00; Friday 16:00 – 20:00', details: ['Saturday – Thursday 8:00 – 20:00', 'Friday 16:00 – 20:00'], note: 'Shorter hours in Ramadan; closed on the first day of each Eid and on the Day of Arafah.' },
+      tickets: { required: true, price: 'AED 10 adults, AED 5 children', how: ['Buy at the door.'], links: [{ label: 'Sharjah Museums Authority', url: 'https://www.sharjahmuseums.ae/en-US' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Kalba, opposite the fort. The pin is approximate.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '30–45 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Visit together with Kalba Fort.']
+    },
+    {
+      id: 'kalba-fort', name: 'Kalba Fort', nativeName: 'حصن كلباء',
+      region: 'sharjah', city: 'Kalba', categories: ['heritage'],
+      coords: [25.0807, 56.3578], wiki: 'https://en.wikipedia.org/wiki/Kalba',
+      tagline: 'The old guard of the southern coast.',
+      overview: [
+        'A restored fort with round towers stands near the sea in the old part of Kalba. It is a short stop on a drive along the east coast.'
+      ],
+      history: [
+        'The site was used by the Portuguese in the 17th century, and the fort later defended the town and its palm gardens.'
+      ],
+      religious: null,
+      highlights: ['Round towers and cannon'],
+      hours: { summary: 'Outside visible at all times; opening of the inside not confirmed', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Sheikh Saeed bin Hamad Al Qasimi Road, Kalba, 15 minutes south of Fujairah city.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '20–30 minutes',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['The corniche and beach are close by.']
+    },
+    {
+      id: 'khor-kalba-mangrove', name: 'Khor Kalba Mangrove Centre', nativeName: 'مركز خور كلباء لأشجار القرم',
+      region: 'sharjah', city: 'Kalba', categories: ['nature'], featured: true,
+      coords: [25.0132, 56.3616], wiki: 'https://en.wikipedia.org/wiki/Khor_Kalba',
+      tagline: 'The oldest mangrove forest in Arabia.',
+      overview: [
+        'Tall grey mangroves shelter turtles, rays, crabs and the very rare Arabian collared kingfisher. A visitor centre shaped like sea-urchin shells explains the forest and looks after injured turtles.',
+        'Boardwalks lead over the creek, and kayak trips can be booked.'
+      ],
+      history: [
+        'The area became a reserve in 2012 and a Ramsar wetland in 2013. The visitor centre opened to the public in 2021.'
+      ],
+      religious: null,
+      highlights: ['Arabian collared kingfisher', 'Boardwalk and bird hide', 'Kayaking'],
+      hours: { summary: 'Tuesday – Thursday and Sunday about 9:00 – 18:30; Friday from 14:00; Saturday from 11:00; closed Monday', details: [], note: 'Hours are from visitor guides; confirm with EPAA.' },
+      tickets: { required: true, price: 'About AED 15 adults; under 12s free', how: ['Pay at the desk.'], links: [{ label: 'Sharjah EPAA', url: 'https://epaa.shj.ae/' }] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'South of Kalba, near the Oman border.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'Winter mornings', duration: '1.5–2 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['Rising tide is best for kayaking.']
+    },
+    {
+      id: 'hanging-gardens-kalba', name: 'The Hanging Gardens, Kalba', nativeName: 'الحدائق المعلقة كلباء',
+      region: 'sharjah', city: 'Kalba', categories: ['nature'], featured: true,
+      coords: [24.9878, 56.2995],
+      tagline: 'A mountain of green terraces with a long waterfall.',
+      overview: [
+        'More than 100,000 trees grow on terraces that climb a mountainside, around a wide man-made waterfall and a restaurant. Paths and a small train take visitors around.'
+      ],
+      history: [
+        'The park, on an area of about 1.6 million square feet, opened in late 2024 beside the Sharjah–Kalba road.'
+      ],
+      religious: null,
+      highlights: ['Terraced gardens', 'Waterfall', 'Restaurant with a view'],
+      hours: { summary: 'Daily; opening times not confirmed', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'Sharjah–Kalba road (E102), about 10 minutes before Kalba.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1.5 hours',
+      dress: 'Casual and comfortable.',
+      tips: ['A pleasant stop with children between Wadi Al Helo and Kalba.']
+    },
+    {
+      id: 'dibba-al-hisn', name: 'Dibba Al Hisn', nativeName: 'دبا الحصن',
+      region: 'sharjah', city: 'Dibba Al Hisn', categories: ['heritage', 'coast'],
+      approx: true, coords: [25.6177, 56.2689], wiki: 'https://en.wikipedia.org/wiki/Dibba_Al-Hisn',
+      tagline: 'A small harbour town with a very long history.',
+      overview: [
+        'The smallest of the three towns called Dibba has a corniche, a fish market, a man-made island promenade and the remains of its old fort area.',
+        'A salted fish festival is held here most years in late summer.'
+      ],
+      history: [
+        'Dibba was one of the great markets of Arabia before Islam. Archaeologists found a rich tomb here from about the 1st century, with glass and ivory from Rome and India.'
+      ],
+      religious: null,
+      highlights: ['Fish market', 'Al Hisn Island promenade'],
+      hours: { summary: 'Always open', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'About 1 hour 45 minutes from Sharjah; 25 minutes north of Al Aqah.', transport: 'A car is needed; there is no useful public transport.' },
+      bestTime: 'November – March', duration: '1–2 hours',
+      dress: 'Modest clothing: shoulders and knees covered.',
+      tips: ['Boats for the Musandam coast leave from the Dibba area; take your passport.']
     }
   ]
 });
