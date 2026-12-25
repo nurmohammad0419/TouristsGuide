@@ -4785,13 +4785,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.5613, 49.9932],
       tagline: 'A traditional stone bathhouse fed by a warm sulphur spring.',
       overview: ['Abu Louza Historical Bath is a traditional stone bathhouse built beside the warm sulphur spring "Ain Abu Louza." It was once popular with pearl divers and residents of Qatif Castle, who bathed in its mineral-rich waters as a natural remedy for skin conditions and joint pain.'],
-      history: ['A long-used bathhouse tied to the pearling economy and daily life of old Qatif, reflecting the historic role of the region\'s natural sulphur springs in traditional medicine.'],
+      history: ['A long-used bathhouse tied to the pearling economy and daily life of old Qatif, reflecting the historic role of the region\'s natural sulphur springs in traditional medicine.', 'The present building is dated to 1289 AH (about 1872). Local builders raised it over the spring with sea stone, gypsum and palm trunks. The Heritage Commission restored it in 2025.'],
       religious: null,
       highlights: ['Traditional stone bathhouse', 'Warm sulphur spring (Ain Abu Louza)', 'Historically used by pearl divers and Qatif Castle residents'],
-      hours: { summary: 'Check current access', details: [], note: '' },
+      hours: { summary: 'Check current access', details: [], note: 'After restoration the Heritage Commission opened it for Eid al-Adha, 27 May – 1 June 2026, in the afternoons. We found no permanent schedule.' },
       tickets: { required: false, price: 'Free if accessible', how: ['Confirm current access locally.'], links: [] },
       gettingThere: { airport: 'King Fahd International (DMM)', road: 'Qatif.', transport: 'Taxi or ride-hailing.' },
-      bestTime: 'November – March', duration: '30 minutes', dress: 'Modest clothes.', tips: ['A quiet historical curiosity rather than a working bathhouse today — confirm current condition before visiting.']
+      bestTime: 'November – March', duration: '30 minutes', dress: 'Modest clothes.', tips: ['Restored in 2025 and opened for special periods; check the Heritage Commission for current visiting times.']
     },
     {
       id: 'al-khidr-mosque-tarout', name: 'Al-Khidr Mosque, Tarout Island', nativeName: 'مسجد الخضر',
@@ -15690,6 +15690,57 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free or small donation', how: ['Visit in person; call ahead if possible.'], links: [] },
       gettingThere: { airport: 'Al-Jouf (AJF)', road: 'In Tabarjal.', transport: 'Car or taxi.' },
       bestTime: 'Year-round', duration: '1 hour to visit one or two museums', dress: 'Comfortable clothing.', tips: ['Call ahead — these are small, privately run collections with informal hours.']
+    },
+    {
+      id: "al-badia-palace", name: "Al-Badi'a Palace (King Abdulaziz Palace in Wadi Hanifa)", nativeName: "قصر البديعة",
+      region: "riyadh", city: "Riyadh", categories: ["heritage"],
+      coords: [24.61278, 46.66944],
+      tagline: "A Najdi mud-brick palace of King Abdulaziz on the west bank of Wadi Hanifa.",
+      overview: ["Al-Badi'a Palace, also called the King Abdulaziz Palace in Wadi Hanifa, is one of the historic royal palaces of Riyadh. King Abdulaziz used it as a guesthouse for official visitors, for private meetings and as a place to spend summer days outside the old city.", "It is built in the traditional Najdi style: outer walls on foundations of small dressed white stones, inner walls of thick clay courses, and mud-brick parapets, all covered with clay plaster and a thin layer of white gypsum. A mosque in the same style stands within the palace."],
+      history: ["King Abdulaziz ordered the palace to be built in 1353 AH (about 1935), and Hamad bin Qabba' supervised the work. Until Al-Murabba Palace was finished, this was the main place where the king received his guests; he would stay until the sunset prayer and then return to Riyadh.", "From 1954 the northern part housed the Al-Batin police and the southern part a school. The palace has since been restored."],
+      religious: null,
+      highlights: ["Najdi mud-brick architecture from the 1930s", "Royal guesthouse used before Al-Murabba Palace", "Palace mosque in the same style"],
+      hours: {"summary": "Verification pending — check before visiting", "details": [], "note": "We found no published visiting hours for the palace interior."},
+      tickets: {"required": false, "price": "Not published", "how": ["Ask the Heritage Commission or local tourism offices whether the interior is open."], "links": []},
+      gettingThere: {"airport": "King Khalid International (RUH)", "road": "Al-Badi'ah district, west Riyadh, beside Wadi Hanifa.", "transport": "Taxi or ride-hailing."},
+      bestTime: "November – March",
+      duration: "30 minutes",
+      dress: "Modest clothes.",
+      tips: ["Confirm access before a special trip; the exterior and Wadi Hanifa can be combined with Wadi Namar."]
+    },
+    {
+      id: "al-arfa-castle", name: "Al-Arfa' Castle, Taif", nativeName: "قلعة العرفاء",
+      region: "makkah", city: "Taif", categories: ["heritage"],
+      coords: [21.512553, 40.594328],
+      tagline: "A 19th-century stone castle on the slope of Mount Al-Arfa', near Souq Okaz.",
+      overview: ["Al-Arfa' Castle stands on the historic Mount Al-Arfa', north-east of Taif and close to Souq Okaz. It protected the trade and travel routes of the area and served as a stronghold for military leaders.", "The castle was built on three levels, the first of stone and the upper two of clay, with separate areas for the ruler and his staff. A round watchtower (mirqab) is crowned with a band of white quartz, and wells inside the castle supplied water through the year."],
+      history: ["It was built in the late 13th century AH (19th century CE). The surrounding Al-Arfa' hills are far older as a site of human activity, with ancient animal drawings, Thamudic inscriptions and Kufic writing.", "In 2025 a team from King Abdulaziz University published a detailed 3D survey of the castle to support its conservation."],
+      religious: null,
+      highlights: ["Round stone watchtower with a white quartz crown", "Rock art and old inscriptions on the nearby hills", "Close to Souq Okaz and Mishrefah Palace"],
+      hours: {"summary": "Verification pending — check before visiting", "details": [], "note": "We found no published opening hours; the exterior may be all that can be seen."},
+      tickets: {"required": false, "price": "Not published", "how": ["Confirm current access locally."], "links": []},
+      gettingThere: {"airport": "Taif Regional Airport (TIF)", "road": "Al-Arfa' area, roughly 35 km north-east of Taif city.", "transport": "Car recommended."},
+      bestTime: "October – April",
+      duration: "30–45 minutes",
+      dress: "Sturdy shoes, sun protection.",
+      tips: ["Combine with Souq Okaz and Mishrefah Palace. Do not touch or mark the rock drawings."]
+    },
+    {
+      id: "ain-najm", name: "Ain Najm Sulphur Spring, Al-Ahsa", nativeName: "عين نجم",
+      region: "eastern", city: "Al-Mubarraz, Al-Ahsa", categories: ["heritage", "nature"],
+      approx: true, coords: [25.3812, 49.5503],
+      tagline: "A historic hot sulphur spring under old domes, once a stop for pilgrim caravans.",
+      overview: ["Ain Najm is a hot mineral spring west of Al-Mubarraz in the Al-Ahsa oasis. People came to its sulphur water for generations to ease illness, and Saudipedia describes it as the first tourist site in the Kingdom dedicated to healing.", "Its bathhouse buildings, covered by half-oval domes, date to 1115 AH (1703 CE)."],
+      history: ["The spring was a station for pilgrim caravans, and pilgrims from Asia gathered here on their way to and from the holy cities, which brought small markets with them. The people of Al-Ahsa pledged allegiance here to Imam Saud bin Abdulaziz in 1213 AH, and to Imam Turki bin Abdullah in 1245 AH.", "King Abdulaziz had the spring rebuilt and improved, and came here for treatment in 1367 AH (about 1948).", "The spring was later closed for more than 30 years. The Heritage Commission opened the site to visitors during the 2022 World Cup period."],
+      religious: null,
+      highlights: ["Domed bathhouse buildings from 1703", "Old stop on the pilgrim caravan route", "Hot sulphur spring of the Al-Ahsa oasis"],
+      hours: {"summary": "Verification pending — check before visiting", "details": [], "note": "The site was open to visitors in 2022; we could not confirm the present opening times."},
+      tickets: {"required": false, "price": "Not published", "how": ["Confirm current access locally."], "links": []},
+      gettingThere: {"airport": "Al-Ahsa International (HOF)", "road": "Ain Najm area, west of Al-Mubarraz.", "transport": "Car or taxi."},
+      bestTime: "November – March",
+      duration: "30 minutes",
+      dress: "Modest clothes.",
+      tips: ["The map pin shows the Ain Najm area, not the exact gate; ask locally for the entrance.", "Do not rely on bathing in the water, and ask a doctor before using any spring for treatment."]
     }
   ]
 });

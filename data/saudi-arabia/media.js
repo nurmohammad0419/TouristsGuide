@@ -7869,5 +7869,23 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "CC BY 4.0",
    "page": "https://doi.org/10.5334/oq.140"
   }
+ ],
+ "al-arfa-castle": [
+  {
+   "src": "assets/photos/al-arfa-castle/1.webp",
+   "thumb": "assets/photos/al-arfa-castle/1-sm.webp",
+   "credit": "3D scan: A. Baik, M. Al-marwai, A. Kateb & M. Al-Harthi, ISPRS Archives, 2025",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.5194/isprs-archives-XLVIII-M-9-2025-87-2025"
+  }
+ ],
+ "ain-najm": [
+  {
+   "src": "assets/photos/ain-najm/1.webp",
+   "thumb": "assets/photos/ain-najm/1-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-001367573"
+  }
  ]
 } });
