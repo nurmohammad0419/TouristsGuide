@@ -911,6 +911,34 @@ TG.registerMedia('uae', { spots: {
  ],
  "al-jazirah-al-hamra": [
   {
+   "src": "assets/photos/al-jazirah-al-hamra/2.webp",
+   "thumb": "assets/photos/al-jazirah-al-hamra/2-sm.webp",
+   "credit": "Ras Al Khaimah Department of Antiquities and Museums, in Farhat & Seif, 2025",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.18502/gespr.v6i1.16227"
+  },
+  {
+   "src": "assets/photos/al-jazirah-al-hamra/3.webp",
+   "thumb": "assets/photos/al-jazirah-al-hamra/3-sm.webp",
+   "credit": "Ras Al Khaimah Department of Antiquities and Museums, in Farhat & Seif, 2025",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.18502/gespr.v6i1.16227"
+  },
+  {
+   "src": "assets/photos/al-jazirah-al-hamra/4.webp",
+   "thumb": "assets/photos/al-jazirah-al-hamra/4-sm.webp",
+   "credit": "Ras Al Khaimah Department of Antiquities and Museums, in Farhat & Seif, 2025",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.18502/gespr.v6i1.16227"
+  },
+  {
+   "src": "assets/photos/al-jazirah-al-hamra/5.webp",
+   "thumb": "assets/photos/al-jazirah-al-hamra/5-sm.webp",
+   "credit": "Ras Al Khaimah Department of Antiquities and Museums, in Farhat & Seif, 2025",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.18502/gespr.v6i1.16227"
+  },
+  {
    "src": "assets/photos/al-jazirah-al-hamra/1.webp",
    "thumb": "assets/photos/al-jazirah-al-hamra/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -3413,6 +3441,22 @@ TG.registerMedia('uae', { spots: {
    "credit": "Satellite view, November 2022. Satellogic EarthView, colour-corrected",
    "license": "CC BY 4.0",
    "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "baps-hindu-mandir-abu-dhabi": [
+  {
+   "src": "assets/photos/baps-hindu-mandir-abu-dhabi/1.webp",
+   "thumb": "assets/photos/baps-hindu-mandir-abu-dhabi/1-sm.webp",
+   "credit": "Prime Minister's Office, Government of India",
+   "license": "Free use with credit",
+   "page": "https://www.pmindia.gov.in/en/gallery_image/pm-in-united-arab-emirates-uae-february-14-2024/"
+  },
+  {
+   "src": "assets/photos/baps-hindu-mandir-abu-dhabi/2.webp",
+   "thumb": "assets/photos/baps-hindu-mandir-abu-dhabi/2-sm.webp",
+   "credit": "Prime Minister's Office, Government of India",
+   "license": "Free use with credit",
+   "page": "https://www.pmindia.gov.in/en/gallery_image/pm-in-united-arab-emirates-uae-february-14-2024/"
   }
  ]
 } });

@@ -743,6 +743,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Ron Mader",
    "license": "CC BY-SA 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Al-ahsa-oasis.jpg"
+  },
+  {
+   "src": "assets/photos/al-ahsa-oasis/6.webp",
+   "thumb": "assets/photos/al-ahsa-oasis/6-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-001367740"
   }
  ],
  "jabal-al-qarah": [
@@ -787,6 +794,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "MezzoMezzo",
    "license": "CC BY-SA 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:P1160005_camp.JPG"
+  },
+  {
+   "src": "assets/photos/jabal-al-qarah/7.webp",
+   "thumb": "assets/photos/jabal-al-qarah/7-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-001367751"
+  },
+  {
+   "src": "assets/photos/jabal-al-qarah/8.webp",
+   "thumb": "assets/photos/jabal-al-qarah/8-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-000025117"
   }
  ],
  "ithra": [
@@ -2109,6 +2130,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Ahmed Elg",
    "license": "CC BY 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Tarout_Castle_(181188329).jpeg"
+  },
+  {
+   "src": "assets/photos/tarout-castle/6.webp",
+   "thumb": "assets/photos/tarout-castle/6-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-000025157"
   }
  ],
  "uqair": [
@@ -2148,6 +2176,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Heritage Commission",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.jpg"
+  },
+  {
+   "src": "assets/photos/ibrahim-palace/2.webp",
+   "thumb": "assets/photos/ibrahim-palace/2-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-001367779"
   }
  ],
  "jawatha-mosque": [
@@ -3222,6 +3257,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Shared by site owner",
    "license": "",
    "page": ""
+  },
+  {
+   "src": "assets/photos/qaisariya-souq/1.webp",
+   "thumb": "assets/photos/qaisariya-souq/1-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-000025083"
   }
  ],
  "fanateer-beach": [
@@ -5162,6 +5204,27 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Mustafa Al-Elq",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81_05.jpg"
+  },
+  {
+   "src": "assets/photos/qatif-castle-jishi-house/3.webp",
+   "thumb": "assets/photos/qatif-castle-jishi-house/3-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-000025193"
+  },
+  {
+   "src": "assets/photos/qatif-castle-jishi-house/4.webp",
+   "thumb": "assets/photos/qatif-castle-jishi-house/4-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-001367542"
+  },
+  {
+   "src": "assets/photos/qatif-castle-jishi-house/5.webp",
+   "thumb": "assets/photos/qatif-castle-jishi-house/5-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-000052500"
   }
  ],
  "abu-louza-bath": [
@@ -6496,6 +6559,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Prof. Mortel",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/43714545@N06/50620493852"
+  },
+  {
+   "src": "assets/photos/al-qout-hofuf/4.webp",
+   "thumb": "assets/photos/al-qout-hofuf/4-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-001367568"
+  },
+  {
+   "src": "assets/photos/al-qout-hofuf/5.webp",
+   "thumb": "assets/photos/al-qout-hofuf/5-sm.webp",
+   "credit": "ETH-Bibliothek Zürich, Image Archive / Arnold Heim (1924)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://doi.org/10.3932/ethz-a-001367741"
   }
  ],
  "desert-rock-resort": [
@@ -7688,6 +7765,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1883)",
    "license": "Public domain",
    "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  },
+  {
+   "src": "assets/photos/hail-city-mosques-wells/3.webp",
+   "thumb": "assets/photos/hail-city-mosques-wells/3-sm.webp",
+   "credit": "Gertrude Bell (1914), in D. G. Hogarth, The Geographical Journal, 1927",
+   "license": "Public domain",
+   "page": "https://archive.org/details/sim_geographical-journal_1927-07_70_1"
   }
  ],
  "malham-historic-town": [
@@ -7733,6 +7817,22 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Ibrahim Rifat Pasha, Mir'at al-Haramayn (1925), photographed c. 1908",
    "license": "Public domain",
    "page": "https://archive.org/details/AAlexandrina-223764"
+  }
+ ],
+ "al-mabiyat-ancient-qarh": [
+  {
+   "src": "assets/photos/al-mabiyat-ancient-qarh/1.webp",
+   "thumb": "assets/photos/al-mabiyat-ancient-qarh/1-sm.webp",
+   "credit": "Archaïos-UCOP, in A. Rosak et al., Open Quaternary, 2025",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.5334/oq.140"
+  },
+  {
+   "src": "assets/photos/al-mabiyat-ancient-qarh/2.webp",
+   "thumb": "assets/photos/al-mabiyat-ancient-qarh/2-sm.webp",
+   "credit": "A. Rosak, Open Quaternary, 2025",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.5334/oq.140"
   }
  ]
 } });
