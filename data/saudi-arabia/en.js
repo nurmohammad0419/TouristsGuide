@@ -1026,16 +1026,16 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-muwaylih-castle', name: 'Al-Muwaylih Castle', nativeName: 'قلعة المويلح',
       region: 'tabuk', city: 'Duba, Al-Muwaylih', categories: ['heritage'],
-      coords: [27.6821, 35.4761],
+      coords: [27.68198, 35.47646],
       tagline: 'An Ottoman-era fort on the old coastal pilgrimage route.',
-      overview: ['Al-Muwaylih Castle is a historic fort near the village it is named after, on Tabuk Province\'s Red Sea coast. Four large circular towers stand at its corners, with two smaller towers on one facade, built of sedimentary stone around a wide central courtyard.'],
-      history: ['Built under Ottoman rule to guard the coastal Hajj route; sources date its original construction to 967–968H (1560–1561 CE) under Sultan Suleiman the Magnificent, with restorations recorded in 1771, 1820 and 1864. A British vessel bombarded it in World War I, as it held a Turkish garrison. It passed to the Saudi state in 1925 with the handover of the Hejaz. Stones from this castle were later used to help build King Abdulaziz Castle in Duba.'],
+      overview: ['Al-Muwaylih Castle is a historic fort near the village it is named after, on Tabuk Province\'s Red Sea coast. Four large circular towers stand at its corners, with two smaller towers on one facade, built of sedimentary stone around a wide central courtyard.', "The Heritage Commission's sign describes it as the largest fort still standing on the coastal Hajj route, with a north side 109 m long where the entrance is. A mosque with a well beside it stands in the middle of the courtyard. The rooms around it housed staff and soldiers, or stored goods that pilgrims left for safekeeping and supplies sent to them."],
+      history: ['Built under Ottoman rule to guard the coastal Hajj route; sources date its original construction to 967–968H (1560–1561 CE) under Sultan Suleiman the Magnificent, with restorations recorded in 1771, 1820 and 1864. A British vessel bombarded it in World War I, as it held a Turkish garrison. It passed to the Saudi state in 1925 with the handover of the Hejaz. Stones from this castle were later used to help build King Abdulaziz Castle in Duba.', "It was one of the main stops on the Egyptian Hajj route in Mamluk and Ottoman times."],
       religious: null,
-      highlights: ['Four circular corner towers', 'Central courtyard', 'Coastal Hajj-route history'],
-      hours: { summary: 'Unconfirmed — check locally', details: [], note: '' },
+      highlights: ['Four circular corner towers', 'Central courtyard', "Mosque and well inside the courtyard", 'Coastal Hajj-route history'],
+      hours: { summary: 'Unconfirmed — check locally', details: [], note: "A project sign at Al-Khuraybah lists restoration work at Al-Muwaylih from March 2025 to March 2026; ask locally whether any part is closed." },
       tickets: { required: false, price: 'Free (likely)', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Near Al-Muwaylih village, on the Duba–Sharma road.', transport: 'Car.' },
-      bestTime: 'October – April', duration: '30–45 minutes', dress: 'Casual.', tips: ['Combine with Duba and the Red Sea coast.']
+      bestTime: 'October – April', duration: '30–45 minutes', dress: 'Casual.', tips: ['Combine with Duba and the Red Sea coast.', "The fort is protected by the antiquities law: do not write on, damage or remove anything."]
     },
     {
       id: 'king-abdulaziz-castle-duba', name: 'King Abdulaziz Castle, Duba', nativeName: 'قلعة الملك عبدالعزيز – ضباء',
