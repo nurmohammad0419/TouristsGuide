@@ -2774,5 +2774,95 @@ TG.registerMedia('uae', { spots: {
    "license": "CC BY-SA 2.0",
    "page": "https://www.flickr.com/photos/30628571@N04/52256792974"
   }
+ ],
+ "al-hayl-castle": [
+  {
+   "src": "assets/photos/al-hayl-castle/1.webp",
+   "thumb": "assets/photos/al-hayl-castle/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.0852&lng=56.2239&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-09-24T00%3A00%3A00.000Z&toTime=2026-09-24T23%3A59%3A59.999Z"
+  }
+ ],
+ "bidaa-bint-saud": [
+  {
+   "src": "assets/photos/bidaa-bint-saud/1.webp",
+   "thumb": "assets/photos/bidaa-bint-saud/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.3837&lng=55.718&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-04T00%3A00%3A00.000Z&toTime=2025-10-04T23%3A59%3A59.999Z"
+  }
+ ],
+ "ed-dur": [
+  {
+   "src": "assets/photos/ed-dur/1.webp",
+   "thumb": "assets/photos/ed-dur/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.5222&lng=55.6261&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-06-11T00%3A00%3A00.000Z&toTime=2025-06-11T23%3A59%3A59.999Z"
+  }
+ ],
+ "fujairah-adventure-park": [
+  {
+   "src": "assets/photos/fujairah-adventure-park/1.webp",
+   "thumb": "assets/photos/fujairah-adventure-park/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.136431&lng=56.299625&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-09-24T00%3A00%3A00.000Z&toTime=2026-09-24T23%3A59%3A59.999Z"
+  }
+ ],
+ "hanging-gardens-kalba": [
+  {
+   "src": "assets/photos/hanging-gardens-kalba/1.webp",
+   "thumb": "assets/photos/hanging-gardens-kalba/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.9878&lng=56.2995&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-09-24T00%3A00%3A00.000Z&toTime=2026-09-24T23%3A59%3A59.999Z"
+  }
+ ],
+ "khatt-springs": [
+  {
+   "src": "assets/photos/khatt-springs/1.webp",
+   "thumb": "assets/photos/khatt-springs/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.6177&lng=56.0117&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-06-11T00%3A00%3A00.000Z&toTime=2025-06-11T23%3A59%3A59.999Z"
+  }
+ ],
+ "seaworld-abu-dhabi": [
+  {
+   "src": "assets/photos/seaworld-abu-dhabi/1.webp",
+   "thumb": "assets/photos/seaworld-abu-dhabi/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.4859&lng=54.619&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-11-01T00%3A00%3A00.000Z&toTime=2025-11-01T23%3A59%3A59.999Z"
+  }
+ ],
+ "sharjah-desert-park": [
+  {
+   "src": "assets/photos/sharjah-desert-park/1.webp",
+   "thumb": "assets/photos/sharjah-desert-park/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.2836&lng=55.6966&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-06-11T00%3A00%3A00.000Z&toTime=2025-06-11T23%3A59%3A59.999Z"
+  }
+ ],
+ "sharjah-safari": [
+  {
+   "src": "assets/photos/sharjah-safari/1.webp",
+   "thumb": "assets/photos/sharjah-safari/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.2339&lng=55.9535&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-05-22T00%3A00%3A00.000Z&toTime=2026-05-22T23%3A59%3A59.999Z"
+  }
+ ],
+ "wadi-al-taween": [
+  {
+   "src": "assets/photos/wadi-al-taween/1.webp",
+   "thumb": "assets/photos/wadi-al-taween/1-sm.webp",
+   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
+   "license": "Copernicus open licence",
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.5645&lng=56.0751&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-29T00%3A00%3A00.000Z&toTime=2025-10-29T23%3A59%3A59.999Z"
+  }
  ]
 } });
