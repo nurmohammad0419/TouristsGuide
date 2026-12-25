@@ -4063,6 +4063,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Heritage Commission",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%B1%D8%B2%D8%A7%D9%86.jpg"
+  },
+  {
+   "src": "assets/photos/barzan-palace/1.webp",
+   "thumb": "assets/photos/barzan-palace/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50224891867"
+  },
+  {
+   "src": "assets/photos/barzan-palace/2.webp",
+   "thumb": "assets/photos/barzan-palace/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50224021388"
   }
  ],
  "buraidah-camel-market": [
@@ -6834,6 +6848,162 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.0085&lng=38.2308&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-05T00%3A00%3A00.000Z&toTime=2025-10-05T23%3A59%3A59.999Z"
+  }
+ ],
+ "sakhrat-antarah": [
+  {
+   "src": "assets/photos/sakhrat-antarah/1.webp",
+   "thumb": "assets/photos/sakhrat-antarah/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49320725786"
+  },
+  {
+   "src": "assets/photos/sakhrat-antarah/2.webp",
+   "thumb": "assets/photos/sakhrat-antarah/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49320701516"
+  },
+  {
+   "src": "assets/photos/sakhrat-antarah/3.webp",
+   "thumb": "assets/photos/sakhrat-antarah/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49320163648"
+  },
+  {
+   "src": "assets/photos/sakhrat-antarah/4.webp",
+   "thumb": "assets/photos/sakhrat-antarah/4-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49320691396"
+  }
+ ],
+ "al-naif-museum": [
+  {
+   "src": "assets/photos/al-naif-museum/1.webp",
+   "thumb": "assets/photos/al-naif-museum/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50224966942"
+  },
+  {
+   "src": "assets/photos/al-naif-museum/2.webp",
+   "thumb": "assets/photos/al-naif-museum/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50224067543"
+  },
+  {
+   "src": "assets/photos/al-naif-museum/3.webp",
+   "thumb": "assets/photos/al-naif-museum/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50224068933"
+  },
+  {
+   "src": "assets/photos/al-naif-museum/4.webp",
+   "thumb": "assets/photos/al-naif-museum/4-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50224956652"
+  }
+ ],
+ "jadiyah-museum": [
+  {
+   "src": "assets/photos/jadiyah-museum/1.webp",
+   "thumb": "assets/photos/jadiyah-museum/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316207403"
+  },
+  {
+   "src": "assets/photos/jadiyah-museum/2.webp",
+   "thumb": "assets/photos/jadiyah-museum/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316694056"
+  },
+  {
+   "src": "assets/photos/jadiyah-museum/3.webp",
+   "thumb": "assets/photos/jadiyah-museum/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316908707"
+  },
+  {
+   "src": "assets/photos/jadiyah-museum/4.webp",
+   "thumb": "assets/photos/jadiyah-museum/4-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316673756"
+  }
+ ],
+ "ar-rass-heritage-museums": [
+  {
+   "src": "assets/photos/ar-rass-heritage-museums/1.webp",
+   "thumb": "assets/photos/ar-rass-heritage-museums/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316923562"
+  },
+  {
+   "src": "assets/photos/ar-rass-heritage-museums/2.webp",
+   "thumb": "assets/photos/ar-rass-heritage-museums/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316902287"
+  },
+  {
+   "src": "assets/photos/ar-rass-heritage-museums/3.webp",
+   "thumb": "assets/photos/ar-rass-heritage-museums/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316214273"
+  }
+ ],
+ "ar-rass-1817-siege-sites": [
+  {
+   "src": "assets/photos/ar-rass-1817-siege-sites/1.webp",
+   "thumb": "assets/photos/ar-rass-1817-siege-sites/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49315953688"
+  },
+  {
+   "src": "assets/photos/ar-rass-1817-siege-sites/2.webp",
+   "thumb": "assets/photos/ar-rass-1817-siege-sites/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316456171"
+  }
+ ],
+ "al-jouf-regional-museum": [
+  {
+   "src": "assets/photos/al-jouf-regional-museum/1.webp",
+   "thumb": "assets/photos/al-jouf-regional-museum/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/50224154903"
+  }
+ ],
+ "tumair-old-town": [
+  {
+   "src": "assets/photos/tumair-old-town/1.webp",
+   "thumb": "assets/photos/tumair-old-town/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51893894092"
+  }
+ ],
+ "al-quraina-majlis-alquayd": [
+  {
+   "src": "assets/photos/al-quraina-majlis-alquayd/1.webp",
+   "thumb": "assets/photos/al-quraina-majlis-alquayd/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51753711207"
   }
  ]
 } });

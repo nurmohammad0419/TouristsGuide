@@ -2864,5 +2864,14 @@ TG.registerMedia('uae', { spots: {
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.5645&lng=56.0751&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-29T00%3A00%3A00.000Z&toTime=2025-10-29T23%3A59%3A59.999Z"
   }
+ ],
+ "qasr-al-muwaiji": [
+  {
+   "src": "assets/photos/qasr-al-muwaiji/1.webp",
+   "thumb": "assets/photos/qasr-al-muwaiji/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51975429150"
+  }
  ]
 } });
