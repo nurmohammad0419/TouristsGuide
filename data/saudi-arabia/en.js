@@ -1052,6 +1052,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '30 minutes', dress: 'Casual.', tips: ['Combine with Al-Muwaylih Castle nearby.']
     },
     {
+      id: "duba-corniche", name: "Duba Corniche", nativeName: "كورنيش ضباء",
+      region: "tabuk", city: "Duba", categories: ["coast", "modern"],
+      coords: [27.34555, 35.69111],
+      tagline: "Red Sea promenade with giant yellow jellyfish-shaped sculptures.",
+      overview: ["Duba Corniche is the seafront promenade of Duba, a port town on the Red Sea coast of Tabuk Province. A stone-paved path with low sea walls follows the rocky shore, with palms, lamps and open views over the water.", "A good photo stop is the group of tall yellow sculptures shaped like jellyfish at the water's edge. The corniche also has green areas, children's play areas, sports courts and seating facing the sea."],
+      history: ["The corniche is a modern public space beside the old centre of Duba. King Abdulaziz Castle and the historic area are less than 1 km away."],
+      religious: null,
+      highlights: ["Yellow jellyfish-shaped sculptures", "Stone-paved seafront walk", "Red Sea sunset views", "Play areas and seating for families"],
+      hours: {"summary": "Open public seafront", "details": [], "note": "We found no published opening hours; late afternoon and evening are the most comfortable times."},
+      tickets: {"required": false, "price": "Free", "how": ["No ticket."], "links": []},
+      gettingThere: {"airport": "Tabuk (TUU) or Al-Wajh (EJH)", "road": "On the seafront in the south of Duba town, Tabuk Province.", "transport": "Car."},
+      bestTime: "October – April",
+      duration: "30–45 minutes",
+      dress: "Modest clothes.",
+      tips: ["The rocks below the wall are wet and slippery; keep children on the paved path.", "Combine with King Abdulaziz Castle and the historic area of Duba."]
+    },
+    {
       id: 'haql-corniche', name: 'Haql Corniche & Beach', nativeName: 'كورنيش حقل',
       region: 'tabuk', city: 'Haql', categories: ['coast'],
       approx: true, coords: [29.2900, 34.9400],
