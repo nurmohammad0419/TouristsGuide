@@ -8116,6 +8116,27 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Shared by site owner",
    "license": "",
    "page": ""
+  },
+  {
+   "src": "assets/photos/duba-corniche/3.webp",
+   "thumb": "assets/photos/duba-corniche/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-corniche/4.webp",
+   "thumb": "assets/photos/duba-corniche/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-corniche/5.webp",
+   "thumb": "assets/photos/duba-corniche/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
   }
  ]
 } });
