@@ -5737,15 +5737,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://commons.wikimedia.org/wiki/File:2%D8%A8%D9%8A%D9%88%D8%AA_%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D8%B3%D8%A9.jpg"
   }
  ],
- "sharma-beach-neom": [
-  {
-   "src": "assets/photos/sharma-beach-neom/1.webp",
-   "thumb": "assets/photos/sharma-beach-neom/1-sm.webp",
-   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
-   "license": "Copernicus open licence",
-   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=28.0&lng=35.19&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-11-30T00%3A00%3A00.000Z&toTime=2026-11-30T23%3A59%3A59.999Z"
-  }
- ],
  "sindalah-island": [
   {
    "src": "assets/photos/sindalah-island/1.webp",

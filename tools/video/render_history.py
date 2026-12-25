@@ -178,7 +178,7 @@ def left(img, t, year, title, sub=None, a0=0.0, year_a=None):
 RIY = LL('masmak-fort'); DIR = LL('at-turaif')
 HASA = LL('al-ahsa-oasis'); ABHA = LL('abha-muftaha'); HAIL = LL('hail-regional-museum')
 MAK = LL('masjid-al-haram'); MAD = LL('masjid-an-nabawi'); JED = LL('historic-jeddah')
-DAM = LL('king-fahd-park-dammam'); NEOM = LL('sharma-beach-neom'); ULA = LL('dadan-jabal-ikmah'); HEG = LL('hegra')
+DAM = LL('king-fahd-park-dammam'); NEOM = (35.18082, 27.997437); ULA = LL('dadan-jabal-ikmah'); HEG = LL('hegra')
 NAJ = LL('al-ukhdood'); TAB = LL('tabuk-castle')
 REG_R = 175
 
