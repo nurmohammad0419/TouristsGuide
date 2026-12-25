@@ -5715,7 +5715,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-hayl-castle', name: 'Al Hayl Fort & Village', nativeName: 'قلعة الحيل',
       region: 'fujairah', city: 'Al Hayl', categories: ['heritage'],
-      coords: [25.1036, 56.2872], wiki: 'https://en.wikipedia.org/wiki/Al_Hayl_Castle',
+      coords: [25.0852, 56.2239], wiki: 'https://en.wikipedia.org/wiki/Al_Hayl_Castle',
       tagline: 'A ruler\'s mountain house in a silent valley.',
       overview: [
         'The restored palace, with a watchtower on the hill above it, looks over ruined stone houses and old farm terraces.'

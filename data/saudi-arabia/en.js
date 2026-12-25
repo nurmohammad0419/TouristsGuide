@@ -1679,7 +1679,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'souq-okaz', name: 'Souq Okaz', nativeName: 'سوق عكاظ',
       region: 'makkah', city: 'Taif', categories: ['heritage'], featured: true,
-      coords: [21.4813, 40.663], wiki: 'https://en.wikipedia.org/wiki/Souk_Okaz',
+      coords: [21.4695, 40.6455], wiki: 'https://en.wikipedia.org/wiki/Souk_Okaz',
       tagline: 'The legendary pre-Islamic market of poets and traders, revived as a cultural festival.',
       overview: [
         'Souq Okaz is a famous historic open-air marketplace near Taif. Founded around the early 6th century CE, it was the greatest annual gathering of pre-Islamic Arabia, where tribes came to trade, settle disputes and hold poetry contests.',
@@ -2457,7 +2457,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'uyun-al-jiwa', name: 'Uyun Al-Jiwa Heritage Town', nativeName: 'عيون الجواء التراثية',
       region: 'qassim', city: 'Uyun Al-Jiwa', categories: ['heritage','archaeology'],
-      coords: [26.5166, 43.6182],
+      coords: [26.4983, 43.6312], approx: true,
       tagline: 'A Najdi heritage town with an old Monday market.',
       overview: ['Uyun Al-Jiwa is a heritage town about 50 km north-west of Buraidah. Its restored heritage village covers about 6,000 m², and its 50-shop Souq Al-Majlis hosts one of the oldest traditional Monday markets in the area. The town\'s old mosque was originally built in 1276 AH (1860 CE), with a 16.68-metre minaret, and was renovated in 1913 and restored again in 1952. Thamudic inscriptions can be seen on rocks nearby.'],
       history: ['The town served the north-western parts of Al-Qassim and represents the large markets typical of major Najdi villages. The municipality has illuminated its heritage village and developed the 10-metre circular Al-Marqab watchtower on Al-Marqab mountain as a visitor spot.'],
@@ -3475,7 +3475,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'zaabal-castle', name: 'Za\'abal Castle, Sakaka', nativeName: 'قلعة زعبل',
       region: 'jawf', city: 'Sakaka', categories: ['heritage'],
-      coords: [29.906944, 40.186667],
+      coords: [29.9919, 40.1983],
       tagline: 'A hilltop mud-and-stone fort above Sakaka, raised on Nabataean foundations.',
       overview: ['Za\'abal Castle sits on a sandstone ridge overlooking Sakaka, its four distinctive cone-shaped defensive towers visible across the town and its palm groves. The fort as it now stands is roughly 200 years old, but it was built directly on top of much older Nabataean-era foundations, reusing a defensive position that had guarded this stretch of the Wadi al-Sirhan caravan corridor since antiquity. At the base of the ridge lies the Sisira Well (Bir Sisira), a Nabataean-period well cut about 15 metres down through solid sandstone, together with the remains of an underground irrigation channel (qanat-style) that once carried its water out to nearby fields — making the castle and well a single, continuously used defensive-and-water complex rather than two unrelated sites.'],
       history: ['The current castle is about 200 years old, built on older foundations; it guarded the town and its water supply. The Sisira Well beneath it is considerably older, attributed to the Nabataean period (roughly 1st century BCE – 1st century CE), when Sakaka lay on trade routes linking the incense road network to the north. The well\'s depth and the surviving underground channel point to a level of hydraulic engineering typical of Nabataean water management across northern Arabia.'],
@@ -4252,7 +4252,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'thumamah', name: 'Al-Thumamah National Park', nativeName: 'متنزه الثمامة',
       region: 'riyadh', city: 'Riyadh', categories: ['nature'],
-      approx: true, coords: [25.1544, 46.6503],
+      coords: [25.1544, 46.6503],
       tagline: 'Desert park and camping area north of Riyadh.',
       overview: ['Thumamah is a large desert area north of Riyadh with sand dunes, acacia trees, campsites and spring wildflowers. It is a favourite winter escape for desert picnics and camping.'],
       history: ['Protected as a national park to restore native vegetation near the capital.'],
@@ -6673,7 +6673,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-ghazalah-heritage-town', name: 'Al-Ghazalah Heritage Town', nativeName: 'بلدة الغزالة التراثية',
       region: 'hail', city: 'Al-Ghazalah', categories: ['heritage'],
-      coords: [26.7837, 41.2185],
+      coords: [26.7884, 41.3211], approx: true,
       tagline: 'A walled archaeological town south of Hail, with buildings dated to the 17th century.',
       overview: ['The Heritage Town in Al-Ghazalah is an archaeological site in Al-Ghazalah Governorate, south of Hail Province. Some of its buildings carry construction dates as early as 1111 AH (1699 CE), and its most notable feature is a mud defensive fort with a double-layered protective wall encircling the settlement. An old mud mosque in the town, dated to 1224 AH (1809 CE), is still standing nearby.'],
       history: ['Dates on some of its buildings point to construction in 1111 AH (1699 CE), with the surviving mosque added just over a century later in 1224 AH (1809 CE).'], religious: ['The old mud mosque, built in 1809, is one of the heritage town\'s notable surviving religious buildings.'],
@@ -6757,7 +6757,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'historic-kafar-village', name: 'Historic Kafar Village (Qasr Ghiyadh & Mosque)', nativeName: 'قرية كفار التاريخية',
       region: 'hail', city: 'Hail', categories: ['heritage', 'archaeology'],
-      approx: true, coords: [27.3500, 41.4500],
+      approx: true, coords: [27.4153, 41.6190],
       tagline: 'A fortified village south-west of Hail that held off a 19th-century Ottoman-Egyptian attack.',
       overview: ['Kafar (also spelled Qafar) is an old settlement south-west of Hail, preserving the ruins of Qasr Ghiyadh — a defensive fort — alongside a historic mosque in mud and stone. The village is remembered locally for repelling an Ottoman-Egyptian military incursion during the 19th century.'],
       history: ['Qasr Ghiyadh\'s ruins recall the village\'s role resisting 19th-century Ottoman-Egyptian campaigns into Najd. The adjoining mosque was built between 1334 and 1345 AH (roughly 1916–1927 CE) and has since been restored as part of the Prince Mohammed bin Salman heritage-mosque renovation programme.'],
@@ -6948,7 +6948,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'mawqaq-museums-palace', name: 'Heritage Museums & Palace of Mawqaq', nativeName: 'متاحف وديوانية موقق التراثية',
       region: 'hail', city: 'Mawqaq', categories: ['heritage'],
-      approx: true, coords: [27.2600, 41.0900],
+      approx: true, coords: [27.3840, 41.1764],
       tagline: 'Two private museums of rare stones and local heritage, plus a traditional guesthouse palace.',
       overview: ['Mawqaq town has two small private museums — Al-Mawqaq Stone Museum (a personal collection of rare stones and geological specimens) and Khalda Al-Sunaid Al-Salman Museum in the nearby Al-Hufair centre (a general heritage collection) — alongside Diwaniyat Mawqaq, a traditional mud-brick heritage palace and guesthouse symbolising the area\'s local architectural style.'],
       history: ['Diwaniyat Mawqaq reflects the Najdi tradition of the diwaniyah — a dedicated reception and guesthouse building attached to a family home — built here in traditional style.'], religious: null,
@@ -7021,7 +7021,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-mustajiddah', name: 'Historic Al-Mustajiddah, Al-Ghazalah', nativeName: 'المستجدة التاريخية',
       region: 'hail', city: 'Al-Ghazalah', categories: ['heritage'], featured: true,
-      coords: [26.7905, 41.3229],
+      coords: [26.6718, 41.5350],
       tagline: 'A walled Second Saudi State-era town built under Imam Turki bin Abdullah.',
       overview: ['Historic Al-Mustajiddah is a fortified town in Al-Ghazalah Governorate, founded in 1160 AH (1747 CE) and built up under the rule of Imam Turki bin Abdullah, founder of the Second Saudi State, with a defensive wall encircling the settlement and a historic well supplying its residents.'],
       history: ['Imam Turki bin Abdullah (r. 1824–1834) re-established Saudi rule from Riyadh after the First Saudi State\'s fall, founding the Second Saudi State; Al-Mustajiddah\'s construction under his patronage ties this small Hail Province town directly into that wider 19th-century political history.'],
@@ -8800,7 +8800,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-ardiyat-heritage-museum', name: 'Al-Ardiyat Heritage Museum', nativeName: 'متحف تراث العرضيات بسبت شمران',
       region: 'makkah', city: 'Al-Ardiyat', categories: ['heritage'], approx: true,
-      coords: [19.4000, 41.5500],
+      coords: [19.4726, 41.7907],
       tagline: 'Traditional dress, tools and daily life of the Al-Ardiyat highlands.',
       overview: [
         'This regional museum in Sabt Shamran collects traditional clothing, agricultural tools and cultural artefacts from across Al-Ardiyat Governorate, offering a focused look at the everyday material culture of its highland farming communities.',
@@ -9014,7 +9014,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'jabal-shamnaseer', name: 'Jabal Shamnaseer', nativeName: 'جبل شمنصير',
       region: 'makkah', city: 'Al-Kamil', categories: ['nature', 'archaeology'],
-      coords: [22.27778, 39.97361],
+      coords: [22.3277, 39.9600],
       tagline: 'A 1,618-metre landmark mountain of the Banu Sulaym homeland.',
       overview: [
         'Jabal Shamnaseer, rising to 1,618 m, is one of the best-known mountains of the Banu Sulaym tribal region, a name that appears repeatedly in early Arabic poetry and tribal history connected to this part of the Hijaz.',
@@ -9205,7 +9205,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-maghra-heritage-village-ranyah', name: 'Al-Maghra Heritage Village, Bir Al-Hijazah & Rock Art', nativeName: 'قرية المغرى وبئر الحجيزة ونقوش رنية',
       region: 'makkah', city: 'Ranyah', categories: ['heritage', 'archaeology'], approx: true,
-      coords: [21.2500, 42.2000],
+      coords: [21.2572, 42.8502],
       tagline: 'A Hilali-and-Ottoman-era fortified village with a mountain well and ancient caravan carvings.',
       overview: [
         'Al-Maghra is a heritage village combining stone-and-mud fortification from the Hilali and Ottoman periods with Bir Al-Hijazah, a well cut into the mountainside that supplied water to the settlement and passing travellers.',
@@ -10482,7 +10482,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'ash-shuara-jabal-thahlan', name: 'Ash Shu\'ara Heritage Village & Jabal Thahlan', nativeName: 'قرية الشعراء وجبل ثهلان',
       region: 'riyadh', city: 'Al-Dawadmi', categories: ['heritage', 'nature', 'archaeology'],
-      coords: [24.2175, 44.1239], wiki: '',
+      coords: [24.2629, 44.1823], wiki: '',
       tagline: 'A restored Najdi village beneath a 62 km mountain range carved with ancient rock art.',
       overview: [
         'Ash Shu\'ara Heritage Village is a restored settlement built in traditional Najdi mud-brick style, with marked hiking routes threading through and around it — a popular spot for walking and photographing vernacular architecture.',
@@ -10807,7 +10807,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'nafahat-almadi-museum', name: 'Nafahat Al-Madi Museum', nativeName: 'متحف نفحات الماضي',
       region: 'riyadh', city: 'Al-Hariq', categories: ['heritage'],
-      approx: true, coords: [23.58, 46.76], wiki: '',
+      approx: true, coords: [23.6336, 46.5139], wiki: '',
       tagline: '"Breaths of the Past" — a local museum of Al-Hariq\'s heritage and archaeological finds.',
       overview: [
         'Nafahat Al-Madi ("breaths of the past") Museum displays a collection of local heritage items and archaeological finds from the Al-Hariq area, preserving everyday objects and history for residents and visitors alike.',
@@ -12634,15 +12634,15 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-atawlah', name: 'Al-Atawilah Heritage Village, Al-Dar Al-Kabir Fort & Historic Mosque', nativeName: 'قرية الأطاولة التراثية وحصن الدار الكبير ومسجدها التاريخي',
       region: 'bahah', city: 'Al-Qura', categories: ['heritage'], featured: true,
-      coords: [20.523609, 41.5954626],
+      coords: [20.2475, 41.3607], approx: true,
       tagline: 'A restored stone village in Al-Qura Governorate, built around the Al-Dar Al-Kabir fort and an old market.',
-      overview: ['Al-Atawilah (also transliterated Al-Atawlah) is a restored highland village of multi-storey stone houses, narrow lanes and watchtowers in Al-Qura Governorate, north-east of Al-Bahah city. Its best-known landmark is Al-Dar Al-Kabir ("the great house"), a fortified stone keep that anchors the village alongside a historic market, with a heritage market and seasonal festivals held around the restored core.', 'The village\'s historic mosque was restored under the Prince Mohammed bin Salman heritage-restoration programme for Al-Bahah\'s historic mosques, which has returned a number of the province\'s old stone-and-wood mosques to use while preserving their original form.'],
+      overview: ['Al-Atawilah (also transliterated Al-Atawlah) is a restored highland village of multi-storey stone houses, narrow lanes and watchtowers in Al-Qura Governorate, north of Al-Bahah city. Its best-known landmark is Al-Dar Al-Kabir ("the great house"), a fortified stone keep that anchors the village alongside a historic market, with a heritage market and seasonal festivals held around the restored core.', 'The village\'s historic mosque was restored under the Prince Mohammed bin Salman heritage-restoration programme for Al-Bahah\'s historic mosques, which has returned a number of the province\'s old stone-and-wood mosques to use while preserving their original form.'],
       history: ['The village is several centuries old and reflects the stone architecture of the Sarawat mountains; Al-Dar Al-Kabir fort and the adjoining market were historically the defensive and commercial heart of the settlement.'],
       religious: ['The restored historic mosque remains a functioning place of worship; non-Muslim visitors should view respectfully from outside prayer times.'],
       highlights: ['Al-Dar Al-Kabir fortified keep', 'Historic market', 'Restored historic mosque', 'Stone houses and watchtowers'],
       hours: { summary: 'Daytime and evening', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'Al-Bahah (ABT)', road: 'Al-Qura Governorate, north-east of Al-Bahah city.', transport: 'Car.' },
+      gettingThere: { airport: 'Al-Bahah (ABT)', road: 'Al-Qura Governorate, north of Al-Bahah city.', transport: 'Car.' },
       bestTime: 'June – September', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Combine with a wider Al-Qura Governorate heritage drive.']
     },
 
@@ -12791,7 +12791,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'hazna-village-baljurashi', name: 'Hazna Village, Old Mosque & Souq Ibn Alwaleed', nativeName: 'قرية حزنة والمسجد القديم وسوق ابن الوليد',
       region: 'bahah', city: 'Baljurashi', categories: ['heritage'],
-      coords: [19.7674458, 41.4342284],
+      coords: [19.8392, 41.5465],
       tagline: 'An old village, mosque and traditional souq south of Baljurashi.',
       overview: ['Hazna Village, south of Baljurashi, combines an old stone settlement with an historic mosque and the traditional Souq Ibn Alwaleed, giving a fuller picture of a working highland village than a single monument alone — homes, place of worship and marketplace together.'],
       history: ['The three elements — village, mosque and souq — developed together as the working core of the settlement, a pattern repeated in several of Al-Bahah\'s older villages.'],
@@ -15256,7 +15256,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'jabal-burnus', name: 'Jabal Burnus', nativeName: 'جبل برنس',
       region: 'jawf', city: 'Sakaka', categories: ['archaeology', 'nature'], approx: true,
-      coords: [29.9500, 40.1200],
+      coords: [29.9900, 40.1900],
       tagline: 'A hill above Sakaka with ancient suspended tombs and rock art.',
       overview: ['Jabal Burnus is a rocky hill near Sakaka known for ancient "suspended" or cliff-set burial tombs cut into its rock faces, together with rock art panels depicting animals and figures from the area\'s pre-Islamic past.'],
       history: ['Cliff and rock-cut tombs of this kind are a recurring feature of Al-Jawf\'s pre-Islamic archaeology, generally attributed to communities active in the region in the centuries before and after the turn of the era, contemporary with the Nabataean and Thamudic material found at nearby sites such as Al-Tuwayr and Za\'abal Castle.'],

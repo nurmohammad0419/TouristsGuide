@@ -6050,11 +6050,11 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "ash-shuara-jabal-thahlan": [
   {
-   "src": "assets/photos/ash-shuara-jabal-thahlan/1.webp",
-   "thumb": "assets/photos/ash-shuara-jabal-thahlan/1-sm.webp",
+   "src": "assets/photos/ash-shuara-jabal-thahlan/2.webp",
+   "thumb": "assets/photos/ash-shuara-jabal-thahlan/2-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
    "license": "Copernicus open licence",
-   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.218&lng=44.124&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-08-05T00%3A00%3A00.000Z&toTime=2026-08-05T23%3A59%3A59.999Z"
+   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.256&lng=44.17&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-08-05T00%3A00%3A00.000Z&toTime=2026-08-05T23%3A59%3A59.999Z"
   }
  ],
  "wadi-mawan-canyon": [
@@ -6343,6 +6343,47 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Prof. Mortel",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/43714545@N06/50703487276"
+  }
+ ],
+ "jabal-aban-al-asmar": [
+  {
+   "src": "assets/photos/jabal-aban-al-asmar/1.webp",
+   "thumb": "assets/photos/jabal-aban-al-asmar/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316788048"
+  },
+  {
+   "src": "assets/photos/jabal-aban-al-asmar/2.webp",
+   "thumb": "assets/photos/jabal-aban-al-asmar/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49317291916"
+  },
+  {
+   "src": "assets/photos/jabal-aban-al-asmar/3.webp",
+   "thumb": "assets/photos/jabal-aban-al-asmar/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/49316670618"
+  }
+ ],
+ "jabal-yateeb": [
+  {
+   "src": "assets/photos/jabal-yateeb/1.webp",
+   "thumb": "assets/photos/jabal-yateeb/1-sm.webp",
+   "credit": "Hail info معلومات حائل",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/133340279@N08/17819733306"
+  }
+ ],
+ "hima-zone-other-sites": [
+  {
+   "src": "assets/photos/hima-zone-other-sites/1.webp",
+   "thumb": "assets/photos/hima-zone-other-sites/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51564709493"
   }
  ]
 } });
