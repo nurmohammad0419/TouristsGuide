@@ -5706,6 +5706,13 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "ras-mishab-port": [
   {
+   "src": "assets/photos/ras-mishab-port/2.webp",
+   "thumb": "assets/photos/ras-mishab-port/2-sm.webp",
+   "credit": "Satellite view, July 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  },
+  {
    "src": "assets/photos/ras-mishab-port/1.webp",
    "thumb": "assets/photos/ras-mishab-port/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -7223,6 +7230,51 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Bernhard Moritz (1914), Library of Congress",
    "license": "Public domain",
    "page": "https://www.loc.gov/item/2014648763/"
+  }
+ ],
+ "prince-majid-park": [
+  {
+   "src": "assets/photos/prince-majid-park/1.webp",
+   "thumb": "assets/photos/prince-majid-park/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "souq-taibah": [
+  {
+   "src": "assets/photos/souq-taibah/1.webp",
+   "thumb": "assets/photos/souq-taibah/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "snow-city-othaim": [
+  {
+   "src": "assets/photos/snow-city-othaim/1.webp",
+   "thumb": "assets/photos/snow-city-othaim/1-sm.webp",
+   "credit": "Satellite view, July 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "king-salman-science-oasis": [
+  {
+   "src": "assets/photos/king-salman-science-oasis/1.webp",
+   "thumb": "assets/photos/king-salman-science-oasis/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "al-watan-park": [
+  {
+   "src": "assets/photos/al-watan-park/1.webp",
+   "thumb": "assets/photos/al-watan-park/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
   }
  ]
 } });

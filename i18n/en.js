@@ -161,7 +161,7 @@ window.TG_I18N.en = {
     approach: [
       'Every spot is cross-checked against multiple sources (heritage authorities, news coverage, official tourism sites, Wikipedia, and verified visitor-submitted locations) before it is added.',
       'We never invent facts, coordinates or history. When a detail is uncertain or sourcing is thin, the page says so plainly — marked for a visitor to confirm locally — rather than presenting a guess as fact.',
-      'Photos are either openly licensed (Wikimedia Commons, NASA and Copernicus Sentinel satellite views, with full attribution and a link to the source) or contributed directly by travellers who have visited the spot.',
+      'Photos are either openly licensed (Wikimedia Commons, Flickr, KartaView, iNaturalist, the Library of Congress and other open collections, plus NASA, Copernicus Sentinel and Satellogic EarthView satellite views, with full attribution and a link to the source) or contributed directly by travellers who have visited the spot.',
       'The site is under continuous expansion — new spots, corrected locations and fresh photos are added as they are verified.'
     ],
     scopeTitle: 'What\'s covered today',
@@ -211,7 +211,7 @@ window.TG_I18N.en = {
           'Ticket links, tour bookings and hotel searches on this site may lead to third-party providers (see our Affiliate Disclosure). Any booking, payment or dispute is strictly between you and that provider — GoSpotGuide is not a party to that transaction.'
         ]],
         ['Content and intellectual property', [
-          'Site text, design and original photography are © GoSpotGuide unless marked otherwise. Wikimedia Commons photos are used under their respective open licenses with attribution. Satellite views contain modified Copernicus Sentinel data; NASA images are in the public domain and imply no endorsement. Do not reproduce site text wholesale without permission.'
+          'Site text, design and original photography are © GoSpotGuide unless marked otherwise. Photos from Wikimedia Commons and other open collections are used under their respective open licenses with attribution. Satellite views contain modified Copernicus Sentinel data or Satellogic EarthView imagery (CC BY 4.0), as credited under each picture; NASA images are in the public domain and imply no endorsement. Do not reproduce site text wholesale without permission.'
         ]],
         ['Changes', [
           'These terms may be updated as the site grows; continued use after a change means you accept the updated terms.'

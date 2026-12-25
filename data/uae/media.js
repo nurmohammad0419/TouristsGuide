@@ -496,6 +496,13 @@ TG.registerMedia('uae', { spots: {
  ],
  "al-noor-island": [
   {
+   "src": "assets/photos/al-noor-island/2.webp",
+   "thumb": "assets/photos/al-noor-island/2-sm.webp",
+   "credit": "Satellite view, December 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  },
+  {
    "src": "assets/photos/al-noor-island/1.webp",
    "thumb": "assets/photos/al-noor-island/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -2889,6 +2896,13 @@ TG.registerMedia('uae', { spots: {
  ],
  "al-hayl-castle": [
   {
+   "src": "assets/photos/al-hayl-castle/2.webp",
+   "thumb": "assets/photos/al-hayl-castle/2-sm.webp",
+   "credit": "Arabella Willing / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/149630702"
+  },
+  {
    "src": "assets/photos/al-hayl-castle/1.webp",
    "thumb": "assets/photos/al-hayl-castle/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -3162,6 +3176,222 @@ TG.registerMedia('uae', { spots: {
    "credit": "SEVEN / KartaView",
    "license": "CC BY-SA 4.0",
    "page": "https://kartaview.org/details/5124809/148/track-info"
+  }
+ ],
+ "etihad-museum": [
+  {
+   "src": "assets/photos/etihad-museum/1.webp",
+   "thumb": "assets/photos/etihad-museum/1-sm.webp",
+   "credit": "Satellite view, August 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "mohammed-bin-rashid-library": [
+  {
+   "src": "assets/photos/mohammed-bin-rashid-library/1.webp",
+   "thumb": "assets/photos/mohammed-bin-rashid-library/1-sm.webp",
+   "credit": "Satellite view, December 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "jameel-arts-centre": [
+  {
+   "src": "assets/photos/jameel-arts-centre/1.webp",
+   "thumb": "assets/photos/jameel-arts-centre/1-sm.webp",
+   "credit": "Satellite view, December 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "deira-waterfront-market": [
+  {
+   "src": "assets/photos/deira-waterfront-market/1.webp",
+   "thumb": "assets/photos/deira-waterfront-market/1-sm.webp",
+   "credit": "Satellite view, August 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "national-aquarium-abu-dhabi": [
+  {
+   "src": "assets/photos/national-aquarium-abu-dhabi/1.webp",
+   "thumb": "assets/photos/national-aquarium-abu-dhabi/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "souk-qaryat-al-beri": [
+  {
+   "src": "assets/photos/souk-qaryat-al-beri/1.webp",
+   "thumb": "assets/photos/souk-qaryat-al-beri/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "umm-al-emarat-park": [
+  {
+   "src": "assets/photos/umm-al-emarat-park/1.webp",
+   "thumb": "assets/photos/umm-al-emarat-park/1-sm.webp",
+   "credit": "Satellite view, October 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "gold-diamond-park": [
+  {
+   "src": "assets/photos/gold-diamond-park/1.webp",
+   "thumb": "assets/photos/gold-diamond-park/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "ain-al-madhab-heritage-village": [
+  {
+   "src": "assets/photos/ain-al-madhab-heritage-village/1.webp",
+   "thumb": "assets/photos/ain-al-madhab-heritage-village/1-sm.webp",
+   "credit": "Satellite view, October 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "fujairah-museum": [
+  {
+   "src": "assets/photos/fujairah-museum/1.webp",
+   "thumb": "assets/photos/fujairah-museum/1-sm.webp",
+   "credit": "Satellite view, July 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "fujairah-fort": [
+  {
+   "src": "assets/photos/fujairah-fort/1.webp",
+   "thumb": "assets/photos/fujairah-fort/1-sm.webp",
+   "credit": "Satellite view, July 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "kalba-fort": [
+  {
+   "src": "assets/photos/kalba-fort/1.webp",
+   "thumb": "assets/photos/kalba-fort/1-sm.webp",
+   "credit": "Satellite view, October 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "dubai-hills-mall": [
+  {
+   "src": "assets/photos/dubai-hills-mall/1.webp",
+   "thumb": "assets/photos/dubai-hills-mall/1-sm.webp",
+   "credit": "Satellite view, August 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "img-worlds-of-adventure": [
+  {
+   "src": "assets/photos/img-worlds-of-adventure/1.webp",
+   "thumb": "assets/photos/img-worlds-of-adventure/1-sm.webp",
+   "credit": "Satellite view, December 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "king-faisal-mosque-sharjah": [
+  {
+   "src": "assets/photos/king-faisal-mosque-sharjah/1.webp",
+   "thumb": "assets/photos/king-faisal-mosque-sharjah/1-sm.webp",
+   "credit": "Satellite view, December 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "manar-mall": [
+  {
+   "src": "assets/photos/manar-mall/1.webp",
+   "thumb": "assets/photos/manar-mall/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "al-naeem-mall": [
+  {
+   "src": "assets/photos/al-naeem-mall/1.webp",
+   "thumb": "assets/photos/al-naeem-mall/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "lulu-mall-fujairah": [
+  {
+   "src": "assets/photos/lulu-mall-fujairah/1.webp",
+   "thumb": "assets/photos/lulu-mall-fujairah/1-sm.webp",
+   "credit": "Satellite view, July 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "nad-al-sheba-mall": [
+  {
+   "src": "assets/photos/nad-al-sheba-mall/1.webp",
+   "thumb": "assets/photos/nad-al-sheba-mall/1-sm.webp",
+   "credit": "Satellite view, December 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "palm-jumeirah-mall": [
+  {
+   "src": "assets/photos/palm-jumeirah-mall/1.webp",
+   "thumb": "assets/photos/palm-jumeirah-mall/1-sm.webp",
+   "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "jumeirah-archaeological-site": [
+  {
+   "src": "assets/photos/jumeirah-archaeological-site/1.webp",
+   "thumb": "assets/photos/jumeirah-archaeological-site/1-sm.webp",
+   "credit": "Satellite view, August 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "dubai-design-district": [
+  {
+   "src": "assets/photos/dubai-design-district/1.webp",
+   "thumb": "assets/photos/dubai-design-district/1-sm.webp",
+   "credit": "Satellite view, August 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "arte-museum-dubai": [
+  {
+   "src": "assets/photos/arte-museum-dubai/1.webp",
+   "thumb": "assets/photos/arte-museum-dubai/1-sm.webp",
+   "credit": "Satellite view, August 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "yas-skydive-arena": [
+  {
+   "src": "assets/photos/yas-skydive-arena/1.webp",
+   "thumb": "assets/photos/yas-skydive-arena/1-sm.webp",
+   "credit": "Satellite view, November 2022. Satellogic EarthView, colour-corrected",
+   "license": "CC BY 4.0",
+   "page": "https://registry.opendata.aws/satellogic-earthview/"
   }
  ]
 } });

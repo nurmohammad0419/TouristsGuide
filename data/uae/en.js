@@ -556,7 +556,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'saadiyat-beach', name: 'Saadiyat Beach', nativeName: 'شاطئ السعديات',
       region: 'abu-dhabi', city: 'Abu Dhabi', categories: ['coast', 'nature'],
-      coords: [24.5578, 54.4433],
+      coords: [24.5488, 54.4368],
       tagline: 'White sand where hawksbill turtles nest.',
       overview: [
         'Saadiyat\'s 9 km of natural white sand and clear water is the finest beach near the city. It is split between public access points, beach clubs and hotels.',
