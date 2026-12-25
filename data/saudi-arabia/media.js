@@ -2673,6 +2673,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Shared by site owner",
    "license": "",
    "page": ""
+  },
+  {
+   "src": "assets/photos/fayd/1.webp",
+   "thumb": "assets/photos/fayd/1-sm.webp",
+   "credit": "Monica Moscatelli, Sustainability (2024), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/su16167055"
+  },
+  {
+   "src": "assets/photos/fayd/2.webp",
+   "thumb": "assets/photos/fayd/2-sm.webp",
+   "credit": "Monica Moscatelli, Sustainability (2024), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/su16167055"
   }
  ],
  "unaizah": [
@@ -4340,6 +4354,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://www.flickr.com/photos/43714545@N06/50225204356"
   },
   {
+   "src": "assets/photos/harrat-khaybar-volcanoes/2.webp",
+   "thumb": "assets/photos/harrat-khaybar-volcanoes/2-sm.webp",
+   "credit": "V. Hugonnot et al., Plants (2025), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/plants14223423"
+  },
+  {
    "src": "assets/photos/harrat-khaybar-volcanoes/1.webp",
    "thumb": "assets/photos/harrat-khaybar-volcanoes/1-sm.webp",
    "credit": "NASA, International Space Station (2008), cropped",
@@ -4578,6 +4599,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Wretch Fossil",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/12527956@N07/54553448083"
+  },
+  {
+   "src": "assets/photos/al-naslaa-rock/1.webp",
+   "thumb": "assets/photos/al-naslaa-rock/1-sm.webp",
+   "credit": "Majeed Khan, Arts (2013), cropped",
+   "license": "CC BY 3.0",
+   "page": "https://doi.org/10.3390/arts2040447"
   }
  ],
  "six-senses-southern-dunes": [
@@ -6833,6 +6861,13 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "najd-khayran-jabal-al-kawkab": [
   {
+   "src": "assets/photos/najd-khayran-jabal-al-kawkab/2.webp",
+   "thumb": "assets/photos/najd-khayran-jabal-al-kawkab/2-sm.webp",
+   "credit": "Majeed Khan, Arts (2013), cropped",
+   "license": "CC BY 3.0",
+   "page": "https://doi.org/10.3390/arts2040447"
+  },
+  {
    "src": "assets/photos/najd-khayran-jabal-al-kawkab/1.webp",
    "thumb": "assets/photos/najd-khayran-jabal-al-kawkab/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -7205,6 +7240,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "عودة سدير",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/w/index.php?curid=37138701"
+  },
+  {
+   "src": "assets/photos/sudair-heritage-villages/2.webp",
+   "thumb": "assets/photos/sudair-heritage-villages/2-sm.webp",
+   "credit": "S. Mazzetto & F. Vanini, Sustainability (2023), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/su15129819"
   }
  ],
  "al-manshiyah-hejaz-railway-station": [
@@ -7233,6 +7275,34 @@ TG.registerMedia('saudi-arabia', { spots: {
   }
  ],
  "prince-majid-park": [
+  {
+   "src": "assets/photos/prince-majid-park/2.webp",
+   "thumb": "assets/photos/prince-majid-park/2-sm.webp",
+   "credit": "M. Abouhassan et al., Sustainability (2025), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/su17062551"
+  },
+  {
+   "src": "assets/photos/prince-majid-park/3.webp",
+   "thumb": "assets/photos/prince-majid-park/3-sm.webp",
+   "credit": "M. Abouhassan et al., Sustainability (2025), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/su17062551"
+  },
+  {
+   "src": "assets/photos/prince-majid-park/4.webp",
+   "thumb": "assets/photos/prince-majid-park/4-sm.webp",
+   "credit": "M. Abouhassan et al., Sustainability (2025), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/su17062551"
+  },
+  {
+   "src": "assets/photos/prince-majid-park/5.webp",
+   "thumb": "assets/photos/prince-majid-park/5-sm.webp",
+   "credit": "M. Abouhassan et al., Sustainability (2025), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/su17062551"
+  },
   {
    "src": "assets/photos/prince-majid-park/1.webp",
    "thumb": "assets/photos/prince-majid-park/1-sm.webp",
@@ -7275,6 +7345,77 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Satellite view, September 2022. Satellogic EarthView, colour-corrected",
    "license": "CC BY 4.0",
    "page": "https://registry.opendata.aws/satellogic-earthview/"
+  }
+ ],
+ "bujairi-terrace": [
+  {
+   "src": "assets/photos/bujairi-terrace/1.webp",
+   "thumb": "assets/photos/bujairi-terrace/1-sm.webp",
+   "credit": "Eman Abowardah, Buildings (2025), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/buildings15244531"
+  },
+  {
+   "src": "assets/photos/bujairi-terrace/2.webp",
+   "thumb": "assets/photos/bujairi-terrace/2-sm.webp",
+   "credit": "M. A. Bay et al., Sustainability (2022), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/su141710718"
+  },
+  {
+   "src": "assets/photos/bujairi-terrace/3.webp",
+   "thumb": "assets/photos/bujairi-terrace/3-sm.webp",
+   "credit": "H. E. Al Khalifa et al., Land (2026), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/land15040554"
+  },
+  {
+   "src": "assets/photos/bujairi-terrace/4.webp",
+   "thumb": "assets/photos/bujairi-terrace/4-sm.webp",
+   "credit": "H. E. Al Khalifa et al., Land (2026), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/land15040554"
+  }
+ ],
+ "raghbah-watchtower": [
+  {
+   "src": "assets/photos/raghbah-watchtower/1.webp",
+   "thumb": "assets/photos/raghbah-watchtower/1-sm.webp",
+   "credit": "S. Mazzetto & F. Vanini, Sustainability (2023), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/su15129819"
+  },
+  {
+   "src": "assets/photos/raghbah-watchtower/2.webp",
+   "thumb": "assets/photos/raghbah-watchtower/2-sm.webp",
+   "credit": "Heritage Commission, cropped",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=93507759"
+  }
+ ],
+ "tayma-prehistoric-sites": [
+  {
+   "src": "assets/photos/tayma-prehistoric-sites/1.webp",
+   "thumb": "assets/photos/tayma-prehistoric-sites/1-sm.webp",
+   "credit": "Majeed Khan, Arts (2013), cropped",
+   "license": "CC BY 3.0",
+   "page": "https://doi.org/10.3390/arts2040447"
+  },
+  {
+   "src": "assets/photos/tayma-prehistoric-sites/2.webp",
+   "thumb": "assets/photos/tayma-prehistoric-sites/2-sm.webp",
+   "credit": "Majeed Khan, Arts (2013), cropped",
+   "license": "CC BY 3.0",
+   "page": "https://doi.org/10.3390/arts2040447"
+  }
+ ],
+ "wadi-fatimah-marr-alzahran": [
+  {
+   "src": "assets/photos/wadi-fatimah-marr-alzahran/1.webp",
+   "thumb": "assets/photos/wadi-fatimah-marr-alzahran/1-sm.webp",
+   "credit": "B. A. Arebu et al., Hydrology (2026), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/hydrology13030093"
   }
  ]
 } });

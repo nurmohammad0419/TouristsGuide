@@ -48,6 +48,13 @@ TG.registerMedia('uae', { spots: {
    "page": "https://www.flickr.com/photos/43296902@N00/53383361506"
   },
   {
+   "src": "assets/photos/sir-bani-yas-island/3.webp",
+   "thumb": "assets/photos/sir-bani-yas-island/3-sm.webp",
+   "credit": "Adriaan De Man, Religions (2022), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/rel13080715"
+  },
+  {
    "src": "assets/photos/sir-bani-yas-island/1.webp",
    "thumb": "assets/photos/sir-bani-yas-island/1-sm.webp",
    "credit": "NASA, International Space Station (2010), cropped",
@@ -2920,6 +2927,20 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "ed-dur": [
+  {
+   "src": "assets/photos/ed-dur/2.webp",
+   "thumb": "assets/photos/ed-dur/2-sm.webp",
+   "credit": "Adriaan De Man, Religions (2022), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/rel13080715"
+  },
+  {
+   "src": "assets/photos/ed-dur/3.webp",
+   "thumb": "assets/photos/ed-dur/3-sm.webp",
+   "credit": "Adriaan De Man, Religions (2022), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.3390/rel13080715"
+  },
   {
    "src": "assets/photos/ed-dur/1.webp",
    "thumb": "assets/photos/ed-dur/1-sm.webp",
