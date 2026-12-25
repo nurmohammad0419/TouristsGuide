@@ -1079,6 +1079,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '1–2 hours', dress: 'Modest swimwear.', tips: ['Confirm current access given ongoing NEOM construction.']
     },
     {
+      id: "abu-taqiqa-palace", name: "Abu Taqiqa Palace, Sharma", nativeName: "قصر أبو طقيقة",
+      region: "tabuk", city: "Sharma", categories: ["heritage"],
+      coords: [27.99412, 35.22164],
+      tagline: "The ruined stone house of a Huwaitat sheikhly family in the desert near Sharma.",
+      overview: ["Abu Taqiqa Palace (also spelled Abu Tuqaiqa) is an old stone building standing alone on open ground about 4 km east of Sharma Beach. Its walls, doorway and rows of windows survive, with some wooden roof beams still in place inside.", "The name is that of the Abu Tuqaiqa family, sheikhs of the Huwaitat tribe on this part of the Red Sea coast."],
+      history: ["A biography published by the Huwaitat tribe's website says Sheikh Mahmoud Abu Tuqaiqa died in 1359 AH (1940) in the palace of his father, Sheikh Ahmad bin Rafi' Abu Tuqaiqa, in Sharma. This is probably the same building, but we found no official record that confirms it or gives a construction date."],
+      religious: null,
+      highlights: ["Old stone walls with doorways and windows", "Link with the Huwaitat tribe's history", "Open desert setting near the Red Sea coast"],
+      hours: {"summary": "Verification pending — check before visiting", "details": [], "note": "Google Maps lists it as a museum, but we found no published opening hours. The site is in the NEOM area, where access can change."},
+      tickets: {"required": false, "price": "Not published", "how": ["Confirm current access locally."], "links": []},
+      gettingThere: {"airport": "NEOM Bay Airport", "road": "About 4 km inland (east) of Sharma Beach, Tabuk Province.", "transport": "Car."},
+      bestTime: "October – April",
+      duration: "20–30 minutes",
+      dress: "Sturdy shoes, sun protection.",
+      tips: ["The walls and roof beams are old; do not climb on them or stand under loose parts.", "Combine with Sharma Beach."]
+    },
+    {
       id: 'sindalah-island', name: 'Sindalah Island, NEOM', nativeName: 'جزيرة سندالة – نيوم',
       region: 'tabuk', city: 'NEOM', categories: ['coast', 'modern'],
       status: 'check',
