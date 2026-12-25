@@ -3458,5 +3458,14 @@ TG.registerMedia('uae', { spots: {
    "license": "Free use with credit",
    "page": "https://www.pmindia.gov.in/en/gallery_image/pm-in-united-arab-emirates-uae-february-14-2024/"
   }
+ ],
+ "al-bithnah-fort": [
+  {
+   "src": "assets/photos/al-bithnah-fort/1.webp",
+   "thumb": "assets/photos/al-bithnah-fort/1-sm.webp",
+   "credit": "Free photo via needpix.com",
+   "license": "CC0",
+   "page": "https://www.needpix.com/photo/1001208/fort-uae-castle-attraction-fortification-emirate-fujairah-history-historical"
+  }
  ]
 } });

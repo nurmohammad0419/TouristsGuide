@@ -7794,6 +7794,41 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "buraydah-watchtowers-gates": [
   {
+   "src": "assets/photos/buraydah-watchtowers-gates/2.webp",
+   "thumb": "assets/photos/buraydah-watchtowers-gates/2-sm.webp",
+   "credit": "Y. Rahmayati & R. Alsaid, Journal of City: Branding and Authenticity, 2024",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.61511/jcbau.v2i1.2024.966"
+  },
+  {
+   "src": "assets/photos/buraydah-watchtowers-gates/3.webp",
+   "thumb": "assets/photos/buraydah-watchtowers-gates/3-sm.webp",
+   "credit": "S. Rahmayati & M. Alsaid, Journal of City: Branding and Authenticity, 2024",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.61511/jcbau.v2i1.2024.966"
+  },
+  {
+   "src": "assets/photos/buraydah-watchtowers-gates/4.webp",
+   "thumb": "assets/photos/buraydah-watchtowers-gates/4-sm.webp",
+   "credit": "S. Rahmayati & M. Alsaid, Journal of City: Branding and Authenticity, 2024",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.61511/jcbau.v2i1.2024.966"
+  },
+  {
+   "src": "assets/photos/buraydah-watchtowers-gates/5.webp",
+   "thumb": "assets/photos/buraydah-watchtowers-gates/5-sm.webp",
+   "credit": "S. Rahmayati & M. Alsaid, Journal of City: Branding and Authenticity, 2024",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.61511/jcbau.v2i1.2024.966"
+  },
+  {
+   "src": "assets/photos/buraydah-watchtowers-gates/6.webp",
+   "thumb": "assets/photos/buraydah-watchtowers-gates/6-sm.webp",
+   "credit": "S. Rahmayati & M. Alsaid, Journal of City: Branding and Authenticity, 2024",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.61511/jcbau.v2i1.2024.966"
+  },
+  {
    "src": "assets/photos/buraydah-watchtowers-gates/1.webp",
    "thumb": "assets/photos/buraydah-watchtowers-gates/1-sm.webp",
    "credit": "Capt. G. E. Leachman (1912), The Geographical Journal",
