@@ -5805,6 +5805,13 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "wadi-al-rummah": [
   {
+   "src": "assets/photos/wadi-al-rummah/2.webp",
+   "thumb": "assets/photos/wadi-al-rummah/2-sm.webp",
+   "credit": "Capt. W. H. I. Shakespear (1914), The Geographical Journal",
+   "license": "Public domain",
+   "page": "https://archive.org/details/sim_geographical-journal_1922-06_59_6"
+  },
+  {
    "src": "assets/photos/wadi-al-rummah/1.webp",
    "thumb": "assets/photos/wadi-al-rummah/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -5813,6 +5820,20 @@ TG.registerMedia('saudi-arabia', { spots: {
   }
  ],
  "al-hutaymah-crater": [
+  {
+   "src": "assets/photos/al-hutaymah-crater/2.webp",
+   "thumb": "assets/photos/al-hutaymah-crater/2-sm.webp",
+   "credit": "U.S. Geological Survey, Open-File Report 85-125 (1985)",
+   "license": "Public domain",
+   "page": "https://pubs.usgs.gov/publication/ofr85125"
+  },
+  {
+   "src": "assets/photos/al-hutaymah-crater/3.webp",
+   "thumb": "assets/photos/al-hutaymah-crater/3-sm.webp",
+   "credit": "U.S. Geological Survey, Open-File Report 85-125 (1985)",
+   "license": "Public domain",
+   "page": "https://pubs.usgs.gov/publication/ofr85125"
+  },
   {
    "src": "assets/photos/al-hutaymah-crater/1.webp",
    "thumb": "assets/photos/al-hutaymah-crater/1-sm.webp",
@@ -5867,6 +5888,13 @@ TG.registerMedia('saudi-arabia', { spots: {
   }
  ],
  "harrat-kishb-volcanic-field": [
+  {
+   "src": "assets/photos/harrat-kishb-volcanic-field/2.webp",
+   "thumb": "assets/photos/harrat-kishb-volcanic-field/2-sm.webp",
+   "credit": "U.S. Geological Survey, Professional Paper 560-A (1989)",
+   "license": "Public domain",
+   "page": "https://pubs.usgs.gov/publication/pp560A"
+  },
   {
    "src": "assets/photos/harrat-kishb-volcanic-field/1.webp",
    "thumb": "assets/photos/harrat-kishb-volcanic-field/1-sm.webp",
@@ -7660,6 +7688,51 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1883)",
    "license": "Public domain",
    "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  }
+ ],
+ "malham-historic-town": [
+  {
+   "src": "assets/photos/malham-historic-town/1.webp",
+   "thumb": "assets/photos/malham-historic-town/1-sm.webp",
+   "credit": "Capt. W. H. I. Shakespear (1914), The Geographical Journal",
+   "license": "Public domain",
+   "page": "https://archive.org/details/sim_geographical-journal_1922-05_59_5"
+  }
+ ],
+ "jalajil-heritage-village": [
+  {
+   "src": "assets/photos/jalajil-heritage-village/1.webp",
+   "thumb": "assets/photos/jalajil-heritage-village/1-sm.webp",
+   "credit": "Capt. W. H. I. Shakespear (1914), The Geographical Journal",
+   "license": "Public domain",
+   "page": "https://archive.org/details/sim_geographical-journal_1922-05_59_5"
+  }
+ ],
+ "buraydah-watchtowers-gates": [
+  {
+   "src": "assets/photos/buraydah-watchtowers-gates/1.webp",
+   "thumb": "assets/photos/buraydah-watchtowers-gates/1-sm.webp",
+   "credit": "Capt. G. E. Leachman (1912), The Geographical Journal",
+   "license": "Public domain",
+   "page": "https://archive.org/details/sim_geographical-journal_1914-05_43_5"
+  }
+ ],
+ "al-mithnab": [
+  {
+   "src": "assets/photos/al-mithnab/1.webp",
+   "thumb": "assets/photos/al-mithnab/1-sm.webp",
+   "credit": "Capt. G. E. Leachman (1912), The Geographical Journal",
+   "license": "Public domain",
+   "page": "https://archive.org/details/sim_geographical-journal_1914-05_43_5"
+  }
+ ],
+ "thaniyat-al-wada": [
+  {
+   "src": "assets/photos/thaniyat-al-wada/1.webp",
+   "thumb": "assets/photos/thaniyat-al-wada/1-sm.webp",
+   "credit": "Ibrahim Rifat Pasha, Mir'at al-Haramayn (1925), photographed c. 1908",
+   "license": "Public domain",
+   "page": "https://archive.org/details/AAlexandrina-223764"
   }
  ]
 } });
