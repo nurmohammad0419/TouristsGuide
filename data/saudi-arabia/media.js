@@ -8125,8 +8125,8 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   },
   {
-   "src": "assets/photos/duba-corniche/4.webp",
-   "thumb": "assets/photos/duba-corniche/4-sm.webp",
+   "src": "assets/photos/duba-corniche/6.webp",
+   "thumb": "assets/photos/duba-corniche/6-sm.webp",
    "credit": "Shared by site owner",
    "license": "",
    "page": ""
