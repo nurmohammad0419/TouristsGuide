@@ -5,7 +5,8 @@ A private, password-protected page at **gospotguide.com/studio** for making vide
 
 How it works: Studio (a small Cloudflare Worker, `worker.js` + `studio.html`) opens a GitHub issue in the private
 repo `gospotguide-video-bot` → that repo's GitHub Actions workflow renders with `tools/video/` from this repo →
-the files go to a release, the bot comments ✅ → Studio shows the videos, thumbnail, subtitles and YouTube text.
+the files go to a release, the bot comments ✅ → Studio shows the videos, covers, subtitles and YouTube text
+(the full text, with Arabic and other titles, is read from the release file `youtube.json`).
 Editing the narration and pressing "আবার বানান" posts a comment that renders again.
 
 Extra photos and clips chosen in Studio go (photos made smaller on the phone first) through the Worker to a release

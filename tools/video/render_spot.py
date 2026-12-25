@@ -6,6 +6,7 @@ Usage (from the repo root):
   python3 tools/video/render_spot.py --spot hegra --script-only         # write the narration (script.json) and stop
   python3 tools/video/render_spot.py --spot hegra --script my.json      # use an edited narration
   python3 tools/video/render_spot.py --spot hegra --still 5 20          # preview frames only
+  python3 tools/video/render_spot.py --spot hegra --pack                # covers and YouTube text only (publish.py), no video
 
 Every sentence comes from the spot's own fields in data/saudi-arabia/en.js. Pictures: the spot page's own photos (owner,
 public domain / CC0, CC BY and CC BY-SA, credited on screen) and, with --media DIR, uploaded photos and video clips.
@@ -19,10 +20,10 @@ import numpy as np
 from PIL import Image, ImageCms, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, ACCENT, WHITE, MUTED, FLAG, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
-                    subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, site_media,
+                    subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, site_spots, site_media,
                     safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
 from sound import VOICE_NOTE
-import film
+import film, publish
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--spot', required=True)
@@ -35,6 +36,7 @@ ap.add_argument('--out')
 ap.add_argument('--still', nargs='*', type=float)
 ap.add_argument('--photos', help='comma list of photo numbers to use, e.g. 1,3 (numbered as on the spot page)')
 ap.add_argument('--media', help='folder with extra photos and video clips (jpg, png, webp, mp4, mov), mixed with the page photos')
+ap.add_argument('--pack', action='store_true', help='covers, titles, description, tags and subtitles only, no video')
 A = ap.parse_args()
 
 data = site_spots()
@@ -786,15 +788,19 @@ CREDITS = list(dict.fromkeys(' '.join(x for x in (credit_line(p), p.get('page'),
 scenes = (PLANS.get('wide') or PLANS['short'])[0]
 LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today', 'see': "Don't miss", 'visit': 'Plan your visit', 'next': 'Tip and nearby places', 'end': 'Sources'}
 reg = REGIONS.get(S.get('region'), {}).get('name', '')
-write_youtube(OUT, f"{S['name']}, Saudi Arabia: History and Visiting Guide", f"{SHORT}: Saudi Arabia in a minute #Shorts",
-              f"{S.get('tagline', '')} History, what the site is like today, opening hours, tickets and the best time to visit.",
-              [(sc[1], LAB[sc[0]]) for sc in scenes if sc[0] in LAB],
-              ['GoSpotGuide (' + URL + ')'] + (['Wikipedia'] if S.get('wiki') else []) + [l.get('label', '') for l in ((S.get('tickets') or {}).get('links') or [])[:2]]
-              + CREDITS,
-              [S['name'], (S.get('city') or '') + ' Saudi Arabia', reg, 'Saudi Arabia travel', 'Saudi Arabia tourism', 'Visit Saudi', 'GoSpotGuide']
-              + [CATS.get(c, {}).get('label', c) for c in S.get('categories') or []],
-              URL, extra_lines=[SA_NOTICE, ''] if any(is_sharealike(p) for p in USED) else [])
+SRC = ['GoSpotGuide (' + URL + ')'] + (['Wikipedia'] if S.get('wiki') else []) + [l.get('label', '') for l in ((S.get('tickets') or {}).get('links') or [])[:2]] + CREDITS
+yt = publish.spot(OUT, S, REGIONS, URL, [(sc[1], LAB[sc[0]]) for sc in scenes if sc[0] in LAB], (PLANS.get('wide') or PLANS['short'])[3], SRC,
+                  SA_NOTICE if any(is_sharealike(p) for p in USED) else '')
+print('title:', yt['title'], '| tags', len(yt['tags']))
+def cover_pics(L):
+    """Photos for the covers: only ones that are in the video (so they are credited), wide ones first. The map if there are none."""
+    if not USED: m_ = L.map_bg(); return [m_, m_, m_ if L.vert else m_.crop((m_.width // 2, 0, m_.width, m_.height))]
+    out = []
+    for n in dict.fromkeys(n for _, _, n in L.slides): out.append(Image.open(L.clips[n][len(L.clips[n]) // 2]).convert('RGB') if n in L.clips else open_photo(PH[n]['path']))
+    return sorted(out, key=lambda im: im.width / im.height < 1.2)
 for name, size in FORMATS:
     PL = PLANS[name]; L = Layout(*size, SLIDES[name], FILM[name]); fr = make_frame(L, PL)
-    fr(PL[0][0][2] - 0.8, subs_on=False).save(OUT / ('thumbnail.jpg' if name == 'wide' else 'thumbnail-short.jpg'), quality=88)
+    publish.covers(OUT, cover_pics(L), publish.cover_name(S), S.get('nativeName'), publish.cover_label(S, REGIONS),
+                   publish.spot_hook(S), logo, wide=name == 'wide', short=name == 'short', beside=sacred)
+    if A.pack: continue
     encode(fr, size, PL[3], wavs[name], OUT / f'{A.spot}-{name}.mp4', name)

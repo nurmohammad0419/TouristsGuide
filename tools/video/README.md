@@ -12,16 +12,20 @@ python3 tools/video/render_spot.py --spot hegra --format short --voice joe --spe
 python3 tools/video/render_spot.py --spot hegra --media my-files/   # extra photos and clips, mixed with the site's photos
 python3 tools/video/render_spot.py --spot hegra --script-only    # write the narration only (script.json)
 python3 tools/video/render_spot.py --spot hegra --script edited.json
+python3 tools/video/render_spot.py --spot hegra --pack           # covers and YouTube text only, no video
 python3 tools/video/render_history.py --still 30 90         # preview frames only (both scripts)
 ```
 
-Each run writes: `*-wide.mp4` (1280×720), `*-short.mp4` (720×1280, YouTube Shorts), `thumbnail.jpg`,
-`thumbnail-short.jpg`, `subtitles.srt`, `youtube.txt` / `youtube.json` (title, description with chapters
-and sources, tags) and `script.json` (the narration that was used).
+Each run writes: `*-wide.mp4` (1280×720), `*-short.mp4` (720×1280, YouTube Shorts), three covers
+(`thumbnail.jpg`, `-2`, `-3`) and `thumbnail-short.jpg`, `subtitles.srt`, `youtube.txt` / `youtube.json` (titles, description
+with facts, chapters and sources, tags, Arabic title and description, pinned comment, Shorts text, caption, upload settings) and `script.json` (the narration that was used).
 
 Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and the Inter and DejaVu fonts.
 
-- `common.py`: shared drawing, word-highlight subtitles, timing, encoding, SRT and YouTube text, site data loading.
+- `common.py`: shared drawing, word-highlight subtitles, timing, encoding, SRT, site data loading.
+- `publish.py`: the covers and all YouTube text, from the page's own data and the site's Arabic translations. Keeps YouTube's limits
+  (title 100, tags 500, chapters of 10 s or more) and says "Hours" or "Tickets" only when the page has them. On holy places the
+  words of the main cover sit next to the picture, not on it.
 - Each spot has its own music (tune, key, scale, tempo, instrument, drum), chosen from its id and categories; the same every time.
 - `sound.py`: narration with Kokoro TTS and the original soundtrack made in code (drone, oud-like strings, frame drum, wind, whooshes), ducked under the voice.
 - `render_history.py` + `saudi-history.json`: the country history video. Every fact comes from

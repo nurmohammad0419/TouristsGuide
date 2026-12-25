@@ -12,8 +12,9 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import publish
 from common import (K, px, P as PP, canvas, SD, HERE, ROOT, NAVY, NAVY2, ACCENT, WHITE, MUTED, GREEN, RED, AMBER, F, AR, ease, inout, text, wrap, chip,
-                    subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, write_youtube, site_spots, VOICES)
+                    subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, site_spots, VOICES)
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--format', default='both', choices=['wide', 'short', 'both'])
@@ -22,6 +23,7 @@ ap.add_argument('--speed', default=os.environ.get('SPEED') or '1.2')
 ap.add_argument('--script', default=str(HERE / 'saudi-history.json'))
 ap.add_argument('--out', default=str(HERE / 'out' / 'history'))
 ap.add_argument('--still', nargs='*', type=float)
+ap.add_argument('--pack', action='store_true', help='covers and YouTube text only, no video')
 A = ap.parse_args()
 VOICE = A.voice
 OUT = Path(A.out); OUT.mkdir(parents=True, exist_ok=True)
@@ -118,7 +120,8 @@ def card_img(path, w, h):
     l = (im.width - w) // 2; tp = (im.height - h) // 2
     return im.crop((l, tp, l + w, tp + h))
 CW, CH = 320, 180
-CARDS = {k: card_img(v, px(CW), px(CH)) for k, v in {'turaif': 'at-turaif/2.webp', 'masmak': 'masmak-fort/1.webp', 'hegra': 'hegra/2.webp'}.items()}
+CARD_FILES = {'turaif': 'at-turaif/2.webp', 'masmak': 'masmak-fort/1.webp', 'hegra': 'hegra/2.webp'}
+CARDS = {k: card_img(v, px(CW), px(CH)) for k, v in CARD_FILES.items()}
 CREDIT = {'turaif': 'Photo: Radosław Botev, CC BY 3.0 PL', 'masmak': 'Photo: Francisco Anzola, CC BY 2.0', 'hegra': 'Photo: Richard Mortel, CC BY 2.0'}
 cmask = canvas(CW, CH, 0, 'L'); SD(cmask, None).rounded_rectangle((0, 0, CW - 0.7, CH - 0.7), 14, fill=255)
 def photo_card(img, key, x, y, a):
@@ -498,19 +501,31 @@ LABELS = {'title': 'Intro', 'ancient': 'Before the Kingdom', 'y1727': '1727: The
           'y1902': '1902: Masmak Fort recaptured', 'unify': '1913–1925: Uniting the regions', 'y1932': '1932: Kingdom of Saudi Arabia',
           'y1938': '1938: Oil discovered', 'unesco': 'UNESCO World Heritage Sites', 'modern': 'NEOM and the tourist eVisa',
           'today': 'Vision 2030 today', 'end': 'Sources'}
-write_youtube(OUT, 'The History of Saudi Arabia: From the First Saudi State to Today',
-              "Saudi Arabia's History, 1727 to Today #Shorts",
-              'How Saudi Arabia came to be: the first Saudi state in Diriyah, the recapture of Riyadh, the unification of the regions, '
-              'the 1932 proclamation, the discovery of oil and the heritage sites you can visit today.',
-              [(sc[1], LABELS.get(sc[0], sc[0])) for sc in scenes],
-              ['GoSpotGuide (gospotguide.com/saudi-arabia/)', 'Wikipedia', 'UNESCO World Heritage Centre', 'Saudi Tourism Authority (VisitSaudi)',
-               'Photos: Wikimedia Commons (CC BY), map: Natural Earth (public domain)'],
-              ['Saudi Arabia', 'Saudi history', 'History of Saudi Arabia', 'Diriyah', 'Saudi National Day', 'Founding Day', 'Masmak Fort',
-               'Hegra', 'UNESCO Saudi Arabia', 'Saudi Arabia travel', 'Vision 2030', 'GoSpotGuide'],
-              'https://gospotguide.com/saudi-arabia/')
-title_t = scenes[0][2] - 0.8
-frame_wide(title_t, subs_on=False).save(OUT / 'thumbnail.jpg', quality=88)
+SUM = ('How Saudi Arabia came to be: the first Saudi state in Diriyah, the recapture of Riyadh, the unification of the regions, '
+       'the 1932 proclamation, the discovery of oil and the heritage sites you can visit today.')
+URL = 'https://gospotguide.com/saudi-arabia/'
+CH_ = publish.fit_chapters([(sc[1], LABELS.get(sc[0], sc[0])) for sc in scenes], TOTAL)
+TAGS = publish.fit_tags(['History of Saudi Arabia', 'Saudi Arabia history', 'Saudi history', 'تاريخ السعودية', 'تاريخ المملكة العربية السعودية', 'First Saudi State', 'Diriyah', 'Masmak Fort',
+                         'King Abdulaziz', 'Unification of Saudi Arabia', 'Kingdom of Saudi Arabia 1932', 'Saudi Arabia oil discovery', 'Saudi National Day', 'Saudi Founding Day', 'Hegra',
+                         'UNESCO Saudi Arabia', 'Vision 2030', 'Saudi Arabia documentary', 'Saudi Arabia explained', 'Saudi Arabia', 'Saudi Arabia travel', 'GoSpotGuide'])
+HASHES = '#SaudiArabia #SaudiHistory #Diriyah #FoundingDay #Vision2030'
+publish.write(OUT, {
+    'title': 'The History of Saudi Arabia: From the First Saudi State to Today',
+    'titles': ['The History of Saudi Arabia: From the First Saudi State to Today', 'How Saudi Arabia Was Founded: 1727 to 1932 and Beyond', "Saudi Arabia's History Explained: Diriyah, Riyadh, Oil and Vision 2030"],
+    'description': '\n'.join([SUM, f'Places to visit, maps and travel guides: {URL}', ''] + (['Chapters:'] + [f'{publish.chapter_time(t)} {lab}' for t, lab in CH_] + [''] if CH_ else []) +
+                             ['Sources:', f'- GoSpotGuide ({URL})', '- Wikipedia', '- UNESCO World Heritage Centre', '- Saudi Tourism Authority (VisitSaudi)'] +
+                             [f'- {c}, via Wikimedia Commons' for c in CREDIT.values()] + ['- Map: Natural Earth (public domain)', ''] + publish.FOLLOW + ['', HASHES]),
+    'tags': ', '.join(TAGS), 'hashtags': HASHES,
+    'title_ar': 'تاريخ المملكة العربية السعودية: من الدولة السعودية الأولى إلى اليوم',
+    'description_ar': 'كيف قامت المملكة العربية السعودية: الدولة السعودية الأولى في الدرعية، واستعادة الرياض، وتوحيد المناطق، وإعلان المملكة عام 1932، واكتشاف النفط، والمواقع التراثية التي يمكنك زيارتها اليوم.\n\nالدليل الكامل: https://gospotguide.com/ar/saudi-arabia/',
+    'shorts_title': "Saudi Arabia's History, 1727 to Today #Shorts",
+    'shorts_description': f'{SUM}\n\nFull video on our channel. Travel guides: {URL}\n\n#SaudiArabia #SaudiHistory #Shorts',
+    'comment': f'Which part of Saudi history should we cover next? Tell us 👇\nPlaces to visit, maps and guides: {URL}',
+    'caption': f'{SUM}\n\n{URL}\n\n{HASHES}',
+    'settings': [['Playlist', 'Saudi Arabia History'], ['Category', 'Travel & Events'], ['Video language', 'English'], ['Location', 'Saudi Arabia'], ['Audience', 'Not made for kids']]})
+publish.covers(OUT, [Image.open(P + x).convert('RGB') for x in CARD_FILES.values()], 'History of Saudi Arabia', 'تاريخ السعودية', '1727 to today', 'FROM DIRIYAH TO VISION 2030', logo,
+               wide=A.format in ('wide', 'both'), short=A.format in ('short', 'both'))
+if A.pack: sys.exit()
 if A.format in ('wide', 'both'): encode(frame_wide, (W, H), TOTAL, wav, OUT / 'saudi-history-wide.mp4', 'wide')
 if A.format in ('short', 'both'):
-    frame_short(title_t, subs_on=False).save(OUT / 'thumbnail-short.jpg', quality=88)
     encode(frame_short, (VW, VH), TOTAL, wav, OUT / 'saudi-history-short.mp4', 'short')

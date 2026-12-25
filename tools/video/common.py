@@ -1,4 +1,4 @@
-"""Shared helpers for GoSpotGuide videos: fonts, drawing, narration (Kokoro, see sound.py), subtitles, audio mix, encoding, SRT, YouTube text."""
+"""Shared helpers for GoSpotGuide videos: fonts, drawing, narration (Kokoro, see sound.py), subtitles, audio mix, encoding, SRT."""
 import json, os, re, subprocess, sys, wave
 from pathlib import Path
 import numpy as np
@@ -191,25 +191,6 @@ def write_srt(subs, path):
 
 def chapter_time(t):
     t = int(t); return f'{t // 60}:{t % 60:02d}'
-
-def write_youtube(out_dir, title, shorts_title, summary, chapters, sources, tags, link, extra_lines=()):
-    """chapters = [(seconds, label)]. Writes youtube.json + youtube.txt (ready to copy)."""
-    desc = [summary, '']
-    if chapters:
-        desc.append('Chapters:')
-        desc += [f'{chapter_time(t)} {lab}' for t, lab in chapters]
-        desc.append('')
-    desc += list(extra_lines)
-    desc += [f'Plan your visit: {link}', '', 'Sources:'] + [f'- {s}' for s in sources]
-    desc += ['', 'Follow GoSpotGuide:', 'YouTube: https://www.youtube.com/@gospotguide', 'Facebook: https://www.facebook.com/gospotguide', 'TikTok: https://www.tiktok.com/@gospotguide']
-    desc += ['', 'Opening hours, tickets and prices can change. Check official sources before you travel.', '',
-             ' '.join('#' + re.sub(r'\W', '', re.sub(r'\(.*?\)', '', t)) for t in tags[:5])]
-    data = {'title': title[:100], 'shorts_title': shorts_title[:100], 'description': '\n'.join(desc)[:4900],
-            'tags': ', '.join(tags), 'categoryId': '19', 'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'}
-    json.dump(data, open(out_dir / 'youtube.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    with open(out_dir / 'youtube.txt', 'w', encoding='utf-8') as f:
-        f.write(f"TITLE\n{data['title']}\n\nSHORTS TITLE\n{data['shorts_title']}\n\nDESCRIPTION\n{data['description']}\n\nTAGS\n{data['tags']}\n")
-    return data
 
 def site_spots():
     """All Saudi spots straight from data/saudi-arabia/en.js (full objects)."""
