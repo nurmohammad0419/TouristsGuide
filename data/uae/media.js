@@ -11,6 +11,20 @@
 TG.registerMedia('uae', { spots: {
  "palm-jumeirah-the-view": [
   {
+   "src": "assets/photos/palm-jumeirah-the-view/3.webp",
+   "thumb": "assets/photos/palm-jumeirah-the-view/3-sm.webp",
+   "credit": "Citizen59",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/11085937@N02/6830087420"
+  },
+  {
+   "src": "assets/photos/palm-jumeirah-the-view/4.webp",
+   "thumb": "assets/photos/palm-jumeirah-the-view/4-sm.webp",
+   "credit": "Se.By.",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/78051511@N03/7718078810"
+  },
+  {
    "src": "assets/photos/palm-jumeirah-the-view/1.webp",
    "thumb": "assets/photos/palm-jumeirah-the-view/1-sm.webp",
    "credit": "NASA, International Space Station (2010), cropped",
@@ -26,6 +40,13 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "sir-bani-yas-island": [
+  {
+   "src": "assets/photos/sir-bani-yas-island/2.webp",
+   "thumb": "assets/photos/sir-bani-yas-island/2-sm.webp",
+   "credit": "Dennis S. Hurd",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43296902@N00/53383361506"
+  },
   {
    "src": "assets/photos/sir-bani-yas-island/1.webp",
    "thumb": "assets/photos/sir-bani-yas-island/1-sm.webp",
@@ -107,6 +128,20 @@ TG.registerMedia('uae', { spots: {
  ],
  "jubail-mangrove-park": [
   {
+   "src": "assets/photos/jubail-mangrove-park/2.webp",
+   "thumb": "assets/photos/jubail-mangrove-park/2-sm.webp",
+   "credit": "Oleksii Vasyliuk / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/319652913"
+  },
+  {
+   "src": "assets/photos/jubail-mangrove-park/3.webp",
+   "thumb": "assets/photos/jubail-mangrove-park/3-sm.webp",
+   "credit": "Western reef heron · cappycollins / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/257502169"
+  },
+  {
    "src": "assets/photos/jubail-mangrove-park/1.webp",
    "thumb": "assets/photos/jubail-mangrove-park/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -167,6 +202,13 @@ TG.registerMedia('uae', { spots: {
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=24.258&lng=54.605&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-12-03T00%3A00%3A00.000Z&toTime=2025-12-03T23%3A59%3A59.999Z"
+  },
+  {
+   "src": "assets/photos/al-wathba-wetland-reserve/2.webp",
+   "thumb": "assets/photos/al-wathba-wetland-reserve/2-sm.webp",
+   "credit": "Northern pintails · Sameer Shaik / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/174579018"
   }
  ],
  "al-ain-oasis": [
@@ -332,6 +374,13 @@ TG.registerMedia('uae', { spots: {
  ],
  "bluewaters-island": [
   {
+   "src": "assets/photos/bluewaters-island/2.webp",
+   "thumb": "assets/photos/bluewaters-island/2-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/5280521/1071/track-info"
+  },
+  {
    "src": "assets/photos/bluewaters-island/1.webp",
    "thumb": "assets/photos/bluewaters-island/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -484,6 +533,13 @@ TG.registerMedia('uae', { spots: {
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.015&lng=56.355&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-09-24T00%3A00%3A00.000Z&toTime=2026-09-24T23%3A59%3A59.999Z"
+  },
+  {
+   "src": "assets/photos/khor-kalba-mangrove/2.webp",
+   "thumb": "assets/photos/khor-kalba-mangrove/2-sm.webp",
+   "credit": "Fiddler crab · Arabella Willing / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/281227709"
   }
  ],
  "al-zorah-nature-reserve": [
@@ -630,6 +686,20 @@ TG.registerMedia('uae', { spots: {
  ],
  "buhais-geology-park": [
   {
+   "src": "assets/photos/buhais-geology-park/2.webp",
+   "thumb": "assets/photos/buhais-geology-park/2-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/7018361/2672/track-info"
+  },
+  {
+   "src": "assets/photos/buhais-geology-park/3.webp",
+   "thumb": "assets/photos/buhais-geology-park/3-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/7018425/0/track-info"
+  },
+  {
    "src": "assets/photos/buhais-geology-park/1.webp",
    "thumb": "assets/photos/buhais-geology-park/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -674,6 +744,13 @@ TG.registerMedia('uae', { spots: {
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.4&lng=56.255&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-10-29T00%3A00%3A00.000Z&toTime=2025-10-29T23%3A59%3A59.999Z"
+  },
+  {
+   "src": "assets/photos/wadi-wurayah/2.webp",
+   "thumb": "assets/photos/wadi-wurayah/2-sm.webp",
+   "credit": "Wild orchid (eastern marsh helleborine) · Jacky Judas / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/21948899"
   }
  ],
  "wadi-bih": [
@@ -867,6 +944,20 @@ TG.registerMedia('uae', { spots: {
   }
  ],
  "wadi-shawka": [
+  {
+   "src": "assets/photos/wadi-shawka/2.webp",
+   "thumb": "assets/photos/wadi-shawka/2-sm.webp",
+   "credit": "ali-ismail / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/3340385/3426/track-info"
+  },
+  {
+   "src": "assets/photos/wadi-shawka/3.webp",
+   "thumb": "assets/photos/wadi-shawka/3-sm.webp",
+   "credit": "ali-ismail / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/3340385/3422/track-info"
+  },
   {
    "src": "assets/photos/wadi-shawka/1.webp",
    "thumb": "assets/photos/wadi-shawka/1-sm.webp",
@@ -1125,9 +1216,30 @@ TG.registerMedia('uae', { spots: {
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.216&lng=55.458&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-05-22T00%3A00%3A00.000Z&toTime=2026-05-22T23%3A59%3A59.999Z"
+  },
+  {
+   "src": "assets/photos/mushrif-park/2.webp",
+   "thumb": "assets/photos/mushrif-park/2-sm.webp",
+   "credit": "Rose-ringed parakeet · MATVEI K / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/311735584"
   }
  ],
  "dubai-safari-park": [
+  {
+   "src": "assets/photos/dubai-safari-park/2.webp",
+   "thumb": "assets/photos/dubai-safari-park/2-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/6581545/16/track-info"
+  },
+  {
+   "src": "assets/photos/dubai-safari-park/3.webp",
+   "thumb": "assets/photos/dubai-safari-park/3-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/6581545/12/track-info"
+  },
   {
    "src": "assets/photos/dubai-safari-park/1.webp",
    "thumb": "assets/photos/dubai-safari-park/1-sm.webp",
@@ -2831,6 +2943,34 @@ TG.registerMedia('uae', { spots: {
  ],
  "seaworld-abu-dhabi": [
   {
+   "src": "assets/photos/seaworld-abu-dhabi/2.webp",
+   "thumb": "assets/photos/seaworld-abu-dhabi/2-sm.webp",
+   "credit": "California sea lion · Sunny Joseph / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/269098230"
+  },
+  {
+   "src": "assets/photos/seaworld-abu-dhabi/3.webp",
+   "thumb": "assets/photos/seaworld-abu-dhabi/3-sm.webp",
+   "credit": "King penguin · Sunny Joseph / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/269098295"
+  },
+  {
+   "src": "assets/photos/seaworld-abu-dhabi/4.webp",
+   "thumb": "assets/photos/seaworld-abu-dhabi/4-sm.webp",
+   "credit": "Inca terns · Sunny Joseph / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/269098273"
+  },
+  {
+   "src": "assets/photos/seaworld-abu-dhabi/5.webp",
+   "thumb": "assets/photos/seaworld-abu-dhabi/5-sm.webp",
+   "credit": "Scarlet ibis · Sunny Joseph / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/269098251"
+  },
+  {
    "src": "assets/photos/seaworld-abu-dhabi/1.webp",
    "thumb": "assets/photos/seaworld-abu-dhabi/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -2845,6 +2985,13 @@ TG.registerMedia('uae', { spots: {
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=25.2836&lng=55.6966&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2025-06-11T00%3A00%3A00.000Z&toTime=2025-06-11T23%3A59%3A59.999Z"
+  },
+  {
+   "src": "assets/photos/sharjah-desert-park/2.webp",
+   "thumb": "assets/photos/sharjah-desert-park/2-sm.webp",
+   "credit": "Cheesman's gerbil · Marius Burger / iNaturalist",
+   "license": "CC0",
+   "page": "https://www.inaturalist.org/observations/187391756"
   }
  ],
  "sharjah-safari": [
@@ -2872,6 +3019,149 @@ TG.registerMedia('uae', { spots: {
    "credit": "Prof. Mortel",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/43714545@N06/51975429150"
+  },
+  {
+   "src": "assets/photos/qasr-al-muwaiji/2.webp",
+   "thumb": "assets/photos/qasr-al-muwaiji/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974946278"
+  },
+  {
+   "src": "assets/photos/qasr-al-muwaiji/3.webp",
+   "thumb": "assets/photos/qasr-al-muwaiji/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51974871246"
+  },
+  {
+   "src": "assets/photos/qasr-al-muwaiji/4.webp",
+   "thumb": "assets/photos/qasr-al-muwaiji/4-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51975152734"
+  }
+ ],
+ "heart-of-sharjah": [
+  {
+   "src": "assets/photos/heart-of-sharjah/1.webp",
+   "thumb": "assets/photos/heart-of-sharjah/1-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51975082271"
+  },
+  {
+   "src": "assets/photos/heart-of-sharjah/2.webp",
+   "thumb": "assets/photos/heart-of-sharjah/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/43714545@N06/51975362749"
+  }
+ ],
+ "umm-al-quwain-museum": [
+  {
+   "src": "assets/photos/umm-al-quwain-museum/1.webp",
+   "thumb": "assets/photos/umm-al-quwain-museum/1-sm.webp",
+   "credit": ":: Suwaif ::",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/90136154@N00/332515400"
+  }
+ ],
+ "reem-mall-snow-abu-dhabi": [
+  {
+   "src": "assets/photos/reem-mall-snow-abu-dhabi/1.webp",
+   "thumb": "assets/photos/reem-mall-snow-abu-dhabi/1-sm.webp",
+   "credit": "SEVEN / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/5051497/226/track-info"
+  }
+ ],
+ "ajman-fish-market": [
+  {
+   "src": "assets/photos/ajman-fish-market/1.webp",
+   "thumb": "assets/photos/ajman-fish-market/1-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/7051657/278/track-info"
+  }
+ ],
+ "city-centre-ajman": [
+  {
+   "src": "assets/photos/city-centre-ajman/1.webp",
+   "thumb": "assets/photos/city-centre-ajman/1-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/7051657/0/track-info"
+  }
+ ],
+ "al-maqtaa-fort-museum": [
+  {
+   "src": "assets/photos/al-maqtaa-fort-museum/1.webp",
+   "thumb": "assets/photos/al-maqtaa-fort-museum/1-sm.webp",
+   "credit": "SEVEN / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/7083161/212/track-info"
+  }
+ ],
+ "al-jimi-bawadi-malls": [
+  {
+   "src": "assets/photos/al-jimi-bawadi-malls/1.webp",
+   "thumb": "assets/photos/al-jimi-bawadi-malls/1-sm.webp",
+   "credit": "saeed85sa / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/3075878/671/track-info"
+  }
+ ],
+ "al-ain-mall": [
+  {
+   "src": "assets/photos/al-ain-mall/1.webp",
+   "thumb": "assets/photos/al-ain-mall/1-sm.webp",
+   "credit": "saeed85sa / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/3075722/82/track-info"
+  }
+ ],
+ "city-centre-al-zahia": [
+  {
+   "src": "assets/photos/city-centre-al-zahia/1.webp",
+   "thumb": "assets/photos/city-centre-al-zahia/1-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/7018473/831/track-info"
+  },
+  {
+   "src": "assets/photos/city-centre-al-zahia/2.webp",
+   "thumb": "assets/photos/city-centre-al-zahia/2-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/7018473/835/track-info"
+  }
+ ],
+ "sharjah-mosque": [
+  {
+   "src": "assets/photos/sharjah-mosque/1.webp",
+   "thumb": "assets/photos/sharjah-mosque/1-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/6342713/1914/track-info"
+  }
+ ],
+ "sheikh-zayed-mosque-ajman": [
+  {
+   "src": "assets/photos/sheikh-zayed-mosque-ajman/1.webp",
+   "thumb": "assets/photos/sheikh-zayed-mosque-ajman/1-sm.webp",
+   "credit": "Dennis G D / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/6327769/1142/track-info"
+  }
+ ],
+ "cultural-foundation-abu-dhabi": [
+  {
+   "src": "assets/photos/cultural-foundation-abu-dhabi/1.webp",
+   "thumb": "assets/photos/cultural-foundation-abu-dhabi/1-sm.webp",
+   "credit": "SEVEN / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/5124809/148/track-info"
   }
  ]
 } });

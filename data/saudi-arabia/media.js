@@ -5025,6 +5025,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Heritage Commission",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D8%B7%D8%A9_%D8%AA%D8%A8%D9%88%D9%83.jpg"
+  },
+  {
+   "src": "assets/photos/tabuk-hejaz-railway-station/2.webp",
+   "thumb": "assets/photos/tabuk-hejaz-railway-station/2-sm.webp",
+   "credit": "Bernhard Moritz (1906), Library of Congress",
+   "license": "Public domain",
+   "page": "https://www.loc.gov/item/96513602/"
   }
  ],
  "al-muwaylih-castle": [
@@ -5215,6 +5222,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Indonesiagood",
    "license": "CC BY 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Masjid_Abdullah_bin_Abbas%2C_Thaif_(Umroh_Ramadhan_2023)-1.jpg"
+  },
+  {
+   "src": "assets/photos/abdullah-ibn-abbas-mosque/3.webp",
+   "thumb": "assets/photos/abdullah-ibn-abbas-mosque/3-sm.webp",
+   "credit": "Danil / Panoramax",
+   "license": "CC BY-SA 4.0",
+   "page": "https://api.panoramax.xyz/#focus=pic&pic=1666461e-39e7-4bc5-a684-368a39e33868"
+  },
+  {
+   "src": "assets/photos/abdullah-ibn-abbas-mosque/4.webp",
+   "thumb": "assets/photos/abdullah-ibn-abbas-mosque/4-sm.webp",
+   "credit": "Danil / Panoramax",
+   "license": "CC BY-SA 4.0",
+   "page": "https://api.panoramax.xyz/#focus=pic&pic=6903aba1-7781-4039-a90a-1369682cb243"
   }
  ],
  "al-kou-addas-mosques-taif": [
@@ -5694,6 +5715,20 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "tandaha-dam": [
   {
+   "src": "assets/photos/tandaha-dam/2.webp",
+   "thumb": "assets/photos/tandaha-dam/2-sm.webp",
+   "credit": "Tufted duck on the lake · Jacky Judas / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/266903776"
+  },
+  {
+   "src": "assets/photos/tandaha-dam/3.webp",
+   "thumb": "assets/photos/tandaha-dam/3-sm.webp",
+   "credit": "Black stork · Jacky Judas / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/255795508"
+  },
+  {
    "src": "assets/photos/tandaha-dam/1.webp",
    "thumb": "assets/photos/tandaha-dam/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -5874,6 +5909,34 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "al-wajh-old-town": [
   {
+   "src": "assets/photos/al-wajh-old-town/2.webp",
+   "thumb": "assets/photos/al-wajh-old-town/2-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=181451009"
+  },
+  {
+   "src": "assets/photos/al-wajh-old-town/3.webp",
+   "thumb": "assets/photos/al-wajh-old-town/3-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=181451243"
+  },
+  {
+   "src": "assets/photos/al-wajh-old-town/4.webp",
+   "thumb": "assets/photos/al-wajh-old-town/4-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=181451277"
+  },
+  {
+   "src": "assets/photos/al-wajh-old-town/5.webp",
+   "thumb": "assets/photos/al-wajh-old-town/5-sm.webp",
+   "credit": "Bernhard Moritz (1914), Library of Congress",
+   "license": "Public domain",
+   "page": "https://www.loc.gov/item/2014648777/"
+  },
+  {
    "src": "assets/photos/al-wajh-old-town/1.webp",
    "thumb": "assets/photos/al-wajh-old-town/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -5973,6 +6036,20 @@ TG.registerMedia('saudi-arabia', { spots: {
   }
  ],
  "bada-oasis-sites": [
+  {
+   "src": "assets/photos/bada-oasis-sites/2.webp",
+   "thumb": "assets/photos/bada-oasis-sites/2-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=115595018"
+  },
+  {
+   "src": "assets/photos/bada-oasis-sites/3.webp",
+   "thumb": "assets/photos/bada-oasis-sites/3-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=115595012"
+  },
   {
    "src": "assets/photos/bada-oasis-sites/1.webp",
    "thumb": "assets/photos/bada-oasis-sites/1-sm.webp",
@@ -6546,6 +6623,20 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "ancient-dams-of-khaybar": [
   {
+   "src": "assets/photos/ancient-dams-of-khaybar/2.webp",
+   "thumb": "assets/photos/ancient-dams-of-khaybar/2-sm.webp",
+   "credit": "Mahomed Desai / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/263448124"
+  },
+  {
+   "src": "assets/photos/ancient-dams-of-khaybar/3.webp",
+   "thumb": "assets/photos/ancient-dams-of-khaybar/3-sm.webp",
+   "credit": "Mahomed Desai / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/263448124"
+  },
+  {
    "src": "assets/photos/ancient-dams-of-khaybar/1.webp",
    "thumb": "assets/photos/ancient-dams-of-khaybar/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -6762,6 +6853,20 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "qurayyah-archaeological-site": [
   {
+   "src": "assets/photos/qurayyah-archaeological-site/2.webp",
+   "thumb": "assets/photos/qurayyah-archaeological-site/2-sm.webp",
+   "credit": "Bernhard Moritz (published 1916), Library of Congress",
+   "license": "Public domain",
+   "page": "https://www.loc.gov/item/2014648762/"
+  },
+  {
+   "src": "assets/photos/qurayyah-archaeological-site/3.webp",
+   "thumb": "assets/photos/qurayyah-archaeological-site/3-sm.webp",
+   "credit": "Bernhard Moritz (published 1916), Library of Congress",
+   "license": "Public domain",
+   "page": "https://www.loc.gov/item/2014648761/"
+  },
+  {
    "src": "assets/photos/qurayyah-archaeological-site/1.webp",
    "thumb": "assets/photos/qurayyah-archaeological-site/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -6785,6 +6890,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=19.5776&lng=41.9211&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-05-12T00%3A00%3A00.000Z&toTime=2026-05-12T23%3A59%3A59.999Z"
+  },
+  {
+   "src": "assets/photos/shabana-park/2.webp",
+   "thumb": "assets/photos/shabana-park/2-sm.webp",
+   "credit": "Black stork · Jan Ebr &amp; Ivana Ebrová / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/151286625"
   }
  ],
  "sufaynah-heritage-village": [
@@ -6833,6 +6945,27 @@ TG.registerMedia('saudi-arabia', { spots: {
   }
  ],
  "wadi-saya-springs": [
+  {
+   "src": "assets/photos/wadi-saya-springs/2.webp",
+   "thumb": "assets/photos/wadi-saya-springs/2-sm.webp",
+   "credit": "Turki Alqarni",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/156648065@N06/47930985833"
+  },
+  {
+   "src": "assets/photos/wadi-saya-springs/3.webp",
+   "thumb": "assets/photos/wadi-saya-springs/3-sm.webp",
+   "credit": "Turki Alqarni",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/156648065@N06/47933852198"
+  },
+  {
+   "src": "assets/photos/wadi-saya-springs/4.webp",
+   "thumb": "assets/photos/wadi-saya-springs/4-sm.webp",
+   "credit": "Turki Alqarni",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/156648065@N06/47933857646"
+  },
   {
    "src": "assets/photos/wadi-saya-springs/1.webp",
    "thumb": "assets/photos/wadi-saya-springs/1-sm.webp",
@@ -6908,6 +7041,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Prof. Mortel",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/43714545@N06/50224956652"
+  },
+  {
+   "src": "assets/photos/al-naif-museum/5.webp",
+   "thumb": "assets/photos/al-naif-museum/5-sm.webp",
+   "credit": "Prof. Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=105538537"
   }
  ],
  "jadiyah-museum": [
@@ -7004,6 +7144,85 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Prof. Mortel",
    "license": "CC BY 2.0",
    "page": "https://www.flickr.com/photos/43714545@N06/51753711207"
+  }
+ ],
+ "burj-al-ruqaybah": [
+  {
+   "src": "assets/photos/burj-al-ruqaybah/1.webp",
+   "thumb": "assets/photos/burj-al-ruqaybah/1-sm.webp",
+   "credit": "n-sr-lkh-ldy / KartaView",
+   "license": "CC BY-SA 4.0",
+   "page": "https://kartaview.org/details/3344829/2880/track-info"
+  }
+ ],
+ "house-of-islamic-arts": [
+  {
+   "src": "assets/photos/house-of-islamic-arts/1.webp",
+   "thumb": "assets/photos/house-of-islamic-arts/1-sm.webp",
+   "credit": "Growebis / Panoramax",
+   "license": "CC BY-SA 4.0",
+   "page": "https://api.panoramax.xyz/#focus=pic&pic=eab39bac-e228-48fe-af40-957dbc769add"
+  }
+ ],
+ "abu-kheyal-park": [
+  {
+   "src": "assets/photos/abu-kheyal-park/1.webp",
+   "thumb": "assets/photos/abu-kheyal-park/1-sm.webp",
+   "credit": "Hamadryas baboons · Jacky Judas / iNaturalist",
+   "license": "CC BY 4.0",
+   "page": "https://www.inaturalist.org/observations/131050498"
+  }
+ ],
+ "al-wajh-historic-mosques": [
+  {
+   "src": "assets/photos/al-wajh-historic-mosques/1.webp",
+   "thumb": "assets/photos/al-wajh-historic-mosques/1-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=181451074"
+  }
+ ],
+ "al-ghat-historic-mosques": [
+  {
+   "src": "assets/photos/al-ghat-historic-mosques/1.webp",
+   "thumb": "assets/photos/al-ghat-historic-mosques/1-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=196876221"
+  }
+ ],
+ "sudair-heritage-villages": [
+  {
+   "src": "assets/photos/sudair-heritage-villages/1.webp",
+   "thumb": "assets/photos/sudair-heritage-villages/1-sm.webp",
+   "credit": "عودة سدير",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=37138701"
+  }
+ ],
+ "al-manshiyah-hejaz-railway-station": [
+  {
+   "src": "assets/photos/al-manshiyah-hejaz-railway-station/1.webp",
+   "thumb": "assets/photos/al-manshiyah-hejaz-railway-station/1-sm.webp",
+   "credit": "Bernhard Moritz (1915), Library of Congress",
+   "license": "Public domain",
+   "page": "https://www.loc.gov/item/2014648767/"
+  },
+  {
+   "src": "assets/photos/al-manshiyah-hejaz-railway-station/2.webp",
+   "thumb": "assets/photos/al-manshiyah-hejaz-railway-station/2-sm.webp",
+   "credit": "Bernhard Moritz (published 1916), Library of Congress",
+   "license": "Public domain",
+   "page": "https://www.loc.gov/item/2014648768/"
+  }
+ ],
+ "al-akhdar-waypoint": [
+  {
+   "src": "assets/photos/al-akhdar-waypoint/1.webp",
+   "thumb": "assets/photos/al-akhdar-waypoint/1-sm.webp",
+   "credit": "Bernhard Moritz (1914), Library of Congress",
+   "license": "Public domain",
+   "page": "https://www.loc.gov/item/2014648763/"
   }
  ]
 } });
