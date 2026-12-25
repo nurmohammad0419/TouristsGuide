@@ -5438,6 +5438,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Heritage Commission",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%E2%80%93_%D8%AD%D9%82%D9%84.jpg"
+  },
+  {
+   "src": "assets/photos/haql-castle/2.webp",
+   "thumb": "assets/photos/haql-castle/2-sm.webp",
+   "credit": "Alois Musil, The Northern Hegaz (1926), photographed 1910",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northerneztopogr00musi"
   }
  ],
  "king-fahd-central-park": [
@@ -5624,6 +5631,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Heritage Commission",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B1%D9%8A%D8%A9_%D9%83%D8%A7%D9%81.jpg"
+  },
+  {
+   "src": "assets/photos/kaf-heritage-village/2.webp",
+   "thumb": "assets/photos/kaf-heritage-village/2-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1883)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
   }
  ],
  "al-saidi-castle": [
@@ -5872,6 +5886,27 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "uruq-al-mundafin": [
   {
+   "src": "assets/photos/uruq-al-mundafin/2.webp",
+   "thumb": "assets/photos/uruq-al-mundafin/2-sm.webp",
+   "credit": "R. Crassard et al., PLoS ONE (2013), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.1371/journal.pone.0069665"
+  },
+  {
+   "src": "assets/photos/uruq-al-mundafin/3.webp",
+   "thumb": "assets/photos/uruq-al-mundafin/3-sm.webp",
+   "credit": "R. Crassard et al., PLoS ONE (2013), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.1371/journal.pone.0069665"
+  },
+  {
+   "src": "assets/photos/uruq-al-mundafin/4.webp",
+   "thumb": "assets/photos/uruq-al-mundafin/4-sm.webp",
+   "credit": "R. Crassard et al., PLoS ONE (2013), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.1371/journal.pone.0069665"
+  },
+  {
    "src": "assets/photos/uruq-al-mundafin/1.webp",
    "thumb": "assets/photos/uruq-al-mundafin/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -6045,6 +6080,13 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "aqdah-valley": [
   {
+   "src": "assets/photos/aqdah-valley/2.webp",
+   "thumb": "assets/photos/aqdah-valley/2-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1883)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  },
+  {
    "src": "assets/photos/aqdah-valley/1.webp",
    "thumb": "assets/photos/aqdah-valley/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
@@ -6062,6 +6104,20 @@ TG.registerMedia('saudi-arabia', { spots: {
   }
  ],
  "al-bad-settlement-ruins": [
+  {
+   "src": "assets/photos/al-bad-settlement-ruins/2.webp",
+   "thumb": "assets/photos/al-bad-settlement-ruins/2-sm.webp",
+   "credit": "Alois Musil, The Northern Hegaz (1926), photographed 1910",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northerneztopogr00musi"
+  },
+  {
+   "src": "assets/photos/al-bad-settlement-ruins/3.webp",
+   "thumb": "assets/photos/al-bad-settlement-ruins/3-sm.webp",
+   "credit": "Alois Musil, The Northern Hegaz (1926), photographed 1910",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northerneztopogr00musi"
+  },
   {
    "src": "assets/photos/al-bad-settlement-ruins/1.webp",
    "thumb": "assets/photos/al-bad-settlement-ruins/1-sm.webp",
@@ -6568,6 +6624,13 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "al-hamra-heritage-village-wadi-al-safra": [
   {
+   "src": "assets/photos/al-hamra-heritage-village-wadi-al-safra/2.webp",
+   "thumb": "assets/photos/al-hamra-heritage-village-wadi-al-safra/2-sm.webp",
+   "credit": "Ibrahim Rifat Pasha, Mir'at al-Haramayn (1925), photographed 1903",
+   "license": "Public domain",
+   "page": "https://archive.org/details/AAlexandrina-223765"
+  },
+  {
    "src": "assets/photos/al-hamra-heritage-village-wadi-al-safra/1.webp",
    "thumb": "assets/photos/al-hamra-heritage-village-wadi-al-safra/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -6717,6 +6780,13 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "hazm-al-jalamid": [
   {
+   "src": "assets/photos/hazm-al-jalamid/2.webp",
+   "thumb": "assets/photos/hazm-al-jalamid/2-sm.webp",
+   "credit": "Alois Musil, Arabia Deserta (1927), photographed 1909",
+   "license": "Public domain",
+   "page": "https://archive.org/details/arabiadesertatop00musi"
+  },
+  {
    "src": "assets/photos/hazm-al-jalamid/1.webp",
    "thumb": "assets/photos/hazm-al-jalamid/1-sm.webp",
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2025",
@@ -6788,6 +6858,34 @@ TG.registerMedia('saudi-arabia', { spots: {
   }
  ],
  "jabal-mahajjah": [
+  {
+   "src": "assets/photos/jabal-mahajjah/3.webp",
+   "thumb": "assets/photos/jabal-mahajjah/3-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1884)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  },
+  {
+   "src": "assets/photos/jabal-mahajjah/2.webp",
+   "thumb": "assets/photos/jabal-mahajjah/2-sm.webp",
+   "credit": "Alois Musil, Northern Negd (1928), photographed 1915",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northernnedtopog00musi"
+  },
+  {
+   "src": "assets/photos/jabal-mahajjah/4.webp",
+   "thumb": "assets/photos/jabal-mahajjah/4-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1884)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  },
+  {
+   "src": "assets/photos/jabal-mahajjah/5.webp",
+   "thumb": "assets/photos/jabal-mahajjah/5-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1884)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  },
   {
    "src": "assets/photos/jabal-mahajjah/1.webp",
    "thumb": "assets/photos/jabal-mahajjah/1-sm.webp",
@@ -6917,6 +7015,27 @@ TG.registerMedia('saudi-arabia', { spots: {
   }
  ],
  "safaqah-paleolithic-site": [
+  {
+   "src": "assets/photos/safaqah-paleolithic-site/2.webp",
+   "thumb": "assets/photos/safaqah-paleolithic-site/2-sm.webp",
+   "credit": "C. Shipton et al., PLoS ONE (2018), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.1371/journal.pone.0200497"
+  },
+  {
+   "src": "assets/photos/safaqah-paleolithic-site/3.webp",
+   "thumb": "assets/photos/safaqah-paleolithic-site/3-sm.webp",
+   "credit": "C. Shipton et al., PLoS ONE (2018), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.1371/journal.pone.0200497"
+  },
+  {
+   "src": "assets/photos/safaqah-paleolithic-site/4.webp",
+   "thumb": "assets/photos/safaqah-paleolithic-site/4-sm.webp",
+   "credit": "C. Shipton et al., PLoS ONE (2018), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.1371/journal.pone.0200497"
+  },
   {
    "src": "assets/photos/safaqah-paleolithic-site/1.webp",
    "thumb": "assets/photos/safaqah-paleolithic-site/1-sm.webp",
@@ -7416,6 +7535,131 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "B. A. Arebu et al., Hydrology (2026), cropped",
    "license": "CC BY 4.0",
    "page": "https://doi.org/10.3390/hydrology13030093"
+  }
+ ],
+ "al-kharj-22-paleolithic": [
+  {
+   "src": "assets/photos/al-kharj-22-paleolithic/1.webp",
+   "thumb": "assets/photos/al-kharj-22-paleolithic/1-sm.webp",
+   "credit": "R. Crassard and Y. H. Hilbert, PLoS ONE (2013), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://doi.org/10.1371/journal.pone.0069221"
+  }
+ ],
+ "qasr-al-qudayr-qara-inscriptions": [
+  {
+   "src": "assets/photos/qasr-al-qudayr-qara-inscriptions/1.webp",
+   "thumb": "assets/photos/qasr-al-qudayr-qara-inscriptions/1-sm.webp",
+   "credit": "Alois Musil, Arabia Deserta (1927), photographed 1909",
+   "license": "Public domain",
+   "page": "https://archive.org/details/arabiadesertatop00musi"
+  }
+ ],
+ "mawqaq-museums-palace": [
+  {
+   "src": "assets/photos/mawqaq-museums-palace/1.webp",
+   "thumb": "assets/photos/mawqaq-museums-palace/1-sm.webp",
+   "credit": "Alois Musil, Northern Negd (1928), photographed 1915",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northernnedtopog00musi"
+  },
+  {
+   "src": "assets/photos/mawqaq-museums-palace/2.webp",
+   "thumb": "assets/photos/mawqaq-museums-palace/2-sm.webp",
+   "credit": "Alois Musil, Northern Negd (1928), photographed 1915",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northernnedtopog00musi"
+  }
+ ],
+ "rawafah-qusayr-tamrah-ruins": [
+  {
+   "src": "assets/photos/rawafah-qusayr-tamrah-ruins/1.webp",
+   "thumb": "assets/photos/rawafah-qusayr-tamrah-ruins/1-sm.webp",
+   "credit": "Alois Musil, The Northern Hegaz (1926), photographed 1910",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northerneztopogr00musi"
+  },
+  {
+   "src": "assets/photos/rawafah-qusayr-tamrah-ruins/2.webp",
+   "thumb": "assets/photos/rawafah-qusayr-tamrah-ruins/2-sm.webp",
+   "credit": "Alois Musil, The Northern Hegaz (1926), photographed 1910",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northerneztopogr00musi"
+  }
+ ],
+ "old-bahrah-town": [
+  {
+   "src": "assets/photos/old-bahrah-town/1.webp",
+   "thumb": "assets/photos/old-bahrah-town/1-sm.webp",
+   "credit": "Ibrahim Rifat Pasha, Mir'at al-Haramayn (1925), photographed c. 1901-1908",
+   "license": "Public domain",
+   "page": "https://archive.org/details/AAlexandrina-223764"
+  },
+  {
+   "src": "assets/photos/old-bahrah-town/2.webp",
+   "thumb": "assets/photos/old-bahrah-town/2-sm.webp",
+   "credit": "Ibrahim Rifat Pasha, Mir'at al-Haramayn (1925), photographed c. 1901-1908",
+   "license": "Public domain",
+   "page": "https://archive.org/details/AAlexandrina-223764"
+  }
+ ],
+ "hadda-historic-village": [
+  {
+   "src": "assets/photos/hadda-historic-village/1.webp",
+   "thumb": "assets/photos/hadda-historic-village/1-sm.webp",
+   "credit": "Ibrahim Rifat Pasha, Mir'at al-Haramayn (1925), photographed c. 1901-1908",
+   "license": "Public domain",
+   "page": "https://archive.org/details/AAlexandrina-223764"
+  }
+ ],
+ "al-muraishah-rabigh-castle": [
+  {
+   "src": "assets/photos/al-muraishah-rabigh-castle/1.webp",
+   "thumb": "assets/photos/al-muraishah-rabigh-castle/1-sm.webp",
+   "credit": "Ibrahim Rifat Pasha, Mir'at al-Haramayn (1925), photographed c. 1908",
+   "license": "Public domain",
+   "page": "https://archive.org/details/AAlexandrina-223765"
+  }
+ ],
+ "al-muazzam-waypoint": [
+  {
+   "src": "assets/photos/al-muazzam-waypoint/1.webp",
+   "thumb": "assets/photos/al-muazzam-waypoint/1-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1884)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  },
+  {
+   "src": "assets/photos/al-muazzam-waypoint/2.webp",
+   "thumb": "assets/photos/al-muazzam-waypoint/2-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1884)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  }
+ ],
+ "al-ukhaydir-fort": [
+  {
+   "src": "assets/photos/al-ukhaydir-fort/1.webp",
+   "thumb": "assets/photos/al-ukhaydir-fort/1-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1884)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  }
+ ],
+ "hail-city-mosques-wells": [
+  {
+   "src": "assets/photos/hail-city-mosques-wells/1.webp",
+   "thumb": "assets/photos/hail-city-mosques-wells/1-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1883)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
+  },
+  {
+   "src": "assets/photos/hail-city-mosques-wells/2.webp",
+   "thumb": "assets/photos/hail-city-mosques-wells/2-sm.webp",
+   "credit": "Julius Euting, Tagbuch einer Reise in Inner-Arabien (drawing, 1883)",
+   "license": "Public domain",
+   "page": "https://archive.org/details/tagbucheinerreis00eutiuoft"
   }
  ]
 } });

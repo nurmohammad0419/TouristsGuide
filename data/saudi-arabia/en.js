@@ -12200,7 +12200,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'al-kharj-22-paleolithic', name: 'Al-Kharj 22 Paleolithic Site (AK-22)', nativeName: 'موقع الخرج 22 الأثري',
       region: 'riyadh', city: 'Al-Kharj', categories: ['archaeology'],
-      approx: true, coords: [24.14, 47.30], wiki: '',
+      coords: [24.3335, 47.1537], wiki: '',
       tagline: 'A Middle Paleolithic stone-tool site up to 110,000 years old.',
       overview: ['Al-Kharj 22 (AK-22) is a Middle Paleolithic archaeological site in Al-Kharj where Nubian Levallois stone tool-making techniques have been documented, with material dated to between roughly 110,000 and 42,000 years ago.'],
       history: ['Nubian Levallois technology is a distinctive prehistoric stone tool-making tradition linked to early human movements across Arabia, and sites like AK-22 provide evidence for a very long span of human presence in the Al-Kharj area, reaching back tens of thousands of years before recorded history.'],
