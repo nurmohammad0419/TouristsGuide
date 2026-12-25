@@ -7966,5 +7966,42 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "",
    "page": ""
   }
+ ],
+ "jabal-maqla-rock-art-panel": [
+  {
+   "src": "assets/photos/jabal-maqla-rock-art-panel/1.webp",
+   "thumb": "assets/photos/jabal-maqla-rock-art-panel/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/jabal-maqla-rock-art-panel/2.webp",
+   "thumb": "assets/photos/jabal-maqla-rock-art-panel/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/jabal-maqla-rock-art-panel/3.webp",
+   "thumb": "assets/photos/jabal-maqla-rock-art-panel/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/jabal-maqla-rock-art-panel/4.webp",
+   "thumb": "assets/photos/jabal-maqla-rock-art-panel/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/jabal-maqla-rock-art-panel/5.webp",
+   "thumb": "assets/photos/jabal-maqla-rock-art-panel/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
  ]
 } });

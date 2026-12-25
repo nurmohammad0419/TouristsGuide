@@ -10,7 +10,7 @@ Countries live on the site:
 
 | Country | Spots | Divisions | Trip Planner |
 |---|---|---|---|
-| 🇸🇦 Saudi Arabia | 899 | 13 provinces, 141 governorates | yes |
+| 🇸🇦 Saudi Arabia | 900 | 13 provinces, 141 governorates | yes |
 | 🇹🇷 Türkiye | 88 | 7 regions, 81 provinces | yes |
 | 🇦🇪 United Arab Emirates | 278 | 7 emirates | yes |
 

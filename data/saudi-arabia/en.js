@@ -961,6 +961,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '30–60 minutes', dress: 'Sturdy shoes, sun protection.', tips: ['The site is enclosed by a wire fence with a gate, and some of the rock drawings can be seen from outside it. The sign warns that removing, defacing or writing on anything here is punishable under the antiquities law.', 'Treat the "Golden Calf" biblical claim as folklore/theory, not fact — the petroglyphs are genuine ancient rock art.', 'Combine with Jabal Maqla and Moses Altar on the same trip.']
     },
     {
+      id: "jabal-maqla-rock-art-panel", name: "Rock Art Panel near Jabal Maqla", nativeName: "لوحة الرسوم الصخرية قرب جبل مقلة",
+      region: "tabuk", city: "Al-Bad'", categories: ["archaeology", "nature"],
+      coords: [28.58166, 35.38689],
+      tagline: "A dark boulder covered with ibex, long-horned animals and a camel, about 900 m west of the Altar of the Golden Calf.",
+      overview: ["This is one large, dark rock face on a boulder slope, filled with animal drawings. Ibex with curved horns, long-horned animals whose bodies are divided into squares and lines, a camel and several small human figures can be made out.", "The panel stands between the Altar of the Golden Calf and Moses Altar, roughly 900 m from each. We know of no official name for it, so the name used here only describes the place."],
+      history: ["We found no published study or date for this panel, and the visitor who shared these photos found no information sign at the rock."],
+      religious: null,
+      highlights: ["Ibex with large curved horns", "Long-horned animals with patterned bodies", "A camel and small human figures"],
+      hours: {"summary": "Daylight hours", "details": [], "note": "Remote site with no facilities — access has reportedly been restricted at times; confirm locally before planning a trip."},
+      tickets: {"required": false, "price": "Free", "how": ["No ticket."], "links": []},
+      gettingThere: {"airport": "Tabuk (TUU)", "road": "Near Radmiyah As-Sarw, a few km from Jabal Maqla, north-west Tabuk Province.", "transport": "Car or 4x4; a local guide is recommended."},
+      bestTime: "October – April",
+      duration: "20–30 minutes",
+      dress: "Sturdy shoes, sun protection.",
+      tips: ["There is no sign at the rock, so use the map pin to find it.", "Look and photograph only; do not touch, wet or write on the drawings.", "See it on the same trip as the Altar of the Golden Calf and Moses Altar."]
+    },
+    {
       id: 'al-shaq-canyon', name: 'Al-Shaq Canyon (Shaq Al-Ajuz)', nativeName: 'الشق',
       region: 'tabuk', city: 'Tabuk', categories: ['nature'],
       coords: [28.0645, 35.9117],
