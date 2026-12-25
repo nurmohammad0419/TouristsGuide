@@ -8003,5 +8003,112 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "",
    "page": ""
   }
+ ],
+ "al-khuraybah-old-village": [
+  {
+   "src": "assets/photos/al-khuraybah-old-village/1.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/2.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/3.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/4.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/5.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/6.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/7.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/7-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/8.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/8-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/9.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/9-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/10.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/10-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/11.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/11-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/12.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/12-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/13.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/13-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/14.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/14-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-khuraybah-old-village/15.webp",
+   "thumb": "assets/photos/al-khuraybah-old-village/15-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
  ]
 } });

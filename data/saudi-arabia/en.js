@@ -1096,6 +1096,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["The walls and roof beams are old; do not climb on them or stand under loose parts.", "Combine with Sharma Beach."]
     },
     {
+      id: "al-khuraybah-old-village", name: "Al-Khuraybah Old Village, NEOM", nativeName: "قرية الخريبة القديمة",
+      region: "tabuk", city: "Al-Khuraybah", categories: ["heritage", "coast"],
+      coords: [28.05763, 35.16808],
+      tagline: "Restored stone and mud-brick houses among doum palms on the NEOM coast.",
+      overview: ["Al-Khuraybah is an old coastal village north of Sharma. Its low houses are built of rough stone and mud brick, with palm and timber beams sticking out of the walls, wooden shutters and small courtyards. Some houses have been rebuilt to roof height, while others are kept as low ruins.", "Large groups of doum palms, a palm with a forked trunk, grow between the houses. The shore is close by, with fishing boats and shaded seating beside the water."],
+      history: ["The village stands over the harbour of ancient Aynuna. A Saudi-Polish team that excavated Aynuna in 2014–2018 describes the harbour as covered by the modern town, with a trading post about 3 km inland. They consider Aynuna very probably the Nabataean port of Leuke Kome, although this is still debated.", "The traveller Richard Burton wrote of El-Khuraybah in the 1870s as the seaport of Aynunah. A project sign at the site says NEOM Heritage carried out restoration work at Al-Khuraybah and Al-Muwaylih, planned from March 2025 to March 2026."],
+      religious: null,
+      highlights: ["Restored stone and mud-brick houses", "Large groves of forked doum palms", "Harbour area of ancient Aynuna", "Quiet shore with fishing boats"],
+      hours: {"summary": "Verification pending — check before visiting", "details": [], "note": "We found no published visiting hours. The village is inside the NEOM area, where access can change."},
+      tickets: {"required": false, "price": "Not published", "how": ["Confirm current access locally."], "links": []},
+      gettingThere: {"airport": "NEOM Bay Airport", "road": "About 7 km north of Sharma Beach, Duba Governorate, Tabuk Province.", "transport": "Car."},
+      bestTime: "October – April",
+      duration: "1 hour",
+      dress: "Modest clothes.",
+      tips: ["Do not climb on the walls or enter houses that are closed off.", "Morning or late-afternoon light is best for photographing the houses and palms.", "Combine with Abu Taqiqa Palace and Sharma Beach."]
+    },
+    {
       id: 'sindalah-island', name: 'Sindalah Island, NEOM', nativeName: 'جزيرة سندالة – نيوم',
       region: 'tabuk', city: 'NEOM', categories: ['coast', 'modern'],
       status: 'check',
