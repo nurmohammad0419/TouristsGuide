@@ -7887,5 +7887,84 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "CC BY-SA 4.0",
    "page": "https://doi.org/10.3932/ethz-a-001367573"
   }
+ ],
+ "golden-calf-altar": [
+  {
+   "src": "assets/photos/golden-calf-altar/1.webp",
+   "thumb": "assets/photos/golden-calf-altar/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/2.webp",
+   "thumb": "assets/photos/golden-calf-altar/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/3.webp",
+   "thumb": "assets/photos/golden-calf-altar/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/4.webp",
+   "thumb": "assets/photos/golden-calf-altar/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/5.webp",
+   "thumb": "assets/photos/golden-calf-altar/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/6.webp",
+   "thumb": "assets/photos/golden-calf-altar/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/7.webp",
+   "thumb": "assets/photos/golden-calf-altar/7-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/8.webp",
+   "thumb": "assets/photos/golden-calf-altar/8-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/9.webp",
+   "thumb": "assets/photos/golden-calf-altar/9-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/10.webp",
+   "thumb": "assets/photos/golden-calf-altar/10-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/golden-calf-altar/11.webp",
+   "thumb": "assets/photos/golden-calf-altar/11-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
  ]
 } });
