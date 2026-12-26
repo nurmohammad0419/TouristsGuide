@@ -8,7 +8,7 @@ Usage (from the repo root):
   python3 tools/video/render_history.py --still 30 90        # preview frames only
   python3 tools/video/render_history.py --format short --short-style classic   # the old Short layout
 The Short (new style) is made by history_short.py with its own narration (saudi-history-short.json).
-The 16:9 video (new style) is made by history_short.py --layout wide with this script, in the same design.
+The 16:9 video (new style) is made by history_full.py (the complete history, saudi-history-full.json), in the same design.
   python3 tools/video/render_history.py --wide-style classic                   # the old 16:9 design
 """
 import argparse, json, math, os, sys
@@ -24,7 +24,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument('--format', default='both', choices=['wide', 'short', 'both'])
 ap.add_argument('--voice', default=os.environ.get('VOICE') or 'george', choices=VOICES)
 ap.add_argument('--speed', default=os.environ.get('SPEED') or '1.2')
-ap.add_argument('--script', default=str(HERE / 'saudi-history.json'))
+ap.add_argument('--script', help='narration; default saudi-history-full.json (saudi-history.json for the classic styles)')
 ap.add_argument('--out', default=str(HERE / 'out' / 'history'))
 ap.add_argument('--still', nargs='*', type=float)
 ap.add_argument('--pack', action='store_true', help='covers and YouTube text only, no video')
@@ -34,6 +34,7 @@ ap.add_argument('--wide-style', default=os.environ.get('WIDE_STYLE') or 'new', c
                 help='new: the 16:9 video in the same design as the new Short (history_short.py --layout wide); classic: the old one')
 ap.add_argument('--short-speed', default=os.environ.get('SHORT_SPEED') or '0.9', help='voice pace of the new Short (bigger = slower)')
 A = ap.parse_args()
+if not A.script: A.script = str(HERE / ('saudi-history-full.json' if A.wide_style == 'new' and A.short_style == 'new' else 'saudi-history.json'))
 VOICE = A.voice
 OUT = Path(A.out); OUT.mkdir(parents=True, exist_ok=True)
 D = str(OUT) + '/'
@@ -46,6 +47,7 @@ spots = {s['id']: s['coords'] for s in data['spots']}
 def LL(id_): la, lo = spots[id_]; return (lo, la)
 
 script = json.load(open(A.script, encoding='utf-8'))
+json.dump(script, open(OUT / 'script.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)     # Studio shows this one for editing
 tts = [[key, synth(OUT, key, sentences, VOICE, A.speed)] for key, sentences in script]
 scenes, subs, audio, TOTAL = layout(tts)
 print('total', round(TOTAL, 1))
@@ -502,7 +504,7 @@ def run_new_short(still=None):
     if still is not None: cmd += ['--still'] + [str(x) for x in still]
     import subprocess; subprocess.run(cmd, check=True)
 def run_new_wide(still=None):
-    cmd = [sys.executable, str(HERE / 'history_short.py'), '--layout', 'wide', '--out', str(OUT), '--voice', VOICE, '--speed', str(A.speed), '--script', str(A.script)]
+    cmd = [sys.executable, str(HERE / 'history_full.py'), '--layout', 'wide', '--out', str(OUT), '--voice', VOICE, '--speed', str(A.speed), '--script', str(A.script)]
     if still is not None: cmd += ['--still'] + [str(x) for x in still]
     import subprocess; subprocess.run(cmd, check=True)
 
@@ -520,42 +522,50 @@ need_mix = (A.format in ('wide', 'both') and not NEW_WIDE) or (A.format in ('sho
 wav = None if A.pack or not need_mix else mix_audio(OUT, audio, TOTAL, scenes, booms=[SCN[k][1] + 0.9 for k in ('title', 'y1932') if k in SCN],
                 hits=[SCN[k][1] + 0.9 for k in ('y1938', 'unesco') if k in SCN])
 write_srt(subs, OUT / 'subtitles.srt')
-CH_SRC = [(sc[1], sc[0]) for sc in scenes]; CH_TOTAL = TOTAL
+LABELS = {'title': 'Intro', 'early': 'The first footprints', 'rock': 'Rock art of Jubbah', 'y1939': '1939: The first oil tanker', 'y1980': '1980: Aramco becomes fully Saudi', 'y2017': '2017: NEOM announced', 'y2019': '2019: Open to tourism', 'tarout': 'The Gulf trade: Tarout and Thaj', 'ancient': 'The incense road' if 'nabat' in SCN else 'Before the Kingdom', 'tayma': 'A king of Babylon in Tayma',
+          'nabat': 'The Nabataeans and Hegra', 'faw': 'Al-Faw and the kingdom of Kinda', 'islam': 'The birth of Islam', 'caliph': 'Madinah, capital of the caliphs', 'darb': 'Darb Zubaydah, the pilgrim road',
+          'ottoman': '1517: The Ottoman era', 'y1446': '1446: Diriyah is founded', 'y1727': '1727: The First Saudi State', 'y1803': 'The first state at its height', 'y1818': '1818: Diriyah destroyed',
+          'y1824': '1824: The Second Saudi State', 'y1891': '1891: Exile in Kuwait', 'y1902': '1902: Masmak Fort recaptured', 'y1908': '1908: The Hejaz Railway', 'y1916': '1916: The Arab Revolt',
+          'unify': '1913–1925: Uniting the regions', 'y1926': '1926: King of the Hejaz', 'y1932': '1932: Kingdom of Saudi Arabia', 'y1938': '1938: Oil discovered', 'y1945': '1945: Meeting President Roosevelt',
+          'y1973': '1973: The oil embargo', 'y1990': '1990: The Gulf War', 'y1992': '1992: The Basic Law', 'unesco': 'UNESCO World Heritage Sites', 'kings': 'The seven kings', 'y2016': '2016: Vision 2030',
+          'y2018': '2018: Women drive', 'y2034': 'Expo 2030 and World Cup 2034', 'modern': 'NEOM and the tourist eVisa', 'today': 'Saudi Arabia today', 'end': 'Sources'}
+if 'islam' not in SCN: LABELS.pop('islam')     # older scripts: Islam stays inside "Before the Kingdom"
+CH_SRC = [(sc[1], sc[0]) for sc in scenes]; CH_TOTAL = TOTAL; PHOTO_CREDITS = list(CREDIT.values())
 if NEW_WIDE and A.format in ('wide', 'both') and not A.pack:
     run_new_wide()   # renders saudi-history-wide.mp4 now, so the chapters can use its timing
     import shutil; shutil.copyfile(OUT / 'subtitles-wide.srt', OUT / 'subtitles.srt')
 if NEW_WIDE and A.format in ('wide', 'both') and (OUT / 'wide-new' / 'timing.json').exists():
-    _tm = json.load(open(OUT / 'wide-new' / 'timing.json')); CH_TOTAL = _tm['total']
-    CH_SRC = [(st, k) for k, st in _tm['start'].items() if k != 'islam']   # Islam stays inside "Before the Kingdom"
+    _tm = json.load(open(OUT / 'wide-new' / 'timing.json')); CH_TOTAL = _tm['total']; PHOTO_CREDITS = _tm.get('credits') or PHOTO_CREDITS
+    CH_SRC = [(st, k) for k, st in _tm['start'].items() if k in LABELS]
     if len(CH_SRC) > 1 and CH_SRC[1][0] < 10: CH_SRC = [(0, CH_SRC[1][1])] + CH_SRC[2:]   # chapters must be 10 s or longer
-LABELS = {'title': 'Intro', 'ancient': 'Before the Kingdom', 'y1727': '1727: The First Saudi State', 'y1818': '1818: Diriyah destroyed',
-          'y1902': '1902: Masmak Fort recaptured', 'unify': '1913–1925: Uniting the regions', 'y1932': '1932: Kingdom of Saudi Arabia',
-          'y1938': '1938: Oil discovered', 'unesco': 'UNESCO World Heritage Sites', 'modern': 'NEOM and the tourist eVisa',
-          'today': 'Vision 2030 today', 'end': 'Sources'}
-SUM = ('How Saudi Arabia came to be: the first Saudi state in Diriyah, the recapture of Riyadh, the unification of the regions, '
+SUM = ('The complete story of Saudi Arabia: the first people of Arabia, the incense kingdoms, the birth of Islam, the first Saudi state in Diriyah, the recapture of Riyadh, the unification of the regions, '
        'the 1932 proclamation, the discovery of oil and the heritage sites you can visit today.')
 URL = 'https://gospotguide.com/saudi-arabia/'
-CH_ = publish.fit_chapters([(t_, LABELS.get(k_, k_)) for t_, k_ in CH_SRC], CH_TOTAL)
+CH_ = publish.fit_chapters([(t_, LABELS[k_]) for t_, k_ in CH_SRC if k_ in LABELS], CH_TOTAL)
 TAGS = publish.fit_tags(['History of Saudi Arabia', 'Saudi Arabia history', 'Saudi history', 'تاريخ السعودية', 'تاريخ المملكة العربية السعودية', 'First Saudi State', 'Diriyah', 'Masmak Fort',
                          'King Abdulaziz', 'Unification of Saudi Arabia', 'Kingdom of Saudi Arabia 1932', 'Saudi Arabia oil discovery', 'Saudi National Day', 'Saudi Founding Day', 'Hegra',
                          'UNESCO Saudi Arabia', 'Vision 2030', 'Saudi Arabia documentary', 'Saudi Arabia explained', 'Saudi Arabia', 'Saudi Arabia travel', 'GoSpotGuide'])
 HASHES = '#SaudiArabia #SaudiHistory #Diriyah #FoundingDay #Vision2030'
 publish.write(OUT, {
-    'title': 'The History of Saudi Arabia: From the First Saudi State to Today',
-    'titles': ['The History of Saudi Arabia: From the First Saudi State to Today', 'How Saudi Arabia Was Founded: 1727 to 1932 and Beyond', "Saudi Arabia's History Explained: Diriyah, Riyadh, Oil and Vision 2030"],
+    'title': 'The Complete History of Saudi Arabia: From the First Footprints to Today',
+    'titles': ['The Complete History of Saudi Arabia: From the First Footprints to Today', 'How Saudi Arabia Was Founded: 1727 to 1932 and Beyond', "Saudi Arabia's History Explained: Diriyah, Riyadh, Oil and Vision 2030"],
     'description': '\n'.join([SUM, f'Places to visit, maps and travel guides: {URL}', ''] + (['Chapters:'] + [f'{publish.chapter_time(t)} {lab}' for t, lab in CH_] + [''] if CH_ else []) +
-                             ['Sources:', f'- GoSpotGuide ({URL})', '- Wikipedia', '- UNESCO World Heritage Centre', '- Saudi Tourism Authority (VisitSaudi)'] +
-                             [f'- {c}, via Wikimedia Commons' for c in CREDIT.values()] + ['- Map: Natural Earth (public domain)', ''] + publish.FOLLOW + ['', HASHES]),
+                             ['Sources:', f'- GoSpotGuide ({URL})', '- Wikipedia', '- UNESCO World Heritage Centre', '- Saudi Tourism Authority (VisitSaudi)', '- Saudipedia, Aramco, Arab News'] +
+                             [f'- {c}, via Wikimedia Commons' for c in PHOTO_CREDITS] + ['- Map: Natural Earth (public domain)', ''] + publish.FOLLOW + ['', HASHES]),
     'tags': ', '.join(TAGS), 'hashtags': HASHES,
-    'title_ar': 'تاريخ المملكة العربية السعودية: من الدولة السعودية الأولى إلى اليوم',
-    'description_ar': 'كيف قامت المملكة العربية السعودية: الدولة السعودية الأولى في الدرعية، واستعادة الرياض، وتوحيد المناطق، وإعلان المملكة عام 1932، واكتشاف النفط، والمواقع التراثية التي يمكنك زيارتها اليوم.\n\nالدليل الكامل: https://gospotguide.com/ar/saudi-arabia/',
+    'title_ar': 'التاريخ الكامل للمملكة العربية السعودية: من أقدم الآثار إلى اليوم',
+    'description_ar': 'القصة الكاملة للمملكة العربية السعودية: أوائل سكان الجزيرة العربية، وممالك البخور، وظهور الإسلام، والدولة السعودية الأولى في الدرعية، واستعادة الرياض، وتوحيد المناطق، وإعلان المملكة عام 1932، واكتشاف النفط، والمواقع التراثية التي يمكنك زيارتها اليوم.\n\nالدليل الكامل: https://gospotguide.com/ar/saudi-arabia/',
     'shorts_title': "Saudi Arabia's History, 1727 to Today #Shorts",
     'shorts_description': f'{SUM}\n\nFull video on our channel. Travel guides: {URL}\n\n#SaudiArabia #SaudiHistory #Shorts',
     'comment': f'Which part of Saudi history should we cover next? Tell us 👇\nPlaces to visit, maps and guides: {URL}',
     'caption': f'{SUM}\n\n{URL}\n\n{HASHES}',
     'settings': [['Playlist', 'Saudi Arabia History'], ['Category', 'Travel & Events'], ['Video language', 'English'], ['Location', 'Saudi Arabia'], ['Audience', 'Not made for kids']]})
-publish.covers(OUT, [Image.open(P + x).convert('RGB') for x in CARD_FILES.values()], 'History of Saudi Arabia', 'تاريخ السعودية', '1727 to today', 'FROM DIRIYAH TO VISION 2030', logo,
-               wide=A.format in ('wide', 'both'), short=A.format in ('short', 'both'))
+COVER = [Image.open(P + x).convert('RGB') for x in CARD_FILES.values()]
+WHOLE = 'early' in SCN     # the complete history begins with the first people of Arabia; the Short still begins in 1727
+if A.format in ('wide', 'both'):
+    publish.covers(OUT, COVER, 'History of Saudi Arabia', 'تاريخ السعودية', *(('The complete story', 'FROM FIRST FOOTPRINTS TO TODAY') if WHOLE else ('1727 to today', 'FROM DIRIYAH TO VISION 2030')), logo, wide=True, short=False)
+if A.format in ('short', 'both'):
+    publish.covers(OUT, COVER, 'History of Saudi Arabia', 'تاريخ السعودية', '1727 to today', 'FROM DIRIYAH TO VISION 2030', logo, wide=False, short=True)
 if A.pack: sys.exit()
 if A.format in ('wide', 'both') and not NEW_WIDE: encode(frame_wide, (W, H), TOTAL, wav, OUT / 'saudi-history-wide.mp4', 'wide')
 if A.format in ('short', 'both'):

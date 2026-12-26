@@ -37,6 +37,8 @@ Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and 
   Since 26 Dec 2026 the 16:9 history video uses the same design too (`history_short.py --layout wide`, words left and map right,
   the full narration from `saudi-history.json`, no burnt-in captions: `subtitles.srt` goes to YouTube); `--wide-style classic` gives the old one.
   Spot Shorts (`render_spot.py`) keep their own design and per-spot music (Islamic places get no instruments).
+- `history_full.py` + `saudi-history-full.json`: the complete 16:9 history (40 scenes, about 10 minutes; approved by the owner 26 Dec 2026). Left out on purpose:
+  the 1979 Grand Mosque seizure, King Faisal's death, the war in Yemen. `history_short.py` stays the Short.
 - `render_history.py` + `saudi-history.json`: the country history video. Every fact comes from
   `data/saudi-arabia/en.js` (country overview, province histories, UNESCO list, stats).
 - `render_spot.py`: a spot video, narration built from the spot's own fields (overview, history, hours,
