@@ -8,6 +8,8 @@ Usage (from the repo root):
   python3 tools/video/render_history.py --still 30 90        # preview frames only
   python3 tools/video/render_history.py --format short --short-style classic   # the old Short layout
 The Short (new style) is made by history_short.py with its own narration (saudi-history-short.json).
+The 16:9 video (new style) is made by history_short.py --layout wide with this script, in the same design.
+  python3 tools/video/render_history.py --wide-style classic                   # the old 16:9 design
 """
 import argparse, json, math, os, sys
 from pathlib import Path
@@ -28,6 +30,8 @@ ap.add_argument('--still', nargs='*', type=float)
 ap.add_argument('--pack', action='store_true', help='covers and YouTube text only, no video')
 ap.add_argument('--short-style', default=os.environ.get('SHORT_STYLE') or 'new', choices=['new', 'classic'],
                 help='new: the Short has its own phone design (history_short.py); classic: the old re-arranged 16:9 scenes')
+ap.add_argument('--wide-style', default=os.environ.get('WIDE_STYLE') or 'new', choices=['new', 'classic'],
+                help='new: the 16:9 video in the same design as the new Short (history_short.py --layout wide); classic: the old one')
 ap.add_argument('--short-speed', default=os.environ.get('SHORT_SPEED') or '0.9', help='voice pace of the new Short (bigger = slower)')
 A = ap.parse_args()
 VOICE = A.voice
@@ -492,24 +496,38 @@ def frame_short(t, subs_on=True):
 
 # ---------- outputs ----------
 NEW_SHORT = A.short_style == 'new'
+NEW_WIDE = A.wide_style == 'new'
 def run_new_short(still=None):
     cmd = [sys.executable, str(HERE / 'history_short.py'), '--out', str(OUT), '--voice', VOICE, '--speed', str(A.short_speed)]
+    if still is not None: cmd += ['--still'] + [str(x) for x in still]
+    import subprocess; subprocess.run(cmd, check=True)
+def run_new_wide(still=None):
+    cmd = [sys.executable, str(HERE / 'history_short.py'), '--layout', 'wide', '--out', str(OUT), '--voice', VOICE, '--speed', str(A.speed), '--script', str(A.script)]
     if still is not None: cmd += ['--still'] + [str(x) for x in still]
     import subprocess; subprocess.run(cmd, check=True)
 
 if A.still:
     for ts in A.still:
-        frame_wide(ts).save(OUT / f'still_{ts:05.1f}.jpg', quality=80)
+        if not NEW_WIDE: frame_wide(ts).save(OUT / f'still_{ts:05.1f}.jpg', quality=80)
         if not NEW_SHORT: frame_short(ts).save(OUT / f'still_{ts:05.1f}_short.jpg', quality=80)
     if NEW_SHORT: run_new_short(A.still)
+    if NEW_WIDE: run_new_wide(A.still)
     sys.exit()
 
 SCN = {sc[0]: sc for sc in scenes}
 # deep swell on the opening title and the founding of the Kingdom; drum accent on 1932 and the oil discovery
-need_mix = A.format in ('wide', 'both') or not NEW_SHORT
+need_mix = (A.format in ('wide', 'both') and not NEW_WIDE) or (A.format in ('short', 'both') and not NEW_SHORT)
 wav = None if A.pack or not need_mix else mix_audio(OUT, audio, TOTAL, scenes, booms=[SCN[k][1] + 0.9 for k in ('title', 'y1932') if k in SCN],
                 hits=[SCN[k][1] + 0.9 for k in ('y1938', 'unesco') if k in SCN])
 write_srt(subs, OUT / 'subtitles.srt')
+CH_SRC = [(sc[1], sc[0]) for sc in scenes]; CH_TOTAL = TOTAL
+if NEW_WIDE and A.format in ('wide', 'both') and not A.pack:
+    run_new_wide()   # renders saudi-history-wide.mp4 now, so the chapters can use its timing
+    import shutil; shutil.copyfile(OUT / 'subtitles-wide.srt', OUT / 'subtitles.srt')
+if NEW_WIDE and A.format in ('wide', 'both') and (OUT / 'wide-new' / 'timing.json').exists():
+    _tm = json.load(open(OUT / 'wide-new' / 'timing.json')); CH_TOTAL = _tm['total']
+    CH_SRC = [(st, k) for k, st in _tm['start'].items() if k != 'islam']   # Islam stays inside "Before the Kingdom"
+    if len(CH_SRC) > 1 and CH_SRC[1][0] < 10: CH_SRC = [(0, CH_SRC[1][1])] + CH_SRC[2:]   # chapters must be 10 s or longer
 LABELS = {'title': 'Intro', 'ancient': 'Before the Kingdom', 'y1727': '1727: The First Saudi State', 'y1818': '1818: Diriyah destroyed',
           'y1902': '1902: Masmak Fort recaptured', 'unify': '1913–1925: Uniting the regions', 'y1932': '1932: Kingdom of Saudi Arabia',
           'y1938': '1938: Oil discovered', 'unesco': 'UNESCO World Heritage Sites', 'modern': 'NEOM and the tourist eVisa',
@@ -517,7 +535,7 @@ LABELS = {'title': 'Intro', 'ancient': 'Before the Kingdom', 'y1727': '1727: The
 SUM = ('How Saudi Arabia came to be: the first Saudi state in Diriyah, the recapture of Riyadh, the unification of the regions, '
        'the 1932 proclamation, the discovery of oil and the heritage sites you can visit today.')
 URL = 'https://gospotguide.com/saudi-arabia/'
-CH_ = publish.fit_chapters([(sc[1], LABELS.get(sc[0], sc[0])) for sc in scenes], TOTAL)
+CH_ = publish.fit_chapters([(t_, LABELS.get(k_, k_)) for t_, k_ in CH_SRC], CH_TOTAL)
 TAGS = publish.fit_tags(['History of Saudi Arabia', 'Saudi Arabia history', 'Saudi history', 'تاريخ السعودية', 'تاريخ المملكة العربية السعودية', 'First Saudi State', 'Diriyah', 'Masmak Fort',
                          'King Abdulaziz', 'Unification of Saudi Arabia', 'Kingdom of Saudi Arabia 1932', 'Saudi Arabia oil discovery', 'Saudi National Day', 'Saudi Founding Day', 'Hegra',
                          'UNESCO Saudi Arabia', 'Vision 2030', 'Saudi Arabia documentary', 'Saudi Arabia explained', 'Saudi Arabia', 'Saudi Arabia travel', 'GoSpotGuide'])
@@ -539,7 +557,7 @@ publish.write(OUT, {
 publish.covers(OUT, [Image.open(P + x).convert('RGB') for x in CARD_FILES.values()], 'History of Saudi Arabia', 'تاريخ السعودية', '1727 to today', 'FROM DIRIYAH TO VISION 2030', logo,
                wide=A.format in ('wide', 'both'), short=A.format in ('short', 'both'))
 if A.pack: sys.exit()
-if A.format in ('wide', 'both'): encode(frame_wide, (W, H), TOTAL, wav, OUT / 'saudi-history-wide.mp4', 'wide')
+if A.format in ('wide', 'both') and not NEW_WIDE: encode(frame_wide, (W, H), TOTAL, wav, OUT / 'saudi-history-wide.mp4', 'wide')
 if A.format in ('short', 'both'):
     if NEW_SHORT:
         run_new_short()

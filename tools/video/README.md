@@ -34,7 +34,9 @@ Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and 
   for Vision 2030, the live place count on the end card and in the voice), a shorter narration read a little faster (`--short-speed`,
   default 0.9), 30 fps. Sound from `short_music.py`: a soft music bed made in code ducked under the voice (the Iqamly bot's music) and card
   sounds made with Earshot (`sfx-earshot/`, MIT, see CREDITS.md). `render_history.py --short-style classic` gives the old Short.
-  The wide video is unchanged. Spot Shorts (`render_spot.py`) keep their own design and per-spot music (Islamic places get no instruments).
+  Since 26 Dec 2026 the 16:9 history video uses the same design too (`history_short.py --layout wide`, words left and map right,
+  the full narration from `saudi-history.json`, no burnt-in captions: `subtitles.srt` goes to YouTube); `--wide-style classic` gives the old one.
+  Spot Shorts (`render_spot.py`) keep their own design and per-spot music (Islamic places get no instruments).
 - `render_history.py` + `saudi-history.json`: the country history video. Every fact comes from
   `data/saudi-arabia/en.js` (country overview, province histories, UNESCO list, stats).
 - `render_spot.py`: a spot video, narration built from the spot's own fields (overview, history, hours,

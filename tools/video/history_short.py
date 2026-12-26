@@ -1,4 +1,4 @@
-"""GoSpotGuide: the Saudi Arabia history Short (9:16, 1080x1920, 30 fps), its own design made for phones.
+"""GoSpotGuide: the Saudi Arabia history video in its new design: the Short (9:16, 1080x1920) and, with --layout wide, the full 16:9 video (1920x1080), 30 fps.
 
 Called by render_history.py for the Short (or alone):
   python3 tools/video/history_short.py --out tools/video/out/history --voice george --speed 0.9
@@ -20,13 +20,27 @@ ap = argparse.ArgumentParser()
 ap.add_argument('--out', default=str(HERE / 'out' / 'history'))
 ap.add_argument('--voice', default='george')
 ap.add_argument('--speed', default='0.9', help='Kokoro pace for the Short (bigger = slower); the Short is brisker than the full video')
-ap.add_argument('--script', default=str(HERE / 'saudi-history-short.json'))
+ap.add_argument('--script', default=None, help='narration; default saudi-history-short.json (Short) or saudi-history.json (wide)')
 ap.add_argument('--still', nargs='*', type=float)
-ap.add_argument('--name', default='saudi-history-short.mp4')
+ap.add_argument('--name', default=None)
+ap.add_argument('--layout', default='short', choices=['short', 'wide'], help='short = 9:16 Short, wide = 16:9 full video, same design')
 A = ap.parse_args()
 OUT = Path(A.out); OUT.mkdir(parents=True, exist_ok=True)
-WORK = OUT / 'short'; WORK.mkdir(exist_ok=True)      # voice cache and scene files for the Short
-W, H, FPS = 1080, 1920, 30
+WORK = OUT / ('wide-new' if A.layout == 'wide' else 'short'); WORK.mkdir(exist_ok=True)      # voice cache and scene files for the Short
+WIDE = A.layout == 'wide'
+NAME = A.name or ('saudi-history-wide.mp4' if WIDE else 'saudi-history-short.mp4')
+W, H, FPS = (1920, 1080, 30) if WIDE else (1080, 1920, 30)
+# layout: map, words column, photo frame, timeline, brand, grids (the 16:9 video puts the words left and the map right)
+if WIDE:
+    MX0, MY0, MW = 1010, 175, 800
+    WX, TY0, WW, GX, GW, SX, SW = 110, 300, 800, 400, 380, 410, 380
+    PW, PH, PX, PY = 820, 680, 1000, 165
+    TX0, TX1, TY, BR = 110, 1810, 142, (110, 22)
+else:
+    MX0, MY0, MW = 90, 300, 900
+    WX, TY0, WW, GX, GW, SX, SW = 90, 1150, 880, 450, 420, 460, 430
+    PW, PH, PX, PY = 960, 820, 60, 290
+    TX0, TX1, TY, BR = 90, 990, 190, (90, 70)
 NAVY = (11, 18, 32); NAVY2 = (21, 32, 54); WHITE = (255, 255, 255); MUTED = (165, 175, 196)
 ACCENT = (56, 196, 112); FLAG = (0, 108, 53); GREEN = (0, 145, 72); RED = (214, 88, 64); AMBER = (232, 140, 40)
 def F(name, size): return common.AR(size) if name == 'AR' else common.F(name, size)
@@ -70,7 +84,6 @@ ULA = LL('dadan-jabal-ikmah'); HEG = LL('hegra'); NAJ = LL('al-ukhdood'); TAB = 
 # ---------- map (Natural Earth outline) ----------
 geo = json.load(open(HERE / 'sau.geo.json'))['features'][0]['geometry']['coordinates'][0]
 LON0, LON1, LAT0, LAT1 = 34.2, 56.0, 15.8, 32.6
-MX0, MY0, MW = 90, 300, 900
 KX = MW / (LON1 - LON0); KY = KX * 1.095
 def proj(ll): lo, la = ll; return (MX0 + (lo - LON0) * KX, MY0 + (LAT1 - la) * KY)
 PTS = [proj(p) for p in geo]
@@ -84,7 +97,7 @@ YY, XX = np.mgrid[0:H, 0:W].astype(np.float32)
 def base():
     img = Image.new('RGB', (W, H), NAVY)
     # soft glow behind the map
-    g = Image.new('L', (W, H), 0); ImageDraw.Draw(g).ellipse((40, 260, 1040, 1080), fill=40)
+    g = Image.new('L', (W, H), 0); ImageDraw.Draw(g).ellipse((MX0 - 50, MY0 - 40, MX0 + MW + 50, MAP_BOT + 60), fill=40)
     img.paste(NAVY2, (0, 0), g.filter(ImageFilter.GaussianBlur(120)))
     return img
 BASE = base()
@@ -152,7 +165,6 @@ def derrick(img, ll, a):
 PHOTO_FILES = {'turaif': 'at-turaif/2.jpg', 'masmak': 'masmak-fort/1.jpg', 'hegra': 'hegra/2.jpg'}
 CREDIT = {'turaif': 'At-Turaif, Diriyah · Photo: Radosław Botev, CC BY 3.0 PL', 'masmak': 'Masmak Fort, Riyadh · Photo: Francisco Anzola, CC BY 2.0',
           'hegra': 'Hegra, AlUla · Photo: Richard Mortel, CC BY 2.0'}
-PW, PH, PX, PY = 960, 820, 60, 290
 PHOTOS = {}
 for k in CREDIT:
     im = Image.open(ROOT / 'assets' / 'photos' / PHOTO_FILES[k]).convert('RGB'); s = max(PW * 1.12 / im.width, PH * 1.12 / im.height)
@@ -174,7 +186,6 @@ def photo(img, key, a, t):
 
 # ---------- timeline at the top ----------
 TL = [1727, 1818, 1902, 1932, 1938, 2008, 2017, 2030]
-TX0, TX1, TY = 90, 990, 190
 def tlx(yr):
     i = max(j for j in range(len(TL)) if TL[j] <= yr) if yr >= TL[0] else 0
     if i == len(TL) - 1: return TX1
@@ -195,35 +206,38 @@ def timeline(img, yr, a):
 
 def brandmark(img, a):
     if a <= 0: return
-    lg = LOGO_S; m = lg.split()[3].point(lambda v: int(v * a)); img.paste(lg, (90, 70), m)
+    lg = LOGO_S; m = lg.split()[3].point(lambda v: int(v * a)); img.paste(lg, BR, m)
 
 LOGO = Image.open(ROOT / 'assets' / 'logo-white.png').convert('RGBA')
 LOGO_S = LOGO.resize((int(LOGO.width * 46 / LOGO.height), 46), Image.LANCZOS)
 LOGO_B = LOGO.resize((int(LOGO.width * 120 / LOGO.height), 120), Image.LANCZOS)
 
 # ---------- the words block (below the map, above the platform buttons) ----------
-TY0 = 1150
 def words(img, t, year, title, sub=None, a0=0.0, year_col=ACCENT, ytop=TY0):
     d = ImageDraw.Draw(img, 'RGBA')
     ya = ease((t - a0) / 0.5); y = ytop
     if year:
         f = F('InterDisplay-Black', 150 if len(year) <= 5 else 112)
-        text(d, (90 - 40 * (1 - ya), y), year, f, year_col, ya); y += f.size + 18
+        text(d, (WX - 40 * (1 - ya), y), year, f, year_col, ya); y += f.size + 18
     ta = ease((t - a0 - 0.25) / 0.5)
-    for ln in wrap(d, title, F('InterDisplay-Bold', 66), 880):
-        text(d, (90 - 40 * (1 - ta), y), ln, F('InterDisplay-Bold', 66), WHITE, ta); y += 80
+    for ln in wrap(d, title, F('InterDisplay-Bold', 66), WW):
+        text(d, (WX - 40 * (1 - ta), y), ln, F('InterDisplay-Bold', 66), WHITE, ta); y += 80
     if sub:
         sa = ease((t - a0 - 0.6) / 0.5); y += 10
-        for ln in wrap(d, sub, F('Inter-Medium', 40), 880):
-            text(d, (90, y), ln, F('Inter-Medium', 40), MUTED, sa); y += 54
+        for ln in wrap(d, sub, F('Inter-Medium', 40), WW):
+            text(d, (WX, y), ln, F('Inter-Medium', 40), MUTED, sa); y += 54
     return y
 
 # ---------- scenes: (key, seconds) ----------
 SC = [('title', 4.0), ('ancient', 4.2), ('islam', 3.4), ('y1727', 4.8), ('y1818', 4.0), ('y1902', 4.6), ('unify', 5.4), ('y1932', 4.6),
       ('y1938', 4.0), ('unesco', 5.2), ('modern', 4.8), ('today', 5.6), ('end', 5.0)]
 SPLIT = {'unesco': 2.4, 'modern': 2.4}
+UT = [0.8, 1.8, 2.8, 3.8]   # when the four regions appear in the unify scene
 VO = []   # (global start, wav path)
-SUBS = [] # (start, end, text) for subtitles-short.srt
+SUBS = [] # (start, end, text) for the subtitles
+MARKS = {} # scene -> sentence start times
+def mark(k, i, default):
+    m = MARKS.get(k, []); return m[i] if len(m) > i else default
 
 def say_number(n):
     ones = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
@@ -237,22 +251,29 @@ def say_number(n):
 
 if A.still is None:
     import soundfile as sf
-    script = json.load(open(A.script, encoding='utf-8'))
-    LEAD, GAP, TAIL = 0.35, 0.3, 0.5
+    script = json.load(open(A.script or (HERE / ('saudi-history.json' if WIDE else 'saudi-history-short.json')), encoding='utf-8'))
+    LEAD, GAP, TAIL = (0.6, 0.55, 0.8) if WIDE else (0.35, 0.3, 0.5)
+    keys = [k for k, _ in script]
+    if 'islam' not in keys and 'ancient' in keys:   # the full narration: antiquity and Islam in one block -> two scenes
+        i = keys.index('ancient'); se = script[i][1]
+        if len(se) > 1: script[i:i + 1] = [['ancient', se[:-1]], ['islam', se[-1:]]]
     want = {k for k, _ in SC}; newsc = []; acc = 0.0; base_dur = dict(SC)
     for k, sents in script:
         if k not in want: continue
         sents = [x.replace('{places}', say_number(spots['count'])) for x in sents]
         t = LEAD; marks = []
-        for f, d, txt in common.synth(WORK, k, sents, A.voice, A.speed):
-            x, sr = sf.read(str(WORK / f), dtype='float32'); nz = np.where(np.abs(x) > 0.01)[0]
+        VD = OUT if WIDE else WORK   # the 16:9 video shares the full narration's voice cache with render_history.py
+        for f, d, txt in common.synth(VD, k, sents, A.voice, A.speed):
+            x, sr = sf.read(str(VD / f), dtype='float32'); nz = np.where(np.abs(x) > 0.01)[0]
             if len(nz): x = x[max(0, nz[0] - int(0.03 * sr)): nz[-1] + int(0.08 * sr)]
             tf = WORK / ('trim_' + f); sf.write(str(tf), x, sr)
             marks.append(t); VO.append((acc + t, str(tf))); SUBS.append((acc + t, acc + t + len(x) / sr, txt)); t += len(x) / sr + GAP
         dur = max(base_dur[k], t - GAP + TAIL + (1.6 if k == 'end' else 0))
         if len(marks) > 1: SPLIT[k] = marks[1] - 0.25
+        MARKS[k] = marks
         newsc.append((k, round(dur, 2))); acc += dur
     SC = newsc
+    if len(MARKS.get('unify', [])) >= 3: UT[:] = [MARKS['unify'][1] + 0.3, MARKS['unify'][1] + 3.0, MARKS['unify'][1] + 6.2, MARKS['unify'][2] + 0.4]
 START = {}; acc = 0.0
 for k, s in SC: START[k] = acc; acc += s
 TOTAL = acc
@@ -260,10 +281,11 @@ TOTAL = acc
 def sc_title(t, dur):
     img = BASE.copy(); draw_map(img, ease(t / 2.4), fill=t > 2.0, a=1)
     d = ImageDraw.Draw(img, 'RGBA'); brandmark(img, ease(t / 0.8))
-    a = ease((t - 0.3) / 0.7); text(d, (90 - 40 * (1 - a), 1180), 'SAUDI', F('InterDisplay-Black', 170), WHITE, a)
-    a2 = ease((t - 0.5) / 0.7); text(d, (90 - 40 * (1 - a2), 1350), 'ARABIA', F('InterDisplay-Black', 170), WHITE, a2)
-    b = ease((t - 1.0) / 0.7); text(d, (94, 1555), 'The Story of a Kingdom', F('InterDisplay-SemiBold', 60), ACCENT, b)
-    c = ease((t - 1.5) / 0.7); text(d, (94, 1648), 'المملكة العربية السعودية', F('AR', 44), MUTED, c)
+    TT = 300 if WIDE else 1180
+    a = ease((t - 0.3) / 0.7); text(d, (WX - 40 * (1 - a), TT), 'SAUDI', F('InterDisplay-Black', 170), WHITE, a)
+    a2 = ease((t - 0.5) / 0.7); text(d, (WX - 40 * (1 - a2), TT + 170), 'ARABIA', F('InterDisplay-Black', 170), WHITE, a2)
+    b = ease((t - 1.0) / 0.7); text(d, (WX + 4, TT + 375), 'The Story of a Kingdom', F('InterDisplay-SemiBold', 60), ACCENT, b)
+    c = ease((t - 1.5) / 0.7); text(d, (WX + 4, TT + 468), 'المملكة العربية السعودية', F('AR', 44), MUTED, c)
     return img
 
 def sc_ancient(t, dur):
@@ -271,7 +293,7 @@ def sc_ancient(t, dur):
     dashed(img, [NAJ, MAK, MAD, ULA, TAB], ease((t - 0.4) / 2.6), 1)
     pin(img, ULA, 'AlUla · Dadan & Hegra', ease((t - 1.6) / 0.5), t, side='r')
     d = ImageDraw.Draw(img, 'RGBA')
-    text(d, (990, MAP_BOT - 30), '- -  Incense route (illustrative)', F('Inter-Medium', 28), AMBER, ease((t - 2.2) / 0.5), 'rb')
+    text(d, (MX0 + MW, MAP_BOT - 30), '- -  Incense route (illustrative)', F('Inter-Medium', 28), AMBER, ease((t - 2.2) / 0.5), 'rb')
     words(img, t, 'Antiquity', 'Ancient kingdoms of the incense trade', 'Dadan, Lihyan and the Nabataeans ruled the caravan routes', 0.1)
     return img
 
@@ -284,14 +306,14 @@ def sc_islam(t, dur):
 
 def sc_1727(t, dur):
     img = BASE.copy()
-    pa = ease((t - 2.6) / 0.6)
+    pt = mark('y1727', 2, 2.6); pa = ease((t - pt) / 0.6)
     r = 60 * ease((t - 0.6) / 0.8) + 330 * ease((t - 1.4) / 1.6)
     territory(img, [(DIR, r)], ACCENT, 0.38); draw_map(img); timeline(img, 1727 * 1.0, ease(t / 0.4)); brandmark(img, 1)
     pin(img, DIR, 'Diriyah', ease((t - 0.4) / 0.5), t)
-    photo(img, 'turaif', pa, max(0, t - 2.6))
+    photo(img, 'turaif', pa, max(0, t - pt))
     y = words(img, t, '1727', 'The First Saudi State', 'Founded in Diriyah by Imam Muhammad bin Saud', 0.0)
     d = ImageDraw.Draw(img, 'RGBA')
-    chip(d, 90, y + 22, '1744 · Alliance with Sheikh Muhammad ibn Abd al-Wahhab', F('Inter-Bold', 30), ease((t - 1.8) / 0.5))
+    chip(d, WX, y + 22, '1744 · Alliance with Sheikh Muhammad ibn Abd al-Wahhab', F('Inter-Bold', 30), ease((t - mark('y1727', 1, 1.8)) / 0.5))
     return img
 
 def sc_1818(t, dur):
@@ -300,6 +322,7 @@ def sc_1818(t, dur):
     territory(img, [(DIR, r)], ACCENT, 0.38); draw_map(img); timeline(img, 1727 + 91 * ease(t / 0.8), 1); brandmark(img, 1)
     k = ease((t - 1.6) / 0.5); col = tuple(int(ACCENT[i] * (1 - k) + RED[i] * k) for i in range(3))
     pin(img, DIR, 'Diriyah', 1, t, color=col)
+    if len(MARKS.get('y1818', [])) > 1: pin(img, RIY, 'Riyadh', ease((t - MARKS['y1818'][1]) / 0.5), t, side='r')
     words(img, t, '1818', 'Diriyah destroyed', 'Ottoman-Egyptian forces end the first Saudi state', 0.0, year_col=RED)
     return img
 
@@ -308,11 +331,10 @@ def sc_1902(t, dur):
     pin(img, RIY, 'Riyadh', ease((t - 0.2) / 0.4), t)
     photo(img, 'masmak', ease((t - 0.7) / 0.6), max(0, t - 0.7))
     y = words(img, t, '1902', 'Masmak Fort recaptured', 'Abdulaziz Al Saud retakes Riyadh in a night raid', 0.0)
-    chip(ImageDraw.Draw(img, 'RGBA'), 90, y + 22, 'The founding of the modern Saudi state', F('Inter-Bold', 30), ease((t - 2.0) / 0.5))
+    chip(ImageDraw.Draw(img, 'RGBA'), WX, y + 22, 'The founding of the modern Saudi state', F('Inter-Bold', 30), ease((t - mark('y1902', 1, 2.0)) / 0.5))
     return img
 
 UNI = [('1913', 'Al-Hasa', HASA, 'r'), ('1920', 'Asir', ABHA, 'l'), ('1921', 'Hail', HAIL, 'r'), ('1925', 'Hejaz', MAK, 'l')]
-UT = [0.8, 1.8, 2.8, 3.8]
 def sc_unify(t, dur):
     img = BASE.copy()
     cs = [(RIY, 80 + 120 * ease(t / 1.6))] + [(ll, 240 * ease((t - st) / 1.0)) for (_, _, ll, _), st in zip(UNI, UT)]
@@ -330,8 +352,8 @@ def sc_unify(t, dur):
     for (yr, nm, ll, sd), st in zip(UNI, UT):
         k = ease((t - st) / 0.4)
         if k <= 0: continue
-        x = 90 + (0 if UNI.index((yr, nm, ll, sd)) % 2 == 0 else 450); yy = y + (UNI.index((yr, nm, ll, sd)) // 2) * 96
-        d.rounded_rectangle((x + 20 * (1 - k), yy, x + 420 + 20 * (1 - k), yy + 80), 20, fill=rgba(NAVY2, k), outline=rgba(ACCENT, k * 0.6), width=2)
+        x = WX + (0 if UNI.index((yr, nm, ll, sd)) % 2 == 0 else GX); yy = y + (UNI.index((yr, nm, ll, sd)) // 2) * 96
+        d.rounded_rectangle((x + 20 * (1 - k), yy, x + GW + 20 * (1 - k), yy + 80), 20, fill=rgba(NAVY2, k), outline=rgba(ACCENT, k * 0.6), width=2)
         text(d, (x + 26 + 20 * (1 - k), yy + 40), yr, F('InterDisplay-Bold', 40), ACCENT, k, 'lm')
         text(d, (x + 150 + 20 * (1 - k), yy + 40), nm, F('Inter-SemiBold', 38), WHITE, k, 'lm')
     return img
@@ -341,9 +363,10 @@ def sc_1932(t, dur):
     territory(img, [(RIY, 1400 * k)], GREEN, 0.25 + 0.3 * k); draw_map(img); timeline(img, 1925 + 7 * ease(t / 0.8), 1); brandmark(img, 1)
     d = ImageDraw.Draw(img, 'RGBA')
     y = words(img, t, '1932', 'Kingdom of Saudi Arabia', 'Proclaimed on 23 September 1932', 0.0)
-    text(d, (90, y + 6), 'المملكة العربية السعودية', F('AR', 46), ACCENT, ease((t - 1.4) / 0.5)); y += 80
-    y = chip(d, 90, y + 14, 'Founding Day · 22 February', F('Inter-Bold', 30), ease((t - 2.2) / 0.5))
-    chip(d, 90, y + 16, 'National Day · 23 September', F('Inter-Bold', 30), ease((t - 2.8) / 0.5), bg=GREEN)
+    text(d, (WX, y + 6), 'المملكة العربية السعودية', F('AR', 46), ACCENT, ease((t - 1.4) / 0.5)); y += 80
+    fd = mark('y1932', 1, 1.2) + 1.0
+    y = chip(d, WX, y + 14, 'Founding Day · 22 February', F('Inter-Bold', 30), ease((t - fd) / 0.5))
+    chip(d, WX, y + 16, 'National Day · 23 September', F('Inter-Bold', 30), ease((t - fd - (2.2 if len(MARKS.get('y1932', [])) > 1 else 0.6)) / 0.5), bg=GREEN)
     return img
 
 def sc_1938(t, dur):
@@ -369,12 +392,12 @@ def sc_unesco(t, dur):
         territory(img, [(RIY, 1400)], GREEN, 0.15); draw_map(img)
         photo(img, 'hegra', 1 - ease(tt / 0.4), split + tt)
         a = ease(tt / 0.5); n = int(round(8 * ease(tt / 1.0)))
-        text(d, (90, TY0 - 20), str(max(1, n)), F('InterDisplay-Black', 220), ACCENT, a)
-        text(d, (250, TY0 + 30), 'UNESCO World', F('InterDisplay-Bold', 64), WHITE, a)
-        text(d, (250, TY0 + 104), 'Heritage Sites today', F('InterDisplay-Bold', 64), WHITE, a)
+        text(d, (WX, TY0 - 20), str(max(1, n)), F('InterDisplay-Black', 220), ACCENT, a)
+        text(d, (WX + 160, TY0 + 30), 'UNESCO World', F('InterDisplay-Bold', 64), WHITE, a)
+        text(d, (WX + 160, TY0 + 104), 'Heritage Sites today', F('InterDisplay-Bold', 64), WHITE, a)
         for i, (nm, yr) in enumerate(UN):
             k = ease((tt - 0.3 - i * 0.12) / 0.4); col, row = i % 2, i // 2
-            x = 90 + col * 450; y = TY0 + 230 + row * 62
+            x = WX + col * GX; y = TY0 + 230 + row * 62
             text(d, (x, y), str(yr), F('InterDisplay-Bold', 34), ACCENT, k); text(d, (x + 100, y), nm, F('Inter-Medium', 34), WHITE, k)
     return img
 
@@ -402,11 +425,11 @@ def sc_today(t, dur):
     y = words(img, t, 'Vision 2030', 'Investing in tourism, culture and heritage', None, 0.0)
     y += 20
     for i, (v, lab) in enumerate(STATS):
-        st = 1.2 + i * 0.45; k = ease((t - st) / 0.5)
+        st = max(1.2, mark('today', 1, 1.6) - 0.4) + i * 0.45; k = ease((t - st) / 0.5)
         if k <= 0: continue
         n = int(round(v * ease((t - st) / 1.1)))
-        x = 90 + (i % 2) * 460; yy = y + (i // 2) * 170
-        d.rounded_rectangle((x, yy, x + 430, yy + 150), 24, fill=rgba(NAVY2, k), outline=rgba(ACCENT, 0.6 * k), width=3)
+        x = WX + (i % 2) * SX; yy = y + (i // 2) * 170
+        d.rounded_rectangle((x, yy, x + SW, yy + 150), 24, fill=rgba(NAVY2, k), outline=rgba(ACCENT, 0.6 * k), width=3)
         text(d, (x + 28, yy + 18), str(n), F('InterDisplay-Black', 70), ACCENT, k)
         text(d, (x + 28, yy + 104), lab, F('Inter-Medium', 30), WHITE, k)
     return img
@@ -415,15 +438,16 @@ def sc_end(t, dur):
     img = BASE.copy(); territory(img, [(RIY, 1400)], GREEN, 0.12); draw_map(img, a=0.7)
     d = ImageDraw.Draw(img, 'RGBA')
     k = ease((t - 0.2) / 0.6)
-    lg = LOGO_B; m = lg.split()[3].point(lambda v: int(v * k)); img.paste(lg, (90, int(1120 + 20 * (1 - k))), m)
-    text(d, (90, 1270), 'gospotguide.com', F('InterDisplay-Black', 104), ACCENT, ease((t - 0.4) / 0.6))
-    text(d, (92, 1400), f'{COUNT} places to explore in Saudi Arabia', F('Inter-SemiBold', 42), WHITE, ease((t - 0.8) / 0.6))
-    chip(d, 90, 1478, 'Full video on our channel', F('Inter-Bold', 32), ease((t - 1.4) / 0.5))
+    lg = LOGO_B; m = lg.split()[3].point(lambda v: int(v * k)); EY = 300 if WIDE else 1120
+    img.paste(lg, (WX, int(EY + 20 * (1 - k))), m)
+    text(d, (WX, EY + 150), 'gospotguide.com', F('InterDisplay-Black', 104), ACCENT, ease((t - 0.4) / 0.6))
+    text(d, (WX + 2, EY + 280), f'{COUNT} places to explore in Saudi Arabia', F('Inter-SemiBold', 42), WHITE, ease((t - 0.8) / 0.6))
+    if not WIDE: chip(d, WX, EY + 358, 'Full video on our channel', F('Inter-Bold', 32), ease((t - 1.4) / 0.5))
     src = ['Facts: GoSpotGuide (Wikipedia, UNESCO, Saudi Tourism Authority)',
            'Photos via Wikimedia Commons: Radosław Botev (CC BY 3.0 PL),', 'Francisco Anzola (CC BY 2.0), Richard Mortel (CC BY 2.0)',
            'Map: Natural Earth · Voice: Kokoro TTS · Music: original', 'Sounds: made with Earshot']
     for i, s in enumerate(src):
-        text(d, (90, 120 + i * 36), s, F('Inter-Regular', 25), MUTED, ease((t - 1.8 - i * 0.15) / 0.5))
+        text(d, (WX, (EY + 400 if WIDE else 120) + i * 36), s, F('Inter-Regular', 25), MUTED, ease((t - 1.8 - i * 0.15) / 0.5))
     return img
 
 FN = {'title': sc_title, 'ancient': sc_ancient, 'islam': sc_islam, 'y1727': sc_1727, 'y1818': sc_1818, 'y1902': sc_1902, 'unify': sc_unify,
@@ -442,7 +466,7 @@ def scene_of(g):
 
 if A.still is not None:
     for ts in A.still:
-        k, t, s = scene_of(ts); frame(k, t, s, ts).save(OUT / f'still_{ts:05.1f}_short.jpg', quality=88)
+        k, t, s = scene_of(ts); frame(k, t, s, ts).save(OUT / f'still_{ts:05.1f}_{A.layout}.jpg', quality=88)
     sys.exit()
 
 # ---------- render: one file per scene, then join ----------
@@ -481,11 +505,11 @@ for st, f in VO:
 vw = WORK / 'voice.wav'; sf.write(str(vw), buf[:int(TOTAL * 24000)], 24000, subtype='PCM_16')
 audio = WORK / 'audio.m4a'
 short_music.mix(str(vw), TOTAL, str(audio), str(WORK), seed='gospotguide', sfx=sorted(ev))
-final = OUT / A.name
+final = OUT / NAME
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(silent), '-i', str(audio), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'copy',
                 '-shortest', '-movflags', '+faststart', str(final)], check=True)
 for p in parts: p.unlink(missing_ok=True)
 silent.unlink(missing_ok=True)
-common.write_srt(SUBS, OUT / 'subtitles-short.srt')
+common.write_srt(SUBS, OUT / ('subtitles-wide.srt' if WIDE else 'subtitles-short.srt'))
 json.dump({'total': TOTAL, 'start': START, 'scenes': SC, 'places': spots['count']}, open(WORK / 'timing.json', 'w'))
 print('wrote', final, round(TOTAL, 1), 's,', spots['count'], 'places')
