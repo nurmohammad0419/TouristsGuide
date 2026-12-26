@@ -17,6 +17,12 @@ check) and a page per video (watch and save, text to post, change and make again
 `/data/saudi-arabia/media.js`; `usable()` in the page must follow `safe_photos()` in `tools/video/common.py`.
 `voices/*.mp3` are short samples of each voice, made with `tools/video/sound.py`.
 
+## Public link to one video (for posting through Uplika)
+
+`gospotguide.com/studio/api/v/<asset id>-<first 16 hex of the file's sha256>.mp4` serves one finished `.mp4` from the bot's
+releases with no login. Both numbers come from the GitHub API for the release asset (`id`, `digest`), so only someone who can
+read the private bot repo can make the link. Deployed Dec 26, 2026 by patching the live worker; this file matches it.
+
 ## Setup (one time)
 
 1. Create the private repo `gospotguide-video-bot` and copy everything in `studio/bot/` into it.
