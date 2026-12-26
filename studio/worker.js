@@ -82,7 +82,7 @@ async function ghJson(env, path, opts) {
   return r.json();
 }
 const field = (body, k) => ((body || "").match(new RegExp(`^[ \\t]*${k}[ \\t]*:[ \\t]*(\\S.*)$`, "im")) || [])[1]?.trim() || "";
-const titleOf = (i) => field(i.body, "title") || i.title.replace(/^ভিডিও:\s*/, "") || `ভিডিও #${i.number}`;
+const titleOf = (i) => field(i.body, "title") || i.title.replace(/^ভিডিও:\s{0,}/, "") || `ভিডিও #${i.number}`;
 const isBot = (c) => c.user && c.user.type === "Bot";
 
 function status(issue, comments) {
