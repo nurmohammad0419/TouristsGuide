@@ -7,8 +7,11 @@
 //   STUDIO_PASSWORD  the password for the page (at least 10 characters)
 //   GITHUB_TOKEN     a fine-grained GitHub token for ONLY the gospotguide-video-bot repo:
 //                    Issues = Read and write, Contents = Read and write (Metadata = Read is added automatically)
+//   UPLIKA_KEY       (for 📤 posting) an Uplika API key limited to the GoSpotGuide workspace, see poster.js
 // The token never reaches the browser. Optional variable: BOT_REPO (default below).
 
+
+import * as poster from "./poster.js";
 
 const REPO_DEFAULT = "nurmohammad0419/gospotguide-video-bot";
 const PAGE_URL = "https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/studio/studio.html";
@@ -130,7 +133,7 @@ async function job(env, n) {
   const files = {};
   let yt = null, script = null;
   if (rel) {
-    for (const a of rel.assets) files[a.name] = { id: a.id, size: a.size };
+    for (const a of rel.assets) files[a.name] = { id: a.id, size: a.size, sha: String(a.digest || "").slice(7, 23), at: a.created_at };
     const tasks = [];
     if (files["youtube.json"]) tasks.push(assetText(env, files["youtube.json"].id).then((t) => { try { yt = JSON.parse(t); } catch {} }));
     if (files["script.json"]) tasks.push(assetText(env, files["script.json"].id).then((t) => { try { script = JSON.parse(t); } catch {} }));
@@ -144,7 +147,8 @@ async function job(env, n) {
   return {
     n, title: titleOf(issue), uploads: up ? up.assets.map((a) => a.name).sort() : [], status: status(issue, comments), made: rel ? rel.created_at : null, files, settings,
     script: Array.isArray(script) ? script : null,
-    youtube: yt && { title: String(yt.title || ""), shorts_title: String(yt.shorts_title || ""), description: String(yt.description || ""), tags: String(yt.tags || "") },
+    youtube: yt && { title: String(yt.title || ""), shorts_title: String(yt.shorts_title || ""), description: String(yt.description || ""),
+      shorts_description: String(yt.shorts_description || ""), tags: String(yt.tags || "") },
     failText: fail ? fail.body.slice(0, 300) : "",
     failLink: fail ? (fail.body.match(/https:\/\/github\.com\/\S+/) || [""])[0] : "",
   };
@@ -249,18 +253,19 @@ async function upload(request, env, tag, name, size) { // size comes from the pa
 // A public link to ONE finished bot video, so a posting service (Uplika) can fetch it:
 //   gospotguide.com/studio/api/v/<asset id>-<first 16+ hex of the file's sha256>.mp4
 // No login. The link only works with the file's own checksum, which only someone who can read the
-// private bot repo knows, so other videos cannot be guessed. Only .mp4 files of the bot repo's releases.
-async function publicVideo(request, env, id, sha) {
+// private bot repo knows, so other videos cannot be guessed. Only the .mp4 videos and .jpg/.png covers of the bot repo's releases.
+async function publicVideo(request, env, id, sha, want = "mp4") {
   const meta = await gh(env, `/releases/assets/${id}`);
   if (!meta.ok) return new Response("Not found", { status: 404 });
   const a = await meta.json();
-  if (!/\.mp4$/i.test(a.name || "") || !String(a.digest || "").startsWith("sha256:" + sha)) return new Response("Not found", { status: 404 });
+  const ext = (String(a.name || "").match(/\.(mp4|jpg|png)$/i) || [])[1];
+  if (!ext || ext.toLowerCase() !== want || !String(a.digest || "").startsWith("sha256:" + sha)) return new Response("Not found", { status: 404 });
   const r = await gh(env, `/releases/assets/${id}`, { headers: { accept: "application/octet-stream" }, redirect: "manual" });
   const loc = r.headers.get("location");
   if (!loc) return new Response("Not found", { status: 404 });
   const range = request.headers.get("range");
   const s = await fetch(loc, { headers: range ? { range } : {} });
-  const h = new Headers({ "content-type": "video/mp4", "accept-ranges": "bytes", "cache-control": "public, max-age=3600", "x-robots-tag": "noindex" });
+  const h = new Headers({ "content-type": { mp4: "video/mp4", jpg: "image/jpeg", png: "image/png" }[want], "accept-ranges": "bytes", "cache-control": "public, max-age=3600", "x-robots-tag": "noindex" });
   for (const k of ["content-length", "content-range"]) if (s.headers.get(k)) h.set(k, s.headers.get(k));
   h.set("content-disposition", `inline; filename="${String(a.name).replace(/[^\w.-]/g, "")}"`);
   return new Response(request.method === "HEAD" ? null : s.body, { status: s.status, headers: h });
@@ -316,8 +321,8 @@ async function handle(request, env) {
   const route = p.slice("/studio/api/".length);
   try {
     let v;
-    if ((v = route.match(/^v\/(\d{1,12})-([0-9a-f]{16,64})\.mp4$/)) && (request.method === "GET" || request.method === "HEAD"))
-      return await publicVideo(request, env, v[1], v[2]);
+    if ((v = route.match(/^v\/(\d{1,12})-([0-9a-f]{16,64})\.(mp4|jpg|png)$/)) && (request.method === "GET" || request.method === "HEAD"))
+      return await publicVideo(request, env, v[1], v[2], v[3]);
     if (route === "login" && request.method === "POST") return await login(request, env);
     if (!(await loggedIn(request, env))) return json({ ok: false, error: "login" }, 401);
     if (route === "logout") return json({ ok: true }, 200, { "set-cookie": "gst=; Path=/studio; Max-Age=0; HttpOnly; Secure; SameSite=Strict" });
@@ -330,10 +335,105 @@ async function handle(request, env) {
     if (route === "upload" && request.method === "POST") return await uploadStart(env);
     if ((m = route.match(/^upload\/([a-z0-9-]+)\/([a-z0-9.]+)$/)) && request.method === "POST") return await upload(request, env, m[1], m[2], Number(url.searchParams.get("size")));
     if ((m = route.match(/^file\/(\d{1,12})$/)) && request.method === "GET") return await file(request, env, m[1], url);
+    if (route === "posting" && request.method === "GET") return await postingGet(env);
+    if (route === "posting" && request.method === "POST") return await postingSave(env, await request.json());
+    if ((m = route.match(/^job\/(\d{1,6})\/post-preview$/)) && request.method === "POST") return await postPreview(env, m[1], await request.json());
+    if ((m = route.match(/^job\/(\d{1,6})\/post$/)) && request.method === "POST") return await postNow(env, m[1], await request.json());
+    if ((m = route.match(/^job\/(\d{1,6})\/post-check$/)) && request.method === "POST") return await postCheck(env, m[1], await request.json());
   } catch (e) {
     return json({ ok: false, error: String(e.message || e).slice(0, 100) }, 502);
   }
   return json({ ok: false }, 404);
 }
 
-export default { fetch: handle };
+// ---------- 📤 posting to YouTube, Facebook and TikTok (poster.js) ----------
+const POST_CFG = { brand: "GoSpotGuide", hl: "en", gl: "SA", publicBase: "https://gospotguide.com/studio/api" };
+// what Auto may post, and whether it is on at first
+const KINDS = { history: true, spot: true };
+const ghp = (env) => (path, opts) => gh(env, path, opts);
+const asList = (t) => (Array.isArray(t) ? t : String(t || "").split(",")).map((x) => String(x).trim()).filter(Boolean);
+const fileOf = (f, name) => f && f.sha && { id: f.id, sha: f.sha, name, at: f.at };
+
+// the videos of one job that can be posted, with their title, description and tags from the bot
+function videosOf(j) {
+  const f = j.files || {}, y = j.youtube, out = [];
+  if (!y) return out;
+  const kind = j.settings && j.settings.job === "history" ? "history" : "spot";
+  const short = Object.keys(f).find((k) => /-short\.mp4$/.test(k)), wide = Object.keys(f).find((k) => /-wide\.mp4$/.test(k));
+  if (short && fileOf(f[short], short)) out.push({ key: "short", label: "📱 Short", kind, asset: fileOf(f[short], short), wide: false,
+    meta: { title: y.shorts_title || y.title, description: y.shorts_description || y.description, tags: asList(y.tags) } });
+  if (wide && fileOf(f[wide], wide)) out.push({ key: "wide", label: "🖥️ YouTube video", kind, asset: fileOf(f[wide], wide), wide: true,
+    thumb: fileOf(f["thumbnail.jpg"], "thumbnail.jpg"), meta: { title: y.title, description: y.description, tags: asList(y.tags) } });
+  return out;
+}
+
+async function postingGet(env) {
+  const { state } = await poster.loadState(ghp(env));
+  const ch = await poster.channels(env, state).catch((e) => ({ ok: false, error: e.message, list: [] }));
+  const recent = Object.entries(state.posted).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at))).slice(0, 15).map(([k, r]) => ({ k, ...r }));
+  return json({ ok: true, mode: state.mode, channels: state.channels, tiktokPrivacy: state.tiktokPrivacy, wide: !!state.wide,
+    kinds: { ...KINDS, ...state.kinds }, autoSince: state.autoSince, accounts: ch.list, keyMissing: !env.UPLIKA_KEY, channelError: ch.ok ? "" : ch.error, recent });
+}
+async function postingSave(env, body) {
+  const g = ghp(env);
+  for (let i = 0; i < 3; i++) {
+    const { state, sha } = await poster.loadState(g);
+    const mode = body.mode === "auto" ? "auto" : "manual";
+    if (mode === "auto" && state.mode !== "auto") state.autoSince = new Date().toISOString();   // only videos made from now on
+    if (mode === "manual") state.autoSince = null;
+    state.mode = mode;
+    for (const k of ["youtube", "facebook", "tiktok"]) if (body.channels && k in body.channels) state.channels[k] = !!body.channels[k];
+    if (["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY"].includes(body.tiktokPrivacy)) state.tiktokPrivacy = body.tiktokPrivacy;
+    if ("wide" in body) state.wide = !!body.wide;
+    if (body.kinds) for (const k of Object.keys(KINDS)) if (k in body.kinds) state.kinds[k] = !!body.kinds[k];
+    try { await poster.saveState(g, state, sha, `Studio: posting ${mode}`); return json({ ok: true, mode, autoSince: state.autoSince }); }
+    catch (e) { if (e.message !== "busy") throw e; }
+  }
+  return json({ ok: false, error: "busy" }, 409);
+}
+async function pickVideo(env, n, key) {
+  const v = videosOf(await job(env, n)).find((x) => x.key === key);
+  if (!v) throw new Error("no video");
+  return v;
+}
+const editsOf = (b) => ({
+  title: b.title == null ? null : String(b.title).slice(0, 100), description: b.description == null ? null : String(b.description).slice(0, 5000),
+  tags: Array.isArray(b.tags) ? b.tags.map((t) => String(t).slice(0, 100)).slice(0, 60) : null,
+  channels: b.channels && typeof b.channels === "object" ? Object.fromEntries(["youtube", "facebook", "tiktok"].filter((k) => k in b.channels).map((k) => [k, !!b.channels[k]])) : null,
+});
+async function postPreview(env, n, body) {
+  const v = await pickVideo(env, n, String(body.key || ""));
+  const { state } = await poster.loadState(ghp(env));
+  const p = await poster.preview(env, POST_CFG, state, v, editsOf(body));
+  return json({ ok: true, preview: { ...p, body: undefined }, posted: state.posted[`${n}:${v.key}`] || null });
+}
+async function postNow(env, n, body) {
+  const v = await pickVideo(env, n, String(body.key || ""));
+  return json({ ok: true, posted: await poster.send(env, POST_CFG, ghp(env), `${n}:${v.key}`, v, editsOf(body), "manual") });
+}
+async function postCheck(env, n, body) {
+  return json({ ok: true, posted: await poster.refresh(env, ghp(env), `${n}:${String(body.key || "")}`, !!body.retry) });
+}
+// ⚡ Auto, every 5 minutes from the worker's timer (wrangler.jsonc → triggers)
+async function autoPost(env) {
+  const recent = async () => {
+    const rel = await ghJson(env, "/releases?per_page=20");
+    const ns = [];
+    for (const r of rel.sort((a, b) => Date.parse(b.published_at || b.created_at) - Date.parse(a.published_at || a.created_at))) {
+      const m = r.tag_name.match(/^video-(\d+)-/);
+      const mp4 = r.assets.filter((a) => /\.mp4$/.test(a.name)).map((a) => a.created_at).sort();
+      if (m && mp4.length && !ns.some((x) => x.n === m[1])) ns.push({ n: m[1], newest: mp4[mp4.length - 1] });
+    }
+    return ns.slice(0, 6);
+  };
+  return poster.autoRun(env, POST_CFG, ghp(env), recent, async (n) => videosOf(await job(env, n)));
+}
+
+export default {
+  fetch: handle,
+  // every 5 minutes: ⚡ Auto posting of new bot videos (does nothing while Studio's 📤 switch is on Manual)
+  async scheduled(event, env, ctx) {
+    if (!env.GITHUB_TOKEN) return;
+    ctx.waitUntil(autoPost(env).then((r) => console.log("autoPost:", r)).catch((e) => console.log("autoPost:", e.message)));
+  },
+};

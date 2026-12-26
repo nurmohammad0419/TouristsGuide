@@ -12,5 +12,7 @@
     { "pattern": "gospotguide.com/studio*", "zone_name": "gospotguide.com" }
   ],
   "vars": { "BOT_REPO": "nurmohammad0419/gospotguide-video-bot" },
+  // every 5 minutes: Studio's ⚡ Auto posting (does nothing while the 📤 switch is on Manual). Secret UPLIKA_KEY: see poster.js
+  "triggers": { "crons": ["*/5 * * * *"] },
   "observability": { "enabled": true }
 }

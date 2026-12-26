@@ -47,6 +47,11 @@ h3{font-size:16px;margin-bottom:8px}
 .chip{font-size:13px;padding:3px 10px;border-radius:99px;white-space:nowrap;font-weight:600;display:inline-block}
 .done{background:var(--greenbg);color:var(--green)}.running,.starting{background:var(--amberbg);color:var(--amber)}.failed{background:var(--redbg);color:var(--red)}.idle{background:var(--soft);color:var(--mut)}
 .err{color:var(--red);font-weight:600;margin-top:8px}
+.chk{display:flex;align-items:center;gap:10px;margin-top:12px;font-weight:600}.chk input{width:22px;height:22px;flex:none}
+.warn{background:var(--amberbg);color:var(--amber);border-radius:12px;padding:10px 12px;font-size:14px;margin-top:10px}
+.ok{background:var(--greenbg);color:var(--green);border-radius:12px;padding:10px 12px;margin-top:10px;overflow-wrap:anywhere}
+.cnt{color:var(--mut);font-size:13px;font-weight:400}.row{display:flex;gap:10px;margin-top:10px}.row>*{flex:1}.row .btn+.btn{margin-top:0}
+.pb label{display:block;font-weight:600;margin:14px 0 6px}.pb .btn{margin-top:12px}a.small{color:var(--accent);font-size:14px}
 .empty{text-align:center;color:var(--mut);padding:30px 10px}
 input[type=text],input[type=password],input[type=search],select,textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px;background:var(--field);min-height:50px}
 /* home */
@@ -520,7 +525,8 @@ async function showJob(n) {
     const info = `<div class="card"><h3>তথ্য</h3><dl>${isH ? "" : `<div><dt>স্পট</dt><dd>${esc(j.title)}</dd></div>`}${s ? `<div><dt>জায়গা</dt><dd>${esc(s.city)} · ${REG[s.region] || esc(s.region)}</dd></div>` : ""}<div><dt>কণ্ঠ</dt><dd>${esc((VOICES.find((x) => x[0] === v) || [0, v])[1])}</dd></div>${j.made ? `<div><dt>তৈরি</dt><dd>${ago(j.made)}</dd></div>` : ""}<div><dt>নম্বর</dt><dd>#${bn(j.n)}</dd></div></dl>${s ? `<a class="btn" style="margin-top:10px" target="_blank" rel="noopener" href="/saudi-arabia/${esc(s.id)}/">সাইটে স্পটের পেজ দেখুন</a>` : ""}</div>`;
     const y = j.youtube, tail = y ? y.description.trim().split("\n") : [], tags = y ? (tail[tail.length - 1].startsWith("#") ? tail[tail.length - 1].replace(/[^\p{L}\p{N}\s#]/gu, "") : "") : "", plan = y ? tail.find((x) => x.startsWith("Plan your visit:")) || "" : "";
     const has = (L) => L.filter(([, v]) => v);
-    const post = y ? `<div class="card"><h3>YouTube ভিডিও</h3>${has([["টাইটেল", y.title], ["বিবরণ", y.description], ["ট্যাগ", y.tags], ["পিন করার কমেন্ট", y.comment]]).map(cp).join("")}</div>
+    const boxes = y && !live ? (vids.some((k) => /-short\.mp4$/.test(k)) ? postBox(n, "short", "📱 Short") : "") + (vids.some((k) => /-wide\.mp4$/.test(k)) ? postBox(n, "wide", "🖥️ YouTube ভিডিও") : "") : "";
+    const post = y ? boxes + `<div class="card"><h3>YouTube ভিডিও</h3>${has([["টাইটেল", y.title], ["বিবরণ", y.description], ["ট্যাগ", y.tags], ["পিন করার কমেন্ট", y.comment]]).map(cp).join("")}</div>
       ${y.titles && y.titles.length > 1 ? `<details><summary><span>আরও টাইটেল<br><small>প্রথমটা পছন্দ না হলে</small></span>${I("next")}</summary><div>${y.titles.slice(1).map((t, i) => cp([`টাইটেল ${bn(i + 2)}`, t])).join("")}</div></details>` : ""}
       ${y.title_ar ? `<details><summary><span>আরবি টাইটেল ও বিবরণ<br><small>আরবিতে সার্চ করলেও যেন পাওয়া যায়</small></span>${I("next")}</summary><div><p class="hint">YouTube Studio → Subtitles → ভিডিও বাছুন → Add language → Arabic → Title and description-এ বসান।</p><div dir="auto">${has([["আরবি টাইটেল", y.title_ar], ["আরবি বিবরণ", y.description_ar]]).map(cp).join("")}</div></div></details>` : ""}
       <div class="card"><h3>YouTube Short</h3>${has([["Short-এর টাইটেল", y.shorts_title], ["Short-এর বিবরণ", y.shorts_description]]).map(cp).join("")}</div>
@@ -534,6 +540,7 @@ async function showJob(n) {
       + `<details><summary><span>কণ্ঠ, গতি ও মাপ<br><small>${esc((VOICES.find((x) => x[0] === v) || [0, v])[1])}</small></span>${I("next")}</summary><div id="ech">${choicesHtml(c)}</div></details><div class="err" id="ae" role="alert"></div><button class="btn gold" id="again" style="margin-top:14px">আবার বানান</button>`;
     app.innerHTML = `<div class="jtabs"><div class="seg" role="tablist">${[["video", "ভিডিও"], ["post", "পোস্টের লেখা"], ["edit", "বদলান"]].map(([k, t]) => `<button role="tab" data-t="${k}">${t}</button>`).join("")}</div></div>${state}<section data-p="video">${video}${info}</section><section data-p="post">${post}</section><section data-p="edit">${edit}</section>`;
     const go = (t) => { tab = t; stopVoice(); $$("[data-t]").forEach((b) => { b.classList.toggle("on", b.dataset.t === t); b.setAttribute("aria-selected", b.dataset.t === t); }); $$("[data-p]").forEach((x) => x.hidden = x.dataset.p !== t); if (t !== "video") $$("video.big").forEach((x) => x.pause()); };
+    bindPostBoxes();
     $(".jtabs").onclick = (e) => { const b = e.target.closest("[data-t]"); if (b) { go(b.dataset.t); window.scrollTo(0, 0); } }; go(tab);
     const pt = () => { if (!$("#pb")) return; const p = progress(n, j.created0 || new Date().toISOString(), j.made); $("#pb").style.width = p.pct + "%"; $("#pt").textContent = p.text; };
     clearInterval(tick); if (live) { pt(); tick = setInterval(pt, 5000); return; }
@@ -579,6 +586,7 @@ function showMore() {
   frame({ title: "সেটিংস", tab: "more" });
   const c = defaults(), look = ls.get("look");
   app.innerHTML = `<div class="card"><h3>অ্যাপের রং</h3><div class="seg" id="lk">${[["", "ফোনের মতো"], ["light", "সাদা"], ["dark", "কালো"]].map(([k, t]) => `<button data-l="${k}" class="${look === k ? "on" : ""}" aria-pressed="${look === k}">${t}</button>`).join("")}</div></div>
+    <a class="btn gold" href="#posting" style="margin-bottom:14px">📤 পোস্ট: অটো / ম্যানুয়াল</a>
     <div class="sec"><h2>আমার পছন্দ</h2></div><p class="hint" style="margin:-6px 2px 12px">নতুন ভিডিওতে এগুলো আগে থেকেই বাছা থাকবে</p><div class="card" id="ch">${choicesHtml(c)}</div>
     <button class="btn" id="out">লগআউট</button>`;
   $("#lk").onclick = (e) => { const b = e.target.closest("[data-l]"); if (!b) return; ls.set("look", b.dataset.l); if (b.dataset.l) document.documentElement.dataset.look = b.dataset.l; else delete document.documentElement.dataset.look; $$("#lk button").forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); }); };
@@ -645,6 +653,104 @@ app.addEventListener("click", (e) => {
   e.preventDefault(); saveFile(a.href, a.dataset.dl, Number(a.dataset.size));
 });
 
+const KIND_NAMES = { history: "📜 সৌদি আরবের ইতিহাসের ভিডিও", spot: "📍 স্পটের ভিডিও" };
+// ---------- 📤 posting (YouTube, Facebook page, TikTok through Uplika) ----------
+const PLAT = { youtube: "▶️ YouTube", facebook: "📘 Facebook", tiktok: "🎵 TikTok" };
+const TIKTOK_PRIV = [["PUBLIC_TO_EVERYONE", "সবাই দেখবে"], ["MUTUAL_FOLLOW_FRIENDS", "শুধু বন্ধুরা"], ["SELF_ONLY", "শুধু আমি"]];
+const TSTATE = { published: "✅ পোস্ট হয়েছে", publishing: "⏳ যাচ্ছে", failed: "❌ যায়নি", partial: "⚠️ কিছু গেছে", scheduled: "🕒 সময় ঠিক করা", skipped: "— বাদ" };
+function postedLines(rec) {
+  if (!rec) return "";
+  if (!rec.targets || !rec.targets.length) return `<div class="warn">❌ ${rec.by === "auto" ? "অটো পোস্ট" : "পোস্ট"} হয়নি${rec.error ? ` (${esc(rec.error)})` : ""}। নিচে আবার পোস্ট করতে পারেন।</div>`;
+  return `<div class="ok">${rec.by === "auto" ? "⚡ অটো" : "✋ আপনি"} পোস্ট করেছেন · ${ago(rec.at)}<br>` + rec.targets.map((t) =>
+    `${PLAT[t.p] || t.p}: ${TSTATE[t.s] || esc(t.s)}${t.url ? ` · <a class="small" href="${esc(t.url)}" target="_blank" rel="noopener">দেখুন</a>` : ""}${t.err ? `<br><small>${esc(t.err)}</small>` : ""}`).join("<br>") + `</div>`;
+}
+// the 📤 box under each finished video: shows exactly what will go out, and only a press sends it
+const postBox = (n, key, label) => `<div class="card pb" data-n="${n}" data-k="${key}"><h3>📤 ${esc(label)} পোস্ট</h3><div class="pbody"><button class="btn pbopen">পোস্টের লেখা, ট্যাগ আর চ্যানেল দেখুন</button></div></div>`;
+function bindPostBoxes() { document.querySelectorAll(".pb .pbopen").forEach((b) => (b.onclick = () => openPost(b.closest(".pb")))); }
+async function openPost(box, edits = {}) {
+  const n = box.dataset.n, key = box.dataset.k, body = $(".pbody", box);
+  body.innerHTML = `<div class="empty"><span class="spin"></span> সার্চ দেখে ট্যাগ বাছাই হচ্ছে…</div>`;
+  let d;
+  try { d = await api(`job/${n}/post-preview`, { method: "POST", body: JSON.stringify({ key, ...edits }) }); }
+  catch (e) { body.innerHTML = `<div class="err">দেখানো যায়নি (${esc(e.message)})</div><button class="btn pbopen">আবার চেষ্টা</button>`; bindPostBoxes(); return; }
+  const p = d.preview, all = [...p.targets.map((t) => t.platform), ...p.skipped];
+  const chans = ["youtube", "facebook", "tiktok"].map((k) => {
+    const on = p.targets.some((t) => t.platform === k), why = p.wide && k !== "youtube" ? " (লম্বা ভিডিও শুধু YouTube-এ)" : !all.includes(k) ? " (সংযোগ নেই)" : "";
+    return `<label class="chk"><input type="checkbox" data-c="${k}" ${on ? "checked" : ""} ${why ? "disabled" : ""}> ${PLAT[k]}${why}</label>`;
+  }).join("");
+  body.innerHTML = `${postedLines(d.posted)}
+    ${p.keyMissing ? `<div class="warn">Uplika-র API key এখনো বসানো হয়নি, তাই পোস্ট করা যাবে না। নিচের লেখাগুলো শুধু দেখার জন্য।</div>` : ""}
+    <label>টাইটেল</label><input type="text" class="pt" maxlength="100" value="${esc(p.title)}">
+    <label>বিবরণ</label><textarea class="pd">${esc(p.description)}</textarea>
+    <label>ট্যাগ <span class="cnt">(${bn(p.tags.length)}টা, ${bn(p.tagChars)}/৫০০ অক্ষর)</span></label><textarea class="pg" style="min-height:110px">${esc(p.tags.join(", "))}</textarea>
+    ${p.fresh.length ? `<div class="hint">🔍 আজ YouTube-এ মানুষ যা সার্চ করছে, সেখান থেকে নতুন: <b>${esc(p.fresh.join(" · "))}</b></div>` : `<div class="hint">🔍 আজকের সার্চে নতুন কিছু মেলেনি — আপনার YouTube Studio-র সার্চের শব্দগুলোই আছে।</div>`}
+    <button class="btn pbtags">🔍 সার্চ দেখে ট্যাগ আবার বাছুন</button>
+    <label>কোথায় যাবে</label>${chans}
+    <div class="hint">Facebook-এ শুধু ৯০ সেকেন্ডের ছোট ভিডিও যায় (Reel)। TikTok: ${esc((TIKTOK_PRIV.find((x) => x[0] === p.tiktokPrivacy) || TIKTOK_PRIV[0])[1])}।</div>
+    <button class="btn gold pbsend" ${p.keyMissing ? "disabled" : ""}>📤 ${d.posted ? "আবার পোস্ট করুন" : "এখনই পোস্ট করুন"}</button>
+    ${d.posted && d.posted.post ? `<div class="row"><button class="btn pbcheck">↻ অবস্থা দেখুন</button>${d.posted.targets.some((t) => t.s === "failed") ? `<button class="btn pbretry">যেটা যায়নি আবার পাঠান</button>` : ""}</div>` : ""}`;
+  const read = () => ({ title: $(".pt", box).value, description: $(".pd", box).value,
+    tags: $(".pg", box).value.split(",").map((t) => t.trim()).filter(Boolean),
+    channels: Object.fromEntries([...box.querySelectorAll("[data-c]")].map((c) => [c.dataset.c, c.checked])) });
+  $(".pbtags", box).onclick = () => { const r = read(); delete r.tags; openPost(box, r); };
+  $(".pbsend", box).onclick = async (e) => {
+    const r = read(), to = Object.entries(r.channels).filter(([, v]) => v).map(([k]) => PLAT[k]);
+    if (!to.length) return toast("অন্তত একটা চ্যানেল বাছুন");
+    if (!confirm(`${d.posted ? "এই ভিডিও আগেই পোস্ট হয়েছে। আবার " : ""}“${r.title}” এখনই সবার জন্য পোস্ট হবে: ${to.join(", ")}। পাঠাবেন?`)) return;
+    e.target.disabled = true; e.target.innerHTML = `<span class="spin"></span> পাঠানো হচ্ছে (১–২ মিনিট)…`;
+    try { const x = await api(`job/${n}/post`, { method: "POST", body: JSON.stringify({ key, ...r }) }); toast("পাঠানো হয়েছে"); body.innerHTML = postedLines(x.posted) + `<button class="btn pbopen">আবার দেখুন</button>`; bindPostBoxes(); }
+    catch (err) { if (err.message !== "login") toast("পাঠানো যায়নি: " + err.message); e.target.disabled = false; e.target.textContent = "📤 আবার চেষ্টা করুন"; }
+  };
+  const chk = (retry) => async (e) => {
+    e.target.disabled = true;
+    try { const x = await api(`job/${n}/post-check`, { method: "POST", body: JSON.stringify({ key, retry }) }); body.innerHTML = postedLines(x.posted) + `<button class="btn pbopen">আবার দেখুন</button>`; bindPostBoxes(); }
+    catch (err) { toast("দেখা যায়নি: " + err.message); e.target.disabled = false; }
+  };
+  if ($(".pbcheck", box)) $(".pbcheck", box).onclick = chk(false);
+  if ($(".pbretry", box)) $(".pbretry", box).onclick = chk(true);
+}
+
+// 📤 tab: the Auto / Manual switch
+let POSTING = null;
+async function postingView() {
+  frame({ title: "📤 পোস্ট", back: "#more", tab: "more" });
+  app.innerHTML = `<div class="card">${SPIN}</div>`;
+  const d = POSTING = await api("posting");
+  if (location.hash !== "#posting") return;
+  const accs = ["youtube", "facebook", "tiktok"].map((k) => {
+    const a = d.accounts.find((x) => x.platform === k);
+    return `<label class="chk"><input type="checkbox" data-c="${k}" ${d.channels[k] ? "checked" : ""} ${a && a.active ? "" : "disabled"}> ${PLAT[k]} ${a ? `<span class="cnt">@${esc(a.handle)}${a.active ? "" : " · আবার সংযোগ দরকার"}</span>` : `<span class="cnt">সংযোগ নেই</span>`}</label>`;
+  }).join("");
+  const kinds = Object.keys(d.kinds).map((k) => `<label class="chk"><input type="checkbox" data-k="${k}" ${d.kinds[k] ? "checked" : ""}> ${esc(KIND_NAMES[k] || k)}</label>`).join("");
+  app.innerHTML = `<div class="card"><h3>নতুন ভিডিও কীভাবে পোস্ট হবে</h3>
+      <div class="seg" id="pm"><button data-m="manual" class="${d.mode === "manual" ? "on" : ""}">✋ ম্যানুয়াল</button><button data-m="auto" class="${d.mode === "auto" ? "on" : ""}">⚡ অটো</button></div>
+      <div class="hint" id="pmh"></div>
+      ${d.keyMissing ? `<div class="warn">Uplika-র API key বসানো হয়নি। key ছাড়া পোস্ট হবে না, অটোও চলবে না।</div>` : d.channelError ? `<div class="warn">Uplika থেকে চ্যানেল পড়া যায়নি (${esc(d.channelError)})।</div>` : ""}</div>
+    <div class="card"><h3>চ্যানেল</h3>${accs}
+      <label for="tp">TikTok-এ কে দেখবে</label><select id="tp" >${TIKTOK_PRIV.map(([v, t]) => `<option value="${v}" ${d.tiktokPrivacy === v ? "selected" : ""}>${t}</option>`).join("")}</select>
+      <div class="hint">লম্বা (১৬:৯) ভিডিও শুধু YouTube-এ যায়। Facebook-এ ৯০ সেকেন্ডের বেশি ভিডিও যায় না।</div></div>
+    <div class="card"><h3>অটোতে কোন ভিডিও যাবে</h3>${kinds}
+      <label class="chk"><input type="checkbox" id="pwide" ${d.wide ? "checked" : ""}> 🖥️ লম্বা YouTube ভিডিও (থাম্বনেইলসহ)</label>
+      <div class="hint">টিক না দিলে সেই ভিডিও অটোতে যাবে না — ভিডিওর পেজে “এখনই পোস্ট করুন” চেপে নিজে দিতে পারবেন।</div></div>
+    <button class="btn gold" id="psave" style="margin-bottom:14px">সেভ করুন</button>
+    <div class="card" style="margin-top:14px"><h3>সর্বশেষ পোস্ট</h3>${d.recent.length ? d.recent.map((r) => `<div style="margin-bottom:10px"><a class="small" href="#job/${esc(r.k.split(":")[0])}">#${bn(r.k.split(":")[0])} ${esc(r.title || "")}</a>${postedLines(r)}</div>`).join("") : `<div class="empty">এখনো কিছু পোস্ট হয়নি।</div>`}</div>`;
+  let mode = d.mode;
+  const hint = () => ($("#pmh").innerHTML = mode === "auto"
+    ? "⚡ বট নতুন ভিডিও বানালেই ৫ মিনিটের মধ্যে নিজে পোস্ট হবে, নিচে বাছাই করা চ্যানেলে — টাইটেল, বিবরণ আর সার্চ দেখে বাছাই করা ট্যাগসহ। অটো চালুর আগের ভিডিও কখনো নিজে যাবে না।" + (d.mode === "auto" && d.autoSince ? `<br>চালু হয়েছে: ${ago(d.autoSince)}` : "")
+    : "✋ কিছুই নিজে থেকে যাবে না। প্রতিটা ভিডিওর পেজে লেখা আর ট্যাগ দেখে আপনি “এখনই পোস্ট করুন” চাপলে তবেই যাবে।");
+  hint();
+  $("#pm").querySelectorAll("button").forEach((b) => (b.onclick = () => { mode = b.dataset.m; $("#pm").querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b)); hint(); }));
+  $("#psave").onclick = async (e) => {
+    if (mode === "auto" && d.mode !== "auto" && !confirm("অটো চালু হবে: এখন থেকে বটের প্রতিটা নতুন ভিডিও নিজে নিজে সবার জন্য পোস্ট হবে। চালু করবেন?")) return;
+    e.target.disabled = true;
+    const body = { mode, tiktokPrivacy: $("#tp").value, wide: $("#pwide").checked,
+      channels: Object.fromEntries([...app.querySelectorAll("[data-c]")].map((c) => [c.dataset.c, c.checked])),
+      kinds: Object.fromEntries([...app.querySelectorAll("[data-k]")].map((c) => [c.dataset.k, c.checked])) };
+    try { await api("posting", { method: "POST", body: JSON.stringify(body) }); toast(mode === "auto" ? "⚡ অটো চালু হয়েছে" : "✋ ম্যানুয়াল — সেভ হয়েছে"); postingView(); }
+    catch (err) { if (err.message !== "login") toast("সেভ হয়নি, আবার চেষ্টা করুন"); e.target.disabled = false; }
+  };
+}
+
 function route() {
   const h = location.hash; let m; app.onclick = null;
   if (h === "#new") return void location.replace("#new/1");
@@ -654,6 +760,7 @@ function route() {
   if (h === "#new/3") return showStyle();
   if (h === "#new/4") return showReview();
   if (h === "#more") return showMore();
+  if (h === "#posting") return void postingView().catch((e) => { if (!quiet(e)) app.innerHTML = `<div class="card">লোড হয়নি (${esc(e.message)})</div>`; });
   if (h === "#help") return showHelp();
   if ((m = h.match(/^#videos(?:\/(live|failed))?$/))) return showVideos(m[1]);
   if ((m = h.match(/^#job\/(\d+)$/))) return showJob(m[1]);
