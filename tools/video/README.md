@@ -7,6 +7,7 @@ Nothing here is copied into `dist/` or affects the website.
 bash tools/video/setup.sh                                    # once: Kokoro TTS + voice model (not committed)
 
 python3 tools/video/render_history.py                        # Saudi Arabia history: 16:9 + Short -> out/history/
+python3 tools/video/render_history.py --format short --short-style classic   # the old history Short layout
 python3 tools/video/render_spot.py --spot hegra              # one spot: 16:9 + Short           -> out/spot-hegra/
 python3 tools/video/render_spot.py --spot hegra --format short --voice joe --speed 1.3 --photos 1,3
 python3 tools/video/render_spot.py --spot hegra --media my-files/   # extra photos and clips, mixed with the site's photos
@@ -28,6 +29,12 @@ Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and 
   words of the main cover sit next to the picture, not on it.
 - Each spot has its own music (tune, key, scale, tempo, instrument, drum), chosen from its id and categories; the same every time.
 - `sound.py`: narration with Kokoro TTS and the original soundtrack made in code (drone, oud-like strings, frame drum, wind, whooshes), ducked under the voice.
+- `history_short.py` + `saudi-history-short.json`: the history Short (default since 26 Dec 2026, approved by the owner): its own
+  1080x1920 design for phones (big map and timeline on top, the year and words below, site photos credited, every spot on the map
+  for Vision 2030, the live place count on the end card and in the voice), a shorter narration read a little faster (`--short-speed`,
+  default 0.9), 30 fps. Sound from `short_music.py`: a soft music bed made in code ducked under the voice (the Iqamly bot's music) and card
+  sounds made with Earshot (`sfx-earshot/`, MIT, see CREDITS.md). `render_history.py --short-style classic` gives the old Short.
+  The wide video is unchanged. Spot Shorts (`render_spot.py`) keep their own design and per-spot music (Islamic places get no instruments).
 - `render_history.py` + `saudi-history.json`: the country history video. Every fact comes from
   `data/saudi-arabia/en.js` (country overview, province histories, UNESCO list, stats).
 - `render_spot.py`: a spot video, narration built from the spot's own fields (overview, history, hours,

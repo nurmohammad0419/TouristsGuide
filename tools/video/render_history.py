@@ -6,6 +6,8 @@ Usage (from the repo root):
   python3 tools/video/render_history.py --format short --voice lewis --speed 1.3
   python3 tools/video/render_history.py --script my.json     # narration edited in Studio
   python3 tools/video/render_history.py --still 30 90        # preview frames only
+  python3 tools/video/render_history.py --format short --short-style classic   # the old Short layout
+The Short (new style) is made by history_short.py with its own narration (saudi-history-short.json).
 """
 import argparse, json, math, os, sys
 from pathlib import Path
@@ -24,6 +26,9 @@ ap.add_argument('--script', default=str(HERE / 'saudi-history.json'))
 ap.add_argument('--out', default=str(HERE / 'out' / 'history'))
 ap.add_argument('--still', nargs='*', type=float)
 ap.add_argument('--pack', action='store_true', help='covers and YouTube text only, no video')
+ap.add_argument('--short-style', default=os.environ.get('SHORT_STYLE') or 'new', choices=['new', 'classic'],
+                help='new: the Short has its own phone design (history_short.py); classic: the old re-arranged 16:9 scenes')
+ap.add_argument('--short-speed', default=os.environ.get('SHORT_SPEED') or '0.9', help='voice pace of the new Short (bigger = slower)')
 A = ap.parse_args()
 VOICE = A.voice
 OUT = Path(A.out); OUT.mkdir(parents=True, exist_ok=True)
@@ -486,15 +491,23 @@ def frame_short(t, subs_on=True):
     return img
 
 # ---------- outputs ----------
+NEW_SHORT = A.short_style == 'new'
+def run_new_short(still=None):
+    cmd = [sys.executable, str(HERE / 'history_short.py'), '--out', str(OUT), '--voice', VOICE, '--speed', str(A.short_speed)]
+    if still is not None: cmd += ['--still'] + [str(x) for x in still]
+    import subprocess; subprocess.run(cmd, check=True)
+
 if A.still:
     for ts in A.still:
         frame_wide(ts).save(OUT / f'still_{ts:05.1f}.jpg', quality=80)
-        frame_short(ts).save(OUT / f'still_{ts:05.1f}_short.jpg', quality=80)
+        if not NEW_SHORT: frame_short(ts).save(OUT / f'still_{ts:05.1f}_short.jpg', quality=80)
+    if NEW_SHORT: run_new_short(A.still)
     sys.exit()
 
 SCN = {sc[0]: sc for sc in scenes}
 # deep swell on the opening title and the founding of the Kingdom; drum accent on 1932 and the oil discovery
-wav = mix_audio(OUT, audio, TOTAL, scenes, booms=[SCN[k][1] + 0.9 for k in ('title', 'y1932') if k in SCN],
+need_mix = A.format in ('wide', 'both') or not NEW_SHORT
+wav = None if A.pack or not need_mix else mix_audio(OUT, audio, TOTAL, scenes, booms=[SCN[k][1] + 0.9 for k in ('title', 'y1932') if k in SCN],
                 hits=[SCN[k][1] + 0.9 for k in ('y1938', 'unesco') if k in SCN])
 write_srt(subs, OUT / 'subtitles.srt')
 LABELS = {'title': 'Intro', 'ancient': 'Before the Kingdom', 'y1727': '1727: The First Saudi State', 'y1818': '1818: Diriyah destroyed',
@@ -528,4 +541,8 @@ publish.covers(OUT, [Image.open(P + x).convert('RGB') for x in CARD_FILES.values
 if A.pack: sys.exit()
 if A.format in ('wide', 'both'): encode(frame_wide, (W, H), TOTAL, wav, OUT / 'saudi-history-wide.mp4', 'wide')
 if A.format in ('short', 'both'):
-    encode(frame_short, (VW, VH), TOTAL, wav, OUT / 'saudi-history-short.mp4', 'short')
+    if NEW_SHORT:
+        run_new_short()
+        if A.format == 'short':   # the Short has its own narration, so its subtitles replace the full video's
+            import shutil; shutil.copyfile(OUT / 'subtitles-short.srt', OUT / 'subtitles.srt')
+    else: encode(frame_short, (VW, VH), TOTAL, wav, OUT / 'saudi-history-short.mp4', 'short')
