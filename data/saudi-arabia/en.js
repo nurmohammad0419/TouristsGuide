@@ -353,7 +353,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Taif was an important town before Islam, home to the Thaqif tribe. In 619 CE Prophet Muhammad ﷺ travelled here to invite the people to Islam; the city later embraced Islam in 630.',
-        'In the Ottoman era Taif was a summer seat of government; the Shubra Palace (1900s) is a fine example of that period. Souq Okaz, a famous pre-Islamic poetry market, has been revived nearby as an annual festival.'
+        'The Thaqif kept the image of the goddess al-Lat in the walled town. In 630, after the Battle of Hunayn, the Prophet ﷺ besieged Taif without taking it. A year later the Thaqif accepted Islam of their own accord, and the idol was removed.',
+        'In 1517 the Sharif of Makkah submitted to the Ottomans, and Taif came with him. The first Saudi state held it from 1802 until 1813, when the army of Muhammad Ali of Egypt took it back. The traveller Johann Ludwig Burckhardt met him here.',
+        'In the Ottoman era Taif was a summer seat of government; the Shubra Palace (1900s) is a fine example of that period. Souq Okaz, a famous pre-Islamic poetry market, has been revived nearby as an annual festival.',
+        'The Ottoman garrison surrendered to the Arab Revolt on 22 September 1916, and in September 1924 the town came under Saudi rule. The treaty with Yemen was signed here in 1934, and in 1989 the Taif Agreement, which ended the civil war in Lebanon.',
+        'UNESCO added the skills of growing and distilling the Taif rose to its list of Intangible Heritage in 2024.'
       ],
       religious: [
         'Taif is linked to the Prophet\'s ﷺ journey in 619 CE, when he was rejected and stoned by some of the townspeople yet prayed for them — a story often cited as a lesson in patience and mercy. The Abdullah ibn Abbas Mosque, named after the Prophet\'s cousin who is buried in Taif, is the city\'s best-known mosque.'
@@ -1120,7 +1124,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.68198, 35.47646],
       tagline: 'An Ottoman-era fort on the old coastal pilgrimage route.',
       overview: ['Al-Muwaylih Castle is a historic fort near the village it is named after, on Tabuk Province\'s Red Sea coast. Four large circular towers stand at its corners, with two smaller towers on one facade, built of sedimentary stone around a wide central courtyard.', "The Heritage Commission's sign describes it as the largest fort still standing on the coastal Hajj route, with a north side 109 m long where the entrance is. A mosque with a well beside it stands in the middle of the courtyard. The rooms around it housed staff and soldiers, or stored goods that pilgrims left for safekeeping and supplies sent to them."],
-      history: ['Built under Ottoman rule to guard the coastal Hajj route; sources date its original construction to 967–968H (1560–1561 CE) under Sultan Suleiman the Magnificent, with restorations recorded in 1771, 1820 and 1864. A British vessel bombarded it in World War I, as it held a Turkish garrison. It passed to the Saudi state in 1925 with the handover of the Hejaz. Stones from this castle were later used to help build King Abdulaziz Castle in Duba.', "It was one of the main stops on the Egyptian Hajj route in Mamluk and Ottoman times."],
+      history: [
+        'Pilgrims from Egypt and North Africa rested at Al-Muwaylih already in the time of the Mamluks, and a few towers stood here before the castle.',
+        'Built under Ottoman rule to guard the coastal Hajj route; sources date its original construction to 967–968H (1560–1561 CE) under Sultan Suleiman the Magnificent, with restorations recorded in 1771, 1820 and 1864. A British vessel bombarded it in World War I, as it held a Turkish garrison. It passed to the Saudi state in 1925 with the handover of the Hejaz. Stones from this castle were later used to help build King Abdulaziz Castle in Duba.',
+        'Water was the reason for the place. The castle had four wells, one in the courtyard and three in the valley. A stone in one of them names the man who paid for it: Osman ibn Azdemir Pasha, commander of the Egyptian Hajj caravan.',
+        'It was one of the main stops on the Egyptian Hajj route in Mamluk and Ottoman times.'
+      ],
       religious: null,
       highlights: ['Four circular corner towers', 'Central courtyard', "Mosque and well inside the courtyard", 'Coastal Hajj-route history'],
       hours: { summary: 'Unconfirmed — check locally', details: [], note: "A project sign at Al-Khuraybah lists restoration work at Al-Muwaylih from March 2025 to March 2026; ask locally whether any part is closed." },
@@ -1232,7 +1241,13 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The town was historically a trade gateway on the Red Sea pilgrim route and once served as the port for Madain Saleh (Hegra). The restored Al-Wajh Castle — also called Al-Souq or Al-Balda Castle — now houses the Al-Wajh History Museum; sources date its construction to 1276H (1859–1860 CE). Much of the old town is now sparsely inhabited, with many buildings deserted.',
         'The town also preserves its old harbour, once a key Red Sea trade and pilgrim port, and an old lighthouse (Al-Fanar) that guided ships into it.'
       ],
-      history: ['Included in The Red Sea Project since 2017; large-scale infrastructure works (including the airport) began under Red Sea Global from 2023.'],
+      history: [
+        'In antiquity the shore served as a harbour for Hegra, and the port was long called Al-Hijr port. For centuries afterwards Al-Wajh received pilgrims from Egypt and North Africa. Al-Zuraib Castle, in the valley a few kilometres inland, was built in 1617 to protect them and store their goods.',
+        'Trade by sea made the merchants of the town wealthy, and in the 18th and 19th centuries they built the coral houses and small mosques, some of them more than 200 years old. The date of the fort above the port is given as 1859–1860 or as 1875.',
+        'On 23–24 January 1917 Arab fighters landed from British ships and took the town from its Ottoman garrison. The army of Prince Faisal then made it its base for attacks on the Hejaz Railway, and T. E. Lawrence was here with him.',
+        'The port stayed one of the busiest in the region until about 50 years ago. The families moved to new districts, and the old quarter fell silent.',
+        'Included in The Red Sea Project since 2017; large-scale infrastructure works (including the airport) began under Red Sea Global from 2023.'
+      ],
       religious: null,
       highlights: ['Rawashin carved wooden balconies', 'Al-Wajh Castle (1859–1860) & History Museum', 'Old harbour and city walls', 'Old lighthouse (Al-Fanar)'],
       hours: { summary: 'Open area — daylight visits', details: [], note: 'Many buildings are deserted/unsafe to enter; view from outside.' },
@@ -1413,7 +1428,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [29.69798, 37.546085], wiki: 'https://en.wikipedia.org/wiki/Kilwa_(Saudi_Arabia)',
       tagline: 'A remote archaeological site in the King Salman Reserve with prehistoric rock art and the ruins of an early Christian monastery.',
       overview: ['Kilwa is an archaeological site deep in the hilly Tubayq region of Tabuk Province, inside the King Salman Royal Natural Reserve. Its rock surfaces carry prehistoric and Islamic-era engravings of ibex, cattle, human figures and geometric patterns.'],
-      history: ['The site also preserves the remains of a monastery, church and chapel, most likely dating to the 7th–8th centuries CE, evidence of an early Christian community in the area; archaeological excavations took place in 2008–2010.'],
+      history: [
+        'Stone tools show that people camped at Kilwa in the Middle Stone Age. The engravings came later: some are thought to go back to the first farmers and herders of the Neolithic, others to the Bronze and Iron Ages.',
+        'A tomb here was used between the mid-3rd and early 5th century CE. Later a small community of Christian monks settled in this lonely place and built cells and a church; over one door they left an inscription in Arabic. The geographer al-Maqdisi still knew the place in the 10th century.',
+        'Gertrude Bell passed by in 1914. In December 1932 George and Agnes Horsfield and Nelson Glueck discovered the rock art, and a German expedition studied it in 1934–1935.',
+        'Kilwa belonged to Jordan until 1965, when the two countries exchanged land. A Saudi-French team excavated the monastery in several seasons from 2008.'
+      ],
       religious: ['One of the few known sites in Arabia with physical remains of a pre-Islamic/early-Islamic-era Christian community (monastery, church, chapel).'],
       highlights: ['Prehistoric and Islamic-era rock engravings', 'Ruins of an early Christian monastery, church and chapel', 'Set within the vast King Salman Royal Natural Reserve'],
       hours: { summary: 'Unknown — remote reserve site', details: [], note: 'Likely requires reserve permission and a specialist guide; not set up for casual visitors.' },
@@ -1441,7 +1461,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.783333, 36.016667],
       tagline: 'A vast walled Bronze Age oasis — source of the famous Qurayyah Painted Ware pottery.',
       overview: ['Qurayyah is a roughly 750-acre walled desert oasis site north-west of Tabuk, one of the largest ancient walled oases on the Arabian Peninsula. Excavations have uncovered a fully preserved ancient pottery workshop with kilns, and the site is the source of "Qurayyah Painted Ware" (long called "Midianite Pottery"), traded as far as the southern Levant in the Late Bronze and Iron Ages.'],
-      history: ['Painted pottery here dates back roughly 3,600 years, peaking in production around 3,200 years ago, with the latest examples from the 4th century BCE. Excavated by the Saudi Heritage Commission with the University of Vienna.'],
+      history: [
+        'Excavations announced in 2021 showed that Qurayyah is far older than anyone had thought. Its people walled the oasis in the Early Bronze Age, between about 2900 and 2600 BCE; the wall is some 13 km long.',
+        'They lived in the desert by catching rain: channels and dams led the winter floods into fields and orchards. Copper working and long-distance trade made the town wealthy.',
+        'Its potters painted their vessels in two colours, first with patterns and later with bulls, ostriches, dogs and lizards. Fuel from a kiln has been dated to the 17th to 15th centuries BCE. In the 14th to 12th centuries BCE these pots were carried as far as the copper mines of Timna and towns in Jordan and Palestine.',
+        'Because of this some scholars think that Qurayyah was the capital of the land of Midian, but there is no written proof. A Saudi team and the University of Vienna have been working here together since the 2010s.'
+      ],
       religious: null,
       highlights: ['Ancient pottery workshop and kilns', 'Massive oasis walls', 'Source of Qurayyah Painted Ware'],
       hours: { summary: 'Research/heritage site — check current public access', details: [], note: 'This is primarily an active archaeological project; general visitor infrastructure is limited.' },
@@ -1685,7 +1710,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.3260, 43.9750], wiki: 'https://en.wikipedia.org/wiki/Buraydah',
       tagline: 'One of the world\'s largest date markets.',
       overview: ['Each harvest season Buraidah\'s Dates City fills with trucks and auctions of dozens of date varieties.'],
-      history: ['Qassim has been the agricultural heart of Najd for centuries.'],
+      history: [
+        'Qassim has been the agricultural heart of Najd for centuries.',
+        'Buraidah was founded in the late 16th century by Rashid al-Duraibi, of the Al Abu Ulayyan family of Tamim, who is said to have bought its well. His family ruled the town for generations, until Muhanna Aba al-Khail took power in the 19th century.',
+        'The town grew rich through the Uqaylat, merchants of Qassim whose caravans took camels, horses and dates to Iraq, Syria and Egypt and came home with cloth and other goods.',
+        'In 1890 the Al Rashid of Hail took Qassim. King Abdulaziz fought for the region in the first years of the 20th century, among others at the Battle of Al-Turufiyyah in 1907, and Buraidah became part of his state for good in 1908.',
+        'In 2021 UNESCO named Buraidah a Creative City of Gastronomy, in part for its dates.'
+      ],
       religious: ['Dates hold special significance in Islam: Muslims break their fast with them in Ramadan, following the Prophet\'s ﷺ practice.'],
       highlights: ['Morning date auctions', 'Sukkari dates', 'Camel market'],
       hours: { summary: 'Auctions early morning (about 6:00 – 11:00 AM)', details: [], note: 'Busiest Aug – Oct.' },
@@ -2564,7 +2595,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The old town\'s defences include an older wall from 1817 and a newer one from 1901, three main gates and watchtowers to the north, south and at Al-Sayeh. The century-old Souq Hlewa was the region\'s main trading centre and now houses a free museum and traditional shops, while the separate Shaqra Heritage Museum displays old copperware, weapons, coins and Najdi household items.',
         'In the Al-Husseini quarter, the Al-Husseini Mosque (over 250 years old) and the Sudairah Mosque (built 1358 AH) stand alongside the traditional Al-Jumaih and Al-Isa houses, and the Shaqra Old Mosque, between Souq Al-Majlis and Souq Hlewa, is the town\'s oldest. East of the old town, the historic Al-Humaydiyah Well and the Wadi Al-Rimah Dam (built 1390 AH) supplied the town\'s water.'
       ],
-      history: ['Shaqra was historically the capital of the Al-Washm region and an important stop on the old caravan route across Najd.'],
+      history: [
+        'Shaqra was historically the capital of the Al-Washm region and an important stop on the old caravan route across Najd.',
+        'The town is very old: the poet Ziyad ibn Munqidh, who lived around 100 AH (about 720 CE), already named Shaqra in his verses.',
+        'In 1817, as the army of Ibrahim Pasha marched into Najd against the first Saudi state, the people raised the wall that still surrounds the old quarter. It was about 1.5 km long, with some 27 towers. In January 1818 he took the town after a short siege, then went on to Diriyah.',
+        'Shaqra recovered and lived from trade and its gardens outside the wall. A second, wider wall was built in 1901, in the unsettled last years before King Abdulaziz united the region.'
+      ],
       religious: ['The Al-Husseini Mosque and the Sudairah Mosque are historic places of worship within the old town, alongside the Shaqra Old Mosque.'],
       highlights: ['Restored houses', 'Watchtowers and the 1817/1901 town walls', 'Souq Hlewa heritage market and museum', 'Shaqra Heritage Museum', 'Al-Husseini quarter\'s historic mosques and houses', 'Al-Humaydiyah Well and Wadi Al-Rimah Dam'],
       hours: { summary: 'Daily, daytime and evening', details: [], note: '' },
@@ -2828,7 +2864,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.0354, 42.8724], wiki: 'https://en.wikipedia.org/wiki/Habala',
       tagline: 'A clifftop village once reached only by ropes.',
       overview: ['Habala ("rope") is a village perched on a cliff ledge about 300 m down a sheer escarpment. A cable car descends to the village with dramatic views.'],
-      history: ['The Qahtani tribe settled here centuries ago to escape conflict; residents used ropes to climb up and down. The village is now a tourist attraction.'],
+      history: [
+        'A clan of the Qahtan tribe is said to have taken refuge on this ledge some 300 years ago or later, when they fled from the Ottomans. Nobody could reach them without a rope, and rope, habl in Arabic, gave the village its name.',
+        'They built houses and a mosque of sandstone at the edge of the drop and grew their own food on narrow terraces. Everything else came down on ropes and ladders. The men wore garlands of flowers and herbs, and outsiders called them the flower men.',
+        'Around 1980 the families were moved to a new village on the plateau. The cable car was built in the 1990s, when Asir was opened to tourism.'
+      ],
       religious: null,
       highlights: ['Cable car ride', 'Cliff views', 'Traditional houses'],
       hours: { summary: 'Typically daytime', details: [], note: 'Cable car may stop in bad weather.' },
@@ -2971,7 +3011,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4901, 44.1318], wiki: 'https://en.wikipedia.org/wiki/Najran',
       tagline: 'A striking mud-brick palace with whitewashed details.',
       overview: ['The historic Emara Palace is a multi-storey mud fort-palace typical of Najran\'s architecture, with white-edged windows and crenellations. It contains a well and mosque — the mosque is recorded as built in 1361 AH (1942 CE), with the roughly 60-room administrative palace around it completed a couple of years later, in 1363 AH (1944 CE), on the order of King Abdulaziz.'],
-      history: ['Built in the 1940s as the seat of the regional governor, with the palace mosque apparently finished slightly earlier than the palace proper; now a museum.'],
+      history: [
+        'Najran joined the Saudi state in the early 1930s, and the Treaty of Taif of 1934 fixed the border with Yemen. The new province needed a seat of government, and Prince Turki bin Muhammad al-Madhi, its governor, built it here in the Aba al-Saud quarter, the old market town.',
+        'The work was done between 1942 and 1944. About 60 rooms for the governor, his officials, guards and guests stand around a courtyard. It has its own mosque and well.',
+        'The palace remained the seat of the province until 1958. It was later restored and opened as a museum.'
+      ],
       religious: null,
       highlights: ['Najrani mud architecture', 'Courtyard well', 'Small museum'],
       hours: { summary: 'Typically Sun – Thu daytime', details: [], note: '' },
@@ -3138,7 +3182,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.5191, 41.6943], 
       tagline: 'A grand mud-brick barracks with towers and courtyards.',
       overview: ['Qishlah is a large two-storey mud-brick fortress with corner towers, a central courtyard and arcaded galleries, used for heritage events. It has eight towers and 143 rooms.'],
-      history: ['Built in 1941 on the order of King Abdulaziz as a military barracks, making it one of the largest mud-brick structures of its kind in the region.'],
+      history: [
+        'The name comes from the Turkish word for barracks. King Abdulaziz ordered it in 1941 (1360 AH) for his soldiers in the north, and the governor of Hail, Prince Abdulaziz bin Musaed, had it built in about a year and a half.',
+        'It was made entirely in the old Najdi way, of mud, stone and gypsum. Soldiers trained and paraded in the wide courtyard, while the rooms around it held offices, beds and weapons. Eight towers, about 12 metres high, guarded the walls.',
+        'Later it served for a time as a prison. The antiquities department then took it over and restored it, and today it is one of the best-known landmarks of Hail.'
+      ],
       religious: null,
       highlights: ['Courtyard', '8 corner towers', '143 rooms', 'Heritage exhibitions'],
       hours: { summary: 'Typically daily, daytime', details: [], note: '' },
@@ -3152,7 +3200,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.5160, 41.6990], 
       tagline: 'A hilltop watchtower fort above Hail.',
       overview: ['A\'arif is a small mud-brick fort on a rocky hill overlooking Hail, especially beautiful when lit at night. It is the oldest fort in Hail city, built around 1840.'],
-      history: ['Built around 1840 (some local sources give the mid-19th century generally), it was used both to defend the town and, traditionally, to fire a cannon to mark the sighting of the new moon at the start and end of Ramadan.'],
+      history: [
+        'Sources differ on its age. Some say that the Al Ali family, who governed Hail before the Al Rashid, built the first fort here at the end of the 11th century AH (17th century CE). Others date the present building to 1840, under the Al Rashid, who enlarged it.',
+        'It guarded the southern approach to the town. The building is narrow, about 40 metres long and 11 wide, and has a mosque, rooms for the guards and towers from which the whole of Hail could be watched.',
+        'In more peaceful times the hill was used to look for the new moon. Seven shots of the fort\'s cannon told the people that Ramadan had begun, and a shot each evening told them that the fast was over. It has since been restored and holds a small museum.'
+      ],
       religious: ['Used traditionally for Ramadan moon-sighting cannon fire, a practice tied to marking the start and end of the fasting month.'],
       highlights: ['City views', 'Night lighting', 'Traditionally used to fire a cannon marking Ramadan moon-sighting'],
       hours: { summary: 'Daytime and evening', details: [], note: '' },
@@ -3239,7 +3291,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.8341, 43.4398], wiki: 'https://en.wikipedia.org/wiki/Ar_Rass',
       tagline: 'A tall mud watchtower famous from Najdi history.',
       overview: ['The Al-Shinanah watchtower is a tall slender tower of mud brick, about 27 metres high, rising above the palms near Ar Rass — the most famous of its kind in Qassim. It was built in 1756 CE.'],
-      history: ['The tower is linked to the 1904 Battle of Al-Shanana and the wider battles of the early 20th century in Qassim during the unification of Saudi Arabia.'],
+      history: [
+        'Ar Rass is older than Islam: the poet Zuhayr ibn Abi Sulma names it as a watering place of the tribes. It was settled again around 1543 (950 AH) by a family from Ushaiger, and villages such as Al-Shinanah grew up among its palms.',
+        'The tower was a lookout. From the top a guard could see raiders far away and warn the people in the gardens to come inside the walls.',
+        'In 1904 the armies of King Abdulaziz and Abdulaziz ibn Rashid of Hail, who had Ottoman soldiers with him, faced each other here for weeks. The village was ruined, but the battle in the autumn ended in victory for King Abdulaziz. The fortifications are gone; the tower is what remains.'
+      ],
       religious: null,
       highlights: ['27 m mud watchtower (built 1756)', 'Linked to the 1904 Battle of Al-Shanana', 'Palm groves'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -3743,7 +3799,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.8129, 40.2197],
       tagline: 'Arabia\'s "Stonehenge" — 6,000-year-old stone pillars.',
       overview: ['Al-Rajajil ("the men") is a group of about 50 clusters of tall, upright sandstone pillars, some reaching up to 3 metres high, standing in the open desert south of Sakaka. Each cluster typically has between two and six stones, giving the site its folk name — from a distance, the silhouettes were said to resemble a gathering of standing men.'],
-      history: ['The pillars date to around the 4th millennium BCE (roughly 6,000 years old), making them one of the oldest surviving megalithic monuments on the Arabian Peninsula. Their purpose is still debated by archaeologists — theories range from ritual or religious markers, to astronomical alignment posts, to funerary or boundary markers for a Neolithic community that depended on nearby water sources — and no definitive answer has been confirmed, which keeps the site a subject of ongoing research.'],
+      history: [
+        'The pillars were raised in the Copper Age, between the 5th and 4th millennium BCE, which makes them older than Stonehenge in England. Researchers count 54 groups spread over almost 6 hectares.',
+        'The people who set them up kept herds and moved with them. They left stone scrapers, blades and broken pots, and two of their wells, 4 to 5 metres deep, have been excavated.',
+        'Why they did it is still not known. Burnt bones and stone-lined pits point to graves, so it may have been a shared burial ground for scattered clans. Others see a place of worship, since the groups face the sunrise and sunset.',
+        'The archaeologist Juris Zarins surveyed the site in the 1970s, and later teams have dug around a few of the groups. Recently researchers looked beneath the ground with radar and magnetic instruments, in search of features that have not been uncovered yet.'
+      ],
       religious: null,
       highlights: ['Standing stone clusters', 'Desert landscape'],
       hours: { summary: 'Daytime; site is fenced', details: [], note: 'Access may require a guide or permission.' },
@@ -4528,7 +4589,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Ghat\'s old town, also known as "the Old Deira," is a large mud-brick village beneath the cliffs of the Tuwaiq escarpment, with restored houses, a museum, mosques and palm groves.',
         'Dating from the late 11th century AH, the village stretches about 1.5 km along Wadi Al-Ghat and preserves an old souq and historic wells alongside its houses. In 2011 it won the UNWTO Ulysses Award in recognition of its restoration.'
       ],
-      history: ['A historic town on the routes of northern Najd; the restored village was developed as a heritage destination.'],
+      history: [
+        'Water from the cliffs of Tuwaiq has drawn people to this valley since prehistory, and stone tools in the town\'s museum prove it. The name is linked to the sudden floods that pour through the valley after rain.',
+        'The old town is put at between 300 and 500 years old. Families dug wells, built small dams and planted palms, and their houses climb the slope above the gardens in rows of mud brick.',
+        'Al-Ghat is the home of the Al Sudairi, a family long close to the Saudi rulers. The emirs governed from a palace in the old town, enlarged in 1966. The sons of Nasser bin Saad al-Sudairi gave it to the state, and it became the museum.',
+        'When people moved to the new town about 3 km away, the old one was left empty. It was later restored with the same mud and palm wood.'
+      ],
       religious: null,
       highlights: ['Old village alleys', 'Escarpment views', 'Heritage museum', 'Historic souq and wells', 'UNWTO Ulysses Award (2011)'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -4820,7 +4886,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The souq was built in 1822 as the commercial heart of Hofuf, the main town of the Al-Ahsa oasis, serving traders from across eastern Arabia and the Gulf — continuing a trading and handicraft tradition in Hofuf that stretches back through the Ottoman period to the 15th-century Jabrid emirate.',
-        'After a major fire in 2001 it was carefully restored in its traditional style, and it is now protected as part of the Al-Ahsa Oasis World Heritage Site (inscribed 2018).'
+        'At first it sold only food and goods for the house; cloth, clothing and ornaments came later. The English traveller William Palgrave described it when he visited Hofuf in the 19th century. It was rebuilt in 1334 AH (about 1916) under King Abdulaziz.',
+        'On 18 October 2001 a great fire destroyed about 80 percent of the shops. Some wanted a modern mall in its place, but the town chose to rebuild the old one: the same lanes, arches and wooden doors, now with about 420 shops.',
+        'Since 2018 it has been part of the Al-Ahsa Oasis World Heritage Site.'
       ],
       religious: null,
       highlights: [
@@ -5416,7 +5484,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.1167, 42.1333], wiki: 'https://en.wikipedia.org/wiki/Al-Namas',
       tagline: 'A cool mountain town with stone villages and cliff views.',
       overview: ['Al-Namas sits at about 2,600 m in northern Asir. Traditional stone fortress-houses, juniper forests and cliff-edge viewpoints over the Tihama make it a summer favourite. Within the town, the Al-Namas Heritage Village (also known as Al-Zuharah) preserves one of the better-kept clusters of original stone fortress-houses, while the An-Namas Museum displays local costumes, weapons and household items documenting Bani Shehr tribal life.'],
-      history: ['A historic centre of the Bani Shehr tribes with old fortified villages, documented today through the An-Namas Museum and the preserved Al-Zuharah quarter.'],
+      history: [
+        'A historic centre of the Bani Shehr tribes with old fortified villages, documented today through the An-Namas Museum and the preserved Al-Zuharah quarter.',
+        'The town has carried the name Al-Namas for only about 150 years; before that, according to a local historian, it was the village of Al-Waad. The quarter around the museum was built nearly 250 years ago.',
+        'A British handbook of 1917 describes a village of the Al-Asabila here with about 30 large stone houses of three storeys, each in its own walled garden. Seven of these palaces still stand together in the centre, and they were opened to visitors as a restored quarter in recent years.',
+        'Older still is the ruined village of Al-Jahwah, close by, where ancient walls and inscriptions lie among the trees.'
+      ],
       religious: null,
       highlights: ['An-Namas Museum', 'Al-Namas Heritage Village (Al-Zuharah)', 'Cliff viewpoints', 'Stone villages'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -6959,7 +7032,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.5862, 41.4444],
       tagline: 'The Aja Mountains village tied to Arabia\'s legendary paragon of generosity.',
       overview: ['Tuwarin (also spelled Touran/Turan) is a village deep in the Aja Mountains north of Hail, traditionally held as the home, tomb and palace site of Hatim al-Tai, a 6th-century Tayy-tribe poet renowned across the Arab world as the ultimate symbol of generosity — the proverb "more generous than Hatim" is still used today. Local tradition identifies three separate sites here: the ruins of his house and palace in the valley, his hearth (a fireplace on a hilltop of Jabal Al-Samra where he reportedly kept a fire burning at night to guide travellers to a meal), and his grave, where he and members of his family are said to be buried.'],
-      history: ['Hatim al-Tai is traditionally dated to around 578 CE (some sources give 605 CE); his story appears in the One Thousand and One Nights. These are oral/traditional attributions rather than confirmed archaeological identifications, but they are deeply embedded in local and wider Arab cultural memory.'],
+      history: [
+        'Hatim was a chief and poet of the Tayy, the great tribe of these mountains, in the 6th century, before Islam. Like many of his people he was a Christian. He visited the kings of Al-Hira in Iraq, who knew of him.',
+        'Countless stories tell how he gave away all he had, and one says that he killed his own fine horse to feed a hungry family. People even said that his kindness did not end with his death, and that travellers who camped beside his grave were given food.',
+        'Hatim al-Tai is traditionally dated to around 578 CE (some sources give 605 CE); his story appears in the One Thousand and One Nights. These are oral/traditional attributions rather than confirmed archaeological identifications, but they are deeply embedded in local and wider Arab cultural memory.',
+        'His children lived to see Islam. His daughter Saffanah was freed by the Prophet ﷺ in honour of her father\'s character, and his son Adi ibn Hatim became a Muslim and a companion of the Prophet ﷺ.'
+      ],
       religious: null,
       highlights: ['Ruins identified as Hatim al-Tai\'s house and palace', 'His hilltop hearth on Jabal Al-Samra', 'His traditional grave site', 'Aja Mountains scenery', 'Pre-Islamic Arabian folklore'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8053,9 +8131,13 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Stairs and walkways now lead visitors between the tomb groups, and a visitor area explains the history of the site.'
       ],
       history: [
+        'People were farming in this oasis thousands of years before the tombs: archaeologists have dug out a house from the end of the 4th millennium BCE.',
         'The area is widely identified with ancient Madyan (Midian), a people and land in north-west Arabia known from both Islamic and Biblical sources. Madyan lay on the incense and trade routes linking southern Arabia with Egypt and the Levant.',
         'The rock-cut tombs date mainly to the Nabataean period (around the 1st century BCE to the 1st century CE). Their architecture shows Nabataean influence alongside traces of earlier Lihyanite and later Roman-era styles.',
-        'Archaeological surveys have documented tombs, wells, and the remains of settlements, showing that the oasis was an important stop for caravans for many centuries.'
+        'Al-Bad\' was then one of the three main Nabataean towns in north-west Arabia, with Hegra and Dumat al-Jandal, and it stayed a seat of government under the Romans. A study published in 2024 described 35 of its tombs, all of them made for whole groups, not single persons.',
+        'In early Islamic times the town was called Madyan, and Arab geographers wrote about it as a stop on the Hajj road from Egypt. Most researchers today agree that this is the Madyan of the old texts.',
+        'Archaeological surveys have documented tombs, wells, and the remains of settlements, showing that the oasis was an important stop for caravans for many centuries.',
+        'A Saudi-French team has explored the oasis since 2017.'
       ],
       religious: [
         'In Islamic tradition, Madyan is the land to which Allah sent Prophet Shu\'ayb (often identified with Jethro in the Bible, the father-in-law of Moses). He called his people to worship one God and to be honest in trade: "O my people, worship Allah; you have no deity other than Him… So give full measure and weight and do not deprive people of their due" (Qur\'an, Al-A\'raf 7:85).',
@@ -10358,8 +10440,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The surrounding wadi and the rock outcrops above the village make it a popular weekend drive from the capital.'
       ],
       history: [
-        'Sadus is an old settlement of the Al-Washm and Diriyah borderlands, mentioned in Najdi histories and built around a spring and palm gardens.',
-        'Qasr Sadus, the village\'s fortified palace, and the surrounding walls are the most substantial survivals.'
+        'Sadus is one of the oldest settlements of Al-Arid, the historical heartland of Najd, and is named in the verses of early Arab poets. Ancient inscriptions have been found in the hills north of the village.',
+        'Its most famous monument was a tall stone obelisk covered with writing from ancient times, a sign that an important place stood here long before Islam.',
+        'The old quarter called Al-Bilad is really one great palace with five towers. One of them, the Mubairik Tower, was pulled down in 1844. In recent years the Heritage Commission, the Sadus Foundation and Riyadh Municipality have agreed to restore the village.'
       ],
       religious: null,
       highlights: ['Qasr Sadus and the mud-brick ruins', 'The old village mosque', 'Palm gardens and the wadi', 'Rock outcrops and desert drives', 'Very few other visitors'],
@@ -12907,7 +12990,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4803, 44.096],
       tagline: 'A hilltop mud fortress overlooking the Najran valley.',
       overview: ['Al-Aan Palace crowns a hill above the palm groves of Najran. Its tall mud-brick walls and towers, rising four storeys in places, are a classic example of Najrani architecture, with wide views across the valley.'],
-      history: ['Local accounts date the fortress-palace to around 1100 AH (1689 CE), making it roughly 300 years old; it was built for defence and to watch over the valley\'s farms.'],
+      history: [
+        'The palace was built in 1100 AH (1688–1689) by Sheikh Muhammad ibn Ismail al-Makrami and Hibat Allah al-Makrami, whose family governed Najran at that time. It is also called Saadan Palace, after the village below.',
+        'It was a home and a stronghold at once. A wall about 7 metres high and several towers surround it, the lower floors have only small openings, and from the hilltop the guards could see the whole valley.',
+        'The walls rise in layers of mud on a stone base, each left to dry before the next, and the roofs are of palm trunks and sidr wood. The Heritage Commission restored the palace inside and out around 2019.'
+      ],
       religious: null,
       highlights: ['Valley views', 'Mud-brick towers'],
       hours: { summary: 'Daytime', details: [], note: 'Interior access may vary.' },
@@ -15032,7 +15119,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Murayghan, near Tathlith, is the find-site of one of Arabia\'s most historically significant pre-Islamic inscriptions, catalogued by scholars as Ry 506 (Répertoire d\'épigraphie sémitique). Carved in Sabaic script, it records a military campaign led by Abraha, the Christian Abyssinian ruler who controlled Himyarite Yemen in the mid-6th century CE, describing an expedition that reached into the Ma\'add/Turaba area of central Arabia and is dated to 552 CE in the Himyarite calendar.',
         'Abraha is best known in Islamic tradition as the ruler associated with the "Year of the Elephant" campaign against Mecca shortly before the Prophet Muhammad ﷺ\'s birth, referenced in the Qur\'an\'s Surah Al-Fil. The Murayghan inscription is independent, datable physical evidence of Abraha\'s earlier military activity in Arabia, making it an important primary source bridging South Arabian and early Islamic-era history.'
       ],
-      history: ['The inscription is one of relatively few securely dated, named-ruler inscriptions from pre-Islamic Arabia found this far north of the Himyarite kingdom\'s Yemeni heartland, and is cited by historians researching the political reach of 6th-century South Arabia into central Arabia shortly before the rise of Islam.'],
+      history: [
+        'Abraha was an officer of the army that Aksum, in Ethiopia, sent to Yemen in the 520s. He made himself king there, repaired the great dam of Marib and then turned to central Arabia, where the tribes of Ma\'add had slipped from his control.',
+        'The text at Murayghan tells how two columns of his Arab allies fought the Banu Amir, while Abraha himself went to Haliban, south-west of today\'s Riyadh. Ma\'add was beaten and gave hostages, and a prince of Al-Hira offered his own son.',
+        'The expedition of Gonzague Ryckmans found the inscription in 1951, and scholars have discussed it ever since. Some have asked whether it is connected with the story of the elephants, but its date, 552, is usually taken to be earlier than that march on Makkah.',
+        'The inscription is one of relatively few securely dated, named-ruler inscriptions from pre-Islamic Arabia found this far north of the Himyarite kingdom\'s Yemeni heartland, and is cited by historians researching the political reach of 6th-century South Arabia into central Arabia shortly before the rise of Islam.'
+      ],
       religious: ['Connects to the Qur\'anic account of Abraha\'s later campaign against the Kaaba (Surah Al-Fil); approach the site as a serious historical and scriptural reference point rather than a casual attraction.'],
       highlights: ['The Ry 506 Sabaic inscription', 'Historical link to the Year of the Elephant narrative'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
