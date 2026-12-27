@@ -4318,7 +4318,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.2432, 40.4475],
       tagline: 'A private collection of vintage cars, coins and Taif memorabilia.',
       overview: ['Al-Shareef Museum is a private museum in Taif displaying vintage cars, old coins, household items and other everyday objects from the region\'s recent past, built up as a personal collection rather than a state institution.'],
-      history: ['Founded by a private collector to preserve everyday artefacts of Taif life before they disappeared, in the tradition of several family-run heritage museums across Saudi Arabia.'],
+      history: [
+        'For more than thirty years the owner travelled all over Saudi Arabia to find his pieces. They tell the story of the last hundred years.',
+        'He did not put them in ordinary halls. On 6,000 square metres he built a small old Taif, with stone houses, iron-studded wooden doors and lanterns in the lanes. Carpenters, tailors and other craftsmen work there.',
+        'Founded by a private collector to preserve everyday artefacts of Taif life before they disappeared, in the tradition of several family-run heritage museums across Saudi Arabia.'
+      ],
       religious: null,
       highlights: ['Vintage cars', 'Old coins and currency', 'Everyday household artefacts', 'A personal, small-scale museum experience'],
       hours: { summary: 'Check current opening hours — a private museum', details: [], note: 'Hours may be irregular; calling ahead is sensible.' },
@@ -4692,7 +4696,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.0320, 38.2021],
       tagline: 'Home to one of the world\'s largest flower carpets, during the annual festival.',
       overview: ['This park hosts Yanbu\'s annual Flower Festival, when elaborate floral displays — including an enormous flower carpet — transform the grounds into one of the most colourful events on the Saudi tourism calendar. Outside festival dates, it functions as a landscaped public park.'],
-      history: ['The festival has grown over successive years into a flagship Yanbu event, drawing visitors from across the region to see the scale of the floral displays.'],
+      history: [
+        'It began small, at the start of the 2000s, as a flower show of the Royal Commission in Yanbu. In 2005 half a million flowers already lay in a carpet of 3,000 square metres along the streets to the beach. The organisers were dreaming of a world record.',
+        'The dream came true. Yanbu won the Guinness record for the largest flower carpet in 2014, lost it, and won it back; in 2018 the carpet covered 16,300 square metres. In the first three days of that year\'s festival 110,000 people came.'
+      ],
       religious: null,
       highlights: ['Large-scale flower carpet (festival dates)', 'Landscaped gardens year-round', 'Family photo spots', 'Evening lighting during the festival'],
       hours: { summary: 'Park open daily; festival dates are seasonal and announced each year', details: [], note: 'Check current festival dates before planning a special trip — they vary by year.' },
@@ -6049,7 +6056,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2147, 42.4936],
       tagline: 'A mural-lined pedestrian street of cafés and galleries near Al-Muftaha.',
       overview: ['A free, open-air street in the Al-Muftaha area along King Khalid Road, decorated with colourful murals and lined with cafés, restaurants and kiosks serving traditional and international food.'],
-      history: ['Developed in the Al-Muftaha area alongside Abha\'s wider push into arts and culture tourism.'], religious: null,
+      history: [
+        'The idea came from the artist Awad Al-Zarib. He suggested an art fair without walls, and in the summer of 2016 it came to life: over 250 metres in the middle of Abha, under a roof of coloured umbrellas, more than 300 men and women showed their work.',
+        'Children painted in a workshop of their own, and traditional music played. Abha had just been chosen as the capital of Arab tourism for 2017.',
+        'Developed in the Al-Muftaha area alongside Abha\'s wider push into arts and culture tourism.'
+      ], religious: null,
       highlights: ['Street murals', 'Cafés and restaurants', 'Evening atmosphere'],
       hours: { summary: 'Open 24/7 (street); individual cafés vary', details: [], note: '' },
       tickets: { required: false, price: 'Free to walk; pay for food/drinks', how: ['No booking.'], links: [] },
@@ -6226,7 +6237,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.1908, 42.5447],
       tagline: 'A museum of UNESCO-listed Al-Qatt Al-Asiri wall art, run by the artist\'s family.',
       overview: ['A museum on the outskirts of Abha dedicated to Asiri women\'s heritage, centred on Al-Qatt Al-Asiri — the colourful geometric wall-painting tradition inscribed on UNESCO\'s Intangible Cultural Heritage list in 2017. It displays traditional attire and silver ornaments, and offers hands-on Al-Qatt painting sessions.'],
-      history: ['Established by artist Fatimah Faye\'e Alalmai; the museum is still run by her family.'],
+      history: [
+        'Fatimah Al-Almaai wanted to save an art that was dying. She learned to paint the patterns of Asir from the older artist Fatimah Abu Qahas.',
+        'By 2014 she had worked for ten years on her museum and gathered more than 300 dresses and pieces of silver jewellery, with painted chairs, shutters and boxes. In Rijal Almaa she also signed up 150 women and girls to learn the art.',
+        'Established by artist Fatimah Faye\'e Alalmai; the museum is still run by her family.'
+      ],
       religious: null,
       highlights: ['Al-Qatt Al-Asiri wall art', 'Hands-on painting sessions', 'Traditional attire and silver ornaments'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -9412,7 +9427,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'In Taif, the Prophet ﷺ sought the protection of the city\'s leading tribe, the Thaqif, who rejected him and reportedly had him pelted with stones as he left the city; he is said to have taken shelter and rested in an orchard in this area before continuing his journey, where the encounter with Addas took place.',
-        'Both small mosques were built to mark these events and have been maintained as remembrance sites within the Seerah (Prophetic biography) heritage of the Hijaz.'
+        'When Addas brought the grapes, the Prophet ﷺ said "In the name of Allah" before he ate. Addas was astonished, for nobody here spoke like that. He came from Nineveh, the city of the prophet Yunus. So the two began to talk.',
+        'The mosques are much younger than the event. A local guide says that Al-Kou\' was built about 800 years after the Prophet ﷺ. The old Ottoman mosque close by, Al-Qantarah or Al-Madhoun, dates from the middle of the nineteenth century. Stories told to visitors in this valley differ, and not all of them are in the books of history.'
       ],
       religious: ['The story of Addas is often cited as an example of the Prophet\'s ﷺ patience and grace even after being mistreated, and the site is visited by those tracing the Seerah\'s "Year of Sorrow" journey to Taif.'],
       highlights: ['Addas Mosque — site of the grape-orchard encounter', 'Al-Kou\' Mosque — a resting place during the 619 CE visit', 'Both mosques a short walk apart in Al-Mathnah'],
@@ -11084,7 +11100,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.6844, 46.7753],
       tagline: 'An indoor snow park inside a Riyadh mall.',
       overview: ['Snow City is an indoor snow and ice attraction inside Al Othaim Mall in Al-Rabwah, letting visitors play in real snow, sledge and take photos without ever feeling the desert heat outside.'],
-      history: ['One of several indoor snow parks built in Gulf malls to offer a novelty experience in a hot climate.'],
+      history: [
+        'Snow City opened on 13 July 2016, in the middle of the hot summer of Riyadh. Prince Faisal bin Bandar, the governor of Riyadh, opened it. It was described as the first indoor snow park in Saudi Arabia.',
+        'It covers 5,000 square metres and cost about 100 million riyals.',
+        'One of several indoor snow parks built in Gulf malls to offer a novelty experience in a hot climate.'
+      ],
       religious: null,
       highlights: ['Indoor snow play area', 'Sledging', 'Warm clothing rental on site', 'Rest of the mall\'s shops and food court'],
       hours: { summary: 'Reported: Sat – Wed 10:00 AM – midnight; Thu until 1:00 AM; Fri 1:00 PM – 1:00 AM', details: [], note: 'Sessions may be timed — check at the counter.' },
@@ -11592,8 +11612,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Ammar, a village founded in the Hijri year 1280 (around 1863 CE) on the edge of Layla and centred on the Qasr Al-Fuhaid palace, and Harat Al-Khattam, a weathered quarter of mud houses in the southern Al-Badi area, are among the best-preserved pockets, alongside the old town centre of Layla itself.',
       ],
       history: [
+        'Al-Aflaj is the land of the most famous love story of the Arabs. In the seventh century the poet Qays ibn al-Mulawwah loved Layla al-Amiriyyah and could not have her, and people called him Majnun Layla, the one mad for Layla. Mount Toubad, which he names in his verses, stands in this governorate.',
         'Layla and its surrounding villages grew up around Al-Aflaj\'s springs and irrigation channels, forming a chain of oasis settlements that were, for centuries, a stopover and farming centre on the routes linking Najd to the south of the peninsula.',
-        'Like much of rural Najd, most of the oasis\'s old mud architecture was abandoned through the 20th century as residents moved into modern concrete housing, leaving the quarters as atmospheric but fragile ruins.',
+        'Like much of rural Najd, most of the oasis\'s old mud architecture was abandoned through the 20th century as residents moved into modern concrete housing, leaving the quarters as atmospheric but fragile ruins.'
       ],
       religious: null,
       highlights: ['Al-Ammar village and Qasr Al-Fuhaid', 'Harat Al-Khattam\'s weathered mud houses', 'The old town centre of Layla', 'Traditional Najdi mud-brick building styles'],
@@ -11615,8 +11636,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'None are individually large or formally restored — each is a modest, roofless mud ruin — but together they trace the old pattern of small fortified households spread across the Al-Aflaj oasis villages before the growth of modern towns.',
       ],
       history: [
+        'The strongest of these houses had walls more than three metres thick, covered with gypsum. Some are half buried under the dunes today.',
+        'What fed the villages was water under the ground. Old tunnels called kharaz lead it from the spring to the fields, with shafts for air and light at even distances.',
         'Like much of rural Najd, these qusur were built from local mud brick (tin) by families or local leaders as both residence and shelter, typically with thick defensive walls and few, small windows.',
-        'Most fell out of use and began to decay through the 20th century as residents moved into modern housing, leaving the scattered ruins seen in Al-Aflaj\'s villages today.',
+        'Most fell out of use and began to decay through the 20th century as residents moved into modern housing, leaving the scattered ruins seen in Al-Aflaj\'s villages today.'
       ],
       religious: null,
       highlights: ['Qasr Salma (Al-Badi Al-Shamali)', 'Qasr Al Saqr and Qasr Al-Quraynah (near Layla)', 'Qasr Al Afdin (Al-Badi Al-Janubi)', 'Qasr Al-Na\'ayim (Asilah)', 'Qasr Abu Al-Asfar and Qusur Al-Dhafir (Al-Ahmar)', 'Qasr Subha / Tafiyah (Al-Haddar)'],
@@ -11794,7 +11817,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The heritage village preserves the look of a pre-oil-era Najdi settlement, restored to show visitors how rural communities once built and lived in this part of central Arabia.',
-        'The rock art on Jabal Thahlan is part of a wider tradition of prehistoric and pre-Islamic engravings found across the mountains of central and northern Arabia, left by generations of hunters, herders and travellers.',
+        'High up in the south-west of the range the old artists carved lions, large ones and small ones, and a group of people dancing.',
+        'The rock art on Jabal Thahlan is part of a wider tradition of prehistoric and pre-Islamic engravings found across the mountains of central and northern Arabia, left by generations of hunters, herders and travellers.'
       ],
       religious: null,
       highlights: ['Restored Najdi mud-brick village', 'Marked hiking routes', 'Jabal Thahlan\'s 62 km mountain range', '"Matiaway Dalaah" rock art of humans and lions'],
@@ -11861,8 +11885,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Wadi \'Urwah combines early Islamic inscriptions with the traditional Urwah heritage school, while Al-Sadriyah and Ashqar Al-Burraqah, to the north and south-west of Al Dawadmi, preserve traces of ancient gold and silver extraction, old settlements and rock art.',
       ],
       history: [
-        'Early Islamic-era inscriptions like those at Hulayt and Wadi \'Urwah are valuable evidence for the spread of Arabic script and Islam through central Arabia in the centuries after the Prophet\'s mission.',
-        'The mining traces at Al-Sadriyah and Ashqar Al-Burraqah point to a much older economic history — central Arabia\'s plateau has yielded gold and silver workings dating back millennia, long predating the modern mining industry.',
+        'Kings of Yemen left their names in these mountains. At Masel al-Jumh two texts are carved in the Sabaean script. One belongs to King Abu Karib As\'ad of Himyar, from the early fifth century, the other to King Ma\'dikarib, from the year 516. Both tell of campaigns against the tribes of central Arabia.',
+        'At Hulayt the writers of the eighth century were simple Muslims. They ask God for forgiveness and mercy.',
+        'The mining traces at Al-Sadriyah and Ashqar Al-Burraqah point to a much older economic history — central Arabia\'s plateau has yielded gold and silver workings dating back millennia, long predating the modern mining industry.'
       ],
       religious: null,
       highlights: ['Hulayt\'s 8th-century Islamic Arabic inscriptions', 'Wadi \'Urwah inscriptions and the heritage Urwah school', 'Ancient gold and silver mining traces at Al-Sadriyah and Ashqar Al-Burraqah', 'Scattered rock art and old settlement remains'],
@@ -12786,7 +12811,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Ghadeer Kumait is a natural water reservoir known since the pre-Islamic era, sitting beside Jabal Kumait, the mountain that serves as Marat\'s principal landmark and symbol.',
       ],
       history: [
-        'Reservoirs like Ghadeer Kumait that have been known and used since before Islam point to Marat\'s long settlement history on the Najd plateau.',
+        'After rain the floods gather in this basin, and the water does not turn foul. For the people of Marat the mountain and its pool meant safety. An old saying goes: secure Kumait, and you secure Marat.',
+        'The caravans on the Hajj road rested in the town below. Local memory goes back further still: a well in Marat is said to have been dug by Khalid ibn al-Walid on his way to the battle of Al-Yamamah.',
+        'Reservoirs like Ghadeer Kumait that have been known and used since before Islam point to Marat\'s long settlement history on the Najd plateau.'
       ],
       religious: null,
       highlights: ['Ghadeer Kumait, a pre-Islamic water reservoir', 'Jabal Kumait, Marat\'s landmark mountain'],
@@ -12806,7 +12833,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Built in 1930, this historic palace in Marat governorate served as one of King Abdulaziz Al Saud\'s early stopping points on journeys between Riyadh and Makkah, reflecting the town\'s position on that historic route.',
       ],
       history: [
-        'Before modern highways, the journey from Riyadh to Makkah required overnight stops at towns along the way, and palaces like this one were built to host the king and his retinue during such travel.',
+        'Marat lay on the old road to the Hijaz, and in the Hajj season its market was full of caravans. When King Abdulaziz travelled from Riyadh to Makkah, it was one of his first stops. Days before, the royal tents were put up, and he stayed for several days.',
+        'In 1350 AH, about 1930, a palace was built for these journeys. Foreign travellers knew the town too, among them the British officer George Sadleir, Harry Philby and the Lebanese writer Amin al-Rihani.',
+        'Before modern highways, the journey from Riyadh to Makkah required overnight stops at towns along the way, and palaces like this one were built to host the king and his retinue during such travel.'
       ],
       religious: null,
       highlights: ['A 1930 royal rest-stop palace', 'A link to early Riyadh–Makkah royal travel', 'Traditional Najdi palace architecture'],
@@ -13421,7 +13450,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Qasr Mushrif is a two-storey palace in Al-Aziziyyah, Al-Saih, built by King Abdulaziz Al Saud in 1940 (1359 AH) in a blend of Najdi and Islamic architectural styles.',
         'It stands as one of several historic royal residences King Abdulaziz built across Al-Kharj\'s Al-Saih farming district during the kingdom\'s early development.'
       ],
-      history: ['Built in 1940, the palace reflects the period when King Abdulaziz was developing Al-Kharj\'s Al-Saih area into the country\'s first large mechanised farming project.'],
+      history: [
+        'Built in 1940, the palace reflects the period when King Abdulaziz was developing Al-Kharj\'s Al-Saih area into the country\'s first large mechanised farming project.',
+        'The palace is built of stone and covered with gypsum, and flowers decorate its doors. The land around it has been settled for a very long time: in 2018 Saudi and French researchers found traces of people in Al-Kharj that are about 100,000 years old.'
+      ],
       religious: null,
       highlights: ['Two-storey Najdi and Islamic-style architecture', 'Built by King Abdulaziz in 1940', 'Part of the historic Al-Saih farming district'],
       hours: { summary: 'Check locally for current opening times', details: [], note: 'A historic palace without widely published fixed hours.' },
