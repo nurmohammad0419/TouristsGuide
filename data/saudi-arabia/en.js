@@ -1818,7 +1818,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Outside the Hajj days the sites are quiet, and many visitors come to see Jabal al-Rahmah and Masjid Namirah.'
       ],
       history: [
-        'Prophet Muhammad ﷺ performed his Farewell Hajj in 632 CE and delivered his famous Farewell Sermon on the plain of Arafat. The Jamarat bridge in Mina was rebuilt in the 2000s as a multi-level structure to keep millions of pilgrims safe, and the Al Mashaaer Al Mugaddassah Metro links the sites during Hajj.'
+        'The rites of these valleys go back to the story of Prophet Ibrahim ﷺ. Tradition tells that Satan tried here to turn him from God\'s command to sacrifice his son, and that he drove him away with stones. Arabs made the pilgrimage to Arafat and Mina before Islam as well.',
+        'In 632 the Prophet ﷺ performed his Farewell Hajj and spoke to the pilgrims on the plain of Arafat. He told them that life and property are sacred and that no Arab is better than a non-Arab except by piety.',
+        'For centuries pilgrims brought their own tents. The first bridge at the Jamarat was built in the mid-1970s and widened several times, but the crowds grew faster, and there were deadly crushes. In April 1997 a fire in the tents of Mina killed more than 340 people.',
+        'After that more than 100,000 fire-resistant tents were put up. The old bridge was pulled down after the Hajj of 2006, and the present one, with five levels and 950 metres long, was completed in stages by 2009. In 2015 another crush in the streets of Mina cost very many lives.'
       ],
       religious: [
         'Standing at Arafat (wuquf) on the 9th of Dhul-Hijjah is the most important pillar of Hajj — the Prophet ﷺ said "Hajj is Arafah". Pilgrims then spend the night in Muzdalifah, collect pebbles, and in Mina perform the stoning of the Jamarat, sacrifice and shaving the head, commemorating Prophet Ibrahim\'s submission to God.'
@@ -2753,7 +2756,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.4983, 43.6312], approx: true,
       tagline: 'A Najdi heritage town with an old Monday market.',
       overview: ['Uyun Al-Jiwa is a heritage town about 50 km north-west of Buraidah. Its restored heritage village covers about 6,000 m², and its 50-shop Souq Al-Majlis hosts one of the oldest traditional Monday markets in the area. The town\'s old mosque was originally built in 1276 AH (1860 CE), with a 16.68-metre minaret, and was renovated in 1913 and restored again in 1952. Thamudic inscriptions can be seen on rocks nearby.'],
-      history: ['The town served the north-western parts of Al-Qassim and represents the large markets typical of major Najdi villages. The municipality has illuminated its heritage village and developed the 10-metre circular Al-Marqab watchtower on Al-Marqab mountain as a visitor spot.'],
+      history: [
+        'Al-Jiwa was the land of the Abs tribe before Islam, and Thamudic writing on the rocks is older still. The poets Imru\' al-Qais and Zuhayr name the place, and Antarah ibn Shaddad begins one of the most famous Arabic poems by asking the house of his beloved Ablah in Al-Jiwa to speak to him.',
+        'In later centuries farmers grew dates and grain by the springs that gave the town its name, uyun. Many men of the area joined the Uqaylat, the caravan traders of Qassim, and went far away to buy and sell.',
+        'The town served the north-western parts of Al-Qassim and represents the large markets typical of major Najdi villages. The municipality has illuminated its heritage village and developed the 10-metre circular Al-Marqab watchtower on Al-Marqab mountain as a visitor spot.'
+      ],
       religious: null,
       highlights: ['6,000 m² heritage village', '50-shop Souq Al-Majlis, Monday market', '1860 mosque with 16.68 m minaret', 'Al-Marqab watchtower (10 m, circular)', 'Thamudic inscriptions'],
       hours: { summary: 'Check locally — hours vary', details: [], note: 'Opening times were not confirmed; confirm with the local municipality or VisitSaudi before travelling.' },
@@ -3009,7 +3016,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.2276, 43.1064], wiki: 'https://en.wikipedia.org/wiki/Fayfa',
       tagline: 'Terraced coffee mountains with houses clinging to steep slopes.',
       overview: ['Fayfa rises to about 1,800 m above the hot Jazan plain. Stone houses dot steep terraces planted with coffee, bananas and fragrant herbs. More than 500 traditional cylindrical stone houses and defensive towers survive across the mountain, among the best-preserved examples of this circular highland building style in Jazan. The Fayfa Heritage Museum displays close to 2,000 local traditional items, while the old stone Suq Al-Nufay\'ah is one of the oldest mountain markets in the area. Al-Abseyyah, the highest peak in the Fayfa range, overlooks the mountain\'s terraced settlements, and the village of Al-Jaw\'ah sits on one of its steepest terraced slopes.'],
-      history: ['The Khawlani coffee grown here is a traditional heritage crop and was inscribed on UNESCO\'s Intangible Cultural Heritage list in 2022. Fayfa\'s distinctive circular stone houses and forts, built for defence on this steep and historically fragmented mountain, long predate that recognition.'],
+      history: [
+        'Nobody knows when the first farmers climbed this mountain. Generation after generation carried stones and earth to build the terraces, which hold back the rain and keep the soil from sliding down.',
+        'About twenty tribes and clans share the mountain, each with its own slopes and its own sheikh. They trace themselves to Khawlan ibn Amir, from whom the coffee has its name. Their language still keeps words and forms that have been lost elsewhere in Arabia.',
+        'The steep paths kept strangers out for centuries. The area came into the Saudi state with the rest of Jazan around 1930, but for a long time everything still had to be carried up on foot or by donkey, until roads were cut into the mountain.',
+        'The Khawlani coffee grown here is a traditional heritage crop and was inscribed on UNESCO\'s Intangible Cultural Heritage list in 2022. Fayfa\'s distinctive circular stone houses and forts, built for defence on this steep and historically fragmented mountain, long predate that recognition.'
+      ],
       religious: null,
       highlights: ['Coffee farms', 'Terraces', 'Mountain views', '500+ cylindrical stone houses and towers', 'Fayfa Heritage Museum (~2,000 items)', 'Al-Abseyyah, the range\'s highest peak'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -6058,7 +6070,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.0641, 43.6512],
       tagline: 'A restored walled mud village on Wadi Al-Rummah, with a circular Najdi mosque.',
       overview: ['Al-Khabra Historical Village sits on the north side of Wadi Al-Rummah, about 60–70 km south-west of Buraidah. It takes its name from rainwater that overflowed from the wadi into a marsh (khabra). The walled village covers roughly 80,000 m² and includes around 400 mud houses, four gates and a distinctive circular Najdi-style mosque. Its central Al-Majlis Market, with about 52–59 mud shops, once hosted a weekly Friday market.'],
-      history: ['Founded in 1115 AH (1703) as a fortress settlement; its mud houses were later damaged by floods and restored, with support from the Qassim Province Municipality.'],
+      history: [
+        'The place had names already before Islam, such as Khabra al-Sidr. Around 1601 the Al Afaliq family settled here, and it was called Khabra al-Afaliq after them. The walled town dates from 1115 AH (1703).',
+        'It lived from its wheat, called ma\'iyyah, and from the market, where people of the villages and Bedouin met every Friday. Two walls protected it. In 1817, after the siege of Ar Rass, the army of Ibrahim Pasha took it on the march to Diriyah.',
+        'Water, which had given the town its life and its name, also ended it: floods ruined many of the mud houses about forty years ago, and the people moved to new Al-Khabra. The municipality and the tourism commission have since restored the market square, the mosque and part of the houses.'
+      ],
       religious: null,
       highlights: ['80,000 m² walled town, c. 400 mud houses, 4 gates', 'Circular Al-Khabra Mosque', 'Al-Majlis Market (52–59 shops)', 'Riyadh Al-Khabra Dates Festival (seasonal)'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -6085,7 +6101,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.5509, 43.5953],
       tagline: 'A precariously perched boulder tied to the legendary poet Antarah ibn Shaddad.',
       overview: ['Sakhrat Antarah is a precariously balanced boulder in Ghaf Al-Jiwa, part of Uyun Al-Jiwa Governorate, less than 30 km north-west of Buraidah. Local tradition holds it as the place where the pre-Islamic knight-poet Antarah ibn Shaddad met his beloved Ablah, giving it the nickname "Lover\'s Rock". The nearby Hussat al-Nasslah rock formation (also known as Hasat Al-Nasla) carries Thamudic inscriptions and rock art dated to between the 2nd century BCE and the 2nd century CE. Also in Ghaf Al-Jiwa is Antarah\'s Horse Hitching Site, a rock feature traditionally said to be where Antarah tied his horse.'],
-      history: ['Restored and preserved in 2019 by the former Saudi Commission for Tourism and National Heritage, including conservation of its inscriptions. Touching the rock is now prohibited to protect it.'],
+      history: [
+        'Antarah ibn Shaddad lived in the 6th century. His father was a chief of the Abs, his mother an Ethiopian slave called Zabibah, and so he was at first treated as a slave himself. The story tells that when raiders carried off the tribe\'s camels his father called on him to fight and gave him his freedom.',
+        'He loved his cousin Ablah, whose family did not want him, and he sang of her in between the battles. His long ode is one of the Mu\'allaqat, the great poems of the Arabs before Islam. In later centuries storytellers made him the hero of a huge popular romance.',
+        'No document proves that he met Ablah at this rock; it is a tradition of the people of Al-Jiwa, who live in the land his poem names.',
+        'Restored and preserved in 2019 by the former Saudi Commission for Tourism and National Heritage, including conservation of its inscriptions. Touching the rock is now prohibited to protect it.'
+      ],
       religious: null,
       highlights: ['Legendary "Lover\'s Rock"', 'Thamudic inscriptions (2nd c. BCE – 2nd c. CE)', "Antarah's Horse Hitching Site", 'Restored heritage site'],
       hours: { summary: 'Open at all times', details: [], note: 'Do not touch the rock — it is protected.' },
@@ -6345,7 +6366,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [26.5346, 44.0134],
       tagline: 'The site of an 1907 battle fought during the Saudi unification of Qassim.',
       overview: ['Al-Tarafiyah is the site of a historic battle fought in 1325 AH (1907 CE), during the period when Abdulaziz Al Saud and his rivals in the Al Rashid dynasty contested control of Al-Qassim as part of the wider Saudi unification campaigns.'],
-      history: ['Part of the string of early 20th-century battles across Najd and Qassim between Al Saud and Al Rashid forces that shaped the eventual unification of Saudi Arabia.'],
+      history: [
+        'After the death of Ibn Rashid in 1906 Qassim was in the hands of King Abdulaziz, but not all its leaders were content. His men caught a messenger with letters in which Muhammad Aba al-Khail, the emir of Buraidah, offered help to Sultan ibn Rashid of Hail. The king entered Buraidah and accepted a new oath of loyalty.',
+        'The emir broke his word again. He joined Ibn Rashid and Faisal al-Duwaish, chief of the Mutayr, and tried to win over the emir of Unaizah as well, who refused. The Utaybah tribe fought on the king\'s side.',
+        'The armies met at Al-Tarafiyah in Sha\'ban 1325 AH, on 24 September 1907 by the date usually given. King Abdulaziz won, and Sultan withdrew to Hail, where he was killed a few months later. The next year Buraidah itself came firmly under the king\'s rule.'
+      ],
       religious: null,
       highlights: ['1907 battle site', 'Saudi unification history'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8018,7 +8043,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.1359, 42.4454],
       tagline: 'A ruined Red Sea port city that minted its own Abbasid-era "Athari Dinar".',
       overview: ['Athar was a port city on the Red Sea coast of Sabya Governorate, significant enough during the Abbasid period to mint its own gold coinage, known as the "Athari Dinar" — a rare case of a provincial Arabian port striking its own currency. Only ruins remain today, but the site is an important marker of Jazan\'s long history as a Red Sea trading coast linking Arabia to the Horn of Africa and the wider Indian Ocean.'],
-      history: ['Athar\'s prominence is tied to the Abbasid Caliphate\'s (750–1258 CE) trade networks along the Red Sea; its own minted dinar is cited by historians as evidence of the port\'s commercial weight in that period.'],
+      history: [
+        'The town was there before Islam, and its market was one of the well-known markets of Arabia. It lay on the coast road from Yemen to Makkah, so pilgrims and merchants passed through it every year.',
+        'From the middle of the 9th century the Banu Tarf family ruled here. Their gold dinars carry the name of the mint, Aththar; one was struck in 310 AH (922) in the name of the emir al-Qasim ibn Ali, another is dated 391 AH (1001).',
+        'In the 10th century Sulayman ibn Tarf joined the district of Athar in the north with that of Hakam in the south. The whole land was called the Mikhlaf al-Sulaymani after him, the old name of the Jazan region, and Athar was its first capital.',
+        'Then the town declined. Some date its end to the 10th century, but coins and texts show that the Banu Tarf still ruled into the 11th. Other places took over its trade, and the sand covered the ruins.'
+      ],
       religious: null,
       highlights: ['Ruins of a historic Red Sea port city', 'Site associated with the Abbasid-era "Athari Dinar" coinage'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8065,7 +8095,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [16.9665, 42.8296],
       tagline: 'An 1832 mosque with 18 domes — one of Saudi Arabia\'s oldest multi-domed mosques.',
       overview: ['Al-Qubab Mosque ("Mosque of the Domes"), built in 1832 CE (1248 AH) in Abu \'Arish, is topped by 18 domes, making it one of the oldest and most distinctive multi-domed mosques in Saudi Arabia. Its architecture, closer to Red Sea/Ottoman domed-mosque styles than the flat-roofed mosques typical further inland, reflects Abu \'Arish\'s historic role as a Tihama coastal-plain trading and administrative centre.'],
-      history: ['Abu \'Arish served for periods as the capital of the Mikhlaf Al-Sulaimani region and later as an Idrisid and Ottoman administrative centre, which is reflected in the domed, more maritime-influenced style of this mosque compared with highland Saudi mosques.'],
+      history: [
+        'Abu Arish has been known since the 11th century. From the 18th century it was the seat of the Al Khayrat sharifs, who ruled the Tihama.',
+        'Sharif Hamud ibn Muhammad, called Abu Mismar, who joined the first Saudi state, began the mosque. He died in 1818 before it was ready, and later sharifs of the family finished it; the date 1248 AH (1832) belongs to that time.',
+        'It was built of brick and gypsum, with three rows of six domes resting on round arches. After the Two Holy Mosques it is counted as the third oldest mosque with many domes in Saudi Arabia. It is also called Al-Ayn Mosque.',
+        'Abu \'Arish served for periods as the capital of the Mikhlaf Al-Sulaimani region and later as an Idrisid and Ottoman administrative centre, which is reflected in the domed, more maritime-influenced style of this mosque compared with highland Saudi mosques.'
+      ],
       religious: ['The mosque remains a functioning place of worship; non-Muslim visitors should view respectfully from outside prayer times.'],
       highlights: ['18 domes — a rare multi-domed mosque for the region', 'Built 1832 CE (1248 AH)'],
       hours: { summary: 'Open for prayer times; exterior viewable anytime', details: [], note: '' },
@@ -8261,7 +8296,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.839581, 41.319035],
       tagline: 'A pair of granite mountains with boulder-built villages, cave dwellings and rock art.',
       overview: ['Jabal Shada Al-A\'la ("Upper Shada") is a protected granite mountain rising above the Tihama. Its villages have homes built beneath giant boulders, surrounded by terraces of coffee, figs and herbs, and the mountain preserves ancient cave dwellings and rock inscriptions. Its lower sister peak, Jabal Shada Al-Asfal ("Lower Shada"), nearby, shows a similar record of old rock art and historic settlement on its slopes.'],
-      history: ['The mountain has long been farmed by local communities and was declared a protected area for its biodiversity; cave settlement and rock art on both peaks point to a much older history of habitation in this part of the Sarawat range.'],
+      history: [
+        'The granite here has weathered into huge round boulders with hollows beneath them. People needed only to close the open side with a wall of stones to have a house, and some of these cave houses were lived in for thousands of years.',
+        'In the caves there are drawings and inscriptions in Thamudic and South Arabian letters, some put at about 3,000 years old. On the upper mountain there is also a very old place of prayer of only nine square metres.',
+        'The villages built terraces and grew Shadawi coffee, and women painted the rooms with patterns. The upper mountain has been a nature reserve since the early 2000s for its rare plants and animals; the Arabian leopard was once at home here.'
+      ],
       religious: null,
       highlights: ['Boulder houses', 'Cave dwellings and rock inscriptions', 'Terraced farms', 'Panoramic views', 'Twin peaks: Shada Al-A\'la and Shada Al-Asfal'],
       hours: { summary: 'Daytime', details: [], note: 'Steep mountain roads.' },
@@ -8523,8 +8562,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Unlike the grander Nassif House, it was restored specifically as a "living house" museum, with rooms arranged to show how a middle-class Jeddah merchant family actually lived, cooked, stored goods and received guests a century or more ago.'
       ],
       history: [
-        'Local tradition places parts of the structure at around 400 years old, among the oldest domestic buildings still standing in Al-Balad, reflecting the district\'s long history as a merchant quarter serving pilgrims and traders arriving by sea.',
+        'The Historic Jeddah programme gives 1613 as the year when the house was built; the family itself speaks of about 350 to 400 years. The arches inside are rare in the houses of the town and recall those of the Al-Mimar Mosque.',
         'The Matbouli family used the house as both home and a base for their trading business, typical of Jeddah\'s merchant class, who combined ground-floor storage and shopfronts with upper-floor family quarters cooled by the rawasheen.',
+        'The family dealt in spices and grain, and in the 20th century also in the first radios and refrigerators. Important guests were received in the diwan, the large sitting room.',
+        'Later the rooms were let to tenants, and then the house stood closed for some twenty years. The heirs restored it and opened it as a private museum with furniture, gramophones and household things of old Jeddah.',
         'It was converted into a small heritage museum as part of efforts to preserve Al-Balad\'s residential architecture ahead of the district\'s 2014 UNESCO World Heritage inscription.'
       ],
       highlights: ['Room-by-room reconstruction of 19th–20th century Hijazi domestic life', 'Original carved wooden rawasheen and ceilings', 'Traditional kitchen and storage room displays', 'One of the oldest house structures in Al-Balad'],
@@ -8569,8 +8610,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The cemetery has long served as Jeddah\'s main burial ground and contains graves spanning many centuries of the city\'s history, though the specific "Eve\'s grave" tradition is treated by most Islamic scholars as folklore rather than historical fact.'
       ],
       history: [
-        'Travellers and pilgrims passing through Jeddah on the way to Makkah recorded the Eve-grave legend for centuries, making the cemetery a well-known curiosity in historical accounts of the city, even as religious authorities long disputed the claim.',
-        'Saudi authorities closed the site to general sightseeing in the 1970s, out of concern that visits encouraged grave-veneration practices inconsistent with mainstream Islamic teaching, and it has remained a working, access-restricted cemetery rather than a tourist attraction since.'
+        'Early historians such as al-Tabari and al-Masudi already report the tradition that Eve was buried in Jeddah. The traveller Ibn Jubayr, who came in the 1180s, saw an old, high dome that was said to mark the place where she had stayed. Writers of the 13th century speak plainly of her tomb.',
+        'In 1853 the English explorer Richard Burton paced out the monument and drew a plan of it: two low walls well over a hundred metres long, laid out like a reclining figure, with a small dome in the middle. Photographs show it until the 1920s.',
+        'In 1928 Prince Faisal, viceroy of the Hijaz and later king, had the structure removed, because people prayed at it. In 1975 the spot was covered with concrete.',
+        'Scholars stress that there is no reliable evidence for the grave. The cemetery is still used, and its graves are plain and simple.'
       ],
       religious: ['The cemetery is treated with the same respect as any Muslim burial ground; seeking blessings from a specific grave is discouraged in mainstream Islamic teaching, which is part of why public sightseeing access has long been restricted.'],
       highlights: ['One of Jeddah\'s oldest and largest historic cemeteries', 'Centuries-old local tradition about the city\'s name', 'A window into Jeddah\'s own folk history'],
@@ -8614,7 +8657,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Souq Al-Alawi\'s narrow covered lanes are lined with century-old shopfronts selling spices, incense, perfumes, textiles and gold, much as they have for generations of pilgrims stocking up before or after their journey.'
       ],
       history: [
-        'Jeddah\'s city wall, pierced by several named gates including Bab Makkah and the sea gate Bab Al-Bunt, protected the port town for centuries until it was demolished in 1947 as the city outgrew its old boundaries; the gates themselves were later marked and partly reconstructed as heritage landmarks on their original sites.',
+        'In the early 16th century Portuguese warships entered the Red Sea, and the Mamluks had Jeddah fortified with a wall in great haste, using forced labour. In 1517 the town beat off a Portuguese fleet. The Ottomans, who took over in the same year, renewed the wall in 1525 in stone, with six towers and six gates.',
+        'Bab Makkah was the gate to the east. Through it pilgrims set out for the holy city, and Bedouin came in to sell animals, wood and butter. The market outside is still called Souq al-Badu, the market of the Bedouin.',
+        'In 1947, when water was brought to Jeddah from Wadi Fatimah and the town could grow, the wall was taken down. The gate you see is a modern copy, a little south of the old place.',
         'Souq Al-Alawi grew up just inside Bab Makkah precisely because of this gate traffic, becoming the commercial heart of Al-Balad, where merchant families — including those who built houses like Nassif House nearby — made their fortunes trading with arriving ships and caravans.'
       ],
       highlights: ['Bab Makkah gate marking the old city wall line', 'Centuries-old spice, incense and perfume stalls', 'Gold and textile shops in Souq Al-Alawi', 'Direct link to Al-Balad\'s historic caravan routes'],
@@ -8768,7 +8813,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Taif\'s position in the well-watered highlands south-east of Makkah made water management a priority from the earliest Islamic period, when the region\'s fruit and grape orchards were already renowned; dams like Saysad allowed this agriculture to be sustained and expanded.',
-        'The dam\'s survival, together with its inscription, has made it a key reference point for scholars studying the development of Arabic epigraphy and Umayyad-era public works.'
+        'The inscription has six lines. It says that the dam belongs to Mu\'awiyah, servant of God and Commander of the Believers, that Abdullah ibn Sakhr built it with God\'s permission in the year 58, and it asks God to forgive the caliph and help him. The writer signs his name: Amr ibn Habbab.',
+        'It is precious for the history of Arabic writing, because several letters already have their dots. This proves that dots were in use less than fifty years after the Prophet ﷺ.',
+        'The dam itself is small, 58 metres long, 4 metres thick and 8.5 metres high. About 70 old dams are counted around Taif, of which some 20 still stand. They are on Saudi Arabia\'s tentative list for UNESCO.'
       ],
       highlights: ['Kufic inscription dated to 58 AH (677–678 CE)', 'One of the oldest dated Islamic dams in Arabia', 'Set within Saysad National Park\'s forested valley'],
       hours: { summary: 'Daylight hours, within the national park', details: [], note: 'Park may charge a small entry fee.' },
@@ -8963,7 +9010,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its remains today are an archaeological site rather than a working market, but they mark a location central to the commercial and cultural life of Arabia before Islam.'
       ],
       history: [
-        'Majannah, Okaz and Dhul-Majaz together formed a circuit of seasonal fairs that pilgrims and traders moved between on their way to Makkah, combining commerce with poetry contests and tribal diplomacy in the era before Islam.',
+        'The market lay in the land of the Kinanah tribe, about 30 km north-west of Makkah. It opened when Okaz closed, on the 20th of Dhu al-Qi\'dah, and lasted until the end of the month. Then the people moved on to Dhu al-Majaz near Arafat and from there to the Hajj.',
+        'In the sacred months fighting was forbidden, so enemies could trade side by side. It was smaller than Okaz, but here too there were speeches, poems and contests as well as goods.',
+        'The Prophet ﷺ came to these markets in the years before the Hijrah and went from tribe to tribe to call them to Islam.',
         'These markets continued for a time into the early Islamic period before declining, and their sites were later identified and studied as part of Saudi Arabia\'s wider effort to document the pre-Islamic cultural landscape around Makkah.'
       ],
       highlights: ['One of Arabia\'s three great pre-Islamic seasonal markets', 'Part of the historic Okaz–Majannah–Dhul-Majaz trade and poetry circuit', 'Archaeological remains near the Makkah pilgrim roads'],
@@ -9005,8 +9054,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'According to historical accounts, the Prophet Muhammad ﷺ traded here on behalf of Khadijah bint Khuwaylid before his prophethood, giving the site a direct personal connection to his life before Islam.'
       ],
       history: [
+        'The market was held every year in Rajab, one of the sacred months, for eight days. It lay in the land of the Azd tribe, six days\' journey from Makkah on the way to Yemen.',
         'As one of Tihamah\'s key commercial hubs, Suq Hubashah drew merchants and tribes from across southern Arabia and the Red Sea coast for seasonal trade in goods, livestock and craft products.',
-        'Its decline followed the same broad pattern as other pre-Islamic seasonal markets once trade routes and political structures shifted in the early Islamic centuries, leaving the site as an important archaeological and historical landmark today.'
+        'It outlived all the other great fairs of old Arabia. For generations the governor of Makkah sent troops each year to keep the peace. In 197 AH (812–813) tribesmen killed the officer he had sent, and on the advice of the scholars of Makkah the governor had the market destroyed.',
+        'Its place was then forgotten. Researchers looked for it for more than forty years, until a team of the King Abdulaziz Foundation (Darah) and the Heritage Commission announced in February 2023 that they had found it on the southern bank of Wadi Qanuna.'
       ],
       religious: ['The tradition that the Prophet ﷺ traded at Suq Hubashah before his mission gives the market a place in the broader story of his early life as a respected merchant known as Al-Amin ("the trustworthy").'],
       highlights: ['Tihamah\'s largest pre-Islamic market site', 'Traditional link to the Prophet\'s ﷺ pre-prophetic trading journeys', 'Part of Arabia\'s historic seasonal-fair network'],
@@ -9512,8 +9563,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The visit is remembered above all for a reported miracle: finding Umm Ma\'bad\'s goat too poor to give milk, the Prophet ﷺ is said to have blessed it, after which it produced milk abundantly enough for the whole party to drink their fill — an episode widely recounted in Seerah literature.'
       ],
       history: [
-        'Umm Ma\'bad\'s hospitality toward the small party of travellers, given without knowing who they were, is remembered as an example of the Bedouin hospitality the Prophet ﷺ encountered during his most dangerous journey, undertaken while being pursued by the Quraysh of Makkah.',
-        'Her own later description of the Prophet\'s ﷺ appearance and manner, recorded in early biographical sources, is one of the most detailed physical descriptions of him to survive from someone who met him at this stage of his life.'
+        'Her name was Atikah bint Khalid, of the Khuza\'ah tribe, and she used to give food and drink to travellers from her tent about 130 km from Makkah. In September 622 four men stopped here: the Prophet ﷺ, Abu Bakr, his freedman Amir ibn Fuhayrah and their guide Abdullah ibn Urayqit.',
+        'It was a year of drought and she had nothing to sell them. In a corner stood a ewe too weak to follow the flock. The Prophet ﷺ asked her leave to milk it, spoke the name of God, and the milk filled a large vessel. He gave it to her first, then to his companions, and drank last himself. Then he filled the vessel again for her and went on.',
+        'In the evening her husband came home and was astonished. She described the visitor to him in words that Muslims have learned by heart ever since. He knew at once that this was the man whom Quraysh were looking for. Both of them later became Muslims.'
       ],
       religious: ['The episode of Umm Ma\'bad\'s goat is one of the most frequently retold miracle narratives of the Hijrah, and the site is visited as a tangible connection to this pivotal journey in Islamic history.'],
       highlights: ['Traditional site of the Hijrah-era milk miracle', 'Associated with Umm Ma\'bad\'s detailed description of the Prophet ﷺ', 'A landmark of the historic Makkah-to-Madinah migration route'],
@@ -10792,8 +10844,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Just below the hill is a shallow cave known locally as "Ghar Qais wa Layla" (the cave of Qais and Layla), said in local tradition to be where the two once met. The story later became one of the most retold tragic love tales in Arabic and Persian literature.',
       ],
       history: [
-        'Qais ibn al-Mulawwah was a real Udhri poet of the Banu Aamir tribe, remembered for composing verses about a love that was never allowed to be fulfilled; over the centuries his story was embellished into the legend of "Layla and Majnun", retold across Arabic, Persian, Turkish and Urdu poetry.',
-        'Al-Aflaj, in the historic Najd region south of Riyadh, is one of several places in Arabia that popular tradition links to the couple, and the hill and cave have become a modest local landmark for visitors interested in the legend rather than a formally excavated or managed site.',
+        'Qays ibn al-Mulawwah belonged to the Banu Amir and lived in the 7th century under the first Umayyads. The story says that he and his cousin Layla herded animals together here as children and fell in love. He made poems about her, and because everyone now spoke of them, her father refused him and married her to another man.',
+        'Qays wandered in the desert, and people called him Majnun, the madman. In one of his most famous poems he tells how he wept when he saw Mount Tawbad again and how the mountain seemed to answer him.',
+        'How much of this really happened is uncertain. In 1188 the Persian poet Nizami made it into a great romance, and from there it passed into Turkish, Urdu and many other languages. The town of Layla nearby is popularly connected with her name.',
+        'Al-Aflaj, in the historic Najd region south of Riyadh, is one of several places in Arabia that popular tradition links to the couple, and the hill and cave have become a modest local landmark for visitors interested in the legend rather than a formally excavated or managed site.'
       ],
       religious: null,
       highlights: ['Jabal Al-Tawbad\'s rocky outcrop', 'Ghar Qais wa Layla (the "cave of Qais and Layla")', 'Desert views over Al-Ghayl', 'A living piece of Arabian literary folklore'],
@@ -10815,8 +10869,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'A short distance south-east of the springs lies Qusairat \'Ad, a weathered archaeological site estimated at around 2,800–3,000 years old and broadly contemporary with the Al-Faw civilisation further south — evidence that the oasis has drawn settlers for millennia.',
       ],
       history: [
-        'Underground "qanat"-style channels like Al-Qaraz are an old Arabian engineering tradition for tapping shallow groundwater without pumps, letting water flow by gravity to fields and palm groves far from the source.',
         'Oral and written Najdi tradition ties Al-Aflaj\'s springs to the oasis\'s long settlement history, while Qusairat \'Ad\'s ruins point to occupation here since at least the early first millennium BCE.',
+        'Underground "qanat"-style channels like Al-Qaraz are an old Arabian engineering tradition for tapping shallow groundwater without pumps, letting water flow by gravity to fields and palm groves far from the source.',
+        'The water came from deep lakes near Layla, sinkholes in the gypsum. When the American geologist Tom Barger swam here in 1940, one of them was over a kilometre long and 26 metres deep. A holiday hotel was later built beside them.',
+        'In the second half of the 20th century the water sank. By 1986 only four lakes remained, in 1989 only two still held much water, and today the basins are dry. They show how fast an ancient source can be lost.'
       ],
       religious: null,
       highlights: ['Natural springs and the Al-Qaraz channel network', 'Palm gardens fed by the historic waterways', 'Qusairat \'Ad archaeological ruins nearby', 'A living example of pre-modern Arabian irrigation'],
@@ -11015,7 +11071,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Al Dawadmi sits roughly midway on the historic road between Riyadh and Makkah, and the king\'s decision to build a palace here in the early years of the unified kingdom underlined the town\'s strategic importance.',
-        'The palace is one of relatively few surviving examples of King Abdulaziz-era royal architecture outside Riyadh, built in the same mud-brick, fortified-tower style used across Najd at the time.',
+        'The king came in person in the summer of 1931, chose the place and laid down the size. The builders who had worked on his palace in Riyadh were sent here, and some 120 men, all of them Saudis, took part. A lorry brought the material that could not be found nearby. The work lasted a little over a year.',
+        'In those years the journey from Riyadh to Makkah took days. The king rested here on the way, received the people of the area and dealt with their affairs, and the palace was one of the seats of government in the region. It has been restored as a museum.',
+        'The palace is one of relatively few surviving examples of King Abdulaziz-era royal architecture outside Riyadh, built in the same mud-brick, fortified-tower style used across Najd at the time.'
       ],
       religious: null,
       highlights: ['Four corner defence towers', 'Traditional Najdi mud-brick construction', 'Royal courtyards and living quarters', 'One of the earliest surviving royal palaces outside Riyadh'],
@@ -11076,15 +11134,16 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.3482, 44.5187], wiki: '',
       tagline: 'A rare Stone Age site where thousands of ancient tools, up to 300,000 years old, have been found.',
       overview: [
-        'Safaqah, south-east of Al Dawadmi, is one of Saudi Arabia\'s most significant Paleolithic sites, where archaeologists have recovered thousands of stone tools estimated at roughly 250,000–300,000 years old.',
+        'Safaqah, south-east of Al Dawadmi, is one of Saudi Arabia\'s most significant Paleolithic sites, where archaeologists have recovered thousands of stone tools estimated at roughly 190,000–240,000 years old.',
         'The sheer density of worked stone found here makes Safaqah an important reference point for understanding early human and hominin activity in the Arabian interior, long before the peninsula\'s historic civilisations.',
       ],
       history: [
-        'Discoveries like Safaqah have reshaped understanding of how early humans moved through and used the Arabian Peninsula during wetter climatic periods, when its deserts were greener and more habitable.',
-        'The site remains of active interest to archaeologists studying the Arabian Stone Age, and finds from it have been referenced in regional studies of early human dispersal.',
+        'People came here for the rock. A high ridge of hard volcanic stone runs through the land, and beside it early humans struck off large flakes and shaped them into hand axes and cleavers. Nearly a million pieces are thought to lie on the surface.',
+        'The American archaeologist Norman Whalen dug here in the 1980s and found more than 8,000 buried tools, but could not date them. From 2014 a team led by Eleanor Scerri opened his trench again. Their result, published in 2018, was a surprise: the makers lived here from about 240,000 to 190,000 years ago.',
+        'Tools of this kind had been made elsewhere for 1.5 million years, and this is the latest known place in south-west Asia. No bones have been found, so it is not certain who the people were; Homo erectus is possible. They followed rivers that have long since dried up, and they may have met the first members of our own species.'
       ],
       religious: null,
-      highlights: ['Thousands of recovered Stone Age tools', 'Dated to roughly 250,000–300,000 years ago', 'A key site for Arabian Paleolithic archaeology'],
+      highlights: ['Thousands of recovered Stone Age tools', 'Dated to roughly 190,000–240,000 years ago', 'A key site for Arabian Paleolithic archaeology'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'An archaeological area with no facilities, fencing or signage — avoid disturbing the ground.' },
       tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 230 km west of Riyadh to Al Dawadmi, then local roads south-east into the Safaqah area.', transport: 'A car is essential; local guidance is recommended as the site is unsignposted.' },
