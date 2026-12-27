@@ -8180,5 +8180,14 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/?curid=68238289"
   }
+ ],
+ "najran-regional-museum": [
+  {
+   "src": "assets/photos/najran-regional-museum/1.webp",
+   "thumb": "assets/photos/najran-regional-museum/1-sm.webp",
+   "credit": "Irshadpp",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/?curid=12392542"
+  }
  ]
 } });
