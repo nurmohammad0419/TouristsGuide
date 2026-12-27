@@ -1258,7 +1258,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.0469, 34.7131],
       tagline: 'NEOM\'s first completed luxury island, with a marina, yacht club and golf course.',
       overview: ['Sindalah is a small island about 5 km off the NEOM coast, developed as a luxury destination with an 86-berth marina, a yacht club, a par-70 golf course, 38 restaurants, and hotel rooms, villas and serviced apartments.'],
-      history: ['Unveiled to invited guests in October 2024 as the first completed region of NEOM; full public opening has been repeatedly delayed. Reuters was reported in June 2026 as saying that Red Sea Global will take over the island.'],
+      history: [
+        'Until a few years ago this was an uninhabited island of sand and reef, known to fishermen and divers. In December 2022 Crown Prince Mohammed bin Salman presented the plan for a holiday island for yachts, designed by the Italian studio of Luca Dini. It covers 840,000 square metres.',
+        'It was shown to invited guests on 27 October 2024 as the first finished part of NEOM. After that evening it did not open to the public. In June 2026 the head of Red Sea Global confirmed that his company would take over the island and examine what still has to be done.'
+      ],
       religious: null,
       highlights: ['Marina and yacht club', 'Golf course', 'Beach clubs and restaurants'],
       hours: { summary: 'Not open to the public at the last report we found (July 2026)', details: [], note: 'Check NEOM\'s official channels for current access before travelling.' },
@@ -1654,7 +1657,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.5842, 38.3516], wiki: 'https://en.wikipedia.org/wiki/Radwa_Mount',
       tagline: 'A dramatic 2,280 m range above Yanbu, site of a historic 1945 royal meeting.',
       overview: ['The Radwa Mountains rise north-east of Yanbu, reaching about 2,282 m, with striking rock formations, relatively abundant water for the region, and sweeping views over the Red Sea coast — among the most prominent ranges in Madinah Province.'],
-      history: ['In January 1945, King Abdulaziz Al Saud met King Farouk of Egypt near Radwa Bay in the shadow of these mountains; local accounts also point to a preserved clay oven from that visit as a small heritage marker.'],
+      history: [
+        'Radwa is the great landmark of this coast; sailors and caravans on the incense road and later pilgrims from Egypt steered by it. Arabs say of something weighty that it is "heavier than Radwa", and poets from Hassan ibn Thabit to al-Mutanabbi named it.',
+        'It lies in the land of the Juhaynah tribe, who keep bees in its valleys. Its gorges were also a place to hide: in the 8th century Muhammad al-Nafs al-Zakiyyah stayed here for a time before he rose against the caliph al-Mansur.',
+        'On 25 January 1945 King Farouk of Egypt landed in the bay below, and King Abdulaziz received him in a great camp at the foot of the mountain. They talked for several days, also about uniting the Arab countries. Two months later the Arab League was founded.'
+      ],
       religious: null,
       highlights: ['Dramatic peaks and rock formations', 'Red Sea coastal views', 'Site of the 1945 Abdulaziz–Farouk meeting'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -1892,7 +1899,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [22.901111, 41.138611], wiki: 'https://en.wikipedia.org/wiki/Al_Wahbah',
       tagline: 'The Middle East\'s largest volcanic crater, with a gleaming white salt floor.',
       overview: ['Al-Wahbah is a near-perfect volcanic crater roughly 2–3 km across and 250–380 m deep, with a gleaming white floor of sodium phosphate crystals — the largest volcanic crater in the Middle East, sitting at the edge of the Harrat Kishb volcanic field. A hiking trail leads down to the bottom.', 'In 2024, Al-Wahbah was recognised as one of the world\'s top 100 geological heritage sites, formal acknowledgement of its scientific significance alongside its dramatic appearance.'],
-      history: ['It is a maar crater, created by a violent steam explosion when rising magma met groundwater within the Harrat Kishb volcanic field. Local legend says it was formed by a meteorite.'],
+      history: [
+        'About 1.15 million years ago glowing magma met water near the surface, and the steam tore open the ground in a series of violent explosions. In the wall you can still see an older small volcano that was cut in two.',
+        'Because the crater is so round, people long thought that a meteorite had made it; geologists have shown that this is wrong. It is one of about 175 volcanoes in the Harrat Kishb.',
+        'The Bedouin tell it differently. The mountain Tamiyah fell in love with the mountain Qatan and pulled herself out of the earth to go to him, and the hole stayed behind. That is why the crater is also called Maqla Tamiyah. Old palm gardens halfway down show that people once farmed inside it.'
+      ],
       religious: null,
       highlights: ['Rim viewpoint', 'Hike to the salt floor', 'Camping under dark skies'],
       hours: { summary: 'Open at all times (daylight recommended)', details: [], note: 'No facilities at the rim — come prepared.' },
@@ -4727,7 +4738,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.5683, 46.6806],
       tagline: 'A lake, waterfall and cliffs in south Riyadh.',
       overview: ['Wadi Namar is a park beside a dam lake framed by limestone cliffs, with a walking track, a seasonal waterfall and picnic areas. It is popular with families in the evening.'],
-      history: ['Part of Riyadh\'s programme to turn valleys into green public spaces.'],
+      history: [
+        'Wadi Namar is one of the side valleys that bring rain from the Tuwaiq plateau down to Wadi Hanifa. Farms lay along it for centuries.',
+        'As part of the great plan to restore the valleys of Riyadh, the lake behind the Namar dam was given a promenade, more than 500 palms and a waterfall over the cliff. The park was opened in April 2012 by Prince Sattam ibn Abdulaziz, then governor of Riyadh.'
+      ],
       religious: null,
       highlights: ['Lake and dam', 'Waterfall (after rains)', 'Walking track'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -5131,7 +5145,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.3157, 49.5567],
       tagline: 'The oasis\'s regional museum, from prehistory to the modern Saudi era.',
       overview: ['Opened in 1987, Al-Ahsa National Museum traces the oasis\'s history from the prehistoric era through to the modern Saudi state, holding roughly 1,400 archaeological artefacts, historic documents, manuscripts and old coins.'],
-      history: ['Established as the region\'s main archaeological and historical museum, drawing on finds from sites across Al-Ahsa to tell the oasis\'s long settlement history.'],
+      history: [
+        'The museum belongs to the 1980s, when the state opened local museums near the great excavations; sources name 1983 or 1987 as its opening year. About 1,400 pieces are kept here, from stone tools to coins and manuscripts.',
+        'The story it tells begins more than 7,000 years ago. By the springs of the oasis people lived in huts of reed and palm, and some of their pottery was of the Ubaid kind known from southern Iraq. Later Al-Ahsa traded with Dilmun, the land of Bahrain, and lay on the caravan roads of the Gulf.',
+        'Its people were among the first outside Madinah to become Muslims, and the mosque of Jawatha was built here around 628. From the end of the 9th century the Qarmatians ruled from the oasis, and in 1077 the Uyunids overthrew them. In 2018 the whole oasis became a UNESCO World Heritage Site.'
+      ],
       religious: null,
       highlights: ['About 1,400 archaeological artefacts', 'Historic manuscripts and documents', 'Old coins', 'Prehistoric-to-modern timeline of Al-Ahsa'],
       hours: { summary: 'Typically daily, daytime (check current hours)', details: [], note: '' },
@@ -5545,7 +5563,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.4646, 48.4841],
       tagline: 'A well-known market for Bedouin Sadu weaving and desert handicrafts.',
       overview: ['Al-Nariyah\'s traditional market is known for Bedouin Sadu weaving, palm-leaf handicrafts, pure ghee and other traditional products of desert life, and is one of the governorate\'s leading cultural and tourism symbols.'],
-      history: ['A living market preserving Bedouin craft traditions, particularly the woven Sadu textiles historically produced by desert communities across northern Arabia.'],
+      history: [
+        'The town is young. Bedouin grazed their herds here until, around 1950, a pumping station was built for the Tapline, the great oil pipeline from the Gulf to the Mediterranean. People settled beside it for work, water and medical care.',
+        'The road along the pipeline became the way to Jordan, Syria and Kuwait. An-Nu\'ayriyah grew into the place where the desert people sold their animals and bought what they needed for the journey.',
+        'The heritage market itself is about forty years old and has 98 shops. In it women sell the sadu weaving of their tents. In spring, when the desert turns green, visitors come from the whole Gulf.'
+      ],
       religious: null,
       highlights: ['Bedouin Sadu weaving', 'Palm-leaf handicrafts', 'Traditional ghee and desert produce'],
       hours: { summary: 'Daily, daytime and evening', details: [], note: '' },
@@ -6040,7 +6062,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.6976, 42.4889],
       tagline: 'One of Saudi Arabia\'s largest dams, with the country\'s biggest reservoir by capacity.',
       overview: ['King Fahad Dam is a gravity dam on Wadi Bisha, about 35 km south of Bisha city. It stands roughly 103 m tall with a reservoir capacity of about 325 million m³ — the largest storage capacity of any dam in Saudi Arabia — supplying irrigation, flood control and municipal water.'],
-      history: ['Built 1986–1996/97; inaugurated in 1998. It was the country\'s tallest dam until Baysh Dam (106 m) was completed in 2009.'],
+      history: [
+        'Wadi Bisha is one of the longest valleys of Arabia. Since ancient times caravans between Yemen and Makkah rested in its palm groves, and one old road here is called the Path of the Elephant, after the army of Abrahah. Bisha is still known for its dates.',
+        'Floods brought life, but they also ran away unused, and the farmers pumped more and more water from the ground. So the ministry decided to build a dam in the granite hills south of the town.',
+        'Built 1986–1996/97; inaugurated in 1998. It was the country\'s tallest dam until Baysh Dam (106 m) was completed in 2009.',
+        'The lake behind it can be 18 km long. The dam is 507 metres long, and a plant beside it was built to clean drinking water for Bisha.'
+      ],
       religious: null,
       highlights: ['Large reservoir lake', 'Dam viewpoint', 'Surrounding Wadi Bisha farmland'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -6143,7 +6170,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.0891, 43.9669],
       tagline: 'A mock-castle heritage market built to commemorate Unaizah\'s historic 1970s souq.',
       overview: ['Al-Musawkaf Market, built in 1428 AH (c. 2007) on Al-Wahlan Avenue, commemorates an older Najdi market of the same name that functioned until the 1970s. Set in a mock-castle building covering about 5,000 m², it includes roughly 51 shops, a small museum and exhibition space, and hosts cultural events such as the Al-Hanaini Festival.'],
-      history: ['Named for an original market removed in 1394 AH; rebuilt as a heritage souq in 1428 AH.'],
+      history: [
+        'Unaizah was one of the great trading towns of Najd, and its old market stood here. Bedouin and caravan merchants met in it, and townspeople bought what came from the Gulf, Iraq and Makkah.',
+        'In 1394 AH (1974) the old market was pulled down for the modern town. In 1428 AH (2007) it was built again under its old name, in the traditional style, with shops, cafés, a small museum, and squares for auctions.',
+        'A corner with old buses recalls the station from which people once travelled. Antiques and old swords are still sold by auction.'
+      ],
       religious: null,
       highlights: ['Mock-castle market architecture', 'Small museum', 'Cultural festivals (e.g. Al-Hanaini Festival)'],
       hours: { summary: 'Evenings, typically', details: [], note: '' },
@@ -6740,7 +6771,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.8683, 44.2278],
       tagline: 'A historic 33-shop market dating to the 10th century AH.',
       overview: ['Souq Al-Majlis is a historic market in Al-Mithnab\'s old Al-Dirah quarter, with about 33 traditional mud shops dating back to the 10th century AH (around the 15th–16th century CE).'],
-      history: ['One of Al-Qassim\'s older documented markets, reflecting Al-Mithnab\'s role as a local trading centre over several centuries.'],
+      history: [
+        'Majlis means a place where people sit together, and the square was exactly that: people traded here, heard the news and settled their affairs. It lies just east of the Bahla fort, whose guards could watch over it.',
+        'The place is linked with the 16th-century town. The 33 mud shops around the square served as the market of Al-Mithnab for more than 150 years, until modern shops took their place.',
+        'The town restored the market and enlarged the heritage village around it in 2017. On Fridays an auction is held after the prayer, as in old times.'
+      ],
       religious: null,
       highlights: ['33 historic mud shops', '10th-century AH market'],
       hours: { summary: 'Daytime and evening', details: [], note: '' },
@@ -6757,7 +6792,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Bahla Palace (Qasr Bahla), dating to the 16th century, is a fortified mud palace in Al-Mithnab with five towers and three gates.',
         'Its adjoining mosque, also known as the Old Al-Dirah Grand Mosque, served as the Al-Dirah quarter\'s main Friday mosque.'
       ],
-      history: ['One of the older fortified palace complexes recorded in Al-Qassim, reflecting the defensive needs of 16th-century Najdi settlements.'],
+      history: [
+        'In the 16th century, when no ruler was strong enough to protect the villages of Najd, Al-Mithnab built this fort in the middle of its houses. In times of danger people could bring their families and stores inside the thick mud walls.',
+        'Its doors on the north-western side look towards the old mosque, with only an eight-metre-wide street between them, and the market stands to the east. So the three centres of the town, its fort, its mosque and its market, lay side by side.',
+        'Other old buildings nearby show how the town was run: the Ghailan house of 1812 served as the court, and the Ibn Dakhil school was opened in 1895 next to a small prison.'
+      ],
       religious: ['A historic mosque — dress and behave respectfully; avoid visiting during active prayer times unless praying.'],
       highlights: ['16th-century fortified palace, 5 towers, 3 gates', 'Old Al-Dirah Grand Mosque'],
       hours: { summary: 'Check locally; respect mosque prayer times', details: [], note: '' },
@@ -7438,7 +7477,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.49005, 41.97824],
       tagline: 'A hill east of Hail carved with prehistoric petroglyphs and Thamudic inscriptions.',
       overview: ['Jabal Yateeb is a sandstone hill east of Hail city bearing prehistoric rock engravings and Thamudic-script inscriptions, part of the wider constellation of rock-art sites that make Hail Province one of Arabia\'s richest regions for ancient petroglyphs.'],
-      history: ['Attributed broadly to the same prehistoric and Thamudic traditions documented more extensively at Jubbah and Shuwaymis.'],
+      history: [
+        'The archaeologist Dhaifallah al-Talhi counted 197 pictures on the rocks of this hill, about 40 km east of Hail. The oldest show human figures as large as life. Later ones show camels, ibex and hunting scenes.',
+        'Around the beginning of our era herdsmen and travellers wrote on the same rocks in Thamudic letters. Most of these texts are short: a name, a greeting, a prayer or a word of longing. They tell us what ordinary Arabs were called and what they wished for, centuries before Islam.',
+        'Attributed broadly to the same prehistoric and Thamudic traditions documented more extensively at Jubbah and Shuwaymis.'
+      ],
       religious: null,
       highlights: ['Prehistoric petroglyphs', 'Thamudic inscriptions'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7600,7 +7643,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.4745, 42.1241],
       tagline: 'A restored 18th-century mud mosque in Najdi style.',
       overview: ["Al-Jul'ud Historic Mosque is a mud-built mosque in Sumairah, constructed in 1175 AH (1761–62 CE) in traditional Najdi style and since restored, remaining a small but significant piece of the governorate's religious heritage."],
-      history: ['Built in 1175 AH (1761–62 CE), reflecting the mud-brick mosque architecture typical of pre-modern Najd.'], religious: ['An active, restored historic place of worship.'],
+      history: [
+        'Sumairah was a stop on the pilgrim road from Kufa to Makkah, later called Darb Zubaydah. Travellers found wells here, and long after the great days of the road the place remained a village on the way.',
+        'The mosque was built in 1175 AH (1761) of mud, stone and tamarisk wood in the old town. It was enlarged several times, once in 1371 AH (about 1952) at the expense of Saud ibn Abdulaziz, who became king soon afterwards.',
+        'It was among the first thirty mosques of the national project for historic mosques and was reopened around 2020. Since then it has had room for 129 people instead of 80.'
+      ], religious: ['An active, restored historic place of worship.'],
       highlights: ['18th-century Najdi mud-brick mosque', 'Restored structure'],
       hours: { summary: 'Open for prayer times', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -7965,7 +8012,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.8844, 43.7151],
       tagline: 'A restored seven-storey, 300-year-old mud watchtower.',
       overview: ['Kasbat Al-Midmar is a seven-storey mud-brick tower in the old quarter of Badr Al-Janub, north of Najran, dating back more than three centuries. Originally built to safeguard nearby farmland, it was once known as part of "Badr Palaces" and stands near the ruins of Al-Qasabah.'],
-      history: ['Restored and now maintained under Saudi Arabia\'s Heritage Commission (reported July 2025).'],
+      history: [
+        'Towers of this kind, called qasabah, stood in the middle of the villages of Najran. The village had to live from what grew in the valley, so a guard at the top watched the fields and warned of thieves and raiders.',
+        'Al-Midmar is more than 300 years old. It was built up of mud, layer upon layer, round and wide at the foot and narrower towards the top, which has kept its seven floors standing. Around it lie the remains of the old mud houses.',
+        'Restored and now maintained under Saudi Arabia\'s Heritage Commission (reported July 2025).'
+      ],
       religious: null,
       highlights: ['Seven-storey mud-brick tower', 'Historic farmland watchtower', 'Nearby Al-Qasabah ruins'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8041,7 +8092,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [20.0119, 41.4986],
       tagline: 'Two identical 400-year-old fortresses built by two brothers, just metres apart.',
       overview: ['The Twin Fortresses (Al-Akhawain, "The Two Brothers") stand in Al-Malad village south of Al-Bahah city, on the road toward Baljurashi, about 100 m above Wadi Al-Malad. Built roughly 400 years ago by two brothers for military observation and as food warehouses, the two towers are precisely equal in form, dimensions, height and interior design, separated by only about 120 cm. The site also hosted several historic inter-tribal peace agreements.', 'A small on-site heritage collection, locally known as the Al-Akhawayn Museum, displays regional archaeology and heritage items alongside the twin towers.'],
-      history: ['Dated to around four centuries ago; restored by the Saudi Heritage Commission.'],
+      history: [
+        'In the centuries before a strong state, tribes and villages of these mountains often fought each other. Almost every village had its towers; the oldest are put at about 600 years, and hundreds of them can still be seen.',
+        'Al-Malad stands on a rock beside the old road to Asir, a good place to see who was coming. According to tradition two brothers built the pair of towers about 400 years ago, exactly alike. Each belongs to a house and its courtyard.',
+        'Later, in quieter times, grain was stored in them. Most families have left the old village, but the towers have been restored.'
+      ],
       religious: null,
       highlights: ['Two identical stone towers, 120 cm apart', 'Al-Akhawayn Museum heritage collection', 'Site of historic tribal peace agreements', 'Valley viewpoint'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8068,7 +8123,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.8601, 41.5602],
       tagline: 'A century-old weekly market for honey, ghee, dates and antique copperware.',
       overview: ['The Saturday Market in Baljurashi Governorate dates back more than a century and is one of the most famous traditional markets in Al-Bahah Province. Vendors from across the region sell honey, ghee, fruit and vegetables, dates, basil and old copper utensils; Al-Bahah\'s wider honey trade (the region produces roughly 800 tonnes a year from about 125,000 hives) is celebrated annually at Al-Baha\'s International Honey Festival.', 'Dar Al-Souq, a historic commercial building in the same old market quarter, is a further reminder of Baljurashi\'s long history as a trading town.'],
-      history: ['One of the oldest continuously-run weekly markets in Al-Bahah Province.'], religious: null,
+      history: [
+        'Baljurashi is named after a branch of the Ghamid tribe. The market grew beside the old quarter Dar Al-Souq, "the place of the market", which was the centre of the southern Ghamid country.',
+        'Nobody knows how old it is; it is certainly more than a hundred years. Every place in the mountains had its own market day, so that traders could go from one to the next. On Saturday people from the highlands, the hot plain of Tihamah and the eastern desert met here and exchanged grain, honey, ghee and animals.',
+        'The market was more than trade: news was announced here, disputes between the tribes were settled and agreements made before many witnesses. In recent years the municipality has rebuilt it, keeping its old character.'
+      ], religious: null,
       highlights: ['Local honey and ghee', 'Antique copperware', 'Historic Dar Al-Souq building', 'Over a century of trading history'],
       hours: { summary: 'Weekly, traditionally Saturdays — confirm current day/hours locally', details: [], note: '' },
       tickets: { required: false, price: 'Free to browse', how: ['No booking.'], links: [] },
@@ -8492,6 +8551,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The well is described as a Nabataean-era rock-cut well serving the ancient settlement in the Al-Bad\' oasis, the area widely identified with ancient Madyan.',
+        'The oasis is much older than the well. Saudi and French archaeologists, who have worked here since 2017, uncovered a house from the end of the 4th millennium BC. In Nabataean and Roman times a town of about 26 hectares stood here on the caravan roads, and in 106 it came to the Roman Empire.',
+        'Arab geographers of the Middle Ages already speak of the well of Musa in Madyan. The German traveller Eduard Rüppell described the oasis in the 1820s and Richard Burton in 1878; Burton, however, looked for the true well near the coast.',
         'According to local accounts, its water turned brackish after it fell out of use, and it later came into the ownership of a man from Al-Bad\' named Al-Sa\'idani, which gave the well its present name.'
       ],
       religious: [
@@ -12594,6 +12655,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Watchtowers and perimeter walls were standard features of Najdi towns, including Diriyah before and during its time as capital of the first Saudi state (1727–1818), built to watch the palm groves and approaches along Wadi Hanifa and to defend against raids.',
+        'In 1758 Abdulaziz ibn Muhammad, the son of the first imam, had two walls with towers built around Diriyah, because the town was at war with its neighbours. Each quarter had a wall of its own as well.',
+        'Before the great attack of 1818 Imam Abdullah ibn Saud had the defences strengthened once more. From April to September the men of Diriyah held them against Ibrahim Pasha and his modern cannon. Then the town had to surrender, and he had its walls and houses destroyed.',
         'Much of Diriyah\'s original fortification has eroded or been built over as the town grew, making the surviving tower and wall sections rare physical reminders of the pre-restoration town.'
       ],
       religious: null,
@@ -12737,7 +12800,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: [
         'Dar Al-Rahmaniah, the Al-Rahmania Public Library, holds a rich collection of rare manuscripts and historic documents relating to Al-Ghat, some dating back roughly 450 years (around 1000 AH).'
       ],
-      history: ['The library preserves written records of Al-Ghat\'s history and scholarship stretching back centuries, making it a resource for researchers into Najdi local history.'],
+      history: [
+        'The library goes back to a man from Al-Ghat. Prince Abdulrahman ibn Ahmad al-Sudairi, born here in 1920, was governor of Al-Jouf from 1943 to 1990. In 1963 he founded the first public library of that region in Sakaka, and later the first public library for women in the kingdom.',
+        'In 1983 he set up a foundation to pay for them. He wished that his home town should have such a house too, and in 2003 his sons and daughters opened Dar Al-Rahmaniyah in Al-Ghat, with a section for men and one for women.',
+        'The library preserves written records of Al-Ghat\'s history and scholarship stretching back centuries, making it a resource for researchers into Najdi local history.'
+      ],
       religious: null,
       highlights: ['Manuscripts and documents nearly 450 years old', 'Records of Al-Ghat\'s local history'],
       hours: { summary: 'Check locally for current opening times', details: [], note: 'A cultural library and research resource rather than a staffed tourist site.' },
@@ -14182,7 +14249,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The cliffs are made of ancient Precambrian granite, cut by water over a very long time into a narrow gorge.',
-        'The valley lies in the historical land of Madyan (Midian), and today it falls within the NEOM development zone.'
+        'The valley lies in the historical land of Madyan (Midian), and today it falls within the NEOM development zone.',
+        'Few travellers came here. Richard Burton, who searched Madyan for gold for the ruler of Egypt, described in January 1878 the blue wall of the "Mountain of the Good Name" on the horizon and later sailed past it. There was no road, so the valley stayed the land of a few Bedouin families with their goats and palms.'
       ],
       religious: [
         'Local tradition associates the valley with Prophet Musa (Moses) and his years in Madyan after leaving Egypt (Qur\'an, Al-Qasas 28:22–28). Some traditions also connect its springs and palms with the oasis of Elim mentioned in the Bible. These links are traditional and not confirmed historically.'
