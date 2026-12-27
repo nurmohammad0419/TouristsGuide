@@ -770,7 +770,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2832, 42.3976], wiki: 'https://en.wikipedia.org/wiki/Jabal_Sawda',
       tagline: 'The roof of Saudi Arabia — misty juniper forests at 3,000 m.',
       overview: ['Al-Soudah is a highland area near Abha including Jabal Sawda, the highest peak in the country. Cool temperatures, clouds and juniper forests make it a summer favourite.'],
-      history: ['Traditional villages here practise terraced farming. The area is being developed by Soudah Development as a mountain destination.'],
+      history: [
+        'The name goes back to the Arabic word for black. The mountain farmers built stone houses and terraces here, kept bees and sheep, and carried their goods down old caravan paths to Rijal Almaa and the coast.',
+        'The steep edge of the mountains also protected them. In the 19th century the emirs of Asir fought the Ottoman and Egyptian armies in these highlands.',
+        'In the 20th century a national park and a cable car made Soudah a summer resort. In 2021 a state company was founded for its development, and in September 2023 the Soudah Peaks project was announced.'
+      ],
       religious: null,
       highlights: ['Cable car', 'Juniper forests', 'Cloud views', 'Picnic areas'],
       hours: { summary: 'Open at all times; cable car seasonal', details: [], note: '' },
@@ -1027,7 +1031,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Jabal Maqla is a mountain in the Jabal al-Lawz range of north-western Tabuk Province, notable for the dark, scorched-looking colouring of its upper slopes.',
         'Some independent researchers and tour operators promote Jabal Maqla as a candidate site for the biblical Mount Sinai, citing its blackened peak and its proximity to Al-Bad\'. This is a fringe, disputed claim rather than an archaeological or scholarly consensus — mainstream biblical scholars place Mount Sinai in the Sinai Peninsula (Egypt), not in Saudi Arabia. We mention the theory here only because it is widely discussed by visitors; it should not be treated as established fact.'
       ],
-      history: ['Part of the Jabal al-Lawz mountain range, near the Jordanian border.'],
+      history: [
+        'The name means the burnt mountain. The black top is not the trace of a fire: it is naturally dark volcanic rock lying on light-coloured granite.',
+        'In the 1980s American amateurs came here and took the black peak for the sign of God\'s fire on Mount Sinai. They called it Jabal al-Lawz, which is really the higher mountain to the north, and the two have been mixed up ever since.',
+        'More than a dozen places have been proposed for Mount Sinai, and none is proved. By tradition the whole area is the land of Madyan, where Prophet Musa lived after leaving Egypt.'
+      ],
       religious: null,
       highlights: ['Dramatic blackened rock faces', 'Mountain hiking and views', 'Disputed "Mount Sinai" theory (unverified)'],
       hours: { summary: 'Daylight hours', details: [], note: 'Access has reportedly been limited at times for outside visitors — confirm locally before planning a trip.' },
@@ -2627,7 +2635,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.652706, 46.618948], wiki: 'https://en.wikipedia.org/wiki/Wadi_Hanifa',
       tagline: 'A green valley park running through Riyadh.',
       overview: ['Wadi Hanifa is a 120 km valley crossing Riyadh. A major environmental restoration turned it into a long park with lakes, walking paths, picnic areas and palm groves.'],
-      history: ['The valley was the lifeline of early Najdi settlements, including Diriyah. Its restoration project won the Aga Khan Award for Architecture in 2010.'],
+      history: [
+        'Before Islam the valley was called Al-Irdh. Its present name comes from the Banu Hanifah, a tribe of farmers who lived here from about the 5th century and founded Hajr, the forerunner of Riyadh, and Manfuhah. In 632 their land was the scene of the war against Musaylimah.',
+        'In 1446 the ancestors of the Al Saud settled in the valley and founded Diriyah. Wells and palm groves fed the capital of the first Saudi state, and later Riyadh.',
+        'When Riyadh grew into a city of millions, the valley became a dumping ground for rubbish and waste water. From 2001 a plan was made to save it. The rubble was taken away, trees were planted, and the water is now cleaned in a natural way in ponds. In 2010 the work received the Aga Khan Award for Architecture.'
+      ],
       religious: null,
       highlights: ['Walking and cycling trails', 'Lakes', 'Picnic spots'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -3125,7 +3137,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4081, 44.0142], wiki: 'https://en.wikipedia.org/wiki/Najran',
       tagline: 'A dramatic concrete dam in a granite gorge.',
       overview: ['The Najran Valley Dam is one of the largest dams in Saudi Arabia, holding back floodwater in a rocky gorge west of Najran city. Its lake and viewpoints are popular picnic spots.'],
-      history: ['Completed in the early 1980s to control floods and recharge groundwater for the valley\'s farms.'],
+      history: [
+        'Farmers have lived from the floods of Wadi Najran since ancient times, but the same floods often destroyed their fields and houses. Measurements from 1967 to 1976 showed that in some years three times the usual amount of water came down.',
+        'So the dam was built in the narrow gorge above the city. It is an arch dam 73 metres high, contains 110,000 cubic metres of concrete and can hold 86 million cubic metres of water. It was finished in 1981 and officially opened in 1982.',
+        'Since then the water has been let out slowly through the year, so that it sinks into the ground and fills the wells. The road to the dam had to be cut into the side of the gorge.'
+      ],
       religious: null,
       highlights: ['Dam viewpoint', 'Reservoir after rains'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -3262,7 +3278,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.6547, 35.3052], wiki: 'https://en.wikipedia.org/wiki/Jabal_al-Lawz',
       tagline: 'A high mountain that sometimes sees winter snow.',
       overview: ['At about 2,580 m, Jabal Al-Lawz ("Almond Mountain") is one of the highest peaks in north-west Arabia. In cold winters snow can cover its summit, drawing crowds from across the Kingdom.'],
-      history: ['The area has ancient rock art; it lies within the NEOM region.'],
+      history: [
+        'The mountain lies in the old land of Madyan (Midian). Long ago hunters and herders cut pictures of cattle and other animals into the rocks around it, at a time when there was more grass. On the slopes grow old juniper woods, and the almond trees gave the mountain its name.',
+        'In the 1980s it became known abroad when the American treasure hunter Ron Wyatt, and in 1988 Larry Williams and Bob Cornuke, claimed that this was the mountain where Moses received the Law. Researchers have rejected their evidence. The rock pictures of cattle, for example, occur all over north-western Arabia.',
+        'The area has ancient rock art; it lies within the NEOM region.'
+      ],
       religious: null,
       highlights: ['Snow (some winters)', 'Rock art', 'Mountain views'],
       hours: { summary: 'Open daytime', details: [], note: 'Access may be restricted; check before travelling.' },
@@ -4931,7 +4951,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.5569, 49.9992],
       tagline: 'A centuries-old weekly market in the heart of old Qatif.',
       overview: ['Souq Al-Khamis ("Thursday Market") is a historic covered market in Qatif\'s old quarter, with narrow lanes of small shops selling spices, textiles, household goods and local produce — one of the oldest continuously used markets in the Eastern Province.'],
-      history: ['The market has served Qatif\'s farming and fishing communities for centuries, traditionally busiest on Thursdays, which gives it its name.'],
+      history: [
+        'Qatif is one of the oldest oases on the Gulf; people have lived here since about 3500 BC. For centuries it was the most important port of this coast, and the farmers and fishermen of the oasis sold their goods in its market.',
+        'Towns in eastern Arabia had their fixed market days, and Qatif\'s was Thursday. The weekly market in its present form is about a hundred years old. Buyers came from the villages around and from Bahrain across the water.',
+        'When Saudi Arabia moved its weekend to Friday and Saturday in 2013, the market was moved to Saturday, but people still call it the Thursday Market.'
+      ],
       religious: null,
       highlights: ['Historic covered market lanes', 'Spices and local produce', 'Textiles and household goods', 'A genuinely old working market'],
       hours: { summary: 'Daily, busiest on Thursdays; mornings and evenings', details: [], note: '' },
@@ -5732,7 +5756,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2252, 42.5036],
       tagline: 'A century-old defensive fort guarding Abha\'s northern gateway.',
       overview: ['Shamsan Castle sits on Shamsan Mountain at about 2,200 m in north-eastern Abha, near the Al-Basta district. Its current structure is over a century old. A large rectangular building with three towers, it covers about 5,389 m² and was historically the city\'s main defensive gateway from the north (Aqabat Al-Shaar).'],
-      history: ['Restored and redeveloped as a tourist attraction from 2021 onward, with its surroundings upgraded for visitors.'],
+      history: [
+        'Whoever came up the Sha\'ar pass from the coast reached Abha at this hill, so it was guarded early. Old foundations and gravestones have been found at its foot.',
+        'The Ottomans took Asir in 1871. The castle in its present form is from the last years of their rule, around 1913. It has three towers, a court and, it is thought, an underground tank for rainwater.',
+        'The Ottomans left at the end of the First World War, and in 1920 Abha came under Saudi rule. The castle was repaired in 1933 with ceilings of juniper wood and clay.',
+        'Restored and redeveloped as a tourist attraction from 2021 onward, with its surroundings upgraded for visitors.'
+      ],
       religious: null,
       highlights: ['Three defensive towers', 'City views', 'Near Al-Basta heritage district'],
       hours: { summary: 'Check locally — recently restored', details: [], note: '' },
@@ -6178,7 +6207,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.0205, 44.1480],
       tagline: 'The largest natural salt lake on the Arabian Peninsula, with summer salt harvesting.',
       overview: ['Al-Awshaziyah is a town about 10 km east of Unaizah, home to what is described as the largest natural salt lake on the Arabian Peninsula — a shallow basin roughly 10 km long and 3 km wide, crossed by a paved road. Winter rains fill the basin; by summer the water evaporates, leaving a layer of white salt that is harvested by hand in flooded shore-side basins.'],
-      history: ['Historically nicknamed the "Salt Village" or "White Gold Mine"; described by early 20th-century travellers Ameen Al-Rihani and St. John Philby.'],
+      history: [
+        'Three main valleys end in this basin. Their water brings dissolved salt, which is left behind here each summer.',
+        'Salt was precious before there were refrigerators, because it kept food and was needed for hides and herds. The people of Al-Awshaziyah gathered it by hand and sold it to many towns, and the trade gave the village its living.',
+        'In the early 20th century the travellers Ameen al-Rihani and St John Philby described the lake and the hard work of its people. Some still harvest with the methods of their ancestors.'
+      ],
       religious: null,
       highlights: ['Vast white salt flat', 'Traditional salt harvesting (summer)', 'Scenic drive across the lake bed'],
       hours: { summary: 'Open daily; best viewed after winter rains or in summer for the salt crust', details: [], note: '' },
@@ -6369,7 +6402,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Qubbat Rasheed (the Rasheed Dome Market) was founded in 1206 AH (around 1791–92) by Amir Rashid bin Hujailan, making it one of the oldest covered markets in all of Najd.',
         'Close by, Al-Jardah Traditional Market is an open-air souq historically selling handicrafts, spices and second-hand goods, while the Buraydah Artisans & Handicrafts Market continues the city\'s tradition of Saudi craft trades.'
       ],
-      history: ['Buraydah\'s historic markets grew up around its position on Najd\'s caravan-trade routes, serving both the town and passing merchants.'],
+      history: [
+        'Buraydah\'s historic markets grew up around its position on Najd\'s caravan-trade routes, serving both the town and passing merchants.',
+        'Al-Jardah, a square in the east of the town beside the wall, was above all a camel market, and old accounts call it the largest in Arabia. Bedouin brought their animals here, and merchants bought whole herds.',
+        'From here the Uqaylat set out, the caravan merchants of Buraydah and Unaizah. For centuries they drove camels and horses to Iraq, Syria, Palestine and Egypt and came home with other goods. Some settled in Damascus or Baghdad and grew rich; they lived by their good name and by credit.',
+        'In the 1920s cars and new borders began to end the caravan trade. A museum in Buraydah is devoted to the Uqaylat.'
+      ],
       religious: null,
       highlights: ['One of Najd\'s oldest covered markets (1206 AH)', 'Open-air crafts and spice market', 'Traditional handicrafts souq'],
       hours: { summary: 'Daytime and evening; check individual shop hours', details: [], note: '' },
@@ -6485,7 +6523,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Rabi\'iyah is an old oasis town on the historic pilgrim route from Basra, preserving several mud palaces and defensive watchtowers from its time as a staging point for travellers.',
         'Al-Zammam Archaeological Palace served as Al-Rabi\'iyah\'s administrative centre from 1363 AH (around 1944). The town also keeps the old Al-Hawtah Emirate Palace and the Al-Bazi\'i Palace, along with watchtowers that once guarded the settlement.'
       ],
-      history: ['Oases like Al-Rabi\'iyah along the Basra–Makkah pilgrim road hosted generations of Hajj caravans and local emirates administering the surrounding countryside before Saudi unification.'],
+      history: [
+        'In the first centuries of Islam the place was called Al-Diratain or Rawdat al-Zubratain. Wadi al-Rummah runs through its land, and caravans on the pilgrim road from Basra passed over the wide plain beside it. An old tree, the Abriyah, said to be more than 250 years old, was a well-known resting place.',
+        'The village as we know it grew up in the 18th century. Guards on two towers on the ridge to the east looked out for raiders. Older still are the stone circles in the desert around it.',
+        'Nearby, at Al-Sarif, a great battle was fought in March 1901. Sheikh Mubarak of Kuwait and his allies were beaten there by Ibn Rashid of Hail. In 1929 King Abdulaziz passed through Al-Rabi\'iyah on his way to Qassim.'
+      ],
       religious: ['Historically served pilgrims travelling the Basra road toward Makkah, though it is not itself a religious site today.'],
       highlights: ['Al-Zammam administrative palace (1363 AH)', 'Al-Hawtah Old Emirate Palace', 'Al-Bazi\'i Palace', 'Defensive watchtowers'],
       hours: { summary: 'Open area; check locally for building access', details: [], note: '' },
@@ -6564,7 +6606,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.4014, 44.3218],
       tagline: 'A 15,000 m² royal Najdi palace built in 1351 AH (1932).',
       overview: ['The King Abdulaziz Historical Palace in Qibah, Al-Asyah governorate, is a royal Najdi palace covering about 15,000 m², built in 1351 AH (1932) — the same year the Kingdom of Saudi Arabia was proclaimed.'],
-      history: ['Built as a royal residence during the consolidation of the newly unified Saudi state in the early 1930s.'],
+      history: [
+        'Qibah was a watering and supply place for caravans from Iraq, close to the pilgrim road from Basra. Roads from Qassim, Hail, Riyadh, the Eastern Province and the north meet here.',
+        'In 1932, the year in which the Kingdom of Saudi Arabia got its name, King Abdulaziz had the palace built. It was more than a residence: it was an administrative and security post of the new state, from which the surrounding area was governed.',
+        'It is a mud-brick fortress with five watchtowers, guest rooms, offices and a mosque. After restoration it was opened to visitors with a display of old objects.'
+      ],
       religious: null,
       highlights: ['15,000 m² royal Najdi palace (1932)'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -7202,7 +7248,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.9882, 42.2473],
       tagline: 'A huge volcanic crater east of the Salma Mountains, ringed by old lava flows.',
       overview: ['Al-Hutaymah Crater, part of the Harrat Hutaymah alkali basalt field in Al-Shanan Governorate, is roughly 1.2 km across with reported depths of 110–130 m (sources vary). It sits east of the Salma Mountains, encircled by dark volcanic rock from ancient lava flows, and is promoted as a geological tourism destination with views from its rim.'],
-      history: ['Part of a wider volcanic field whose age and composition have been studied by USGS and other geological surveys.'],
+      history: [
+        'The field is young in the life of the earth: the lava flows that have been dated are less than about 850,000 years old. An older measurement of 1.8 million years is now doubted.',
+        'The crater did not come from quiet lava but from explosions. Glowing magma rose and met water in the ground; the steam blew the rock apart, and the pieces fell in a ring around the hole. That there are so many craters of this kind here shows that the land was once wetter.',
+        'The explosions carried up pieces of rock from the mantle, deep below the earth\'s crust, and geologists still study them. Ground water has gathered in some of the filled craters.'
+      ],
       religious: null,
       highlights: ['Large volcanic crater', 'Rim viewpoint over the Salma Mountains', 'Dark basalt lava fields'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -7738,7 +7788,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.34397, 43.120503],
       tagline: 'Terraced Khawlani coffee farms on Jabal Bani Malik, over 2,000 m up, with a reported hot spring.',
       overview: ['Al-Dayer Bani Malik Governorate, in the Jazan highlands, is the Kingdom\'s leading producer of Khawlani coffee, grown on terraces on Jabal Bani Malik (over 2,000 m). The area hosts an annual Coffee Beans Festival celebrating the harvest. A hot spring, Al-Ain Al-Harrah in nearby Wadi Damad, has also been reported in this general area, though with limited independent confirmation. The village of Al-Qutayl, also known locally as the "Coffee Village", is dedicated specifically to preserving and cultivating Khawlani coffee, and the stepped terraces of nearby Jabal Al-Hashr combine coffee farming with the stone fortress-villages documented elsewhere in this governorate.'],
-      history: ['Khawlani coffee cultivation here is a centuries-old mountain tradition shared with neighbouring Asir and Al-Bahah.'],
+      history: [
+        'The coffee is named after Khawlan ibn Amir, whom the mountain tribes regard as their ancestor. The Bani Malik of Al-Dayer are one of them.',
+        'How old the plantations are is not certain. Saudi specialists speak of more than eight centuries, while other accounts say that coffee spread from Ethiopia by way of Yemen only around the 15th century. The tradition here is usually put at three hundred years or more.',
+        'The knowledge goes from parents to children: when to plant, how to prune, how to pick the red berries by hand and dry them. Guests are served the coffee as a sign of honour. In 2022 UNESCO entered this tradition in its list of intangible heritage. Al-Dayer has more Khawlani coffee farms than any other governorate in the country.'
+      ],
       religious: null,
       highlights: ['Terraced coffee farms', 'Annual Coffee Beans Festival', 'Mountain scenery over 2,000 m'],
       hours: { summary: 'Daylight hours; festival dates vary by year', details: [], note: '' },
@@ -7765,7 +7819,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.1319, 42.5073],
       tagline: '17th-century architectural ruins in Sabya Governorate, north of Jazan city.',
       overview: ['Al-Manarah and Al-Rayan are archaeological sites in Sabya Governorate comprising the remains of buildings dated to the 17th century, alongside Sabya\'s separate Archaeological Castle near Sabya Avenue and King Fahd Park.'],
-      history: ['Part of a wider set of archaeological remains recorded across Sabya Governorate.'], religious: null,
+      history: [
+        'Sabya is named already by the geographer al-Hamdani in the 10th century. The present town goes back to a new foundation in 1551 by Durayb ibn Maharish al-Khawaji, and it was for a time the capital of the Mikhlaf al-Sulaymani, the old Jazan region.',
+        'In the 19th century the scholar Ahmad ibn Idris from Fez in Morocco settled here. His descendant Muhammad ibn Ali al-Idrisi, born in Sabya in 1876, rose against the Ottomans and ruled an emirate of his own with Sabya as its capital. In 1915 he made a treaty with Britain.',
+        'After his death around 1923 his family quarrelled. The emirate came under the protection of King Abdulaziz in 1926 and became part of his state in the 1930s. Ruined houses of the Idrisi family still stand in Sabya.',
+        'Part of a wider set of archaeological remains recorded across Sabya Governorate.'
+      ], religious: null,
       highlights: ['17th-century building remains', 'Nearby Sabya Archaeological Castle'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -7949,7 +8008,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [20.1014, 41.4460],
       tagline: 'A fortified five-house complex built in 1833–34, once visited by King Saud.',
       overview: ['Bin Raqoush Palace, in Bani Saar village north of Al-Bahah city, is a fortified residence built around 1833–34 (1249 AH) by Rashid bin Jamaan bin Raqoush, ruler of the local Zahran tribes, who pledged allegiance to King Abdulaziz. The complex of five houses, some rising three storeys, was built in two stages with highly fortified geometric angles. King Saud\'s 1955 visit added to its historical significance. It has since been restored as a museum, tourist centre and venue for heritage events.'],
-      history: ['Restored by the Saudi Heritage Commission; now used for cultural events.'],
+      history: [
+        'The Bin Raqoush family led the Zahran, one of the two great tribes of Al-Bahah. From 1249 AH (1833–34) they built not one house but a whole small settlement on the slope: five large houses, a council hall, a mosque with a water basin, a well, stables, rooms for the servants and later a school, with farms around it.',
+        'Here the men of the tribe met, disputes were settled and travellers were given food and shelter. The strong corners show that the house could also be defended.',
+        'Rashid ibn Jumaan ibn Raqoush was among the first leaders of the area to swear loyalty to King Abdulaziz, and in 1955 King Saud was received in the palace. The state restored it around 2014.',
+        'Restored by the Saudi Heritage Commission; now used for cultural events.'
+      ],
       religious: null,
       highlights: ['Fortified five-house complex', 'Site of a 1955 royal visit', 'Heritage event venue'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -8072,7 +8136,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.6096, 42.9394],
       tagline: 'A narrow green canyon with streams and hanging plants.',
       overview: ['Wadi Lajab is a dramatic slot canyon in the mountains of Jazan, with sheer rock walls, palms, ferns and a flowing stream for much of the year. Ancient inscriptions can be found along the canyon\'s banks, evidence that this striking natural corridor through Jabal Al-Qahar has been noticed by travellers for a very long time.'],
-      history: ['Little developed, it has become a favourite of hikers and photographers in recent years.'],
+      history: [
+        'The gorge is a crack in the eastern side of Jabal Al-Qahar, opened by movements of the earth and then deepened by water. It is about 11 km long. Fossil corals and other sea creatures in the mountains show that this land once lay at the bottom of a sea.',
+        'Because water flows here all year, people and animals have always come. There are old inscriptions on the rocks, but little has been published about who wrote them.',
+        'For a long time the valley was hardly known outside Al-Raith. It was opened as a tourist site in the 2010s, and it is one of 13 places chosen in Saudi Arabia for development as a geopark.'
+      ],
       religious: null,
       highlights: ['Canyon walk', 'Stream and pools', 'Lush vegetation', 'Ancient inscriptions along the canyon banks'],
       hours: { summary: 'Daytime only', details: [], note: 'Do not enter during or after heavy rain.' },
@@ -12610,7 +12678,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Emarah Palace, the former residence of Prince Nasser bin Saad Al-Sudairi, has been converted into the Al-Ghat Museum, a 50-room collection covering the social history and heritage of the town and its people.',
         'It stands within the Old Deira heritage village, a short walk from Al-Ghat\'s old mosques.'
       ],
-      history: ['The palace served as the governor\'s residence before its later conversion into a dedicated heritage museum documenting Al-Ghat\'s traditional way of life.'],
+      history: [
+        'The old town of Al-Ghat is more than 500 years old and stretches for about one and a half kilometres along its valley. It is a home of the Al-Sudairi family, from which many governors of the Saudi state came; the mother of King Abdulaziz was also an Al-Sudairi.',
+        'The palace was the seat of the emirate of Al-Ghat. One part is old; the other was added in 1966.',
+        'The sons of Nasser ibn Saad al-Sudairi gave the house so that it could become a museum. It shows stone tools and rock drawings from the area, manuscripts, clothes and farm tools, and tells the story of the town from prehistoric to modern times.'
+      ],
       religious: null,
       highlights: ['50 rooms of Najdi heritage displays', 'Former residence of Prince Nasser bin Saad Al-Sudairi', 'Within the Old Deira heritage village'],
       hours: { summary: 'Check locally for current opening times', details: [], note: 'A heritage museum without widely published fixed hours.' },
@@ -13335,7 +13407,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [20.2475, 41.3607], approx: true,
       tagline: 'A restored stone village in Al-Qura Governorate, built around the Al-Dar Al-Kabir fort and an old market.',
       overview: ['Al-Atawilah (also transliterated Al-Atawlah) is a restored highland village of multi-storey stone houses, narrow lanes and watchtowers in Al-Qura Governorate, north of Al-Bahah city. Its best-known landmark is Al-Dar Al-Kabir ("the great house"), a fortified stone keep that anchors the village alongside a historic market, with a heritage market and seasonal festivals held around the restored core.', 'The village\'s historic mosque was restored under the Prince Mohammed bin Salman heritage-restoration programme for Al-Bahah\'s historic mosques, which has returned a number of the province\'s old stone-and-wood mosques to use while preserving their original form.'],
-      history: ['The village is several centuries old and reflects the stone architecture of the Sarawat mountains; Al-Dar Al-Kabir fort and the adjoining market were historically the defensive and commercial heart of the settlement.'],
+      history: [
+        'Al-Atawlah lies on the mountain road from Al-Bahah to Taif and was a centre of trade and politics in the area. People came to its market, called Rubu\' Quraysh, which is hundreds of years old.',
+        'The houses stand close together on hills between two valleys, with the farmland below. Several forts protected them, among them that of the Al Othman, the family of the sheikhs.',
+        'The mosque at the lower end is said by the villagers to be more than 900 years old. For a long time it was the only one in the area where the Friday prayer was held, and people learned the Qur\'an there. It stood empty for almost twenty years until it was restored and reopened in 2021. The first formal school of the region was also here.'
+      ],
       religious: ['The restored historic mosque remains a functioning place of worship; non-Muslim visitors should view respectfully from outside prayer times.'],
       highlights: ['Al-Dar Al-Kabir fortified keep', 'Historic market', 'Restored historic mosque', 'Stone houses and watchtowers'],
       hours: { summary: 'Daytime and evening', details: [], note: '' },
@@ -14552,7 +14628,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Together these sit below King Abdulaziz Castle, which overlooks the whole quarter from Duba\'s highest point.'
       ],
       history: [
-        'Duba was a working Red Sea trade and pilgrim port through the Ottoman period, and this cluster of old town, souq, jetty and mosque formed its commercial and religious centre, with the hilltop castle above providing defence and oversight.'
+        'Duba was a stop on the Egyptian pilgrim road along the coast, between the forts of Al-Muwaylih in the north and Al-Azlam in the south. The fresh wells of its valley made the place important.',
+        'In the late Ottoman period the port grew through its trade with the harbours of Egypt on the other side of the sea. A small fort was built to guard this trade, and merchants lived in stone houses near the jetty.',
+        'In 1917 the forces of the Arab Revolt took the town from the Ottomans. Later it came under Saudi rule, and in 1933 the castle of King Abdulaziz was built on the hill. In 1994 a modern port was opened outside the town, the Saudi port nearest to the Suez Canal.'
       ],
       religious: ['Al-Jami Mosque is a working historic mosque; visit respectfully and dress modestly.'],
       highlights: ['Limestone old-town houses', 'Al-Balad Souq', 'Al-Saqalah historic jetty', 'Al-Jami (Souq) Mosque'],
@@ -14571,7 +14649,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: [
         'Four limestone-lined wells in Duba\'s valley, built in the 17th century to supply Egyptian Hajj caravans travelling the coastal pilgrim route.'
       ],
-      history: ['Part of the same Ottoman-era infrastructure (forts, wells and reservoirs) built along the Egyptian Hajj route through this stretch of the Red Sea coast.'],
+      history: [
+        'Every year pilgrims from Egypt came along this coast with their camels, and everything depended on water. At the beginning of the 11th century the valley of Duba had seven sweet wells.',
+        'In the Ottoman period four remained in use. Three of them, built of limestone, go back to the 17th century and served the pilgrim caravan. A family of Duba dug the fourth later.',
+        'When more and more pilgrims travelled by steamship in the late 19th century, the great caravan along the coast came to an end.'
+      ],
       religious: ['Built specifically to water Hajj pilgrims on the Egyptian coastal route.'],
       highlights: ['Four 17th-century limestone-lined wells'],
       hours: { summary: 'Open at all times', details: [], note: 'Remote site — confirm access locally.' },
