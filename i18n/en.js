@@ -40,7 +40,7 @@ window.TG_I18N.en = {
     pageTitle: '{name} Travel Guide — GoSpotGuide',
     atAGlance: 'At a glance', overviewTitle: 'Country overview', factsTitle: 'Key facts',
     divisionsTitle: 'Administrative divisions', divisionsSub: '{regions} and their {units}',
-    provinces: 'Regions', governoratesTotal: 'Governorates', spotsTitle: 'Tourist spots', spotsSub: 'Every spot we cover, with full details',
+    provinces: 'Regions', governoratesTotal: 'Governorates', spotsTitle: 'Tourist spots', indexTitle: 'All {n} spots by name', spotsSub: 'Every spot we cover, with full details',
     mapTitle: 'Spots on the map', travelTitle: 'Before you go', unescoTitle: 'UNESCO World Heritage Sites', inThisProvince: '{n} tourist spots in this {region}', nSpots: '{n} Tourist Spots',
     seeGovernorates: 'Show {units}', hideGovernorates: 'Hide {units}', regionalCapital: 'Regional capital',
     inclDisputed: 'incl. {n} pending verification', nDisputed: '{n} pending verification', adminSources: 'Sources',

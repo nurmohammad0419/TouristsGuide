@@ -217,20 +217,35 @@
     });
     if (f.sort === 'az') list = list.slice().sort((a, b) => a.name.localeCompare(b.name, state.lang));
     else if (f.sort === 'region') list = list.slice().sort((a, b) => a.region.localeCompare(b.region) || a.name.localeCompare(b.name, state.lang));
-    else list = list.slice().sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+    else list = TG_RENDER.byFeatured(list);
     return list;
   }
 
-  function drawSpots(cid, data) {
-    const list = filterSpots(data);
-    const ctx = makeCtx();
-    $('#spotGrid').innerHTML = list.length ? list.map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, i)).join('') : `<div class="empty">🔍 ${t('common.noResults')}</div>`;
+  // Draws the first `shown` spots that match the filters; "Load more" adds the next ones.
+  function drawSpots(cid, data, shown = TG_RENDER.COUNTRY_SPOT_PAGE) {
+    const list = filterSpots(data), ctx = makeCtx(), grid = $('#spotGrid'), wrap = $('#spotMoreWrap');
+    const cards = (from, to) => list.slice(from, to).map((s, i) => TG_RENDER.spotCard(ctx, cid, data, s, from + i)).join('');
+    grid.innerHTML = list.length ? cards(0, shown) : `<div class="empty">🔍 ${t('common.noResults')}</div>`;
     $('#spotCount').textContent = `${list.length} / ${data.spots.length} ${t('common.spots')}`;
+    const button = () => {
+      wrap.innerHTML = list.length > shown ? `<button type="button" class="btn btn--ghost" id="spotMore">${t('common.loadMore', { n: list.length - shown })}</button>` : '';
+    };
+    button();
+    wrap.onclick = (e) => {
+      if (!e.target.closest('#spotMore')) return;
+      const before = grid.children.length;
+      grid.insertAdjacentHTML('beforeend', cards(shown, shown + TG_RENDER.COUNTRY_SPOT_MORE));
+      shown += TG_RENDER.COUNTRY_SPOT_MORE;
+      setViewState({ more: shown }); // so going back from a spot shows as many again
+      // As in bindProvince: cards added by a click are shown without IntersectionObserver.
+      Array.from(grid.children).slice(before).forEach((el) => el.classList.add('in'));
+      button();
+    };
     observeReveal();
   }
 
-  function bindCountry(cid, data) {
-    drawSpots(cid, data);
+  function bindCountry(cid, data, restore) {
+    drawSpots(cid, data, (restore && +restore.more) || undefined);
     $('#spotQ').addEventListener('input', (e) => { state.filters.q = e.target.value; drawSpots(cid, data); });
     $('#spotRegion').addEventListener('change', (e) => { state.filters.region = e.target.value; drawSpots(cid, data); });
     $('#spotSort').value = state.filters.sort;
@@ -986,7 +1001,7 @@
           mount(app, title, html); bindSpot(cid, data, s);
         } else {
           const { title, html } = TG_RENDER.renderCountry(ctx, cid, data);
-          mount(app, title, html); bindCountry(cid, data);
+          mount(app, title, html); bindCountry(cid, data, restoring);
         }
       } else if (parts.length === 0) {
         renderChrome(null);

@@ -40,7 +40,7 @@ window.TG_I18N.ar = {
     pageTitle: 'دليل السفر إلى {name} — GoSpotGuide',
     atAGlance: 'لمحة سريعة', overviewTitle: 'نظرة عامة على البلد', factsTitle: 'حقائق أساسية',
     divisionsTitle: 'التقسيمات الإدارية', divisionsSub: '{regions} و{units} التابعة لها',
-    provinces: 'المناطق', governoratesTotal: 'المحافظات', spotsTitle: 'المواقع السياحية', spotsSub: 'كل المواقع التي نغطيها بتفاصيلها الكاملة',
+    provinces: 'المناطق', governoratesTotal: 'المحافظات', spotsTitle: 'المواقع السياحية', indexTitle: 'كل المواقع بالاسم ({n})', spotsSub: 'كل المواقع التي نغطيها بتفاصيلها الكاملة',
     mapTitle: 'المواقع على الخريطة', travelTitle: 'قبل أن تسافر', unescoTitle: 'مواقع التراث العالمي في اليونسكو', inThisProvince: 'المواقع السياحية: {n}', nSpots: 'المواقع السياحية ({n})',
     seeGovernorates: 'عرض {units}', hideGovernorates: 'إخفاء {units}', regionalCapital: 'عاصمة المنطقة',
     inclDisputed: 'منها {n} قيد التحقق', nDisputed: '{n} قيد التحقق', adminSources: 'المصادر',

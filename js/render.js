@@ -18,6 +18,11 @@
   // first page of spots server-side (the rest is appended client-side from
   // already-loaded data, no extra fetch) keeps every page well under that size.
   const PROVINCE_SPOT_PAGE = 24;
+  // The country page starts with this many cards and adds COUNTRY_SPOT_MORE per
+  // press of the button. Every other spot is still a plain link in the list below
+  // the cards, so visitors and search engines reach them all from this page.
+  const COUNTRY_SPOT_PAGE = 24, COUNTRY_SPOT_MORE = 48;
+  const byFeatured = (spots) => spots.slice().sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 
@@ -538,7 +543,12 @@
             <button data-cat="unesco">🏛️ ${t('common.unesco')}</button>
           </div>
           <p class="count" id="spotCount"></p>
-          <div class="spot-grid" id="spotGrid">${data.spots.map((s, i) => spotCard(ctx, cid, data, s, i)).join('')}</div>
+          <div class="spot-grid" id="spotGrid">${byFeatured(data.spots).slice(0, COUNTRY_SPOT_PAGE).map((s, i) => spotCard(ctx, cid, data, s, i)).join('')}</div>
+          <div class="load-more-wrap" id="spotMoreWrap">${data.spots.length > COUNTRY_SPOT_PAGE ? `<button type="button" class="btn btn--ghost" id="spotMore">${t('common.loadMore', { n: data.spots.length - COUNTRY_SPOT_PAGE })}</button>` : ''}</div>
+          <div class="spot-index">
+            <h3>${t('country.indexTitle', { n: data.spots.length })}</h3>
+            ${data.regions.map((r) => { const list = data.spots.filter((s) => s.region === r.id).sort((a, b) => a.name.localeCompare(b.name, ctx.lang)); return list.length ? `<details class="region__govs"><summary>${esc(r.name)} (${list.length})</summary><ul>${list.map((s) => `<li><a href="${url.spot(cid, s.id)}">${esc(s.name)}</a></li>`).join('')}</ul></details>` : ''; }).join('')}
+          </div>
         </div>
       </section>
 
@@ -795,5 +805,5 @@
     return { title: `${t('common.notFound').replace(/\.$/, '')} — GoSpotGuide`, description: t('common.notFoundHelp'), html };
   }
 
-  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, makeUrl, pathLang, langUrl, cName, media, cover, makeCtx, socialLinks, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, renderNotFound, spotCard };
+  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, makeUrl, pathLang, langUrl, cName, media, cover, makeCtx, socialLinks, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, renderNotFound, spotCard, byFeatured, COUNTRY_SPOT_PAGE, COUNTRY_SPOT_MORE };
 });
