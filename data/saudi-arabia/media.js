@@ -8122,5 +8122,21 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "",
    "page": ""
   }
+ ],
+ "saysad-dam": [
+  {
+   "src": "assets/photos/saysad-dam/1.webp",
+   "thumb": "assets/photos/saysad-dam/1-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/?curid=181627139"
+  },
+  {
+   "src": "assets/photos/saysad-dam/2.webp",
+   "thumb": "assets/photos/saysad-dam/2-sm.webp",
+   "credit": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/?curid=181627159"
+  }
  ]
 } });
