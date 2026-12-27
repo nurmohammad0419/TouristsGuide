@@ -634,7 +634,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.7113, 46.6744], wiki: 'https://en.wikipedia.org/wiki/Kingdom_Centre',
       tagline: 'A 300 m skyscraper with a glass-walled sky bridge.',
       overview: ['The 302 m Kingdom Centre, with its distinctive bottle-opener shape, has a 65 m sky bridge on the 99th floor offering 360° views over Riyadh. The tower also has a luxury mall and hotel.'],
-      history: ['Completed in 2002, it was Saudi Arabia\'s tallest building at the time and won the Emporis Skyscraper Award for best new skyscraper.'],
+      history: [
+        'Prince Alwaleed bin Talal wanted a tower that would stand for Riyadh and also be the seat of his company, Kingdom Holding. An international competition was held, and the American firm Ellerbe Becket won it together with Omrania of Riyadh. Work began in 1999.',
+        'The famous opening has a practical reason. The rules of the city did not allow used floors above a certain height, so the upper third is an open arch with only the bridge across it. Inside, high above the street, is the King Abdullah Mosque, one of the highest mosques in the world.',
+        'Completed in 2002, it was Saudi Arabia\'s tallest building at the time and won the Emporis Skyscraper Award for best new skyscraper.',
+        'It remained the tallest building of the country until the clock towers in Makkah were finished in 2012.'
+      ],
       religious: null,
       highlights: ['Sky Bridge at 300 m', 'Sunset city view', 'Kingdom Mall'],
       hours: { summary: 'Reported: Sat – Thu about 12:00 PM – 10:30 PM; Fri from about 4:00 PM', details: [], note: 'Closing times differ between sources — check before going.' },
@@ -1658,7 +1663,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Wadi Al-Aqiq is a historic valley south of Madinah, long celebrated for the sweetness of its water. Sources vary on its total length (estimates range from about 52 km to over 150 km across its upper, middle and lower sections), but the stretch most visited today is a roughly 3 km rehabilitated walkway between the Miqat Mosque and the historic Palace of Urwah ibn al-Zubayr, about 6 km from the Prophet\'s Mosque.',
         'A second environmental rehabilitation phase (launched June 2023) widened the valley bed to an average of about 184 m and added walking paths, making it one of Madinah\'s most popular recreation spots.'
       ],
-      history: ['Narrated in Sahih al-Bukhari: Umar ibn al-Khattab reported hearing the Prophet ﷺ call it "a blessed valley." Early Islamic-era nobles, including Urwah ibn al-Zubayr and Sukaynah bint al-Hussein, built palaces here, some ruins of which remain.'],
+      history: [
+        'Thamudic writing on the rocks shows that people were here centuries before Islam. Umar ibn al-Khattab heard the Prophet ﷺ say in this valley: "Someone came to me tonight from my Lord and said: pray in this blessed valley."',
+        'As caliph, Umar gave out land here to be farmed. Under the Umayyads the valley became the garden of Madinah. Sa\'d ibn Abi Waqqas, Sa\'id ibn al-As, Marwan ibn al-Hakam and Sukaynah, the granddaughter of Ali, had houses here.',
+        'Urwah ibn al-Zubayr, one of the great scholars of the city and a nephew of Aishah, bought a piece of land, levelled it, led water to it and dug wells whose sweet water became famous. The palace that bears his name was built around three courtyards; archaeologists date the remains to the late Umayyad period.',
+        'Later the palaces fell into ruin and the valley was used for farming, until the region began to clean it and plant it again.'
+      ],
       religious: ['Referred to by the Prophet ﷺ as a blessed valley, per the hadith recorded by Umar ibn al-Khattab.'],
       highlights: ['Restored walking/recreation trail', 'Ruins of the Palace of Urwah ibn al-Zubayr', 'Historic water source for Madinah'],
       hours: { summary: 'Open daily; walkway lit in the evening', details: [], note: '' },
@@ -1673,7 +1683,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       muslimSite: true, coords: [24.5089, 39.6905],
       tagline: 'The hilltop pass where Madinah\'s residents welcomed and bid farewell to travellers — including the Prophet ﷺ himself.',
       overview: ['Thaniyat Al-Wada\' is a historic pass about 1 km from the Prophet\'s Mosque, on Madinah\'s old northern route toward Syria. It was traditionally where residents would see off departing travellers and welcome returning ones.'],
-      history: ['Tradition holds that the Prophet ﷺ was welcomed here by the people of Madinah upon his arrival during the Hijrah, with the poem "Tala\'a al-badru alayna" ("The full moon has risen over us") recited in celebration — a poem still sung today at Islamic celebrations. A separate site of the same name on Madinah\'s southern route toward Makkah is also recorded in historical sources.'],
+      history: [
+        'A thaniyah is a pass between hills, and wada\' means farewell. The people of Madinah walked with travellers as far as this rise on the road to Syria and said goodbye here.',
+        'In 630 the army for Tabuk gathered here, the largest that the Prophet ﷺ ever led. Al-Sa\'ib ibn Yazid remembered all his life how he had run out with the other boys to Thaniyat al-Wada\' to meet the Prophet ﷺ on his return. Horse races also ended here in his time.',
+        'The song "Tala\'a al-badru alayna" names this pass. Many books connect it with the arrival from Makkah in 622. Ibn al-Qayyim objected that a traveller from Makkah comes from the south and does not pass here, and placed the song at the return from Tabuk. Others answer that there was a second pass of the same name in the south. The chain of narrators is incomplete.'
+      ],
       religious: ['Associated with the Prophet\'s ﷺ arrival in Madinah after the Hijrah and the famous welcome poem "Tala\'a al-badru alayna".'],
       highlights: ['Site of the traditional Hijrah welcome', 'Historic Madinah–Syria route marker'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -2680,7 +2694,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [25.295689, 45.523388],
       tagline: 'A historic Najdi village about 150 km from Riyadh.',
       overview: ['Al-Qasab is a historic village roughly 150 km from Riyadh and one of the 16 stops of the Northern Route.'],
-      history: ['The village is part of the string of old Najdi settlements of the Al-Washm area. Detailed history is not yet added.'],
+      history: [
+        'Al-Qasab is one of the old towns of Al-Washm, the district between Riyadh and Qassim. While its neighbours lived from dates and grain, Al-Qasab became known all over Najd for its salt.',
+        'For more than three hundred years the people have won it by hand from pans in the salt flat beside the town, called jafar. The craft goes from parents to children. Camels used to carry the salt away; today lorries take it to all parts of the country.',
+        'The old mud town was left when new houses were built, and part of it now serves as a heritage village. Since 2023 the Al-Qasab Salt Season has been held there.'
+      ],
       religious: null,
       highlights: ['Historic village', 'Najdi architecture', 'Northern Route stop'],
       hours: { summary: 'Check locally — hours vary', details: [], note: 'Opening times were not confirmed; confirm with the local municipality or VisitSaudi before travelling.' },
@@ -2697,7 +2715,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         "Al-Marqab (also written Munikh or Munaikh) is a circular fort on Mount Munaikh, on the western side of Al-Majma'ah, with panoramic views over the town and farms. It now serves as the Al-Munikh Visitor Center, and the town also has a restored heritage village.",
         "The fort's circular watchtower stands roughly 11–13 metres tall, enclosed by a defensive wall, and is thought to date back to around 820 AH (1417 CE)."
       ],
-      history: ['The fort saw sieges and visits by Saudi rulers in the 13th Hijri century. After unification it was used to watch floods and caravans, and it was restored in 1417 AH.'],
+      history: [
+        'The town was founded in 820 AH (1417) by Abdullah ibn Saif al-Shammari. He had belonged to the household of Hussein ibn Mudlaj, the chief of Al-Tuwaim. After Hussein\'s death he asked his son Ibrahim, who ruled nearby Harmah, for a piece of land where he and his sons could plant palms.',
+        'The place lay on the caravan road, and people gathered here, which is one explanation of the name; another is that valleys meet at this spot. It grew into the chief town of Sudair. Whoever held the fort on the hill held the district.',
+        'Its guards could see dust clouds of riders from far away and warn the farmers. During the wars of the first Saudi state the fort was besieged and finally taken, and the emir of the town was removed.',
+        'The fort saw sieges and visits by Saudi rulers in the 13th Hijri century. After unification it was used to watch floods and caravans, and it was restored in 1417 AH.'
+      ],
       religious: null,
       highlights: ['Hilltop fort', 'An 11–13 m circular watchtower (c. 820 AH / 1417 CE)', 'Panoramic views', 'Visitor Center', 'Heritage village'],
       hours: { summary: 'Check locally — hours vary', details: [], note: 'Opening times were not confirmed; confirm with the local municipality or VisitSaudi before travelling.' },
@@ -2728,7 +2751,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.86818, 44.227295],
       tagline: 'A restored 700-year-old Najdi town with more than 380 historic houses, on the Northern Route.',
       overview: ['Al-Mithnab\'s Al-Dirah quarter is a restored historic town more than 700 years old, with over 384 traditional mud houses — one of the larger intact old-town cores in Al-Qassim — and is a stop on the Northern Route.'],
-      history: ['Al-Dirah developed over roughly seven centuries as Al-Mithnab\'s original walled settlement before the town expanded beyond it in the 20th century.'],
+      history: [
+        'Several valleys send their floodwater across this land, and the name Al-Mithnab, which means a channel for running water, comes from them. In older times the place was also called Faihan and Al-Dhana\'ib.',
+        'Al-Dirah developed over roughly seven centuries as Al-Mithnab\'s original walled settlement before the town expanded beyond it in the 20th century.',
+        'The oldest dated parts are from the 16th century: the Bahla fort, whose two doors face the mosque across a street eight metres wide, and the Al-Majlis market to the east of it. Beside the large old mosque boys learned the Qur\'an in the kuttab.',
+        'When people moved to modern houses, the quarter emptied. The municipality later restored the lanes and the 27 shops of the market, where local families now show crafts and food.'
+      ],
       religious: null,
       highlights: ['700+ year old Al-Dirah quarter', '384+ restored mud houses', 'Northern Route stop'],
       hours: { summary: 'Check locally — hours vary', details: [], note: 'Opening times were not confirmed; confirm with the local municipality or VisitSaudi before travelling.' },
@@ -2742,7 +2770,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.1400, 43.6600],
       tagline: 'Farm experiences and heritage in a Qassim town.',
       overview: ['Al-Bukayriyah, in Al-Qassim, is on the Northern Route and is known for its farms and for Maqsourat Al-Suwailem, a two-storey fortress-palace built in 1240 AH (1825) that once hosted Imam Faisal bin Turki and, later, King Abdulaziz.'],
-      history: ['Maqsourat Al-Suwailem\'s hosting of both Imam Faisal bin Turki, a key 19th-century Second Saudi State ruler, and King Abdulaziz ties the building directly to two separate periods of Al Saud rule in Najd.'],
+      history: [
+        'The town is young for Qassim. It is told that families of the Arini clan, among them the Al Suwailem, bought the land from a man called al-Bukairi, and the place kept his name. A wall with gates protected it.',
+        'Abdullah ibn Suwailem, the governor, built Maqsourat Al-Suwailem in 1825 as his seat. Food and supplies were kept on the ground floor, and the family lived above. King Abdulaziz stayed there in 1907. The family restored it in 1995 and again in 2007.',
+        'In the summer of 1904 one of the great battles for central Arabia was fought here. Ibn Rashid of Hail came with tribesmen and Ottoman battalions with cannon, King Abdulaziz with the men of Najd and Qassim. Both sides had heavy losses, but the people of Qassim held out, and Ibn Rashid had to withdraw.',
+        'Maqsourat Al-Suwailem\'s hosting of both Imam Faisal bin Turki, a key 19th-century Second Saudi State ruler, and King Abdulaziz ties the building directly to two separate periods of Al Saud rule in Najd.'
+      ],
       religious: null,
       highlights: ['Farm visits', 'Maqsourat Al-Suwailem (1825), hosted Imam Faisal bin Turki and King Abdulaziz', 'Northern Route stop'],
       hours: { summary: 'Check locally — hours vary', details: [], note: 'Opening times were not confirmed; confirm with the local municipality or VisitSaudi before travelling.' },
@@ -3281,7 +3314,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.466766, 41.461202], 
       tagline: 'Twin granite mountain ranges celebrated in Arabic poetry.',
       overview: ['Two granite ranges flank Hail: Aja to the west and Salma to the east. Their canyons hold palm groves, rock pools and inscriptions, and they are a hiking and camping favourite.'],
-      history: ['Legends of the lovers Aja and Salma appear in classical Arabic poetry; the area is also linked with the famously generous Hatim al-Tai.'],
+      history: [
+        'A legend explains the names. Aja and Salma were lovers in the time before Islam who fled together; they were caught and killed, and each was left on one of the two mountains.',
+        'In the 2nd century the Tayy tribe came from Yemen and took the mountains from the Banu Asad. For centuries they were called Jabal Tayy. Hatim al-Tai, who died around 578, was a poet and chief of this tribe, and Arabs still say "more generous than Hatim". Ruins shown as his palace lie at Tuwarin in the Aja range.',
+        'The Tayy worshipped an idol called al-Fuls. In 630 the Prophet ﷺ sent Ali ibn Abi Talib with 150 men, who destroyed it. Hatim\'s son Adi, the chief at that time, afterwards came to Madinah and became a Muslim and a companion.',
+        'From the 14th century the mountains were known as Jabal Shammar, after the tribe that grew out of the Tayy. In the 19th century this was also the name of the emirate of the Al Rashid family in Hail.'
+      ],
       religious: null,
       highlights: ['Canyon hikes', 'Rock pools', 'Camping'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -4248,7 +4286,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.4652, 39.6065],
       tagline: 'Two small historic mosques beside Masjid al-Ghamama.',
       overview: ['Masjid Abu Bakr and Masjid Omar are two modest historic mosques standing close to Masjid al-Ghamama, south-west of the Prophet\'s Mosque, each associated with the first two caliphs.'],
-      history: ['Tradition places these mosques at sites associated with Abu Bakr and Umar ibn al-Khattab, near the open prayer ground (musalla) used by the Prophet ﷺ for Eid prayers, the same area as Masjid al-Ghamama.'],
+      history: [
+        'This was once a wide open space, al-Manakhah, where caravans unloaded and the market of Madinah was held. The Prophet ﷺ prayed the Eid prayer here under the open sky, at different spots. After him Abu Bakr, and then Umar, led the prayer in the same area, and the mosques mark the places linked with them.',
+        'The Abu Bakr Mosque was first built when Umar ibn Abd al-Aziz was governor, between 706 and 711. The building you see is that of the Ottoman sultan Mahmud II from 1838: a square room of nine metres with a ribbed dome and a small minaret.',
+        'Less is known about the Umar Mosque. It is similar in structure to its neighbours. With the Ghamamah and Ali mosques the two form the last group of old small mosques so close to the Prophet\'s Mosque.'
+      ],
       religious: ['Visited as part of the ziyarat route around the historic mosques near the Prophet\'s Mosque, honouring the memory of the first two Rightly Guided Caliphs.'],
       highlights: ['Historic mosque architecture', 'Part of the Ghamama mosque cluster', 'A short, easy ziyarat stop'],
       hours: { summary: 'Open daily outside prayer times', details: [], note: '' },
@@ -4264,7 +4306,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.4719, 39.6185],
       tagline: 'The historic "Mosque of the Answered Prayer".',
       overview: ['Masjid Al-Ijabah is a small historic mosque in Madinah traditionally associated with a supplication of the Prophet ﷺ that was answered, which gives the mosque its name ("al-ijabah" — the response, or acceptance, of prayer).'],
-      history: ['One of several historic mosques scattered through Madinah marking sites visited or used for prayer by the Prophet ﷺ and his Companions.'],
+      history: [
+        'The mosque was built in the lifetime of the Prophet ﷺ by the Banu Mu\'awiyah, a clan of the Aws, and at first bore their name.',
+        'Sahih Muslim tells what happened here. The Prophet ﷺ came from the upper part of Madinah, entered, prayed two rak\'ahs and made a long supplication. Then he said that he had asked his Lord for three things. That his community should not be destroyed by famine and not by drowning was granted; that they should not fight one another was not.',
+        'Since then it has been called the Mosque of the Answer. It was repaired many times over the centuries, and the present building is modern.'
+      ],
       religious: ['Visited by pilgrims as part of the wider ziyarat tour of Madinah\'s historic mosques, for its association with an accepted supplication.'],
       highlights: ['Historic small mosque', 'Part of the Madinah ziyarat circuit'],
       hours: { summary: 'Open daily outside prayer times', details: [], note: '' },
@@ -4280,7 +4326,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.4608, 39.6002],
       tagline: 'Where the Prophet ﷺ prayed and sought water on the way to Badr.',
       overview: ['Masjid Al-Suqya marks a spot where the Prophet ﷺ is said to have stopped, prayed and supplicated on his way south towards the Battle of Badr, in the Al-Suqya area of Madinah.'],
-      history: ['Part of the network of small historic mosques around Madinah marking stations on journeys made by the Prophet ﷺ, in this case connected to the Badr campaign.'],
+      history: [
+        'In March 624 the Prophet ﷺ left Madinah for Badr with a little over 300 men. At the edge of the lava field, by the well of Suqya, which belonged to Sa\'d ibn Abi Waqqas, he halted, reviewed his men, washed for prayer with its water and prayed for the people of Madinah.',
+        'They had so few camels that two or three men took turns on each. The Prophet ﷺ himself shared his with Ali and Abu Lubabah.',
+        'Umar ibn Abd al-Aziz, governor of Madinah in the early 8th century, had the first mosque built on the spot. When the Hejaz Railway reached the city in 1908, its station was laid out around the little mosque, and so it stands today inside the station fence, beside the railway museum.'
+      ],
       religious: ['A ziyarat stop for pilgrims tracing sites connected to the Prophet\'s ﷺ life and the early battles of Islam.'],
       highlights: ['Historic small mosque', 'Connection to the journey to Badr'],
       hours: { summary: 'Open daily outside prayer times', details: [], note: '' },
@@ -4333,7 +4383,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.5160, 39.5414], wiki: 'https://en.wikipedia.org/wiki/King_Fahd_Complex_for_the_Printing_of_the_Holy_Quran',
       tagline: 'The world\'s largest Qur\'an printing and publishing centre.',
       overview: ['The King Fahd Complex prints and distributes copies of the Qur\'an, translations and Islamic literature on a vast scale, supplying pilgrims and Islamic institutions worldwide free of charge. Guided tours show the printing halls and the process from paper to bound copy.'],
-      history: ['Established in 1984 under King Fahd, the complex has since printed hundreds of millions of copies of the Qur\'an in dozens of languages, becoming one of the main sources of printed Qur\'ans distributed globally.'],
+      history: [
+        'King Fahd laid the foundation stone on 16 Muharram 1403 AH (1982) and opened the complex two years later, on 30 October 1984. It covers 250,000 square metres.',
+        'The clear script of its Mushaf al-Madinah, known to Muslims all over the world, is the work of the calligrapher Uthman Taha, born in Aleppo in 1934. He has written out the whole Qur\'an by hand twelve times. Scholars check every page before it is printed.',
+        'By 2018 more than 361 million copies had been produced, counting complete Qur\'ans, parts, translations and recordings. In 2023 the capacity was raised to twenty million copies a year.'
+      ],
       religious: ['Central to the global distribution of the printed Qur\'an and its translations, supplying mosques, pilgrims and Islamic organisations around the world without charge.'],
       highlights: ['Printing hall tours (where available)', 'Qur\'ans and translations in many languages', 'Insight into large-scale Islamic publishing'],
       hours: { summary: 'Visits typically by appointment or organised group tour', details: [], note: 'Arrange a visit in advance — this is a working industrial facility, not a walk-in museum.' },
@@ -4467,7 +4521,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Harrat Khaybar is a vast volcanic field northeast of Khaybar oasis, famous for the striking contrast between its dark basalt lava flows and a scatter of pale, light-coloured volcanic domes. Jabal Abyad ("White Mountain"), at about 2,093 m, is the highest volcano in Saudi Arabia, while nearby Jabal Qidr is a dark basalt cone about 322 m high with a crater roughly 400 m across.',
         'The contrast between the bright felsic domes and the surrounding black lava field — visible even from satellite images — makes this one of the most striking volcanic landscapes in Arabia.'
       ],
-      history: ['Harrat Khaybar is one of several large volcanic fields (harrats) across western Saudi Arabia, formed by eruptions over the past several million years; some flows in the wider harrat system are geologically very recent.'],
+      history: [
+        'The lava came out along a line of vents about 100 km long, from north to south, in the course of the last five million years. The pale domes are much younger than the field as a whole: new measurements put the eruption of Jabal Abyad at about 132,000 years ago and that of its neighbour Jabal Bayda at about 149,000.',
+        'Jabal Qidr is the youngest of the great cones. The last eruption of the field is usually placed between 600 and 700, in the time of early Islam. In 2022 the International Union of Geological Sciences put the place on its first list of 100 geological heritage sites.',
+        'People lived here in the Stone Age, when it rained more. From the air you see hundreds of their stone structures: traps for gazelles known as kites, tombs, and long rectangles that researchers first called gates.'
+      ],
       religious: null,
       highlights: ['Jabal Abyad — Saudi Arabia\'s highest volcano', 'Jabal Qidr basalt cone and crater', 'Black-and-white volcanic contrast', 'Remote, little-visited desert scenery'],
       hours: { summary: 'Open desert terrain, no gate or hours', details: [], note: 'No facilities, signage or marked trails — this is remote, off-road territory.' },
@@ -6166,7 +6224,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Ain Ibn Fuhayd (also spelled Ayn Ibn Fuhayd) gives its name to a town in Al-Asyah Governorate, northern Qassim, said to be founded around a spring identified by Muhammad bin Fuhaid Al-Asadi Al-Otaibi in the early 19th century. The nearby Marid Dam is reported to draw visitors, though with limited tourist facilities.',
         'Beside the spring stands Qasr Marid, an Abbasid- or Ottoman-era square stone fort measuring about 40 by 40 metres, built next to the Basra pilgrim route. The Marid Dam itself fed an irrigation system supplied by around ten underground springs. Nearby, a stone open-air musalla (prayer ground) and campsite are associated with King Abdulaziz\'s own travels through the area.'
       ],
-      history: ['Local tradition credits Muhammad bin Fuhaid Al-Asadi Al-Otaibi (d. c. 1844) with founding the settlement after securing the land around the spring from Imam Abdulaziz bin Muhammad Al Saud.'],
+      history: [
+        'In the early centuries of Islam this place was called Al-Nibaj. When Abdullah ibn Amir was governor of Basra under the caliph Uthman, around 650, he made it a station on the pilgrim road from Basra to Makkah.',
+        'It became one of the two main stations of the road in Qassim; more than sixteen large and small ones are recorded there. The Umayyad governors, al-Hajjaj above all, cared for the route, and the Abbasids after them. Merchants and other travellers used it as well as pilgrims.',
+        'Local tradition credits Muhammad bin Fuhaid Al-Asadi Al-Otaibi (d. c. 1844) with founding the settlement after securing the land around the spring from Imam Abdulaziz bin Muhammad Al Saud.'
+      ],
       religious: null,
       highlights: ['Historic spring site', 'Qasr Marid stone fort (Abbasid/Ottoman era)', 'Marid Dam and its ten springs', "King Abdulaziz's open-air musalla and camp"],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'Facilities for visitors are reportedly limited.' },
@@ -6324,7 +6386,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Marqab Al-Shammas is an old mud watchtower at the northern edge of the historic Al-Shammas quarter, while Marqab Al-Sunqur marks another stretch of Buraydah\'s former defensive perimeter.',
         'Two of the old town wall\'s gates — Bab Al-Qasr and Al-Bab Al-Qibli — have been rebuilt to mark where Buraydah\'s historic fortifications once stood.'
       ],
-      history: ['Like most Najdi towns, old Buraydah was enclosed by a mud defensive wall with watchtowers and gates, built for protection during the tribal and dynastic conflicts of the 18th and 19th centuries, before the walls were largely dismantled as the city grew.'],
+      history: [
+        'Buraydah was founded in the 16th century where the roads between Riyadh, Hail and Madinah meet. Its markets grew rich, and that made it a prize for every ruler in Najd.',
+        'The British Gazetteer of 1908 describes the town with a strong mud wall and square towers at intervals, and a large fort at the northern end, the Qasr Muhanna, named after the family that ruled Buraydah.',
+        'According to researchers the gates were built between 1850 and 1901. When the town outgrew its wall they were pulled down, and hardly any plans were left. For the rebuilding, old inhabitants were asked what they remembered.'
+      ],
       religious: null,
       highlights: ['Historic watchtowers', 'Rebuilt town gates (Bab Al-Qasr, Al-Bab Al-Qibli)', 'Traces of the old defensive wall'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -7150,7 +7216,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [28.3000, 41.3000],
       tagline: 'A vast red sand sea north of Hail, famous for desert rallies and star-filled skies.',
       overview: ['The Great Nafud (An Nafud) is a large sand desert stretching north of Hail city and Jubbah, known for red dunes shaped by wind, with wadis, gravel plains and rocky outcrops mixed through it. It has hosted the Hail International Rally, a cross-country motorsport event through the dunes since 2006, and is popular for desert safaris and camping.'],
-      history: ['The 2006 Hail Rally marked Saudi Arabia\'s first foray into international motorsport, a precursor to later events such as the Dakar Rally.'],
+      history: [
+        'The Nafud was not always dry. Again and again in the last 400,000 years there were rainy periods with grassland and lakes between the dunes, and people came here from Africa. Hippopotamuses lived in the lakes.',
+        'In 2016 archaeologists found a small finger bone of a human being in the bed of an old lake called Al Wusta. It is at least 85,000 years old, which made it the oldest directly dated fossil of our species outside Africa and the Levant when it was published in 2018.',
+        'Later the desert was a barrier that only the Bedouin knew how to cross, from well to well. European travellers such as William Palgrave in 1862 and Lady Anne Blunt in 1879 rode through it on their way to Hail and described the red sand with amazement.',
+        'The 2006 Hail Rally marked Saudi Arabia\'s first foray into international motorsport, a precursor to later events such as the Dakar Rally.'
+      ],
       religious: null,
       highlights: ['Red sand dunes', 'Desert safaris and camping', 'Hail International Rally route (seasonal)'],
       hours: { summary: 'Open at all times', details: [], note: 'A 4x4 and a local guide are strongly recommended for deep desert driving.' },
@@ -10378,7 +10449,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.6316, 46.7132],
       tagline: 'A traditional clothing and craft market beside Masmak Fort.',
       overview: ['Souq Al-Thumairi is a covered traditional market in old Riyadh, a few steps from Masmak Fort, selling thobes, bishts, abayas, fabric and everyday household goods at local prices.'],
-      history: ['Part of the old Deira market quarter that grew up around Qasr Al-Hukm and the fort, long before the city\'s modern expansion.'],
+      history: [
+        'The name comes from the Thumairi Gate, the eastern gate of old Riyadh. Travellers from the Gulf side entered the town here, and the street led them past the Masmak to the ruler\'s palace.',
+        'Daham ibn Dawwas, the ruler of Riyadh, first put a wall around the town in the 1740s. It was destroyed and rebuilt several times, for the last time after King Abdulaziz took Riyadh in 1902. It had nine gates.',
+        'In 1950 the wall was taken down so that the city could grow. The Thumairi Gate was later built again as a reminder.',
+        'Part of the old Deira market quarter that grew up around Qasr Al-Hukm and the fort, long before the city\'s modern expansion.'
+      ],
       religious: null,
       highlights: ['Traditional Saudi clothing', 'Fabric and tailoring shops', 'Low, bargaining-friendly prices', 'A few steps from Masmak Fort'],
       hours: { summary: 'Daily, morning to evening; closed during prayer times', details: [], note: 'Busiest in the evening.' },
@@ -10778,7 +10854,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.6303, 46.7140],
       tagline: 'Riyadh\'s oldest traditional market for carpets, oud and antiques.',
       overview: ['Souq Al-Zal is a traditional market beside Masmak Fortress, selling carpets (zal), bishts, swords, perfumes, oud, antiques and Bedouin crafts. In the evenings, an open-air auction area comes alive.'],
-      history: ['The market has served old Riyadh since the early 20th century and is one of the city\'s most authentic shopping experiences.'],
+      history: [
+        'The market dates from 1319 AH (1901), just before the young Abdulaziz took Riyadh back at the Masmak nearby in January 1902. The town then still lay inside its mud wall. Zal comes from zuliyya, a word for a carpet.',
+        'It stood where people came every day, between the ruler\'s palace, the great mosque and the fort. Traders sold carpets, men\'s cloaks and weapons here, and some shops have passed from father to son.',
+        'When Riyadh was rebuilt in concrete, the old quarter around it largely vanished, but the market remained. The city renovated it in 2005; it covers about 38,000 square metres.'
+      ],
       religious: null,
       highlights: ['Carpets and bishts', 'Oud and perfumes', 'Antiques auction'],
       hours: { summary: 'Typically morning and from late afternoon to night', details: [], note: 'Shops close during prayer times.' },
@@ -12052,8 +12132,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Nearby, Suq Al-Majlis Marat is the town\'s historic commercial market, where traders once gathered in old Marat.',
       ],
       history: [
-        'Khalid ibn al-Walid was one of the most prominent military commanders of early Islam, and a well attributed to him ties Marat directly into the earliest decades of Islamic history in Arabia.',
+        'Marat is one of the oldest towns of Najd and lies at the foot of Mount Kumait. "Secure Kumait, and you secure Marat" is an old saying: whoever stood on the mountain saw every enemy in time. At its foot is a pool where floodwater collects.',
+        'After the death of the Prophet ﷺ in 632 some tribes broke away, and the caliph Abu Bakr sent Khalid ibn al-Walid against them. Tradition says that his army dug this well when it passed through Al-Washm on the way to fight Musaylimah in Al-Yamamah.',
         'The old town\'s gated layout, with named gates like Bab Al-Naqib, reflects the defensive planning typical of Najdi settlements before modern expansion.',
+        'The researcher Abdullah al-Duwaihi has collected the history of the town, its families, quarters and markets in a book of about 700 pages.'
       ],
       religious: null,
       highlights: ['Bi\'r Al-Walidi, attributed to Khalid ibn al-Walid', 'Bab Al-Naqib and Al-Hafsiya, the old town gates', 'Suq Al-Majlis, Marat\'s historic market'],
@@ -16023,7 +16105,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [30.3100, 40.1964],
       tagline: 'One of the Arabian Peninsula\'s oldest known human-occupation sites — Oldowan-era stone tools roughly 1.3 million years old.',
       overview: ['Al-Shuwayhitiyah, in Suwayr governorate, is one of the most significant Palaeolithic sites on the Arabian Peninsula: surveys have recovered more than 1,884 stone tools consistent with the Oldowan technological tradition, among the earliest and simplest stone-tool-making methods known from human prehistory, implying a human or hominin presence in this part of Arabia roughly 1.3 million years ago.'],
-      history: ['The Oldowan is the earliest widely recognised stone-tool industry, first identified in East Africa and associated with early members of the genus Homo and related hominins. Finding Oldowan-type tools in such quantity at Al-Shuwayhitiyah places this corner of northern Saudi Arabia among the small number of confirmed early Lower Palaeolithic sites outside Africa, contributing directly to the scientific debate on how and when early hominins first dispersed out of Africa across the Arabian Peninsula — making this one of the most scientifically important, if visually unassuming, archaeological sites in the entire Al-Jawf region.'],
+      history: [
+        'The site was found in 1977 during the great survey of the antiquities of Saudi Arabia. Eight years later American archaeologists came to study it more closely. The finds lie at sixteen spots along the valley.',
+        'The tools are very simple: pebbles with a few flakes struck off to make an edge, stone balls, scrapers and drills. They look like those from the Olduvai Gorge in Tanzania, and the age of about 1.3 million years rests on this likeness, for the stones themselves could not be dated.',
+        'In those days there was water here, with grass and animals. The makers were early humans of an older species than ours.',
+        'The Oldowan is the earliest widely recognised stone-tool industry, first identified in East Africa and associated with early members of the genus Homo and related hominins. Finding Oldowan-type tools in such quantity at Al-Shuwayhitiyah places this corner of northern Saudi Arabia among the small number of confirmed early Lower Palaeolithic sites outside Africa, contributing directly to the scientific debate on how and when early hominins first dispersed out of Africa across the Arabian Peninsula — making this one of the most scientifically important, if visually unassuming, archaeological sites in the entire Al-Jawf region.'
+      ],
       religious: null,
       highlights: ['1,884+ Oldowan-type stone tools recovered', 'Among Arabia\'s oldest documented human-occupation evidence (~1.3 million years)', 'Key site in Out-of-Africa dispersal research'],
       hours: { summary: 'Daytime', details: [], note: 'Remote research site — a local or academic guide is recommended.' },
