@@ -1331,7 +1331,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.2691, 37.5275],
       tagline: 'A volcanic lava field of about 50 cinder cones east of Umluj.',
       overview: ['Harrat Lunayyir is a basaltic lava field in north-western Saudi Arabia, roughly 200 km from the Red Sea spreading centre, containing around 50 volcanic cones formed over the last 10,000 years.'],
-      history: ['Volcanic activity here dates back roughly 500,000 years. In 2009 an earthquake swarm and an 8 km surface rupture led to the evacuation of over 30,000 residents from the nearby town of Al-Ays; activity subsided by August 2009. A 2026 Saudi Geological Survey study flags the field\'s central zone as a seismic/volcanic hazard area that is also being considered for tourism development.'],
+      history: [
+        'Volcanic activity here dates back roughly 500,000 years. In 2009 an earthquake swarm and an 8 km surface rupture led to the evacuation of over 30,000 residents from the nearby town of Al-Ays; activity subsided by August 2009. A 2026 Saudi Geological Survey study flags the field\'s central zone as a seismic/volcanic hazard area that is also being considered for tourism development.',
+        'In April 2009 the ground began to tremble. By June more than 30,000 earthquakes had been counted, most of them too weak to feel. On 19 May the strongest, of magnitude 5.4, cracked walls in Al-Ays, and a rift eight kilometres long opened in the desert. The government took between 30,000 and 40,000 people to safety.',
+        'Saudi and American scientists later found the reason: molten rock had pushed up from below and stopped shortly before it reached the surface. They speak of a failed eruption. The people came home, but the scientists say that an eruption in the coming decades is possible, even if nobody can say when.'
+      ],
       religious: null,
       highlights: ['Dozens of volcanic cones', 'Black lava fields', 'Dramatic desert-volcano scenery'],
       hours: { summary: 'Daylight hours', details: [], note: 'This is a scientifically monitored hazard area as well as a scenic one — travel with a guide and check current conditions.' },
@@ -3238,6 +3242,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       history: [
         'Maqna lies in the historical land of Madyan (Midian). The area around the springs includes remains of an early Islamic archaeological site.',
         'Local historical sources note Maqna as a place where an agreement was made between the Muslims and the local tribes (such as Judham) in the time of the Prophet ﷺ.',
+        'The traveller Richard Burton came here in the winter of 1877 to 1878; the ruler of Egypt had sent him to look for minerals in Midian. Above the palms he was shown the foundations of a place called the Oratory of Moses. He also noted that the true Well of Moses of the old geographers had been forgotten.',
         'Today the site has been landscaped with walkways, a parking area and step-free paths, and it lies within the NEOM development region.'
       ],
       religious: [
@@ -3641,7 +3646,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.6327, 43.5014],
       tagline: 'Rafha\'s first commercial center, more than 70 years old.',
       overview: ['The Old Rafha Market was the town\'s first organized commercial center, in operation for more than 70 years, and remains a reference point for the town\'s early 20th-century growth around the Tapline pumping station and the surrounding desert trade routes.'],
-      history: ['Rafha grew rapidly through the mid-20th century as Tapline construction and the Darb Zubaydah trade routes brought settled population to the area; its old market reflects that early commercial growth before the town\'s modern expansion.'],
+      history: [
+        'Rafha was one of the five Saudi pumping stations of the Tapline, which was built between 1947 and 1950. The station drew workers and their families, and trade grew around it.',
+        'Rafha grew rapidly through the mid-20th century as Tapline construction and the Darb Zubaydah trade routes brought settled population to the area; its old market reflects that early commercial growth before the town\'s modern expansion.',
+        'The company also did business with local people: between 1947 and 1952 more than 46 million dollars went to independent contractors along the line. The pipeline was closed in 1990; the town stayed.'
+      ],
       religious: null,
       highlights: ['Historic shopfronts', 'Still-active local trade'],
       hours: { summary: 'Daytime, market hours vary', details: [], note: '' },
@@ -3658,7 +3667,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The Old Al-Emarah Palace, also known as King Saud Palace, is Arar\'s historic seat of local government, built of cut stone in 1373 AH (1953–1954 CE) — right at the start of the reign of King Saud bin Abdulaziz, who succeeded his father King Abdulaziz (the founder of modern Saudi Arabia) in November 1953.',
         'As an emirate (emarah) building, it housed the regional governor\'s administration for Arar and the surrounding frontier district at a time when the town was still taking shape around the new Tapline pumping station a few years earlier.'
       ],
-      history: ['The palace\'s construction in 1953–54 coincides almost exactly with the transition from King Abdulaziz to King Saud, making it a physical marker of how quickly the Saudi state extended formal administration to its remote northern frontier region as road and pipeline infrastructure made the area more accessible.'],
+      history: [
+        'When King Saud came to the throne, Arar was still a very young town beside the Tapline. In 1954 this palace was built in its centre as the residence of the governor. It is one of the oldest buildings of the city.',
+        'It has only one storey and a curved plan and covers 1,485 square metres. There were offices for the officials, halls where the governor received citizens and guests, a meeting room and a dining hall.',
+        'The palace\'s construction in 1953–54 coincides almost exactly with the transition from King Abdulaziz to King Saud, making it a physical marker of how quickly the Saudi state extended formal administration to its remote northern frontier region as road and pipeline infrastructure made the area more accessible.'
+      ],
       religious: null,
       highlights: ['Cut-stone 1950s administrative palace', 'Named for King Saud bin Abdulaziz'],
       hours: { summary: 'Exterior viewing; interior access may require permission', details: [], note: '' },
@@ -3791,7 +3804,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Nearby, Souq Al-Harim (also known as Al-Jaddah Market), in Al-Aziziyah district, is a traditional market that historically catered especially to women shoppers — a distinct feature of Gulf and Arabian market culture — and remains a point of reference for the town\'s older commercial life.',
         'The Prince Abdullah bin Abdulaziz bin Musaed Mosque, built in 1417 AH (around 1996–97 CE), is one of Arar\'s principal pieces of Islamic architecture and a major congregational mosque for the town.'
       ],
-      history: ["Arar\u2019s growth from a small Tapline-era outpost into the Northern Borders Province\u2019s capital is reflected in these layered landmarks: a mid-20th-century water tower and traditional market from the town\u2019s early years, followed decades later by a major mosque built as the town\u2019s population and administrative importance grew."],
+      history: [
+        'The older name of Arar is Badanah. Under this name it was one of the five pumping stations of the Tapline in Saudi Arabia, which began work in 1950.',
+        'Arar’s growth from a small Tapline-era outpost into the Northern Borders Province’s capital is reflected in these layered landmarks: a mid-20th-century water tower and traditional market from the town’s early years, followed decades later by a major mosque built as the town’s population and administrative importance grew.',
+        'The pipeline was closed in 1990, but the towns along it went on growing.'
+      ],
       religious: ['The Prince Abdullah bin Abdulaziz bin Musaed Mosque continues to serve as one of Arar\'s main mosques for daily prayers and Friday congregational prayer.'],
       highlights: ['Arar Water Tower, Al-Khalij district', 'Souq Al-Harim / Al-Jaddah traditional market', 'Prince Abdullah bin Abdulaziz bin Musaed Mosque (1417 AH)'],
       hours: { summary: 'Exterior viewing any time; mosque open for prayer times; market hours vary', details: [], note: '' },
@@ -3889,7 +3906,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [31.6786, 38.6496],
       tagline: 'One of the province\'s oldest schools, founded in 1951.',
       overview: ['Hittin School, also remembered as the Tapline School, was founded in 1371 AH (1951 CE) and is counted among the oldest schools in the Northern Borders Province — established in the same wave of Tapline-driven development that brought roads, housing and services to Turaif alongside the pipeline\'s pumping station.'],
-      history: ['Early schools built in company towns like Turaif during the Tapline era were often among the first formal educational institutions in their districts, helping extend Saudi Arabia\'s expanding national education system into the kingdom\'s remote northern frontier through the 1950s.'],
+      history: [
+        'In 1945 there was no town of Turaif. Then the pipeline from the oil fields to the Mediterranean was laid between 1947 and 1950, and one of its pumping stations was set up here near the Jordanian border. Workers and their families came, and a town with its services grew up.',
+        'Early schools built in company towns like Turaif during the Tapline era were often among the first formal educational institutions in their districts, helping extend Saudi Arabia\'s expanding national education system into the kingdom\'s remote northern frontier through the 1950s.',
+        'Oil stopped flowing in 1990, but the town remained. Former workers still remember life on the Tapline warmly.'
+      ],
       religious: null,
       highlights: ['Founded 1371 AH / 1951 CE', 'One of the province\'s oldest schools'],
       hours: { summary: 'Historic building, exterior viewing', details: [], note: '' },
@@ -4705,7 +4726,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.8663, 38.2442],
       tagline: 'Protected canyons where Arabian leopards and ibex are being restored.',
       overview: ['Sharaan is a large protected area south-east of AlUla, with sandstone canyons, volcanic plateaus and acacia valleys. It is the focus of programmes to reintroduce Arabian oryx, gazelles and ibex, and to protect the critically endangered Arabian leopard.'],
-      history: ['Established by the Royal Commission for AlUla in 2019.'],
+      history: [
+        'Ibex, gazelles, ostriches and leopards once lived in this country. In modern times the wild animals disappeared from the valleys.',
+        'The Crown Prince opened the reserve on 10 February 2019, and the first small groups of animals were set free in the same month. In the winter of 2023 the programme covered up to 1,580 oryx, gazelles and ibex in Sharaan and two neighbouring reserves.',
+        'The great aim is the return of the Arabian leopard, of which fewer than 200 are believed to be left. It is bred in a centre in Taif; three cubs were born in 2022 and seven in 2023. One day their descendants are to live here again.'
+      ],
       religious: null,
       highlights: ['Guided wildlife drives', 'Canyon hikes', 'Stargazing'],
       hours: { summary: 'Guided experiences only', details: [], note: 'Independent entry is not allowed.' },
@@ -4776,7 +4801,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.6903, 46.6853], 
       tagline: 'Riyadh\'s first skyscraper with a golden glass globe.',
       overview: ['The 267 m Al Faisaliah Tower is crowned by a golden glass globe containing a restaurant with panoramic views. The complex includes a hotel and shopping centre.'],
-      history: ['Designed by Foster + Partners and completed in 2000, it was the first skyscraper in Saudi Arabia.'],
+      history: [
+        'The tower bears the name of King Faisal. The charitable foundation named after him built it so that the income would pay for its charity and for the King Faisal Prize.',
+        'The British architect Norman Foster drew it as a slim pyramid. Saudipedia compares its shape with the old minaret of the Umar ibn al-Khattab Mosque in Al-Jawf. Work began in 1997.',
+        'On 14 May 2000 it was opened, the first skyscraper of the country, 267 metres high. The golden ball near the top is 24 metres wide and made of 655 panes of glass. Two years later the Kingdom Centre became taller.'
+      ],
       religious: null,
       highlights: ['The Globe restaurant', 'City views', 'Mall'],
       hours: { summary: 'Restaurant/viewing typically afternoon to late evening', details: [], note: 'Access to the globe is usually via dining reservation.' },
@@ -5112,9 +5141,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: ['Hafar Al-Batin, in the far north of the Eastern Province near the Kuwaiti and Iraqi borders, sits in a historically important wadi (Wadi al-Batin) that carried one of the historic Basra–Makkah Hajj routes. After winter rains the surrounding desert and the nearby Qaysumah area turn green with seasonal pasture, drawing campers and truffle hunters.'],
       history: [
         'The town grew around its position on an old caravan and pilgrimage route along Wadi al-Batin, and has long served as a market and transit point for the northern desert region. Its own name — Hafar Al-Batin, "the dug wells of the valley" — comes from a set of wells that Companion of the Prophet Abu Musa Al-Ash\'ari (RA) had dug in 17 AH (638 CE), under Caliph Umar\'s rule, to supply water to Hajj pilgrims and caravans travelling from Basra towards Makkah.',
+        'Sources do not agree on the date of the wells: some name the time of the caliph Umar, others that of Uthman (644–656), when pilgrims complained that there was no water on this road.',
         'North-west of the town, the six stone-lined Al-Waqba Wells, about 45 m deep, were another key watering point on the same Basra–Madinah pilgrimage route, and the area is also remembered in Arabian history for the early Islamic-era "Day of Al-Waqba" (Yawm al-Waqba).',
         'About 60 km away, the Al-Kharja archaeological site, also on the Basra–Makkah Hajj route, preserves the sand-buried ruins of a palace, fort, mosque, wells, a reservoir and a dam. South of town, Dhat Al-Ashar (also called Umm Ashar) was a major "manzil" rest stop on the same Basra pilgrim road (Darb al-Hajj al-Basri), historically used by pilgrims for water and rest.',
-        'In the mid-20th century, Al-Qaysumah grew up as the first town and pumping station built in Saudi Arabia for the Trans-Arabian Pipeline (Tapline), an important landmark in the country\'s early oil-transport and industrial history.'
+        'In the mid-20th century, Al-Qaysumah grew up as the first town and pumping station built in Saudi Arabia for the Trans-Arabian Pipeline (Tapline), an important landmark in the country\'s early oil-transport and industrial history.',
+        'In the 1970s and 1980s King Khalid Military City was built some sixty kilometres to the south, and Hafar Al-Batin grew quickly. In February 1991, during the war to free Kuwait, Iraqi missiles were fired at the city. Today several hundred thousand people live here.'
       ],
       religious: ['The Abu Musa Al-Ash\'ari Wells and the pilgrim-route stations around Hafar Al-Batin are tied to the early history of the Hajj overland route from Iraq to the Hijaz.'],
       highlights: ['Abu Musa Al-Ash\'ari Wells (Hafar Abi Musa), dug 638 CE', 'Al-Waqba Wells, c. 45 m deep stone-lined wells on the pilgrim road', 'Al-Kharja archaeological site: buried palace, fort, mosque and dam', 'Dhat Al-Ashar (Umm Ashar) historic pilgrim rest stop', 'Al-Qaysumah, Saudi Arabia\'s first Tapline pumping-station town', 'Seasonal green desert pasture after rain', 'Truffle (faga) hunting season', 'Desert camping'],
@@ -5548,7 +5579,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.3097, 46.1275],
       tagline: 'Saudi Arabia\'s first Trans-Arabian Pipeline town and pumping station.',
       overview: ['Al-Qaisumah grew up in the mid-20th century as Saudi Arabia\'s first town and pumping station built for the Trans-Arabian Pipeline (Tapline), which carried crude oil from the Eastern Province across Arabia to the Mediterranean.'],
-      history: ['An important landmark in Saudi Arabia\'s early industrialisation and oil-transport history, Al-Qaisumah\'s Tapline station reflects the country\'s transition into a modern oil economy in the mid-20th century.'],
+      history: [
+        'After the Second World War Europe needed oil, and the way by sea around Arabia was long. So a pipeline was to cross the desert. From 1947 more than 16,000 men laid it, and on 25 September 1950 the last joint was welded. With its 1,648 kilometres to Sidon in Lebanon it was then the largest oil pipeline in the world.',
+        'Al-Qaisumah had one of the five pumping stations on Saudi soil. Before that there was no town here. The station brought workers and their families, and a town grew.',
+        'After 1976 oil no longer ran through to the sea, and in 1990 the line was closed for good. The Tapline is the first registered industrial heritage site of Saudi Arabia.'
+      ],
       religious: null,
       highlights: ['Saudi Arabia\'s first Tapline pumping station and town', 'Mid-20th-century industrial heritage'],
       hours: { summary: 'Check current access', details: [], note: '' },
@@ -7637,7 +7672,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         "Al-Ha'it Governorate holds several smaller archaeological sites beyond its main Al-Hait/Fadak oasis town: Al-Huwayyit (the ancient settlement of Yadi', also called Badi', with Thamudic inscriptions and early Islamic settlement remains), Jutha (Neolithic cattle carvings and stone cairns) and Al-Qawr, near Iblah village (further Thamudic rock art).",
         "The governorate is also linked to Qa' Al-Sibaq wal-Dhais, a historic plain traditionally identified with the War of Dahis and Al-Ghabra — a famous pre-Islamic intertribal conflict between the Abs and Dhubyan tribes, sparked by a disputed horse race, which became proverbial in Arabic literature and poetry for the destructiveness of tribal feuds."
       ],
-      history: ["The War of Dahis and Al-Ghabra is one of the best-known Ayyam al-Arab (\"Days of the Arabs\") — pre-Islamic intertribal conflicts — traditionally said to have lasted decades. Whether this exact plain was its setting rests on local tradition rather than firm archaeological proof, but the story remains deeply embedded in Arabic cultural memory."],
+      history: [
+        'Al-Ha\'it itself is the ancient Padakku, later called Fadak. About 2,550 years ago Nabonidus, the last king of Babylon, had his picture cut into a basalt rock there, with 26 lines of cuneiform writing below it. It is the longest cuneiform inscription found in Saudi Arabia.',
+        'Al-Huwayyit was also a town behind a long wall. Archaeologists recognised it only recently, on satellite pictures, as one of the walled oases of north-west Arabia, together with Al-Ha\'it, Khaybar and Dumat al-Jandal. Such walls protected the people, their gardens and their water.',
+        'The War of Dahis and Al-Ghabra is one of the best-known Ayyam al-Arab ("Days of the Arabs") — pre-Islamic intertribal conflicts — traditionally said to have lasted decades. Whether this exact plain was its setting rests on local tradition rather than firm archaeological proof, but the story remains deeply embedded in Arabic cultural memory.'
+      ],
       religious: null,
       highlights: ["Al-Huwayyit (ancient Yadi'/Badi')", 'Jutha Neolithic rock art & stone cairns', 'Al-Qawr rock art, Iblah village', "Qa' Al-Sibaq wal-Dhais — traditional site of the War of Dahis and Al-Ghabra"],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8389,7 +8428,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [16.966538, 42.829523],
       tagline: 'A rebuilt 1583 Ottoman-governor\'s fort, a 17th-century mosque, and the ruined old capital of Mikhlaf Al-Sulaimani.',
       overview: ['Abu Arish Castle, also known as Dar Al-Nasr Castle, is a square brick fort rebuilt in 1583 CE (991 AH) by an Ottoman governor on an older foundation, reflecting Abu \'Arish\'s long run as a seat of regional power. The nearby Al-A\'la Mosque, a three-domed mosque from the 17th century (11th century AH), is one of the town\'s oldest surviving religious buildings. On the edge of town, the ruins known as Upper Jazan Historical City (Al-Judur) mark the site of the old capital of Mikhlaf Al-Sulaimani — a historic administrative region covering much of what is now Jazan — along with the remains of Al-Thurayya Fort.'],
-      history: ['Abu \'Arish\'s long history as a regional capital (Mikhlaf Al-Sulaimani, later an Ottoman and then Idrisid administrative seat) left it with an unusually dense cluster of forts, mosques and palace ruins for a town of its size.'],
+      history: [
+        'The town lies on the old pilgrim road and has been known for about a thousand years; earlier it was called Darb al-Naja. Its name comes from the arish, a shelter of branches. The town also lived from salt.',
+        'Its great time was the 18th century. In 1730 the Sharif Muhammad ibn Ahmad of the Khayrat family was made governor by the Imam of Yemen and soon ruled on his own. When the Danish expedition of Carsten Niebuhr came to Arabia in 1763, Abu Arish controlled the coast from Al-Qunfudhah to Al-Luhayyah.',
+        'Abu \'Arish\'s long history as a regional capital (Mikhlaf Al-Sulaimani, later an Ottoman and then Idrisid administrative seat) left it with an unusually dense cluster of forts, mosques and palace ruins for a town of its size.'
+      ],
       religious: null,
       highlights: ['1583 Ottoman-rebuilt Dar Al-Nasr fort', '17th-century three-domed Al-A\'la Mosque', 'Ruins of the old Mikhlaf Al-Sulaimani capital'],
       hours: { summary: 'Exteriors viewable in daylight hours', details: [], note: '' },
@@ -9268,8 +9311,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its best-known moment in Islamic history came in 8 AH (630 CE), when the Prophet Muhammad ﷺ and some 10,000 Muslim troops camped here on their approach to Makkah, shortly before the largely peaceful Conquest of Makkah.'
       ],
       history: [
-        'Prehistoric stone tools found in the wadi place human activity here among the oldest documented in the wider Makkah region, long predating its Islamic significance.',
-        'The Muslim army\'s camp at Marr al-Zahran before the Conquest of Makkah is one of the pivotal moments of the Seerah, when the Prophet ﷺ ordered his companions to light many fires so the size of the approaching force would be clear to the Quraysh, contributing to the city\'s largely bloodless surrender.'
+        'The valley begins in the mountains near Taif and reaches the Red Sea south of Jeddah after more than 200 kilometres. Early people made hand axes here from basalt and other volcanic stone. Archaeologists count thirty-two old sites along it.',
+        'The Muslim army\'s camp at Marr al-Zahran before the Conquest of Makkah is one of the pivotal moments of the Seerah, when the Prophet ﷺ ordered his companions to light many fires so the size of the approaching force would be clear to the Quraysh, contributing to the city\'s largely bloodless surrender.',
+        'For a long time the valley was a station of the Hajj, known for its wells, springs and fertile land. In 1985 a dam was built to make use of the floods.'
       ],
       religious: ['The camp at Marr al-Zahran is remembered as the final staging point before the Conquest of Makkah, one of the most significant events of the Prophet\'s ﷺ life, after which the Kaaba was cleansed of idols.'],
       highlights: ['Prehistoric Acheulean stone-tool finds', 'Camp site before the Conquest of Makkah (630 CE)', 'Ancient rock inscriptions along the valley'],
@@ -10333,8 +10377,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Scattered across the harrat are the ancient wells of Hafar Kishb, which supplied water to caravans making this demanding crossing, and the field also contains the geologically remarkable Al-Wahbah Crater at its margin.'
       ],
       history: [
-        'The Basra–Makkah route was one of several major pilgrim roads converging on the holy city before modern transport, and water infrastructure like Hafar Kishb\'s wells was essential to making the crossing of this harsh volcanic terrain survivable for large caravans.',
-        'Harrat Kishb\'s volcanic landscape, combined with its documented role in pilgrim history, makes it significant both geologically and as a record of how medieval and early modern Hajj logistics were organised across the Arabian interior.'
+        'Fire made this land. The field covers about 5,900 square kilometres and is younger than other lava fields of western Arabia. Eruptions built cones, domes and black plains. At Jabal Hil a lake of lava once filled the crater and ran over its edge.',
+        'The great hole of Al-Wahbah is a little more than one million years old. It was made by a steam explosion, when molten rock met water under the ground.',
+        'The youngest lava, at Jabal Aslaj and Jabal Hil, flowed only within the last few thousand years. No eruption has a known date.',
+        'The Basra–Makkah route was one of several major pilgrim roads converging on the holy city before modern transport, and water infrastructure like Hafar Kishb\'s wells was essential to making the crossing of this harsh volcanic terrain survivable for large caravans.'
       ],
       highlights: ['Ancient wells of Hafar Kishb', 'Position on the historic Basra–Makkah pilgrim route', 'Contains the Al-Wahbah Crater at its edge'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'A 4x4 is recommended for the volcanic terrain.' },
@@ -10525,6 +10571,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       history: [
         'The tube formed when molten basalt kept flowing beneath a cooled crust of lava and then drained away, leaving a hollow tunnel.',
         'Excavations by the Saudi Heritage Commission with King Saud University and the Max Planck Institute of Geoanthropology show that people used the cave repeatedly between about 10,000 and 7,000 years ago. Stone tools, charcoal, textile fragments and carved wood suggest pastoralists sheltered here while herding livestock, with later use in the Bronze Age.',
+        'It was the first excavation of a lava tube in Arabia. The tools were made from fine green obsidian, a volcanic glass. The researchers believe that the cave lay on a road along which herders moved with their animals from one oasis to the next. The study also points to the rise of oasis farming.',
         'Rock-art engravings nearby show cattle, sheep, goats and hunting scenes with dogs.',
         'Researchers also found hundreds of thousands of bones from at least 14 animal species — including striped hyenas, horses, wild asses, camels and ibex, and some human remains — collected over millennia by striped hyenas that used parts of the cave as a den.'
       ],
@@ -11086,7 +11133,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.7657, 46.6407], wiki: 'https://en.wikipedia.org/wiki/King_Abdullah_Financial_District',
       tagline: 'Futuristic skyscrapers, a skywalk and a striking metro station.',
       overview: ['KAFD is a modern business district of bold skyscrapers connected by an elevated walkway, with cafés, restaurants and public art. Its metro station, designed by Zaha Hadid Architects, is an architectural landmark.'],
-      history: ['Planned from 2006, the district opened in phases from the late 2010s.'],
+      history: [
+        'King Abdullah\'s government announced the district in May 2006: it was to be the financial centre of the country. The Danish office Henning Larsen drew the plan, and well-known architects from many countries designed the towers. The highest, the PIF Tower, rises about 380 metres.',
+        'The work took much longer than planned. The first part was expected in 2017. Later the Public Investment Fund took over the district, and companies and residents moved in step by step.',
+        'The metro station by Zaha Hadid Architects, wrapped in a shell like a net of waves, opened with the first lines of the Riyadh Metro at the beginning of December 2024.'
+      ],
       religious: null,
       highlights: ['KAFD Metro Station', 'Skyscraper architecture', 'Evening skywalk'],
       hours: { summary: 'Public areas open daily', details: [], note: '' },
@@ -12224,8 +12275,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'His house, in Huraymila\'s old town, is a mud-brick residence of about 275 square metres built in 1738 (1152 Hijri). Nearby, the Sheikh Mohammed bin Abdul Wahab Mosque (also known as Al-Qarasha) in the Al Dirah area is a historic 18th-century mosque associated with him.',
       ],
       history: [
-        'Muhammad ibn Abd al-Wahhab left Huraymila to pursue religious study and eventually formed an alliance with Muhammad ibn Saud in Diriyah in 1744, a partnership that laid the religious and political groundwork for the First Saudi State.',
-        'His early home and mosque in Huraymila remain significant heritage sites for understanding the intellectual origins of the Saudi state.',
+        'His father was the judge of Al-Uyaynah. He fell out with its ruler and moved to Huraymila in 1139 AH (about 1726). After years of study in Madinah, Basra and Al-Ahsa the son joined him here.',
+        'In Huraymila he taught and, according to several biographies, wrote his best-known work, Kitab al-Tawhid, the Book of the Oneness of God. After his father\'s death in 1740 he preached openly. He met resistance, and a group even planned to kill him. So he went back to Al-Uyaynah and from there, in 1744, to Diriyah, where Imam Muhammad ibn Saud became his ally.',
+        'A newspaper report of 2018 quotes a resident who had heard that the sheikh\'s original house was pulled down long ago. Ask in the town before you go what can be seen today.'
       ],
       religious: null,
       highlights: ['The house of Muhammad ibn Abd al-Wahhab (built 1738)', 'Sheikh Mohammed bin Abdul Wahab Mosque (Al-Qarasha), 18th century', 'An early home of a founding figure of the Saudi state'],
@@ -12520,7 +12572,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The Saudi Heritage Commission has documented evidence here of a far more humid ancient climate and fossil remains estimated at up to 8 million years old, making the caves a significant site for understanding Arabia\'s deep geological and climatic past.',
       ],
       history: [
-        'Findings like these fit into a broader picture emerging from Saudi Arabia\'s "Green Arabia" research, which has found repeated wetter periods in the peninsula\'s past when lakes, rivers and richer vegetation supported more varied wildlife than today\'s desert.',
+        'In 2019 scientists took 22 samples of dripstone from seven caves on the As-Sulb plateau, north-east of Riyadh. Dripstone grows only when rain seeps through the ground, so every layer is the memory of a wet time. The results appeared in the journal Nature in April 2025.',
+        'They reach back eight million years, further than any earlier climate record of Arabia. Again and again rain came from the south with the monsoon, and the desert became green for thousands of years. Over time the wet periods grew weaker.',
+        'In such times animals could wander between Africa and Asia. Fossils prove that hippopotamus and crocodiles once lived in what is desert today.',
+        'Findings like these fit into a broader picture emerging from Saudi Arabia\'s "Green Arabia" research, which has found repeated wetter periods in the peninsula\'s past when lakes, rivers and richer vegetation supported more varied wildlife than today\'s desert.'
       ],
       religious: null,
       highlights: ['Desert cave system on the Al-Summan plateau', 'Evidence of an ancient humid climate', 'Fossils estimated at up to 8 million years old'],
@@ -13052,7 +13107,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'South of Al-Kharj oasis, the Ain Al-Dila\' Necropolis is a Bronze and Iron Age cemetery of dry-stone burial cairns stretching about 4 km long and 0.5 km wide.',
         'At the foot of Jabal Farzan, further north near Al-Saih, the Al-Afja (Farzan) burial mounds are circular stone cairns dating to the second millennium BCE, where bronze spearheads have been found, pointing to the same long tradition of cairn burial across the Al-Kharj area.'
       ],
-      history: ['Dry-stone burial cairns of this kind are found widely across central Arabia and date from the Bronze Age into the Iron Age, reflecting mobile pastoral communities who marked their dead with substantial stone monuments across the landscape.'],
+      history: [
+        'A Saudi and French team worked in Al-Kharj from 2011. On satellite pictures it counted about 6,000 burial mounds around the oasis, some 2,800 of them at Ain Al-Dila\' alone and almost 1,600 at Al-Afja. They stand on the rocky edge of the plateau, near stone for building and near water.',
+        'Thirteen graves at Ain Al-Dila\' were opened in 2013 and 2016. One of the dead was buried at the end of the 3rd millennium BC, more than 4,000 years ago. The tombs that were studied had been robbed, some already in ancient times.',
+        'Dry-stone burial cairns of this kind are found widely across central Arabia and date from the Bronze Age into the Iron Age, reflecting mobile pastoral communities who marked their dead with substantial stone monuments across the landscape.'
+      ],
       religious: null,
       highlights: ['Ain Al-Dila\' Necropolis (4 km x 0.5 km of stone cairns)', 'Al-Afja (Farzan) burial mounds at Jabal Farzan', 'Bronze spearheads found among the Farzan cairns'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'An unstaffed archaeological landscape — avoid disturbing or removing stones.' },
@@ -16236,7 +16295,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [29.9154, 40.1965],
       tagline: 'A Thamudic and Nabataean watchtower settlement outside Sakaka.',
       overview: ['Al-Tuwayr (also written Qasr Al-Tuwayr) is an archaeological settlement on the outskirts of Sakaka combining Thamudic and Nabataean rock inscriptions, the remains of a stone watchtower that once overlooked the surrounding plain, and scattered finds of bronze coins recovered during survey work.'],
-      history: ['The mix of Thamudic script (pre-Islamic North Arabian) and Nabataean inscriptions places the site\'s main occupation in the centuries around the turn of the era, when Sakaka lay within or adjacent to the trading networks that the Nabataean kingdom extended south from Petra. The watchtower suggests the settlement also had a defensive or lookout function, likely monitoring approaches to Sakaka\'s wells and caravan routes.'],
+      history: [
+        'Pottery from the site tells its story. Already in the 1st century BC a busy settlement stood here, 34 kilometres east of the old oasis of Dumat al-Jandal. The people used pots of the Nabataean kind beside others made in the local way.',
+        'Researchers therefore ask whether an eastern branch of the Nabataeans lived here, earlier than was long believed. From the 2nd century AD on, Roman influence grew in the region.',
+        'The mix of Thamudic script (pre-Islamic North Arabian) and Nabataean inscriptions places the site\'s main occupation in the centuries around the turn of the era, when Sakaka lay within or adjacent to the trading networks that the Nabataean kingdom extended south from Petra. The watchtower suggests the settlement also had a defensive or lookout function, likely monitoring approaches to Sakaka\'s wells and caravan routes.'
+      ],
       religious: null,
       highlights: ['Thamudic and Nabataean inscriptions', 'Watchtower remains', 'Bronze coin finds'],
       hours: { summary: 'Daytime', details: [], note: 'Unsignposted — ask locally or arrange a guide.' },
@@ -16508,7 +16571,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [31.3933, 37.4994],
       tagline: 'A black-basalt village with ancient wells and sulphur-spring date gardens.',
       overview: ['Kaf Heritage Village, surrounding the hill on which Kaf Palace (Qasr Ibn Shalan) stands, is built from mud and black basalt stone, with historic wells and natural sulphur springs that once watered its date-palm gardens — a well-preserved example of Al-Jawf\'s distinctive dark-basalt vernacular architecture in a village that long predates the fortified palace above it.'],
-      history: ['Kaf grew up along the Wadi al-Sirhan caravan corridor connecting Najd to the Levant, with its sulphur springs providing a year-round water source that made it a reliable stopping point for travellers; the surrounding basalt terrain (part of the wider Harrat volcanic fields of northern Arabia) gave the village its characteristic black building stone.'],
+      history: [
+        'Kaf is one of the villages that gave Al-Qurayyat its name. For a long time the area was called Qurayyat al-Milh, the villages of salt. A British handbook of the early 20th century mentions the export of salt from this part of Wadi Sirhan.',
+        'Around 1919 Nawaf ibn al-Nuri al-Shalan built the palace on the hill. In 1925 King Abdulaziz took it over, and Kaf became the seat of the emir. When the emirate moved to the present city in 1938, its time as a capital ended.',
+        'Kaf grew up along the Wadi al-Sirhan caravan corridor connecting Najd to the Levant, with its sulphur springs providing a year-round water source that made it a reliable stopping point for travellers; the surrounding basalt terrain (part of the wider Harrat volcanic fields of northern Arabia) gave the village its characteristic black building stone.'
+      ],
       religious: null,
       highlights: ['Black-basalt houses', 'Historic wells and sulphur springs', 'Date-palm gardens', 'Adjoins Kaf Palace'],
       hours: { summary: 'Daytime', details: [], note: '' },
