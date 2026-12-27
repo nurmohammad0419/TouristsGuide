@@ -8653,7 +8653,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.485255, 39.192703],
       tagline: 'The old city\'s eastern gate and its oldest bazaar, side by side.',
       overview: [
-        'Bab Makkah ("Makkah Gate") is the surviving eastern gateway of Al-Balad\'s old city wall, historically the point through which caravans and pilgrims departed Jeddah on the overland road to Makkah. Just inside it lies Souq Al-Alawi, the oldest and busiest traditional market in the district.',
+        'Bab Makkah ("Makkah Gate") is a modern rebuilding of the eastern gateway of Al-Balad\'s old city wall, historically the point through which caravans and pilgrims departed Jeddah on the overland road to Makkah. Just inside it lies Souq Al-Alawi, the oldest and busiest traditional market in the district.',
         'Souq Al-Alawi\'s narrow covered lanes are lined with century-old shopfronts selling spices, incense, perfumes, textiles and gold, much as they have for generations of pilgrims stocking up before or after their journey.'
       ],
       history: [
