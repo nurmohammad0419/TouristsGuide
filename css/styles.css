@@ -98,7 +98,7 @@ svg { flex-shrink: 0; }
 .nav--solid { background: var(--glass); backdrop-filter: saturate(160%) blur(16px); -webkit-backdrop-filter: saturate(160%) blur(16px); box-shadow: 0 1px 0 var(--border); color: var(--text); }
 .nav__inner { display: flex; align-items: center; gap: 24px; height: 100%; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 1.15rem; letter-spacing: -.01em; }
-.brand__logo { height: 26px; width: auto; display: block; }
+.brand__logo { height: 26px; width: auto; display: block; object-fit: contain; }
 /* White logo shows by default (matches the transparent nav's white text); the
    navy logo only takes over once the nav is solid AND the theme is light,
    the one state where dark text sits on a light bar. */
@@ -500,6 +500,7 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
 .loader span { width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--border); border-top-color: var(--gold); animation: spin .8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .notfound { min-height: 70vh; display: grid; place-items: center; text-align: center; padding-top: 140px; }
+.notfound__links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 24px; }
 .notfound h1 { font-family: var(--font-serif); font-size: 6rem; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* Footer */

@@ -1,0 +1,44 @@
+# Opens every outside link on the built pages once a week. Never changes the site.
+# The result goes into one issue that is updated in place, and closed when nothing is left to do.
+name: Link check
+on:
+  schedule:
+    - cron: "37 5 * * 0"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: link-check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm run build
+      - name: Check and report
+        run: |
+          # the broken links, one address per line (not the 👀 ones)
+          must_do() { sed '/^## 👀/,$d' | grep -E '^- ' | grep -oE 'https?://[^ )]+' || true; }
+          report() {  # mode, issue title
+            n=$(python3 tools/link_check.py "$1.md")
+            echo "$1: $n to look at"
+            cat "$1.md" >> "$GITHUB_STEP_SUMMARY"
+            id=$(gh issue list --state open --limit 200 --json number,title --jq "map(select(.title == \"$2\"))[0].number // empty")
+            if [ "$n" -gt 0 ] && [ -n "$id" ]; then
+              # an edit sends no notification, so anything new also goes into a comment
+              gh issue view "$id" --json body --jq .body | tr -d '\r' | must_do | sort > before.txt
+              must_do < "$1.md" | sort | comm -13 before.txt - > new.txt
+              gh issue edit "$id" --body-file "$1.md"
+              if [ -s new.txt ]; then { echo "🔔 নতুন:"; echo; sed 's/^/- /' new.txt; } | gh issue comment "$id" --body-file -; fi
+            elif [ "$n" -gt 0 ]; then gh issue create --title "$2" --body-file "$1.md" --assignee "$GITHUB_REPOSITORY_OWNER"
+            elif [ -n "$id" ]; then gh issue close "$id" --comment "এখন সব ঠিক আছে ✅"
+            fi
+          }
+          report links "🔗 লিংক চেক"

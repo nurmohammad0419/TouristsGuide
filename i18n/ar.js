@@ -18,7 +18,7 @@ window.TG_I18N.ar = {
     prev: 'السابق', next: 'التالي',
     sep: '، ', live: '● متاح الآن', onThisPage: 'في هذه الصفحة', openPhoto: 'افتح الصورة {n}', source: 'المصدر', wikipedia: '(ويكيبيديا)',
     million: 'مليون', millionShort: ' مليون', populationM: 'السكان (مليون)', km: 'كم', m: 'م',
-    moreLanguages: 'لغات أخرى قريبًا', rights: 'جميع الحقوق محفوظة.', mapOffline: 'الخريطة غير متاحة دون اتصال.', notFound: 'الصفحة غير موجودة.'
+    moreLanguages: 'لغات أخرى قريبًا', rights: 'جميع الحقوق محفوظة.', mapOffline: 'الخريطة غير متاحة دون اتصال.', notFound: 'الصفحة غير موجودة.', notFoundHelp: 'قد يكون العنوان قديمًا أو مكتوبًا بشكل خاطئ. اختر دولة أو ابحث عن المكان.'
   },
   home: {
     pageTitle: 'GoSpotGuide — استكشف الدول موقعًا موقعًا',

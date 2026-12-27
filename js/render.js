@@ -88,7 +88,8 @@
      trailing list of component sites, e.g. "Heritage Villages of X (A, B & C)".
      The list goes only when the name before it is a collective ("Villages of",
      "Forts of") and no other spot starts with the same words; a bracket that
-     holds an alternative name is always kept. The name is never cut. */
+     holds an alternative name is always kept. Last to go is the site name, which
+     search results show above the title anyway. The name is never cut. */
   const TITLE_MAX = 60;
   // Reviewed exceptions: the bracket holds the attraction's own site names, so it stays.
   const KEEP_FULL_TITLE = new Set(['al-bad-settlement-ruins', 'al-wajh-pre-islamic-coastal-ruins', 'ancient-dams-of-khaybar']);
@@ -98,11 +99,12 @@
     const withCountry = (n) => `${n} — ${data.name} — GoSpotGuide`;
     if (withCountry(s.name).length <= TITLE_MAX) return withCountry(s.name);
     if (brand(s.name).length <= TITLE_MAX) return brand(s.name);
+    const fit = (n) => (withCountry(n).length <= TITLE_MAX ? withCountry(n) : brand(n).length <= TITLE_MAX ? brand(n) : n);
     const m = String(s.name).match(/^(.*\S)\s*\(([^()]*)\)$/);
     if (m && !KEEP_FULL_TITLE.has(s.id) && /,| & /.test(m[2]) && COLLECTIVE.test(m[1]) && !data.spots.some((o) => o !== s && String(o.name).startsWith(m[1]))) {
-      return withCountry(m[1]).length <= TITLE_MAX ? withCountry(m[1]) : brand(m[1]);
+      return fit(m[1]);
     }
-    return brand(s.name);
+    return s.name;
   }
 
   function img(src, alt, cls, attrs, width) {
@@ -783,5 +785,15 @@
     return { title: `${t('nav.plan')} — ${data.name} — GoSpotGuide`, description: fitMeta(t('plan.metaDescription', { country: data.name, regions: rlabLower(data, true) })), html };
   }
 
-  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, makeUrl, pathLang, langUrl, cName, media, cover, makeCtx, socialLinks, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, spotCard };
+  // Shown for any address that is not on the site: by the browser (js/app.js), and
+  // as dist/404.html, which GitHub Pages serves for unknown addresses.
+  function renderNotFound(ctx) {
+    const { t, url } = ctx;
+    const live = ctx.CFG.countries.filter((c) => c.status === 'live');
+    const html = `<section class="section notfound"><div class="container"><h1>404</h1><p>${t('common.notFound')} ${t('common.notFoundHelp')}</p>
+      <div class="notfound__links"><a class="btn btn--primary" href="${url.home()}">${t('nav.home')}</a>${live.map((c) => `<a class="btn btn--ghost" href="${url.country(c.id)}">${c.flag ? c.flag + ' ' : ''}${esc(ctx.cName ? ctx.cName(c) : c.name)}</a>`).join('')}</div></div></section>`;
+    return { title: `${t('common.notFound').replace(/\.$/, '')} — GoSpotGuide`, description: t('common.notFoundHelp'), html };
+  }
+
+  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, makeUrl, pathLang, langUrl, cName, media, cover, makeCtx, socialLinks, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, renderNotFound, spotCard };
 });

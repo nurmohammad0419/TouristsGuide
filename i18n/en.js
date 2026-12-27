@@ -18,7 +18,7 @@ window.TG_I18N.en = {
     prev: 'Previous', next: 'Next',
     sep: ', ', live: '● Live', onThisPage: 'On this page', openPhoto: 'Open photo {n}', source: 'Source', wikipedia: '(Wikipedia)',
     million: 'M', millionShort: 'M', populationM: 'Population (M)', km: 'km', m: 'm',
-    moreLanguages: 'More languages coming soon', rights: 'All rights reserved.', mapOffline: 'Map unavailable offline.', notFound: 'Page not found.'
+    moreLanguages: 'More languages coming soon', rights: 'All rights reserved.', mapOffline: 'Map unavailable offline.', notFound: 'Page not found.', notFoundHelp: 'The address may be old or mistyped. Pick a country, or search for the place.'
   },
   home: {
     pageTitle: 'GoSpotGuide — Explore Countries, Spot by Spot',

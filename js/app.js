@@ -187,7 +187,7 @@
     const links2 = ((cdata && cdata.travel) || []).map((x) => x.link).filter(Boolean).slice(0, 4);
     $('#footer').innerHTML = `
       <div class="footer__brand">
-        <a href="${U.home()}" class="brand"><img src="/assets/logo-white.png" alt="GoSpotGuide" class="brand__logo"></a>
+        <a href="${U.home()}" class="brand"><img src="/assets/logo-white-sm.png" width="139" height="26" alt="GoSpotGuide" class="brand__logo"></a>
         <p>${esc(t('footer.about'))}</p>
         <div class="social">${TG_RENDER.socialLinks(CFG, t)}</div>
       </div>
@@ -997,7 +997,9 @@
       }
     } catch (err) {
       console.error(err);
-      app.innerHTML = `<section class="section notfound"><div class="container"><h1>404</h1><p>${t('common.notFound')}</p><a class="btn btn--primary" href="${U.home()}">${t('nav.home')}</a></div></section>`;
+      const nf = TG_RENDER.renderNotFound(makeCtx());
+      document.title = nf.title;
+      app.innerHTML = nf.html;
     }
     $$('#navLinks a').forEach((a) => a.classList.toggle('active', !a.dataset.jump && (location.pathname + '/').startsWith(a.getAttribute('href')) && (a.getAttribute('href') !== U.home() || parts.length === 0)));
     observeReveal();

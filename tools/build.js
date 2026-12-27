@@ -394,6 +394,16 @@ function isPartial(cid, lang, store, id) {
   return partialSpots.get(key).has(id);
 }
 
+// GitHub Pages serves this file for every address that does not exist. Not in the sitemap.
+function buildNotFound() {
+  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, 'en');
+  let page = pageShell({ ...TG_RENDER.renderNotFound(ctx), canonical: abs('/404.html'), noindex: true });
+  // Every language's texts: the browser shows the page in the language of the address (/ar/...).
+  const texts = EXTRA_LANGS.map((l) => `<script src="/i18n/${l.code}.js$2"></script>`).join('\n  ');
+  page = page.replace(/(<script src="\/i18n\/en\.js(\?v=\d+)"><\/script>)/, `$1\n  ${texts}`);
+  writeFile('404.html', page.replace(/\s*<link rel="canonical"[^>]*>/, '').replace(/\s*<meta property="og:url"[^>]*>/, ''));
+}
+
 function buildSitemap() {
   const body = urls.map((u) => `  <url>\n    <loc>${abs(u.loc)}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n  </url>`).join('\n');
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
@@ -487,6 +497,7 @@ function main() {
     langsOf(id).forEach((l) => buildCountry(id, store, l.code));
   });
 
+  buildNotFound();
   buildSitemap();
   buildRobots();
   copyStaticDirs();
