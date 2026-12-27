@@ -1119,7 +1119,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.2967, 34.9464],
       tagline: 'A small square fort in Haql, being developed as the town\'s first museum.',
       overview: ['A small, square coral-stone fort in Haql Governorate with four towers, a central courtyard and an old well. Sources differ on its exact age (accounts range from the early 20th century to 1359H/1940 CE, during the unification of Saudi Arabia), and it is now being developed as an exhibition centre.'],
-      history: ['Located in Haql Governorate, on Saudi Arabia\'s northernmost Red Sea coast, near the Jordanian border.'],
+      history: [
+        'Saudipedia dates the castle to 1940. King Abdulaziz had it built, like other forts on the coast, as a centre of security and as the office where the people of the area could bring their affairs.',
+        'Haql lies on the Gulf of Aqaba, close to the border with Jordan and opposite the coast of Sinai, so the post also watched over the north-western corner of the new Kingdom. The fort covers about 900 square metres.'
+      ],
       religious: null,
       highlights: ['Historic fort architecture', 'Central courtyard and well'],
       hours: { summary: 'Unconfirmed — check locally', details: [], note: 'The fort has reportedly been undergoing conversion into a museum.' },
@@ -3364,8 +3367,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Recent heritage work has improved public squares, walkways, lighting and visitor facilities while protecting the historic buildings.'
       ],
       history: [
+        'Linah was built on its wells. There were once about 300, cut deep into solid rock, and only some of them remain. Nobody knows who dug them. A legend says that the jinn cut them for the thirsty army of the Prophet Sulayman (Solomon) on its way to Yemen.',
         'Linah\'s ancient wells made it a vital stop for caravans and pilgrims crossing northern Arabia on Darb Zubaydah.',
         'In 1932–1933 the historic Linah Market was established; it became one of northern Saudi Arabia\'s largest trading centres in the mid-20th century.',
+        'Merchants from Iraq brought food and other goods and kept them here in stores called sibat, and traders from Najd and Bedouin from the desert came to buy. The market of stone and mud, roofed with palm fronds, had some 70 to 80 shops.',
         'In 1935 (1354 AH) King Abdulaziz ordered the building of a palace in Linah to serve as the regional emirate headquarters. The old mosque nearby was built around 1951.'
       ],
       religious: [
@@ -4143,7 +4148,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Next door, the Exhibition of the Two Holy Mosques Architecture traces the architectural history and expansions of Masjid al-Haram and Al-Masjid an-Nabawi across seven galleries, with original relics and detailed scale models.'
       ],
       history: [
-        'For centuries the Kiswah was made in Egypt and sent to Makkah with the annual pilgrim caravan. Saudi Arabia began producing it locally in 1927, and the current complex opened in 1977.',
+        'The Kaaba was covered with cloth already before Islam. For centuries afterwards caliphs and sultans sent the Kiswah, in later times mostly from Egypt. From 1817 it was made in a special workshop in Cairo and travelled to Makkah with the pilgrim caravan.',
+        'In 1927 King Abdulaziz opened the first Kiswah workshop in Makkah, in the Ajyad quarter. Egypt went on sending the cloth in later years, until 1962, when it was returned and a new factory opened in Jarwal. The first machine-made Kiswah followed in 1965.',
+        'King Faisal ordered the present factory at Umm al-Joud in 1972, and it opened in 1977. Under King Salman it was named after King Abdulaziz. About 200 people work here, and one Kiswah takes most of a year to make.',
         'A new Kiswah is made every year and placed on the Kaaba; the embroidered bands carry verses of the Qur\'an.',
         'The Architecture Exhibition displays rare relics such as a Kaaba door from 1944 (1363 AH), an 1825 teakwood staircase of the Kaaba, an internal wooden pillar of the Kaaba dating to 65 AH, and historic fixtures from the Zamzam well.'
       ],
@@ -4701,8 +4708,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'eastern', city: 'Hofuf, Al-Ahsa', categories: ['heritage'],
       coords: [25.3681, 49.5769],
       tagline: 'An 18th-century fort that once guarded the gateway to Al-Ahsa.',
-      overview: ['Qasr Khuzam is a historic fort in Hofuf, built in 1793 to help defend the approaches to the Al-Ahsa oasis, with the thick mud-brick walls and watchtowers typical of the region\'s historic defensive architecture.'],
-      history: ['Constructed in 1793 south-west of Hofuf, Qasr Khuzam guarded the oasis\'s southern approaches and served as a security post for the seasonal Bedouin camps that gathered around Al-Ahsa, as part of a defensive network protecting one of the richest agricultural settlements in eastern Arabia. It is included within the Al-Ahsa Oasis UNESCO World Heritage Site.'],
+      overview: ['Qasr Khuzam is a historic fort in Hofuf, built between the 1790s and 1805 to help defend the approaches to the Al-Ahsa oasis, with the thick mud-brick walls and watchtowers typical of the region\'s historic defensive architecture.'],
+      history: [
+        'When Al-Ahsa came under the first Saudi state, Imam Saud bin Abdulaziz had several forts built to hold the oasis, and this was one of them. It is not certain when: some sources say in the 1790s, others in 1805.',
+        'It stood on the western road into Hofuf. Bedouin camped beside it for up to two months in summer and traded what they had brought for the goods of the oasis. The garrison kept the date farms safe and settled quarrels, often about water.',
+        'The name is explained by the khuzam, the rein tied to a camel\'s nose: whoever held the fort held the area. The palace has been restored and lies within the Al-Ahsa Oasis World Heritage Site, listed in 2018.'
+      ],
       religious: null,
       highlights: ['18th-century fortification', 'Traditional mud-brick construction', 'Former security post for seasonal Bedouin encampments', 'A glimpse of Al-Ahsa\'s historic defences'],
       hours: { summary: 'Check current access', details: [], note: 'Confirm whether the interior is open before a special visit.' },
@@ -4882,7 +4893,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.5434, 50.0777],
       tagline: 'A fort at the old pearl-trading port on the southern tip of Tarout Island.',
       overview: ['Darin Castle, also known as the Palace of Muhammad bin Abdulwahhab Al-Faihani, stands on the southern coast of Darin at the southern end of Tarout Island, once a busy port for the Gulf pearl trade, alongside the Darin archaeological excavation site that has revealed layers of settlement going back thousands of years. Nearby lie the ruins of Darin Airport (also called Al-Rafiea Airport), one of the Gulf\'s earliest airfields.'],
-      history: ['Tradition links the site\'s construction to the Portuguese presence in the Gulf in the 16th century, though its exact origins are debated; older, pre-Islamic archaeological remains have also been found beneath it. In 1886, the prominent pearl merchant and poet Sheikh Muhammad bin Abdulwahhab Al-Faihani rebuilt the castle on its ancient foundations, and under later Ottoman administration (1871–1912) it served mainly as a customs post. Darin Airport, built in 1911 during the First World War era, was one of the earliest airfields in the Gulf region after Bahrain, operating until 1932; a single guardroom built of mud and sea stone survives today. Restoration of Darin Castle and the historic airport as heritage sites has been planned in recent years.'],
+      history: [
+        'Darin was known for its port long before the castle. Tradition links the first fort on this mound with the Portuguese, who held parts of this coast in the 16th century, though its exact origins are debated. In the 19th century it was used to collect customs on the island.',
+        'Muhammad bin Abdulwahhab Al-Faihani, a pearl merchant, left his home after a quarrel with the ruler of Qatar in 1882 and came here. He restored the castle in 1884–1885, added a palace and lived in it from 10 November 1885. The Ottomans gave him the title of pasha. He died in Bombay in 1906.',
+        'On 26 December 1915 King Abdulaziz and Sir Percy Cox signed the Treaty of Darin on the island. Britain recognised his rule over Najd and Al-Ahsa; it was the first international recognition of the new Saudi state. The Treaty of Jeddah replaced it in 1927.',
+        'Pearl diving collapsed around 1930, and the palace fell into ruin. An early airfield stood nearby in the first decades of the 20th century. The restoration of the castle and the airport is part of the plan for Darin and Tarout Island.'
+      ],
       religious: null,
       highlights: ['Historic fort at the old pearling port, restored in 1886 by Sheikh Muhammad bin Abdulwahhab Al-Faihani', 'Darin archaeological excavation site nearby', 'Surviving guardroom of Darin (Al-Rafiea) Airport, built 1911', 'Views over the channel to the mainland', 'A quieter counterpart to Tarout Castle'],
       hours: { summary: 'Check current access — restoration work has been planned for the site', details: [], note: 'Confirm current condition and access before a special visit.' },
@@ -5225,7 +5241,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.716667, 49.966667],
       tagline: 'A Hellenistic-Roman rock tomb unearthed by Aramco in 1952, with gold and ancient script.',
       overview: ['North of Safwa, the Jawan Chamber Tomb is an underground rock-cut tomb from the Hellenistic and early Roman periods (4th century BCE – 6th century CE), discovered during Aramco excavation work in 1952. Finds included ancient South Arabian (Musnad) script inscriptions, gold jewellery, and evidence of a multi-layered ancient settlement.'],
-      history: ['Discovered in 1952 during Aramco exploration, the tomb\'s Musnad-script inscriptions and gold artefacts make it one of the Eastern Province\'s more significant archaeological finds, pointing to long-distance cultural and trade connections reaching into southern Arabia.'],
+      history: [
+        'In the 1940s Aramco took stone from here to build up the shore at the port of Ras Tanura, and traces of an old town came to light. On 22 March 1952 a bulldozer broke into a chamber, and the driver saw human bones. The work was stopped at once.',
+        'Prince Saud bin Jiluwi, governor of the Eastern Province, allowed the company to excavate, and its scholar Federico Vidal led the work. They found a tomb of finely cut limestone from the 1st or 2nd century CE: a long passage, a central room and five side recesses for the dead, with more graves outside.',
+        'The gold jewellery buried here points to a rich family with trading links far away. The settlement around the tomb covers some 200 hectares and was lived in from the 4th century BCE to the 6th century CE. It may be the Bilbana on the map of the ancient geographer Ptolemy.'
+      ],
       religious: null,
       highlights: ['Hellenistic–early Roman rock-cut tomb', 'Ancient South Arabian (Musnad) inscriptions', 'Gold jewellery finds', 'Discovered by Aramco in 1952'],
       hours: { summary: 'Check current access', details: [], note: '' },
@@ -5337,7 +5357,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.7074, 50.0674],
       tagline: 'From an Ottoman port and a freshwater spring to Saudi Arabia\'s first great oil port.',
       overview: ['Ras Tanura\'s history unfolds in three connected chapters. The town\'s west coast, facing Tarout Island, held an Ottoman-built port from the 1870s, with coal and supply warehouses, a military office and soldiers\' quarters, removed when the modern Saudi oil port was built in 1939. Nearby, Ain Rahimah, the town\'s best-known historic freshwater spring, is where Aramco\'s earliest workers first settled — giving the area its old name, "Rahimah." That settlement grew into the modern Ras Tanura refinery and oil port, which began as a port in 1939 and a refinery between 1945 and 1949, becoming Saudi Arabia\'s first and one of the world\'s largest crude oil export terminals; King Abdulaziz personally inspected the first shipment of crude oil here in 1939, a moment that opened the modern chapter of Saudi Arabia\'s oil economy.'],
-      history: ['The Ottoman-era port (1870s–1939) gave way to the modern Saudi facility once oil exports began. Ain Rahimah\'s freshwater spring anchored Aramco\'s first settlement in the area, and the refinery and port that followed transformed Ras Tanura into one of the pillars of Saudi Arabia\'s 20th-century economic transformation.'],
+      history: [
+        'The Ottoman-era port (1870s–1939) gave way to the modern Saudi facility once oil exports began. Ain Rahimah\'s freshwater spring anchored Aramco\'s first settlement in the area, and the refinery and port that followed transformed Ras Tanura into one of the pillars of Saudi Arabia\'s 20th-century economic transformation.',
+        'Oil was found in commercial amounts at Dammam Well No. 7 in 1938. A pipeline of 69 km was laid to this empty beach, where tankers could come close to the shore.',
+        'On 1 May 1939 King Abdulaziz, who had come across the desert with a convoy of about 400 cars, turned the valve with his own hand, and the first cargo of Saudi crude flowed into the tanker D. G. Scofield.',
+        'The refinery started work in 1945. Bottled gas was shipped from here from 1961, and in 1966 the Sea Island, a loading platform for giant tankers, was opened offshore.'
+      ],
       religious: null,
       highlights: ['Site of the 1870s Ottoman port', 'Ain Rahimah historic freshwater spring', 'Ras Tanura refinery and oil port, operating since 1939', 'King Abdulaziz\'s 1939 inspection of the first crude oil shipment'],
       hours: { summary: 'Historic sites viewable from outside; refinery is an active secured facility with no public access', details: [], note: '' },
@@ -6947,7 +6972,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Dariyah Archaeological Site was the 16th station on the Basra–Makkah Hajj pilgrim road and a hima — a protected grazing reserve designated by Caliph Umar ibn Al-Khattab — making it a site with roots in the earliest decades of Islamic governance. Excavations here have uncovered Abbasid-era structures and a hoard of 43 gold ornaments.',
         'The Dariyah Historic Dam (Kuwaykib Dam) is a curved ancient stone dam built to hold back floodwater for the settlement\'s irrigation. Nearby, Al-Sirdab (Al-Ghar) and the Al-Jarwaniyah site preserve an ancient underground irrigation tunnel (qanat) extending up to 3 kilometres, a remarkable feat of pre-modern water engineering.'
       ],
-      history: ['Hima land-protection, as practised at Dariyah, was a system of grazing-reserve management recognised and regulated under early Islamic administration; combined with its role as a Hajj-road station and its Abbasid-era remains, Dariyah is one of the more historically layered sites in Al-Qassim.'],
+      history: [
+        'Before Islam powerful chiefs in Arabia kept good pastures for themselves. Under Islam such a hima could be set aside only for the common good. Caliph Umar, who ruled from 634 to 644, made Dariyah the largest one in Arabia.',
+        'Dariyah also became one of the two main stations in Qassim on the pilgrim road from Basra. In the Umayyad period the governor al-Hajjaj looked after the water of the stations, and most of the buildings along the road date from the Abbasids. Some of their caliphs travelled this way to the Hajj.',
+        'Hima land-protection, as practised at Dariyah, was a system of grazing-reserve management recognised and regulated under early Islamic administration; combined with its role as a Hajj-road station and its Abbasid-era remains, Dariyah is one of the more historically layered sites in Al-Qassim.',
+        'In 1908 a British gazetteer still noted a village here with about twenty wells of good water. The Heritage Commission began a new excavation in 2021.'
+      ],
       religious: ['A hima site tied to Caliph Umar ibn Al-Khattab and a historic station on the Hajj pilgrim road from Basra to Makkah.'],
       highlights: ['16th Darb Zubaydah Hajj-road station', 'Hima reserve dating to Caliph Umar', 'Abbasid-era structures, 43 gold ornaments found', 'Curved historic dam', '3 km underground irrigation tunnel'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8425,7 +8455,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.5682, 39.9511], 
       tagline: 'A miqat where the Prophet ﷺ entered ihram for Umrah.',
       overview: ['Masjid al-Ji\'ranah lies about 25–30 km north-east of the Grand Mosque, just outside the Haram boundary. Pilgrims staying in Makkah go there to enter ihram for an additional Umrah.'],
-      history: ['After the Battle of Hunayn and the siege of Taif in 630 CE (8 AH), the Prophet ﷺ camped at al-Ji\'ranah, distributed the spoils of war, and entered ihram here for Umrah at night.'],
+      history: [
+        'In 630, soon after the conquest of Makkah, the Prophet ﷺ met the Hawazin tribe in the valley of Hunayn with about 12,000 men. The battle began badly for the Muslims but ended in victory. The captives and the spoils were brought to al-Ji\'ranah.',
+        'He waited here about ten nights, hoping that Hawazin would come and he could give everything back to them. When they did not come, he shared out the spoils. Some of the Ansar of Madinah were hurt that new Muslims from Makkah received more, and his words to them moved them to tears.',
+        'Then he put on ihram at night, performed Umrah in Makkah and returned to Madinah. The mosque that marks the place has been rebuilt more than once. The present one, of modern design, was built by the Ministry of Hajj for the many pilgrims who begin an Umrah here.'
+      ],
       religious: ['Because the Prophet ﷺ himself entered ihram here, many scholars consider it one of the most virtuous places for Makkah residents to begin Umrah.'],
       highlights: ['Miqat for Umrah', 'Ablution and changing facilities'],
       hours: { summary: 'Open 24 hours', details: [], note: '' },
@@ -8686,8 +8720,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The mosque was built in the Abbasid period, traditionally dated to 1195 CE (592 AH), and has remained a site of prayer and remembrance in the city for over eight centuries.'
       ],
       history: [
+        'In 630 the Prophet ﷺ besieged Taif, whose tribe, the Thaqif, held out behind their walls. Muslims who fell in the siege were buried here, and tradition says that the mosque stands where he prayed.',
+        'Abdullah ibn Abbas spent his last years in Taif and was buried in the same ground in 687. Muhammad ibn al-Hanafiyyah, a son of Caliph Ali, is also said to lie here.',
         'Ibn Abbas, known as "the Ocean" (al-Bahr) for the depth of his knowledge, is one of the most frequently cited narrators of hadith and a foundational figure in the development of Qur\'anic exegesis; his move to Taif and burial there gave the city lasting religious significance beyond its role as a hill retreat.',
-        'The mosque built at his grave became an established stop for scholars and pilgrims visiting Taif, and has been maintained and restored over the centuries while retaining its historic core.'
+        'The mosque was built in Abbasid times, in 592 AH (1195–1196) according to the Ministry of Culture, and a domed tomb rose over the grave. In 1671 a wall was built between the graves and the mosque. When the traveller Burckhardt came in 1814, after the wars over the city, he found the tomb badly damaged; the dome is no longer there.',
+        'The mosque was enlarged in the Saudi period and holds about 3,000 people. It is part of the third phase of the Crown Prince\'s project to restore historic mosques.'
       ],
       religious: ['Visiting the graves of the Prophet\'s companions and family, including Ibn Abbas, is a respected practice of remembrance in Islamic tradition, distinct from worship directed at the grave itself; the adjoining mosque remains active for prayer.'],
       highlights: ['Grave of Abdullah ibn Abbas, cousin of the Prophet ﷺ', 'Abbasid-era mosque structure (1195 CE)', 'An active mosque in central Taif'],
@@ -8817,9 +8854,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The archaeological remains of the old port and its associated settlement are scattered along this stretch of coast, offering a rare window into pre-Islamic and early Islamic Red Sea maritime trade.'
       ],
       history: [
+        'Before Islam the merchants of Makkah used this harbour for their trade across the Red Sea, above all with Abyssinia.',
+        'In 615, in the fifth year of the Prophet\'s ﷺ mission, eleven men and four women fled from persecution in Makkah and found ships here. Among them were his daughter Ruqayyah and her husband Uthman ibn Affan. For half a dinar each they crossed to Abyssinia, whose Christian king gave them shelter. It was the first emigration in Islam.',
         'Before 26 AH (around 647 CE), Al-Shuaibah served as Makkah\'s main gateway for seaborne pilgrims and goods arriving from East Africa, Egypt and further afield across the Red Sea.',
-        'Caliph Uthman ibn Affan transferred this role to Jeddah, closer to the Makkah road and with better natural harbour conditions, after which Al-Shuaibah\'s importance declined and the port gradually fell out of use.',
-        'The site remains significant for understanding the pre-Islamic and early Islamic maritime networks that connected Arabia to the wider Red Sea world.'
+        'Years later the same Uthman, now caliph, was asked by the people of Makkah for a nearer harbour. He chose Jeddah in 26 AH (about 647), and after that Al-Shuaibah\'s importance declined and the port gradually fell out of use.'
       ],
       highlights: ['Remains of Makkah\'s original Red Sea port', 'Pre-Islamic and early Islamic maritime trade history', 'Coastal archaeological site'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'No visitor facilities on site.' },
@@ -8881,8 +8919,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Dating from roughly the 18th to the early 20th century, the fortress reflects the ongoing need to secure this vital route against raids, especially during the busy Hajj season when large numbers of pilgrims and their wealth moved along it.'
       ],
       history: [
-        'Asfan itself is an ancient staging point on the Makkah–Madinah road, mentioned in early Islamic accounts of military and pilgrim movements between the two holy cities.',
-        'The surviving fortress was part of a wider Ottoman-and-later-Saudi-era effort to garrison and protect key points along the pilgrim route, ensuring safe passage for the annual Hajj caravans.'
+        'Usfan was a watering place two marches from Makkah. The Prophet ﷺ passed it on his journeys. Local tradition links the well of al-Taflah with him: it was dry when he came with his companions in the year of Hudaybiyah, and it is told that by his blessing the water flowed again.',
+        'In the 12th century the traveller Ibn Jubayr saw a plain between mountains here, with wells and an old fort. In 1880 the Egyptian officer Muhammad Sadiq Pasha counted three wells and a market with meat, dates and citrus fruit.',
+        'The date of the fort on the hill is disputed. Many give the 18th century; Saudipedia says that it was built in 1887, as one of a chain of small Ottoman forts between Makkah and Madinah. Soldiers were stationed here in the season of the Hajj to guard the pilgrims. It is square, with round towers at the corners.'
       ],
       highlights: ['Stone fortress architecture', 'Historic position on the Makkah–Madinah pilgrim road', 'Centuries of caravan-protection history'],
       hours: { summary: 'Open site, daylight hours', details: [], note: '' },
@@ -8988,7 +9027,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The old port area, alongside the modern town, retains traces of this trading past in its layout and older buildings close to the waterfront.'
       ],
       history: [
+        'Old sources give 709 AH (around 1310) as the year when the town was founded.',
         'Al-Qunfudhah\'s sheltered coastal position made it a natural harbour for dhows carrying goods, livestock and travellers between Arabia, the Horn of Africa and Yemen, a role it played from the pre-modern period well into the 20th century.',
+        'In 1814 Muhammad Ali Pasha of Egypt sent a fleet and an army to take the town from the first Saudi state. About a month later a force of some 10,000 men came down from Asir and won it back, and the garrison fled to its ships.',
+        'On 7 January 1912, in the war between Italy and the Ottoman Empire, three Italian warships surprised a group of small Ottoman gunboats in the bay and destroyed them. The next day they shelled the port. It was the largest sea battle of that war.',
         'As larger modern ports developed elsewhere along the Red Sea, Al-Qunfudhah\'s role as a major trade hub diminished, but the town remains the administrative and commercial centre of its governorate.'
       ],
       highlights: ['Centuries-old Red Sea trading port', 'Historic links to Yemen and East Africa', 'Waterfront old-town character'],
@@ -9052,7 +9094,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The settlement grew from its mines into a prosperous trading centre during the Islamic era, a waypoint on the regional trade routes between the coast and the highlands.'
       ],
       history: [
+        'The gold of Asham was known in Arabia before Islam. The town grew up beside the mine, and it was also a halt for pilgrims from Yemen on the coastal road to Makkah.',
+        'In the early Islamic centuries it was the head of a district, the Mikhlaf Asham, with several other towns. The ruins cover about 1,500 by 600 metres, and around 100 houses have been identified.',
         'Gold mining supported a settled community at Asham for an extended period in the early Islamic centuries, long enough to justify building a congregational mosque and maintaining a large burial ground.',
+        'The pottery found here ends in the early 5th century AH and the last dated gravestone is from 449 AH (1057–1058), so the town was probably left not long afterwards. The historian Hassan al-Faqih wrote a book about it, and archaeologists have excavated part of the site.',
         'Many of the finest artefacts recovered from Asham, including its distinctive tombstones, are now displayed at the Al-Qunfudhah General Museum of Archaeology and Heritage.'
       ],
       highlights: ['Early Islamic gold-mining settlement', 'Kufic tombstones dated 233–449 AH', 'Ruins of a historic Friday mosque', 'Ancient gold-mining remains'],
@@ -9074,7 +9119,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Al-Sirrayn\'s scale suggests it was a significant trading settlement connecting the Tihamah coast to Red Sea shipping routes over a long period spanning the pre-Islamic and early Islamic centuries.',
-        'The dated tombstones place continued habitation and burial activity here into the 10th century CE, making Al-Sirrayn an important site for understanding how coastal settlements along this stretch of Arabia evolved through the early Islamic period.'
+        'The dated tombstones place continued habitation and burial activity here into the 10th century CE, making Al-Sirrayn an important site for understanding how coastal settlements along this stretch of Arabia evolved through the early Islamic period.',
+        'Ships from here took part in the long sea trade between Arabia and China. A Saudi and a Chinese team have been digging together at the site, and their third season ended in 2025.',
+        'They have traced parts of the city wall with its towers and gates and found pottery, stone vessels, jewellery, Chinese porcelain and a gold dinar from the middle of the 2nd century AH, that is, about the 760s.'
       ],
       highlights: ['4 km of ancient port-city remains', 'Six identified archaeological mounds', 'Kufic tombstones dated 379 and 419 AH'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'No visitor facilities on site.' },
@@ -9377,6 +9424,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'According to the Seerah, Amina bint Wahb took her young son, the future Prophet ﷺ, to Madinah to visit his father\'s grave and relatives; she fell ill and died at Al-Abwa on the return journey, leaving him an orphan of both parents by around the age of six.',
+        'Amina died around 577. Some early writers place her grave in Makkah instead, but most say Al-Abwa. When the Quraysh passed here on the way to fight at Uhud in 625, some of them wanted to open the grave. Abu Sufyan asked the leaders of the tribe, and they decided against it.',
+        'In 623 the Prophet ﷺ came back as leader of the Muslims of Madinah. It was the first expedition that he led himself, with some 60 to 70 emigrants. They met no enemy from Quraysh, and he made a treaty of peace with the chief of the Banu Damra, the tribe of the area.',
+        'In 630, on the march to Makkah, his cousin Abu Sufyan ibn al-Harith, who had long mocked him in verse, came to him at Al-Abwa and embraced Islam. In 744 leaders of the Prophet\'s family met here to talk about the caliphate as Umayyad rule was breaking up.',
         'Al-Abwa\'s market grew from its position on the Makkah–Madinah road, serving the steady flow of travellers, traders and pilgrims moving between the two cities over many centuries.'
       ],
       religious: ['The site is visited by those tracing the Seerah and the early life of the Prophet ﷺ, as a place closely tied to the loss of his mother and his childhood as an orphan.'],
@@ -14157,7 +14207,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Together these qusur illustrate Tayma\'s unusual depth of continuous settlement — from pre-Islamic Aramaic-speaking communities through the Abbasid period and into the early 20th-century Saudi state.'
       ],
       history: [
-        'Tayma is mentioned in Assyrian and Babylonian records, and the Babylonian king Nabonidus is recorded as having lived here for about a decade in the 6th century BCE, making it one of the best-documented ancient oasis towns in Arabia; these qusur span from that Iron Age and Babylonian-era settlement through to the Abbasid period and the early Saudi state.'
+        'People have lived at Tayma since the Bronze Age. A rock near the oasis carries the name of the Egyptian pharaoh Ramesses III, who ruled in the 12th century BCE. Assyrian texts of the 8th century BCE speak of its caravans, and one of the gates of Nineveh was named after the gifts that came from Tayma.',
+        'In the middle of the 6th century BCE Nabonidus, the last king of Babylon, left his capital and lived here for about ten years. Qasr al-Radm is thought by some to be part of his royal buildings, and the oldest settlement at Qasr al-Hamra, the red palace, dates from about 540 BCE.',
+        'Qasr al-Ablaq is linked with the Jewish Arab poet al-Samaw\'al ibn Adiya of the 6th century CE. In the famous story he kept a friend\'s armour safe and would not give it up even when his son was killed before his eyes. "More loyal than al-Samaw\'al" became a saying among the Arabs.',
+        'In the 11th century the geographer al-Bakri still described Tayma as a rich town with a great wall. The palace of Ibn Rumman, from the last century, shows how the later rulers of the oasis lived.'
       ],
       religious: null,
       highlights: [
@@ -14231,7 +14284,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Zurayb Castle is a four-towered Ottoman stone fort built in 1026H (1617 CE) to protect the Egyptian pilgrim route along this stretch of the Red Sea coast, a role shared with the better-known Al-Wajh Castle in the town itself.'
       ],
       history: [
-        'Part of the same Ottoman-era chain of coastal forts as Al-Wajh Castle, built to secure the Egyptian Hajj caravan road rather than the Syrian one further inland.'
+        'The castle was built in 1026 AH (1617) under the Ottoman sultan Ahmed I. Each year a great caravan of pilgrims from Egypt and North Africa came down this coast, and the valley had what it needed most: good water.',
+        'Pilgrims rested here on the way to Makkah and on the way home, and could leave part of their goods behind safe walls. A western gate opens on a courtyard with rooms around it, and beside them stands a mosque with an eight-sided minaret, built together with the castle.',
+        'Together with Al-Muwaylih and Al-Azlam it belonged to a line of castles along the Egyptian Hajj road. In 2018 the King Abdulaziz Foundation (Darah) published its history, and the castle is on the national register of architectural heritage.'
       ],
       religious: ['Built to protect pilgrims travelling the Egyptian Hajj route to the Hijaz.'],
       highlights: ['Four-towered 1617 CE Ottoman fort', 'Egyptian Hajj-route history'],
