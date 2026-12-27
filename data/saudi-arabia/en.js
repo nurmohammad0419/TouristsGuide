@@ -5649,23 +5649,24 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '15 minutes', dress: 'Casual.', tips: ['Of specialist interest rather than a developed visitor site.']
     },
     {
-      id: 'ras-tanura-heritage', name: 'Historic Ras Tanura: Ottoman Port, Ain Rahimah Spring & Oil Refinery', nativeName: 'الميناء العثماني وعين رحيمة ومصفاة رأس تنورة',
-      region: 'eastern', city: 'Ras Tanura', categories: ['heritage', 'modern', 'coast'], approx: true,
-      coords: [26.7074, 50.0674],
-      tagline: 'From an Ottoman port and a freshwater spring to Saudi Arabia\'s first great oil port.',
-      overview: ['Ras Tanura\'s history unfolds in three connected chapters. The town\'s west coast, facing Tarout Island, held an Ottoman-built port from the 1870s, with coal and supply warehouses, a military office and soldiers\' quarters, removed when the modern Saudi oil port was built in 1939. Nearby, Ain Rahimah, the town\'s best-known historic freshwater spring, is where Aramco\'s earliest workers first settled — giving the area its old name, "Rahimah." That settlement grew into the modern Ras Tanura refinery and oil port, which began as a port in 1939 and a refinery between 1945 and 1949, becoming Saudi Arabia\'s first and one of the world\'s largest crude oil export terminals; King Abdulaziz personally inspected the first shipment of crude oil here in 1939, a moment that opened the modern chapter of Saudi Arabia\'s oil economy.'],
+      id: 'mangrove-eco-park-ras-tanura', name: 'Mangrove Eco Park, Ras Tanura', nativeName: 'منتزه المانجروف البيئي برأس تنورة',
+      region: 'eastern', city: 'Ras Tanura', categories: ['nature', 'coast'],
+      coords: [26.734419, 49.993213],
+      tagline: 'A free boardwalk through one of the last natural mangrove forests of the Eastern Province.',
+      overview: ['Mangrove Eco Park is a nature park of Saudi Aramco on the shore of Ras Tanura. A long raised boardwalk leads visitors out over the shallow water between the grey mangrove trees, where birds can be watched.', 'There is a visitor centre with an observation deck. A field laboratory and a nursery for young mangroves also belong to the park, which covers about 63 square kilometres of mangroves, salt marsh and seagrass.'],
       history: [
-        'The Ottoman-era port (1870s–1939) gave way to the modern Saudi facility once oil exports began. Ain Rahimah\'s freshwater spring anchored Aramco\'s first settlement in the area, and the refinery and port that followed transformed Ras Tanura into one of the pillars of Saudi Arabia\'s 20th-century economic transformation.',
-        'Oil was found in commercial amounts at Dammam Well No. 7 in 1938. A pipeline of 69 km was laid to this empty beach, where tankers could come close to the shore.',
-        'On 1 May 1939 King Abdulaziz, who had come across the desert with a convoy of about 400 cars, turned the valve with his own hand, and the first cargo of Saudi crude flowed into the tanker D. G. Scofield.',
-        'The refinery started work in 1945. Bottled gas was shipped from here from 1961, and in 1966 the Sea Island, a loading platform for giant tankers, was opened offshore.'
+        'Mangroves are trees that can live with their roots in salt water. They hold the shore together, and young fish and shrimp find shelter between their roots. The forest at Ras Tanura is among the last natural ones in the Eastern Province.',
+        'In July 2012 Aramco announced that it would protect this forest and build a walkway through it, the first park of its kind in the kingdom. In May 2013 more than eighty young employees came out to the bay and planted mangroves.',
+        'The park was opened on 11 January 2021 in the presence of Aramco\'s president Amin Nasser. Its boardwalk is described as the longest mangrove boardwalk in Saudi Arabia.',
+        'More than 100 kinds of birds come here in the course of a year. Some, such as the curlew and the whimbrel, fly in from as far away as Siberia, and flamingos wade in the shallow water. By the end of 2025 Aramco had planted over 49 million mangroves along the coasts of the Gulf and the Red Sea.'
       ],
       religious: null,
-      highlights: ['Site of the 1870s Ottoman port', 'Ain Rahimah historic freshwater spring', 'Ras Tanura refinery and oil port, operating since 1939', 'King Abdulaziz\'s 1939 inspection of the first crude oil shipment'],
-      hours: { summary: 'Historic sites viewable from outside; refinery is an active secured facility with no public access', details: [], note: '' },
-      tickets: { required: false, price: 'Free (viewed from outside)', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'King Fahd International (DMM)', road: 'Ras Tanura town.', transport: 'Car.' },
-      bestTime: 'November – March', duration: '1 hour', dress: 'Casual.', tips: ['The refinery itself is not open to visitors — appreciate its history and scale from the town and coastline.']
+      highlights: ['Long boardwalk through the mangroves', 'Flamingos and more than 100 kinds of birds', 'Visitor centre with observation deck', 'Free entry for everyone'],
+      hours: { summary: 'Tuesday – Sunday 09:00–17:00, closed Monday', details: ['Tuesday to Sunday: 09:00–17:00', 'Monday: closed'], note: 'Hours as shown on Google Maps in December 2026. They may change in Ramadan and on holidays.' },
+      tickets: { required: false, price: 'Free', how: ['Free entry, no booking needed.'], links: [] },
+      gettingThere: { airport: 'King Fahd International (DMM), about 44 km (30 minutes by car)', road: 'From Dammam take the Dhahran–Jubail Expressway north and turn off at Safwa onto Route 614 towards Ras Tanura.', transport: 'Car or taxi. Dammam Railway Station is the nearest train station, about 53 km away (some 40 minutes). No bus route to the park was found.' },
+      bestTime: 'November – March', duration: '1–2 hours', dress: 'Casual.',
+      tips: ['Bring binoculars for the birds.', 'Take water and sun protection.', 'Stay on the boardwalk and take your litter home, because the forest is protected.']
     },
     {
       id: 'al-qaisumah-tapline-town', name: 'Al-Qaisumah Historic Tapline Town', nativeName: 'القيصومة التاريخية (محطة التابلاين)',

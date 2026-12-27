@@ -6341,15 +6341,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.05&lng=44.14&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-07-26T00%3A00%3A00.000Z&toTime=2026-07-26T23%3A59%3A59.999Z"
   }
  ],
- "ras-tanura-heritage": [
-  {
-   "src": "assets/photos/ras-tanura-heritage/1.webp",
-   "thumb": "assets/photos/ras-tanura-heritage/1-sm.webp",
-   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
-   "license": "Copernicus open licence",
-   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=26.69&lng=50.09&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-02-22T00%3A00%3A00.000Z&toTime=2026-02-22T23%3A59%3A59.999Z"
-  }
- ],
  "mount-ayr": [
   {
    "src": "assets/photos/mount-ayr/1.webp",

@@ -990,15 +990,6 @@
    "Wikipedia: Taif"
   ]
  },
- "ras-tanura-heritage": {
-  "checked": "2026-12-27",
-  "sources": [
-   "Saudipedia: Ras Tannurah Refinery",
-   "Saudipedia: Oil Discovery in Saudi Arabia",
-   "AramcoWorld: 75 years by the numbers",
-   "OGN: Providing energy for 8 decades"
-  ]
- },
  "al-qunfudhah-historic-port": {
   "checked": "2026-12-27",
   "sources": [
@@ -2794,6 +2785,17 @@
    "Altorki & Cole: Arabian Oasis City",
    "Square Kufic: Unayzah, the Paris of Najd",
    "Al Arabiya (2017)"
+  ]
+ },
+ "mangrove-eco-park-ras-tanura": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Aramco Life: Mangrove Eco-Park, A Natural Wonder (2021)",
+   "Arab News: Saudi mangrove park leads coastal conservation efforts (2026)",
+   "Saudi Gazette: Ras Tanura to have EP's first eco-park (2012)",
+   "Saudi Gazette: Aramco employees plant mangroves (2013)",
+   "National Geographic CreativeWorks: The mangroves solution",
+   "Aramco: Mangrove initiatives"
   ]
  }
 }
