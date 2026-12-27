@@ -408,7 +408,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-maqtaa-fort-museum', name: 'Al Maqta\'a Fort & Museum', nativeName: 'قلعة ومتحف المقطع',
       region: 'abu-dhabi', city: 'Abu Dhabi', categories: ['heritage', 'museums'],
-      coords: [24.4212, 54.4886], wiki: 'https://en.wikipedia.org/wiki/Al_Maqta',
+      coords: [24.4212, 54.4886], 
       tagline: 'The old gateway where the ford reached the island.',
       overview: [
         'Before there was a bridge, travellers waded across to Abu Dhabi island here at low tide. A small fort, a customs building and a lone round tower standing in the water still mark the crossing.',
@@ -642,7 +642,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'eastern-mangroves-abu-dhabi', name: 'Mangrove National Park (Eastern Mangroves)', nativeName: 'متنزه القرم الوطني',
       region: 'abu-dhabi', city: 'Abu Dhabi', categories: ['nature', 'coast'],
-      coords: [24.4532, 54.4257], wiki: 'https://en.wikipedia.org/wiki/Mangrove_National_Park',
+      coords: [24.4532, 54.4257], 
       tagline: 'A green forest in the sea, ten minutes from downtown.',
       overview: [
         'This protected forest holds most of the mangroves around Abu Dhabi. Channels wind through dense trees where flamingos, herons and crabs feed.',
@@ -835,7 +835,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'yas-skydive-arena', name: 'Yas SkyDive Arena (formerly CLYMB)', nativeName: 'ياس سكاي دايف أرينا',
       region: 'abu-dhabi', city: 'Yas Island', categories: ['entertainment'],
-      coords: [24.4859, 54.607], wiki: 'https://en.wikipedia.org/wiki/Clymb_Abu_Dhabi',
+      coords: [24.4859, 54.607], 
       tagline: 'Fly in a wind tunnel, then climb a 43-metre wall.',
       overview: [
         'Two activities share this building next to Yas Mall: indoor skydiving in what the operator calls the world\'s largest flight chamber, and climbing walls from beginner level to the tallest indoor wall in the region.',
@@ -1280,7 +1280,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'jebel-hafit-desert-park', name: 'Jebel Hafit Desert Park & Beehive Tombs', nativeName: 'متنزه جبل حفيت الصحراوي',
       region: 'abu-dhabi', city: 'Al Ain', categories: ['archaeology', 'nature'], unesco: true,
-      coords: [24.0707, 55.8047], wiki: 'https://en.wikipedia.org/wiki/Mezyad_Desert_Park',
+      coords: [24.0707, 55.8047], wiki: 'https://en.wikipedia.org/wiki/Mezyad_Fort',
       tagline: 'Five-thousand-year-old domed tombs below the mountain.',
       overview: [
         'Small stone tombs shaped like beehives stand in rows on the gravel plain at the eastern foot of Jebel Hafit. You can walk or cycle between them on marked trails, or see them on a guided buggy or horse ride.',
@@ -1343,7 +1343,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-qattara-oasis', name: 'Al Qattara Oasis, Souq & Arts Centre', nativeName: 'واحة القطارة',
       region: 'abu-dhabi', city: 'Al Ain', categories: ['heritage', 'museums'], unesco: true,
-      coords: [24.2646, 55.7503], wiki: 'https://en.wikipedia.org/wiki/Al_Qattara_Oasis',
+      coords: [24.2646, 55.7503], wiki: 'https://en.wikipedia.org/wiki/Qattara_Oasis',
       tagline: 'A traditional market street beside the palms.',
       overview: [
         'One of six historic oases in the city, Al Qattara has a restored souq where women sell crafts, perfume and home cooking during winter markets.',
@@ -1429,7 +1429,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-ain-adventure-park', name: 'Al Ain Adventure Park (formerly Wadi Adventure)', nativeName: 'حديقة العين للمغامرات',
       region: 'abu-dhabi', city: 'Al Ain', categories: ['entertainment'],
-      coords: [24.0957, 55.7399], wiki: 'https://en.wikipedia.org/wiki/Wadi_Adventure',
+      coords: [24.0957, 55.7399], 
       tagline: 'White-water rafting in the middle of the desert.',
       overview: [
         'Man-made rapids over 1,100 metres long let you raft or kayak at different levels. There is also a big surf pool, a rope course, a zip line and swimming pools for children.',
@@ -1534,7 +1534,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'hili-fun-city', name: 'Hili Fun City', nativeName: 'مدينة ألعاب الهيلي',
       region: 'abu-dhabi', city: 'Al Ain', categories: ['entertainment'],
-      coords: [24.3017, 55.785], wiki: 'https://en.wikipedia.org/wiki/Hili_Fun_City',
+      coords: [24.3017, 55.785], 
       tagline: 'The Gulf\'s old-school theme park, still charming.',
       overview: [
         'Gentle family rides, lawns and a small lake make this a relaxed alternative to the giant parks of Yas Island and Dubai.',
@@ -1705,7 +1705,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'qasr-al-sarab-desert', name: 'Qasr Al Sarab & the Empty Quarter', nativeName: 'قصر السراب والربع الخالي',
       region: 'abu-dhabi', city: 'Al Dhafra', categories: ['nature'],
-      coords: [22.9003, 54.3363], wiki: 'https://en.wikipedia.org/wiki/Qasr_Al_Sarab',
+      coords: [22.9003, 54.3363], 
       tagline: 'Sleep among the dunes of the greatest sand desert on Earth.',
       overview: [
         'South of Hamim the road ends at a resort built like a desert fort, surrounded by dunes as far as you can see. The area around it is a protected reserve for oryx and gazelle.',
@@ -1748,7 +1748,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-fahidi-historical-neighbourhood', name: 'Al Fahidi Historical Neighbourhood', nativeName: 'حي الفهيدي التاريخي',
       region: 'dubai', city: 'Bur Dubai', categories: ['heritage'], featured: true,
-      coords: [25.2642, 55.3002], wiki: 'https://en.wikipedia.org/wiki/Al_Fahidi_Historical_Neighbourhood',
+      coords: [25.2642, 55.3002], wiki: 'https://en.wikipedia.org/wiki/Al_Bastakiya',
       tagline: 'Wind towers, courtyards and quiet lanes by the Creek.',
       overview: [
         'Narrow sandy-coloured lanes wind between restored merchant houses with wind towers, the natural air conditioning of the old Gulf. Inside are small museums, galleries, cafés and guesthouses.',
@@ -1769,7 +1769,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'coffee-museum-dubai', name: 'Coffee Museum', nativeName: 'متحف القهوة',
       region: 'dubai', city: 'Bur Dubai', categories: ['museums'],
-      coords: [25.2637, 55.3001], wiki: 'https://en.wikipedia.org/wiki/Coffee_Museum',
+      coords: [25.2637, 55.3001], 
       tagline: 'Roasters, grinders and a fresh cup in an old house.',
       overview: [
         'Two floors of an old courtyard house trace coffee from Ethiopia and Yemen to the rest of the world, with antique grinders, roasting pans and pots.',
@@ -1811,7 +1811,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-shindagha-museum', name: 'Al Shindagha Museum', nativeName: 'متحف الشندغة',
       region: 'dubai', city: 'Bur Dubai', categories: ['museums', 'heritage'], featured: true,
-      coords: [25.2664, 55.2895], wiki: 'https://en.wikipedia.org/wiki/Al_Shindagha_Museum',
+      coords: [25.2664, 55.2895], 
       tagline: 'A whole restored waterfront of houses turned into one museum.',
       overview: [
         'Dozens of traditional houses at the mouth of the Creek now form one of the largest heritage museums in the region, with pavilions on perfume, pearl diving, traditional medicine, the sea and life in the desert.',
@@ -1855,7 +1855,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'saruq-al-hadid-museum', name: 'Saruq Al Hadid Archaeology Museum', nativeName: 'متحف ساروق الحديد للآثار',
       region: 'dubai', city: 'Bur Dubai', categories: ['archaeology', 'museums'],
-      coords: [25.2669, 55.2899], wiki: 'https://en.wikipedia.org/wiki/Saruq_Al_Hadid_Archaeology_Museum',
+      coords: [25.2669, 55.2899], wiki: 'https://en.wikipedia.org/wiki/Saruq_Al_Hadid',
       status: 'check',
       notice: 'The museum no longer has its own official page and appears to have become part of Al Shindagha Museum. We could not confirm its hours or ticket. Ask at the Al Shindagha visitor centre.',
       tagline: 'Iron Age gold from a site found from the air.',
@@ -1878,7 +1878,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'crossroads-of-civilizations-museum', name: 'Crossroads of Civilizations Museum', nativeName: 'متحف ملتقى الحضارات',
       region: 'dubai', city: 'Bur Dubai', categories: ['museums'],
-      coords: [25.267633, 55.288857], wiki: 'https://en.wikipedia.org/wiki/Crossroads_of_Civilizations_Museum',
+      coords: [25.267633, 55.288857], 
       tagline: 'A private collection from Babylon to the Holy Land.',
       overview: [
         'This private museum in Shindagha displays ancient objects, weapons, manuscripts and maps showing how the Gulf was linked to Mesopotamia, Persia, India and Europe.',
@@ -1920,7 +1920,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-ahmadiya-school-heritage-house', name: 'Al Ahmadiya School & Heritage House', nativeName: 'مدرسة الأحمدية وبيت التراث',
       region: 'dubai', city: 'Deira', categories: ['heritage', 'museums'],
-      coords: [25.2686, 55.2948], wiki: 'https://en.wikipedia.org/wiki/Al-Ahmadiya_School',
+      coords: [25.2686, 55.2948], wiki: 'https://en.wikipedia.org/wiki/Al_Ahmadiya_School',
       status: 'closed',
       notice: 'Dubai Culture lists both buildings as closed for renovation, with no reopening date (checked December 2026). You can still see them from the lane near the Gold Souk.',
       tagline: 'Dubai\'s first school and a pearl merchant\'s home.',
@@ -1943,7 +1943,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'womens-museum-dubai', name: 'Women\'s Museum (Bait Al Banat)', nativeName: 'متحف المرأة - بيت البنات',
       region: 'dubai', city: 'Deira', categories: ['museums', 'heritage'],
-      coords: [25.2716, 55.2986], wiki: 'https://en.wikipedia.org/wiki/Women%27s_Museum,_Dubai',
+      coords: [25.2716, 55.2986], 
       tagline: 'The story of Emirati women, in the "house of the girls".',
       overview: [
         'Hidden in the lanes of the Gold Souk, this small museum looks at the women who helped shape the country, from poets and teachers to traders and politicians.',
@@ -1964,7 +1964,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'naif-museum', name: 'Naif Museum', nativeName: 'متحف نايف',
       region: 'dubai', city: 'Deira', categories: ['museums', 'heritage'],
-      coords: [25.2729, 55.3058], wiki: 'https://en.wikipedia.org/wiki/Naif_Museum',
+      coords: [25.2729, 55.3058], 
       status: 'check',
       notice: 'We could not confirm current opening hours for this small police museum. Call Dubai Police or ask at the station gate before making a special trip.',
       tagline: 'A fort that was Dubai\'s first police station and prison.',
@@ -2007,7 +2007,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'majlis-umm-al-sheif', name: 'Majlis Ghorfat Umm Al Sheif', nativeName: 'مجلس غرفة أم الشيف',
       region: 'dubai', city: 'Jumeirah', categories: ['heritage'],
-      coords: [25.1867, 55.2308], wiki: 'https://en.wikipedia.org/wiki/Majlis_Ghorfat_Umm_Al_Sheef',
+      coords: [25.1867, 55.2308], 
       tagline: 'The summer room where modern Dubai was planned.',
       overview: [
         'A two-storey house of coral and gypsum sits in a small palm garden among Jumeirah\'s villas, with an open upstairs majlis that catches the sea breeze.',
@@ -2168,7 +2168,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Free shows from the promenade', 'Lake boat ride', 'Floating boardwalk'],
       hours: { summary: 'Shows at 13:00 and 13:30 (Friday 14:00 and 14:30), then every 30 minutes from 18:00 to 23:00', details: [], note: 'Shows can be paused for works, wind or official mourning.' },
-      tickets: { required: 'partial', price: 'Free; boardwalk about AED 25, lake ride about AED 75', how: ['Buy extras at the lake or online.'], links: [{ label: 'Emaar page', url: 'https://www.emaar.com/en/what-we-do/entertainment/the-dubai-fountain/' }] },
+      tickets: { required: 'partial', price: 'Free; boardwalk about AED 25, lake ride about AED 75', how: ['Buy extras at the lake or online.'], links: [{ label: 'Emaar page', url: 'https://www.emaar.com/en/dubai-fountain' }] },
       gettingThere: { airport: 'Dubai International (DXB)', road: 'Between The Dubai Mall and Souk Al Bahar.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then the mall walkway.' },
       bestTime: 'Late afternoon and evening, November – March', duration: '30–60 minutes',
       dress: 'Casual and comfortable.',
@@ -2477,7 +2477,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'jameel-arts-centre', name: 'Jameel Arts Centre', nativeName: 'مركز جميل للفنون',
       region: 'dubai', city: 'Al Jaddaf', categories: ['museums'],
-      coords: [25.229, 55.3406], wiki: 'https://en.wikipedia.org/wiki/Jameel_Arts_Centre',
+      coords: [25.229, 55.3406], 
       tagline: 'Free contemporary art between desert gardens and the Creek.',
       overview: [
         'White cube galleries and seven small desert gardens hold changing exhibitions by artists from the Middle East, Asia and Africa.',
@@ -2519,7 +2519,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'city-walk-green-planet', name: 'City Walk & The Green Planet', nativeName: 'سيتي ووك وذا غرين بلانيت',
       region: 'dubai', city: 'Al Wasl', categories: ['shopping', 'entertainment'],
-      coords: [25.2065, 55.2606], wiki: 'https://en.wikipedia.org/wiki/City_Walk_(Dubai)',
+      coords: [25.2065, 55.2606], wiki: 'https://en.wikipedia.org/wiki/City_Walk,_Dubai',
       tagline: 'Open-air streets, murals and a rainforest in a box.',
       overview: [
         'City Walk is an outdoor shopping district with wide pavements, street art and family restaurants.',
@@ -2645,7 +2645,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'dubai-garden-glow', name: 'Dubai Garden Glow', nativeName: 'دبي جاردن جلو',
       region: 'dubai', city: 'Zabeel', categories: ['entertainment'],
-      coords: [25.229, 55.2961], wiki: 'https://en.wikipedia.org/wiki/Dubai_Garden_Glow',
+      coords: [25.229, 55.2961], 
       tagline: 'Giant lit sculptures and roaring dinosaurs in Zabeel Park.',
       overview: [
         'Glowing animals, flowers and landmarks light up after dark, beside a dinosaur park with moving, roaring models.',
@@ -2834,7 +2834,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'dubai-ice-rink', name: 'Dubai Ice Rink', nativeName: 'حلبة دبي للتزلج',
       region: 'dubai', city: 'Downtown Dubai', categories: ['entertainment'],
-      coords: [25.1964, 55.2798], wiki: 'https://en.wikipedia.org/wiki/Dubai_Ice_Rink',
+      coords: [25.1964, 55.2798], 
       tagline: 'Olympic-size ice in the middle of the mall.',
       overview: [
         'Public sessions of 90 minutes run all day on the ground floor of The Dubai Mall, with skating aids for children and lessons for beginners.'
@@ -2908,7 +2908,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Giant wave room', 'Live drawing wall for children'],
       hours: { summary: 'Daily 10:00 – midnight; last entry 23:00', details: [], note: '' },
-      tickets: { required: true, price: 'AED 149 adults, AED 79 children; often discounted', how: ['Check online offers first.'], links: [{ label: 'Official site', url: 'https://ae.artemuseum.com/' }] },
+      tickets: { required: true, price: 'AED 149 adults, AED 79 children; often discounted', how: ['Check online offers first.'], links: [{ label: 'Official site', url: 'https://dubai.artemuseum.com/tickets' }] },
       gettingThere: { airport: 'Dubai International (DXB)', road: 'Level 2, The Dubai Mall.', transport: 'Dubai Metro Red Line: Burj Khalifa/Dubai Mall station, then an air-conditioned walkway of about 15 minutes.' },
       bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5 hours',
       dress: 'Casual and comfortable.',
@@ -2917,7 +2917,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'kite-beach', name: 'Kite Beach', nativeName: 'كايت بيتش',
       region: 'dubai', city: 'Umm Suqeim', categories: ['coast'], featured: true,
-      coords: [25.163, 55.2067], wiki: 'https://en.wikipedia.org/wiki/Kite_Beach',
+      coords: [25.163, 55.2067], 
       tagline: 'Free sand, food trucks and the Burj Al Arab on the horizon.',
       overview: [
         'More than two kilometres of clean public beach with a running track, volleyball nets, a skate park and well-loved burger and coffee stands.',
@@ -2938,7 +2938,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-mamzar-beach-park', name: 'Al Mamzar Beach Park', nativeName: 'حديقة شاطئ الممزر',
       region: 'dubai', city: 'Al Mamzar', categories: ['coast', 'nature'],
-      coords: [25.3227, 55.3474], wiki: 'https://en.wikipedia.org/wiki/Al_Mamzar_Beach_Park',
+      coords: [25.3227, 55.3474], 
       tagline: 'Five quiet beaches and shady lawns near Sharjah.',
       overview: [
         'A peninsula park of 106 hectares with five beaches, three pools, palm trees, barbecue areas and chalets to hire by the day.',
@@ -2950,7 +2950,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Sheltered swimming', 'Picnic lawns', 'Women-only days'],
       hours: { summary: 'Monday – Thursday 6:00 – 22:00; Friday – Sunday until 23:00', details: ['Monday and Wednesday are for women and children only'], note: '' },
-      tickets: { required: true, price: 'AED 5 per person or AED 30 per car', how: ['Pay at the gate.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      tickets: { required: true, price: 'AED 5 per person or AED 30 per car', how: ['Pay at the gate.'], links: [{ label: 'Dubai Municipality parks', url: 'https://dubaipublicparks.ae/' }] },
       gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Mamzar, on the border with Sharjah.', transport: 'Taxi or ride-hailing app.' },
       bestTime: 'October – May', duration: 'Half a day',
       dress: 'Swimwear on the beach only; cover up when you leave the sand.',
@@ -2970,7 +2970,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Boating lake', 'Skyline views', 'Weekend markets in winter'],
       hours: { summary: 'Monday – Thursday 8:00 – 22:00; Friday – Sunday until 23:00', details: [], note: '' },
-      tickets: { required: true, price: 'AED 5; under 2s free', how: ['Pay at the gate.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      tickets: { required: true, price: 'AED 5; under 2s free', how: ['Pay at the gate.'], links: [{ label: 'Dubai Municipality parks', url: 'https://dubaipublicparks.ae/' }] },
       gettingThere: { airport: 'Dubai International (DXB)', road: 'Between Al Karama and Sheikh Zayed Road.', transport: 'Dubai Metro Red Line: Max station, 10 minutes on foot.' },
       bestTime: 'November – March', duration: '1–2 hours',
       dress: 'Casual and comfortable.',
@@ -2979,7 +2979,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'dubai-creek-park', name: 'Creek Park & Dubai Dolphinarium', nativeName: 'حديقة الخور',
       region: 'dubai', city: 'Umm Hurair', categories: ['nature', 'entertainment'],
-      coords: [25.2409, 55.3259], wiki: 'https://en.wikipedia.org/wiki/Creek_Park',
+      coords: [25.2409, 55.3259], 
       tagline: 'A long green riverbank for picnics and pedal bikes.',
       overview: [
         'The park follows the Creek for more than two kilometres with gardens, playgrounds and bike hire.',
@@ -2991,7 +2991,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Creek views', 'Children\'s City', 'Botanical garden'],
       hours: { summary: 'Monday – Thursday 8:00 – 22:00; Friday – Sunday until 23:00', details: ['Dolphinarium closed Tuesday'], note: '' },
-      tickets: { required: true, price: 'AED 5; Children\'s City AED 15 adults, AED 10 children', how: ['Pay at the gates. Free parking.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      tickets: { required: true, price: 'AED 5; Children\'s City AED 15 adults, AED 10 children', how: ['Pay at the gates. Free parking.'], links: [{ label: 'Dubai Municipality parks', url: 'https://dubaipublicparks.ae/' }] },
       gettingThere: { airport: 'Dubai International (DXB)', road: 'Umm Hurair 2, between Garhoud and Maktoum bridges.', transport: 'Dubai Metro Green Line: Dubai Healthcare City station, 10 minutes on foot.' },
       bestTime: 'November – March', duration: '2–3 hours',
       dress: 'Casual and comfortable.',
@@ -3012,7 +3012,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Hiking and mountain-bike trails', 'Aventura zip lines', 'Wild gazelles and birds'],
       hours: { summary: 'Monday – Thursday 6:00 – 22:00; Friday – Sunday until 23:00', details: [], note: '' },
-      tickets: { required: true, price: 'AED 3 per person or AED 10 per car; activities extra', how: ['Pay at the gate.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      tickets: { required: true, price: 'AED 3 per person or AED 10 per car; activities extra', how: ['Pay at the gate.'], links: [{ label: 'Dubai Municipality parks', url: 'https://dubaipublicparks.ae/' }] },
       gettingThere: { airport: 'Dubai International (DXB)', road: 'Airport Road (D89), beyond Mirdif.', transport: 'Car or taxi; no metro station nearby.' },
       bestTime: 'November – March', duration: '2–4 hours',
       dress: 'Comfortable shoes, hat, water and sunscreen.',
@@ -3021,7 +3021,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'quranic-park-dubai', name: 'Quranic Park', nativeName: 'الحديقة القرآنية',
       region: 'dubai', city: 'Al Khawaneej', categories: ['religious', 'nature'],
-      coords: [25.2396, 55.4729], wiki: 'https://en.wikipedia.org/wiki/Quranic_Park',
+      coords: [25.2396, 55.4729], 
       tagline: 'Gardens grown from the plants named in the Qur\'an.',
       overview: [
         'Twelve orchards and a glass house grow plants mentioned in the Qur\'an and the Sunnah, such as fig, olive, pomegranate and date.',
@@ -3033,7 +3033,7 @@ TG.registerCountry('uae', 'en', {
       religious: ['The displays explain verses that mention plants, fruit and the miracles of the prophets. People of all faiths are welcome.'],
       highlights: ['Glass House', 'Cave of Miracles', 'Lake and evening lights'],
       hours: { summary: 'October – March daily 9:00 – 21:00', details: [], note: '' },
-      tickets: { required: 'partial', price: 'Park free; Cave and Glass House AED 5 each', how: ['Pay by card or nol card.'], links: [{ label: 'Dubai Municipality parks', url: 'https://www.dubaipublicparks.ae/' }] },
+      tickets: { required: 'partial', price: 'Park free; Cave and Glass House AED 5 each', how: ['Pay by card or nol card.'], links: [{ label: 'Dubai Municipality parks', url: 'https://dubaipublicparks.ae/' }] },
       gettingThere: { airport: 'Dubai International (DXB)', road: 'Al Khawaneej 1.', transport: 'Car or taxi; no metro station nearby.' },
       bestTime: 'Late afternoon and evening, November – March', duration: '1.5 hours',
       dress: 'Modest clothing: shoulders and knees covered.',
@@ -3603,7 +3603,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'gold-diamond-park', name: 'Gold & Diamond Park', nativeName: 'مجمع الذهب والألماس',
       region: 'dubai', city: 'Al Quoz', categories: ['shopping'],
-      coords: [25.1256, 55.2086], wiki: 'https://en.wikipedia.org/wiki/Gold_and_Diamond_Park',
+      coords: [25.1256, 55.2086], 
       tagline: 'Quiet, cool jewellery shopping without the crowds.',
       overview: [
         'Around 95 jewellers sell and design gold and diamond pieces in a calm air-conditioned building. Many people come here for engagement rings.'
@@ -3759,7 +3759,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Archaeological Centre built around a 4,000-year-old tomb', 'Fossil Rock and Camel Rock', 'Stargazing nights'],
       hours: { summary: 'Sunday – Wednesday 9:00 – 19:00; Thursday – Saturday 9:00 – 21:00', details: [], note: '' },
-      tickets: { required: true, price: 'Museum about AED 25 adults, AED 15 children; tours cost more', how: ['Book on Discover Shurooq or call 06 802 1111.'], links: [{ label: 'Mleiha National Park', url: 'https://discovermleiha.ae/' }] },
+      tickets: { required: true, price: 'Museum about AED 25 adults, AED 15 children; tours cost more', how: ['Book on Discover Shurooq or call 06 802 1111.'], links: [] },
       gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'About 45–50 minutes from Sharjah city or Dubai by the E55 or E611.', transport: 'Car, or a transfer arranged with the centre.' },
       bestTime: 'Late afternoon into the evening, November – March', duration: '3–5 hours',
       dress: 'Light, loose clothing, closed shoes, hat and sunscreen. Bring a warm layer for winter evenings.',
@@ -3933,7 +3933,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'souq-al-arsah', name: 'Souq Al Arsah', nativeName: 'سوق العرصة',
       region: 'sharjah', city: 'Sharjah', categories: ['shopping', 'heritage'],
-      coords: [25.3585, 55.3837], wiki: 'https://en.wikipedia.org/wiki/Souq_Al_Arsah',
+      coords: [25.3585, 55.3837], 
       tagline: 'One of the oldest markets in the Emirates.',
       overview: [
         'Under a palm-frond roof, small shops with old wooden doors sell antiques, silver, coffee pots, daggers, pashminas and souvenirs.',
@@ -3995,7 +3995,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'sharjah-aquarium-maritime-museum', name: 'Sharjah Aquarium & Maritime Museum', nativeName: 'مربى الشارقة للأحياء المائية والمتحف البحري',
       region: 'sharjah', city: 'Al Khan', categories: ['museums', 'nature'], featured: true,
-      coords: [25.3307, 55.3586], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Aquarium',
+      coords: [25.3307, 55.3586], 
       tagline: 'Local sea life next door to the dhows that crossed it.',
       overview: [
         'The aquarium has 21 tanks with about a hundred species from the Gulf and the Gulf of Oman, including reef sharks, rays, seahorses and clownfish. It also nurses injured sea turtles.',
@@ -4060,7 +4060,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'sharjah-classic-cars-museum', name: 'Sharjah Classic Cars Museum', nativeName: 'متحف الشارقة للسيارات القديمة',
       region: 'sharjah', city: 'Airport Road', categories: ['museums'],
-      coords: [25.318, 55.5258], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Classic_Car_Museum',
+      coords: [25.318, 55.5258], 
       tagline: 'A hundred motor cars from the age of chrome.',
       overview: [
         'About a hundred cars, from the 1910s to the 1980s, shine in one big hall: Rolls-Royces, Mercedes, American cruisers and a few that belonged to the ruling family.'
@@ -4080,7 +4080,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'house-of-wisdom-sharjah', name: 'House of Wisdom', nativeName: 'بيت الحكمة',
       region: 'sharjah', city: 'University City', categories: ['museums', 'modern'],
-      coords: [25.318279, 55.505817], wiki: 'https://en.wikipedia.org/wiki/House_of_Wisdom_(Sharjah)',
+      coords: [25.318279, 55.505817], 
       tagline: 'A floating roof over a library of the future.',
       overview: [
         'A huge flat roof seems to hover over a glass library with more than 300,000 books, quiet courtyards, a café and a machine that prints and binds a book while you wait.',
@@ -4101,7 +4101,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'sharjah-planetarium', name: 'Sharjah Planetarium & Astronomy Academy', nativeName: 'أكاديمية الشارقة لعلوم وتكنولوجيا الفضاء والفلك',
       region: 'sharjah', city: 'University City', categories: ['museums', 'entertainment'],
-      coords: [25.285, 55.4608], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Academy_for_Astronomy,_Space_Sciences_and_Technology',
+      coords: [25.285, 55.4608], 
       tagline: 'One of the largest planetariums in the region.',
       overview: [
         'Shows on a giant dome take you through the planets and stars. Around it are exhibits on space and a garden about the cosmos and the Qur\'an, and there is an observatory.'
@@ -4112,7 +4112,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Dome shows', 'Public observing nights'],
       hours: { summary: 'Shows Monday – Thursday and Saturday at set times', details: [], note: 'Show times change; check the university page.' },
-      tickets: { required: true, price: 'About AED 20 adults, AED 10 children aged 4–12 (older listing)', how: ['Book on the University of Sharjah website.'], links: [{ label: 'Show times and booking', url: 'https://www.sharjah.ac.ae/Saasst/Planetarium-Showtime-Booking' }] },
+      tickets: { required: true, price: 'About AED 20 adults, AED 10 children aged 4–12 (older listing)', how: ['Book on the University of Sharjah website.'], links: [{ label: 'Show times and booking', url: 'https://www.sharjah.ac.ae/SSAH/Planetarium-Showtime-Booking' }] },
       gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'University City.', transport: 'Taxi or ride-hailing app.' },
       bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '1.5–2 hours',
       dress: 'Modest clothing: shoulders and knees covered.',
@@ -4203,7 +4203,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-majaz-waterfront', name: 'Al Majaz Waterfront', nativeName: 'واجهة المجاز المائية',
       region: 'sharjah', city: 'Al Majaz', categories: ['entertainment', 'nature'],
-      coords: [25.327326, 55.387508], wiki: 'https://en.wikipedia.org/wiki/Al_Majaz_Waterfront',
+      coords: [25.327326, 55.387508], 
       tagline: 'Sharjah\'s favourite evening out, beside a musical fountain.',
       overview: [
         'Restaurants, lawns, a mini-golf course, a children\'s splash park and a train line the edge of Khalid Lagoon. The fountain shoots water 100 metres high in evening shows.'
@@ -4243,7 +4243,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-montazah-parks', name: 'Al Montazah Parks', nativeName: 'حدائق المنتزه',
       region: 'sharjah', city: 'Al Majaz', categories: ['entertainment'],
-      coords: [25.343, 55.3804], wiki: 'https://en.wikipedia.org/wiki/Al_Montazah_Amusement_and_Water_Park',
+      coords: [25.343, 55.3804], 
       tagline: 'Rides, slides and the Eye of the Emirates wheel.',
       overview: [
         'A family amusement park and a small water park called Pearls Kingdom share an island in Khalid Lagoon, with gentle rides and good value for younger children.'
@@ -4294,7 +4294,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Aviaries seen from a glass gallery', 'Bird hides'],
       hours: { summary: 'Daily except Tuesday; hours vary by season', details: [], note: 'We could not confirm the current timetable. Check with the environment authority (EPAA).' },
-      tickets: { required: true, price: 'Small entry fee, about AED 15 adults', how: ['Pay at the desk.'], links: [{ label: 'Sharjah EPAA', url: 'https://epaa.shj.ae/' }] },
+      tickets: { required: true, price: 'Small entry fee, about AED 15 adults', how: ['Pay at the desk.'], links: [] },
       gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Ramtha, off Sheikh Mohammed bin Zayed Road.', transport: 'Taxi or ride-hailing app.' },
       bestTime: 'Winter mornings', duration: '1–1.5 hours',
       dress: 'Casual and comfortable.',
@@ -4303,7 +4303,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'sharjah-desert-park', name: 'Sharjah Desert Park & Arabia\'s Wildlife Centre', nativeName: 'منتزه الصحراء بالشارقة',
       region: 'sharjah', city: 'Al Batayih', categories: ['nature', 'museums'], featured: true,
-      coords: [25.2836, 55.6966], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Desert_Park',
+      coords: [25.2836, 55.6966], 
       tagline: 'Meet the animals of Arabia, leopard included.',
       overview: [
         'Arabia\'s Wildlife Centre keeps more than 100 species native to the peninsula in indoor and outdoor areas, among them the very rare Arabian leopard, wolves, baboons, snakes and desert foxes.',
@@ -4315,7 +4315,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Arabian leopards', 'Night-animal hall', 'Children\'s farm'],
       hours: { summary: 'Saturday – Wednesday 9:00 – 17:30; Thursday from 11:00; Friday from 14:00; closed Tuesday', details: [], note: 'Hours are from recent visitor guides; confirm with EPAA.' },
-      tickets: { required: true, price: 'AED 15 adults, AED 5 aged 12–16; under 12s free', how: ['Pay at the gate; carry cash.'], links: [{ label: 'Sharjah EPAA', url: 'https://epaa.shj.ae/' }] },
+      tickets: { required: true, price: 'AED 15 adults, AED 5 aged 12–16; under 12s free', how: ['Pay at the gate; carry cash.'], links: [] },
       gettingThere: { airport: 'Sharjah International (SHJ) or Dubai International (DXB)', road: 'Al Dhaid Road (E88), interchange 9, about 25 minutes from Sharjah.', transport: 'A car is needed; there is no useful public transport.' },
       bestTime: 'Any time of year; it is indoors and air-conditioned', duration: '3 hours',
       dress: 'Casual and comfortable.',
@@ -4324,7 +4324,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'sharjah-safari', name: 'Sharjah Safari', nativeName: 'سفاري الشارقة',
       region: 'sharjah', city: 'Al Dhaid', categories: ['nature', 'entertainment'], featured: true,
-      coords: [25.2339, 55.9535], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Safari',
+      coords: [25.2339, 55.9535], 
       tagline: 'The largest safari park outside Africa.',
       overview: [
         'Eight square kilometres of planted savannah hold rhinos, giraffes, elephants, lions and more, arranged by African region. Guides drive you through in buses or private vehicles.',
@@ -4356,7 +4356,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Fossils in the rock', '3D film about the region\'s geology'],
       hours: { summary: 'Daily except Monday or Tuesday; hours vary', details: [], note: 'We could not confirm the current closing day. Check with EPAA before driving out.' },
-      tickets: { required: true, price: 'Small entry fee, about AED 15 adults', how: ['Pay at the desk.'], links: [{ label: 'Sharjah EPAA', url: 'https://epaa.shj.ae/' }] },
+      tickets: { required: true, price: 'Small entry fee, about AED 15 adults', how: ['Pay at the desk.'], links: [] },
       gettingThere: { airport: 'Dubai International (DXB)', road: 'E55, between Mleiha and Al Madam, about 50 minutes from Sharjah or Dubai.', transport: 'A car is needed; there is no useful public transport.' },
       bestTime: 'November – March', duration: '1–1.5 hours',
       dress: 'Comfortable shoes, hat, water and sunscreen.',
@@ -4385,7 +4385,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'blue-souk-sharjah', name: 'Blue Souk (Central Souq)', nativeName: 'السوق المركزي (السوق الأزرق)',
       region: 'sharjah', city: 'Al Soor', categories: ['shopping'], featured: true,
-      coords: [25.3468, 55.3839], wiki: 'https://en.wikipedia.org/wiki/Central_Souq,_Sharjah',
+      coords: [25.3468, 55.3839], wiki: 'https://en.wikipedia.org/wiki/Sharjah_Central_Souq',
       tagline: 'Two blue-tiled halls full of gold and carpets.',
       overview: [
         'Six hundred shops fill two long buildings with blue tiles and wind towers. The ground floor is mostly gold; upstairs you find carpets, antiques, pashminas and curios.'
@@ -4405,7 +4405,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'souq-al-jubail', name: 'Souq Al Jubail', nativeName: 'سوق الجبيل',
       region: 'sharjah', city: 'Al Jubail', categories: ['shopping'],
-      coords: [25.3495, 55.3794], wiki: 'https://en.wikipedia.org/wiki/Souq_Al_Jubail',
+      coords: [25.3495, 55.3794], 
       tagline: 'A clean, cool market for fish, fruit and dates.',
       overview: [
         'A large domed building brings the city\'s fish, meat, fruit and vegetable sellers under one air-conditioned roof. Prices are fair, and restaurants will cook your fish.'
@@ -4445,7 +4445,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'city-centre-al-zahia', name: 'City Centre Al Zahia', nativeName: 'سيتي سنتر الزاهية',
       region: 'sharjah', city: 'Al Zahia', categories: ['shopping', 'entertainment'],
-      coords: [25.3169, 55.4557], wiki: 'https://en.wikipedia.org/wiki/City_Centre_Al_Zahia',
+      coords: [25.3169, 55.4557], 
       tagline: 'The largest mall in the northern emirates.',
       overview: [
         'Around 360 shops, a cinema, a big Carrefour and family attractions in a bright modern building.'
@@ -4547,7 +4547,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'khorfakkan-amphitheatre-waterfall', name: 'Khor Fakkan Amphitheatre & Waterfall', nativeName: 'مدرج وشلال خورفكان',
       region: 'sharjah', city: 'Khor Fakkan', categories: ['modern', 'entertainment'],
-      coords: [25.368, 56.3473], wiki: 'https://en.wikipedia.org/wiki/Khorfakkan_Amphitheatre',
+      coords: [25.368, 56.3473], 
       tagline: 'Roman-style arches facing the sea, with a waterfall beside them.',
       overview: [
         'A stone theatre with more than 3,500 seats looks over the bay. Next to it a 45-metre man-made waterfall runs down the mountain and is lit after dark.'
@@ -4689,7 +4689,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'khor-kalba-mangrove', name: 'Khor Kalba Mangrove Centre', nativeName: 'مركز خور كلباء لأشجار القرم',
       region: 'sharjah', city: 'Kalba', categories: ['nature'], featured: true,
-      coords: [25.0132, 56.3616], wiki: 'https://en.wikipedia.org/wiki/Khor_Kalba',
+      coords: [25.0132, 56.3616], wiki: 'https://en.wikipedia.org/wiki/Kalba',
       tagline: 'The oldest mangrove forest in Arabia.',
       overview: [
         'Tall grey mangroves shelter turtles, rays, crabs and the very rare Arabian collared kingfisher. A visitor centre shaped like sea-urchin shells explains the forest and looks after injured turtles.',
@@ -4701,7 +4701,7 @@ TG.registerCountry('uae', 'en', {
       religious: null,
       highlights: ['Arabian collared kingfisher', 'Boardwalk and bird hide', 'Kayaking'],
       hours: { summary: 'Tuesday – Thursday and Sunday about 9:00 – 18:30; Friday from 14:00; Saturday from 11:00; closed Monday', details: [], note: 'Hours are from visitor guides; confirm with EPAA.' },
-      tickets: { required: true, price: 'About AED 15 adults; under 12s free', how: ['Pay at the desk.'], links: [{ label: 'Sharjah EPAA', url: 'https://epaa.shj.ae/' }] },
+      tickets: { required: true, price: 'About AED 15 adults; under 12s free', how: ['Pay at the desk.'], links: [] },
       gettingThere: { airport: 'Dubai International (DXB) or Sharjah International (SHJ)', road: 'South of Kalba, near the Oman border.', transport: 'A car is needed; there is no useful public transport.' },
       bestTime: 'Winter mornings', duration: '1.5–2 hours',
       dress: 'Casual and comfortable.',
@@ -5040,7 +5040,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-sinniyah-island', name: 'Al Sinniyah Island', nativeName: 'جزيرة السينية',
       region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['nature', 'archaeology'], featured: true,
-      coords: [25.6057, 55.6083], wiki: 'https://en.wikipedia.org/wiki/Al_Sinniyah_Island',
+      coords: [25.6057, 55.6083], wiki: 'https://en.wikipedia.org/wiki/Siniyah_Island',
       tagline: 'Gazelles, cormorants and a Christian monastery older than most mosques.',
       overview: [
         'The largest island of the emirate shelters gazelles, turtles and one of the biggest colonies of Socotra cormorants in the country.',
@@ -5081,7 +5081,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'dreamland-aqua-park', name: 'Dreamland Aqua Park', nativeName: 'دريم لاند أكوا بارك',
       region: 'umm-al-quwain', city: 'Umm Al Quwain', categories: ['entertainment'],
-      coords: [25.5893, 55.6598], wiki: 'https://en.wikipedia.org/wiki/Dreamland_Aqua_Park',
+      coords: [25.5893, 55.6598], 
       tagline: 'Old-school slides, big lawns and low prices.',
       overview: [
         'One of the oldest and largest water parks in the country has more than 30 rides, a wave pool, a high-salinity pool and shady gardens for picnics.'
@@ -5142,7 +5142,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'jais-flight', name: 'Jais Flight Zip Line', nativeName: 'جيس فلايت',
       region: 'ras-al-khaimah', city: 'Jebel Jais', categories: ['entertainment'],
-      coords: [25.947197, 56.140435], wiki: 'https://en.wikipedia.org/wiki/Jebel_Jais_Flight',
+      coords: [25.947197, 56.140435], 
       status: 'closed',
       notice: 'Closed. When Jebel Jais partly reopened on 8 December 2026, the zip lines, the Sky Tour and the Jais Sledder stayed closed and no reopening date had been given.',
       tagline: 'The longest zip line in the world, at rest for now.',
@@ -5533,7 +5533,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'manar-mall', name: 'Manar Mall', nativeName: 'منار مول',
       region: 'ras-al-khaimah', city: 'Ras Al Khaimah', categories: ['shopping', 'entertainment'],
-      coords: [25.7849, 55.9657], wiki: 'https://en.wikipedia.org/wiki/Manar_Mall',
+      coords: [25.7849, 55.9657], 
       tagline: 'The city\'s main mall, by the mangroves.',
       overview: [
         'Shops, a cinema, a hypermarket and family entertainment, with a waterfront side facing the mangroves.'
@@ -5715,7 +5715,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'al-hayl-castle', name: 'Al Hayl Fort & Village', nativeName: 'قلعة الحيل',
       region: 'fujairah', city: 'Al Hayl', categories: ['heritage'],
-      coords: [25.0852, 56.2239], wiki: 'https://en.wikipedia.org/wiki/Al_Hayl_Castle',
+      coords: [25.0852, 56.2239], wiki: 'https://en.wikipedia.org/wiki/Al_Hayl_Fort',
       tagline: 'A ruler\'s mountain house in a silent valley.',
       overview: [
         'The restored palace, with a watchtower on the hill above it, looks over ruined stone houses and old farm terraces.'
@@ -5735,7 +5735,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'awhala-fort', name: 'Awhala Fort', nativeName: 'قلعة أوحلة',
       region: 'fujairah', city: 'Awhala', categories: ['heritage', 'archaeology'],
-      coords: [24.9079, 56.3036], wiki: 'https://en.wikipedia.org/wiki/Awhala',
+      coords: [24.9079, 56.3036], wiki: 'https://en.wikipedia.org/wiki/Awhala_Fort',
       status: 'check',
       notice: 'We could not confirm opening hours. Treat this as a stop to see from outside.',
       tagline: 'A fort built on top of an Iron Age fort.',
@@ -5757,7 +5757,7 @@ TG.registerCountry('uae', 'en', {
     {
       id: 'ain-al-madhab-heritage-village', name: 'Ain Al Madhab & Fujairah Heritage Village', nativeName: 'عين المضب وقرية الفجيرة التراثية',
       region: 'fujairah', city: 'Madhab', categories: ['nature', 'heritage'],
-      coords: [25.1412, 56.3165], wiki: 'https://en.wikipedia.org/wiki/Ain_Al_Madhab',
+      coords: [25.1412, 56.3165], 
       tagline: 'A spring garden with mountains all round.',
       overview: [
         'A picnic park surrounds an old mineral spring at the foot of the mountains. The Heritage Village beside it shows palm-frond houses, boats, wells and tools.'

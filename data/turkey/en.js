@@ -664,7 +664,7 @@ TG.registerCountry('turkey', 'en', {
       religious: null,
       highlights: ['Anzac Cove and Ari Burnu', 'Lone Pine Memorial', 'Chunuk Bair and the Atatürk Memorial', '57th Infantry Regiment Memorial', 'Çanakkale Martyrs\' Memorial', 'Kabatepe Simulation Centre museum'],
       hours: { summary: 'Open-air park, accessible in daylight; the museum keeps daytime hours', details: ['Anzac Day (25 April) services need registration well in advance'], note: 'Distances between sites are large — this is not a walking tour.' },
-      tickets: { required: 'partial', price: 'Free to drive the park; the simulation centre charges a fee', how: ['No booking needed except for Anzac Day services.'], links: [{ label: 'Gallipoli Historical Site', url: 'https://www.tarihialan.gov.tr' }] },
+      tickets: { required: 'partial', price: 'Free to drive the park; the simulation centre charges a fee', how: ['No booking needed except for Anzac Day services.'], links: [{ label: 'Gallipoli Historical Site', url: 'https://canakkaletarihialan.gov.tr/' }] },
       gettingThere: { airport: 'Çanakkale (CKZ) or Istanbul (IST)', road: 'Across the Dardanelles from Çanakkale; the 1915 Çanakkale Bridge now links the shores.', transport: 'Ferry from Çanakkale to Eceabat, then a car or an organised tour — public transport is impractical.' },
       bestTime: 'April – June and September – October', duration: 'Full day',
       dress: 'Comfortable shoes; it is exposed and windy.',
@@ -1208,7 +1208,7 @@ TG.registerCountry('turkey', 'en', {
     {
       id: 'saklikent', name: 'Saklıkent Gorge', nativeName: 'Saklıkent Kanyonu',
       region: 'mediterranean', city: 'Seydikemer, Muğla', categories: ['nature'],
-      coords: [36.4906, 29.3906], wiki: 'https://en.wikipedia.org/wiki/Sakl%C4%B1kent_Gorge',
+      coords: [36.4906, 29.3906], wiki: 'https://en.wikipedia.org/wiki/Sakl%C4%B1kent_National_Park',
       tagline: 'An 18 km slot canyon you wade into, with walls 300 m high.',
       overview: [
         'Saklıkent — "hidden city" — is one of the deepest canyons in Europe. A boardwalk clings to the rock for the first few hundred metres, then you wade across icy waist-deep water to continue on foot between sheer walls.',
@@ -1539,7 +1539,7 @@ TG.registerCountry('turkey', 'en', {
     {
       id: 'sultanhani', name: 'Sultanhanı Caravanserai', nativeName: 'Sultanhanı Kervansarayı',
       region: 'central-anatolia', city: 'Sultanhanı, Aksaray', categories: ['heritage'],
-      coords: [38.2461, 33.5450], wiki: 'https://en.wikipedia.org/wiki/Sultan_Han_(Aksaray)',
+      coords: [38.2461, 33.5450], wiki: 'https://en.wikipedia.org/wiki/Sultan_Han',
       tagline: 'The largest Seljuk caravanserai on the Silk Road, with a mosque in its courtyard.',
       overview: [
         'Sultanhanı is the biggest of the fortified inns the Seljuks built a day\'s camel march apart along the trade roads. Behind a tall carved marble portal lies an open summer courtyard with a raised mosque on four arches in the middle, and a vaulted winter hall behind.',
@@ -2067,7 +2067,7 @@ TG.registerCountry('turkey', 'en', {
     {
       id: 'diyarbakir-fortress', name: 'Diyarbakır Fortress & Hevsel Gardens', nativeName: 'Diyarbakır Surları ve Hevsel Bahçeleri',
       region: 'southeastern-anatolia', city: 'Diyarbakır', categories: ['heritage', 'nature'], unesco: true,
-      coords: [37.9111, 40.2367], wiki: 'https://en.wikipedia.org/wiki/Walls_of_Diyarbak%C4%B1r',
+      coords: [37.9111, 40.2367], wiki: 'https://en.wikipedia.org/wiki/Fortifications_of_Diyarbak%C4%B1r',
       tagline: 'Nearly 6 km of black basalt walls above the Tigris.',
       overview: [
         'Diyarbakır\'s city walls run almost 5.8 km around the old city, built of dark basalt with 82 towers and four main gates — among the longest and best-preserved ancient walls anywhere after the Great Wall of China.',

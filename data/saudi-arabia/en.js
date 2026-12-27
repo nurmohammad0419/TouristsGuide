@@ -11230,7 +11230,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'qasr-al-hukm', name: 'Qasr Al-Hukm District', nativeName: 'منطقة قصر الحكم',
       region: 'riyadh', city: 'Riyadh', categories: ['heritage'],
-      coords: [24.6300, 46.7108], wiki: 'https://en.wikipedia.org/wiki/Qasr_al-Hukm',
+      coords: [24.6300, 46.7108], wiki: 'https://en.wikipedia.org/wiki/Al_Hukm_Palace',
       tagline: 'The old governing heart of Riyadh, rebuilt in Najdi style.',
       overview: [
         'Qasr Al-Hukm — the Palace of Justice — is the historic seat of government in old Riyadh and the square around it. The district links the palace, the Grand Mosque of Imam Turki bin Abdullah, Deira Square and Masmak Fort by a chain of pedestrian plazas and covered walkways.',
@@ -11277,7 +11277,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'diplomatic-quarter', name: 'Diplomatic Quarter (Al-Safarat)', nativeName: 'حي السفارات',
       region: 'riyadh', city: 'Riyadh', categories: ['modern', 'nature'],
-      coords: [24.6771, 46.6251], wiki: 'https://en.wikipedia.org/wiki/Diplomatic_Quarter',
+      coords: [24.6771, 46.6251], wiki: 'https://en.wikipedia.org/wiki/Diplomatic_Quarter_(Riyadh)',
       tagline: 'Riyadh\'s greenest district, built for walking.',
       overview: [
         'The Diplomatic Quarter is a planned district on the edge of Wadi Hanifa that houses the embassies, and it is the most pedestrian-friendly part of Riyadh: landscaped wadi gardens, shaded walking and cycling paths and a string of small parks along the escarpment.',
@@ -11347,7 +11347,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'saqr-aljazirah', name: 'Saqr Aljazirah Aviation Museum', nativeName: 'متحف صقر الجزيرة للطيران',
       region: 'riyadh', city: 'Riyadh', categories: ['modern', 'heritage'],
-      coords: [24.7528, 46.7371], wiki: 'https://en.wikipedia.org/wiki/Saqr_Aljazirah_Aviation_Museum',
+      coords: [24.7528, 46.7371], wiki: 'https://en.wikipedia.org/wiki/Royal_Saudi_Air_Force_Museum',
       tagline: 'Saudi air force history, with the aircraft parked outside.',
       overview: [
         'The Saqr Aljazirah ("Falcon of the Peninsula") museum on the Eastern Ring Road tells the story of the Royal Saudi Air Force from the 1920s onwards, with an indoor gallery of uniforms, instruments and models and an outdoor park of real aircraft.',
@@ -11393,7 +11393,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'rawdat-khuraim', name: 'Rawdat Khuraim (The King\'s Forest)', nativeName: 'روضة خريم',
       region: 'riyadh', city: 'Al-Muruj, Rimah', categories: ['nature', 'heritage'],
-      coords: [25.3631, 47.3020], wiki: 'https://en.wikipedia.org/wiki/Rawdhat_Khuraim',
+      coords: [25.3631, 47.3020], 
       tagline: 'A desert meadow that turns green after the winter rains, with a royal prayer ground since 1945.',
       overview: [
         'Rawdat Khuraim is the best known of Najd\'s rawdahs — shallow basins where rainwater collects and grass, wildflowers and acacia and sidr trees grow thickly for a few weeks each year. It is also known as "Rawdat Al-Muluk", the "Garden of Kings".',
