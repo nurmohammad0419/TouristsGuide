@@ -448,8 +448,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'A modern visitor area with walkways and information boards lets you climb the small Archers\' Hill and look across the battlefield.'
       ],
       history: [
+        'A year after their defeat at Badr, the Quraysh marched on Madinah to take revenge, led by Abu Sufyan. The two sides met in the valley below the mountain in Shawwal 3 AH, in March 625.',
         'In 625 CE (3 AH) the Muslims of Madinah faced the Quraysh army from Makkah here. Fifty archers were placed on the small hill with orders not to leave; when many left early to collect spoils, the Makkan cavalry attacked from behind, and around 70 Muslims were martyred.',
-        'Among them was Hamza ibn Abd al-Muttalib, the Prophet\'s ﷺ uncle, known as the "Master of Martyrs". The Prophet ﷺ himself was wounded in the battle.'
+        'The cavalry that turned the battle was led by Khalid ibn al-Walid, who later became a Muslim and one of the greatest commanders of Islam.',
+        'Among them was Hamza ibn Abd al-Muttalib, the Prophet\'s ﷺ uncle, known as the "Master of Martyrs". The Prophet ﷺ himself was wounded in the battle.',
+        'The Muslims withdrew to the slopes of Uhud, and the Quraysh returned to Makkah without entering Madinah. They came back two years later, in 627, and were stopped at the Battle of the Trench.',
+        'The martyrs were buried where they fell, at the foot of the mountain. The large mosque beside the cemetery, named Sayyid al-Shuhada after Hamza, opened in 2017.'
       ],
       religious: [
         'The Prophet ﷺ said: "Uhud is a mountain that loves us and we love it." Visiting the graves of the martyrs and sending salam upon them is a Sunnah practice. The story of the battle teaches the importance of obedience and discipline.'
@@ -722,7 +726,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2125, 42.2734], wiki: 'https://en.wikipedia.org/wiki/Rijal_Almaa',
       tagline: 'Colourful stone tower houses in a green mountain valley.',
       overview: ['Rijal Almaa is a village of around 60 multi-storey stone houses decorated with white quartz stones and colourful Al-Qatt Al-Asiri paintings. Its museum — housed in the restored Al-Alwan Palace, one of the village\'s grandest tower-houses — shows local weapons, costumes and manuscripts.'],
-      history: ['The village stood on an ancient trade route linking Yemen and the Levant and was a centre of commerce. Al-Qatt Al-Asiri, the painted interior art practised by Asiri women, was added to UNESCO\'s Intangible Heritage list in 2017.'],
+      history: [
+        'The village is said to be more than 900 years old. It stood where the road from the Red Sea coast climbs into the mountains, on the trade route that linked Yemen with the Levant, and its merchants grew wealthy enough to build houses like towers.',
+        'The Al-Alwan Palace, one of the largest of these houses, is over 400 years old. The thick stone walls and small windows kept the rooms cool and made each house a small fort.',
+        'When families moved to modern homes, the people of the village saved its memory themselves: in 1985 they opened a museum with weapons, jewellery, tools and manuscripts from their own houses.',
+        'Al-Qatt Al-Asiri, the wall painting of the women of Asir, was added to UNESCO\'s Intangible Heritage list in 2017. The same year the village won a national prize for urban heritage, and in 2018 it was put forward for the World Heritage List.'
+      ],
       religious: null,
       highlights: ['Rijal Almaa Museum (Al-Alwan Palace)', 'Al-Qatt Al-Asiri art', 'Mountain views'],
       hours: { summary: 'Typically daily ~9:00 AM – 9:00 PM', details: [], note: '' },
@@ -1611,7 +1620,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.811333, 39.867339], wiki: 'https://en.wikipedia.org/wiki/Marid_Castle',
       tagline: 'A 2,000-year-old fortress beside Umar\'s Mosque.',
       overview: ['Marid Castle stands on a rocky rise overlooking the old town of Dumat al-Jandal, its name meaning "fortified" or "rebellious" in old Arabic — a reputation it earned for resisting more than one siege over two millennia. The oldest sections date to around the 1st century CE, when Dumat al-Jandal (ancient Dumah/Adummatu) sat astride caravan routes under Nabataean and then Roman influence; later Islamic-era rulers repaired and reused the fort, giving its surviving walls and corner towers a layered construction history. Nearby stands the Mosque of Umar ibn al-Khattab with its unique stone minaret, and the two sites are usually visited together along with the Al-Dar\'i historic quarter that spreads out below the castle walls.'],
-      history: ['Local tradition credits Marid Castle with repelling several historic sieges, including campaigns associated with the 3rd-century Palmyrene queen Zenobia as her armies pushed south along the trade routes linking Syria to Arabia. Dumat al-Jandal itself was a major oasis and caravan hub mentioned in Assyrian records as Adummatu, and later in early Islamic sources as a fortified settlement that Islamic armies had to besiege during the Ridda Wars shortly after the Prophet\'s death — the town\'s strategic position on the Syria–Hijaz route repeatedly drew military attention, and the castle\'s reconstructions reflect that long contested history.'],
+      history: [
+        'People were present in this oasis from the 6th millennium BCE. Assyrian records of the 8th and 7th centuries BCE call it Adummatu and name powerful Arab queens who ruled from it, among them Zabibe, Samsi and Te\'elhunu.',
+        'The castle itself is dated to about the 1st century CE, because Nabataean and Roman pottery was found in the excavations of 1976 and 1986. In the 3rd century Queen Zenobia of Palmyra besieged it and failed. She is said to have remarked that Marid had rebelled and Al-Ablaq, the castle of Tayma, had stood proud, and the words became an Arab proverb.',
+        'In 630 the Prophet ﷺ sent Khalid ibn al-Walid to Dumat al-Jandal, whose ruler, Ukaydir, was captured and made a treaty. After the Prophet\'s ﷺ death the town rose again, and Khalid took it for good in 633.',
+        'The castle was still used in war in modern times. In 1853 Talal ibn Rashid of Hail damaged it with two cannons, and in 1909 Nawwaf ibn Shaalan took it from the Al Rashid after a siege of ten months. Parts of it were restored between about 1995 and 2003.'
+      ],
       religious: ['The Mosque of Umar is attributed to Caliph Umar ibn al-Khattab (7th century, built around 16–17 AH / 637–638 CE) and is one of the oldest mosques in Arabia still in use, distinguished by its 12.7-metre pyramidal stone minaret — a rare surviving example of early Islamic minaret design built without the later cylindrical form common elsewhere.'],
       highlights: ['Marid Castle', 'Mosque of Umar ibn al-Khattab and its 12.7 m pyramidal minaret', 'Al-Dar\'i old quarter', 'Dumat al-Jandal Lake'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -1627,7 +1641,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.9306, 41.4428], wiki: 'https://en.wikipedia.org/wiki/Thee_Ain',
       tagline: 'A white-stone village on a marble hill above banana groves.',
       overview: ['Thee Ain is a 400-year-old village of stone houses built on a white marble outcrop, surrounded by a spring-fed oasis of bananas and palms.', 'A visitor center at the village entrance introduces its history and marble-and-mud building methods before you walk up through the stone lanes.'],
-      history: ['Named after the spring (ain) that still flows beside it.'],
+      history: [
+        'The village was founded in the 10th century of the Hijri calendar, roughly the 16th century CE.',
+        'It takes its name from the spring (ain) that still flows beside it. A local legend tells of a man who lost his stick in a far valley, followed the water underground, and found it again where the spring comes out at the village.',
+        'Its place on the rock was chosen for defence, for the tribes of the area often fought before the unification of the Kingdom. In the 19th century the men of Zahran and Ghamid met the army of Muhammad Ali Pasha of Egypt near here, and old tombs in the area are still called the Graves of the Turks.',
+        'There are 49 houses, some of them four storeys high, with stone walls 70 to 90 cm thick. The state has spent 16 million riyals on restoring the lanes and the mosque and opening a museum, and the village is on Saudi Arabia\'s tentative list for UNESCO.'
+      ],
       religious: null,
       highlights: ['Marble hill', 'Spring-fed gardens', 'Visitor center'],
       hours: { summary: 'Daily, daytime', details: [], note: '' },
@@ -1664,9 +1683,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Zubala sits within a dense cluster of smaller Darb Zubaydah stations scattered across Rafha Governorate, each built roughly a day\'s march apart along the route. The Saudi Heritage Commission has documented and, in places, partly restored these stations as part of the wider Darb Zubaydah World Heritage Tentative List nomination.'
       ],
       history: [
+        'Before Islam this was already a trade road between Al-Hira in Iraq and Makkah. In 751 the first Abbasid caliph, Abu al-Abbas, had milestones, fire signals and rest houses set up along it for the pilgrims.',
         'Darb Zubaydah was substantially rebuilt and endowed in the late 8th century under the patronage of Zubaydah bint Ja\'far, wife of the Abbasid Caliph Harun al-Rashid, after she personally performed Hajj and saw pilgrims suffering from thirst along the route. She financed wells, reservoirs, milestones and rest stations from Kufa to Makkah at her own expense — one of history\'s best-documented large-scale charitable infrastructure projects.',
         'Archaeological surveys at Zubala have recorded three main reservoirs of different sizes, the largest capable of storing water for thousands of travelers and animals, together with the stone foundations of a caravanserai, guard posts and a small mosque.',
-        'Other Darb Zubaydah stations recorded in Rafha Governorate include Al-Jumaymah Pool (Birkat Al-Juraysi), a square Abbasid-era reservoir reached by a flight of thirteen stone steps and fitted with sediment filters; Al-Shihiyat Pool (Birkat Al-Shuquq), a 50-metre circular reservoir accompanied by a stone waymarking pillar and the ruins of a small palace; Umm Al-Asafir Pool, a square reservoir that served as a rest stop for caravans; Birkat Al-Ashar, which combines a large reservoir with the remains of a small fort across some thirty architectural units; and the twin stations of Al-Qaa and Al-Haytham, where two reservoirs sit alongside the ruins of a palace, a fort and a mosque. Together these sites form one of the densest concentrations of surviving Darb Zubaydah infrastructure anywhere along the road.'
+        'Other Darb Zubaydah stations recorded in Rafha Governorate include Al-Jumaymah Pool (Birkat Al-Juraysi), a square Abbasid-era reservoir reached by a flight of thirteen stone steps and fitted with sediment filters; Al-Shihiyat Pool (Birkat Al-Shuquq), a 50-metre circular reservoir accompanied by a stone waymarking pillar and the ruins of a small palace; Umm Al-Asafir Pool, a square reservoir that served as a rest stop for caravans; Birkat Al-Ashar, which combines a large reservoir with the remains of a small fort across some thirty architectural units; and the twin stations of Al-Qaa and Al-Haytham, where two reservoirs sit alongside the ruins of a palace, a fort and a mosque. Together these sites form one of the densest concentrations of surviving Darb Zubaydah infrastructure anywhere along the road.',
+        'In its best years the road ran for some 1,400 km with 27 main stations and as many smaller stops between them. As Baghdad weakened, the wells were neglected and raids made the journey dangerous. The last great caravan organised by a caliph went out in 1243, and after the Mongols took Baghdad in 1258 the road was used only now and then.'
       ],
       religious: ['For more than three centuries this road carried pilgrims from Iraq, Persia and beyond to Makkah for Hajj and Umrah; Zubaydah\'s wells and cisterns were built as an act of sadaqah jariyah (ongoing charity), and her name is still invoked across northern Arabia wherever the road\'s remains survive.'],
       highlights: [
@@ -1781,7 +1802,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.2859, 40.4151], wiki: 'https://en.wikipedia.org/wiki/Shubra_Palace',
       tagline: 'An elegant early 20th-century palace with wooden balconies.',
       overview: ['Shubra Palace is a four-storey palace of stone and wood with marble from Italy and ornate rawasheen balconies. It has served as Taif\'s regional museum.'],
-      history: ['Built around 1905 during the late Ottoman era, it later became a residence of King Abdulaziz and King Faisal during summer stays in Taif.'],
+      history: [
+        'A smaller house of two storeys stood here from 1858. Ali Pasha, a sharif of Makkah, had it rebuilt as a palace, and the work was finished around 1905 to 1907. It has about 150 rooms, floors of Carrara marble and a great staircase of carved wood.',
+        'After Taif joined the Saudi state in the 1920s, King Abdulaziz spent his summers here, and two of his sons were born in the palace. He died in Taif on 9 November 1953.',
+        'King Faisal also used it as his summer residence, and later it held the office of Prince Sultan. In 1995 it opened as a museum of the history of Taif.'
+      ],
       religious: null,
       highlights: ['Carved wooden balconies', 'Marble staircase', 'Local history exhibits'],
       hours: { summary: 'Hours vary — check locally', details: [], note: 'The palace may close for restoration.' },
@@ -1799,9 +1824,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Revived in 2007 on its original site in northern Taif, the reconstructed souq recreates ancient Arabian streets alongside modern exhibition halls and a large theatre, and comes alive during the seasonal Souq Okaz festival.'
       ],
       history: [
+        'The market opened every year in the month of Dhu al-Qa\'dah, shortly before the pilgrimage, and lasted about three weeks. Fighting was forbidden in the sacred months, so tribes that were enemies could meet here in safety.',
         'Poets competed here in eloquence, and celebrated poems were honoured before the gathered tribes — the famous Mu\'allaqat are traditionally linked to this tradition.',
         'Merchants traded leather, weapons, perfumes and silk, while tribal leaders negotiated alliances, treaties and reconciliations.',
-        'The market declined in the 8th century CE. Its location on the outskirts of Taif was identified again in the 20th century and restored under Saudi heritage programmes.'
+        'That peace was once broken. In the late 6th century the Quraysh and Kinana fought the tribes of Qays in the Fijar War, whose name means the war of sacrilege, and one of its battles took place at Okaz.',
+        'After Islam the cities of the new empire drew trade away. Kharijite rebels plundered the market in the 740s, and it was not held again.',
+        'For centuries nobody was sure where Okaz had been. Its place outside Taif was identified again in the 20th century, and the festival was revived there in 2007.'
       ],
       religious: ['Before his prophethood, Muhammad ﷺ is reported to have attended the market, where he heard the famous preacher Quss ibn Sa\'ida al-Iyadi, and in the early years of his mission he invited the tribes gathered at Okaz to Islam.'],
       highlights: [
@@ -1859,7 +1887,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       muslimSite: true, coords: [24.4842, 39.5789], wiki: 'https://en.wikipedia.org/wiki/Masjid_al-Qiblatayn',
       tagline: 'The "Mosque of the Two Qiblas".',
       overview: ['A white mosque with twin minarets and domes in north-west Madinah, famous as the place where the direction of prayer changed.'],
-      history: ['In 624 CE (2 AH), during a prayer here, revelation came to change the Qibla from Jerusalem (Al-Aqsa) to the Kaaba in Makkah, and the congregation turned mid-prayer. The current building dates from a 1987 reconstruction.'],
+      history: [
+        'The mosque belonged to the Banu Salama, a clan of Madinah, and tradition dates its building to 2 AH (about 623), soon after the Hijrah.',
+        'Until then Muslims had prayed towards Jerusalem. In the middle of Sha\'ban of that year, according to tradition, the Prophet ﷺ was leading the noon prayer here when the command came to face the Kaaba, and the whole congregation turned with him. The name means the Mosque of the Two Qiblas.',
+        'The mosque was cared for under Caliph Umar and rebuilt by the Ottoman sultan Suleiman the Magnificent in the 16th century. For centuries it kept two prayer niches, one for each direction.',
+        'In 1987, under King Fahd, it was rebuilt to a design by the Egyptian architect Abdel-Wahed El-Wakil. The niche towards Makkah is used for prayer, and a small mark recalls the old direction. Since October 2025 the mosque has been open day and night.'
+      ],
       religious: ['The change of Qibla is described in the Qur\'an (Al-Baqarah 2:144): "So turn your face toward al-Masjid al-Haram." It marks a defining moment in Islamic identity.'],
       highlights: ['Twin minarets', 'Story of the Qibla change'],
       hours: { summary: 'Open for the five daily prayers', details: [], note: '' },
@@ -1942,8 +1975,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Seven historic hilltop fortresses, all within a few kilometres of each other, mark the oasis\'s two historic quarters, Al-Natah and Al-Katibah: Hisn Al-Qamus (Marhab Fort), Hisn Na\'im, Hisn Al-Nizar, Hisn Al-Watih, Hisn Ubayy, Hisn Qal\'at Al-Zubayr and Hisn Al-Sa\'b bin Mu\'adh, each tied to a distinct episode of the Battle of Khaybar.'
       ],
       history: [
+        'More than 4,000 years ago the people of Khaybar enclosed their whole oasis with a rampart. At Al-Natah about 500 people lived in a small walled town between about 2400 and 1500 BCE. The research that revealed both was published in 2024.',
+        'Jewish families settled in the oasis at a date nobody knows and made it famous for its dates. In 567 CE the Ghassanid king Al-Harith ibn Jabalah raided it and took captives, whom he later set free. In 625 leaders of the Banu Nadir moved here from Madinah.',
         'Khaybar was a fertile, heavily fortified Jewish agricultural oasis in late antiquity, organised around these seven strongholds. In 628 CE (7 AH), after the Treaty of Hudaybiyyah, the Prophet Muhammad ﷺ led an expedition against Khaybar; Hisn Na\'im, in the Al-Natah quarter, was the first fortress taken, and it was before its gates that Ali ibn Abi Talib is remembered for slaying the Khaybari champion Marhab in single combat. Hisn Al-Nizar\'s fall then broke resistance across Al-Natah.',
-        'Hisn Al-Qamus (Marhab Fort), perched on a basalt outcrop, was the strongest and most famous of the forts and the main stronghold of the Al-Katibah quarter; it was later rebuilt as a local administrative centre under Saudi rule. Hisn Al-Watih, facing the valley, surrendered peacefully after a long siege under a peace agreement, while Hisn Ubayy, west of Hisn Al-Sa\'b bin Mu\'adh, also came under Muslim control during the campaign. Hisn Qal\'at Al-Zubayr, one of three main forts in the Al-Natah quarter, was a key defensive position throughout, and Hisn Al-Sa\'b bin Mu\'adh was renowned for its large stores of food and weapons; its ruins still stand today.'
+        'Hisn Al-Qamus (Marhab Fort), perched on a basalt outcrop, was the strongest and most famous of the forts and the main stronghold of the Al-Katibah quarter; it was later rebuilt as a local administrative centre under Saudi rule. Hisn Al-Watih, facing the valley, surrendered peacefully after a long siege under a peace agreement, while Hisn Ubayy, west of Hisn Al-Sa\'b bin Mu\'adh, also came under Muslim control during the campaign. Hisn Qal\'at Al-Zubayr, one of three main forts in the Al-Natah quarter, was a key defensive position throughout, and Hisn Al-Sa\'b bin Mu\'adh was renowned for its large stores of food and weapons; its ruins still stand today.',
+        'After the battle the farmers of Khaybar stayed on their land and shared the harvest with the Muslims. In 642, under Caliph Umar, the Jewish community was moved to Syria and Iraq. The oasis lived on as a stop on the roads of the Hijaz, and its old villages were inhabited until the late 20th century.'
       ],
       religious: ['The Battle of Khaybar (628 CE / 7 AH) was a major event in early Islamic history; Ali ibn Abi Talib is remembered for his bravery in capturing the fortress.'],
       highlights: ['Hisn Al-Qamus (Marhab Fort)', 'Hisn Na\'im — site of Marhab\'s defeat', 'Hisn Al-Nizar, Hisn Al-Watih, Hisn Ubayy, Hisn Qal\'at Al-Zubayr & Hisn Al-Sa\'b bin Mu\'adh', 'Al-Natah Bronze Age walled town', 'Munifah old town', 'Al-Rawan viewpoint', 'Ain Al-Jammah spring', 'Harrat Khaybar volcanic landscape', 'Palm groves'],
@@ -1979,7 +2015,13 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The town of Badr lies about 150 km south-west of Madinah. Visitors can see the battlefield plain, the Martyrs of Badr cemetery and Al-Areesh Mosque, which marks the spot where the Prophet Muhammad ﷺ built a palm-frond shelter (the "areesh") to direct the battle and pray.',
         'The Qur\'an\'s account of the battle (Surah Al-Anfal 8:42) names the plain\'s two edges: Al-Udwah Al-Dunya, the nearer valley slope toward Madinah where the Muslim army camped, and Al-Udwah Al-Quswa, the farther slope toward Makkah where the Quraysh force made camp before the fighting. North-west of the battlefield, the sandy rise of Jabal Al-Mala\'ikah ("Mount of Angels") is remembered in historical accounts as the place from which angels were described as descending to support the Muslim ranks.'
       ],
-      history: ['In 624 CE (17 Ramadan, 2 AH) about 313 Muslims defeated a much larger Quraysh army here, a turning point for the young Muslim community.'],
+      history: [
+        'Badr was a halt with wells on the caravan road between Makkah and Syria. Early in 624 the Muslims of Madinah set out to meet a rich Quraysh caravan led by Abu Sufyan. He heard of it, took another road and sent to Makkah for help, and an army came out.',
+        'The Muslims were about 313 men with two horses and 70 camels. The Quraysh are usually put at 600 to 1,000, with 100 horses. On the advice of a companion, Hubab ibn al-Mundhir, the Muslims camped at the well nearest the enemy and closed the others.',
+        'The battle was fought on the morning of 17 Ramadan 2 AH, 13 March 624. It opened with duels, in which Hamza, Ali and Ubayda ibn al-Harith stepped forward for the Muslims. After a few hours the Quraysh broke and fled.',
+        'Fourteen Muslims were killed. The Quraysh lost about 70 men, among them their leader Abu Jahl, and about 70 were captured. Most were freed for ransom, and prisoners who could read and write earned their freedom by teaching ten people.',
+        'Badr was the first great battle of Islam. It made Madinah a power in Arabia, and led to the battles of Uhud and the Trench in the years that followed.'
+      ],
       religious: ['The Qur\'an calls the day of Badr Yawm al-Furqan, "the Day of Criterion" (Al-Anfal 8:41). The 14 Muslim martyrs of Badr are honoured, and the companions who fought at Badr hold a special status.'],
       highlights: ['Martyrs of Badr cemetery', 'Al-Areesh Mosque', 'Al-Udwah Al-Dunya & Al-Udwah Al-Quswa', 'Jabal Al-Mala\'ikah (Mount of Angels)', 'Battlefield plain'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -2130,7 +2172,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Rabadhah is one of the largest and most important early Islamic archaeological cities on the Darb Zubaydah pilgrim road, excavated to reveal residential buildings, a palace, a marketplace, water reservoirs, a mosque, and Umayyad and Abbasid coins and artefacts.',
         'The site holds particular religious significance as the place where Abu Dharr al-Ghifari, a prominent companion of the Prophet Muhammad ﷺ, lived out his final years and died.'
       ],
-      history: ['Al-Rabadhah grew into a substantial town under the Umayyad and Abbasid caliphates as a key station on the Kufa–Makkah pilgrim road, with archaeological excavations uncovering a well-planned urban centre with markets and public buildings before it was eventually abandoned.'],
+      history: [
+        'In the time of the first caliphs Al-Rabadhah was a hima, a protected pasture where the camels and horses of the state grazed.',
+        'Abu Dharr al-Ghifari settled here during the caliphate of Uthman and died in 32 AH (652–653). The oldest mosque on the site is said to have been founded by him.',
+        'Under the Umayyads the pasture became a town. It reached its height in the 9th century, under the Abbasids, when caravans of pilgrims from Iraq rested here. It had fortified houses, palaces, two mosques, workshops and a round reservoir, and most homes stored water in tanks under the floor.',
+        'The town declined together with the road and was forgotten under the sand. King Saud University, led by the archaeologist Saad al-Rashid, excavated it over many seasons. One palace has 13 rooms around a courtyard, with ovens, a grain store and a furnace for making glass. The finds are among the best evidence of how ordinary people lived in the first centuries of Islam.'
+      ],
       religious: ['Abu Dharr al-Ghifari (RA), one of the earliest converts to Islam and a companion known for his asceticism, settled here in his later life and passed away at Al-Rabadhah; the site is therefore a place of historical reflection for Muslim visitors as well as an archaeological landmark.'],
       highlights: ['Excavated residential and market quarters', 'Palace and mosque remains', 'Site associated with Abu Dharr al-Ghifari (RA)', 'Umayyad and Abbasid-era artefacts'],
       hours: { summary: 'Daylight hours', details: [], note: 'Check with the Heritage Commission for current excavation-area access.' },
@@ -2616,7 +2663,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.5689, 50.0650], wiki: 'https://en.wikipedia.org/wiki/Tarout_Castle',
       tagline: 'A fortress on one of the oldest inhabited sites in the Gulf.',
       overview: ['Tarout Castle stands on Tarout Island near Qatif, on an ancient mound at the island\'s centre where layers of settlement go back about 5,000 years to the Dilmun and Ubaid civilisations. Three of its original towers still stand. At the castle\'s foot lies Al-Deira, the island\'s historic quarter of narrow lanes, mudbrick and coral-stone houses and a craftsmen\'s market, once a key link in the ancient trade network between Mesopotamia and the Indus Valley civilisation.'],
-      history: ['The site\'s foundations connect to the Dilmun and Ubaid civilisations around 5,000 years ago. The castle itself was rebuilt several times over the centuries by the Uyunid emirate, the Portuguese and later the Ottomans, each using it as a defensive stronghold. Beside the castle stands a historic stone bathhouse, built around 1076 CE during the Uyunid period, fed by Ain Al-Ouda, a natural sulphur spring over 4,000 years old that was historically the main source of irrigation for the whole island\'s farms and gardens.'],
+      history: [
+        'The hill under the castle was made by people. Layer upon layer of settlement has built up here since the Ubaid period, more than 6,000 years ago, beside a spring that never ran dry.',
+        'In the 3rd millennium BCE Tarout was one of the chief places of Dilmun, the trading land that linked Mesopotamia with the Indus Valley. Large cut stones below the castle are thought to belong to a Bronze Age temple, and a limestone statue 94 cm high was found on the island.',
+        'Who built the castle is debated. Some credit the Uyunid emirate, which came to power in 1076; others credit the Portuguese, who took the area in the early 16th century. It is recorded that the Portuguese repaired it in 1544, a few years before the Ottomans drove them out of Qatif.',
+        'In 1791 the forces of the first Saudi state besieged it, and its eastern half was damaged. The Ottomans repaired it in 1872. One tower fell later in that century and another around 1916, which is why three are left.',
+        'Danish archaeologists worked on the island in the 1960s, and the castle was restored in 1984. The spring at its foot, Ain Al-Ouda, dried up in 1996, and its water was brought back in 2011.'
+      ],
       religious: null,
       highlights: ['Castle towers', 'Al-Deira historic quarter at the castle\'s foot', 'Historic Uyunid-era bathhouse fed by the 4,000-year-old Ain Al-Ouda spring', 'Old Tarout village'],
       hours: { summary: 'Exterior visible at any time', details: [], note: 'Interior access may be restricted.' },
@@ -2630,7 +2683,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.6450, 50.2180], wiki: 'https://en.wikipedia.org/wiki/Uqair',
       tagline: 'The old seaport of Al-Ahsa where a historic treaty was signed.',
       overview: ['Al-Uqair has a restored customs house, fort, mosque and warehouses on a quiet stretch of the Gulf coast, along with a beach.'],
-      history: ['For centuries it was Al-Ahsa\'s main seaport and, from Ottoman rule into the early years of the modern Saudi state, eastern Arabia\'s principal commercial and diplomatic gateway, used for international treaties, negotiations and import-export trade. The Uqair Protocol of 1922, which defined borders between the Sultanate of Najd, Iraq and Kuwait, was signed here.'],
+      history: [
+        'Some scholars have looked for the lost city of Gerrha near Uqair. It was a trading city of eastern Arabia so rich in silver and incense that the Seleucid king Antiochus III came for tribute in 205 BCE. No proof has been found here, and Thaj, further north, is another candidate.',
+        'In the 10th century the geographer Al-Hamdani counted Uqair among the important towns of eastern Arabia. The port served the caravans of Al-Ahsa: ships brought rice, cloth and spices from India and the Gulf, and dates went out.',
+        'The mosque is thought to go back to the 16th century. The Ottomans later kept a garrison, a customs house and storehouses here to control the trade.',
+        'After taking Al-Ahsa in 1913, King Abdulaziz received foreign envoys at Uqair. He met the British representative Sir Percy Cox here in 1920 and again in late 1922, when the Uqair Protocol fixed the borders of Najd with Iraq and Kuwait and created two neutral zones.',
+        'Cars, new roads and shallow water ended its importance in the 1930s, and the new port and railway at Dammam took over the trade. The old buildings were restored in 1997.'
+      ],
       religious: null,
       highlights: ['Customs house', 'Fort', 'Beach'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -2658,7 +2717,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       muslimSite: true, coords: [25.4698, 49.6785], wiki: 'https://en.wikipedia.org/wiki/Jawatha_Mosque',
       tagline: 'One of the earliest mosques in Islam.',
       overview: ['Jawatha Mosque is a small restored mosque in a palm-ringed area north-east of Hofuf, marking one of the oldest places of Islamic worship.'],
-      history: ['Built in the 7th century (around 629 CE) by the Banu Abd al-Qays tribe, who embraced Islam during the Prophet\'s ﷺ lifetime. The mosque, named for the Banu Abd al-Qays\'s stronghold of Jawatha, is traditionally held to be the second place in Islamic history, after the Prophet\'s Mosque in Madinah, where Friday prayers were established — its original foundations and later-restored sections are still preserved.'],
+      history: [
+        'Built in the 7th century (around 629 CE) by the Banu Abd al-Qays tribe, who embraced Islam during the Prophet\'s ﷺ lifetime. The mosque, named for the Banu Abd al-Qays\'s stronghold of Jawatha, is traditionally held to be the second place in Islamic history, after the Prophet\'s Mosque in Madinah, where Friday prayers were established — its original foundations and later-restored sections are still preserved.',
+        'Accounts differ on the year: some give 7 AH (about 629) and others 16 AH (about 637). Three pointed niches in the old prayer wall probably belong to a rebuilding in the 9th century.',
+        'A popular story says that the Black Stone was kept here after the Qarmatians took it from Makkah in 930, but there is no reliable evidence for it.',
+        'Over the centuries most of the building collapsed, until only a few arches stood. It was rebuilt in 2007 in traditional style, and since 2018 it has been part of the Al-Ahsa World Heritage Site.'
+      ],
       religious: ['According to a hadith in Sahih al-Bukhari, the first Jumu\'ah (Friday prayer) held after the one in the Prophet\'s Mosque in Madinah was held at Jawatha.'],
       highlights: ['Restored early mosque', 'Archaeological remains'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -2942,7 +3006,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       tagline: 'An ancient oasis city with one of Arabia\'s largest wells.',
       overview: ['Tayma is one of the oldest continuously significant oasis towns in Arabia, with more than 10 km of ancient defensive walls dating to the 6th century BCE, the Qasr al-Ablaq castle and the huge Bir Haddaj well, once drawn by dozens of camels at a time. A restored traditional souq, Al-Najm Heritage Souq, stands beside the well.',
         'The oasis also preserves evidence of contact with pharaonic Egypt: a hieroglyphic inscription naming Ramesses III (12th century BCE), found at nearby Al-Zaydaniyah, is the first Egyptian hieroglyphic inscription discovered in Saudi Arabia.'],
-      history: ['Tayma appears in Assyrian and Babylonian records; the Babylonian king Nabonidus lived here for about a decade in the 6th century BCE, the longest-documented royal residence away from Babylon itself. The Tayma Stone, a 6th-century-BCE Aramaic inscription discovered in 1884 at the nearby Qasr Tulayhan site, was removed to France and is now held in the Louvre Museum, Paris — making Tayma one of the very few Arabian sites with an object from its soil displayed in a major world museum.'],
+      history: [
+        'People settled at Tayma as early as the 4th millennium BCE. By the middle of the 2nd millennium BCE the oasis had grown into a town behind a great wall of mud brick and sandstone, and camel caravans made it a centre of trade.',
+        'The pharaoh Ramesses III left his name on a rock about 60 km north-west of the town in the 12th century BCE. In the 8th century BCE the kings of Assyria raided caravans linked to Tayma and received gifts from it; one of the gates of their capital, Nineveh, was named after those gifts.',
+        'In the 550s BCE Nabonidus, the last king of Babylon, left his capital and lived at Tayma for about ten years. The Tayma Stone, an Aramaic text about the gods and priests of the town, also dates from the 6th or 5th century BCE. The traveller Charles Huber found it in 1883, and it is now in the Louvre in Paris.',
+        'Later the kings of Lihyan at Dadan and then the Nabataeans held power in the region. Arab tradition places the poet Al-Samaw\'al in Tayma in the 6th century CE. His castle, Al-Ablaq, and his refusal to betray a friend\'s trust made his name a proverb for loyalty.',
+        'Arab geographers of the 10th century praised the town for its palms and wealth. In 1877 the Englishman Charles Doughty mapped its ruins. Saudi and German archaeologists have excavated here in recent decades, and the inscription of Ramesses III was discovered in 2010.'
+      ],
       religious: null,
       highlights: ['Bir Haddaj well', 'Ancient walls (6th century BCE)', 'Qasr al-Ablaq', 'Tayma Stone discovery site (now in the Louvre)', 'Al-Najm Heritage Souq', 'Tayma museums'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -5107,7 +5177,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.8716, 48.7203],
       tagline: 'Eastern Arabia\'s largest Hellenistic city, candidate site of ancient Gerrha, with a famous golden mask.',
       overview: ['Thaj is the largest Hellenistic-period (3rd century BCE) archaeological city in eastern Arabia, identified by many researchers as the likely location of Gerrha, the wealthy ancient trading city described by classical geographers. The site is world-famous for its roughly 2.5 km ancient stone wall, around 20 wells, Hasaitic-script inscriptions and the discovery of the exquisite "Gold Mask of the Princess of Thaj." About 10 km north-east, a short drive away, the related Al-Hinnah archaeological site preserves an ancient settlement, burial ground and stone-lined historic wells that formed part of the same ancient trade network as Thaj.'],
-      history: ['Flourishing in the 3rd century BCE as a major hub of overland and maritime trade across the Gulf and into Mesopotamia and southern Arabia, Thaj\'s identification as a candidate site for Gerrha makes it one of the most historically significant archaeological cities in the Arabian Peninsula. Excavations have revealed its massive stone fortification wall, wells supplying the settlement, inscriptions in the ancient Hasaitic script, and funerary goods including the famous gold funerary mask of a young woman of high status, now a centrepiece of Saudi archaeological heritage.'],
+      history: [
+        'In the 4th and 3rd centuries BCE new towns grew up in north-eastern Arabia, where the roads between southern Arabia, Mesopotamia and the Gulf crossed. Thaj was the largest of them: a walled city of about 40 hectares, with suburbs outside the wall and a cemetery of at least 1,000 tombs.',
+        'Flourishing in the 3rd century BCE as a major hub of overland and maritime trade across the Gulf and into Mesopotamia and southern Arabia, Thaj\'s identification as a candidate site for Gerrha makes it one of the most historically significant archaeological cities in the Arabian Peninsula. Excavations have revealed its massive stone fortification wall, wells supplying the settlement, inscriptions in the ancient Hasaitic script, and funerary goods including the famous gold funerary mask of a young woman of high status, now a centrepiece of Saudi archaeological heritage.',
+        'Greek writers said that the people of Gerrha dealt in incense, perfumes and the goods of India, and were among the richest in the world. Many researchers think Thaj was their city, but it is not proven.',
+        'The city was lived in until shortly before Islam. A Danish team led by Geoffrey Bibby dug here in 1968. In 1998 Saudi archaeologists opened a burial chamber outside the walls and found a girl of the 1st century CE lying with a gold mask and jewellery. A Saudi-French project has studied the city and its tombs in recent years; work on the cemetery began in 2017.'
+      ],
       religious: null,
       highlights: ['About 2.5 km of ancient stone city wall', 'Around 20 ancient wells', 'Hasaitic-script inscriptions', 'Gold Mask of the Princess of Thaj', 'Candidate site for the ancient city of Gerrha', 'Al-Hinnah archaeological site and historic wells, a short drive away'],
       hours: { summary: 'Open-air site, check current access', details: [], note: '' },
@@ -5387,7 +5462,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2019, 42.8237],
       tagline: 'A major pre-Islamic dig with a visitor centre, about 15 km south of Khamis Mushait.',
       overview: ['Jurash is one of Asir\'s most important archaeological sites, in Ahad Rafidah Governorate. Long-running Heritage Commission excavations have uncovered stone-and-clay residential units, irrigation works and inscribed stones; the area was historically known as "Mikhlaf Jurash" and later became a centre for Islamic hadith scholarship.'],
-      history: ['Excavated in annual seasons by the Saudi Heritage Commission since at least the 2010s, with new discoveries announced through to a 17th season in spring 2026.'],
+      history: [
+        'The history of Jurash goes back to the first millennium BCE, and archaeologists have counted eight layers of settlement, one above the other. The town lay on the road from Yemen to Makkah and the north.',
+        'A rock carving on the site shows a lion attacking a bull above a text in Musnad, the script of ancient southern Arabia. The people of Jurash were known for leather, weaving and weapons of siege. Two chiefs of Taif, Urwah ibn Mas\'ud and Ghaylan ibn Salamah, were here learning to make catapults when the Prophet ﷺ besieged Taif in 630.',
+        'The town accepted Islam around 632, after a siege of about a month, and its delegation was received by the Prophet ﷺ in Madinah. It then became a centre for the study of hadith. Excavators have found a large mosque built over an older one.',
+        'The Saudi Heritage Commission digs here every year. The 15th season, in 2023, found stone-and-mud houses, irrigation works and a granite stone with an Islamic inscription of three lines, and the 17th season ended in 2026.'
+      ],
       religious: null,
       highlights: ['Ongoing excavation site', 'Visitor centre with exhibits and a short film', 'Traditional "Adeem Jurashi" leatherwork demonstrations'],
       hours: { summary: 'Visitor centre — check local hours', details: [], note: '' },
@@ -10291,7 +10371,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.6461, 46.7122], wiki: 'https://en.wikipedia.org/wiki/Murabba_Palace',
       tagline: 'King Abdulaziz\'s mud-brick palace and court.',
       overview: ['The square ("murabba") mud-brick palace was the residence and seat of government of King Abdulaziz. Its rooms show his majlis, offices, a vintage car collection and traditional Najdi interiors.'],
-      history: ['Built between 1936 and 1938 outside the old walls of Riyadh; it is now part of the King Abdulaziz Historical Center beside the National Museum.'],
+      history: [
+        'King Abdulaziz began the palace in 1936, on open land outside the walls of Riyadh, and followed the work himself. The master builder was Ibn Qabba, and the materials were those of old Najd: mud brick with straw, stone, tamarisk wood and palm leaves.',
+        'He moved here with his court in 1938, the year oil was found in the Kingdom. In 1939 technicians of the oil company put in electricity, running water and fans. In the late 1940s the ageing king was given a lift, said to be the first in Saudi Arabia.',
+        'From this palace he governed until his death in 1953, receiving foreign guests and the people who came with their petitions. On 7 March 1954 his son King Saud opened the Council of Ministers here.',
+        'In 1999 it was restored and became a museum within the King Abdulaziz Historical Center, beside the National Museum. State guests are still received here.'
+      ],
       religious: null,
       highlights: ['Royal majlis', 'Najdi architecture', 'Historic car of King Abdulaziz'],
       hours: { summary: 'Typically daily, morning and evening', details: [], note: 'Check current hours.' },
@@ -15527,7 +15612,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.811976, 39.867496],
       tagline: 'One of Arabia\'s oldest mosques, with a rare 12.7-metre pyramidal stone minaret.',
       overview: ['The Mosque of Omar ibn al-Khattab stands immediately beside Marid Castle in old Dumat al-Jandal, attributed to Caliph Umar ibn al-Khattab and built around 16–17 AH (637–638 CE) — making it one of the oldest mosques still standing anywhere in Arabia. Its most distinctive feature is a 12.7-metre stone minaret built in a pyramidal, stepped form, a design that predates the slender cylindrical minarets that later became standard across the Islamic world, giving a rare glimpse of very early Islamic religious architecture.'],
-      history: ['The mosque\'s traditional attribution to Caliph Umar places its foundation in the first generation after the Prophet\'s death, during the early Rashidun-era expansion of Islamic administration into formerly Byzantine- and Sasanian-influenced northern Arabia; Dumat al-Jandal\'s strategic position on the Syria–Hijaz route made it an early priority for both religious and military consolidation, which is reflected in the mosque\'s proximity to Marid Castle\'s defensive walls.'],
+      history: [
+        'The mosque\'s traditional attribution to Caliph Umar places its foundation in the first generation after the Prophet\'s death, during the early Rashidun-era expansion of Islamic administration into formerly Byzantine- and Sasanian-influenced northern Arabia; Dumat al-Jandal\'s strategic position on the Syria–Hijaz route made it an early priority for both religious and military consolidation, which is reflected in the mosque\'s proximity to Marid Castle\'s defensive walls.',
+        'Local tradition says that Umar ordered the mosque himself. Researchers date it more broadly, to the 7th or 8th century. It was renewed several times afterwards, but it kept its old plan: a prayer hall roofed with palm trunks and branches, and a tower at the south-west corner that narrows as it rises.',
+        'That tower is considered the earliest surviving minaret of its type in northern Arabia. The mosque was restored together with parts of Marid Castle between about 1995 and 2003.'
+      ],
       religious: ['Surah and hadith literature on the early conquests reference the Dumat al-Jandal campaigns under Caliph Umar; the mosque is venerated locally as a direct physical link to that founding period of Islamic governance in the region.'],
       highlights: ['12.7 m pyramidal stone minaret', 'Attributed foundation to Caliph Umar ibn al-Khattab, 637–638 CE', 'Adjoins Marid Castle'],
       hours: { summary: 'Outside prayer times for non-worshippers to view exterior; respect active worship', details: [], note: '' },
