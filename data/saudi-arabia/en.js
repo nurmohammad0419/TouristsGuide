@@ -2223,7 +2223,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Yanbu Al-Nakhl is an inland valley about 40 km from Yanbu\'s coast, long known for hundreds of flowing springs and extensive date-palm groves. It was a major rest stop for Egyptian Hajj caravans travelling down the coastal pilgrim route, and several historic villages, ancient wells and mud-brick structures are scattered through the oasis, including Al-Suwaiq and Al-Alqamiyyah.',
         'Two ruined hilltop forts still guard the valley: Al-Suwaiq Castle, an old stone fortress on a high ridge above the historic village of Suwaiq, built to watch over and protect caravan and pilgrim routes through the oasis; and Ain Madsus Castle, the pentagon-shaped ruins of a fortress above the now-abandoned village of Madsus, which was a thriving settlement in the 10th century AH (16th century CE) before it was defended by this fort.'
       ],
-      history: ['The oasis\'s wells and palm groves made it a key staging point on the Egyptian Hajj route for centuries, and its forts point to a long history of protecting travellers and settled farming communities from raids.'],
+      history: [
+        'The name says it all: Yanbu comes from the word for a spring. A local historian counted 170 of them. It lay on the caravan road from Yemen to Egypt and Syria long before Islam.',
+        'In the second year after the Hijrah (623) the Prophet ﷺ came to Al-Ushayrah in this valley with 150 to 200 men, on the trail of a caravan of Quraysh. Later Ali ibn Abi Talib bought land here, had springs dug and gave it as an endowment. Children of his son al-Hasan settled here.',
+        'For the Egyptian Hajj caravan the oasis was an important stop. In the 16th century al-Jaziri described it, with the safety of the road and the benefit the Hajj brought to the valley.',
+        'The oasis\'s wells and palm groves made it a key staging point on the Egyptian Hajj route for centuries, and its forts point to a long history of protecting travellers and settled farming communities from raids.'
+      ],
       religious: ['Like Yanbu itself, the oasis lay on a route used by generations of pilgrims heading toward Madinah.'],
       highlights: ['Al-Suwaiq Castle', 'Ain Madsus Castle (pentagon fort ruins)', 'Historic wells and palm groves', 'Villages of Al-Suwaiq and Al-Alqamiyyah'],
       hours: { summary: 'Daylight hours', details: [], note: 'Open rural site; no formal visitor centre.' },
@@ -2314,7 +2319,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'North of Mahd Al-Dhahab, a cluster of Darb Zubaydah sites marks a stretch of the historic pilgrim road between Kufa and Makkah. Al-Umayq (or Al-Umaq) Station was one of the route\'s principal stops, preserving an Abbasid-era reservoir, broad ancient wells, palace remains and the ruins of an old mosque.',
         'Nearby, Birkat Al-Sulaylah is a well-known historic pond and water station that gave pilgrims travelling between Al-Rabadhah and Al-Umaq a place to rest and drink. South of Al-Umaq, in the Jabal Said hills, Ghar Zubaydah ("Zubaydah Cave") is a wide natural cave associated with Queen Zubaydah, patroness of the pilgrim road, and used by travellers as a shelter on the Kufa–Makkah route.'
       ],
-      history: ['These sites formed part of the extensive network of wells, reservoirs and rest stations that Queen Zubaydah, wife of the Abbasid caliph Harun al-Rashid, had built and maintained along the Darb Zubaydah road in the 8th–9th centuries CE to support pilgrims travelling from Iraq to the Hijaz.'],
+      history: [
+        'Traders from Al-Hirah in Iraq used this way to Makkah before Islam. In 751 the first Abbasid caliph had milestones, fire signals and rest houses set up along it. Later Zubaydah, the wife of Harun al-Rashid, gave her wealth for wells and pools, and people named the road after her.',
+        'Main stations lay about 50 kilometres apart with 58 smaller resting places between them. So a caravan found water all along the way. Al-Umaq was one of the main stations.',
+        'These sites formed part of the extensive network of wells, reservoirs and rest stations that Queen Zubaydah, wife of the Abbasid caliph Harun al-Rashid, had built and maintained along the Darb Zubaydah road in the 8th–9th centuries CE to support pilgrims travelling from Iraq to the Hijaz.',
+        'Today the Darb Zubaydah is on Saudi Arabia\'s tentative list for UNESCO World Heritage.'
+      ],
       religious: ['All three sites served Hajj and Umrah pilgrims travelling the Darb Zubaydah road for centuries.'],
       highlights: ['Al-Umayq Station reservoir, wells and palace ruins', 'Birkat Al-Sulaylah historic pond', 'Ghar Zubaydah (Zubaydah Cave)'],
       hours: { summary: 'Daylight hours', details: [], note: 'Remote desert sites; approximate location.' },
@@ -2449,7 +2459,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Sadd Al-Bint (also known as Sadd Qusaybah), in the Wadi Al-Ghars valley within Harrat Khaybar, is an ancient dam built of volcanic stone and lime mortar, roughly 205 m long and 19 m high — one of the largest surviving examples of early Arabian water engineering. Built in the pre-Islamic or early Islamic period, it is included on Saudi Arabia\'s UNESCO World Heritage tentative list as part of the Kingdom\'s historic dams.',
         'South of Khaybar, Sadd Al-Hasid (the Al-Hasid Dam) is a second ancient dam built of volcanic stone blocks across a tributary of Wadi Al-Ghars; it was restored in the 20th century and remains structurally intact, and it too features on the UNESCO tentative list for Arabia\'s historic dams.'
       ],
-      history: ['Both dams reflect the sophisticated water-management engineering the oasis communities of Khaybar developed to capture seasonal flood water for irrigation across the volcanic terrain of Harrat Khaybar.'],
+      history: [
+        'Khaybar was a rich oasis very early. Between about 2250 and 1950 BC its people surrounded it with a great wall, one of the largest of its time in Arabia. Dates grew here on volcanic ground, as long as the floods of the few rainy days could be held back.',
+        'Nobody knows for certain who built the two dams. UNESCO\'s list calls them probably pre-Islamic; others think of the early Islamic centuries. Local legend gives Sadd Al-Bint, the dam of the girl, to the Queen of Sheba, because it resembles the famous dam of Marib in Yemen.',
+        'At some time part of Sadd Al-Bint collapsed, and about a third of it is gone. The rest still stands high above the valley. Sadd Al-Hasid was repaired in modern times.'
+      ],
       religious: null,
       highlights: ['Sadd Al-Bint (Sadd Qusaybah)', 'Sadd Al-Hasid (Al-Hasid Dam)', 'UNESCO World Heritage tentative-list status', 'Harrat Khaybar volcanic terrain'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -5331,7 +5345,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.9360, 49.6709],
       tagline: 'The 1940 oil discovery around which the modern town of Abqaiq grew.',
       overview: ['Discovered in 1940, the Abqaiq oil field is one of the foundational fields of Saudi Arabia\'s oil industry, and the modern town of Abqaiq grew up around it and its associated Saudi Aramco processing plants, which remain among the kingdom\'s most important oil-stabilisation facilities.'],
-      history: ['The 1940 discovery at Abqaiq came soon after the first commercial find at Dammam Well No. 7 (1938), and Abqaiq\'s processing plants went on to become one of the most important industrial-heritage landmarks of Saudi Arabia\'s oil economy.'],
+      history: [
+        'Two years after oil had flowed at Dhahran, the first well was drilled here in the empty sand in 1940. Regular production began in 1946. In the same year houses were built for the workers, and out of the camp grew the town.',
+        'The field is about 50 kilometres long. A well drilled in 1948 was still producing 75 years later. Crude oil from other fields, among them Ghawar, the largest in the world, is brought here to be cleaned; the plant is the biggest of its kind on earth.',
+        'That made Abqaiq a target: an attack in February 2006 was stopped, and on 14 September 2019 drones set parts of the plant on fire. The fires were put out within hours. The plant itself is closed to visitors.'
+      ],
       religious: null,
       highlights: ['Discovered 1940', 'Major Saudi Aramco stabilisation plant', 'Gave rise to the modern town of Abqaiq'],
       hours: { summary: 'Industrial facility — viewable from a distance only; no public access', details: [], note: 'This is an active, secured industrial site, not an open tourist attraction.' },
@@ -6934,7 +6952,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.8650, 43.5050],
       tagline: 'A century-old mud palace where King Abdulaziz stayed after the 1929 Battle of Sabilla.',
       overview: ['The Old Emirate Palace in Ar Rass is a century-old mud palace that served as King Abdulaziz\'s residence in 1348 AH (1929), in the aftermath of the Battle of Sabilla — the decisive clash in which Abdulaziz Al Saud\'s forces defeated the rebellious Ikhwan militants led by Faisal Al-Duwaish.'],
-      history: ['The Battle of Sabilla (1929) was a turning point in the consolidation of the Saudi state, ending the Ikhwan revolt against Ibn Saud\'s rule; this palace\'s association with the king\'s stay afterward ties it directly to that history.'],
+      history: [
+        'Ar Rass means an old well. The water made it a stop for traders and pilgrims. The town is famous for its courage: when Ibrahim Pasha marched against the First Saudi State, it held out against him for months. His men dug a tunnel to blow up the wall, but the people found it and turned the gunpowder against them.',
+        'The Battle of Sabilla (1929) was a turning point in the consolidation of the Saudi state, ending the Ikhwan revolt against Ibn Saud\'s rule; this palace\'s association with the king\'s stay afterward ties it directly to that history.'
+      ],
       religious: null,
       highlights: ['Century-old mud emirate palace', 'Linked to King Abdulaziz and the 1929 Battle of Sabilla'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -8027,8 +8048,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       notice: 'Detailed visitor information is thin and the exact extent of the site straddling the Rub\' al-Khali edge is lightly documented — treat as a remote, lightly documented site.',
       approx: true, coords: [18.4380, 45.4763],
       tagline: 'A Middle Paleolithic lake-bed site on the edge of the Rub\' al-Khali, with fossils and Bronze Age tombs nearby.',
-      overview: ['Uruq Al-Mundafin is a desert site on the north-eastern edge of the Rub\' al-Khali (Empty Quarter) sand sea, associated with an ancient lake bed (Uruq Al-Mundafin Lake) now dated to a Middle Paleolithic occupation roughly 125,000 years old. Excavations have recovered fossil remains of hippopotamus and buffalo, pointing to a far wetter climate when the lake was active. Nearby, Bronze Age stone tombs add a later layer of human activity to the area. It is listed among Najran Province\'s notable archaeological/natural sites, alongside the much better-documented Uruq Bani Ma\'arid reserve nearby.'],
-      history: ['Dated to the Middle Paleolithic, around 125,000 years ago, based on lake-bed sediments and associated hippopotamus and buffalo fossils; Bronze Age stone tombs in the vicinity show later use of the area. Listed by Saudi heritage sources alongside the Uruq Bani Ma\'arid reserve as a notable desert archaeological area.'], religious: null,
+      overview: ['Uruq Al-Mundafin is a desert site on the north-eastern edge of the Rub\' al-Khali (Empty Quarter) sand sea, associated with an ancient lake bed (Uruq Al-Mundafin Lake) now dated to a Middle Paleolithic occupation roughly 80,000 to 100,000 years old. Excavations have recovered fossil remains of hippopotamus and buffalo, pointing to a far wetter climate when the lake was active. Nearby, Bronze Age stone tombs add a later layer of human activity to the area. It is listed among Najran Province\'s notable archaeological/natural sites, alongside the much better-documented Uruq Bani Ma\'arid reserve nearby.'],
+      history: [
+        'It is hard to believe today, but there was a lake here. Several times in the past the summer rains moved north and filled the hollows between the dunes, about 100,000 and again about 80,000 years ago. Hippopotamus, wild cattle, oryx, gazelles and wild horses or asses lived around the water.',
+        'People followed the animals. Their stone tools at Mundafan Al-Buhayrah are the first in the Empty Quarter that were found in dated layers. They help to show how early humans spread from Africa through Arabia.',
+        'After a long dry time a smaller lake returned about 10,000 years ago and lasted until about 6,000 years ago. Hunters with fine arrowheads camped on its shore; some of their black volcanic glass came from the mountains of Yemen, 450 kilometres away. Then the rain stopped, and the sand took over.',
+        'The researcher Harold McClure studied the lake bed in the late 1970s and early 1980s, and an international team returned with new methods and published its results from 2013 on.'
+      ], religious: null,
       highlights: ['Middle Paleolithic lake-bed deposits', 'Hippopotamus and buffalo fossils', 'Nearby Bronze Age stone tombs', 'Remote dune landscape'],
       hours: { summary: 'Open area; remote and lightly visited', details: [], note: 'A local guide and 4x4 are strongly recommended.' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -8274,7 +8300,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [16.6900, 42.1300],
       tagline: 'Himyaritic, Roman-Latin and early settlement remains scattered across Farasan Island.',
       overview: ['Beyond its Ottoman and pearling-era heritage, Farasan Island carries a much older archaeological record. Al-Maharraq Archaeological Village holds pre-Islamic wells and carved limestone gravestones. Al-Kedmi Archaeological Site preserves Musnad (ancient South Arabian) inscriptions from the 2nd–3rd centuries CE. Wadi Matar contains pre-Islamic Himyaritic inscriptions and old wells, while nearby Wadi Shami Archaeological Site has stone chambers and tombs dated to the 5th–6th centuries CE. The Ghrayyin Buildings are the island\'s most striking prehistoric remains: large megalithic stone structures from the pre-Islamic period. Farasan also preserved a 2nd-century-CE Roman-Latin inscription, physical evidence of a Roman military presence on the Red Sea reaching this far south.'],
-      history: ['Farasan\'s position on Red Sea trade and naval routes drew South Arabian (Himyaritic), Roman and later Ottoman interest across two millennia, leaving this unusually dense layering of archaeological remains for a relatively small island.'],
+      history: [
+        'Whoever held Farasan watched the way to the southern gate of the Red Sea that the ships took. South Arabians were here and left inscriptions in their own script.',
+        'Then came the greatest surprise: a stone with Latin writing, published in 2004. It was set up in 144 under the emperor Antoninus Pius by soldiers of the Second Legion Traiana, which had its camp in Egypt. A Roman prefect commanded the harbour of Ferresan, as the islands were called, and the \'Sea of Hercules\'. The legion\'s headquarters were more than 2,000 kilometres away. A second fragment names the Sixth Legion.',
+        'Later the islands stood in contact with Aksum on the African side; remains at Wadi Shami belong to the 5th and 6th centuries. A French team has worked here since the early 2000s.'
+      ],
       religious: null,
       highlights: ['Musnad (South Arabian) inscriptions', 'Megalithic Ghrayyin stone structures', '2nd-century Roman-Latin inscription', 'Pre-Islamic wells and tombs'],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'Several of these sites are unmarked — a local guide is recommended.' },
@@ -9083,7 +9113,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Samlagi is a substantial 212-metre granite dam dated to the pre-Islamic-to-Umayyad period, carrying its own ancient Kufic inscriptions; the smaller Thalaba Dam survives as a ruined Umayyad-era stone structure on the historic Al-Hada route.'
       ],
       history: [
-        'Together with Saysad, these dams show how extensively the Taif highlands were engineered for water harvesting from the earliest centuries of Islam onward, taking advantage of valleys that funnel seasonal rains off the Sarawat mountains.',
+        'Taif was always the garden of Makkah: grapes, pomegranates and vegetables grew here. But the rain falls in a few heavy storms, and so the people built dams. About seventy old ones are counted in the area, and some twenty are still standing.',
+        'Al-Samlagi is the giant among them: 212 metres long and, by one account, 25 metres high, with a crown ten metres wide. It was probably built in the time of the caliph Muawiyah in the 7th century; UNESCO\'s list says that it may be older than Islam. Many Kufic inscriptions are cut into its stones.',
+        'Behind the wall a channel led the water to a well, and from there it went to the fields. Farmers still grow grapes and vegetables in the valley.',
         'Al-Samlagi\'s length and inscriptions make it one of the more significant surviving examples of this regional dam-building tradition, while Thalaba\'s position on the historic Al-Hada route made it a landmark for travellers crossing between Taif and the coastal plain.'
       ],
       highlights: ['Al-Samlagi Dam — 212 m of granite construction with Kufic inscriptions', 'Thalaba Dam — Umayyad-era ruins on the Al-Hada mountain road', 'Part of a wider network of early Islamic water-harvesting dams around Taif'],
@@ -10831,8 +10863,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Around twenty restaurants occupy low buildings built in Najdi style, from Saudi cooking to international names, with palm-shaded walkways, a date museum and the Bujairi mosque alongside.'
       ],
       history: [
-        'Bujairi is the quarter where Muhammad ibn Abd al-Wahhab lived and taught in the 18th century, across the valley from the ruling family\'s seat at At-Turaif.',
-        'The terrace is part of the wider Diriyah Gate project, which is restoring the whole oasis as a cultural destination.'
+        'In 1744 Sheikh Muhammad ibn Abd al-Wahhab came to Diriyah from the neighbouring town of Al-Uyaynah, and Imam Muhammad ibn Saud took him in. From their agreement grew the First Saudi State. The ruler lived in At-Turaif on the west side of the valley; the sheikh lived here on the east side.',
+        'Bujairi became the quarter of learning. The sheikh taught in his mosque, and his family and students lived around it. In 1818 the army of Ibrahim Pasha took Diriyah after a siege of about six months and destroyed it, and the capital later moved to Riyadh.',
+        'The mosque and the quarter were renewed in the historic Diriyah programme. The terrace was inaugurated together with At-Turaif on 28 November 2022 and opened to the public in the first days of December.'
       ],
       religious: ['The Imam Muhammad bin Abdul Wahhab Mosque and Foundation stand in Bujairi and can be visited outside prayer times.'],
       highlights: ['Sunset view across to At-Turaif', 'Twenty-odd restaurants and cafés', 'Bujairi Museum and the date displays', 'Najdi mud-brick architecture', 'Walkways down into Wadi Hanifa'],
@@ -11073,8 +11106,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its eye-shaped entrance, about 20 m wide, is set into the face of Jabal Al-Jubayl in Wadi As-Sulay. Inside, a steep slope leads down to an underground groundwater lake about 150 m long and more than 30 m deep.'
       ],
       history: [
+        'The rock in the cave is about 150 million years old. A shallow sea dried up here at the end of the Jurassic and left thick beds of anhydrite, a mineral like gypsum. Water later dissolved part of them, the limestone above fell in, and the cave opened.',
         'For centuries desert caravans relied on the cave\'s water as a vital source in the dry Najd plateau.',
-        'In 1938 geologists invited by King Abdulaziz surveyed the cave while searching for water, and recorded Saudi Arabia\'s first known anhydrite rock deposits here.'
+        'In 1938 the geologists Bramkamp and Barger described the rock in the cave for the oil company. It mattered greatly: the same layer lies deep under the east of the country and seals the oil fields like a lid. Geologists all over the Gulf call it the Hith Formation after this place, the only one in the Middle East where it can be seen at the surface.',
+        'Much later divers began to explore the dark lake below; one of them told the story in 1997, after two years of work. There has been a tragic accident in this cave, so nobody should go into the water without training and equipment.'
       ],
       religious: null,
       highlights: [
@@ -11373,15 +11408,16 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.218308, 44.685603], wiki: '',
       tagline: 'A rock inscription site carrying dated 6th-century Sabaean script from a Himyarite king.',
       overview: [
-        'Masel al-Jumh, about 40 km south of Al Dawadmi, is known for a historic rock inscription written in Sabaean (Musnad) script and linked to the Himyarite kings of South Arabia, dated to 516 CE.',
+        'Masel al-Jumh, about 40 km south of Al Dawadmi, is known for a historic rock inscription written in Sabaean (Musnad) script and linked to the Himyarite kings of South Arabia, dated to 521 CE.',
         'The inscription is a rare physical trace of South Arabian Himyarite influence reaching this far north into central Arabia, making it significant for historians of the pre-Islamic peninsula.',
       ],
       history: [
-        'The Himyarite Kingdom, based in what is now Yemen, was one of the dominant South Arabian powers in the centuries before Islam, and its rulers at times extended influence and campaigns deep into the Arabian interior.',
-        'The dated inscription at Masel al-Jumh helps scholars trace the chronology and reach of Himyarite power in the early 6th century CE, shortly before the rise of Islam.',
+        'The kings of Himyar ruled from Yemen, but their power reached far into the desert to the Arab tribes of Najd. Around 515 Ma\'dikarib Ya\'fur, a Christian, came to the throne with the help of Aksum in Ethiopia.',
+        'In his time al-Mundhir, the Lakhmid king of the north, attacked several Arab tribes to bring them under his rule. The tribes called on Himyar for help, and in 521 he went with them against al-Mundhir. Only two inscriptions bear his name, both from that year; the one in Najd gives his full title, king of Saba, Dhu Raydan, Hadramawt and Yamanat and of their Arabs of the highland and the coast.',
+        'Soon after, the king died and Dhu Nuwas took the throne, the ruler remembered for his persecution of the Christians of Najran. So this rock is a witness to the last years of Himyar.'
       ],
       religious: null,
-      highlights: ['Dated 516 CE Sabaean (Musnad) rock inscription', 'Evidence of Himyarite reach into central Arabia', 'A site of real interest to epigraphy and pre-Islamic history'],
+      highlights: ['Dated 521 CE Sabaean (Musnad) rock inscription', 'Evidence of Himyarite reach into central Arabia', 'A site of real interest to epigraphy and pre-Islamic history'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'An unmanaged rock-art/inscription site with no facilities or signage.' },
       tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 270 km west of Riyadh to Al Dawadmi, then roughly 40 km further south on local roads.', transport: 'A car is essential; local directions are recommended as the site is not signposted.' },
@@ -12061,8 +12097,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'It holds a key place in Saudi history: after the Ottoman-Egyptian forces destroyed Diriyah in 1818, ending the First Saudi State, Imam Turki bin Abdullah took refuge here before going on to found the Second Saudi State.',
       ],
       history: [
-        'The destruction of Diriyah in 1818 scattered the Al Saud family and their supporters across Najd, and strongholds like Al-Hulwah Castle sheltered the movement that would eventually re-establish Al Saud rule.',
-        'Imam Turki bin Abdullah went on to recapture Riyadh in 1824 and found the Second Saudi State, making castles like this one tangible links to that pivotal period of recovery.',
+        'Turki ibn Abdullah, a grandson of the founder of the First Saudi State, was among the defenders of Diriyah. He refused to surrender and escaped when the town fell in 1818. For years he stayed hidden, and he found refuge in Al-Hulwah.',
+        'In May 1823 he appeared here again with only thirty men. He wrote to Suwaid, the ruler of Jalajil, who came with fighters from Sudair, and others joined. In 1824 he took Riyadh, made it the capital and founded the Second Saudi State, which he ruled until 1834.',
+        'The castle bears his name. A mosque was built inside it in 1834, and under King Abdulaziz it was the seat of the local emir.'
       ],
       religious: null,
       highlights: ['A mud-brick fortress built in 1821', 'Refuge of Imam Turki bin Abdullah after Diriyah\'s fall', 'A direct link to the founding of the Second Saudi State'],
@@ -12378,8 +12415,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'South of the old town, Rawdhat Alqaa is a historic plain and garden celebrated by the Umayyad-era poet Jarir in his verse, adding a literary dimension to the site.',
       ],
       history: [
+        'The town is named after a desert plant, the tharmad, that grows here. It belongs to Al-Washm, the row of oases north-west of Riyadh, and is praised in verses from before Islam and by the poet Jarir.',
         'Tharmada\'s mention in classical Arabic poetry places it within a tradition of named, storied Najdi landscapes, while Qasr Al-Anaqir\'s scale and moat reflect the defensive needs of a prominent local family in the 18th century.',
         'Together, the fort, old town and Rawdhat Alqaa trace Tharmada\'s history from pre-Islamic poetry through to its 18th-century fortified settlement.',
+        'The Al-Angari family still owned the palace in our time. In 2015 it signed an agreement with the tourism commission to restore the building and turn it into a museum of the town.'
       ],
       religious: null,
       highlights: ['Alangari\'s Palace (Qasr Al-Anaqir), 1,800 sqm fort with a triple moat', 'The old mud town\'s Hotat Uthman Tower', 'Al-Batha and Al-Zarqa mosques', 'Rawdhat Alqaa, celebrated in the poetry of Jarir'],
@@ -12501,7 +12540,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Raghbah Historic Watchtower, in Raghbah village about 18 km south-west of Thadig, is a 19th-century mud-brick tower rising 22 metres — reputed to be the tallest historic mud tower in the Najd region.',
       ],
       history: [
-        'Watchtowers of this height were built to give the widest possible view over surrounding farmland and approach routes, and Raghbah\'s scale reflects the importance placed on security in 19th-century Najdi villages.',
+        'Raghbah was founded in the 1660s and lived from its fertile fields. In 1750 its people were the first in the Mahmal district to join the call of Sheikh Muhammad ibn Abd al-Wahhab, and so the men of Sudair and Al-Washm besieged the town a year later.',
+        'In such times a tower meant life. From Al-Marqab, as the people call it, a guard could see riders long before they arrived. The sources do not agree on its age: some give 1880, others say it was built in the first half of the 19th century.',
+        'It is round, rises in six sections, and has eleven windows for light, air and watching. That a tower of mud has stood for so long shows how well the builders knew their work.'
       ],
       religious: null,
       highlights: ['A 22-metre mud-brick tower', 'Reputedly the tallest historic tower in Najd', 'Sweeping views over Raghbah village'],
@@ -13356,7 +13397,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Jalajil is an old town of the Sudair region, within Al-Majma\'ah governorate, preserving several named historic buildings within its heritage core.',
         'These include Qasr Suwaid bin Ali, the Imarah Palace of Imam Faisal bin Turki, Al-Marqab Tower, and a mosque dating to 1150 AH (mid-18th century CE).'
       ],
-      history: ["Jalajil's Imarah Palace, associated with Imam Faisal bin Turki of the Second Saudi State, places the town within the wider history of Saudi rule in Sudair during the 19th century."],
+      history: [
+        'Jalajil played a part in the birth of the Second Saudi State. After the fall of Diriyah in 1818 Najd was in disorder. In 1823 Imam Turki ibn Abdullah wrote to Suwaid, the lord of Jalajil, and asked him to come with all the men he could find.',
+        'Suwaid came with fighters from Jalajil, Sudair, Al-Mahmal and Munikh. With this alliance the Imam raised his banner and marched on Riyadh, which he took in 1824. The palace of Suwaid bin Ali in the old town still recalls that name.',
+        'Jalajil\'s Imarah Palace, associated with Imam Faisal bin Turki of the Second Saudi State, places the town within the wider history of Saudi rule in Sudair during the 19th century.'
+      ],
       religious: ["Jalajil's mosque, dating to 1150 AH, is one of the oldest places of worship in the village."],
       highlights: ['Qasr Suwaid bin Ali', 'Imarah Palace of Imam Faisal bin Turki', 'Al-Marqab Tower', 'A mosque dating to 1150 AH'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage village — walls are fragile.' },
@@ -14489,7 +14534,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Rawafah Temple is a Roman-Nabataean temple ruin bearing a bilingual Greek–Nabataean inscription dated to 161–169 CE, evidence of the transition period after Rome annexed the Nabataean kingdom.'
       ],
       history: [
-        'The Rawafah inscription, naming both Roman and Nabataean authorities, is an important source for understanding how Nabataean elites continued to hold local power after their kingdom became the Roman province of Arabia in 106 CE.'
+        'In 106 Rome made the kingdom of the Nabataeans a province. Sixty years later, between 165 and 169, this temple was built far out in the Hisma desert. It is a trace of Rome\'s influence deep inside Arabia.',
+        'The builders tell us their name: they were men of Thamud. They set up the temple in honour of the emperors Marcus Aurelius and Lucius Verus, with the encouragement of the Roman governors. They wrote in Greek and in Nabataean. For historians this is rare evidence of the ties between an Arab tribe and the empire.',
+        'Travellers copied inscriptions here at the beginning of the 20th century. Five are known; one has been lost, and the others are in the National Museum in Riyadh.'
       ],
       religious: null,
       highlights: [
@@ -15652,7 +15699,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Tabalah was one of the important market towns of pre-Islamic Arabia, recorded in classical Arabic literary and genealogical sources alongside other famous Arabian trading fairs such as Ukaz and Dhul-Majaz, where tribes gathered seasonally for trade, poetry contests and tribal diplomacy.',
         'The site preserves ruins from this long settlement history in the Bisha area, and Tabalah is also remembered in early Islamic-era accounts for a temple associated with the Khath\'am tribe, reportedly destroyed in the early Islamic period as paganism was suppressed across Arabia.'
       ],
-      history: ['Tabalah\'s role as a seasonal market and tribal gathering point made it one of the notable named places of pre-Islamic Arabian geography, and its ruins today are among the more historically significant archaeological remains in Bisha governorate.'],
+      history: [
+        'Tabalah lies on the old road from Yemen to Makkah. Before Islam the shrine of the idol Dhu al-Khalasa stood here, which tribes of the south visited.',
+        'In 629 and 630 the Prophet ﷺ sent expeditions against the tribe of Khath\'am in this area. According to the historian al-Baladhuri the people of Tabalah then accepted Islam without fighting; Christians and Jews who lived in the town had to pay a poll tax.',
+        'In the following centuries it was a large and wealthy town and a stop for pilgrims from Yemen. The geographers praise its springs, wells, palm gardens and fields.'
+      ],
       religious: ['Tabalah is mentioned in early Islamic-era historical sources in connection with the suppression of pre-Islamic tribal religious practice in the region; approach this history respectfully as part of the area\'s pre-Islamic and early Islamic heritage rather than as an active place of worship.'],
       highlights: ['Pre-Islamic market-town ruins', 'Early Islamic-era historical significance'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -16382,7 +16433,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [29.8294, 39.8430],
       tagline: 'Defensive stone walls of the 2,000-year-old oasis city of Adummatu.',
       overview: ['Surviving stretches of defensive stone wall mark the perimeter of the ancient oasis city that Assyrian sources called Adummatu — more than 2,000 years old — built to protect the settlement and its caravan trade from raids as it sat astride routes linking Arabia, the Levant and Mesopotamia.'],
-      history: ['Dumat al-Jandal\'s fortifications are mentioned indirectly through its long record of sieges and campaigns, from Assyrian military texts through to the early Islamic conquests; the surviving wall sections are physical evidence of the defensive infrastructure a wealthy caravan oasis needed to maintain across more than two millennia of recorded history.'],
+      history: [
+        'Dumat lies alone in the desert at the end of Wadi Sirhan, in a hollow where water gathers under the ground. People came here from the 6th millennium BC on. The Assyrian kings knew the oasis as Adummatu.',
+        'Towards the end of the 1st millennium BC the people built great walls around their gardens. Old aerial photographs from 1964 show a network of mud-brick walls about two kilometres long, and in the west stood an enclosure of which parts survive.',
+        'Tayma, Khaybar and Qurayyah had such walls long before. Archaeologists believe that they were built not only against enemies: they were also a sign of power. In the 1st and 2nd centuries AD Nabataeans lived here; their open-air banquet place has been found above the western gardens.'
+      ],
       religious: null,
       highlights: ['2,000+-year-old defensive wall remains', 'Evidence of the ancient city of Adummatu'],
       hours: { summary: 'Daytime', details: [], note: '' },
