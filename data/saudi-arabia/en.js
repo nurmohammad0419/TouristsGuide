@@ -438,7 +438,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.4638, 39.6110],
       tagline: 'An underground "Story of Creation" museum beneath a park south of the Prophet\'s Mosque.',
       overview: ['As-Safiyyah Museum & Park sits south of the Prophet\'s Mosque, on the axis of Bab Al-Salam, one of the mosque\'s historic gates, on the site of a former palm garden. The complex covers over 4,400 m², with a roughly 2,200 m² digital interactive exhibition — the "Story of Creation" / Khair Al-Khalq (Best of Creation) Museum — built two storeys underground beneath the park to preserve the mosque\'s sacred sightlines, using around 187 interactive screens.'],
-      history: ['Developed by the Madinah Region Development Authority with private-sector partners and inaugurated by Prince Salman bin Sultan, Emir of Madinah.'],
+      history: [
+        'The foundation stone was laid on 24 November 2018. The design by X Architects uses basalt. In March 2024 the emir of Madinah opened the house.',
+        'Five rooms tell the story of creation as Muslims believe it, from the time before the world to the last judgement, with the stories of the prophets.',
+        'Developed by the Madinah Region Development Authority with private-sector partners and inaugurated by Prince Salman bin Sultan, Emir of Madinah.'
+      ],
       religious: ['The museum\'s exhibits present aspects of the life of Prophet Muhammad ﷺ.'],
       highlights: ['Underground interactive museum', 'Park with retail and dining', 'Views toward Bab Al-Salam'],
       hours: { summary: 'Check locally for current hours', details: [], note: 'A recently opened attraction — confirm hours and ticketing before visiting.' },
@@ -1465,7 +1469,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.66763, 37.54931],
       tagline: 'A bridge of the old Hejaz Railway on the desert line south of Al-Muazzam.',
       overview: ['This site is listed as a bridge of the Ottoman Hejaz Railway, on the line about 8 km south of Al-Muazzam station. Bridges like this carried the track over seasonal valleys (wadis).'],
-      history: ['The Hejaz Railway (built 1900–1908) linked Damascus with Madinah, largely following the old Levant Hajj caravan road. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.'],
+      history: [
+        'The Hejaz Railway (built 1900–1908) linked Damascus with Madinah, largely following the old Levant Hajj caravan road. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.',
+        'Long before the trains, the caravans stopped at Al-Muazzam. Its great pool is ascribed to al-Mu\'azzam of the Ayyubid house, and in 1622 the Ottomans built a fort to guard it.',
+        'Water was the greatest worry of the railway builders too, for the mortar of every bridge needed it. They laid an extension from Al-Muazzam station to the fort to use the water of the pool. The whole section from Tabuk to Madain Salih was built by soldiers.'
+      ],
       religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
       highlights: ['Hejaz Railway bridge on the old line', 'Quiet desert setting south of Al-Muazzam'],
       hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed desert site with no facilities.' },
@@ -2906,7 +2914,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.1258, 49.9922], 
       tagline: 'A crescent-shaped Gulf bay with calm waters and beaches.',
       overview: ['Half Moon Bay is a sweeping bay south of Khobar with shallow, calm water, public beaches, resorts, water sports and nearby sand dunes.'],
-      history: ['It has long been a favourite weekend escape for residents of Dammam, Khobar and Dhahran.'],
+      history: [
+        'After oil was found in 1938, a town for the oil workers grew at Dhahran. For the families who lived there on the rocky hill, and for those in Abqaiq in the middle of the sands, the bay was a place of happiness. The company kept a beach of its own here.',
+        'People who were children there in the 1950s remember nights on dunes thirty metres high that ran down almost straight into the water.',
+        'It has long been a favourite weekend escape for residents of Dammam, Khobar and Dhahran.'
+      ],
       religious: null,
       highlights: ['Swimming and jet skis', 'Beach resorts', 'Dune driving nearby'],
       hours: { summary: 'Public beaches open at all times', details: [], note: 'Resorts have their own hours and fees.' },
@@ -4116,7 +4128,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.3603, 40.2484],
       tagline: 'A cable car ride down the dramatic Al-Hada escarpment road.',
       overview: ['The Al-Hada cable car runs along the steep Hijaz escarpment near Taif, giving sweeping views over the terraced mountainside and the switchback road below without the drive — a popular short outing for families visiting the Al-Hada area.'],
-      history: ['Built to let visitors enjoy the escarpment views safely, alongside the older Al-Hada mountain road, which is famous (and notorious) for its hairpin bends and resident baboons.'],
+      history: [
+        'For more than a thousand years people climbed this wall of rock on foot and with camels. The camel path, paved with stones like a staircase, winds from Al-Hada down to Al-Karr and was in use until the 1960s.',
+        'King Saud came to Taif in 1955, and in 1958 work began on a road for cars. King Faisal opened it in 1965. The cable car came much later: Abdullah opened it when he was crown prince. It covers about four kilometres.',
+        'Built to let visitors enjoy the escarpment views safely, alongside the older Al-Hada mountain road, which is famous (and notorious) for its hairpin bends and resident baboons.'
+      ],
       religious: null,
       highlights: ['Views over the Al-Hada escarpment', 'A relaxed alternative to driving the switchback road', 'Cooler mountain air', 'Nearby rose and perfume factories'],
       hours: { summary: 'Daily, daytime and evening; check current hours', details: [], note: 'Can close in high winds — a safety measure, not a fault.' },
@@ -4278,7 +4294,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.269813, 40.405484],
       tagline: 'A historic Hejazi-style mansion in central Taif.',
       overview: ['Kaki Palace is a historic Hejazi-style house covering about 2,028 m² in Taif\'s Al-Salamah district, one of several old merchant and notable-family residences that survive from the city\'s pre-oil era alongside Shubra Palace and the Qurwa mansions.'],
-      history: ['Built in 1939 (1358 AH) in a blended Hejazi-Ottoman style, it is now one of the heritage buildings that illustrate the city\'s early 20th-century domestic architecture.'],
+      history: [
+        'Built in 1939 (1358 AH) in a blended Hejazi-Ottoman style, it is now one of the heritage buildings that illustrate the city\'s early 20th-century domestic architecture.',
+        'The Kaki family were merchants of Makkah who came up to Taif to escape the summer heat. The master builder Mohammad bin Othman al-Qurashi built the house for them outside the old town wall, with stone cut in five quarries in the mountains of Taif. It has three floors, forty rooms and six kitchens, and stood in an orchard of fruit and flowers with its own well.',
+        'Later the family let rooms to summer guests. Some sources date the house to 1943.'
+      ],
       religious: null,
       highlights: ['Hejazi-style architecture', 'Historic Taif residential design', 'A quieter alternative to the better-known Shubra Palace'],
       hours: { summary: 'Check current access — may not be regularly open to the public', details: [], note: 'Confirm whether the interior can be visited before travelling.' },
@@ -6942,7 +6962,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Jadidah Traditional Market is an old Unaizah souq historically selling textiles, gold and local goods.',
         'On the edge of town, Falaieh Unaizah preserves historic date-palm orchards watered by old irrigation wells, a living trace of the oasis agriculture that sustained Unaizah alongside its caravan trade.'
       ],
-      history: ['Unaizah\'s wealth rested on both trade and its palm-oasis agriculture; the Falaieh orchards and old wells represent that agricultural side of the town\'s history.'],
+      history: [
+        'Unaizah\'s wealth rested on both trade and its palm-oasis agriculture; the Falaieh orchards and old wells represent that agricultural side of the town\'s history.',
+        'In the old market the three sources of the town\'s wealth came together: the gardens, the craftsmen and the animals of the Bedouin. Until the 1930s caravans of 40 to 140 camels went from here to Kuwait, Riyadh, Madinah and Makkah.',
+        'Travellers were surprised by its open manner. The Englishman Charles Doughty stayed in 1878, and the Lebanese writer Amin al-Rihani, who came in 1922, called Unaizah the Paris of Najd, a name it still bears.'
+      ],
       religious: null,
       highlights: ['Old textile and gold souq', 'Historic date-palm orchards', 'Traditional irrigation wells'],
       hours: { summary: 'Souq: daytime and evening; orchards: daylight hours', details: [], note: '' },
@@ -7112,7 +7136,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Ar Rass has several small, independently run heritage museums. The Ar Rass Historical Museum holds historic documents, Al-Uqailat caravan-trade artefacts and agricultural tools.',
         'Beit Al-Rass Heritage House is a 1950s mud house with its own museum. Dar Al-Ajdad Museum displays old household items and vintage cars; the Rashid bin Saleh Al-Ghufaili Museum keeps traditional shop fittings and rare artefacts; and Qasr Ibn Aqil Historical Museum holds objects from the town\'s historic settlement.'
       ],
-      history: ['Like Buraydah and Unaizah, Ar Rass has a strong local tradition of private family heritage museums, each built up from an individual collector\'s holdings.'],
+      history: [
+        'The town is proud of the summer of 1817. Ibrahim Pasha was marching from Madinah against Diriyah with cannon, and Ar Rass was the first important town of Qassim to stand in his way. He had palms cut down and shot holes in the wall, but the people went on fighting.',
+        'The siege lasted between three and five months, depending on the source, and ended with an agreement. Then the other towns fell one after another, and in 1818 Diriyah too.',
+        'Like Buraydah and Unaizah, Ar Rass has a strong local tradition of private family heritage museums, each built up from an individual collector\'s holdings.'
+      ],
       religious: null,
       highlights: ['Al-Uqailat caravan-trade artefacts', '1950s mud house and museum', 'Vintage cars and traditional shop fittings'],
       hours: { summary: 'Check locally — private museums, hours vary', details: [], note: '' },
@@ -7408,7 +7436,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.01775, 42.30011944],
       tagline: 'Neolithic stone circles and standing pillars.',
       overview: ['Jabal Qatan preserves prehistoric Neolithic-period stone structures, including stone circles and standing pillars, in Uqlat Al-Suqur governorate.'],
-      history: ['Part of the wider pattern of Neolithic stone monuments documented across northern and central Arabia.'],
+      history: [
+        'Part of the wider pattern of Neolithic stone monuments documented across northern and central Arabia.',
+        'The old books know a mountain called Qatan as a home of the tribe of Asad, with a spring at its foot. In 625, soon after the battle of Uhud, news reached Madinah that men of Asad were preparing an attack. The Prophet ﷺ sent Abu Salamah with 150 men. They came so quickly that the tribe scattered, and there was no battle.',
+        'Abu Salamah died not long afterwards, when an old wound became inflamed again.'
+      ],
       religious: null,
       highlights: ['Neolithic stone circles and pillars'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8514,7 +8546,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [17.1500, 42.6333],
       tagline: 'A folk-heritage museum and a small archaeological site in Sabya.',
       overview: ['The Sabya Heritage Museum displays local folk-heritage items, while Al-Maghlah Archaeological Site, an excavated area with ancient black pottery and stone grinding tools, adds a further layer to Sabya\'s already dense archaeological record (alongside Athar Archaeological City, the Idrisid Palaces, and the Al-Manarah/Al-Rayan sites).'],
-      history: ['Sabya Governorate\'s concentration of museums and archaeological sites reflects its long role as a settled centre of the Jazan Tihama, from ancient trade settlements through the Idrisid Emirate to the present day.'],
+      history: [
+        'Sabya Governorate\'s concentration of museums and archaeological sites reflects its long role as a settled centre of the Jazan Tihama, from ancient trade settlements through the Idrisid Emirate to the present day.',
+        'In 1876 Muhammad ibn Ali al-Idrisi was born in Sabya, a descendant of the scholar Ahmad ibn Idris from Fez in Morocco. From 1906 on he built up a small state with his home town as its capital and rebelled against the Ottomans. In the First World War Britain supported him.',
+        'After his death in the early 1920s his son and his brother quarrelled over power. In 1925 the Imam of Yemen took the port of Hodeidah, and the rest came under the protection of King Abdulaziz. By 1934 the emirate had become part of Saudi Arabia.'
+      ],
       religious: null,
       highlights: ['Sabya Heritage Museum folk collection', 'Al-Maghlah ancient pottery and grinding-stone finds'],
       hours: { summary: 'Museum hours vary — check locally', details: [], note: '' },
@@ -8840,7 +8876,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'White-sand beaches, turquoise lagoons, coral reefs and mangroves surround the resorts, which offer diving, snorkelling, yachting and desert and mountain excursions.'
       ],
       history: [
+        'On 31 July 2017 Crown Prince Mohammed bin Salman announced the plan for this coast, an area of 28,000 square kilometres with more than ninety islands. Building began in 2019, and in 2022 the bridge joined Shura to the mainland.',
         'The Red Sea project is being developed by Red Sea Global as part of Saudi Vision 2030, with a strong focus on protecting and restoring the marine environment.',
+        'In September 2023 the first plane landed from Riyadh, and in November the first resort received guests, inland among the dunes. St. Regis followed in January 2024 as the first on an island.',
         'The first resorts in the wider destination and Red Sea International Airport opened from 2023; Shura Island\'s first hotel opened in late 2025, and more resorts have been opening in phases since.'
       ],
       religious: null,
@@ -9078,8 +9116,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Jeddah became the official port of entry for pilgrims travelling to Makkah under Caliph Uthman ibn Affan in 647 CE, and mosques were established soon after near the harbour to serve the growing community of merchants, sailors and pilgrims.',
+        'The Al-Shafi\'i Mosque in its present form is ascribed to al-Muzaffar, a king of Yemen, in about 1250; a simpler mosque may have stood here before. In the 1530s the Indian merchant Khawaja Muhammad Ali rebuilt everything but the minaret and had carved wooden columns shipped from Yemen. The minaret is thought to be the oldest in the Hijaz.',
         'The Uthman bin Affan Mosque\'s alternate name, Al-Abanous ("ebony") Mosque, is said to come from dark ebony wood once used inside, reflecting the long-distance trade in African and Asian hardwoods that passed through Jeddah\'s port.',
-        'Both mosques have been restored as part of the Historic Jeddah preservation programme, which protects the district\'s religious as well as domestic architecture.'
+        'Both mosques have been restored as part of the Historic Jeddah preservation programme, which protects the district\'s religious as well as domestic architecture.',
+        'King Abdullah paid for the restoration of the Al-Shafi\'i Mosque. After three years of work it was opened again in June 2015.'
       ],
       religious: ['Both mosques remain active places of worship inside the UNESCO-listed Al-Balad district; visitors are welcome to pray there, and sightseeing is best done respectfully around prayer times.'],
       highlights: ['Al-Shafi\'i Mosque\'s 13th-century minaret', 'Uthman bin Affan (Al-Abanous) Mosque\'s historic features', 'Traditional coral-stone mosque architecture', 'Both mosques remain active, working places of worship'],
@@ -9373,7 +9413,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Villages like Hadda grew up along Wadi Fatimah because the valley reliably held groundwater and seasonal flows, supporting date palms and gardens that could in turn supply travellers on the Jeddah–Makkah route.',
-        'The settlement\'s position made it a natural stopping point for caravans and pilgrims making the overland journey before modern roads bypassed the older route through the valley.'
+        'The settlement\'s position made it a natural stopping point for caravans and pilgrims making the overland journey before modern roads bypassed the older route through the valley.',
+        'In the autumn of 1925 the British envoy Sir Gilbert Clayton came to this valley to meet Sultan Abdulaziz. They spoke about the borders of Najd in the camp at Bahrah near by. On 1 November they signed the Bahra Agreement about Iraq and on 2 November the Hadda Agreement, which bears the name of this village. It drew the line between Najd and Transjordan and left Wadi Sirhan to Najd.',
+        'King Abdulaziz had a palace in Hadda that is remembered as the place of this agreement.'
       ],
       highlights: ['Traditional Wadi Fatimah village architecture', 'Historic position on the old Jeddah–Makkah caravan route', 'Date-palm gardens fed by the wadi'],
       hours: { summary: 'Open village, daylight hours', details: [], note: '' },
@@ -10313,6 +10355,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Turubah\'s position at this four-way route junction made it a natural trading hub long before formal national borders or modern roads existed, with caravans exchanging goods from very different regions of Arabia at this one site.',
+        'Because Turubah lay on the border of Najd and the Hijaz, great powers fought over it. In 1813 an Ottoman army under Tusun Pasha attacked the town. The Buqum defended it, led by a woman of the tribe, Ghaliyah al-Buqumiyah. The attack failed.',
+        'On 21 May 1919 Abdullah, the son of Sharif Hussein, occupied Turubah, which had declared for Abdulaziz. In the night of 25 to 26 May the Ikhwan under Khalid ibn Luwai and Sultan ibn Bijad attacked his camp before the dawn prayer and destroyed his army. Abdullah escaped. The defeat opened the road into the Hijaz.',
         'The market\'s later role as a local government seat under King Abdulaziz reflects how existing commercial hubs were often reused as administrative centres during the early 20th-century unification of Saudi Arabia.'
       ],
       highlights: ['Historic crossroads caravan market', 'Point of convergence for Yemen, Levant, Najd and Hijaz routes', 'Later seat of the local emirate under King Abdulaziz'],
@@ -11122,7 +11166,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Riyadh Zoo covers about 22 hectares in Al-Malaz and holds mammals, birds and reptiles from Arabia, Africa and Asia, with shaded walkways and a small train around the grounds.',
         'It is primarily a family outing rather than a conservation showcase; expect a busy, cheerful park on weekend evenings.'
       ],
-      history: ['The collection began in 1957 as a royal menagerie and opened to the public in 1987. It has been renovated in stages since.'],
+      history: [
+        'King Saud received many wild animals as gifts, and in 1957 he had a place built for them in Al-Malaz. At first it was a private garden of the royal family. In 1981 the old buildings were pulled down, and in 1987 a new zoo, planned by a firm from London, opened to everyone.',
+        'After another renewal it reopened for the Riyadh Season of 2025, with six areas that imitate swamps, forests and coasts and more than 1,600 animals.'
+      ],
       religious: null,
       highlights: ['Arabian wildlife including oryx and gazelle', 'Big cats and primates', 'Reptile house', 'Internal train', 'Shaded picnic areas'],
       hours: { summary: 'Temporarily closed since 13 December 2026', details: ['When open: most days, with some days reserved for families', 'Longer evening hours in summer'], note: 'Check the current timetable before going — the schedule changes seasonally.' },
@@ -11141,7 +11188,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The Saqr Aljazirah ("Falcon of the Peninsula") museum on the Eastern Ring Road tells the story of the Royal Saudi Air Force from the 1920s onwards, with an indoor gallery of uniforms, instruments and models and an outdoor park of real aircraft.',
         'The outdoor collection includes Lightnings, Strikemasters, a Hawk, transport aircraft and helicopters, which children can get close to.'
       ],
-      history: ['The museum opened in 1999 to mark the centenary of the founding of the Saudi state, and is run by the Ministry of Defence.'],
+      history: [
+        'On 7 January 1926 King Abdulaziz ordered that an air force be set up. It began with a few British aircraft.',
+        'In 1945 President Roosevelt gave the king a Dakota DC-3. On 30 September of that year Abdulaziz flew in it for the first time. From this one aircraft grew civil aviation in the kingdom, and a DC-3 in the museum recalls it.',
+        'The museum opened in 1999 to mark the centenary of the founding of the Saudi state, and is run by the Ministry of Defence.'
+      ],
       religious: null,
       highlights: ['Outdoor aircraft park', 'English Electric Lightning and other early jets', 'RSAF uniforms and instruments', 'Flight simulator displays', 'Air-defence and radar exhibits'],
       hours: { summary: 'Open most days except the weekly closing day; mornings and evenings', details: ['Separate visiting times may apply for families and for single visitors'], note: 'Photography rules are strict in parts of the museum — ask first.' },
@@ -11796,8 +11847,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Also nearby is Jabal Abu Walad, a hill with historic and poetic associations shared between the Al-Dilam and Al-Kharj areas, and a traditional pigeon tower — a mud structure once used to raise pigeons for their droppings, prized as fertiliser for local farms.',
       ],
       history: [
+        'Al-Dilam had a strong wall, built in 1796 under Imam Abdulaziz bin Mohammed, with three gates.',
+        'Here the young Abdulaziz, who had retaken Riyadh in January 1902, first met his rival Ibn Rashid of Hail in open battle. He drew him away from Riyadh to the south, where the ground suited his own men. Ibn Rashid was beaten and withdrew by night. Saudipedia places the battle in 1902, other sources in January 1903. It decided who would rule southern Najd.',
         'These sites reflect everyday rural Najdi life before modernisation: a working mosque, a trading market, mud-brick housing amid palm groves, and agricultural structures like the pigeon tower that supported traditional farming.',
-        'Jabal Abu Walad\'s poetic reputation ties the landscape itself into local oral tradition, a reminder that heritage here is carried in stories as much as in buildings.',
+        'Jabal Abu Walad\'s poetic reputation ties the landscape itself into local oral tradition, a reminder that heritage here is carried in stories as much as in buildings.'
       ],
       religious: null,
       highlights: ['Al Ethar Grand Mosque', 'Al-Masahab traditional market', 'Ad-Dilam Heritage Village among palm gardens', 'Jabal Abu Walad', 'A traditional pigeon tower'],
@@ -13354,7 +13407,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.3335, 47.1537], wiki: '',
       tagline: 'A Middle Paleolithic stone-tool site up to 110,000 years old.',
       overview: ['Al-Kharj 22 (AK-22) is a Middle Paleolithic archaeological site in Al-Kharj where Nubian Levallois stone tool-making techniques have been documented, with material dated to between roughly 110,000 and 42,000 years ago.'],
-      history: ['Nubian Levallois technology is a distinctive prehistoric stone tool-making tradition linked to early human movements across Arabia, and sites like AK-22 provide evidence for a very long span of human presence in the Al-Kharj area, reaching back tens of thousands of years before recorded history.'],
+      history: [
+        'In 2011 a Saudi-French team walked across the land around Al-Kharj and found 29 places where people of the Middle Stone Age had worked stone. Number 22 was the surprise. Its cores, made of quartzite, had been struck in a way known from north-east Africa and from southern Arabia, but never before seen in the centre of the peninsula.',
+        'The study appeared in 2013. It suggests that groups of people, or their knowledge, moved between the south and the centre of Arabia. The pieces lay on the surface of the ground.',
+        'Nubian Levallois technology is a distinctive prehistoric stone tool-making tradition linked to early human movements across Arabia, and sites like AK-22 provide evidence for a very long span of human presence in the Al-Kharj area, reaching back tens of thousands of years before recorded history.'
+      ],
       religious: null,
       highlights: ['Nubian Levallois stone tool-making technology', 'Dated to roughly 110,000–42,000 years ago', 'Evidence of deep prehistoric human presence in Al-Kharj'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'An unstaffed prehistoric site — avoid disturbing or collecting stone artefacts.' },
@@ -15625,7 +15682,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2048, 41.5382],
       tagline: 'A historic mosque in the Tihama coastal town of Al-Birk.',
       overview: ['Abu Bakr Al-Siddiq Mosque is one of Al-Birk\'s older mosques, named for the first Caliph of Islam, and has served as a community anchor in this Red Sea Tihama coastal town for generations.'],
-      history: ['Al-Birk has long been a settled Tihama coastal community, and its older mosques, including this one, reflect the town\'s established place in the region\'s Islamic and civic life well before the modern era.'],
+      history: [
+        'Al-Birk is identified with Birk al-Ghimad of the early Islamic stories. When life in Makkah became too hard for the Muslims, Abu Bakr set out for Abyssinia. Here he met Ibn al-Daghina, the chief of the Qarah, who said that a man like him should not have to leave, and brought him back to Makkah under his protection.',
+        'Tradition traces the mosque to Abu Bakr on that journey. The place also became a saying for loyalty: al-Miqdad told the Prophet ﷺ that they would follow him even as far as Birk al-Ghimad.',
+        'Al-Birk has long been a settled Tihama coastal community, and its older mosques, including this one, reflect the town\'s established place in the region\'s Islamic and civic life well before the modern era.'
+      ],
       religious: ['An active mosque; dress and behave respectfully, and visit outside prayer times if you wish to view the building without disrupting worship.'],
       highlights: ['Historic mosque architecture', 'Active place of worship'],
       hours: { summary: 'Open for prayer times', details: [], note: '' },
@@ -16912,8 +16973,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'jawf', city: 'Tabarjal', categories: ['heritage', 'archaeology'],
       coords: [30.294167, 38.701389],
       tagline: 'Ruined palace foundations recorded by 19th-century European travellers.',
-      overview: ['Al-Nabak Abu Qasr preserves the ruined foundations of an old palace, a site notable for being mentioned in the travel writing of Lady Anne Blunt, the English traveller and horse breeder who journeyed through this part of Arabia and documented it in her 1878 account "A Pilgrimage to Nejd."'],
-      history: ['Lady Anne Blunt\'s 1878 journey through the Nejd and Wadi Al-Sirhan region is a valuable primary source for 19th-century Arabia, recording place names, routes and conditions that are otherwise poorly documented from this period; her mention of Al-Nabak Abu Qasr gives this ruined site a rare fixed point of Western historical record alongside its own older, undocumented history as a desert palace.'],
+      overview: ['Al-Nabak Abu Qasr preserves the ruined foundations of an old palace, a site notable for being mentioned in the travel writing of Lady Anne Blunt, the English traveller and horse breeder who journeyed through this part of Arabia and documented it in "A Pilgrimage to Nejd," her account of the journey that began in 1878.'],
+      history: [
+        'Lady Anne Blunt\'s 1878 journey through the Nejd and Wadi Al-Sirhan region is a valuable primary source for 19th-century Arabia, recording place names, routes and conditions that are otherwise poorly documented from this period; her mention of Al-Nabak Abu Qasr gives this ruined site a rare fixed point of Western historical record alongside its own older, undocumented history as a desert palace.',
+        'Lady Anne was a granddaughter of the poet Lord Byron. In the winter of 1878 she and her husband Wilfrid set out with a friend from Palmyra, Mohammed ibn Aruk, whose family came from Najd. In Wadi Sirhan, after leaving the village of Kaf, they met a party of raiders and had a bad fright. On 4 January 1879 they left the wadi and rode towards Al-Jawf. She was the first Western woman to reach Hail.',
+        'In 1925 the Hadda Agreement between Abdulaziz and Britain settled that Wadi Sirhan belonged to Najd.'
+      ],
       religious: null,
       highlights: ['Ruined palace foundations', 'Recorded in Lady Anne Blunt\'s 1878 "A Pilgrimage to Nejd"'],
       hours: { summary: 'Daytime', details: [], note: 'Remote — a local guide is recommended.' },
