@@ -1649,7 +1649,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [25.7129, 37.2393],
       tagline: 'A 64-key resort carved into the Hijaz mountains, with rooms set into the cliff face.',
       overview: ['Desert Rock is a mountain resort built into the Hijaz Mountains near Hanak, part of The Red Sea destination. It is the fifth resort to open there and Red Sea Global\'s third self-operated property, with 64 rooms set directly into the rock.'],
-      history: ['Bookings opened December 2024, with guests arriving from around early 2025.'],
+      history: [
+        'The idea behind the resort is very old. The Nabataeans, who cut the tombs of Hegra, carved their monuments straight into the rock, and the architects of Oppenheim Architecture took them as their example.',
+        'Guests come in through a hidden valley. Some villas stand on the valley floor, others hang on the cliff, and some suites lie inside the mountain, with openings that look like the mouths of caves. Stone dug out during the work was used again in the building.',
+        'Bookings opened December 2024, with guests arriving from around early 2025.'
+      ],
       religious: null,
       highlights: ['Rooms carved into the mountainside', 'Desert and mountain views', 'Stargazing'],
       hours: { summary: 'Resort stays — open year-round', details: [], note: '' },
@@ -5018,7 +5022,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       notice: 'Sources disagree on whether this park is fully open. Older Saudi press reports described it as largely closed while waiting for redevelopment, while some recent travel guides list it as open. Check locally before travelling, especially for the rides.',
       tagline: 'A huge green park between Dammam and Khobar, with a lake and the Cobra amusement rides.',
       overview: ['King Fahd Park is one of the Eastern Province\'s largest public parks, with a lake, extensive lawns and gardens, and the Cobra Amusement Park — a family ride area — inside its grounds. It sits roughly between Dammam, Khobar and Dhahran.'],
-      history: ['Developed as a major regional park serving the whole Dammam metropolitan area, it has grown to include dedicated amusement and event spaces alongside its original green landscaping.'],
+      history: [
+        'Developed as a major regional park serving the whole Dammam metropolitan area, it has grown to include dedicated amusement and event spaces alongside its original green landscaping.',
+        'The park had a second beginning in the late 2010s, when a developer rebuilt it. In June 2019 the municipality of the Eastern Province announced that 90 per cent of the work was done.',
+        'The plan covered more than 561,000 square metres, with a Swan Lake, a skating track and a Roman-style theatre for more than 4,400 people. Even before it was finished, crowds came here to watch World Cup matches on a big screen, and for a circus, concerts and a classic car festival.'
+      ],
       religious: null,
       highlights: ['Central lake', 'Cobra Amusement Park rides', 'Wide lawns and gardens', 'Family picnic areas'],
       hours: { summary: 'Not confirmed — check locally', details: ['We could not confirm that the Cobra Amusement Park is operating'], note: '' },
@@ -5068,7 +5076,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.3192, 50.2280],
       tagline: 'A science museum, aquarium and IMAX theatre on the Khobar Corniche.',
       overview: ['SciTech combines an interactive science museum with an aquarium of Red Sea and Gulf marine life and an IMAX theatre, making it one of the Eastern Province\'s most popular family attractions.'],
-      history: ['Established to bring hands-on science education and large-format cinema to the Eastern Province, on the Khobar waterfront.'],
+      history: [
+        'The story began in 2000, when Prince Sultan bin Abdulaziz ordered a centre where everyone could meet science with their own hands. It was a project of the foundation that bears his name.',
+        'In 2006 he entrusted the centre to King Fahd University of Petroleum and Minerals.',
+        'Six halls lead from space to the sea and to the inventions of our time. The dome cinema has 193 seats and is described as the first of its kind in the Middle East. In the north-eastern corner stands an observatory with a telescope, from which people watch the planets, eclipses and the new moon.'
+      ],
       religious: null,
       highlights: ['Interactive science exhibits', 'Aquarium of Gulf and Red Sea marine life', 'IMAX theatre', 'Corniche-front location'],
       hours: { summary: 'Daily; check current hours', details: ['IMAX showtimes run on their own schedule'], note: '' },
@@ -8153,8 +8165,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'jazan', city: 'Ar Rayth', categories: ['nature'], featured: true,
       coords: [17.6292, 42.9129],
       tagline: 'Rugged 2,000 m peaks in Al-Rayth Governorate — the mountain enclosing Wadi Lajab.',
-      overview: ['Jabal Al-Qahar ("struggle mountain") is a rugged mountain range in Al-Rayth Governorate, north-eastern Jazan, rising to around 2,000 m. It encloses Wadi Lajab, the moss-covered slot canyon that has become one of Jazan\'s best-known hiking destinations, and geological studies suggest the range once lay beneath the sea. Access is via a pass on the mountain\'s eastern side; the area was historically a caravan passageway. Part of the range, known locally as Zahwan, carries rock art and Thamudic inscriptions over 3,000 years old, alongside leather-wrapped cave burials. Nearby, the terraced heritage village of Al-Jabal Al-Aswad ("the black mountain") preserves the same highland agricultural tradition seen across these peaks.'],
-      history: ['Researchers believe the area was home to some of the Arabian Peninsula\'s earliest inhabitants, a claim supported by the Thamudic rock inscriptions and ancient cave burials recorded in the Zahwan section of the range.'],
+      overview: ['Jabal Al-Qahar ("the mountain that defeats") is a rugged mountain range in Al-Rayth Governorate, north-eastern Jazan, rising to around 2,000 m. It encloses Wadi Lajab, the moss-covered slot canyon that has become one of Jazan\'s best-known hiking destinations, and geological studies suggest the range once lay beneath the sea. Access is via a pass on the mountain\'s eastern side; the area was historically a caravan passageway. Part of the range, known locally as Zahwan, carries rock art and Thamudic inscriptions over 3,000 years old, alongside leather-wrapped cave burials. Nearby, the terraced heritage village of Al-Jabal Al-Aswad ("the black mountain") preserves the same highland agricultural tradition seen across these peaks.'],
+      history: [
+        'The name comes from the Arabic word for defeating someone. People say that these mountains defeat everyone who tries to climb them, so steep are their walls. The highest peak reaches 2,041 metres. The range is also called Jabal Zahwan.',
+        'In chambers in the rock, researchers found skeletons and bodies wrapped in animal hides. They are said to be more than 3,000 years old. On the rocks there are also footprints, drawings and inscriptions.',
+        'At the eastern end a break in the Earth\'s crust opened Wadi Lajab, a gorge about eleven kilometres long. The mountains are not empty: people still live here in a number of villages.',
+        'Researchers believe the area was home to some of the Arabian Peninsula\'s earliest inhabitants, a claim supported by the Thamudic rock inscriptions and ancient cave burials recorded in the Zahwan section of the range.'
+      ],
       religious: null,
       highlights: ['Rugged granite/limestone peaks', 'Encloses Wadi Lajab canyon', 'Historic caravan pass', 'Thamudic rock art over 3,000 years old (Zahwan)', 'Leather-wrapped cave burials'],
       hours: { summary: 'Daylight hours', details: [], note: 'Rough terrain — a local guide is recommended.' },
@@ -12750,6 +12767,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Royal reserves like this one continue a long Najdi tradition of protecting grazing land and water sources for sustainable use, now reframed as formal conservation areas for wildlife and vegetation.',
+        'The reserve grew around Rawdat Khuraim, a meadow that turns green after the rains. In 2018 a royal decree joined the meadow and the land around it into one royal reserve and gave it its present name. In the same year a council was set up to look after all the royal reserves.',
+        'Today gazelles, Arabian oryx and red-necked ostriches find shelter here, and steppe eagles stop on their long journeys. In 2022 the reserve and the Heritage Commission also agreed to survey and excavate its ancient sites.'
       ],
       religious: null,
       highlights: ['11,300 km² of protected desert landscape', 'Rawdat Khuraim spring meadow', 'Shuaib Ghaylanah valley', 'Al-Masudi valley'],
@@ -12893,16 +12912,18 @@ TG.registerCountry('saudi-arabia', 'en', {
       id: 'north-riyadh-geopark', name: 'North Riyadh Geopark (Wadi Obaitharan)', nativeName: 'جيوبارك شمال الرياض (وادي عبيثران وخشم الحصان)',
       region: 'riyadh', city: 'Thadig', categories: ['nature', 'archaeology'],
       coords: [25.150821, 45.950627], wiki: '',
-      tagline: 'A 3,221 km² geological area promoted for UNESCO Global Geopark recognition, centred on Wadi Obaitharan.',
+      tagline: 'A 3,221 km² UNESCO Global Geopark, centred on Wadi Obaitharan.',
       overview: [
         'The North Riyadh Geopark covers around 3,221 square kilometres of geologically significant terrain in Thadig governorate, with Wadi Obaitharan and the mountain of Khashm Al-Hisan among its standout features.',
-        'Saudi authorities have put the area forward as a candidate for UNESCO Global Geopark status — a designation recognising sites of international geological significance managed for conservation, education and sustainable tourism.',
+        'It has been a UNESCO Global Geopark since April 2025 — a designation recognising sites of international geological significance managed for conservation, education and sustainable tourism.',
       ],
       history: [
-        'UNESCO Global Geoparks are a separate designation from World Heritage Sites, focused specifically on geological heritage, and this would be among the first such sites proposed in Saudi Arabia if formally recognised.',
+        'This desert was once the floor of a sea. In its rocks lie fossil coral reefs more than 150 million years old, and there are limestone caves as well.',
+        'In April 2025 UNESCO took the North Riyadh Geopark into its worldwide network of geoparks, together with the Salma Geopark in the Hail region.',
+        'A UNESCO Global Geopark is not the same as a World Heritage Site. It is a landscape whose rocks tell part of the story of the Earth, and which is cared for so that people can study it and visit it.'
       ],
       religious: null,
-      highlights: ['Wadi Obaitharan\'s canyon scenery', 'Khashm Al-Hisan mountain', '3,221 km² of geologically significant terrain', 'A candidate UNESCO Global Geopark'],
+      highlights: ['Wadi Obaitharan\'s canyon scenery', 'Khashm Al-Hisan mountain', '3,221 km² of geologically significant terrain', 'A UNESCO Global Geopark since 2025'],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'A large natural area with no central visitor facilities.' },
       tickets: { required: false, price: 'Free', how: ['No ticket or booking — open access.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 80–100 km north of Riyadh into Thadig governorate; the geopark\'s features are spread across the area, reached by local roads.', transport: 'A car with good clearance, ideally a 4x4, is recommended.' },
