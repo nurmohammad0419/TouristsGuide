@@ -5669,6 +5669,26 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Bring binoculars for the birds.', 'Take water and sun protection.', 'Stay on the boardwalk and take your litter home, because the forest is protected.']
     },
     {
+      id: 'ras-tanura-corniche', name: 'Ras Tanura Corniche & Beach', nativeName: 'كورنيش وشاطئ رأس تنورة',
+      region: 'eastern', city: 'Ras Tanura', categories: ['coast', 'modern'],
+      coords: [26.762327, 50.041227],
+      tagline: 'Six kilometres of white sand and shallow sea, on the peninsula where Saudi oil was first shipped.',
+      overview: ['Ras Tanura Corniche is a public sandy beach on the open Gulf, about 6 kilometres long. The water is shallow and people swim here. Families come from Dammam, Al-Ahsa and even Riyadh, above all at weekends and on Eid holidays.', 'Behind the sand run walking paths, lawns and more than 700 palm trees. There are benches, sunshades, playgrounds, football, volleyball and basketball courts, prayer places, toilets and car parks. Aramco areas lie to the north and south of the corniche.'],
+      history: [
+        'The oil age of Saudi Arabia went out to sea from this peninsula. Oil was found in commercial amounts at Dammam Well No. 7 in 1938. A pipeline of 69 km was then laid to Ras Tanura, where tankers could come close to the shore.',
+        'On 1 May 1939 King Abdulaziz, who had come across the desert with a convoy of about 400 cars, turned the valve with his own hand at the port of Ras Tanura, and the first cargo of Saudi crude flowed into the tanker D. G. Scofield.',
+        'The refinery started work in 1945, and in 1966 the Sea Island, a loading platform for giant tankers, was opened offshore. The port and the refinery further down the peninsula are still working and are closed to visitors.',
+        'The corniche belongs to the town. The municipality of Ras Tanura looks after it, and by 2018 it had begun to renew the lighting along the shore in three stages. No source was found for the year in which the corniche was first laid out.'
+      ],
+      religious: null,
+      highlights: ['Six kilometres of sandy beach', 'Shallow water for swimming', 'Playgrounds and sports courts', 'Lawns and palm trees along the sea'],
+      hours: { summary: 'Public beach, no fixed opening hours found', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['Public beach. No ticket or booking was found for it.'], links: [] },
+      gettingThere: { airport: 'King Fahd International (DMM), about 57 km (45 minutes by car)', road: 'From Dammam take the Dhahran–Jubail Expressway north, turn off at Safwa onto Route 614 and follow it to the sea at Ras Tanura.', transport: 'Car or taxi. Dammam Railway Station is the nearest train station, about 66 km away (some 50 minutes). No bus route to the beach was found.' },
+      bestTime: 'November – March', duration: '2–3 hours', dress: 'Casual.',
+      tips: ['Najmah Beach further south belongs to the Aramco community. Do not count on getting in there.', 'Car parks fill up on Eid holidays, so come early.', 'Mangrove Eco Park is on the way into town and fits into the same day.']
+    },
+    {
       id: 'al-qaisumah-tapline-town', name: 'Al-Qaisumah Historic Tapline Town', nativeName: 'القيصومة التاريخية (محطة التابلاين)',
       region: 'eastern', city: 'Hafar Al-Batin', categories: ['modern'],
       coords: [28.3097, 46.1275],
