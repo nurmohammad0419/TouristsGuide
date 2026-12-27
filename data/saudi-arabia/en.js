@@ -1325,7 +1325,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [26.6440, 36.2254],
       tagline: 'A wellness-focused luxury coastal destination north of Al-Wajh.',
       overview: ['AMAALA is a Red Sea Global luxury destination north of Al-Wajh, built around wellness, yachting and marine life. Its Triple Bay area opened its first resorts in 2026, Four Seasons Resort and Residences AMAALA in June and Six Senses AMAALA in July, with more resorts to follow.'],
-      history: ['Part of Saudi Vision 2030\'s Red Sea Global developments; Red Sea Global announced the Triple Bay opening at the 2025 TOURISE Summit, targeting visitor arrivals from around January 2026.'],
+      history: [
+        'AMAALA was announced on 30 September 2018. The plan covers 4,200 square kilometres of the Red Sea coast, with 25 hotels that are to run on renewable energy alone. Triple Bay is the first of three parts to be built.',
+        'The sea is at the heart of it. A yacht club with 120 berths was planned together with the marina company of Monaco, and an institute for marine life, called Corallium, belongs to the first phase.',
+        'Part of Saudi Vision 2030\'s Red Sea Global developments; Red Sea Global announced the Triple Bay opening at the 2025 TOURISE Summit, targeting visitor arrivals from around January 2026.'
+      ],
       religious: null,
       highlights: ['Four Seasons Resort and Residences AMAALA', 'Six Senses AMAALA, with more resorts to follow', 'Yacht marina and wellness facilities'],
       hours: { summary: 'Resort stays — check current opening status', details: [], note: 'Resorts are opening in phases — confirm which are live before booking.' },
@@ -1635,7 +1639,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.5472, 36.7445],
       tagline: 'Private-island luxury resorts in the Ummahat archipelago, reached only by boat or seaplane.',
       overview: ['The Ummahat Islands, part of The Red Sea destination, host two of the project\'s most exclusive resorts: The St. Regis Red Sea Resort (90 keys, opened January 2024, designed by Kengo Kuma to follow its island\'s shoreline) and Nujuma, a Ritz-Carlton Reserve (63 keys, opened May 2024, the brand\'s first Middle East property). The two resorts are a 5–10 minute boat ride apart and are reached only by seaplane or speedboat from Red Sea International Airport.'],
-      history: ['The St. Regis opened January 2024; Nujuma opened May 2024.'],
+      history: [
+        'Long before the hotels, these waters belonged to the fishermen of the Umluj coast. The restaurants of Nujuma remember them: one is built like a modern fisherman\'s house, and another takes its pattern from the weaving of leaves.',
+        'Nujuma means stars. Foster + Partners designed its 63 villas, on the beach and over the water, in the shape of shells. Inside are Arabic ceramics and Saudi rugs.',
+        'The St. Regis opened January 2024; Nujuma opened May 2024.'
+      ],
       religious: null,
       highlights: ['The St. Regis Red Sea Resort', 'Nujuma, a Ritz-Carlton Reserve', 'Seaplane/speedboat-only access'],
       hours: { summary: 'Resort stays — open year-round', details: [], note: '' },
@@ -4452,7 +4460,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.7428, 39.1219], 
       tagline: 'Jeddah\'s beach and diving playground on a deep Red Sea inlet.',
       overview: ['Obhur is a long, deep creek north of Jeddah lined with beach clubs, marinas and public beaches. It is the city\'s main spot for swimming, jet skis, boat trips and diving on nearby reefs.'],
-      history: ['Once a quiet fishing area, Obhur became a resort district as Jeddah expanded north.'],
+      history: [
+        'The creek is an old river valley. The Red Sea flooded it, and today the water reaches nine kilometres into the land.',
+        'Once a quiet fishing area, Obhur became a resort district as Jeddah expanded north.',
+        'Marinas now line its banks, and near it rises the Jeddah Tower, planned as the tallest building in the world.'
+      ],
       religious: null,
       highlights: ['Beach clubs', 'Diving and snorkelling', 'Boat trips', 'Sunset at the creek mouth'],
       hours: { summary: 'Public beaches open at all times; beach clubs have set hours', details: [], note: '' },
@@ -5394,7 +5406,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.378681, 49.583599],
       tagline: 'Two historic landmarks in Hofuf\'s old Al-Qout quarter, walkable together.',
       overview: ['Al-Qout, one of Hofuf\'s oldest quarters, holds two landmarks close enough to visit on the same walk: the House of Allegiance (Bait Al-Bay\'ah), where Al-Ahsa\'s residents pledged allegiance to King Abdulaziz Al Saud in 1913, now preserved as a heritage museum with historic manuscripts and artefacts; and Al-Jabri Mosque, one of Al-Ahsa\'s oldest surviving mosques, built during the rule of the Jabrid emirate (9th century AH / 15th century CE) and known for its historic architecture and role in Islamic learning.'],
-      history: ['The House of Allegiance marks the spot where, in 1913, Al-Ahsa\'s people swore the bay\'ah (oath of allegiance) to King Abdulaziz, formally bringing the oasis into the emerging Saudi state. Al-Jabri Mosque, a short walk away in the same old quarter, dates to the earlier Jabrid emirate that ruled Al-Ahsa in the 15th century, making it one of the oasis\'s oldest standing mosques.'],
+      history: [
+        'The House of Allegiance was built in 1788 by Abdulrahman bin Omar Al-Mulla, a judge in the time of the First Saudi State. For generations it was simply called the Al-Mulla house.',
+        'In 1913 King Abdulaziz entered Al-Ahsa and spent the night here as the guest of the judge Abdullatif Al-Mulla. In this house the people of the oasis promised him their loyalty. The room where he slept can still be seen, with its pointed arch and its plaster panels of plants and patterns.',
+        'Later the state bought the house from the family and made it a museum.',
+        'The House of Allegiance marks the spot where, in 1913, Al-Ahsa\'s people swore the bay\'ah (oath of allegiance) to King Abdulaziz, formally bringing the oasis into the emerging Saudi state. Al-Jabri Mosque, a short walk away in the same old quarter, dates to the earlier Jabrid emirate that ruled Al-Ahsa in the 15th century, making it one of the oasis\'s oldest standing mosques.'
+      ],
       religious: ['Al-Jabri Mosque has served as a place of Islamic worship and learning since the Jabrid era.'],
       highlights: ['House of Allegiance (Bait Al-Bay\'ah), 1913 pledge site and heritage museum', 'Al-Jabri Mosque, a 15th-century Jabrid-era mosque', 'Both sites are within walking distance in the Al-Qout quarter'],
       hours: { summary: 'Check current opening hours for the House of Allegiance museum; mosque open at prayer times', details: [], note: '' },
@@ -5929,7 +5946,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.7412, 50.7571],
       tagline: 'The sole land border crossing between Saudi Arabia and Qatar.',
       overview: ['Salwa, on the shore of the Gulf of Salwa, is a border town holding strategic and historical significance as the only land border crossing between Saudi Arabia and Qatar.'],
-      history: ['Long a point of connection and occasional tension between the two neighbouring states, Salwa\'s crossing remains the sole land link across their shared border.'],
+      history: [
+        'Long a point of connection and occasional tension between the two neighbouring states, Salwa\'s crossing remains the sole land link across their shared border.',
+        'For a long time nobody had drawn an exact line through this desert. Talks between Britain and King Abdulaziz in 1935 failed. Saudi Arabia and Qatar signed a border treaty in 1965, but the details stayed in dispute, and in 1992 there was a deadly clash at the border post of Al-Khafus. The final treaty was signed in 2001.',
+        'In 2017 relations between the two countries broke down and the crossing was shut. In January 2021 the crisis ended, the gates opened again and the first cars rolled across.'
+      ],
       religious: null,
       highlights: ['Sole Saudi-Qatar land border crossing', 'Gulf of Salwa coastline'],
       hours: { summary: 'Border facility — standard crossing hours apply', details: [], note: 'Not a tourist site; a working international border crossing.' },
@@ -11000,7 +11021,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.6446, 46.7105],
       tagline: 'A family park built around the Riyadh Water Tower.',
       overview: ['Al Watan Park in Al-Futah is a landscaped family park with lawns, play areas and walking paths, set around the base of the Riyadh Water Tower, one of the city\'s older landmarks.'],
-      history: ['Developed as part of the municipality\'s programme of public parks in the historic southern districts of the city.'],
+      history: [
+        'The park was opened in December 2005 by Prince Salman bin Abdulaziz, who was then governor of Riyadh and is now king.',
+        'It is one of eight parks and gardens around the King Abdulaziz Historical Centre. Canals and waterfalls run round the foot of the water tower, and there is a large model in the shape of the map of Arabia.'
+      ],
       religious: null,
       highlights: ['Riyadh Water Tower landmark', 'Lawns and walking paths', 'Children\'s play areas', 'Evening family picnics'],
       hours: { summary: 'Daily, roughly 08:00 until midnight', details: [], note: 'Busiest on Thursday and Friday evenings.' },
@@ -11183,7 +11207,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Salam Park is one of central Riyadh\'s largest green spaces: a boating lake, wide lawns, date palms, play areas and walking loops, a short drive south of the old centre.',
         'It fills with families in the evening, especially at weekends and during Riyadh Season, when parts of it host events.'
       ],
-      history: ['The park was developed on part of the historic Al-Futah gardens and opened in its present form in the 2000s as part of the municipality\'s programme of large public parks.'],
+      history: [
+        'Where the park lies today there was once an orchard of date palms called Salam. It belonged to Prince Abdullah bin Abdulrahman. In the 1990s the city\'s development authority acquired it.',
+        'Prince Salman bin Abdulaziz, then governor of Riyadh, opened the park on 6 January 2004. The old name was kept; salam means peace.',
+        'The palm grove is still one of its four parts. In the middle stands the Salam Mosque, known as one of the oldest concrete mosques in Riyadh.'
+      ],
       religious: null,
       highlights: ['Boating lake', 'Shaded lawns and palm groves', 'Children\'s play areas', 'Evening family picnics', 'Walking and running loops'],
       hours: { summary: 'Daily, roughly 08:00 until midnight', details: ['Busiest on Thursday and Friday evenings'], note: 'Some areas may be closed during events.' },
@@ -13948,7 +13976,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.0150, 41.4650],
       tagline: 'Al-Bahah city\'s own historic weekly souq, held on Thursdays.',
       overview: ['Souq Al-Khamis is Al-Bahah city\'s historic weekly trading market, held on Thursdays, where farmers and traders from the surrounding highlands have long sold produce, livestock and household goods — a counterpart to the better-known Saturday Market of nearby Baljurashi.'],
-      history: ['One of several weekly souqs that structured trade across Al-Bahah Province, each tied to a different day and town.'],
+      history: [
+        'One of several weekly souqs that structured trade across Al-Bahah Province, each tied to a different day and town.',
+        'The Al-Baha region once had about twenty such markets. The people of Ghamid and Zahran sold wheat, barley, honey and raisins, and their goods went as far as Taif and Makkah.',
+        'The markets had laws of their own. Guardians checked the measures. A trader who cheated was warned the first time; the second time his measure was broken in front of everybody. People also came to hear the news, and to learn where rain had fallen.',
+        'Most of these markets have vanished since shops opened everywhere. In 2020 the market of Al-Baha was named among the few that were still alive.'
+      ],
       religious: null,
       highlights: ['Weekly Thursday trading', 'Local produce and goods'],
       hours: { summary: 'Thursdays — confirm current hours locally', details: [], note: '' },
@@ -15351,6 +15384,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Large-scale olive farming grew rapidly in Al-Jouf from the 2000s, thanks to its climate, fertile soil and groundwater.',
+        'In 2018 the olive farm of the Al-Jouf Agricultural Development Company entered the Guinness records as the largest in the world. By 2021 more than five million trees stood there on over 7,300 hectares, watered drop by drop.',
+        'The festival is a contest too. At the 14th edition, in 2021, 45 farmers of the region competed for a prize of half a million riyals. Every oil has to pass a laboratory test before it may be sold here. That year growers from other countries, from Spain to Morocco and the United States, came for the first time.',
         'The olive festival has grown into an international event, with producers from Saudi Arabia and countries such as Spain, Italy, Jordan and Türkiye.'
       ],
       religious: ['The olive tree is honoured in the Qur\'an as "a blessed tree" whose oil gives light (An-Nur 24:35), and the Prophet ﷺ encouraged eating olive oil and anointing with it.'],
