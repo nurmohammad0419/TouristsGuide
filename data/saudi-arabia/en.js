@@ -1625,7 +1625,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.379065, 37.330914],
       tagline: 'A desert-dune luxury resort — the first property to open in The Red Sea destination.',
       overview: ['Six Senses Southern Dunes, in the Alnesai desert, opened in December 2023 as the first resort of The Red Sea Project. Designed by Foster + Partners, it has 36 rooms and 40 pool villas, aims to be Saudi Arabia\'s first LEED Platinum resort, and runs on its own solar farm.'],
-      history: ['Opened 1 December 2023, roughly 45 minutes by private transfer from Red Sea International Airport.'],
+      history: [
+        'The Nabataeans, a people of traders, dealt in spices and fragrances. The resort takes up this memory: in its Alchemy Bar guests make skin care from the same kinds of goods.',
+        'The walls of the spa follow the curves of the dunes, and the colours of the cloth come from the dress of the Bedouin. Guests can learn sadu weaving here.',
+        'Opened 1 December 2023, roughly 45 minutes by private transfer from Red Sea International Airport.'
+      ],
       religious: null,
       highlights: ['Desert-dune villas', 'LEED Platinum sustainability design', 'Large spa with pools'],
       hours: { summary: 'Resort stays — open year-round', details: [], note: '' },
@@ -3137,6 +3141,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'From its rocky cliffside, viewpoints look down over the winding King Fahd Road (Aqabat Al-Bahah) and the Tihama plains far below. Wild baboons live on the natural slopes beneath the main overlooks.'
       ],
       history: [
+        'The name Raghadan is linked to a word for a life of plenty. The old village of that name lies on a high hill in Al-Bahah. Since early times its people have lived from terraced fields, in houses of several floors built of stacked stone.',
         'Al-Bahah Province has more than 50 forests; Raghadan is the best known and has been developed by the local municipality into a family park.',
         'Recent upgrades added the Al-Sahab ("Clouds") Promenade, a suspension bridge, a zipline, lit waterfalls and new walking and cycling paths.'
       ],
@@ -4005,7 +4010,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [30.2279, 42.2948],
       tagline: 'A 70–80-year-old Najdi-style mosque of clay and black pebble stone.',
       overview: ['Al-Duwayd Historic Mosque, in the village of Al-Duwayd within Al-Uwayqilah Governorate, is a 70–80-year-old mosque built in traditional Najdi architectural style from clay and black pebble stone — materials and techniques characteristic of central and northern Arabian mosque-building before the introduction of modern concrete construction.'],
-      history: ['Najdi mosque architecture, with its thick mud-brick walls, simple rectangular prayer halls and minimal ornamentation, was the dominant building tradition across much of inland Arabia until well into the 20th century; surviving examples like Al-Duwayd\'s mosque are increasingly valued as heritage once modern mosques replaced most of the originals.'],
+      history: [
+        'In the middle of the twentieth century traders from Najd and from Iraq met in Al-Duwayd, and this mosque was where they prayed. One report calls it about 60 years old, a later one more than 80.',
+        'The builders knew the desert. Small square openings on the south side let the sun in and kept the cold wind out, and the low ceiling held the warmth in winter.',
+        'Then the mosque stood closed for years. The Prince Mohammed bin Salman Project for Historical Mosques restored it, and in March 2026 it was reported open for prayer again, with room for 54 people.'
+      ],
       religious: ['The mosque remains an active place of prayer for the village of Al-Duwayd and the surrounding community.'],
       highlights: ['70–80-year-old Najdi-style mosque', 'Clay and black pebble stone construction'],
       hours: { summary: 'Open for daily prayer', details: [], note: 'Visitors should time visits outside prayer or ask locally.' },
@@ -8088,7 +8097,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [16.7030, 42.1165],
       tagline: 'An Andalusian-style mosque with India-linked carved woodwork, built by a pearl-era Quran teacher.',
       overview: ['Al-Najdi Mosque, widely dated to around 1928 (sources vary 1916–1929), was built by Ibrahim Al-Najdi Al-Tamimi, a scholar who travelled from Hawtat Bani Tamim in Najd to Jazan to teach the Qur\'an. Built in an Andalusian architectural style, its minbar and mihrab carry carved, naturally coloured plant decoration — some accounts link the ornate woodwork and paintings to India, reflecting Farasan\'s pearl-trade links with the subcontinent.'],
-      history: ['Considered one of the oldest mosques on Farasan Island; now undergoing restoration under the Prince Mohammed bin Salman Project for the Development of Historic Mosques.'],
+      history: [
+        'Sheikh Ibrahim Al-Tamimi came from Najd, so the islanders called him Al-Najdi. He travelled often to India, and from there came the materials, the colours and the inscriptions for his mosque. The builders were from Yemen.',
+        'One report puts the building in 1334 AH, about 1916, and says that the work took some thirteen years. That may explain why other sources name dates up to 1929.',
+        'Considered one of the oldest mosques on Farasan Island; now undergoing restoration under the Prince Mohammed bin Salman Project for the Development of Historic Mosques.'
+      ],
       religious: ['An active mosque; respectful visits outside prayer times are generally welcomed.'],
       highlights: ['Andalusian-style architecture', 'Carved minbar and mihrab', 'Ongoing historic restoration'],
       hours: { summary: 'Open for prayer times', details: [], note: 'Parts may be closed during restoration work — check locally.' },
@@ -8220,7 +8233,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4785, 44.1761],
       tagline: 'Five halls of Najran archaeology, heritage and unification history.',
       overview: ['Najran Regional Museum, near the Al-Ukhdood archaeological site, covers about 20,100 m² across five exhibition halls documenting the region\'s archaeology and heritage — local building methods, farming and crafts — with a final hall on the unification of Saudi Arabia and the province\'s history.'],
-      history: ['Most commonly dated to 1987, though some sources place opening as late as the mid-1990s; redeveloped under Saudi Arabia\'s National Transformation Programme 2030 regional-museums initiative.'],
+      history: [
+        'The museum was built in 1983 at the edge of Al-Ukhdood, the ruined city of ancient Najran, and opened its doors in 1987. In 2015 it was renewed.',
+        'Its halls follow the order of time: first the stone tools of the earliest people, then the pottery and inscriptions of Al-Ukhdood, then the age of Islam, and at the end the unification of Saudi Arabia.',
+        'Some sources give a later opening date, in the middle of the 1990s.'
+      ],
       religious: null,
       highlights: ['Five themed exhibition halls', 'Najran archaeology and heritage displays', 'Near Al-Ukhdood site'],
       hours: { summary: 'Check locally for current hours', details: [], note: '' },
@@ -8391,7 +8408,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [20.0248, 41.4436],
       tagline: 'Islamic-era inscriptions and Byzantine, Ottoman and Abbasid coins from the region.',
       overview: ['Al-Bahah Regional Museum (Regional Museum of Antiquities and Heritage) displays historical pieces and ancient inscriptions recounting the region\'s past, including Islamic-era stone inscriptions and coins from the Byzantine, Ottoman and Abbasid periods, built in a style echoing traditional Al-Bahah architecture.'],
-      history: ['Built in 2003; reported to be under expansion/relocation planning in subsequent years.'],
+      history: [
+        'The region has much to tell. Some of its rock pictures go back to the third millennium BCE, and at Asham the ruins of a mining town lie with its grinding mills.',
+        'The regional museum is described today as a building of four floors with eight halls, which cost about 50 million riyals. Some of the pieces are thought to be from about 3500 BCE.',
+        'Built in 2003; reported to be under expansion/relocation planning in subsequent years.'
+      ],
       religious: null,
       highlights: ['Islamic-era stone inscriptions', 'Byzantine/Ottoman/Abbasid coins', 'Traditional Al-Bahah-style building'],
       hours: { summary: 'Check locally for current hours', details: [], note: '' },
@@ -14236,7 +14257,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.969345, 41.226099],
       tagline: 'Twin ancient settlements in Qilwah Governorate, known for mining, trade and an old mosque with Kufic inscriptions.',
       overview: ['Al-Khalaf and Al-Khulayf are twin ancient archaeological villages in Qilwah Governorate, known historically for mining and trade activity. Al-Khalaf\'s historic mosque preserves old Kufic inscriptions, giving a rare dated anchor for the site\'s Islamic-era occupation, while Al-Khulayf forms a closely related settlement nearby, together suggesting a single area of sustained early habitation.'],
-      history: ['The Kufic inscriptions at Al-Khalaf\'s mosque point to an established Islamic-era community here, built on top of what local tradition describes as an older mining and trading settlement.'],
+      history: [
+        'The two villages lie about two kilometres apart and go back to the early ninth century.',
+        'For more than two hundred years people left writing on stone here. The Kufic inscriptions run from the first half of the ninth century to the middle of the eleventh.',
+        'The Kufic inscriptions at Al-Khalaf\'s mosque point to an established Islamic-era community here, built on top of what local tradition describes as an older mining and trading settlement.'
+      ],
       religious: ['Al-Khalaf\'s historic mosque remains of interest for its old Kufic inscriptions; view respectfully from outside prayer times.'],
       highlights: ['Al-Khalaf historic mosque with Kufic inscriptions', 'Twin archaeological villages', 'Evidence of ancient mining and trade'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -16052,7 +16077,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Bin Shakban Historic Fort is a defensive stone structure built to watch over Bisha\'s farmland and settlements, part of the wider network of fortified high points that protected the valley\'s agricultural wealth before Saudi unification.',
         'Sheikh Shaalan Historic Palace and Bin Hatil Palace are fortified family residences of the same era, each serving a leading local family as both home and seat of authority in the tribal period before the 1920s.'
       ],
-      history: ['Bisha\'s long-settled, agriculturally rich valley made it a prize worth defending and governing, reflected in this combination of a dedicated watch-fort and multiple fortified family palaces rather than a single central stronghold.'],
+      history: [
+        'The Bin Shakban fort was built in 1213 AH, about 1798, in the time of the First Saudi State. It is named after Salem bin Shakban, who was then emir of Bisha.',
+        'It stands in the village of Al-Ruqaita on the west bank of the valley. A round wall and a ditch protected a square of about twenty rooms with four watchtowers. Its well, lined with red stone, can still be used today.',
+        'In 1815, only seventeen years after it was built, the fort was damaged and wrecked.',
+        'Bisha\'s long-settled, agriculturally rich valley made it a prize worth defending and governing, reflected in this combination of a dedicated watch-fort and multiple fortified family palaces rather than a single central stronghold.'
+      ],
       religious: null,
       highlights: ['Bin Shakban Historic Fort', 'Sheikh Shaalan Historic Palace', 'Bin Hatil Palace'],
       hours: { summary: 'Exteriors viewable at any time; interiors vary', details: [], note: '' },
@@ -16254,7 +16284,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4888, 44.1324],
       tagline: 'Four historic mud-brick mosques scattered across Najran city and the Aba Al-Saud quarter.',
       overview: ['Najran preserves a cluster of historic mud-brick mosques that long served the valley\'s farming communities. Al-Zubair bin Al-Awwam Mosque, rebuilt in 1386 AH (1966 CE) and included in the Prince Mohammed bin Salman Project for Historical Mosques, is the best known; nearby stand Dhaifan Mosque, founded in 1050 AH (1640 CE); Uwairah Mosque, in the Aba Al-Saud area; and Al-Da\'i Ali Muhsin Shibam Mosque, dated to 1337 AH.', 'Each is a simple, thick-walled mud structure typical of Najrani religious architecture, built with the same materials and craftsmanship as the valley\'s tower houses and palaces.'],
-      history: ['Al-Zubair bin Al-Awwam Mosque\'s 1386 AH (1966 CE) rebuild is documented through the national Historical Mosques restoration project; Dhaifan Mosque\'s 1050 AH (1640 CE) founding and Al-Da\'i Ali Muhsin Shibam Mosque\'s 1337 AH date are preserved in local heritage records, while Uwairah Mosque is associated with the older Aba Al-Saud quarter.'],
+      history: [
+        'Al-Zubair bin Al-Awwam Mosque\'s 1386 AH (1966 CE) rebuild is documented through the national Historical Mosques restoration project; Dhaifan Mosque\'s 1050 AH (1640 CE) founding and Al-Da\'i Ali Muhsin Shibam Mosque\'s 1337 AH date are preserved in local heritage records, while Uwairah Mosque is associated with the older Aba Al-Saud quarter.',
+        'The Al-Zubair mosque stands near the old Emirate Palace, in the quarter of the old market. It was the first mosque there and holds a thousand people. Its roof was made from palm trunks, palm fronds and tamarisk wood.',
+        'Later repairs had used materials that did not belong to it. The restoration reported in 2025 set out to undo them and to give the mosque its old Najrani face again.'
+      ],
       religious: ['Active mosques — dress modestly and avoid visiting during prayer times unless invited to pray.'],
       highlights: ['Al-Zubair bin Al-Awwam Mosque (1386 AH / 1966 CE)', 'Dhaifan Mosque (1050 AH / 1640 CE)', 'Uwairah Mosque, Aba Al-Saud', 'Al-Da\'i Ali Muhsin Shibam Mosque (1337 AH)'],
       hours: { summary: 'Exteriors viewable in daylight hours', details: [], note: 'Interiors are active places of worship.' },
@@ -16268,7 +16302,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4850, 44.1250],
       tagline: 'Three historic mud-built quarters showing Najran\'s traditional tower-house architecture.',
       overview: ['Al-Munajjim Heritage Village, Al-Shaiban Heritage Village and the Al-Sedran Historic District (including Qasr Al Sedran) in the Aba Al-Saud area together preserve a dense stretch of traditional multi-storey mud houses and towers. Narrow lanes wind between the buildings, which share the same defensive, flood-resistant construction found throughout old Najran.'],
-      history: ['These neighbourhoods grew up as extended-family quarters, each centred on a cluster of related households, a settlement pattern typical of pre-oil Najran; Al-Sedran\'s historic palace anchors its quarter within the wider Aba Al-Saud heritage area.'],
+      history: [
+        'The great house of Al-Munajjim was built in 1172 AH, about 1759. It has four floors. Horses and camels were kept in the basement, wheat and dates lay in the storerooms, and there were a mosque, a room for the guards and a hall for the men.',
+        'Around it stand seven more mud houses. The buildings of the village are said to be between 200 and 350 years old. The palace was restored in 2016, and the people of the village restored four of the other houses.',
+        'Some 33 such mud villages line the banks of Wadi Najran.',
+        'These neighbourhoods grew up as extended-family quarters, each centred on a cluster of related households, a settlement pattern typical of pre-oil Najran; Al-Sedran\'s historic palace anchors its quarter within the wider Aba Al-Saud heritage area.'
+      ],
       religious: null,
       highlights: ['Al-Munajjim Heritage Village', 'Al-Shaiban Heritage Village', 'Al-Sedran Historic District & Qasr Al Sedran'],
       hours: { summary: 'Daylight hours', details: [], note: 'Some buildings are weathered; view from pathways.' },
@@ -16609,7 +16648,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.55864, 44.71029],
       tagline: 'Najran province\'s first documented spots in Khubash governorate, spanning 5,000-year-old tombs to Neolithic settlements.',
       overview: ['Khubash governorate holds a cluster of archaeological sites and wells documenting its Neolithic and later occupation: Al-Munkhali Archaeological Site & Wells, with stone tombs more than 5,000 years old alongside ancient wells; the Irq Al-Bir Neolithic Site, where stone arrowheads and tools have been recovered; Khatmah Wells & Al-Qasabah Neolithic Site, combining a deep stone-lined well with Neolithic pottery finds; the Al-Kanawir Neolithic Site & Well in the Shaqqat Al-Kanawir area; and the Al-Mahyash Ancient Wells, two historic water wells along a desert route.'],
-      history: ['Together these sites give Khubash governorate its own documented record of Neolithic settlement and later caravan-era water use, extending the Najran region\'s long archaeological sequence into one of its more remote administrative areas.'],
+      history: [
+        'Today Irq Al-Bir lies under the dunes, about 200 kilometres east of Najran. In the Neolithic people lived here: they left behind blades, scrapers and arrowheads.',
+        'The Khatmah wells at the edge of the Aruj mountains are a pair. Both are deep and lined with stone; one has a square mouth, the other a round one. At nearby Al-Qasabah, too, flint tools of the Neolithic were found.',
+        'Together these sites give Khubash governorate its own documented record of Neolithic settlement and later caravan-era water use, extending the Najran region\'s long archaeological sequence into one of its more remote administrative areas.'
+      ],
       religious: null,
       highlights: ['Al-Munkhali\'s 5,000+-year-old stone tombs', 'Irq Al-Bir Neolithic tools and arrowheads', 'Khatmah Wells & Al-Qasabah pottery finds', 'Al-Kanawir and Al-Mahyash desert wells'],
       hours: { summary: 'Daylight hours', details: [], note: 'Remote — travel with a local guide.' },
@@ -16844,7 +16887,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.811729, 39.866467],
       tagline: 'A government museum spanning prehistory to the Saudi unification era, founded in 1987.',
       overview: ['The Al-Jouf Regional Museum, established in 1987, is the province\'s main government-run heritage museum, with collections ranging from prehistoric stone tools through Nabataean- and Islamic-era artefacts to material documenting the 20th-century unification of Saudi Arabia. A smaller, complementary private collection, the Al-Nuwaiser Heritage Museum, sits beside Marid Castle a short distance away, housed in an old emirate-era building and focused on everyday heritage objects rather than the regional museum\'s broader archaeological scope.'],
-      history: ['Founded in 1987 as part of a national programme of regional museums established under the Saudi Arabian heritage and antiquities authorities, the museum gives Al-Jawf\'s long archaeological record — from the province\'s Palaeolithic sites through Nabataean Dumat al-Jandal to the modern Saudi state — a dedicated public home in Sakaka\'s broader Dumat al-Jandal/Sakaka museum landscape.'],
+      history: [
+        'The museum was built in 1982 and opened to visitors in 1987.',
+        'It begins with one of the oldest chapters of Arabia: Shuwayhitiyah, a site in this province where people made tools in the Stone Age. From there the halls lead past pottery and carved stones to the coming of Islam.',
+        'The last hall tells the story of the Saudi states with pictures, films and objects from Al-Jawf.'
+      ],
       religious: null,
       highlights: ['Prehistoric to Saudi-unification-era collections', 'Founded 1987', 'Nearby: Al-Nuwaiser Heritage Museum beside Marid Castle'],
       hours: { summary: 'Check current museum hours', details: [], note: '' },
