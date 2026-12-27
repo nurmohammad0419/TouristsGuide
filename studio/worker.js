@@ -396,7 +396,7 @@ async function postingGet(env) {
   const recent = Object.entries(state.posted).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at))).slice(0, 15).map(([k, r]) => ({ k, ...r }));
   return json({ ok: true, mode: state.mode, channels: state.channels, tiktokPrivacy: state.tiktokPrivacy, wide: !!state.wide,
     kinds: { ...KINDS, ...state.kinds }, autoSince: state.autoSince, accounts: ch.list, keyMissing: !env.UPLIKA_KEY, channelError: ch.ok ? "" : ch.error, recent,
-    direct: poster.direct.status(env, state), callbacks: { google: POST_CFG.callback("google"), facebook: POST_CFG.callback("facebook") } });
+    direct: poster.direct.status(env, state, POST_CFG), callbacks: { google: POST_CFG.callback("google"), facebook: POST_CFG.callback("facebook") } });
 }
 async function postingSave(env, body) {
   const g = ghp(env);
@@ -454,7 +454,7 @@ const FILE_KEYS = [[/-short\.mp4$/, "short", "📱 Short"], [/-wide\.mp4$/, "wid
 async function postingVideos(env) {
   const [rel, issues, { state }] = await Promise.all([ghJson(env, "/releases?per_page=40"), ghJson(env, "/issues?state=all&per_page=50&sort=created&direction=desc"), poster.loadState(ghp(env))]);
   const ch = await poster.channels(env, state).catch(() => ({ list: [] }));
-  return json({ ok: true, videos: poster.postable({ env, state, ch, releases: rel, titles: new Map(issues.map((i) => [String(i.number), titleOf(i)])), fileKeys: FILE_KEYS }) });
+  return json({ ok: true, videos: poster.postable({ env, cfg: POST_CFG, state, ch, releases: rel, titles: new Map(issues.map((i) => [String(i.number), titleOf(i)])), fileKeys: FILE_KEYS }) });
 }
 async function postCheck(env, n, body) {
   const key = String(body.key || ""), v = body.retry ? videosOf(await job(env, n)).find((x) => x.key === key) : null;
