@@ -8138,5 +8138,28 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "CC BY 2.0",
    "page": "https://commons.wikimedia.org/?curid=181627159"
   }
+ ],
+ "al-musawkaf-market": [
+  {
+   "src": "assets/photos/al-musawkaf-market/1.webp",
+   "thumb": "assets/photos/al-musawkaf-market/1-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/?curid=93507761"
+  },
+  {
+   "src": "assets/photos/al-musawkaf-market/2.webp",
+   "thumb": "assets/photos/al-musawkaf-market/2-sm.webp",
+   "credit": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/?curid=93507760"
+  },
+  {
+   "src": "assets/photos/al-musawkaf-market/3.webp",
+   "thumb": "assets/photos/al-musawkaf-market/3-sm.webp",
+   "credit": "Slayym",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/?curid=145341969"
+  }
  ]
 } });
