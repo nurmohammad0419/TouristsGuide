@@ -41,6 +41,9 @@ Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and 
   the 1979 Grand Mosque seizure, King Faisal's death, the war in Yemen. `history_short.py` stays the Short.
 - `render_history.py` + `saudi-history.json`: the country history video. Every fact comes from
   `data/saudi-arabia/en.js` (country overview, province histories, UNESCO list, stats).
+- The 16:9 spot video leaves nothing out: the whole overview, history and religious text, every highlight, then hours, tickets and how to book,
+  access, best time, dress, road, airport, bus/train/taxi, every tip and the nearest place. The history is read from the page (data/<country>/en.js);
+  its sources are in `tools/history-sources.json`. The Short keeps its own few sentences.
 - `render_spot.py`: a spot video, narration built from the spot's own fields (overview, history, hours,
   status notice, tickets, best time, duration, airport). Spots marked "check" say so. Spots with no usable photo
   get an animated map instead.

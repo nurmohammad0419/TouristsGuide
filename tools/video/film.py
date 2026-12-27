@@ -34,7 +34,7 @@ def transition_to(key, sacred=False):
     a plain dissolve inside a chapter."""
     if key in ('end', 'cta'): return 'dip'
     if sacred or re.fullmatch(r'history\d+', key): return 'soft'
-    return 'sweep' if key in ('visit', 'next') else 'sand'
+    return 'sweep' if key in ('visit', 'go', 'next') else 'sand'
 
 def blend(kind, a, b, p):
     p = max(0.0, min(1.0, p))

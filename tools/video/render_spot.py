@@ -52,7 +52,7 @@ URL = f'https://gospotguide.com/saudi-arabia/{A.spot}/'
 # ---------- narration from the page ----------
 def sentences(s):
     s = re.sub(r'\s+', ' ', s or '').strip()
-    parts = re.split(r'(?<=[.!?])(?<!\bSt\.)(?<!\bDr\.)(?<!\bMt\.)(?<!\bNo\.)(?<!\bapprox\.)\s+(?=[A-Z0-9"\'(])', s)
+    parts = re.split(r'(?<=[.!?])(?<!\bSt\.)(?<!\bDr\.)(?<!\bMt\.)(?<!\bNo\.)(?<!\bapprox\.)(?<!\be\.g\.)(?<!\bi\.e\.)\s+(?=[A-Z0-9"\'(])', s)
     return [p.strip() for p in parts if p.strip() and 'update this page' not in p and 'page will be updated' not in p]
 
 def first_words(paras, max_words):
@@ -97,6 +97,13 @@ def key_fact():
 
 def full_stop(x): return x if x[-1:] in '.!?' else x + '.'
 
+def history_sources():
+    """Where the researched history on this place's page comes from (tools/history-sources.json), when it is listed."""
+    f = ROOT / 'tools' / 'history-sources.json'
+    return (json.load(open(f, encoding='utf-8')).get(S['id']) or {}).get('sources') or [] if f.exists() else []
+def every(paras): return [full_stop(x) for p in paras or [] for x in sentences(p)]
+def groups(rows, n): return [rows[i:i + n] for i in range(0, len(rows), n)]
+
 def build_script():
     name = S['name']; region = REGIONS.get(S.get('region'), {}).get('name', '')
     city = S.get('city') or ''
@@ -105,36 +112,46 @@ def build_script():
     short = re.sub(r'\s*\([^)]*\)', '', name).strip() or name
     # opening: the page's tagline as the hook, then the name as a beat of its own; the place follows
     intro = ([clause(S['tagline']) + '.'] if S.get('tagline') else []) + [f'This is {short}.' if S.get('status') else f'This is {short}: here is what to know before you visit.']
-    # the long (wide) video tells the whole story from the page: overview, then the history paragraphs
-    over = first_words(S.get('overview') or [], 70)
-    hist = [x for x in first_words(S.get('history') or [], 170) if x not in over]
+    # the long (wide) video leaves nothing out: the whole overview, the complete history, then every visiting detail on the page
+    over = every(S.get('overview'))
+    hist = [x for x in every(S.get('history')) if x not in over]
     story = [f'It lies {where}.'] + over + hist
-    chunks = [story[i:i + 4] for i in range(0, len(story), 4)][:5]
-    today = []
-    if S.get('status') and S.get('notice'):
-        today += first_words([S['notice']], 40)
+    chunks = groups(story, 4)
+    if len(chunks) > 1 and len(chunks[-1]) == 1:
+        last = chunks.pop(); chunks[-1] += last
+    faith = every(S.get('religious'))
+    closed = S.get('status') == 'closed'
+    today = every([S['notice']]) if S.get('status') and S.get('notice') else []
     hr = S.get('hours') or {}
-    if hr.get('summary') and S.get('status') != 'closed': today.append(f"Opening hours: {clause(hr['summary'])}.")
-    if hr.get('note') and not S.get('status'): today += first_words([hr['note']], 25)
+    if hr.get('summary') and not closed: today.append(f"Opening hours: {clause(hr['summary'])}.")
+    if not closed: today += [full_stop(x) for x in hr.get('details') or []]
+    if hr.get('note'): today += [x for x in every([hr['note']]) if x not in today]
+    if S.get('approx'): today.append('The map pin on our page is approximate, so ask locally or call ahead for the exact spot.')
     visit = []
     tk = S.get('tickets') or {}
     if tk.get('price'): visit.append(f"Tickets: {clause(tk['price'])}.")
+    if not closed: visit += [('How to book: ' if tk.get('required') else 'How to visit: ') + x if i == 0 else x for i, x in enumerate(full_stop(x) for x in tk.get('how') or [])]
+    ac = S.get('access')
+    if ac: visit += [f'Access: {x}' if i == 0 else x for i, x in enumerate(every(ac if isinstance(ac, list) else [ac] if isinstance(ac, str) else [str(v) for v in ac.values()]))]
+    if S.get('muslimsOnly') and not any('muslim' in x.lower() for x in visit): visit.append('Please note: only Muslims may enter this place.')
     bt, du = S.get('bestTime'), re.sub(r'(\d)\+ (\w+)', r'\1 \2 or more', S.get('duration') or '')
-    if bt and du: visit.append(f'The best time to visit is {clause(bt)}. Plan about {clause(du)}.')
-    elif bt: visit.append(f'The best time to visit is {clause(bt)}.')
-    gt = S.get('gettingThere') or {}; ga = gt.get('airport')
-    if gt.get('road'): visit.append(f"Getting there: {clause(sentences(gt['road'])[0])}.")
-    if ga: visit.append(f'Nearest airport: {clause(ga)}.')
-    # one tip from the page and another place close by
-    nxt = [f"A useful tip. {full_stop(sentences(S['tips'][0])[0])}"] if S.get('tips') and S.get('status') != 'closed' else []
+    if bt: visit.append(f'Best time to visit: {clause(bt)}.')
+    if du: visit.append(f'Time needed: about {clause(du)}.')
+    if S.get('dress'): visit.append(f"What to wear: {clause(S['dress'])}.")
+    gt = S.get('gettingThere') or {}; go = []
+    if gt.get('road'): go += [f'By road: {x}' if i == 0 else x for i, x in enumerate(every([gt['road']]))]
+    if gt.get('airport'): go += [f'Nearest airport: {x}' if i == 0 else x for i, x in enumerate(every([gt['airport']]))]
+    if gt.get('transport'): go += [f'Bus, train and taxi: {x}' if i == 0 else x for i, x in enumerate(every([gt['transport']]))]
+    tips = [x for p in ([] if closed else S.get('tips') or []) for x in every([p])]
+    nxt = [f'Useful tip: {x}' if i == 0 else x for i, x in enumerate(tips)]
     nb = nearby()
-    if nb: nxt.append(f"Nearby, you can also visit {short_name(nb[0])}, about {nb[1]} kilometre{'s' if nb[1] != 1 else ''} away in a straight line.")
+    if nb: nxt.append(f"Nearby: you can also visit {short_name(nb[0])}, about {nb[1]} kilometre{'s' if nb[1] != 1 else ''} away in a straight line.")
     end = ['This information comes from GoSpotGuide. Hours and prices can change, so check official sources before you go.',
            'Find directions, tickets and travel tips at GoSpotGuide dot com.']
     wide = [['intro', intro]] + [['history' if i == 0 else f'history{i + 1}', c] for i, c in enumerate(chunks)] + \
-           ([['see', ['Look out for these highlights.'] + [full_stop(clause(h)) for h in S['highlights'][:3]]]] if S.get('highlights') and not S.get('status') else []) + \
+           (([['faith', faith]] if faith else []) + ([['see', ['Look out for these highlights.'] + [full_stop(clause(h)) for h in S['highlights']]]] if S.get('highlights') and not closed else [])) + \
            [['today', today or ['Check the latest access information before you visit.']],
-            ['visit', visit or ['Check the latest visiting information before you go.']]] + ([['next', nxt]] if nxt else []) + [['end', end]]
+            ['visit', visit or ['Check the latest visiting information before you go.']]] + ([['go', go]] if go else []) + ([['next', nxt]] if nxt else []) + [['end', end]]
     # the Short (Reels / YouTube Shorts): the same opening, one thing worth knowing, the place in brief, then the full video
     kf = key_fact()
     facts = ([KNOW, full_stop(kf)] if kf else []) + [f'It lies {where}.']
@@ -162,7 +179,7 @@ def speakable(t):
     r = re.sub(r'(\d[\d,.]*)\+(?=\s)', r'more than \1', r); r = r.replace('≈', 'about ')
     r = re.sub(r'(\d)\s?km\b', r'\1 kilometres', r); r = re.sub(r'(\d)\s?m\b', r'\1 metres', r)
     r = re.sub(r'\bc\.\s?(\d)', r'around \1', r)
-    r = r.replace('&', 'and').replace(' / ', ' or ').replace('(', ', ').replace(')', ',')
+    r = re.sub(r'\b4x4\b', 'four by four', r).replace('&', 'and').replace(' / ', ' or ').replace('(', ', ').replace(')', ',')
     return re.sub(r'\s+,', ',', re.sub(r',\s*,', ',', r)).strip()
 
 script = json.load(open(A.script, encoding='utf-8')) if A.script else build_script()
@@ -224,8 +241,8 @@ def film_plan(name, P, texts):
             days[key] = [(a, min(max(b, a + 2.4), keep[i + 1][0] if i + 1 < len(keep) else e - s - 0.3), lab, v) for i, (a, b, lab, v) in enumerate(keep)]
             cues += [(s + a, 'year') for a, *_ in days[key]]
         if key == 'see': cues += [(s + x - 0.1, 'tick') for x in m[1:]]
-        if key in ('visit', 'next'): cues += [(s + x - 0.1, 'tick') for x in m]
-        if key in ('today', 'visit', 'next', 'end'): calm.append((s, e))
+        if key in ('visit', 'go', 'next'): cues += [(s + x - 0.1, 'tick') for x in m]
+        if key in ('today', 'visit', 'go', 'next', 'end'): calm.append((s, e))
     return {'cues': cues, 'dates': days, 'fly': fly, 'named': named, 'calm': calm}
 def plan_texts(sc): return {k_: v_ for k_, v_ in sc}
 FILM = {k_: film_plan(k_, v_, plan_texts(WIDE_SC if k_ == 'wide' else SHORT_SC)) for k_, v_ in PLANS.items()}
@@ -313,7 +330,7 @@ def slides(P, fly=None):
     """Which picture is on screen when: [(start, end, index)], running across the scenes that show pictures.
     Each photo stays 4.5-8 s and every picture gets its turn before any repeats. A new chapter opens on a new picture,
     and no picture is spent under the map."""
-    end = next((sc[1] for sc in P[0] if sc[0] in ('visit', 'next', 'end', 'cta')), P[3])
+    end = next((sc[1] for sc in P[0] if sc[0] in ('visit', 'go', 'next', 'end', 'cta')), P[3])
     stills = [m_ for m_ in PH if 'clip' not in m_]
     hold = min(5.0 if len(stills) >= 5 else 8.0, max(4.5, (end - sum(m_.get('clip', 0) for m_ in PH)) / max(1, len(stills))))
     stops = sorted([sc[1] for sc in P[0][1:] if not re.fullmatch(r'history\d+', sc[0]) and sc[1] < end] + ([fly[0]] if fly else []))
@@ -606,6 +623,39 @@ def sc_see(L, t, dur, m):
     L.credit(d); L.corner_logo(img)
     return img
 
+ROW = [('Opening hours', 'OPENING HOURS'), ('Tickets', 'TICKETS'), ('How to book', 'HOW TO BOOK'), ('How to visit', 'HOW TO VISIT'), ('Access', 'ACCESS'), ('Please note', 'PLEASE NOTE'), ('Best time to visit', 'BEST TIME'),
+       ('Time needed', 'TIME NEEDED'), ('What to wear', 'WHAT TO WEAR'), ('By road', 'BY ROAD'), ('Nearest airport', 'NEAREST AIRPORT'), ('Bus, train and taxi', 'BUS, TRAIN AND TAXI'), ('Useful tip', 'TIPS'), ('Nearby', 'NEARBY')]
+def rows(d, L, y0, key, t, m, skip=0):
+    """One card per spoken sentence, landing as it is said. When the screen is full, the page turns."""
+    f = F('Inter-SemiBold', 23 if not L.vert else 26); bottom = L.H - (156 if not L.vert else 190); pages, y = [[]], y0
+    for i, s_ in list(enumerate(TEXT.get(key) or []))[skip:]:
+        lab, val = next(((b, s_[len(a) + 2:]) for a, b in ROW if s_.startswith(a + ': ')), (None, s_))
+        lines = wrap(d, clause(val)[:1].upper() + clause(val)[1:], f, L.MAXW - 50)[:5]; h = (42 if lab else 20) + 30 * len(lines)
+        if y + h > bottom and pages[-1]: pages.append([]); y = y0
+        pages[-1].append((i, lab, lines, y, h)); y += h + 12
+    at = lambda i: (m[i] if i < len(m) else m[-1] + 1.5 * (i - len(m) + 1)) - 0.1
+    for n, pg in enumerate(pages):
+        if not pg: continue
+        off = ease((t - at(pages[n + 1][0][0]) + 0.35) / 0.35) if n + 1 < len(pages) else 0
+        for i, lab, lines, y, h in pg:
+            k = ease((t - at(i)) / 0.6) * (1 - off)
+            if k <= 0: continue
+            x = L.LX + 40 * (1 - ease((t - at(i)) / 0.6))
+            d.rounded_rectangle((x, y, x + L.MAXW, y + h), 14, fill=NAVY + (int(215 * k),)); d.rectangle((x, y + 12, x + 5, y + h - 12), fill=ACCENT + (int(255 * k),))
+            if lab: text(d, (x + 26, y + 11), lab, F('Inter-Bold', 15), ACCENT, k)
+            for j, ln in enumerate(lines): text(d, (x + 26, y + (33 if lab else 10) + j * 30), ln, f, WHITE, k)
+
+def sc_rows(key, small, big, still=True):
+    def f(L, t, dur, m):
+        if still: img = L.blur.copy() if L.blur else canvas(L.W, L.H, NAVY)
+        else: img = L.kb(t / max(dur, 1)); L.shade(img)
+        d = SD(img); a = ease((t - 0.1) / 0.6); top = int(L.H * 0.16) if L.vert else 74
+        text(d, (L.LX, top), small, F('Inter-Bold', 19), ACCENT, a); text(d, (L.LX, top + 26), big, F('InterDisplay-Black', 54), WHITE, a)
+        rows(d, L, top + 104, key, t, m, 1 if key == 'see' else 0)
+        if not still: L.credit(d)
+        L.corner_logo(img); return img
+    return f
+
 def sc_next(L, t, dur, m):
     img = L.blur.copy() if L.blur else canvas(L.W, L.H, NAVY); d = SD(img)
     a = ease((t - 0.1) / 0.6)
@@ -699,7 +749,7 @@ def sc_end(L, t, dur, m):
     if not L.vert: y = 76
     text(d, (sx, y), 'SOURCES', F('Inter-Bold', 20), ACCENT, a); y += 36
     src = ['GoSpotGuide: ' + S['name'] + ' page']
-    if S.get('wiki'): src.append('Wikipedia')
+    src += history_sources()[:6] or (['Wikipedia'] if S.get('wiki') else [])
     for ln in ((S.get('tickets') or {}).get('links') or [])[:2]: src.append(ln.get('label', ''))
     src += sorted({credit_line(p) for p in USED} - {''})[:5]
     if any(is_sharealike(p) for p in USED): src.append('Includes CC BY-SA photos (cropped); this video is shared under CC BY-SA 4.0')
@@ -713,7 +763,10 @@ def sc_end(L, t, dur, m):
     return img
 
 FN = {'intro': sc_intro, 'history': sc_history, 'today': sc_today, 'visit': sc_visit, 'see': sc_see, 'next': sc_next, 'end': sc_end, 'short': sc_short, 'cta': sc_cta}
-for _i in range(2, 7): FN[f'history{_i}'] = (lambda i: lambda L, t, dur, m: sc_history(L, t, dur, m, i - 1))(_i)
+FN.update(see=sc_rows('see', SHORT.upper()[:44], "Don't miss", False), today=sc_rows('today', 'BEFORE YOU GO', 'Opening hours' if not S.get('status') else 'The site today', False),
+          visit=sc_rows('visit', 'PLAN YOUR VISIT', 'Tickets and tips'), go=sc_rows('go', 'PLAN YOUR VISIT', 'Getting there'), next=sc_rows('next', 'BEFORE YOU GO', 'Tips and nearby'),
+          faith=lambda L, t, dur, m: sc_history(L, t, dur, m, 0, 'IN ISLAMIC TRADITION'))
+for _i in range(2, 60): FN[f'history{_i}'] = (lambda i: lambda L, t, dur, m: sc_history(L, t, dur, m, i - 1))(_i)
 
 OTHERS = [x['coords'] for x in data['spots'] if x['id'] != A.spot and x.get('coords')]
 def where_lines():
@@ -786,9 +839,9 @@ for name, (sc_, subs_, audio_, total_) in PLANS.items():
     write_srt(subs_, OUT / ('subtitles.srt' if name == 'wide' else 'subtitles-short.srt'))
 CREDITS = list(dict.fromkeys(' '.join(x for x in (credit_line(p), p.get('page'), licence_url(p.get('license'))) if x) for p in USED if credit_line(p)))
 scenes = (PLANS.get('wide') or PLANS['short'])[0]
-LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today', 'see': "Don't miss", 'visit': 'Plan your visit', 'next': 'Tip and nearby places', 'end': 'Sources'}
+LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today' if S.get('status') else 'Opening hours', 'see': "Don't miss", 'visit': 'Tickets and tips', 'go': 'Getting there', 'faith': 'In Islamic tradition', 'next': 'Tips and nearby places', 'end': 'Sources'}
 reg = REGIONS.get(S.get('region'), {}).get('name', '')
-SRC = ['GoSpotGuide (' + URL + ')'] + (['Wikipedia'] if S.get('wiki') else []) + [l.get('label', '') for l in ((S.get('tickets') or {}).get('links') or [])[:2]] + CREDITS
+SRC = ['GoSpotGuide (' + URL + ')'] + (history_sources() or (['Wikipedia'] if S.get('wiki') else [])) + [l.get('label', '') for l in ((S.get('tickets') or {}).get('links') or [])[:2]] + CREDITS
 yt = publish.spot(OUT, S, REGIONS, URL, [(sc[1], LAB[sc[0]]) for sc in scenes if sc[0] in LAB], (PLANS.get('wide') or PLANS['short'])[3], SRC,
                   SA_NOTICE if any(is_sharealike(p) for p in USED) else '')
 print('title:', yt['title'], '| tags', len(yt['tags']))
