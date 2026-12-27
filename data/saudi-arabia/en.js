@@ -630,7 +630,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Part of the 800 km Tuwaiq escarpment, the "Edge of the World" is a dramatic set of cliffs dropping some 300 m to an ancient seabed plain. On clear days the horizon seems endless — hence the name.',
         'Hikers can walk along the clifftops and down to Acacia Valley, an ancient caravan route below.'
       ],
-      history: ['The escarpment is made of limestone laid down in a shallow sea about 150 million years ago. The valley below was used by trade caravans crossing Najd.'],
+      history: [
+        'About 160 million years ago the eastern half of Arabia lay under a sea that geologists call the Paleo-Tethys. Its deposits became limestone. You can still find sea fossils on the way to the cliffs. Please leave them where they are.',
+        'When the Red Sea opened far in the west, the Arabian plate was pushed to the north-east and tilted. So the Tuwaiq escarpment rose, some 800 kilometres long: steep in the west, gently falling in the east. Layers of the same age hold large oil reservoirs in the east of the country.',
+        'A caravan route ran through the plain below. The English name is young: foreign residents of Riyadh came upon the place a few decades ago, and it became known as the Edge of the World. The old name is Jabal Fihrayn.'
+      ],
       religious: null,
       highlights: ['Clifftop sunset', 'Acacia Valley hike', 'Camping under the stars (with tour operators)'],
       hours: { summary: 'Usually open daily from morning until sunset', details: ['The access gate may close in summer heat, after rain, or at night'], note: 'Access rules change; check before you go.' },
@@ -1671,7 +1675,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       muslimSite: true, coords: [24.3736, 39.5816],
       tagline: 'The mountain marking the southern boundary of Madinah\'s sacred precinct (Haram).',
       overview: ['Mount Ayr, about 7–8 km south-west of the Prophet\'s Mosque, is Madinah\'s second-largest mountain after Uhud, rising to roughly 900–950 m. The Miqat of Dhul Hulayfah (Abyar Ali) sits at its foot.'],
-      history: ['A hadith describes the sanctified area of Madinah as lying between Mount Ayr and Mount Thawr (to the north); Shia sources instead describe the boundary as running between Ayr and Mount Wa\'ir. Crossing beyond Ayr marks leaving Madinah\'s sacred territory.'],
+      history: [
+        'Ali ibn Abi Talib had a sheet on which he had written down words of the Prophet ﷺ. From the pulpit he read out: Madinah is a sanctuary between Ayr and Thawr. Inside this border no game may be hunted and no tree cut, and nobody may be wronged there.',
+        'Ayr is the border in the south, about 8.5 kilometres from the Prophet\'s Mosque; Thawr, a small hill behind Uhud, is the border in the north. In the east and west the black lava fields close the sanctuary. The state has marked the line with towers shaped like a mihrab.',
+        'A hadith describes the sanctified area of Madinah as lying between Mount Ayr and Mount Thawr (to the north); Shia sources instead describe the boundary as running between Ayr and Mount Wa\'ir. Crossing beyond Ayr marks leaving Madinah\'s sacred territory.'
+      ],
       religious: ['Marks the Haram boundary of Madinah, paired with Mount Thawr to the north.'],
       highlights: ['Haram boundary landmark', 'Near Miqat Dhul Hulayfah'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -3219,7 +3227,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [28.7717, 35.8465], 
       tagline: 'Sandstone towers and red sand — Arabia\'s answer to Wadi Rum.',
       overview: ['The Hisma is a vast sandstone plateau of towers, arches and canyons stretching from Tabuk towards Jordan\'s Wadi Rum, with ancient rock art and inscriptions.'],
-      history: ['Nabataean and Thamudic inscriptions are found throughout the area, which lay on ancient caravan routes.'],
+      history: [
+        'The sandstone of the Hisma is about 500 million years old. Wind and water have cut it into towers and walls, and the same landscape continues across the border as Wadi Rum in Jordan.',
+        'The land has even given its name to a script. In the centuries around the beginning of our era, when the Nabataean kings ruled in Petra, the nomads of this desert wrote short messages on the rocks in Hismaic. Scholars called it Thamudic, until Fred Winnett set it apart in 1937 as a group of its own.',
+        'Caravans passed here, and later Muslims also left their mark: Kufic inscriptions go back to the first decades of Islam.'
+      ],
       religious: null,
       highlights: ['Rock arches', 'Rock art', 'Desert camping'],
       hours: { summary: 'Open at all times', details: [], note: 'Remote area — go with a guide.' },
@@ -4192,7 +4204,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.5564, 39.1846],
       tagline: 'Saudi Arabia\'s first museum dedicated entirely to Islamic art.',
       overview: ['The House of Islamic Arts, in the Jeddah Park development, is Saudi Arabia\'s first museum built specifically for Islamic art. Its galleries display more than 1,000 artefacts from across the Muslim world, covering ceramics and glass, metalwork, coins, Qur\'anic manuscripts, textiles and cross-cultural exchange.'],
-      history: ['Opened as part of a wave of new Saudi museums dedicated to specific collecting themes, bringing together Islamic-art holdings that previously had no dedicated home in Jeddah.'],
+      history: [
+        'The museum grew out of a family\'s passion. About 2015 Anas Serafi began to collect works of Islamic art. His father, the businessman Saleh bin Hamza Serafi, founded the museum, and in the early 2020s it opened its doors.',
+        'Its more than 1,000 pieces cover fifteen centuries and come from China and India as well as from Morocco and Andalusia. One gallery tells the story of trade with 500 coins, beginning with the time of the Prophet ﷺ. Among the textiles are coverings of the Kaaba.',
+        'In April 2022 a second museum founded by Anas Serafi opened in the same complex, the Al-Makkatain Museum, on the history of Makkah and Madinah in pictures.'
+      ],
       religious: ['Several galleries focus on Qur\'anic manuscripts and calligraphy, tracing styles and production across centuries of Islamic history.'],
       highlights: ['Qur\'anic manuscripts and calligraphy', 'Ceramics, glass and metalwork', 'Historic coins', 'Textiles and cross-cultural artefacts'],
       hours: { summary: 'Check current museum hours', details: [], note: 'A recently opened museum — hours and ticketing may still be settling.' },
@@ -5779,7 +5795,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [24.6132, 51.4110],
       tagline: 'A historic Gulf inlet of pearl divers and desert tribes, on the Saudi-Qatar border.',
       overview: ['Khor Al-Udayd (the "Inland Sea") is a historic sea inlet straddling the Saudi-Qatar border, once a centre for pearl divers, ship repairers and the settlements and forts of Arab tribes including the Bani Yas and Bani Hammad. The inlet\'s southern end and its ancient ruins lie within Saudi Arabia\'s Al-Udayd governorate. Clustered around its southern approach are three related historic landmarks: Bi\'r al-\'Udayd (the Al-Udayd Well), an ancient well that was historically the main water source for desert caravans and coastal settlements, with documented archaeological remains nearby; Ras Abu Qamis, a historic headland marking the inlet\'s southern entrance, important for maritime navigation and marking the coastal frontier; and Jabal Al-Udayd, a rocky hill range to the south that served historically as a natural landmark for sailors and desert travellers, noted in 19th-century regional maritime surveys.'],
-      history: ['Khor Al-Udayd\'s long use by pearling communities and desert tribes reflects the pre-oil economy of this remote stretch of Gulf coastline. The well, headland and hill range around its southern end formed a linked set of landmarks and resources that supported both maritime and desert travel through the area for generations.'],
+      history: [
+        'In the 19th century people of the Qubaisat, a part of the Bani Yas, left Abu Dhabi three times and settled at this inlet. The first settlement began in 1835 and ended after a few years. The last one, led by Buti ibn Khadim, began in 1869 and was given up in 1880. A British handbook of 1908 still describes its towers and the blockhouses at the wells.',
+        'For a long time it was not settled to whom the lonely coast belonged. The present borders in this area go back above all to the agreements of the 20th century, among them the Treaty of Jeddah of 1974.',
+        'Khor Al-Udayd\'s long use by pearling communities and desert tribes reflects the pre-oil economy of this remote stretch of Gulf coastline. The well, headland and hill range around its southern end formed a linked set of landmarks and resources that supported both maritime and desert travel through the area for generations.'
+      ],
       religious: null,
       highlights: ['Historic Gulf inlet on the Saudi-Qatar border', 'Bi\'r al-\'Udayd ancient well and archaeological remains', 'Ras Abu Qamis headland', 'Jabal Al-Udayd rocky hill range', 'Former pearling and tribal settlement area'],
       hours: { summary: 'Open-air natural and heritage area, check current access', details: [], note: 'This is a remote border area — plan carefully and carry identification.' },
@@ -6351,7 +6371,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.1786, 43.985],
       tagline: 'The longest valley in the Arabian Peninsula, running through the heart of Qassim.',
       overview: ['Wadi Al-Rummah is the longest valley in Saudi Arabia and the Arabian Peninsula, commonly cited at around 600 km, running from near Madinah through Qassim (where part of its course is called Wadi Al-Qassim) into the Dahna desert. It divides Al-Qassim Province and, after heavy rain, turns green with vegetation and pooling water.'],
-      history: ['Floods rarely but dramatically — geological studies suggest the valley flows at full capacity only about three times per century; its last major flood was in 2008.'],
+      history: [
+        'Once a real river flowed here. Geologists wondered for a long time how pebbles of granite and basalt had come to Kuwait, about a thousand kilometres from the mountains of the Hijaz. In the 1990s Farouk El-Baz of Boston University found the answer on satellite pictures: the old bed runs from near Madinah through Qassim, disappears under the sand and comes out again as Wadi Al-Batin.',
+        'When the climate became dry, dunes cut the river into pieces. Some scholars have even connected it with the river Pishon of the Bible, but that is only a guess.',
+        'Great floods were remembered for generations: in 1818 the valley is said to have flowed for forty days, in 1838 for twenty-two, and in 1987 and 2008 for seventeen. Water ran again in 2018.'
+      ],
       religious: null,
       highlights: ['Longest valley on the Arabian Peninsula', 'Seasonal greenery after rain', 'Runs past Buraidah, Unaizah and Riyadh Al-Khabra'],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'Best seen shortly after rain; normally dry.' },
@@ -7624,7 +7648,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Baqaa Governorate holds two notable waypoints of Darb Zubaydah, the Abbasid-era pilgrimage and trade road linking Kufa in Iraq to Makkah. Zarud was a historic watering stop with wells used by caravans and pilgrims, and functioned as an Abbasid-period resting place along the route.',
         'Al-Ajfar is a richer complex nearby, preserving an Abbasid-era reservoir, roughly 5 km of stone-paved road (rasif) built to ease the pilgrims\' passage through difficult terrain, and the ruins of a protective fort.'
       ],
-      history: ['Both sites date to the Abbasid Caliphate\'s large-scale investment in the Hajj road infrastructure, the same programme associated with Queen Zubaydah, wife of Caliph Harun al-Rashid, whose name the route carries. Engineering such as the Al-Ajfar paved track reflects the deliberate effort to make the desert crossing safer and faster for pilgrims from Iraq.'],
+      history: [
+        'The road from Kufa to Makkah was some 1,400 kilometres long and had 27 main stations and 27 smaller ones. Al-Ajfar was more than a watering place: it was a small town where pilgrims and traders met.',
+        'A gold coin found at Al-Ajfar shows how busy it was. It was struck in 162 AH (778), in the time of the caliph al-Mahdi, the father of Harun al-Rashid. The Heritage Commission made the find public.',
+        'Both sites date to the Abbasid Caliphate\'s large-scale investment in the Hajj road infrastructure, the same programme associated with Queen Zubaydah, wife of Caliph Harun al-Rashid, whose name the route carries. Engineering such as the Al-Ajfar paved track reflects the deliberate effort to make the desert crossing safer and faster for pilgrims from Iraq.'
+      ],
       religious: ['Both stations served Hajj pilgrims travelling from Iraq towards Makkah, part of the same charitable road-building tradition documented at Fayd and other Darb Zubaydah stations in Hail Province.'],
       highlights: ['Zarud historic wells', 'Al-Ajfar Abbasid reservoir', '~5 km stone-paved pilgrim road (rasif)', 'Al-Ajfar fort ruins'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -10315,6 +10343,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Al-Khurmah\'s location on the disputed frontier between the Najd-based Al Saud and the Hijaz-based Hashemite rulers made it strategically important in the early 20th century, and the historic market reflects the town\'s older role as a meeting point of trade routes well before that conflict.',
+        'In 1918 the emir of the town, Sharif Khalid ibn Luwayy, broke with King Hussein in Makkah and went over to Ibn Saud. Hussein sent troops that summer, but they could not take the oasis. In May 1919 his son Abdullah marched against Al-Khurmah with an army; at Turubah it was surprised and defeated. This decided to whom the town belonged, and it opened the way to the later union of Najd and the Hijaz.',
         'The market\'s centuries of use as a rest stop for Hajj caravans connects it to the broader network of waystations that supported pilgrim traffic across pre-modern Arabia.'
       ],
       highlights: ['Centuries-old trading post market', 'Historic crossing point between Najd and the Hijaz', 'Traditional rest stop for Hajj caravans'],
@@ -10652,7 +10681,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Qiddiya is a planned entertainment city being built in a dramatic escarpment landscape south-west of Riyadh. Its first major opening, Six Flags Qiddiya City, is Six Flags\' first destination outside North America and one of the largest theme parks in the Middle East.',
         'The park has 28 rides and attractions across six themed areas. Its headline ride, Falcon\'s Flight, is billed as the world\'s tallest, fastest and longest roller coaster. A separate water park, Aquarabia, opened nearby on 23 April 2026.'
       ],
-      history: ['Qiddiya was announced in 2017 as a Vision 2030 giga-project built around sport, culture and entertainment. Six Flags Qiddiya City opened on 31 December 2025 as its first completed theme park.'],
+      history: [
+        'The plan was announced on 7 April 2017, and on 28 April 2018 King Salman laid the foundation stone below the cliffs of Tuwaiq. The idea was that Saudis should find at home the entertainment for which many had travelled abroad.',
+        'The opening was first planned for 2022 or 2023. Building of the theme park began at the end of 2021, and it opened on 31 December 2025, the first Six Flags park outside North America.',
+        'Its roller coaster Falcons Flight is 195 metres high and 4,250 metres long and reaches 250 km an hour: at its opening it was the highest, longest and fastest in the world.'
+      ],
       religious: null,
       highlights: ['Falcon\'s Flight roller coaster', 'Six themed areas and 28 rides', 'Aquarabia water park nearby', 'Escarpment desert setting', 'Family and thrill zones'],
       hours: { summary: 'Listed from 10 October 2026: Sat 12:00 PM – midnight; Wed – Fri and Sun 4:00 PM – midnight; closed Mon and Tue', details: ['Hours change with the season and holidays — check the official park calendar before booking', 'Some headline rides may be limited on opening days while testing continues'], note: 'Qiddiya City is still under construction — more venues are planned over several years.' },
@@ -11078,6 +11111,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'In the 1930s and 1940s King Abdulaziz developed Al-Kharj into the country\'s first mechanised farming scheme, drawing on the deep natural wells that had watered the oasis for centuries.',
+        'Engineers of the oil company put pumps on the deep springs, and wheat and alfalfa grew on wide fields. In 1942 an American mission under Karl Twitchell visited the country, and later American farmers worked at Al-Kharj together with Saudis on some 2,000 acres. The King was so pleased that he asked for a longer stay.',
+        'The mission went home in June 1946, and the oil company carried on the work. The price was that the ground water was used up in the following decades.',
         'The town remains one of Saudi Arabia\'s main agricultural centres.'
       ],
       religious: null,
@@ -11809,8 +11844,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'South-west of town, the area of Al-Dakhul and Hawmal is named in the opening lines of Imru\' al-Qais\'s Mu\'allaqah — the most famous of the seven pre-Islamic "Suspended Odes" — making this corner of Al-Quway\'iyah a real-world setting for one of classical Arabic literature\'s best-known poems.',
       ],
       history: [
+        'The poet was a prince. His family ruled the kingdom of Kinda in Najd, and his father Hujr was one of its last kings. The son loved hunting, wine and verses more than duty, and his father sent him away.',
+        'Then the tribe of Asad killed Hujr, and the wanderer became an avenger. He looked for allies everywhere, left his armour with al-Samaw\'al in Tayma and travelled as far as the emperor Justinian. According to the tradition he died on the way home in Ankara, about 540 to 565, poisoned by a robe that the emperor had sent him. Historians doubt this story.',
         'The Mu\'allaqat were a set of outstanding pre-Islamic Arabic poems said to have been displayed ceremonially, and Imru\' al-Qais\'s ode — opening with a call to stop and weep over the traces of a departed beloved at Al-Dakhul and Hawmal — is the most celebrated of them.',
-        'That these places are identifiable on the modern map gives visitors with an interest in classical Arabic literature a rare chance to stand in a landscape named in verse more than 1,400 years ago.',
+        'That these places are identifiable on the modern map gives visitors with an interest in classical Arabic literature a rare chance to stand in a landscape named in verse more than 1,400 years ago.'
       ],
       religious: null,
       highlights: ['Jabal Sabha / Yadhbul, the Riyadh region\'s highest peak', 'The Al-Dakhul and Hawmal plain, named in Imru\' al-Qais\'s Mu\'allaqah', 'A tangible setting for classical pre-Islamic Arabic poetry'],
@@ -11830,7 +11867,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The Al-Amar mine, south of Al-Quway\'iyah, has long been worked for gold, copper and zinc, and remains a site of both historical and modern industrial significance in the mineral-rich Arabian Shield.',
       ],
       history: [
-        'Central Arabia\'s mineral belt has been mined for precious and base metals since antiquity, and Al-Amar is one of the sites where that ancient mining tradition continued into modern, mechanised extraction.',
+        'When geologists examined the hill, they found wide old workings on it: people had dug here for metal long before. The ore lies in old volcanic rock at the eastern edge of the Arabian Shield.',
+        'Studies from 1986 on confirmed the deposit. The state company Ma\'aden received the mining lease in 1997, invested about 250 million riyals from 2006 on, and began commercial production in 2008. Miners work deep under the ground here.',
+        'Up to the end of 2021 the mine gave about 580,000 ounces of gold, together with silver, copper and zinc. It is a working mine and not open for casual visits.'
       ],
       religious: null,
       highlights: ['Historic and modern gold, copper and zinc mining', 'A working example of Arabian Shield mineral extraction', 'Part of a deep regional mining tradition'],
@@ -12171,8 +12210,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Beyond its wildlife value, the reserve is remarkably rich in archaeology, with more than 420 recorded archaeological sites scattered across its canyons and plateaus — rock art, inscriptions and ancient settlement traces among them.',
       ],
       history: [
-        'The Tuwaiq escarpment\'s canyons and water sources have drawn human activity for millennia, which is reflected in the sheer density of archaeological sites found within the reserve\'s boundaries.',
-        'Nubian ibex populations across Arabia have faced pressure from hunting and habitat loss, making protected reserves like this one important to the species\' survival on the peninsula.',
+        'Once ibex climbed along the whole Tuwaiq escarpment. Then hunters came with cars and automatic weapons. By the middle of the 1980s only small groups of fewer than a hundred animals were left.',
+        'In 1988, under King Fahd, the canyons were placed under protection. The animals were so rarely seen that a researcher who worked here needed two years before he saw them again.',
+        'The protection had success. In October 2024 the reserve was the first in Saudi Arabia to be taken into the Green List of the International Union for Conservation of Nature. Gazelles and wolves live here too.',
+        'The Tuwaiq escarpment\'s canyons and water sources have drawn human activity for millennia, which is reflected in the sheer density of archaeological sites found within the reserve\'s boundaries.'
       ],
       religious: null,
       highlights: ['2,369 km² of protected Tuwaiq escarpment', 'Nubian ibex habitat', 'More than 420 recorded archaeological sites', 'Canyon and plateau scenery'],
@@ -14441,6 +14482,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The castle has an internal spring and two water reservoirs; the station, about 610 km along the line, sits right beside it.'
       ],
       history: [
+        'The geographer Yaqut named the place in the 13th century as a stop between Syria and Madinah. In Mamluk times there were only two shallow wells and no building.',
+        'In 1559 Sultan Suleiman the Magnificent ordered forts at Qatranah, Ma\'an and Dhat Al-Hajj, so that the caravan from Damascus would find water and protection. The work here was finished in 1563. The fort is about twenty metres square, with rooms on three floors around a court and a water basin. It is well preserved.',
         'The castle was built under Sultan Suleiman the Magnificent to guard and water Damascus–Madinah pilgrim caravans; the Hejaz Railway station was added here in 1906–1908 when the line was extended south from Damascus, reusing the site\'s existing water supply.'
       ],
       religious: [
@@ -14467,6 +14510,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Akhdar Castle, built in 938H (1532 CE) and repaired in 1080H, guarded a caravan-rest point on the Levant Hajj road. When the Hejaz Railway reached the same spot in the early 1900s, engineers added both a station (at the 757 km point) and a tunnel cut through the hillside — Al-Bughaz Tunnel — to carry the line through.'
       ],
       history: [
+        'The Syrian road was already used by merchants from Makkah before Islam. After the Ottomans had become protectors of the holy cities in 1517, Sultan Suleiman began to build on it. The very first Ottoman fort of the whole road was set up here in 1531; the others followed from 1559 on.',
+        'Such forts guarded above all the water. The caravan came through once on the way to Makkah and once on the way home.',
         'The castle, station and tunnel together illustrate how the 20th-century railway was engineered directly onto the older Ottoman pilgrim road, reusing its waypoints and, where the terrain demanded it, cutting new rock tunnels like this one.'
       ],
       religious: [
@@ -14494,7 +14539,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The three features together span four centuries of Hajj-route infrastructure at a single waypoint: an Ayyubid reservoir, an Ottoman fort, and an Ottoman-era railway station.'
       ],
       history: [
-        'Birkat Al-Muazzam (1214 CE) predates the castle by over 400 years and is named after its Ayyubid builder, Al-Mu\'azzam Isa, nephew of Saladin. The castle (1622 CE) and station (1906–1908) were both built to serve the same caravan and, later, rail route.'
+        'Birkat Al-Muazzam (1214 CE) predates the castle by over 400 years and is named after its Ayyubid builder, Al-Mu\'azzam Isa, nephew of Saladin. The castle (1622 CE) and station (1906–1908) were both built to serve the same caravan and, later, rail route.',
+        'The castle was built in the time of Sultan Osman II, who ruled from 1618 to 1622. Stones with writing in the walls name the builder and carry the words \'There is no god but God\'. Lines of Turkish verse keep the year of building.',
+        'It lies between Tabuk and AlUla, and guarded an important source of water on the overland road. Rain water in the great basin was a great help to the pilgrims.'
       ],
       religious: [
         'All three structures existed to water and protect Hajj pilgrims travelling the Damascus–Madinah road.'
@@ -14700,16 +14747,18 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [27.6000, 38.5700],
       tagline: 'A scatter of ancient ruins and prehistoric finds surrounding the Tayma oasis.',
       overview: [
-        'Beyond the Tayma oasis\'s famous Haddaj Well and ancient wall, the surrounding desert holds a dense scatter of smaller archaeological sites. Jebel Ghunaim preserves temple ruins and inscriptions in Taymanitic, Aramaic and Nabataean scripts. Rujum Sa\'sa\' is a group of stone burial cairns and a settlement area dated to the third millennium BCE. Al-Sina\'iyyah is an 8,800 m² archaeological field with underground tombs and stone circles. Tal Al-Hadiqah is a pre-Islamic-era settlement mound. The ancient Al-Wusta Lake site has yielded human bones around 120,000 years old and elephant fossils roughly 500,000 years old, making it one of the most significant prehistoric discovery sites in the wider region. A separate pharaonic connection is found nearby at Al-Zaydaniyah, where a hieroglyphic inscription naming the Egyptian pharaoh Ramesses III (12th century BCE) was found — the first Egyptian hieroglyphic inscription discovered in Saudi Arabia, evidence of long-distance pharaonic-era contact reaching this far into Arabia.'
+        'Beyond the Tayma oasis\'s famous Haddaj Well and ancient wall, the surrounding desert holds a dense scatter of smaller archaeological sites. Jebel Ghunaim preserves temple ruins and inscriptions in Taymanitic, Aramaic and Nabataean scripts. Rujum Sa\'sa\' is a group of stone burial cairns and a settlement area dated to the third millennium BCE. Al-Sina\'iyyah is an 8,800 m² archaeological field with underground tombs and stone circles. Tal Al-Hadiqah is a pre-Islamic-era settlement mound. The ancient Al-Wusta Lake site has yielded a human finger bone 85,000 to 90,000 years old and elephant fossils roughly 500,000 years old, making it one of the most significant prehistoric discovery sites in the wider region. A separate pharaonic connection is found nearby at Al-Zaydaniyah, where a hieroglyphic inscription naming the Egyptian pharaoh Ramesses III (12th century BCE) was found — the first Egyptian hieroglyphic inscription discovered in Saudi Arabia, evidence of long-distance pharaonic-era contact reaching this far into Arabia.'
       ],
       history: [
+        'On 20 January 2016 the researcher Iyad Zalmout saw a small bone lying on the ground at Al-Wusta in the Nefud desert. That evening the team compared it with pictures in their camp at Tayma: it was a human finger. Tests showed that it belonged to Homo sapiens and was 85,000 to 90,000 years old. No older bone of our species that was dated directly was then known outside Africa and the Levant.',
+        'At that time there was a freshwater lake in the middle of grassland. Hippopotamus lived in it, and people left many stone tools on its shore.',
         'These sites, taken together, show that the Tayma area was occupied and significant from deep prehistory (the Al-Wusta Lake finds) through the Bronze Age (Rujum Sa\'sa\') and into the historic Aramaic and Nabataean periods (Jebel Ghunaim), with the Ramesses III inscription pointing to contact with pharaonic Egypt centuries before Tayma\'s better-known Babylonian-era prominence under Nabonidus.'
       ],
       religious: null,
       highlights: [
         'Jebel Ghunaim — temple ruins and multi-script inscriptions',
         'Rujum Sa\'sa\' — 3rd-millennium-BCE burial cairns',
-        'Al-Wusta Lake — c. 120,000-year-old human remains and 500,000-year-old elephant fossils',
+        'Al-Wusta Lake — 85,000 to 90,000-year-old human finger bone and 500,000-year-old elephant fossils',
         'Al-Zaydaniyah — a 12th-century-BCE Ramesses III hieroglyphic inscription'
       ],
       hours: { summary: 'Open area — daylight visits', details: [], note: 'Several sites are fenced and protected; view from outside and do not disturb material.' },
@@ -16041,7 +16090,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.24363, 44.46286],
       tagline: 'A dense rock-art mountain and a major inscription site within the UNESCO Hima cultural area.',
       overview: ['Jabal Saidah is part of the UNESCO-listed Hima cultural area, carrying a dense concentration of rock art alongside prehistoric stone tools found at the site. Nearby, \'An Jamal is one of the Hima zone\'s key inscription sites, with carvings of hunting scenes, camels and ancient script layered across the rock.'],
-      history: ['Both sites form part of the broader Hima Cultural Area inscribed by UNESCO in 2021, which documents thousands of years of travel, trade and daily life along the ancient routes crossing the Najran region.'],
+      history: [
+        'Saidah is a single hill, only about twenty metres high, near the wells of Hima. Whoever waited here for water had time to write: a large inscription stands high on the cliff, and 43 smaller ones have been counted, in Thamudic and in the script of South Arabia. Old stone tombs lie on the top.',
+        '\'An Jamal was, according to the UNESCO papers, the first of these sites to be found and protected. Its panels show a large, dark camel, great cattle and hunters.',
+        'The outside world heard of the rock art of Hima through a journey in 1951 and 1952. With the support of King Abdulaziz, the traveller Philby, the Belgian scholar Gonzague Ryckmans, Jacques Ryckmans and Philippe Lippens travelled from Jeddah by way of Najran to Riyadh and recorded inscriptions.',
+        'Both sites form part of the broader Hima Cultural Area inscribed by UNESCO in 2021, which documents thousands of years of travel, trade and daily life along the ancient routes crossing the Najran region.'
+      ],
       religious: null,
       highlights: ['Dense rock-art panels', 'Prehistoric stone tools (Jabal Saidah)', 'Hunting, camel and script carvings (\'An Jamal)', 'Part of the UNESCO Hima Cultural Area'],
       hours: { summary: 'Daylight hours', details: [], note: 'Part of a protected UNESCO site — do not touch or trace the carvings.' },
@@ -16542,7 +16596,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.8200, 39.8800],
       tagline: 'One of pre-Islamic Arabia\'s most important seasonal trade fairs.',
       overview: ['The historical market of Dumat al-Jandal was one of the most prominent seasonal trade fairs of pre-Islamic Arabia, drawing merchants and tribes from across the peninsula and beyond to trade goods along the caravan routes that converged on this strategically placed oasis town.'],
-      history: ['Pre-Islamic Arabia held a recognised calendar of seasonal markets — among them Ukaz near Taif and Dumat al-Jandal\'s own fair — which combined trade with poetry recitals, tribal gatherings and diplomacy; Dumat al-Jandal\'s position on the routes linking Arabia to Iraq and the Levant made its market one of the more consequential of these gatherings, reinforcing the town\'s long-standing role as a commercial crossroads.'],
+      history: [
+        'The year of the old Arab fairs had a fixed order, and merchants moved from one to the next. The market of Dumat al-Jandal was held in the first half of Rabi\' al-Awwal. People came from Iraq, Syria and all over Arabia.',
+        'It was known for a strange way of selling: the bargain was made by throwing a pebble. Islam later forbade such sales because of their uncertainty.',
+        'Pre-Islamic Arabia held a recognised calendar of seasonal markets — among them Ukaz near Taif and Dumat al-Jandal\'s own fair — which combined trade with poetry recitals, tribal gatherings and diplomacy; Dumat al-Jandal\'s position on the routes linking Arabia to Iraq and the Levant made its market one of the more consequential of these gatherings, reinforcing the town\'s long-standing role as a commercial crossroads.',
+        'In 630 Khalid ibn al-Walid took the town, where Ukaydir ruled. In later centuries the oasis slowly lost its place as a great crossroads. The old market was pulled down in modern times.'
+      ],
       religious: null,
       highlights: ['Pre-Islamic seasonal trade-fair site', 'Historic caravan-route crossroads location'],
       hours: { summary: 'Daytime (historic site, not an active market)', details: [], note: '' },
