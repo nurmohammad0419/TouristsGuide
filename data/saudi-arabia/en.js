@@ -3604,6 +3604,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The pool dates to the Abbasid development of Darb Zubaydah in the 8th–9th centuries CE, when the road was equipped with a dense chain of reservoirs roughly a day\'s travel apart so caravans never went far without water.',
+        'The builders thought of clean water too. A canal led the rain through a filter before it reached the pool, whose walls were plastered so that nothing leaked away. A staircase went down to the water.',
         'Its circular form and substantial diameter place it among the larger engineered reservoirs recorded along the Rafha stretch of the route, alongside Zubala and Birkat Al-Ashar.'
       ],
       religious: ['Like the other Darb Zubaydah stations, Al-Thulaimah existed to serve Hajj pilgrims; it is part of the charitable infrastructure associated with Zubaydah bint Ja\'far, wife of Caliph Harun al-Rashid.'],
@@ -3622,7 +3623,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Shahuf Station preserves the stone foundations of eleven separate architectural units together with a circular reservoir (Birkat Al-Shahuf), making it one of the more substantial waystation complexes surveyed along the Rafha section of Darb Zubaydah.',
         'The layout — multiple small buildings clustered around a shared water source — reflects how these stations functioned as complete rest stops, with lodging, storage and animal-watering areas rather than a single structure.'
       ],
-      history: ['Like the neighbouring stations of Zubala and Al-Thulaimah, Al-Shahuf was built up during the Abbasid-era expansion of Darb Zubaydah to guarantee water and shelter for Hajj caravans at roughly day-long intervals along the Kufa–Makkah road.'],
+      history: [
+        'The Shahuf valley cuts the station in two. Pilgrims went down to the water of the round pool by a double row of steps. Close by stood a house of three rooms and a large building with two rows of rooms.',
+        'The place is also known as Al-Rudum.',
+        'Like the neighbouring stations of Zubala and Al-Thulaimah, Al-Shahuf was built up during the Abbasid-era expansion of Darb Zubaydah to guarantee water and shelter for Hajj caravans at roughly day-long intervals along the Kufa–Makkah road.'
+      ],
       religious: ['Part of the same pilgrim infrastructure endowed through Zubaydah bint Ja\'far\'s charitable works for travelers performing Hajj.'],
       highlights: ['Eleven recorded architectural units', 'Circular reservoir (Birkat Al-Shahuf)'],
       hours: { summary: 'Daytime', details: [], note: 'Remote desert site, no facilities.' },
@@ -3812,7 +3817,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Wadi Arar preserves a long sequence of human activity, from Stone Age stone circles and tombs through to the Islamic period, concentrated along the valley that gives Arar its name.',
         'Around 200 Safaitic and Thamudic inscriptions — pre-Islamic North Arabian scripts used by nomadic tribes — have been documented here, making the wadi one of the richer open-air epigraphic sites in the Northern Borders Province, alongside the related finds at Wadi Badnah nearby.'
       ],
-      history: ['Safaitic and Thamudic inscriptions date broadly from the 1st millennium BCE into the early centuries CE and were carved by nomadic Arabian tribes recording names, prayers, and records of daily life and herding — these inscriptions, along with the stone circles and tombs, are now a key source for understanding pre-Islamic society in northern Arabia.'],
+      history: [
+        'The oldest traces lie on a hilltop about 66 kilometres to the north-east: stone buildings and tools from around 5500 BCE. On another high hill two stone circles cut into each other, with stones standing upright. They may belong to the Iron Age.',
+        'Safaitic and Thamudic inscriptions date broadly from the 1st millennium BCE into the early centuries CE and were carved by nomadic Arabian tribes recording names, prayers, and records of daily life and herding — these inscriptions, along with the stone circles and tombs, are now a key source for understanding pre-Islamic society in northern Arabia.'
+      ],
       religious: null,
       highlights: ['Stone circles and tombs', '~200 Safaitic-Thamudic inscriptions', 'Stone Age to Islamic-era finds'],
       hours: { summary: 'Daytime', details: [], note: 'Open desert site, no facilities.' },
@@ -3826,7 +3834,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [30.983628, 40.999335],
       tagline: 'Stone structures and burial remains dated to roughly 5500 BCE.',
       overview: ['Wadi Badnah has yielded stone structures and burial remains dated to around 5,500 BCE, placing some of the finds among the oldest documented archaeological evidence in the Northern Borders Province — well predating the Thamudic and Safaitic inscriptions found nearby in Wadi Arar.'],
-      history: ['Finds of this age fall within the Neolithic period in Arabia, when increasingly settled and pastoral communities left durable stone structures across the peninsula\'s wadis; Badnah\'s evidence contributes to the broader regional picture of prehistoric northern Arabian life.'],
+      history: [
+        'Around the valley people laid circles of stone on the high ground, in one place a ring of white stones beside a group of black ones.',
+        'Much later people came by and wrote on the rocks. West of Badnah twelve stones carry Safaitic texts, and there are eleven more inscriptions from the time before Islam.',
+        'Finds of this age fall within the Neolithic period in Arabia, when increasingly settled and pastoral communities left durable stone structures across the peninsula\'s wadis; Badnah\'s evidence contributes to the broader regional picture of prehistoric northern Arabian life.'
+      ],
       religious: null,
       highlights: ['Stone structures (c. 5500 BCE)', 'Burial remains'],
       hours: { summary: 'Daytime', details: [], note: 'Open desert site, no facilities.' },
@@ -3913,7 +3925,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Qasr Duqrah is a ruined fort-palace built of dark volcanic (basalt) stone, with finds and construction style placing its earliest phases in the Roman/Ghassanid period and continued use into the Umayyad era (7th–8th centuries CE) — a long occupation span that reflects the strategic value of this part of the northern desert across several successive powers.',
         'Alongside the fortified structure, archaeologists have recorded a rainwater harvesting cistern, underscoring how water management was as important to the site\'s builders as defense.'
       ],
-      history: ['The Ghassanids were a Christian Arab client kingdom allied with the Byzantine Empire that controlled much of the Syrian and northern Arabian frontier before the Islamic conquests; sites like Qasr Duqrah, continuing in use into the early Umayyad period, illustrate the gradual transition of this frontier zone from Byzantine-aligned Arab rule to the new Islamic caliphate.'],
+      history: [
+        'Each side of the square fort is 42.5 metres long. The outer walls of volcanic stone are 1.3 metres thick. One gate led in, to two courtyards and seven rooms.',
+        'People had been here long before the fort: around it lie stone circles, flint blades, scrapers and arrowheads.',
+        'The Ghassanids were a Christian Arab client kingdom allied with the Byzantine Empire that controlled much of the Syrian and northern Arabian frontier before the Islamic conquests; sites like Qasr Duqrah, continuing in use into the early Umayyad period, illustrate the gradual transition of this frontier zone from Byzantine-aligned Arab rule to the new Islamic caliphate.'
+      ],
       religious: null,
       highlights: ['Volcanic-stone fort-palace ruins', 'Rainwater cistern', 'Roman/Ghassanid to Umayyad occupation'],
       hours: { summary: 'Daytime', details: [], note: 'Remote site, no facilities.' },
@@ -5832,7 +5848,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.5596, 47.7015],
       tagline: 'A historic crossroads town and the great fort-palace King Abdulaziz built there in 1936.',
       overview: ['Qaryat Al-Ulya grew up at the junction of the ancient pilgrimage and trade routes running from Basra and Bahrain towards Makkah and Madinah, and served as an important land port and border customs centre until 1960. At its heart stands Qasr Al-Ali, a massive 8,836 sq m, seven-towered fort-palace of mud and stone, built in 1936 (1355 AH) on King Abdulaziz\'s orders on the old Al-Qanhari trade and pilgrimage route; in the early days of the modern Saudi state it housed the customs, passport, police and emirate offices for this north-eastern border region. The old town\'s traditional architecture is preserved as one of the Eastern Province\'s twelve specially listed heritage sites.'],
-      history: ['Built in 1936 during the consolidation of the modern Saudi state, Qasr Al-Ali anchored Qaryat Al-Ulya\'s role as a customs and administrative post on a historic crossroads of pilgrimage and trade routes stretching back centuries, a role the town held until 1960.'],
+      history: [
+        'Built in 1936 during the consolidation of the modern Saudi state, Qasr Al-Ali anchored Qaryat Al-Ulya\'s role as a customs and administrative post on a historic crossroads of pilgrimage and trade routes stretching back centuries, a role the town held until 1960.',
+        'Prince Saud bin Jalawi, the governor of Al-Ahsa, watched over the building, and Crown Prince Saud, the later king, opened it. Seven cone-shaped towers guard the walls, four at the corners and three between them. Behind the wooden gate, more than five metres wide, lay offices, a mosque and a prison.',
+        'On the square in front, cars on their way to and from Kuwait once waited for the customs men. When the offices moved out, the palace became a monument, and it has since been restored.'
+      ],
       religious: null,
       highlights: ['Qasr Al-Ali: 1936 fort-palace, 8,836 sq m with 7 towers', 'Historic customs, passport, police and emirate offices', 'Old town on the historic Basra/Bahrain–Makkah/Madinah route', 'One of the Eastern Province\'s 12 listed heritage sites'],
       hours: { summary: 'Check current access', details: [], note: '' },
@@ -6088,7 +6108,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.1177, 42.1193],
       tagline: 'An Andalusian-Islamic-style heritage palace and museum in Al-Namas.',
       overview: ['Al-Maqar Palace, also called the Palace of Civilizations, is a heritage palace-museum in Al-Namas Governorate, built in a mix of Andalusian and Islamic architectural styles. A small zoo with animals from the surrounding slopes sits on its western side.'],
-      history: ['Sources differ on whether a separate collection of early Islamic manuscripts belongs to this palace or to a related "Al-Meger" museum in the same governorate — worth asking locally if manuscripts are the main draw for your visit.'],
+      history: [
+        'This palace is the dream of one man. Mohammed Al-Meger lost his parents early, had three years of school and herded the sheep of his village. Later he became an officer, travelled the world and saw the palaces of Andalusia.',
+        'He built for 35 years, with more than two million stones from the surrounding mountains, and spent 80 million riyals. In 2009 the palace was finished. It has seven domes for the continents and more than 365 columns for the days of the year.',
+        'Inside he gathered old manuscripts, among them many handwritten copies of the Qur\'an and books on medicine, mathematics and the stars.'
+      ],
       religious: null,
       highlights: ['Andalusian-Islamic architecture', 'Small zoo', 'Historic exhibits'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -12962,6 +12986,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Thadig was founded in 1079 Hijri and is historically nicknamed "Mother of Guns" (Umm Al-Banadiq), a reference to its role in the region\'s past, making its old town one of the more storied settlements in this part of Riyadh province.',
+        'The people built a wall not only around their houses but around their farms as well, with strong gates, small forts and towers. The mud-brick houses inside never rose above two floors.',
+        'In 1337 AH, about 1918, King Abdulaziz came to Thadig, and its people pledged their loyalty to him.'
       ],
       religious: null,
       highlights: ['Narrow historic mud-brick alleyways', 'Al-Owaidi Heritage House and its cultural collection', 'Al-Majid\'s Historic Market', 'A heritage ground used for traditional festivals'],
@@ -15872,7 +15898,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Asabilah Palaces (a cluster of related fortified houses) and Al-Tharban Palace are further family residences of the same tower-house style, each built by a leading local family as both home and defensive stronghold.',
         'Mushrif Palace, named for its elevated, "overlooking" position (mushrif, "one who looks out"), completes the group, standing on high ground with views across the surrounding terraces — a common siting choice for Asiri palaces built for both prestige and observation.'
       ],
-      history: ['These four palaces date from the period before Saudi central administration reached An-Namas in the 1920s, when the area\'s leading Bani Shehr families each maintained their own fortified stone residence, reflecting a decentralised pattern of local authority typical of highland Asir.'],
+      history: [
+        'These four palaces date from the period before Saudi central administration reached An-Namas in the 1920s, when the area\'s leading Bani Shehr families each maintained their own fortified stone residence, reflecting a decentralised pattern of local authority typical of highland Asir.',
+        'In the first years of the Saudi state the Al-Asabilah palaces had a new task: the court and other offices worked in them, and national feasts were held here.',
+        'They have two or three floors and about sixty rooms together. White quartz shines on the outer walls, and the roofs are of juniper wood. The owners themselves began the restoration, and by 2024 hundreds of visitors came every day.'
+      ],
       religious: null,
       highlights: ['Al-Ulayyan Palace & Heritage Village', 'Al-Asabilah Palaces', 'Al-Tharban Palace', 'Mushrif Palace'],
       hours: { summary: 'Exteriors viewable at any time; interior access varies', details: [], note: '' },
@@ -16753,7 +16783,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [30.0833, 40.0500],
       tagline: 'A hilltop Nabataean military outpost with the oldest dated Arabic inscription in the Sakaka area.',
       overview: ['Jabal Qiyal preserves the remains of a stone village and outpost on a defensible hilltop, identified as a Nabataean-era military base guarding approaches to Sakaka. Among its rock inscriptions is Arabic text attributed to the first Islamic century (7th century CE), making it one of the earlier dated Arabic inscriptions recorded in the wider Al-Jawf region.'],
-      history: ['The site\'s Nabataean military function fits the wider pattern of fortified lookouts the Nabataean kingdom maintained along its southern trade frontier; its reuse or continued visitation into the early Islamic period, evidenced by the 1st-century-Hijri Arabic inscription, shows the hill remained a landmark and waypoint for travellers long after Nabataean control had ended.'],
+      history: [
+        'On this lonely mountain north-west of Sakaka stood a village of 23 dwellings. Beside it are the remains of a walled, rectangular building and of another large one. Researchers think it was a military post that watched over the old trade roads.',
+        'The site\'s Nabataean military function fits the wider pattern of fortified lookouts the Nabataean kingdom maintained along its southern trade frontier; its reuse or continued visitation into the early Islamic period, evidenced by the 1st-century-Hijri Arabic inscription, shows the hill remained a landmark and waypoint for travellers long after Nabataean control had ended.'
+      ],
       religious: null,
       highlights: ['Stone village/outpost ruins', 'Nabataean military-base layout', 'Early Islamic (1st-century-Hijri) Arabic inscription'],
       hours: { summary: 'Daytime', details: [], note: 'Remote hilltop — sturdy footwear and a guide recommended.' },
@@ -16813,7 +16846,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.845982, 39.958964],
       tagline: 'An ancient pilgrim rest stop with 100+ Umayyad and Abbasid inscriptions, plus three nearby inscribed hills.',
       overview: ['Qarat Al-Naysah is a low hill near Sakaka that served as a rest stop for travellers and pilgrims for centuries, and it carries more than 100 surviving inscriptions from the Umayyad and Abbasid periods — names, short prayers and travel notes left by generations of people passing through on the routes linking Iraq, the Levant and the Hijaz. Several other inscribed hills scattered around Sakaka tell a similar story on a smaller scale: Qarat Al-Mazad, with Thamudic- and Nabataean-period military and religious inscriptions associated with Nabataean kings; Al-Qar\'aa Archaeological Site, a low mountain range bearing Thamudic, Nabataean and early Islamic rock art and script; and the Kar Mansiyah rock inscriptions, which combine Thamudic, Nabataean and Islamic-era text with carved animal figures.'],
-      history: ['Together, these inscribed hills around Sakaka form a dense epigraphic landscape spanning from the pre-Islamic Thamudic and Nabataean periods through the Umayyad and Abbasid caliphates, reflecting Al-Jawf\'s long-standing role as a crossroads for travellers, traders and pilgrims moving between Arabia, the Levant and Mesopotamia. Qarat Al-Naysah\'s sheer density of Umayyad/Abbasid-era inscriptions — over a hundred — makes it one of the richer single sites of its kind in the region, while the smaller hills (Qarat Al-Mazad, Al-Qar\'aa and Kar Mansiyah) extend the same pattern of inscribed waypoints across the wider Sakaka countryside.'],
+      history: [
+        'Travellers of many centuries wrote on this hill. The oldest texts are Thamudic and Nabataean. After them came Muslims, who left more than a hundred inscriptions.',
+        'Together, these inscribed hills around Sakaka form a dense epigraphic landscape spanning from the pre-Islamic Thamudic and Nabataean periods through the Umayyad and Abbasid caliphates, reflecting Al-Jawf\'s long-standing role as a crossroads for travellers, traders and pilgrims moving between Arabia, the Levant and Mesopotamia. Qarat Al-Naysah\'s sheer density of Umayyad/Abbasid-era inscriptions — over a hundred — makes it one of the richer single sites of its kind in the region, while the smaller hills (Qarat Al-Mazad, Al-Qar\'aa and Kar Mansiyah) extend the same pattern of inscribed waypoints across the wider Sakaka countryside.'
+      ],
       religious: null,
       highlights: ['100+ Umayyad and Abbasid-era inscriptions at Qarat Al-Naysah', 'Qarat Al-Mazad: Nabataean royal military/religious inscriptions', 'Al-Qar\'aa: Thamudic, Nabataean and early Islamic rock art', 'Kar Mansiyah: inscriptions with carved animal figures'],
       hours: { summary: 'Daytime', details: [], note: 'Unsignposted hills — a local guide helps locate the inscriptions.' },
@@ -17010,7 +17046,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [31.456011, 37.148139],
       tagline: 'A King Abdulaziz-era black-basalt governorate palace, with a nearby restored historic mosque.',
       overview: ['Al-Haditha Emirate Palace, built in 1371 AH (1952 CE) from black basalt stone, served as the local seat of government for Al-Haditha under King Abdulaziz. A short distance away, the Al-Haditha Historic Mosque — built around 1375 AH, also in black stone — was restored under the Prince Mohammed bin Salman heritage-mosque restoration programme, which has refurbished many of Saudi Arabia\'s historic mosques for continued worship and visiting.'],
-      history: ['The palace\'s 1952 construction reflects the same wave of local administrative building seen across the newly consolidated Saudi state in the mid-20th century; its black basalt construction uses the same dark volcanic stone found throughout the wider Qurayyat/Kaf area. The nearby mosque\'s more recent restoration is part of a kingdom-wide programme preserving historic mosques, many dating from the early-to-mid 20th century, as both active places of worship and heritage landmarks.'],
+      history: [
+        'Al-Haditha lies at the northern edge of the Kingdom. Here a palace with two towers was built in 1952, near the end of the life of King Abdulaziz, from the black stone of old lava.',
+        'The palace\'s 1952 construction reflects the same wave of local administrative building seen across the newly consolidated Saudi state in the mid-20th century; its black basalt construction uses the same dark volcanic stone found throughout the wider Qurayyat/Kaf area. The nearby mosque\'s more recent restoration is part of a kingdom-wide programme preserving historic mosques, many dating from the early-to-mid 20th century, as both active places of worship and heritage landmarks.'
+      ],
       religious: ['Al-Haditha Historic Mosque, built c. 1375 AH (c. 1955 CE) in black stone and since restored under the Prince Mohammed bin Salman historic-mosques programme.'],
       highlights: ['1952-built black-basalt emirate palace', 'Al-Haditha Historic Mosque, PMBS-programme restoration'],
       hours: { summary: 'Exterior viewing; mosque open outside prayer times', details: [], note: '' },
@@ -17024,7 +17063,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [31.3979, 37.4966],
       tagline: 'A 1st-century Nabataean hilltop fort with 800 m of surviving black-basalt walls.',
       overview: ['Al-Sa\'idi Castle is a hilltop fortification from the Nabataean period (around the 1st century CE), built from black basalt stone with roughly 800 metres of defensive wall surviving along the hill\'s perimeter, making it one of the more substantial standing Nabataean-era fortifications in the Al-Qurayyat area.'],
-      history: ['The castle\'s Nabataean-period construction connects it to the same trade-route defensive network as other 1st-century sites in Al-Jawf, such as Marid Castle and Ithra Castle, all guarding different approaches to the Wadi al-Sirhan corridor that the Nabataean kingdom relied on for its northern Arabian trade.'],
+      history: [
+        'The wall of black basalt runs for about 800 metres round the mountain. In places it is still four metres high, and it is two and a half metres thick.',
+        'The castle\'s Nabataean-period construction connects it to the same trade-route defensive network as other 1st-century sites in Al-Jawf, such as Marid Castle and Ithra Castle, all guarding different approaches to the Wadi al-Sirhan corridor that the Nabataean kingdom relied on for its northern Arabian trade.',
+        'Long after the castle had fallen silent, people settled at the foot of the same mountain again: the palace of Kaf was built there in 1920.'
+      ],
       religious: null,
       highlights: ['~800 m of surviving basalt defensive wall', '1st-century CE Nabataean construction', 'Hilltop position'],
       hours: { summary: 'Daytime', details: [], note: 'Remote hilltop — sturdy footwear recommended.' },
@@ -17080,7 +17123,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [31.373038, 37.599077],
       tagline: 'A 1919-built palace beside a natural sulphur spring.',
       overview: ['Qasr Ayn Al-Hawas, built in 1338 AH (1919 CE), stands beside a natural sulphur spring (ayn) whose warm mineral water has long drawn visitors as well as supporting the surrounding date gardens — a pairing of historic architecture and a working natural feature that is fairly unusual among Al-Jawf\'s heritage sites.'],
-      history: ['The palace\'s 1919 date places its construction just before King Abdulaziz\'s forces extended control over this northern border area in the 1920s, making it, like Kaf Palace, a product of the final years of the old tribal-administrative order in the area before full integration into the modern Saudi state. The natural sulphur spring beside it has a much older, undated history of local use.'],
+      history: [
+        'The palace\'s 1919 date places its construction just before King Abdulaziz\'s forces extended control over this northern border area in the 1920s, making it, like Kaf Palace, a product of the final years of the old tribal-administrative order in the area before full integration into the modern Saudi state. The natural sulphur spring beside it has a much older, undated history of local use.',
+        'The palace is square, with two round towers. In the middle lies a courtyard with its own well, and guests were received in the majlis.'
+      ],
       religious: null,
       highlights: ['1919-built palace', 'Natural sulphur spring (ayn)', 'Surrounding date gardens'],
       hours: { summary: 'Daytime', details: [], note: '' },
