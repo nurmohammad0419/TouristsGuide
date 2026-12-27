@@ -49,7 +49,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612272330'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612272350'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -702,7 +702,7 @@
     const full = /^(https?:)?\//.test(g.src) ? g.src : '/' + g.src;
     $('#lbImg').src = full; $('#lbImg').alt = lb.title;
     $('#lbImg').onerror = function () { this.onerror = null; this.src = full; };
-    $('#lbCap').innerHTML = `<span>${lb.i + 1} / ${lb.list.length}</span> ${g.credit ? esc(g.credit) + ' · ' : ''}${g.license ? esc(g.license) + ' · ' : ''}${g.page ? `<a href="${esc(g.page)}" target="_blank" rel="noopener">${t('common.source')}</a>` : ''}`;
+    $('#lbCap').innerHTML = `<span>${lb.i + 1} / ${lb.list.length}</span> ${g.caption ? `<b>${esc(g.caption)}</b> · ` : ''}${g.credit ? esc(g.credit) + ' · ' : ''}${g.license ? esc(g.license) + ' · ' : ''}${g.page ? `<a href="${esc(g.page)}" target="_blank" rel="noopener">${t('common.source')}</a>` : ''}`;
   }
   function closeLb() { $('#lightbox').hidden = true; document.body.classList.remove('locked'); }
   function lbPrev() { lb.i = (lb.i - 1 + lb.list.length) % lb.list.length; showLb(); }
@@ -922,7 +922,7 @@
     if (!s._lite) return;
     try {
       const lang = store.countries[cid + ':' + dataLang(cid)] ? dataLang(cid) : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612272330`);
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202612272350`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {

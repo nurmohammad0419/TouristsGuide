@@ -8161,5 +8161,24 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "CC0",
    "page": "https://commons.wikimedia.org/?curid=145341969"
   }
+ ],
+ "al-badia-palace": [
+  {
+   "src": "assets/photos/al-badia-palace/1.webp",
+   "thumb": "assets/photos/al-badia-palace/1-sm.webp",
+   "credit": "Shirazibustan",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/?curid=148301870",
+   "caption": "1974"
+  }
+ ],
+ "buraydah-water-tower": [
+  {
+   "src": "assets/photos/buraydah-water-tower/1.webp",
+   "thumb": "assets/photos/buraydah-water-tower/1-sm.webp",
+   "credit": "Slayym",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/?curid=68238289"
+  }
  ]
 } });

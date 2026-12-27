@@ -699,7 +699,7 @@
           ${s.religious ? sec('religious', '🕌 ' + t('spot.religious'), paras(s.religious), 'block--faith') : ''}
           ${sec('highlights', t('spot.highlights'), `<ul class="ticks">${(s.highlights || []).map(li).join('')}</ul>`)}
           ${gal.length ? sec('gallery', `${t('spot.gallery')} <small class="muted">${t('common.photos', { n: gal.length })}</small>`, `
-            <div class="gallery">${gal.map((g, i) => `<button class="gallery__item ${i === 0 ? 'gallery__item--wide' : ''}" data-lb-index="${i}" aria-label="${t('common.openPhoto', { n: i + 1 })}">${img(g.src, s.name, '', '', i === 0 ? 1280 : 500)}</button>`).join('')}</div>
+            <div class="gallery">${gal.map((g, i) => `<button class="gallery__item ${i === 0 ? 'gallery__item--wide' : ''}" data-lb-index="${i}" aria-label="${t('common.openPhoto', { n: i + 1 })}${g.caption ? ` (${esc(g.caption)})` : ''}">${img(g.src, s.name, '', '', i === 0 ? 1280 : 500)}${g.caption ? `<span class="gallery__cap">${esc(g.caption)}</span>` : ''}</button>`).join('')}</div>
             <p class="note">${esc(t('common.photoCredit'))}</p>
             <p class="send-photo-line"><button class="link" type="button" data-send-photo>📷 ${esc(t('send.small'))}</button></p>`) : sec('gallery', `📷 ${t('send.noPhotoTitle')}`, `
             <div class="send-photo" id="visitorGallery">
