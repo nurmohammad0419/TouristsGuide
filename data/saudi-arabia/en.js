@@ -2017,7 +2017,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.5723, 39.1094], 
       tagline: 'Red Sea marine life on the Jeddah corniche.',
       overview: ['A family-friendly public aquarium with Red Sea fish, sharks, rays and other species, plus shows and an educational focus on marine conservation.'],
-      history: ['Opened in 2006 on Jeddah\'s northern corniche.'],
+      history: [
+        'The businessman Abdurrahman Fakieh wanted a place in Jeddah where families could learn while they enjoyed themselves. The building took six years and cost 250 million riyals. In January 2013 the governor of Makkah, Prince Khalid al-Faisal, opened it, a month after the northern corniche had been reopened.',
+        'It was the first aquarium of its kind in the kingdom, with more than 7,000 animals of 200 species, most of them from the Red Sea.'
+      ],
       religious: null,
       highlights: ['Shark tunnel', 'Red Sea reef displays', 'Family shows'],
       hours: { summary: 'Reported: Sat – Thu 10:00 AM – 11:00 PM; Fri 1:30 PM – 11:00 PM', details: [], note: 'Friday opening differs between sources — check before going.' },
@@ -2031,7 +2034,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.6530, 39.1015],
       tagline: 'A Red Sea marina and official port of entry on Jeddah\'s North Corniche.',
       overview: ['Jeddah Yacht Club & Marina sits on the North Corniche waterfront and is an official port of entry to Saudi Arabia, with customs and immigration handled on site for arriving vessels, including foreign-flagged charters. Berths reportedly accommodate yachts and superyachts up to around 120 m; club facilities include a clubhouse, wellness centre and beach club, though full club membership is members-only.'],
-      history: ['Opened ahead of Saudi Arabia\'s first Formula One race, held on the North Corniche circuit in December 2021.'],
+      history: [
+        'Opened ahead of Saudi Arabia\'s first Formula One race, held on the North Corniche circuit in December 2021.',
+        'The work began only at the end of April 2021 and took about six months. More than forty yachts and boats lay here on the weekend of the race. The club itself opened officially in 2022.',
+        'From 30 November 2023 the sailors of the America\'s Cup raced off this shore. Jeddah was the only place outside Spain where a regatta of the 37th Cup was held.'
+      ],
       religious: null,
       highlights: ['Marina berths for yachts and superyachts', 'Beach club and dining', 'Port-of-entry customs/immigration facilities'],
       hours: { summary: 'Marina grounds generally open; club facilities members-only', details: [], note: '' },
@@ -3313,7 +3320,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.0230, 37.2680], wiki: 'https://en.wikipedia.org/wiki/Umluj',
       tagline: 'Dozens of white-sand islands in turquoise water.',
       overview: ['Off the coast of Umluj lie around 100 small islands with white beaches and coral reefs. Boat trips visit the islands for swimming, snorkelling and picnics. The area borders the Red Sea Global luxury destination. In the Al-Balad district, the restored Old Emirate Palace (Umluj Castle), built in 1304H and later rebuilt by Sharif Faisal, now serves as a local museum, near the old Souq Amira traditional market.'],
-      history: ['Umluj was a small fishing and pearling town; it is now one of the fastest-growing coastal destinations. Divers can explore a roughly 40 m-long historic trade shipwreck in about 22 m of water offshore, with Chinese porcelain visible among the wreckage.'],
+      history: [
+        'Umluj was a small fishing and pearling town; it is now one of the fastest-growing coastal destinations. Divers can explore a roughly 40 m-long historic trade shipwreck in about 22 m of water offshore, with Chinese porcelain visible among the wreckage.',
+        'The ship was a large merchant vessel of the 18th century. It struck a coral reef off Umluj and went down with its cargo: large jars and blue and white cups from China. A Saudi-Italian team studied it in 2015 and 2016, and divers from Saudi Arabia, Italy and Egypt returned in 2022.',
+        'The researchers see in it a trace of the old Arabian sea trade before the Europeans spread in the Red Sea. The wreck stays where it lies, but finds from it were shown in the Red Sea Museum in Jeddah in 2026.'
+      ],
       religious: null,
       highlights: ['Island-hopping boat trips', 'Snorkelling', 'White sand beaches', 'Old Emirate Palace (1304H) & Souq Amira in Al-Balad', 'Historic shipwreck dive site'],
       hours: { summary: 'Boat trips typically morning to sunset', details: [], note: '' },
@@ -4282,8 +4293,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'makkah', city: 'Taif', categories: ['religious'], muslimsOnly: true,
       coords: [21.3463, 40.3272],
       tagline: 'The miqat boundary for pilgrims travelling to Makkah from Taif.',
-      overview: ['Wadi Mahram, also known as Al-Sayl al-Kabir, is the miqat — the designated boundary — where Muslims travelling to Makkah from the Taif direction enter the state of ihram before continuing on to perform Umrah or Hajj.'],
-      history: ['Miqat boundaries were established in the earliest period of Islam to mark where pilgrims approaching Makkah from each direction must enter ihram. The Taif-direction miqat has been fixed at this valley ever since.'],
+      overview: ['Wadi Mahram, the upper part of the same miqat as Al-Sayl al-Kabir (Qarn al-Manazil), is the miqat — the designated boundary — where Muslims travelling to Makkah from the Taif direction enter the state of ihram before continuing on to perform Umrah or Hajj.'],
+      history: [
+        'Miqat boundaries were established in the earliest period of Islam to mark where pilgrims approaching Makkah from each direction must enter ihram. The Taif-direction miqat has been fixed at this valley ever since.',
+        'The Prophet ﷺ named Qarn al-Manazil as the miqat for the people of Najd. When the people of Iraq later told the caliph Umar that Qarn lay too far from their road, he gave them a place opposite it, Dhat Irq.',
+        'Two mosques serve this one valley today. The lower one stands at Al-Sayl al-Kabir. The upper one, at Wadi Mahram in Al-Hada, lies about 2,000 metres high and 33 kilometres away from the other, for pilgrims who take the mountain road to Makkah.'
+      ],
       religious: ['Pilgrims travelling from Taif towards Makkah for Umrah or Hajj must enter the state of ihram here (or before), making the intention (niyyah) at this boundary. It is one of the five main miqat points around Makkah.'],
       highlights: ['Miqat boundary marker and mosque facilities', 'A practical stop for pilgrims from the Taif direction', 'Simple roadside facilities for changing into ihram'],
       hours: { summary: 'Open at all times — a roadside miqat point', details: [], note: 'Facilities are basic: a mosque and washing areas for pilgrims to prepare.' },
@@ -4722,7 +4737,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.4767, 39.6877], 
       tagline: 'The history of Madinah and the Prophet\'s ﷺ era in models and artefacts.',
       overview: ['Dar Al Madinah is a museum about the city\'s history, with detailed models of the Prophet\'s Mosque through the ages, the Prophet\'s ﷺ house, old Madinah, coins, manuscripts and Hejaz railway memorabilia.'],
-      history: ['Opened in 2011 within the Knowledge Economic City area.'],
+      history: [
+        'The museum began with a worry. When the Prophet\'s Mosque was enlarged, old features and inscriptions around it were removed. Abdulaziz Kaki, a son of the city, started to collect what could be saved.',
+        'Opened in 2011 within the Knowledge Economic City area.',
+        'About 2,000 pieces are kept here, among them parts of the covering of the Kaaba, old coins and detailed models of the city. In 2015 around 60,000 people came.'
+      ],
       religious: ['Galleries explain the Seerah (life of the Prophet ﷺ), the early Muslim community and the development of the Prophet\'s Mosque.'],
       highlights: ['Model of the Prophet\'s Mosque in 622 CE', 'Old Madinah model', 'Rare manuscripts'],
       hours: { summary: 'Typically Sat – Thu, morning and evening', details: [], note: 'Published hours differ widely between sources — confirm before going.' },
@@ -4879,7 +4898,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.1544, 46.6503],
       tagline: 'Desert park and camping area north of Riyadh.',
       overview: ['Thumamah is a large desert area north of Riyadh with sand dunes, acacia trees, campsites and spring wildflowers. It is a favourite winter escape for desert picnics and camping.'],
-      history: ['Protected as a national park to restore native vegetation near the capital.'],
+      history: [
+        'Al-Thumamah was the farm of King Khalid, who kept gazelles and Arabian oryx here at a time when they were disappearing from the wild. After his death in 1982 the state took over the land and opened part of it to the public.',
+        'In April 1986 57 oryx from the farm were taken to Taif, and with them the organised breeding of the species in Saudi Arabia began. In 1987 a research centre bearing the king\'s name was founded here. Together with the Zoological Society of London it helped to bring two kinds of gazelle back to Uruq Bani Ma\'arid.',
+        'In 2019 the park was renamed the King Khalid Royal Reserve.'
+      ],
       religious: null,
       highlights: ['Desert camping', 'Spring wildflowers', 'Quad and buggy rentals'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -5146,7 +5169,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.369367, 49.898143],
       tagline: 'Protected Gulf islands with coral reefs, popular for diving trips from Jubail.',
       overview: ['Jana and Kurayn are small natural islands in the Gulf off the Jubail coast, fringed by coral reefs that are among the best diving and snorkelling spots in the Eastern Province, reached by boat charter.'],
-      history: ['Both islands are protected natural areas valued for their coral reef ecosystems, accessible mainly through organised dive and snorkel trips rather than public ferries.'],
+      history: [
+        'Jana and Kurayn belong to a chain of six small islands that corals built up from the floor of the Gulf. Nobody lives on them. Every year green turtles and hawksbill turtles come ashore to lay their eggs, and terns breed on the sand.',
+        'In 1991, during the Gulf War, a huge oil spill drifted down this coast. Biologists surveyed the beaches of the islands in 1991 and 1992. After the disaster the Jubail Marine Wildlife Sanctuary was founded to watch over the sea and its recovery.',
+        'Both islands are protected natural areas valued for their coral reef ecosystems, accessible mainly through organised dive and snorkel trips rather than public ferries.'
+      ],
       religious: null,
       highlights: ['Coral reef diving and snorkelling', 'Calm, clear Gulf water', 'Boat day trips from Jubail', 'Relatively undeveloped natural islands'],
       hours: { summary: 'Boat trips run by arrangement, mainly in calm-weather months', details: [], note: 'No scheduled public ferry — trips are organised through dive operators or private charter.' },
@@ -6262,7 +6289,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.3534, 43.9554],
       tagline: 'A 66 m golf-ball-shaped reservoir with a rooftop lounge and city views.',
       overview: ['Buraydah Water Tower rises about 66 m, shaped like a golf ball, with roughly 60% of the structure used as an 8,000 m³ water tank. A rooftop lounge and restaurant sit above the tank, topped by a panoramic plaza overlooking the city — one of Buraydah\'s most recognisable landmarks.'],
-      history: ['Used as a venue for national celebrations and as a summer festival focal point.'],
+      history: [
+        'Like the towers of Riyadh, Jeddah and Khobar, this one was built to bring water to a growing city and became its landmark. It is 66 metres high and round like a golf ball. More than half of it is a tank, which holds 8,000 cubic metres.',
+        'Used as a venue for national celebrations and as a summer festival focal point.',
+        'On national days it glows in green and shows the flag.'
+      ],
       religious: null,
       highlights: ['Panoramic city viewpoint', 'Rooftop lounge/restaurant', 'National-day event venue'],
       hours: { summary: 'Check locally for current hours', details: [], note: '' },
@@ -7837,7 +7868,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Sumairah Governorate holds a dense run of Darb Zubaydah waypoints, the Abbasid pilgrim and trade road between Kufa and Makkah: the main Sumairah station itself, with the foundations of a square fort and reservoir ruins; Tawz (also called Al-Makhruqah), a large archaeological zone stretching about 4 km with around 40 structures, including palaces, mosques and reservoirs; Al-Himmah (also called Al-Jufaliyah), a circular reservoir about 25 m across; and Hurayd station, with another circular reservoir (Al-Hasanah Pool) and the ruins of two old mosques.',
         'An early Islamic inscription dated to the 1st century AH has also been found just south of Sumairah town, and the broader Hisi (Al-Ajajah) site is formally listed among the catalogued stations of the Hajj route.'
       ],
-      history: ['This concentration of stations in a single governorate reflects how carefully the Abbasid caliphate engineered Darb Zubaydah, placing watering points, forts and rest stations at regular intervals so that pilgrims from Iraq could cross this stretch of the Najd plateau safely.'],
+      history: [
+        'This concentration of stations in a single governorate reflects how carefully the Abbasid caliphate engineered Darb Zubaydah, placing watering points, forts and rest stations at regular intervals so that pilgrims from Iraq could cross this stretch of the Najd plateau safely.',
+        'The road is older than its name. Wells were dug along it already under the caliphs Umar and Uthman. Then Zubaydah, granddaughter of the caliph al-Mansur and wife of Harun al-Rashid, spent great sums on cisterns and shelters, and people called the road after her.',
+        'In the Hail region it had more than thirty stations, from Al-Ishar in the north-east to Al-Ba\'ith in the south-west, and Sumairah was among the well-known ones. In 1184 the traveller Ibn Jubayr from Andalusia went along this road with the caravan of Baghdad and praised Zubaydah for her work.'
+      ],
       religious: ['Each station served Hajj pilgrims journeying from Iraq to Makkah; the mosque ruins at Hurayd and Tawz point to organised religious life maintained along the route itself.'],
       highlights: ['Sumairah station (fort & reservoir foundations)', 'Tawz/Al-Makhruqah (~40 structures over 4 km)', 'Al-Himmah/Al-Jufaliyah circular reservoir (25 m)', 'Hurayd station & Al-Hasanah Pool (with 2 mosque ruins)', '1st-century AH Islamic inscription south of Sumairah'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7950,7 +7985,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [16.798239, 42.099384],
       tagline: 'A mangrove forest and bird sanctuary on northern Farasan Island.',
       overview: ['Al-Qandal Forest, on northern Farasan Island, is a dense mangrove stand (mostly Avicennia, with some Rhizophora) that has become a popular ecotourism and birdwatching destination, sheltering resident and migratory birds — travel write-ups mention hawks, gulls, pelicans and flamingos.'],
-      history: ['Promoted in recent years as part of Farasan Islands growing ecotourism offer.'], religious: null,
+      history: [
+        'The ground of the islands was once a coral reef under water, which rose out of the sea. Mangroves took root on the sheltered shores. They hold the coast together and give shelter to many animals.',
+        'In 1996 a royal decree placed the islands under protection. Three of the thirteen known stands of the threatened red mangrove grow on Farasan. On 15 September 2021 UNESCO made the islands the first biosphere reserve in Saudi Arabia.',
+        'Promoted in recent years as part of Farasan Islands growing ecotourism offer.'
+      ], religious: null,
       highlights: ['Mangrove boardwalks/waterways', 'Birdwatching (resident and migratory species)', 'Boat trips through the forest'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free (boat trips paid)', how: ['Arrange a boat trip locally on Farasan.'], links: [] },
@@ -7977,7 +8016,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.3756, 42.5372],
       tagline: 'A huge gravity dam — among Saudi Arabia\'s tallest — on a 155 km seasonal valley.',
       overview: ['Baysh Dam, about 35 km north-east of Baish, is a major gravity dam roughly 106 m tall and 340 m long, with a storage capacity of about 194 million m³ — among the tallest and largest-capacity dams in Saudi Arabia. It controls flooding on Wadi Baish, a roughly 155 km seasonal valley running from the Daffa and Dhubh valleys to the Red Sea, and supports irrigation and desalinated drinking water for Jazan and Asir.'],
-      history: ['Built between 2003 and 2009 by the Ministry of Water and Electricity.'],
+      history: [
+        'Built between 2003 and 2009 by the Ministry of Water and Electricity.',
+        'Wadi Baish runs 155 kilometres from the mountains to the Red Sea. The wall that now stops its floods is 340 metres long and 106 metres high. When it was finished it was the tallest in the country, three metres higher than the King Fahd Dam at Bishah.',
+        'The lake can hold more than 190 million cubic metres. A plant cleans the water for people in Jazan and Asir. After heavy rain in August 2024 the gates were opened to make room and to water the farms below.'
+      ],
       religious: null,
       highlights: ['Large reservoir lake', 'Year-round greenery along the valley', 'Dam viewpoint'],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'Water levels and access can change — check locally, especially after heavy rain.' },
@@ -8397,7 +8440,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [16.705137, 42.122345],
       tagline: 'Gypsum-carved merchant houses and a hilltop ruin from Farasan\'s early-1900s pearling boom.',
       overview: ['Scattered across Farasan Island are several early-20th-century houses and forts built by the pearl-merchant families who grew wealthy during the island\'s last great pearling boom, alongside an older stone fort. Al-Rifai House, built around 1923 by the pearl merchant Ahmad Al-Rifai, is one of the best-preserved of these mansions, with the same ornate carved-gypsum (nura) wall decoration seen on the island\'s grander Al-Na\'im/Al-Rifai-style houses. Luqman Castle, a ruined stone fort on the way to Al-Muharraq village, is older and more weathered, its origins less documented. Nearby, the circular stone emplacements known as Al-Ardi Military Barracks date from the Ottoman military presence on the island.'],
-      history: ['Farasan\'s pearling wealth peaked in the late Ottoman and early 20th century, funding the island\'s distinctive carved-gypsum merchant houses before the global pearl trade collapsed with the arrival of Japanese cultured pearls in the 1920s–30s.'],
+      history: [
+        'Farasan\'s pearling wealth peaked in the late Ottoman and early 20th century, funding the island\'s distinctive carved-gypsum merchant houses before the global pearl trade collapsed with the arrival of Japanese cultured pearls in the 1920s–30s.',
+        'Ahmed Munawar al-Rifai was one of the great pearl merchants of the island. From India he brought two builders, who gave his house its rich patterns. It was finished in 1922 or 1923. Hussein bin Yahya al-Rifai had a similar house.',
+        'Another pearl merchant, Ibrahim al-Najdi, built the mosque with twelve domes that is named after him; it dates from 1928. The wealth had its price: the divers were away for months in danger and hardship, and sang to lighten the work.'
+      ],
       religious: null,
       highlights: ['Carved gypsum (nura) wall decoration', 'Early-1900s pearl-merchant architecture', 'Ruined Luqman Castle', 'Ottoman-era circular barracks'],
       hours: { summary: 'Exteriors viewable in daylight hours', details: [], note: 'These are historic private/ruined buildings — view respectfully from outside.' },
@@ -8574,7 +8621,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [17.15358, 42.765338],
       tagline: 'Two 19th-century forts, a weekly market, a 2,200-year-old settlement and Thamudic rock inscriptions.',
       overview: ['Damad Governorate holds a cluster of historic sites: Masjid Na\'amah, reputedly the oldest mosque in eastern Damad; the Damad Weekly Traditional Market (Monday market); Al-Hima Historical Fort, a large 100×100 m stone fort built 1836–1841 by Sharif Muhammad Al-Khairati; and the older foundations of Qal\'at Ana (Ana Fort), dated to the 12th century AH. Older still, Umm Al-Qahfah Archaeological Site preserves a settlement roughly 2,200 years old along with Musnad inscriptions, and the rock face known as Al-Hajar Al-Maktub carries both Musnad and Thamudic inscriptions.'],
-      history: ['The combination of a Thamudic/Musnad inscribed rock face with 19th-century Sharifian forts spans well over two thousand years of continuous human presence in Damad.'],
+      history: [
+        'The combination of a Thamudic/Musnad inscribed rock face with 19th-century Sharifian forts spans well over two thousand years of continuous human presence in Damad.',
+        'The best known of the forts is Al-Hima, about 20 kilometres east of the town above Wadi Damad. Saudipedia says that Sharif Hussein bin Ali of the Al Khairat built it in 1840, the year in which the Egyptian troops left and he took the coast of Tihama; others name Sharif Muhammad Al-Khairati and the years 1836 to 1841. It is a square of 100 metres on each side.',
+        'From its walls the guards watched over the farms along the wadi, whose water makes this land fertile. Bricks laid in squares and circles decorate it.'
+      ],
       religious: null,
       highlights: ['Al-Hima Fort (100×100 m, built 1836–1841)', 'Qal\'at Ana 12th-century-AH foundations', '~2,200-year-old Umm Al-Qahfah settlement', 'Thamudic and Musnad rock inscriptions'],
       hours: { summary: 'Market: Mondays. Sites: daylight hours.', details: [], note: '' },
@@ -9591,6 +9642,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The five miqat boundaries — including Yalamlam for pilgrims from Yemen and the south, alongside Dhul Hulayfah, Al-Juhfah, Qarn al-Manazil and Dhat Irq for other directions — were designated by the Prophet ﷺ to regulate how pilgrims from every direction entered the sacred state before reaching Makkah.',
+        'Pilgrims from Yemen came along two roads, one inland and one by the sea, and both met the valley of Yalamlam. The old place of the miqat, where remains can still be seen, lies in the valley.',
+        'Today most enter ihram at the new mosque of Al-Sa\'diyah near the well of the same name, 21 kilometres from the original place and about 130 kilometres south of Makkah.',
         'Yalamlam\'s continued use today, over 1,400 years later, reflects the enduring and precisely preserved nature of Hajj and Umrah ritual geography.'
       ],
       religious: ['Pilgrims travelling from Yemen, parts of southern Saudi Arabia or arriving by routes equivalent to this direction are required to enter ihram at or before this point; doing so correctly is considered an essential condition of a valid Hajj or Umrah.'],
@@ -10432,6 +10485,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'King Abdulaziz commissioned a network of such palace-forts across the kingdom in the 1930s as both administrative centres and visible symbols of the new state\'s authority in formerly contested or remote regions.',
+        'The palace was built of black stone in 1938, according to most sources; one inventory calls its walls much older. Six towers guard it, two above the gates and four at the corners. Inside were a mosque, two wells, rooms for making coffee and even a filling station.',
+        'The king rested here on his way between Riyadh and Makkah and met the people of the tribes. A companion on the journey of 1946, Fouad Shaker, wrote of a small village made great by its fine building.',
         'Al-Muwayh\'s position on the Taif–interior corridor, near both the volcanic Harrat Kishb field and the historic Darb Zubaydah pilgrim road, made it a natural point for such a stronghold.'
       ],
       highlights: ['Six-towered black-basalt fortress-palace', 'Built in 1357 AH (1938 CE)', 'Covers approximately 14,850 m²'],
@@ -10583,6 +10638,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Harrat Uwayrid is part of a vast volcanic field of black basalt that once flowed over the sandstone landscape of north-west Arabia.',
+        'Up on this black plateau people lived about 6,500 to 8,000 years ago. They set slabs of stone upright in circles four to eight metres wide and probably put a roof over them. From the air 345 of these houses have been counted on the Harrat.',
+        'Bones show that the families kept goats and sheep and also hunted gazelles and birds. The results, published in 2024, changed the picture of this land, which was long thought to have been almost empty in that time.',
         'The viewpoint was developed as a visitor attraction as AlUla opened to tourism, with a paved path, seating, lighting and seasonal dining.'
       ],
       religious: null,
@@ -10912,7 +10969,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Wadi Al-Dawasir is a long oasis town strung along an ancient wadi at the southern tip of Riyadh Province, with extensive date-palm plantations, farms and the ruins of old forts and mud-brick quarters.',
         'It is also the gateway for 4x4 expeditions into \'Uruq Bani Ma\'arid and Al-Faw further south, so most visitors pass through on their way to the desert rather than stopping for long.'
       ],
-      history: ['The town has long been the main settlement of the Dawasir tribal confederation, a farming community at the edge of the Rub\' al Khali whose name was later given to the governorate and the historic wadi it sits in.'],
+      history: [
+        'The town has long been the main settlement of the Dawasir tribal confederation, a farming community at the edge of the Rub\' al Khali whose name was later given to the governorate and the historic wadi it sits in.',
+        'According to local tradition the ancestor Zayid came from Yemen some centuries ago with his companions. They were guests of the people who lived here, and little by little the valley became theirs.',
+        'In May and June 1918 the British envoy Harry St John Philby rode here from Riyadh and back, 640 miles in fifty days, in heat that wore down the camels. He found some twenty settlements among the palms with about 9,000 people; the chief of them was called Dam. His report on the oasis was printed in 1919.'
+      ],
       religious: null,
       highlights: ['Date-palm oasis and farms', 'Old fort ruins', 'Traditional mud-brick quarters', 'Gateway to Al-Faw and the Empty Quarter'],
       hours: { summary: 'Open town; daylight hours for the old quarters', details: [], note: 'This is a working town, not a museum — be respectful around private farms and homes.' },
@@ -13491,7 +13552,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [26.27, 44.80], wiki: '',
       tagline: 'A 9-metre mud fortress built in 1780 by Imam Saud the Great during the First Saudi State.',
       overview: ['Qasr Saud, south of Al-Zulfi, is a historic mud fortress about 9 metres tall, built in 1194 AH (1780 CE) on the orders of Imam Saud bin Abdulaziz ("Saud Al-Kabir," Saud the Great) during the era of the First Saudi State.'],
-      history: ['Imam Saud Al-Kabir led major campaigns that extended the First Saudi State\'s reach across Arabia in the late 18th century, and Qasr Saud at Al-Zulfi is a surviving physical trace of that period of expansion and consolidation.'],
+      history: [
+        'Al-Zulfi did not join the first Saudi state at once. The chronicles tell of raids from the 1750s on; about 1768 Saud, the son of Imam Abdulaziz, came against the town, and some years later it rose again.',
+        'Imam Saud Al-Kabir led major campaigns that extended the First Saudi State\'s reach across Arabia in the late 18th century, and Qasr Saud at Al-Zulfi is a surviving physical trace of that period of expansion and consolidation.',
+        'In March 1929 history came back to this plain. At Al-Sabilah, some 30 kilometres to the east, King Abdulaziz defeated the rebellious Ikhwan. Their leader Faisal al-Duwaish was wounded. It was one of the last great battles in which one side rode on camels.'
+      ],
       religious: null,
       highlights: ['A 9 m mud fortress', 'Built in 1194 AH (1780 CE)', 'Commissioned by Imam Saud Al-Kabir of the First Saudi State'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'Unrestored mud structure — view from a respectful distance.' },
@@ -14863,7 +14928,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Ashraf Mosque (also called Al-Ashraf Al Mar\'i Mosque), built in 1261H (1845 CE) of coral stone with a 14 m minaret, is the oldest mosque in Al-Wajh\'s old town. Al-Badiwi Mosque, built in 1295H (1878 CE), is among the next-oldest mosques in the old quarter.'
       ],
       history: [
-        'Both mosques were built using the same coral-stone construction found throughout Al-Wajh\'s historic rawashin houses, reflecting the town\'s long history as a Red Sea pilgrim port.'
+        'Both mosques were built using the same coral-stone construction found throughout Al-Wajh\'s historic rawashin houses, reflecting the town\'s long history as a Red Sea pilgrim port.',
+        'From the harbour a camel road led inland to Al-Ula. Caravans with rice and dates used it, and the Egyptian Hajj took it as late as 1909 to 1910.',
+        'On 23 and 24 January 1917, during the Arab Revolt, Arab fighters landed from British ships and took the town from an Ottoman garrison of about 1,300 men. The emir Faisal, who came by land with thousands of riders, then made Al-Wajh his headquarters, and from here the attacks on the Hejaz Railway were planned.'
       ],
       religious: [
         'Working historic mosques in Al-Wajh\'s old town, open for prayer; visitors should dress modestly and visit respectfully outside prayer times.'
@@ -15283,7 +15350,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.3073, 42.7293],
       tagline: 'A historic market quarter known for Asiri daggers (janbiya) and traditional weaponry.',
       overview: ['Al-Balad, Khamis Mushait\'s old market quarter, is known for its traditional weapons trade, especially the curved janbiya dagger worn as part of formal Asiri and wider southern Arabian dress. Silversmiths and leatherworkers in the market still make and repair daggers, belts and sheaths by hand.'],
-      history: ['The janbiya trade reflects a tribal tradition across southern Arabia in which the dagger is worn as a mark of status and identity at weddings, festivals and formal occasions; Khamis Mushait\'s market grew into a regional centre for this craft thanks to the city\'s position as a trading hub for the wider Asir highlands.'],
+      history: [
+        'The name of the city tells its story. Khamis means Thursday, the day of the market, and Mushait ibn Salem was the sheikh of the Shahran tribe who guarded it. The name has been known since the 1760s.',
+        'The markets of Asir took turns, Tuesday in Abha and Thursday here, and so merchants could go from one to the next. Until the 1970s Khamis Mushait was a small town of fewer than 50,000 people.',
+        'The janbiya trade reflects a tribal tradition across southern Arabia in which the dagger is worn as a mark of status and identity at weddings, festivals and formal occasions; Khamis Mushait\'s market grew into a regional centre for this craft thanks to the city\'s position as a trading hub for the wider Asir highlands.',
+        'The daggers are still in demand, above all before Eid.'
+      ],
       religious: null,
       highlights: ['Handmade janbiya daggers', 'Silver and leatherwork stalls', 'Traditional belts and sheaths'],
       hours: { summary: 'Typically mornings and evenings', details: [], note: 'Markets are quieter at midday.' },
