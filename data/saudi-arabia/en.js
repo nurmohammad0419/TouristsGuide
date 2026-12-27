@@ -332,7 +332,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'It is best viewed from the 30 km Jeddah Corniche, a seaside promenade with parks, sculptures, beaches, the floating mosque (Al-Rahmah) and family-friendly waterfront areas.'
       ],
       history: [
-        'The fountain was donated by King Fahd and completed in 1985. It was inspired by Geneva\'s Jet d\'Eau. Jeddah\'s corniche was famous from the 1970s–80s for its open-air sculpture collection, one of the largest in the world.'
+        'There were in fact two fountains. The first was built between 1980 and 1983 after the model of the Jet d\'Eau in Lake Geneva and rose about 140 metres. That was not high enough for Jeddah, and so a second, far stronger one was built. It has been running since 1985 and was a gift of King Fahd to the city.',
+        'Sea water is pressed out at about 350 km an hour. Sources give the height as 260 or 312 metres; even with the lower figure it is the highest fountain of its kind in the world.',
+        'It belongs to the years when Jeddah grew from a harbour town into a city of millions. The corniche was laid out along the new shore in the same period and decorated with large works of art.'
       ],
       religious: null,
       highlights: ['Night-time view of the fountain', 'Island Mosque on the seafront (designed by architect Abdel-Wahed El-Wakil)', 'Al-Rahmah (floating) Mosque', 'Jeddah Waterfront parks', 'Illuminated "JEDDAH" letters sign at night', 'Corniche sculptures'],
@@ -511,7 +513,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Elephant Rock is a natural sandstone formation around 52 m tall that, after millions of years of wind and water erosion, resembles an elephant with its trunk touching the ground.',
         'A sunken lounge area with fire pits and soft lighting lets visitors relax in front of the rock after dark while watching the stars.'
       ],
-      history: ['The rock lies in the AlUla valley, an ancient landscape shaped by erosion. It became one of AlUla\'s signature images after the region opened to tourism and was developed by the Royal Commission for AlUla.'],
+      history: [
+        'The story of the rock begins about 500 million years ago, long before there were animals on land. Great rivers and shallow seas laid down sand here at the edge of the old continent Gondwana. Buried deep in the earth, the sand turned to stone.',
+        'When the Red Sea began to open some 30 to 40 million years ago, the land was lifted up. Since then rain, wind and sand have cut the plateau into valleys and single rocks. The soft layers went first, and so the arch opened that now looks like the space between an elephant\'s trunk and its body.',
+        'The rock lies in the AlUla valley, an ancient landscape shaped by erosion. It became one of AlUla\'s signature images after the region opened to tourism and was developed by the Royal Commission for AlUla.'
+      ],
       religious: null,
       highlights: ['Sunset photography', 'Lounge with fire pits after dark', 'Stargazing'],
       hours: { summary: 'Typically afternoon to late night (about 3:00 PM – midnight)', details: [], note: 'Hours vary by season.' },
@@ -529,7 +535,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Maraya ("mirrors" in Arabic) is a concert hall clad in about 9,740 m² of mirrored panels, reflecting the surrounding sandstone canyon so it almost disappears into the landscape.',
         'It hosts concerts, events and a rooftop restaurant, and it holds a Guinness World Record as the largest mirrored building in the world.'
       ],
-      history: ['Designed by Italian architects Giò Forma, Maraya opened in 2019 as a venue for the Winter at Tantora festival and AlUla\'s cultural programme.'],
+      history: [
+        'For the first Winter at Tantora festival a stage was needed in the desert that would not spoil the landscape. The architect Florian Boje of Giò Forma in Milan wrote on his first sketch that nothing visible should be built here. So the idea came up to cover the whole house with mirrors.',
+        'A special mirror glass that stands heat and sandstorms was developed for it in a very short time. The first hall was ready in 2018, and it was unveiled in its present form in the second season of the festival at the end of 2019. In December of that year the 9,740 square metres of mirrors were measured for the Guinness record.',
+        'Andrea Bocelli and Omar Khairat were among the first to perform here. Today the hall is also used for conferences.'
+      ],
       religious: null,
       highlights: ['Mirrored façade reflecting the canyon', 'Concerts and events', 'Rooftop dining'],
       hours: { summary: 'Access depends on events and restaurant opening (usually evenings)', details: [], note: 'Not open for casual walk-in every day; check the event calendar.' },
@@ -735,7 +745,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.335, 50.122], wiki: 'https://en.wikipedia.org/wiki/King_Abdulaziz_Center_for_World_Culture',
       tagline: 'Award-winning cultural centre shaped like stacked river stones.',
       overview: ['Ithra is an architectural landmark housing a museum, library, theatre, cinema, children\'s museum and exhibition halls. It stands near the site of Prosperity Well (Dammam Well No. 7), where commercial oil was first found in Saudi Arabia.'],
-      history: ['Built by Saudi Aramco, designed by Snøhetta and opened in 2018.', 'Dammam Well No. 7, preserved nearby as a Saudi Aramco heritage site, struck oil in commercial quantities on 3 March 1938 — the discovery that launched Saudi Arabia\'s modern economic transformation.'],
+      history: [
+        'In 1933 King Abdulaziz gave an American company the right to look for oil. For years the wells at Dhahran yielded little, and the work was almost given up. Then, in March 1938, Well No. 7 began to flow. It was later named the Prosperity Well, and with it the modern economy of the country began.',
+        'Seventy-five years after the agreement of 1933, Saudi Aramco wanted to leave something other than oil beside this well: a house for knowledge and art. The Norwegian office Snøhetta won the competition in 2007, and King Abdullah laid the foundation stone in May 2008.',
+        'The building looks like a few giant pebbles leaning on each other and is wrapped in steel tubes, each bent differently. King Salman inaugurated it on 1 December 2016, and it opened to the public step by step until 2018. In April 2018 the Arab League held its summit here.'
+      ],
       religious: null,
       highlights: ['Ithra Museum', 'Library with 300,000+ books', 'Energy Exhibit', 'Prosperity Well'],
       hours: { summary: 'Listed as Mon – Wed and Sat 9:00 AM – 11:30 PM; Thu 9:00 AM – 12:30 AM; Fri 4:00 PM – 12:30 AM; closed Sun', details: ["The Children\'s Museum and Energy Exhibit are listed as closing two hours earlier"], note: 'Check ithra.com for holiday and Ramadan hours.' },
@@ -899,9 +913,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The valley sits at around 400 m elevation, giving warm summers and mild winters — ideal for nature walks, picnics and off-road drives.'
       ],
       history: [
+        'Water has drawn people here for a very long time; in Wadi Damah, a part of the valley, traces go back to about 3000 BC.',
         'Like Madyan Shuaib and Hegra, the valley was inhabited by the Nabataeans. Visitors can find rock-cut Nabataean tomb façades — including an unfinished façade near the village entrance — as well as pit graves.',
         'The sandstone walls carry thousands of rock carvings and inscriptions spanning many centuries, written in Thamudic, Lihyanite, Aramaic, Ancient Greek, Nabataean and early Kufic Arabic scripts.',
         'Remains of historic settlements and burial sites such as Al-Mushayrif, Al-Sukhnah and Al-Maskunah are scattered through the valley and fenced for protection by the Heritage Commission.',
+        'Farmers have grown dates, fruit and mint beside the springs up to our own time. In 2018 the Public Investment Fund announced a plan to open the valley to visitors.',
         'A small private museum, Fajr Al-Tarikh (also called the Al-Disah Museum), displays thousands of historical artefacts and manuscripts collected locally in Al-Disah village at the entrance to the canyon.'
       ],
       religious: null,
@@ -1332,7 +1348,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Naslaa Rock is a sandstone formation about 50 km south of the Tayma oasis, roughly 6 m high and 9 m wide, famous for a narrow, almost perfectly straight crack that splits it into two symmetrical blocks, each balanced on its own natural pedestal.',
         'Its south-east face carries petroglyphs, including horses and ibex, of unknown age.'
       ],
-      history: ['The cause of the split is debated: leading theories point to a fault line, natural erosion along a rock joint, or freeze-thaw cracking; claims of human/laser cutting are popular online but not supported by geologists or archaeologists.'],
+      history: [
+        'The sandstone was laid down some hundreds of millions of years ago. Blown sand grinds hardest near the ground, and damp eats into the shaded underside; in this way the two narrow feet were formed.',
+        'The cause of the split is debated: leading theories point to a fault line, natural erosion along a rock joint, or freeze-thaw cracking; claims of human/laser cutting are popular online but not supported by geologists or archaeologists.',
+        'Geologists such as Tim Reston of Birmingham think that it is most likely a joint, a natural crack that opened when the pressure on the rock was released. Wind blowing through the gap then smoothed its sides.',
+        'Long afterwards people cut horses, ibex and human figures into the smooth face. It lies not far from Tayma, one of the great caravan oases of Arabia.'
+      ],
       religious: null,
       highlights: ['Perfectly split boulder', 'Ancient petroglyphs', 'Popular sunset photography spot'],
       hours: { summary: 'Open daily; best at sunset', details: [], note: '' },
@@ -1627,7 +1648,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       muslimSite: true, coords: [24.5022, 39.6122],
       tagline: 'The small hill where the Prophet\'s ﷺ archers were stationed at the Battle of Uhud.',
       overview: ['Mount Al-Rumah (also called Jabal al-Rumat or Jabal Aynayn) is a small hill just south of Mount Uhud, about 3 km north of the Prophet\'s Mosque.'],
-      history: ['At the Battle of Uhud (624 CE), the Prophet ﷺ stationed about 50 archers here under Abdullah ibn Jubayr to guard the Muslims\' flank, with strict orders to hold the position regardless of how the battle turned. When many archers left their post believing victory was won, the enemy cavalry attacked from behind, turning the battle against the Muslims — a episode often cited as a lesson in discipline and obedience.'],
+      history: [
+        'The hill was first called Aynayn. In March 625, a year after Badr, about 3,000 men of Quraysh came to take revenge. The Prophet ﷺ had some 700 men with him. He placed them with their back to Mount Uhud and put fifty archers on this hill under Abdullah ibn Jubayr: they were not to leave it, whether they saw victory or defeat, until he sent for them.',
+        'At first the Makkans fled. Most of the archers thought the battle was over and ran down for the booty; only Abdullah and a few men stayed. Khalid ibn al-Walid, who was then still on the side of Quraysh, saw the gap, rode round the hill, killed them and fell upon the Muslims from behind.',
+        'Seventy companions fell, among them Hamzah, the uncle of the Prophet ﷺ, and Mus\'ab ibn Umayr. The Prophet ﷺ himself was wounded. The martyrs lie in the enclosed cemetery beside the hill.'
+      ],
       religious: ['Directly tied to the events of the Battle of Uhud, described in Surah Al Imran.'],
       highlights: ['Battle of Uhud archers\' position', 'Views toward Mount Uhud'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -1869,7 +1894,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.4677, 39.8014], 
       tagline: 'The nearest miqat for entering ihram from within Makkah.',
       overview: ['Masjid Aisha stands at al-Tan\'eem, about 7.5 km north of the Grand Mosque at the boundary of the Haram. It has large ablution areas and changing facilities for pilgrims.'],
-      history: ['It marks the place where Aisha, the wife of the Prophet ﷺ, entered ihram for Umrah after Hajj in 632 CE, accompanied by her brother Abdur-Rahman, on the Prophet\'s ﷺ instruction.'],
+      history: [
+        'In 632, during the Farewell Hajj, Aishah could not perform her Umrah with the others because of her monthly period. She was sad about it. When the Hajj was over, the Prophet ﷺ sent her brother Abd al-Rahman with her to Al-Tan\'im, the nearest place outside the sacred area, so that she could enter ihram there.',
+        'A few years earlier, in 625, Quraysh had killed the captive companion Khubayb ibn Adi at Al-Tan\'im. Before his death he asked to be allowed to pray two rak\'ahs.',
+        'The first mosque was built here in 240 AH (854) under the Abbasid caliph al-Mutawakkil. It was renewed many times. The large present building dates from the reign of King Fahd; with its facilities it covers 84,000 square metres.'
+      ],
       religious: ['People already staying in Makkah who wish to perform another Umrah go out to the edge of the Haram — most commonly here — to put on ihram and make the intention (niyyah).'],
       highlights: ['Miqat for Umrah', 'Ablution and changing facilities'],
       hours: { summary: 'Open 24 hours', details: [], note: '' },
@@ -2618,7 +2647,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.6183, 45.6499], wiki: 'https://en.wikipedia.org/wiki/%27Uruq_Bani_Ma%27arid',
       tagline: 'Towering red dunes of the Rub\' al Khali, a UNESCO natural site.',
       overview: ['This protected area on the western edge of the Empty Quarter has some of the most spectacular linear dunes on Earth, with red sand rising up to 150 m. Spanning the Wadi ad-Dawasir and Al-Sulayyil governorates and bordering the adjoining Majami\' Al-Hadb reserve, it is a refuge for reintroduced Arabian oryx, sand gazelles and Nubian ibex. UNESCO listed it in 2023 as Saudi Arabia\'s first natural World Heritage Site.'],
-      history: ['The Rub\' al Khali is the largest continuous sand desert in the world. Bedouin tribes have crossed it for millennia.'],
+      history: [
+        'Here the limestone of the Tuwaiq escarpment sinks under the largest sand sea on earth. The valleys between the dunes catch a little rain, and so more plants grow here than anywhere else in the Empty Quarter. Bedouin brought their camels to graze in good years.',
+        'The Arabian oryx, the white antelope of Arab poetry, lived here until hunters with cars and modern rifles wiped it out. The last wild ones in Arabia were shot around 1972. A few animals in zoos and private herds saved the species.',
+        'The reserve was founded in 1992, and from 1995 oryx bred in captivity were set free, together with gazelles. In 2024, 116 oryx were counted. In September 2023 UNESCO made the place the first natural World Heritage Site of Saudi Arabia.'
+      ],
       religious: null,
       highlights: ['Giant red dunes up to 150 m', 'Arabian oryx', 'Desert camping'],
       hours: { summary: 'Access with authorised operators', details: [], note: 'Protected area — follow ranger rules.' },
@@ -3262,6 +3295,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The ship was built in Sunderland, England, in 1949. It was about 71.6 m long and 11 m wide.',
+        'Her first name is said to have been Poole Quay, and she carried coal for the power stations of southern England. Later she was sold several times, until a Greek company bought her and gave her the name that can still be read on the bow.',
         'In April 1978, while sailing from Greece to Aqaba (Jordan) with a cargo of flour, the vessel drifted off course into Saudi waters and ran aground on a shallow coral reef.',
         'When the crew tried to restart the engines, a fire broke out that ignited the flour and burned for several days. Salvage attempts failed, and around two-thirds of the rusted hull has remained stuck on the reef ever since.'
       ],
@@ -4671,7 +4705,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.15805, 37.86997],
       tagline: 'An Ottoman Hejaz Railway station in the sandstone desert north of AlUla.',
       overview: ['Al-Mutala Station is one of the Ottoman-era stations of the Hejaz Railway on the stretch north of AlUla. Its two-storey cut-stone station buildings stand behind a protective fence in open sandy desert, with sandstone outcrops on the horizon.'],
-      history: ['The Hejaz Railway (built 1900–1908) linked Damascus with Madinah, largely following the old Levant Hajj caravan road. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.'],
+      history: [
+        'The Hejaz Railway (built 1900–1908) linked Damascus with Madinah, largely following the old Levant Hajj caravan road. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.',
+        'This stretch was finished in 1907; in September of that year the arrival of the line in AlUla was celebrated. Stations stood about every twenty kilometres and were all built to the same plan. They held a few men, stores, and often a well or water tank for the engines, and in dangerous times they were small forts.',
+        'A pilgrim who had needed about forty days by camel from Damascus to Madinah now needed only a few. But trains ran here for barely ten years. After the war the rails were left to the sand.'
+      ],
       religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
       highlights: ['Two-storey cut-stone station buildings', 'Open desert and sandstone scenery', 'An easy stop on the way to Gharameel'],
       hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed desert site with no facilities; the buildings are fenced.' },
@@ -5427,7 +5465,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.8770, 49.8180],
       tagline: 'A 5th-millennium-BCE Ubaid-period coastal settlement, excavated by a Saudi-German team.',
       overview: ['South-east of Jubail, Al-Dosariyah is a prehistoric site tied to Mesopotamia\'s Ubaid civilisation (around the 5th millennium BCE). Joint Saudi-German archaeological excavation uncovered significant ancient pottery and evidence of a coastal settlement.'],
-      history: ['One of several Ubaid-period coastal sites along this stretch of the Gulf, excavated through Saudi-German archaeological cooperation, adding to the picture of prehistoric trade and settlement linking Arabia to Mesopotamia.'],
+      history: [
+        'The American Grace Burkholder picked up painted sherds here in 1968. They proved to be Ubaid pottery of the kind known from southern Iraq, more than 6,500 years old. Abdullah Masry dug here in 1972, and a team led by Philipp Drechsler from 2010 to 2014.',
+        'The people lived around 5000 BC by the shore, which then reached closer to the site. They ate fish and shellfish, made beads and arrowheads, and used bitumen. The painted pots came by sea from Mesopotamia, and the archaeologists think they were used at common feasts.',
+        'The place is among the oldest evidence of trade by sea in the Gulf.'
+      ],
       religious: null,
       highlights: ['Ubaid-period site (c. 5th millennium BCE)', 'Saudi-German joint excavation', 'Ancient pottery and coastal-settlement evidence'],
       hours: { summary: 'Open-air site, check current access', details: [], note: '' },
@@ -8140,7 +8182,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.1000, 41.4000],
       tagline: 'The "region of 1,001 towers" — thousands of stone watchtowers guarding Al-Bahah\'s villages.',
       overview: ['"Qasaba" is the local term for the stone watchtowers that dot Al-Bahah and neighbouring Asir — either freestanding hilltop towers or ones built into tower-houses. Historians estimate roughly 4,000 such towers across the province, once guarding villages, roads and farmland from rival tribes and doubling as warehouses for tools and produce; built with narrow slit windows and slate-cornice roofs to shed rain, many are now in various states of ruin. Notable examples include the two conical towers of Al-Muld village and the Al-Akhawain Twin Fortresses.'],
-      history: ['Earned Al-Bahah the nickname "the region of 1,001 towers".'],
+      history: [
+        'Towers have a long tradition in southern Arabia. Pictures of similar ones were found in the ruins of Qaryat al-Faw, a city that flourished around the beginning of our era. Those still standing in Al-Bahah are much younger; the oldest are put at about 600 years.',
+        'Scholars still argue what they were mainly for: watching, a last refuge in an attack, or storing grain. Probably they served all three. A guard at the top saw the fields and the road.',
+        'They were built of stone, up to 25 metres high, and the top was decorated with bands of white quartz. When the mountains became safe under the Saudi state in the 20th century, they were no longer needed.',
+        'Earned Al-Bahah the nickname "the region of 1,001 towers".'
+      ],
       religious: null,
       highlights: ['Stone watchtowers across the highlands', 'Al-Muld village conical towers', 'Centuries of defensive architecture'],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'Many towers are in ruins — view from a safe distance.' },
@@ -8897,11 +8944,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.51261, 39.26039],
       tagline: 'Where King Abdulaziz camped before his peaceful entry into Jeddah in 1925.',
       overview: [
-        'Abraq Al-Raghama, on the eastern edge of Jeddah, marks the site where King Abdulaziz Al Saud and his forces camped in December 1925, in the days before Jeddah\'s notables negotiated a peaceful surrender of the city, avoiding a siege and ending Hashemite rule over the Hijaz.',
+        'Abraq Al-Raghama, on the eastern edge of Jeddah, marks the site where King Abdulaziz Al Saud and his forces camped in December 1925, in the days before Jeddah\'s notables negotiated a peaceful surrender of the city, ending a siege of almost a year and Hashemite rule over the Hijaz.',
         'The site today is commemorated by the King Abdulaziz Cultural Center, which presents the story of the unification of the Hijaz and the founding of modern Saudi Arabia from this political turning point.'
       ],
       history: [
-        'After roughly a year of blockade following the fall of Makkah and Taif to his forces, Jeddah\'s merchant and religious leaders negotiated terms with King Abdulaziz rather than face a prolonged siege; his camp at Abraq Al-Raghama is remembered as the staging point for that final negotiation.',
+        'After Makkah had come under King Abdulaziz in 1924, Ali ibn Hussein, the last king of the Hijaz, held out in Jeddah behind trenches and wire. The siege began early in 1925 and lasted almost a year. The city had little water and money, and its soldiers were no longer paid.',
+        'In the middle of December Ali asked the British consul to mediate. An agreement in writing promised safety to the people and the soldiers. On 22 December he left on a ship, and shortly afterwards King Abdulaziz, who had waited in his camp here outside the walls, entered the city without a fight.',
         'The peaceful transfer of Jeddah in December 1925 effectively completed King Abdulaziz\'s conquest of the Hijaz, setting the stage for the later proclamation of the Kingdom of Saudi Arabia in 1932.'
       ],
       highlights: ['Site of King Abdulaziz\'s 1925 camp before entering Jeddah', 'King Abdulaziz Cultural Center exhibits', 'Direct link to the founding history of modern Saudi Arabia'],
@@ -10083,7 +10131,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Abraha, the Christian Aksumite viceroy of Yemen, is recorded as having marched on Makkah intending to destroy the Kaaba, in an episode traditionally dated to around 570 CE, the same year often associated with the Prophet\'s ﷺ birth, giving the era its name, the "Year of the Elephant."',
-        'The Qur\'an describes the army\'s destruction by flocks of birds throwing stones of baked clay, an episode of lasting religious and historical significance; the paved trail through Harrat Al-Buqum is identified by local tradition as part of the route this army took.'
+        'The Qur\'an describes the army\'s destruction by flocks of birds throwing stones of baked clay, an episode of lasting religious and historical significance; the paved trail through Harrat Al-Buqum is identified by local tradition as part of the route this army took.',
+        'That Abraha was a real and powerful king is proved by his own inscriptions; about ten are known. One, dated 552, was found at the wells of Murayghan in the south and speaks of a campaign into central Arabia. None of them mentions Makkah.',
+        'Elephants with their riders are scratched on rocks at Hima near Najran and on Jabal Al-Qahr near Tathlith. Saudi history lovers have followed the supposed route from there past old wells to the paved stretches. Who laid the stones, and when, has not been settled; the road also served pilgrims and caravans from Yemen.'
       ],
       religious: ['Surah Al-Fil in the Qur\'an directly references this campaign, making Darb Al-Fil a tangible link to one of the most dramatic narrative episodes referenced in Islamic scripture, even though the trail itself predates Islam.'],
       highlights: ['Ancient paved road through Harrat Al-Buqum', 'Traditional route of Abraha\'s "Year of the Elephant" campaign', 'Direct connection to the Qur\'anic chapter Al-Fil'],
@@ -10803,7 +10853,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Tuwaiq Palace, a curving wall of pale stone wrapped around a garden, is one of the most admired modern buildings in the Gulf and won an Aga Khan Award for Architecture.'
       ],
       history: [
-        'The quarter was laid out in the 1980s to bring the embassies from Jeddah to the capital, and was designed around a continuous network of public open space rather than around cars.'
+        'Until the 1970s the foreign ministry and the embassies were in Jeddah. In 1975 the government decided to bring them all to the capital. Work on roads and pipes began in 1979 on the edge of Wadi Hanifa, and in the 1980s the embassies moved in.',
+        'Tuwaiq Palace was finished in 1985 as the meeting place of the quarter. The Riyadh firm Omrania and the German architect Frei Otto had each entered the competition; they were asked to combine their ideas, a wall of stone and tents like those of the desert. It received the Aga Khan Award in 1998.',
+        'About seventy embassies stand here today. Its gardens, cafés and walking paths are popular with the people of the city.'
       ],
       religious: null,
       highlights: ['Wadi Hanifa walking and cycling paths', 'Tuwaiq Palace architecture', 'Rock Park and the escarpment viewpoints', 'Landscaped gardens between the embassies', 'Cafés around the DQ shopping centres'],
@@ -13073,7 +13125,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: ['Al-Ghatghat is a historic hijrah (settlement) founded in 1913, within Al-Muzahmiyya governorate. It was the first hijrah of the Otaibah tribe and the second hijrah established in the history of the Third Saudi State.'],
       history: [
         'Hijrahs were settlements founded in the early 20th century for Bedouin tribes adopting a settled, agricultural way of life under King Abdulaziz, forming the backbone of the Ikhwan movement that supported the unification of Saudi Arabia.',
-        'Al-Ghatghat\'s founding in 1913 and its status as the Otaibah tribe\'s first hijrah give it a specific place in the early organisation of that movement.'
+        'Its leader was Sultan ibn Bijad, the sheikh of the Utaybah. Here Bedouin built houses of mud and learned farming and the Qur\'an. Al-Ghatghat became one of the best organised of these settlements and could send some five thousand fighters. They took part in the campaigns by which King Abdulaziz united the country.',
+        'Later some leaders of the Ikhwan turned against the king, because he made treaties with other states and introduced modern things. In March 1929 he defeated them at Al-Sabilah near Al-Zulfi. Al-Ghatghat was destroyed after the battle, and people settled here again only later.'
       ],
       religious: ['Hijrah settlements like Al-Ghatghat were closely tied to the religious revivalist Ikhwan movement of the early 20th century.'],
       highlights: ['Founded in 1913', 'The Otaibah tribe\'s first hijrah', 'The second hijrah of the Third Saudi State'],
@@ -14757,7 +14810,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: [
         'Al-Hawra preserves the remains of an ancient Red Sea port and an important station on the Egyptian Hajj route, dated to the 4th–5th centuries AH (10th–11th centuries CE).'
       ],
-      history: ['Functioned as both a maritime trade port and a pilgrim-route waystation, reflecting the dual role many Red Sea coastal sites played for both commerce and the Hajj.'],
+      history: [
+        'Al-Hawra was one of the two early Islamic harbour towns of Madinah, together with Al-Jar further south. It was a stop for pilgrims on the coastal road from Egypt. The geographer al-Yaqubi mentions it in the 9th century, and al-Idrisi still calls it a populated place in the 12th.',
+        'The ruins stretch for about two kilometres along the shore some ten kilometres north of Umluj, with a harbour quarter and a town quarter. Saudi archaeologists dug here in the 1980s, and a joint Saudi and Japanese team studied the plan of the town in 2019.',
+        'Later pilgrims came by other ways, and the town was given up. Some researchers have looked near here for Leuke Kome, the "white village" of the Nabataeans, because Al-Hawra also means the white one; others now prefer Aynunah further north.'
+      ],
       religious: ['An historic waystation on the Egyptian Hajj route to the Hijaz.'],
       highlights: ['10th–11th-century port ruins', 'Egyptian Hajj-route station remains'],
       hours: { summary: 'Open at all times — remote coastal site', details: [], note: 'No facilities; a local guide is recommended.' },
@@ -15528,8 +15585,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'asir', city: 'Bisha', categories: ['archaeology', 'heritage'],
       coords: [20.1655, 41.9188],
       tagline: 'A historic site in Bisha\'s long-settled agricultural oasis.',
-      overview: ['Al-Abla is a historical site within Bisha governorate, one of the oldest continuously farmed areas in the Asir–Najd borderlands, where settlement traces reflect the long agricultural history of the Wadi Bisha valley.'],
-      history: ['Bisha\'s valley has supported settled agricultural communities for a very long span of history thanks to reliable groundwater, and Al-Abla is one of several sites across the governorate documenting this continuous settlement.'],
+      overview: ['Al-Abla is an ancient mining town in Bisha governorate, with the remains of houses, mosques, water tanks and workshops for smelting gold and copper.'],
+      history: [
+        'Al-Abla was a town of miners. Gold and copper were taken from the white hill, crushed with millstones and pestles and smelted here. Before Islam it was also a market, known to the merchants of Quraysh on their way to the south.',
+        'In the early Islamic centuries it lay on the pilgrim road from Sanaa to Makkah. About 300 rectangular buildings have been counted, and three mosques have been found, one of them with an area of more than 2,600 square metres.',
+        'The people were clever with water: rain from the roofs ran through gypsum-lined channels into tanks under the houses. The Heritage Commission announced the results of its seventh season of digging in 2023.'
+      ],
       religious: null,
       highlights: ['Historical settlement remains', 'Part of Bisha\'s long-settled oasis history'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
