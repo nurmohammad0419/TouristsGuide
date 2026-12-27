@@ -403,13 +403,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Imam Khairul Annas",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AF%D8%A7%D8%A6%D9%86_%D8%B5%D8%A7%D9%84%D8%AD_1.jpg"
-  },
-  {
-   "src": "assets/photos/hegra/5.webp",
-   "thumb": "assets/photos/hegra/5-sm.webp",
-   "credit": "No machine-readable author provided. Gaius Cornelius assumed (based on copyright",
-   "license": "Public domain",
-   "page": "https://commons.wikimedia.org/wiki/File:Myrrh.JPG"
   }
  ],
  "elephant-rock": [

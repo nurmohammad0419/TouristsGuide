@@ -241,8 +241,15 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'According to Islamic tradition, the Kaaba was raised by Prophet Ibrahim (Abraham) and his son Ismail. By the 6th century it had become a centre of pilgrimage for Arabian tribes.',
+        'Tradition also tells that when the Quraysh rebuilt the Kaaba a few years before the revelation, the clans argued over who should lift the Black Stone into place. The young Muhammad ﷺ settled it by laying the stone on a cloth that all the leaders raised together.',
         'In 630 CE Prophet Muhammad ﷺ returned to Makkah, cleared the Kaaba of idols and restored it to the worship of one God. Caliph Umar built the first enclosing wall in 638, and the Umayyads, Abbasids and Ottomans each enlarged the mosque — the elegant Ottoman arcades from the 16th century still stand.',
-        'Since 1955 the Saudi state has carried out several major expansions, adding new wings, multi-level Mataf bridges, the King Abdullah expansion to the north and extensive cooling, escalator and crowd-management systems.'
+        'The Kaaba itself was damaged by fire in 683, during a siege of Makkah. Abdullah ibn al-Zubayr rebuilt it on a larger plan and enlarged the mosque around it. After the Umayyads retook the city in 692, Caliph Abd al-Malik returned the Kaaba to its earlier shape.',
+        'The Abbasid caliph al-Mahdi began a huge enlargement in 779, finished under his son al-Hadi, which gave the mosque the greatest size it had known until then.',
+        'In January 930, during Hajj, the Qarmatians of eastern Arabia attacked Makkah and carried the Black Stone away. It came back to the Kaaba only in 951, after more than twenty years.',
+        'A fire around 1400 ruined many of the colonnades and wooden roofs, and the Mamluk sultans of Egypt paid for the repairs. In 1570 the Ottoman sultan Selim II gave the renewal of the mosque to his architect Mimar Sinan, and domes replaced the flat roofs.',
+        'Floods around 1629 brought down walls of the Kaaba, and it was rebuilt under Sultan Murad IV. In its main lines, that is the Kaaba pilgrims see today.',
+        'Since 1955 the Saudi state has carried out several major expansions, adding new wings, multi-level Mataf bridges, the King Abdullah expansion to the north and extensive cooling, escalator and crowd-management systems.',
+        'King Fahd added a whole new wing between 1986 and 1994. The expansion announced under King Abdullah in 2008 was planned to raise the capacity from 770,000 to more than 2.5 million, and King Salman launched further projects in July 2015.'
       ],
       religious: [
         'Every Muslim faces the Kaaba (the Qibla) in each of the five daily prayers. Performing Hajj here — once in a lifetime for those able — is one of the Five Pillars of Islam.',
@@ -293,9 +300,14 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Inscribed by UNESCO in 2014 as "Historic Jeddah, the Gate to Makkah", the district is being restored by the Historic Jeddah programme, with boutique museums, cafés, galleries and night-time cultural events.'
       ],
       history: [
+        'People lived on this shore long before Islam: tradition links the first settlement to the Quda\'a tribe, more than a thousand years earlier.',
         'Jeddah became the official port for Makkah in 647 CE under Caliph Uthman ibn Affan, and for over a thousand years pilgrims arriving by sea passed through its gates.',
+        'The town passed from the caliphs to the Fatimids in 969, to the Ayyubids in 1177 and to the Mamluks of Egypt in 1254. By the 15th century it was a centre of the trade between India and Egypt, where cargoes of spices and cloth changed hands.',
+        'When Portuguese warships entered the Red Sea in the early 16th century, the Mamluks put a wall around Jeddah. The town held out against them, and in 1517 it came under the Ottomans, who strengthened the walls.',
         'Wealthy merchant families built the famous tower houses in the 19th century; landmarks include Bait Nasseef, where King Abdulaziz stayed after entering Jeddah in 1925, Bait Al-Matbouli and the Al-Shafi\'i Mosque, one of the oldest mosques in the city.',
-        'The city walls were demolished in 1947 as Jeddah expanded, but the original street pattern and many houses survive.'
+        'The city walls were demolished in 1947 as Jeddah expanded, but the original street pattern and many houses survive.',
+        'In the oil years of the 1970s and 1980s many old families moved to new districts in the north. The city began to protect the old quarter in the same period, and a society for its preservation was founded in 1991.',
+        'After the UNESCO listing in 2014, a programme to restore 56 buildings was announced in 2019. Excavations beneath the streets have since uncovered traces of more than 1,200 years of city life.'
       ],
       religious: [
         'For centuries Al-Balad was the gateway for pilgrims travelling to Makkah for Hajj and Umrah, giving it a cosmopolitan Islamic culture with influences from Africa, Asia and beyond. Historic mosques such as Al-Shafi\'i and Al-Mimar are still in use.'
@@ -364,8 +376,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Prophet Muhammad ﷺ built the first mosque on this site in 622 CE, shortly after his migration (Hijrah) from Makkah, using palm trunks and mud bricks. It served as a place of prayer, a school, a court and a community centre.',
-        'The Umayyad caliph Al-Walid I expanded it and included the Prophet\'s ﷺ tomb within the mosque. The Green Dome was added by the Mamluks and painted green by the Ottomans in 1837.',
-        'Modern Saudi expansions — notably under King Fahd and King Abdullah — multiplied its size many times, adding air-conditioning, underground parking and the iconic umbrellas.'
+        'The first building measured only about 30 by 35 metres. The Prophet ﷺ enlarged it around 629, after the Battle of Khaybar, Caliph Umar widened it again, and in 649 Caliph Uthman rebuilt it with stone columns and a teak ceiling.',
+        'Between about 706 and 709 the Umayyad caliph Al-Walid I had it enlarged by his governor in Madinah, Umar ibn Abd al-Aziz. The rooms of the Prophet\'s ﷺ wives became part of the mosque, so that his tomb and those of Abu Bakr and Umar now lay inside it, and a minaret rose at each of the four corners.',
+        'A great fire in 1256 destroyed much of the mosque. The Abbasid caliph had just begun the repairs when the Mongols took Baghdad, so the Mamluk sultans of Egypt carried on: Baybars sent craftsmen and a new pulpit, and Qalawun raised the first dome, made of wood, above the tomb in 1279.',
+        'Another fire struck in 1481, and Sultan Qaitbay rebuilt the damaged parts over the next years. In 1817 the Ottoman sultan Mahmud II rebuilt the dome in brick; it was painted green in 1837, and has been called the Green Dome ever since.',
+        'From 1849 Sultan Abdulmejid I rebuilt most of the mosque in red stone, a work of about 13 years. In 1909 it received electric lights, reported as the first in the Arabian Peninsula.',
+        'King Abdulaziz ordered the first Saudi expansion in the early 1950s. King Fahd\'s, begun in 1985, was the largest: it brought the number of minarets to ten and added 27 courtyards with sliding domes. The 250 umbrellas outside were installed in 2010.'
       ],
       religious: [
         'A prayer in this mosque is described in hadith as better than a thousand prayers elsewhere (except Masjid al-Haram). Visiting it is a highly recommended Sunnah, and many pilgrims come before or after Hajj and Umrah.',
@@ -391,7 +407,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'When Prophet Muhammad ﷺ arrived from Makkah during the Hijrah in 622 CE, he stayed in Quba for several days and laid the first stones of this mosque himself, with his companions completing it.',
-        'It has been rebuilt many times; the present structure was designed by Egyptian architect Abdel-Wahed El-Wakil and completed in 1986. A major expansion is under way to greatly increase its capacity.'
+        'Caliph Uthman enlarged the mosque, and the Umayyad caliph Al-Walid I rebuilt it in the early 8th century. Umar ibn Abd al-Aziz is credited with its first minaret.',
+        'Rulers of every later age left their mark: a mihrab was added in 1044, the building was renewed in 1160, the Mamluk sultan al-Nasir Muhammad rebuilt it in 1333, and Qaitbay repaired it in 1476. Under the Ottomans, Suleiman the Magnificent renewed the minaret and ceiling in 1543, and more large works followed from 1829.',
+        'King Faisal enlarged the mosque in 1968 and gave women their own entrance. In November 1984 King Fahd laid the foundation stone of a completely new building.',
+        'It has been rebuilt many times; the present structure was designed by Egyptian architect Abdel-Wahed El-Wakil and completed in 1986. A major expansion is under way to greatly increase its capacity.',
+        'That expansion, named after King Salman, was announced in April 2022 and is planned for up to 66,000 worshippers.'
       ],
       religious: [
         'The Qur\'an refers to it as "a mosque founded on righteousness from the first day" (At-Tawbah 9:108). The Prophet ﷺ visited it every Saturday, and a hadith states that whoever purifies himself at home and then prays two rak\'ahs in Quba Mosque receives a reward like that of an Umrah.'
@@ -452,8 +472,14 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Jabal Ithlib, a narrow sandstone massif at the site\'s edge, was the Nabataeans\' sacred meeting place; a passage through the rock leads to Al-Diwan, a wide chamber cut into the stone for religious gatherings, and the surrounding walls carry Lihyanite, Thamudic, Nabataean and early Islamic inscriptions.'
       ],
       history: [
-        'Hegra controlled the incense and spice caravan route between southern Arabia and the Mediterranean. After the Roman annexation of the Nabataean kingdom in 106 CE, the city declined.',
-        'The site later lay on the Ottoman Hejaz Railway (opened 1908), whose station near Hegra preserves an old workshop, repair sheds and a German-built 1906 locomotive alongside the original platform buildings. In 2008 the whole site became the first in Saudi Arabia inscribed on the UNESCO World Heritage List, and it opened to the public in 2020.'
+        'People came here long before the great tombs: the oldest graves are stone cairns from the Bronze Age, around 4,000 years old. The town goes back to about the 5th century BCE, when nearby Dadan was the great city of this valley.',
+        'In the 1st century BCE the Nabataeans settled here, and Hegra overtook Dadan as the main stop on the incense road between southern Arabia and the Mediterranean. It was at its height under King Aretas IV, who ruled from 9 BCE to 40 CE. To live in this dry land, its people dug wells deep into the rock, and more than 130 survive.',
+        'More than 30 tombs carry an inscription on the front, which can name the owner, the stonecutter and the date. One belonged to a woman called Hinat, daughter of Wahbu, who had it made for herself and her family. Experts later rebuilt the face of a woman buried in it, and it went on display at Hegra in 2023.',
+        'In 106 CE the Roman Empire took over the Nabataean kingdom, and Roman soldiers were later stationed here. A Latin inscription from around 175 records repairs in the town, led by a local man with a Nabataean name and helped by officers of a Roman legion. After the 4th century the city slowly faded.',
+        'The road stayed alive. In Islamic times Hajj caravans from Damascus passed this way, and in the 14th century Ibn Battuta wrote about the tombs. In the 18th century the Ottomans built a fort and a cistern here to protect the pilgrims and their water.',
+        'In 1876 the English traveller Charles Doughty arrived with the Hajj caravan and made the first detailed modern record of the tombs. In the early 1900s two French priests, Antonin Jaussen and Raphaël Savignac, studied the site and published their work.',
+        'The site later lay on the Ottoman Hejaz Railway (opened 1908), whose station near Hegra preserves an old workshop, repair sheds and a German-built 1906 locomotive alongside the original platform buildings. In 2008 the whole site became the first in Saudi Arabia inscribed on the UNESCO World Heritage List, and it opened to the public in 2020.',
+        'Saudi and French archaeologists have been working here together since the early 2000s.'
       ],
       religious: [
         'In Islamic tradition Al-Hijr is associated with the people of Thamud, to whom Prophet Salih was sent, as mentioned in the Qur\'an (Surah Al-Hijr 15:80–84). The Prophet Muhammad ﷺ passed through the area and advised his companions to hurry past in humility and reflection rather than settle there. Many Muslim visitors therefore view the site as a place of reflection on the fate of past nations.'
@@ -512,7 +538,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The restored AlJadidah and Old Town streets now host cafés, craft shops and art galleries.'
       ],
       history: [
-        'The town was built from around the 12th century, partly re-using stones from the ancient city of Dadan. It was an important stop on the pilgrim route from Syria to Makkah and was inhabited until the 1980s, when residents moved to modern housing.'
+        'The fort came first: it is thought to go back to around the 10th century, when the main town of the valley was still Qurh, further south. After Qurh declined, people gathered below the fort, and the old town grew from the 12th century, partly with stones taken from the ancient city of Dadan.',
+        'It became the main halt in the valley for pilgrims travelling between Damascus and the holy cities. In the 14th century the traveller Ibn Battuta described a large, pleasant village with palm gardens and good water, whose people were so honest that pilgrims left their belongings with them until the journey home.',
+        'The houses were built wall to wall, so that the town itself formed a defence, entered through 14 gates. It had two quarters, Al-Shuqayq in the north and Al-Hilf in the south, with five small squares between the lanes.',
+        'The Hejaz Railway reached AlUla in the early 20th century and brought pilgrims by train for a few years. In the second half of the century families moved to modern houses nearby: the last is said to have left in 1983, and the last prayer in the old mosque was held in 1985.',
+        'Restoration under the Royal Commission for AlUla has since brought the lanes back to life, and archaeologists are recording the history of the houses one by one.'
       ],
       religious: ['The Old Town lay on the Syrian Hajj route; its small mosques, including the historic Al-Izam Mosque beside the fort, served pilgrims for centuries. Tradition holds that Prophet Muhammad ﷺ passed through on the 630 CE expedition to Tabuk and marked the mosque\'s qibla direction using bones laid on the ground, giving it its name ("Masjid Al-Izam", the Mosque of Bones).'],
       highlights: ['Musa bin Nusayr Castle (AlUla Fort) viewpoint', 'AlUla Tantora Sundial', 'Al-Izam Historic Mosque', 'Old Town alleys at night', 'AlJadidah arts district', 'Oasis heritage trail'],
@@ -534,8 +564,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The district is a cluster of restored palaces rather than a single building: Salwa Palace, built over more than 10,000 square metres, was the largest in Diriyah and the seat of government of the first Saudi state, and now houses the Diriyah History Museum. Nearby, Saad bin Saud Palace is a large, restored two-storey Najdi palace with its own historic stables and mosque, and Umar bin Saud Palace sits beside the Imam Mohammad bin Saud Mosque, the district\'s largest historic place of worship. The restored Historic Diriyah Fort guards one of the main approaches into the district.'
       ],
       history: [
-        'Diriyah was founded in the 15th century. In 1727 Imam Muhammad bin Saud established the first Saudi state here, and in 1744 he formed an alliance with the scholar Sheikh Muhammad ibn Abd al-Wahhab.',
-        'Diriyah became the capital of a state covering most of Arabia, until Ottoman-Egyptian forces besieged and destroyed it in 1818. The Saudi capital later moved to Riyadh. At-Turaif was inscribed by UNESCO in 2010 and reopened after restoration in 2022.'
+        'Najdi chroniclers date the founding of Diriyah to 1446, when Mani al-Muraydi, an ancestor of the Al Saud, settled with his clan beside Wadi Hanifa. The first quarters were Ghusaybah and Al-Mulaybid; At-Turaif was settled later.',
+        'In 1727 Imam Muhammad bin Saud became ruler here and established the first Saudi state. In 1744 he formed an alliance with the scholar Sheikh Muhammad ibn Abd al-Wahhab.',
+        'His successors brought Najd and then much of Arabia under their rule, and Diriyah grew into the largest town in Najd. Imam Abdulaziz was assassinated during the afternoon prayer in the mosque of At-Turaif in 1803. Under his son, Imam Saud, who ruled until 1814, Salwa Palace is thought to have been completed.',
+        'The Ottomans sent armies from Egypt against the state from 1811. Ibrahim Pasha reached Diriyah in 1818 and took it after a siege of about six months. He had the town destroyed, and most of its people left, many of them for Riyadh, which became the capital of the second Saudi state in 1824.',
+        'The ruins stood almost empty for more than a century. A new town of Diriyah was founded in the late 1970s, and the first palaces of At-Turaif were restored in the 1980s. UNESCO inscribed the district in 2010, and it reopened after restoration in 2022.'
       ],
       religious: [
         'Diriyah was the centre of the 18th-century religious reform movement of Sheikh Muhammad ibn Abd al-Wahhab, which shaped religious life in the Arabian Peninsula. The restored Imam Muhammad bin Saud Mosque is part of the visit.'
@@ -556,7 +589,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'It sits beside Deera Square and the traditional Souq Al-Zal, making it a perfect start to exploring old Riyadh.'
       ],
       history: [
-        'The fort was built around 1865 by the Al Rashid rulers. On 15 January 1902, the young Abdulaziz ibn Saud and about 40 men captured Masmak in a daring dawn raid — the event that launched the unification of Saudi Arabia. The spearhead still lodged in the main door is a famous detail.'
+        'Work on the fort began in 1865 under Abdullah bin Faisal Al Saud. The Al Rashid of Hail then took Riyadh from the Al Saud, and it was their governor who completed the building in 1895, while the family of the young Abdulaziz lived in exile in Kuwait.',
+        'Abdulaziz left Kuwait with about 40 men, a number that grew to around 60, and hid for weeks in the desert during Ramadan. In mid-January 1902 he left some of them outside with the camels, climbed the wall of Riyadh by night with the rest, and waited in a house facing the fort.',
+        'At sunrise on 15 January the governor, Ajlan, came out of the gate, and Abdulaziz and his men rushed him. A spear thrown by his cousin Fahad bin Jiluwi missed and stuck in the wooden gate, where its tip can still be seen. Ajlan was killed, the garrison surrendered, and Abdulaziz was proclaimed ruler of Riyadh. That morning is counted as the start of the unification of Saudi Arabia, completed in 1932.',
+        'The fort was afterwards used to store weapons and ammunition, until the court moved to Murabba Palace in 1938. The city began restoring it in 1979, and it opened as a museum in 1995.'
       ],
       religious: null,
       highlights: ['Main gate with spearhead', 'Museum galleries', 'Deera Square', 'Souq Al-Zal (antiques, carpets, oud)'],
@@ -635,7 +671,14 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.3833, 49.5833], wiki: 'https://en.wikipedia.org/wiki/Al-Ahsa_Oasis',
       tagline: 'One of the world\'s largest palm oases — 2.5 million date palms.',
       overview: ['Al-Ahsa is a vast oasis of gardens, canals, springs and historic buildings, with roughly 2.5 million date palms. It was inscribed by UNESCO in 2018 as an evolving cultural landscape.'],
-      history: ['People have lived in Al-Ahsa since the Neolithic era thanks to its abundant springs. Key landmarks include Ibrahim Palace (Ottoman, 16th century), Jawatha Mosque (one of the first mosques in eastern Arabia, 7th century) and Al-Qaisariya Souq.'],
+      history: [
+        'People have lived in Al-Ahsa since the Neolithic era thanks to its abundant springs. Key landmarks include Ibrahim Palace (Ottoman, 16th century), Jawatha Mosque (one of the first mosques in eastern Arabia, 7th century) and Al-Qaisariya Souq.',
+        'Islam reached the oasis in the 7th century. In 899 the Qarmatians broke away from the Abbasid caliphs and made it the centre of their own state, and it is estimated that around the year 1000 some 100,000 people lived here.',
+        'The local Uyunids ended Qarmatian rule in 1077. The Usfurids and then the Jabrids followed them, until the Portuguese defeated the Jabrid ruler Muqrin in Bahrain in 1521.',
+        'The Ottomans took Al-Ahsa around 1550 and built in Hofuf. In 1670 the Banu Khalid drove them out and ruled for more than a century. The first Saudi state took the oasis in 1795, lost it in 1818, and the second Saudi state regained it in 1830.',
+        'The Ottomans returned in 1871 and stayed until 1913, when Abdulaziz took Hofuf and joined Al-Ahsa to his state. In 1922 he met the British envoys at nearby Uqair port to settle the borders with Iraq and Kuwait.',
+        'Oil changed the region after 1938, and Ghawar, the largest conventional oil field in the world, lies beside the oasis. The palm gardens lived on, and in 2018 they and the old towns around them entered the World Heritage List.'
+      ],
       religious: ['Jawatha Mosque is believed to be the site where the second Friday prayer in Islam was held, after the one in Madinah, when the Abdul Qais tribe embraced Islam.'],
       highlights: ['Al-Qarah Mountain caves', 'Ibrahim Palace', 'Jawatha Mosque', 'Al-Qaisariya Souq', 'Yellow Lake (Al-Asfar)'],
       hours: { summary: 'Oasis open at all times; sites typically 8:00 AM – 9:00 PM', details: [], note: '' },
@@ -725,7 +768,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.0169, 40.953], wiki: 'https://en.wikipedia.org/wiki/Rock_Art_of_Hail_Province',
       tagline: '10,000 years of human history carved in stone.',
       overview: ['Jubbah and Shuwaymis hold thousands of petroglyphs showing humans, camels, horses, ibex and inscriptions — one of the richest rock-art sites in the world, inscribed by UNESCO in 2015. At Jubbah, the carvings are concentrated on Jabal Umm Sinman and the nearby Jabal Ghouta, both sandstone hills overlooking what was once a Neolithic lake; at Shuwaymis, about 100 km south, they cover Jabal Al-Manjor and Jabal Raat.'],
-      history: ['The carvings span from about 9,000–10,000 years ago, when the Nafud had lakes supporting Neolithic and Thamudic communities, through to the early Islamic period. Jabal Ghouta, next to Jabal Umm Sinman, adds further Thamudic inscriptions and everyday-life scenes to the main panels.'],
+      history: [
+        'Ten thousand years ago this was not a desert. A lake up to 20 km long and 5 km wide lay below the hills of Jubbah, and people and animals gathered around its water.',
+        'The oldest carvings show ibex and hunters. At the two sites there are 147 scenes of hunting with dogs, thought to be about 8,000 years old or more. In some of them a line joins the dog to the hunter, which may be the earliest picture of a leash known anywhere.',
+        'Later artists carved cattle, when herding had become a way of life, and then horses. About 3,000 years ago the lakes had dried up, and the camel took over the rock. Beside it stand texts in Thamudic script and, later, in Arabic.',
+        'Read from the oldest panel to the newest, the rocks tell how people lived through the change from green land to desert. In 2015 the two sites together became the fourth place in Saudi Arabia on the UNESCO World Heritage List.'
+      ],
       religious: null,
       highlights: ['Jabal Umm Sinman and Jabal Ghouta (Jubbah)', 'Jabal Al-Manjor and Jabal Raat (Shuwaymis)', 'Life-size human and animal figures', 'Visitor centre'],
       hours: { summary: 'Daily, daytime', details: [], note: 'Shuwaymis is remote — tour recommended.' },
@@ -741,7 +789,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4773, 44.1793], wiki: 'https://en.wikipedia.org/wiki/Al-Okhdood',
       tagline: 'Ruins of the ancient city mentioned in the Qur\'an.',
       overview: ['Al-Ukhdood is the walled ruin of ancient Najran (Raqmat), with foundations, inscriptions and a millstone. The city dates from roughly 500 BCE to 500 CE, and its stone walls still enclose the fortress known locally as "Al-Qasabah", alongside Musnad (ancient South Arabian) and early Kufic inscriptions and the remains of a 1st-century-Hijri mosque.', 'A visitor center at the site displays artefacts recovered from the excavations, giving context to the walls and inscriptions before you walk the site itself.'],
-      history: ['It flourished from around 500 BCE on the incense route. In the 6th century CE it was the scene of persecution described in the Qur\'an.'],
+      history: [
+        'The town grew from about 500 BCE where the incense road from Yemen divides, one branch going north to the Mediterranean and the other east to the Gulf. Its great fort of stone and mud brick dates from around the 1st century BCE.',
+        'Its people first followed the old religions of southern Arabia. Christianity then took root here, a change that tradition connects with a preacher called Phemion and his pupil Abdullah ibn Thamir, and Najran became one of its chief centres in Arabia.',
+        'In the 520s the Himyarite king Dhu Nuwas, who had adopted Judaism, marched on Najran. Christians who refused to give up their faith were put to death and churches were burned. The army of Aksum, from Ethiopia, then crossed the sea and defeated him.',
+        'In the time of the Prophet ﷺ the people of Najran sent a delegation to Madinah and made a treaty with him. A mosque was built at Al-Ukhdood in the early Islamic period, and the town itself was gradually left for the place where modern Najran stands.',
+        'Saudi archaeologists have excavated here since 1979. Work in 1997 uncovered ancient tombs and Islamic graves, and a French team joined them in 2016.'
+      ],
       religious: ['Surah Al-Buruj (85:4–8) refers to "the People of the Ditch" (Ashab al-Ukhdood), believers who were burnt for their faith; tradition links this event to Najran.'],
       highlights: ['City walls and Al-Qasabah fortress', 'South Arabian (Musnad) and Kufic inscriptions', 'On-site visitor center', 'Remains of a 1st-century-Hijri mosque'],
       hours: { summary: 'Typically Sun – Thu 8:00 AM – 6:00 PM', details: [], note: '' },
@@ -755,7 +809,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2508, 44.4515], wiki: 'https://en.wikipedia.org/wiki/Bir_Hima_Rock_Petroglyphs_and_Inscriptions',
       tagline: 'Ancient wells and petroglyphs on the incense road.',
       overview: ['Hima holds wells that served caravans for 3,000 years and thousands of rock carvings and inscriptions in multiple ancient scripts. UNESCO inscribed the Hima Cultural Area as a World Heritage Site in 2021, covering more than 550 rock-art panels dated from around 7000–1000 BCE alongside Thamudic, Musnad, Nabataean, Greek, Syriac and Kufic inscriptions.', 'The six hand-cut Bir Hima wells are themselves more than 3,000 years old, and one carries a Musnad (ancient South Arabian) inscription naming the Himyarite king Dhu Nuwas, dated to 518 CE — among the latest and most historically significant texts at the site.'],
-      history: ['The Bir Hima wells were among the last water sources before crossing the desert. Carvings include hunting scenes and inscriptions in Musnad, Thamudic, Greek and early Arabic.'],
+      history: [
+        'Stone choppers and other very early tools show that people came to Hima in the Old Stone Age. The rock art itself was made over thousands of years, from about 7000 to 1000 BCE and later, with scenes of hunting, daggers, bows and long-horned cattle.',
+        'The wells made Hima a fixed stop for caravans between southern Arabia and the north. Merchants, soldiers and pilgrims cut their names and prayers into the rock while they rested, in Musnad, Thamudic, Nabataean, Greek and early Arabic writing.',
+        'In the 6th century an army of the Himyarite king Dhu Nuwas camped here. Inscriptions left at Hima speak of his campaign against the Christians of Najran, the event that many commentators connect with the People of the Ditch in the Qur\'an.',
+        'Modern study began in 1951, when an expedition with Harry St John Philby and the Belgian scholars Gonzague Ryckmans and Philippe Lippens copied thousands of texts and drawings in the region. Saudi surveys followed after 1976, and UNESCO inscribed Hima in July 2021.'
+      ],
       religious: null,
       highlights: ['Bir Hima wells (3,000+ years old)', 'Dhu Nuwas inscription, 518 CE', 'Petroglyphs across 550+ panels'],
       hours: { summary: 'Daytime', details: [], note: 'Remote; local guide advised.' },
@@ -1857,7 +1916,14 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.6471, 37.9137], 
       tagline: 'Capital of the Dadanite and Lihyanite kingdoms and an "open library" of inscriptions.',
       overview: ['Dadan is the excavated capital of an ancient Arabian kingdom, famous for its "Lion Tombs" carved high in the cliff. Nearby Jabal Ikmah is a canyon whose walls carry hundreds of inscriptions — often called an open-air library.'],
-      history: ['Dadan flourished from around the 9th to the 1st century BCE, controlling the incense route before the Nabataeans. The Ikmah inscriptions, in Dadanitic and other ancient scripts, record prayers, laws and offerings.'],
+      history: [
+        'Archaeologists think people were already living at Dadan in the Bronze Age. By the early first millennium BCE it was the seat of a kingdom, known by name to its neighbours and mentioned in the Hebrew Bible as Dedan.',
+        'The kings of Dadan were followed by the kings of Lihyan, who ruled from the same city at some time between the 5th and 1st centuries BCE; the exact dates are still debated. The caravans that carried frankincense, myrrh and spices north from southern Arabia stopped here, and the city grew rich on them.',
+        'Merchants from Ma\'in, in today\'s Yemen, had their own community at Dadan and married into local families, as the inscriptions record. Some of the tombs cut into the red cliff may be theirs, including one of the two guarded by carved lions.',
+        'At the centre of the city stood a temple to Dhu Ghaybah, the chief god of Lihyan. Excavators have found giant sandstone statues there, up to 2.6 metres tall, perhaps of kings or priests, and a basin carved from a single block that is said to hold about 26 cubic metres of water.',
+        'At Jabal Ikmah, close by, people cut almost 300 inscriptions into the rock, many of them recording offerings made to Dhu Ghaybah. They are now on UNESCO\'s Memory of the World Register.',
+        'By the 1st century BCE power had passed to the Nabataeans at Hegra, a short way to the north. King Saud University has excavated Dadan since 2004, and a large Saudi-French project joined the work in 2020.'
+      ],
       religious: null,
       highlights: ['Lion Tombs', 'Ongoing excavations', 'Jabal Ikmah inscriptions'],
       hours: { summary: 'Guided tours, typically daytime', details: [], note: 'Book in advance.' },
@@ -2334,7 +2400,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.7832, 45.1404], wiki: 'https://en.wikipedia.org/wiki/Qaryat_al-Faw',
       tagline: 'The ancient capital of Kindah on the edge of the Empty Quarter.',
       overview: ['Al-Faw (Qaryat al-Faw) is the ruin of a major caravan city on the north-western edge of the Rub\' al Khali, with a market, temples, houses, tombs, wall paintings and inscriptions. It became a UNESCO World Heritage Site in 2024.'],
-      history: ['Al-Faw flourished from about the 1st century BCE to the 4th century CE as the capital of the Kingdom of Kindah, on the trade route between southern Arabia and the Gulf and Mesopotamia.'],
+      history: [
+        'People knew this place long before the city: tools from the Old Stone Age have been found here, along with the remains of Neolithic settlements about 8,000 years old.',
+        'The city appeared around the 4th century BCE, where the caravan road from southern Arabia passes a gap in the Tuwaiq mountains. It flourished from about the 3rd century BCE to the 3rd century CE and is known as the capital of the first kingdom of Kindah.',
+        'Its people worshipped the god Kahl and welcomed the gods of their trading partners, such as Wadd and Shams. The finds show how far their contacts reached: painted walls with banquet scenes, a bust of the Greek goddess Artemis, stone plaques with carved ibexes, glass, and inscriptions in several South Arabian scripts.',
+        'From the 1st century CE the kings of Himyar, in Yemen, held power over the region. Around 300 the Kindah moved away to Hadhramaut, and the city was given up by about the 5th century.',
+        'Oil company workers reported the ruins in the 1940s. From the early 1970s a team from King Saud University led by Abdulrahman al-Ansari excavated them for some thirty years. In 2022 a new survey announced a rock-cut temple and 2,807 graves of different periods, and in July 2024 Al-Faw joined the World Heritage List.'
+      ],
       religious: null,
       highlights: ['Ancient souq', 'Temples and tombs', 'Rock art and inscriptions'],
       hours: { summary: 'Access usually with permission or a guided tour', details: [], note: 'Remote desert site.' },
