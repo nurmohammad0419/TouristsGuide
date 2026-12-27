@@ -1559,7 +1559,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.6319, 35.3795],
       tagline: 'One of the area\'s largest Early Stone Age sites, with over fifty excavated stone tools.',
       overview: ['Masyoun is a fenced, Heritage Commission-protected site near Radmiyah As-Sarw in north-west Tabuk Province, dating back to the early Stone Age (Palaeolithic). More than fifty stone tools of varying shapes and sizes have been recovered here, including arrowheads, grinding tools, hand axes, scrapers, hammerstones and chisels. The site also contains stone building foundations.'],
-      history: ['Attributed to the early Stone Age based on the recovered lithic toolkit; officially protected under Saudi Arabia\'s Antiquities, Museums and Urban Heritage Law (Royal Decree M/3, 1436H).'],
+      history: [
+        'Here in Wadi Damm people of the Stone Age made their scrapers, knives and chisels. On the rocks they left ibex, the wild goats they hunted, and dogs.',
+        'Attributed to the early Stone Age based on the recovered lithic toolkit; officially protected under Saudi Arabia\'s Antiquities, Museums and Urban Heritage Law (Royal Decree M/3, 1436H).'
+      ],
       religious: null,
       highlights: ['Over 50 recovered Stone Age tools (arrowheads, hand axes, scrapers, chisels)', 'Stone building foundations', 'Official Heritage Commission protection and signage'],
       hours: { summary: 'Fenced heritage site — viewable from outside the perimeter', details: [], note: 'Entry past the fence line is restricted; defacing or removing material is a legal offence.' },
@@ -6421,7 +6424,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.3341, 43.9391],
       tagline: 'A mudbrick heritage palace-museum with about 3,000 artefacts.',
       overview: ['Al-Dubaikhi Heritage Palace is a large mudbrick structure in the village of Al-Qwai\', west of Buraidah, built in traditional old-Najdi-house style. It has twelve rooms housing roughly 3,000 heritage items.'],
-      history: ['The Al-Dubaikhi family lived in the palace until around 1398 AH (1977–78) before it was restored and inaugurated as a museum on 30 April 2012.'],
+      history: [
+        'The Al-Dubaikhi family lived in the palace until around 1398 AH (1977–78) before it was restored and inaugurated as a museum on 30 April 2012.',
+        'What you see in the twelve rooms is the household of old Qassim: coffee pots, copper dishes, gear for drawing water from the well, ploughs, carpenters\' tools, school things, and the clothes and jewellery of the women.'
+      ],
       religious: null,
       highlights: ['Traditional mudbrick architecture', '~3,000 heritage items across 12 rooms'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -6685,7 +6691,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Ajlan Historic Mosque is more than 350 years old, built of mud, stone and tamarisk wood in the traditional Najdi style typical of Buraydah\'s oldest neighbourhoods.',
         'Nearby, the Muhammad Al-Muqbil Historic Mosque — also known as Al-Mansi (the "Forgotten") Old Mosque — predates 1378 AH (around 1958) and includes an underground khalwa, a small enclosed space traditionally used for individual prayer and retreat.'
       ],
-      history: ['Both mosques reflect the mud-brick religious architecture that served Buraydah\'s neighbourhoods before the city\'s 20th-century expansion.'],
+      history: [
+        'The Al-Ajlan mosque stood among the farms outside the old town wall. It is tiny, with room for about 33 people, but it was a school as well: children learned to write here and to know the Qur\'an by heart. And when neighbours quarrelled, this was where they came to make peace.',
+        'The Al-Muqbil mosque was the first in Al-Basr, west of the town. It was built by a man of the Al-Muhaimeed family. One muezzin of the same family, Sheikh Saleh, gave the call to prayer here for more than fifty years. The mosque bears the name of its last imam.',
+        'Both were restored in 2018 in the first phase of the national project for historical mosques.'
+      ],
       religious: ['Working or formerly working neighbourhood mosques; dress and behave respectfully, and avoid visiting during prayer times unless praying.'],
       highlights: ['350+ year old Najdi mosque', 'Underground khalwa prayer chamber', 'Traditional mud, stone and tamarisk construction'],
       hours: { summary: 'Exterior viewable at most times; respect active prayer times', details: [], note: '' },
@@ -6874,7 +6884,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.3989, 44.3849],
       tagline: 'Prehistoric Neolithic standing-stone monuments.',
       overview: ['Al-Shimasiyah\'s standing stones are a set of prehistoric Neolithic-period stone pillars erected in the local desert landscape, among the older archaeological traces found in Al-Qassim.'],
-      history: ['Part of a wider pattern of Neolithic stone monuments found across northern and central Arabia.'],
+      history: [
+        'Someone set these stones upright in the desert in the Neolithic, long before writing. Such pillars are between one and two metres high, and a group can stretch over some thirty metres.',
+        'In Al-Qassim they are known from only a few places, among them Al-Shimasiyah and the Qatan mountains. The region has other riddles of the same age: stone circles in the west, and in the east circles with a long wall like a tail.'
+      ],
       religious: null,
       highlights: ['Neolithic standing stones'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -6892,7 +6905,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Barqa Historic Mosque, in Al-Asyah governorate, predates 1323 AH (around 1905) and has since been restored in traditional Najdi style.',
         'Beside it lies the Zubaydah Pool, a historic rainwater cistern on Darb Zubaydah — the Abbasid-era pilgrim road from Kufa and Basra to Makkah — that once supplied water to travellers passing through Al-Barqa.'
       ],
-      history: ['Darb Zubaydah, improved in the 8th century and named for Zubaydah, wife of Caliph Harun al-Rashid, ran through this part of Al-Qassim, and settlements like Al-Barqa grew around its wells and cisterns.'],
+      history: [
+        'Fahd bin Turki Al-Fahid built the mosque in 1323 AH, about 1905, and was its first imam. Ten years later the Friday prayer was held here too, and it stayed here for more than ninety years, until 2007.',
+        'The walls are of mud and stone, the roof of tamarisk wood and palm fronds. Under the prayer hall lies a room for quiet prayer, and the minaret is only about eight metres high. The mosque was renewed in the project for historical mosques that began in 2018.',
+        'Darb Zubaydah, improved in the 8th century and named for Zubaydah, wife of Caliph Harun al-Rashid, ran through this part of Al-Qassim, and settlements like Al-Barqa grew around its wells and cisterns.'
+      ],
       religious: ['A working or formerly working neighbourhood mosque — dress and behave respectfully.'],
       highlights: ['Pre-1323 AH Najdi mosque', 'Historic Darb Zubaydah rainwater cistern'],
       hours: { summary: 'Open area; respect mosque prayer times', details: [], note: '' },
@@ -6941,7 +6958,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Several smaller heritage sites lie across Al-Asyah governorate\'s desert hinterland, reachable mainly by car as separate stops rather than one walkable cluster.',
         'Qasr Khuraif bin Fawaz Al-Tuwayan, at Al-Saih, is a traditional mud palace. At Hallat Al-Nibaj lie the ruins of an old settlement, the Ruins of Bani Amir. The Al-Baisiyah Wells and Al-Naq\' Well are old water sources in the Nufud Al-Asyah desert. The Al-Asyah Neolithic Stone Tails are prehistoric stone circles and enclosures roughly 100–200 metres long.'
       ],
-      history: ['Together these sites trace a long span of settlement in Al-Asyah\'s desert margins, from Neolithic stone monuments through pre-modern wells and mud palaces.'],
+      history: [
+        'Together these sites trace a long span of settlement in Al-Asyah\'s desert margins, from Neolithic stone monuments through pre-modern wells and mud palaces.',
+        'In the first centuries of Islam this place was called Al-Nibaj and was a town. An inscription from that age was found at the spring of Ibn Fuhaid.',
+        'Much older are the stone tails: a large circle of stones, and from it a wall that runs through the desert for one or two hundred metres.'
+      ],
       religious: null,
       highlights: ['Qasr Khuraif bin Fawaz Al-Tuwayan', 'Ruins of Bani Amir, Hallat Al-Nibaj', 'Al-Baisiyah & Al-Naq\' Wells', 'Neolithic stone circles'],
       hours: { summary: 'Open desert sites, daylight hours', details: [], note: '' },
@@ -7351,7 +7372,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Hanadir Rock Inscriptions Site is a red hill carrying Thamudic inscriptions and rock art.',
         'Al-Usudah Al-Shamali Rock Art Site preserves further Thamudic script and tribal markings nearby.'
       ],
-      history: ['Part of the wider body of Thamudic rock art found across Al-Qassim and central Arabia, left by pre-Islamic Arabian peoples.'],
+      history: [
+        'People have carved words and pictures into the rocks of Al-Qassim since the early first millennium BCE. The oldest texts are in Thamudic letters; Nabataean ones followed in the second century BCE.',
+        'The same landscape belongs to a famous love story. In Uyun Al-Jiwa stands the rock of Antarah, which tradition links with the warrior and poet Antarah ibn Shaddad.'
+      ],
       religious: null,
       highlights: ['Thamudic inscriptions', 'Tribal rock markings'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7797,7 +7821,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [27.9103, 42.3899],
       tagline: 'A scattered cluster of petroglyph hills and painted caves around Baqaa, from the Thamudic era to early Islam.',
       overview: ['The desert around Baqaa, east of Hail, holds a dense scatter of rock-art and inscription sites, most within easy reach of each other for a combined desert excursion: Jabal Jildiyah (pre-Islamic Thamudic carvings, 26 km south of Baqaa), the Cave of Janin (a roughly 50 m prehistoric cave with hand-prints and human and animal figures alongside Thamudic script), Jibal al-Humaymiyah (camels, mountain goats and hunting scenes), Jabal al-Rumayminat (inscriptions along the old Hail–Baqaa caravan route), Bab al-Hallah (human and animal rock drawings) and Qaltat al-Zarqa al-Fawqa and Ghiran Sa\'dun (clear Thamudic inscriptions, the latter also carrying a 4th-century AH/10th-century CE early Islamic inscription alongside carvings roughly 2,500 years old).'],
-      history: ['Together these sites span from prehistoric and Thamudic rock art (some of it over two millennia old) through to early Islamic-period inscriptions, reflecting Baqaa\'s long use as a waypoint for travellers crossing this stretch of northern Najd.'],
+      history: [
+        'In the cave of Janin, which goes about fifty metres into the rock, people of old left the prints of their hands. On the rocks here there are wild goats, cattle and camels, and people who seem to be dancing.',
+        'At Jildiyah, about sixty kilometres east of Hail, others scratched short texts beside their pictures of people and animals. Thamudic, Nabataean and Palmyrene letters are known from the Hail region, a sign of how many different travellers came this way.',
+        'Together these sites span from prehistoric and Thamudic rock art (some of it over two millennia old) through to early Islamic-period inscriptions, reflecting Baqaa\'s long use as a waypoint for travellers crossing this stretch of northern Najd.'
+      ],
       religious: null,
       highlights: ['Jabal Jildiyah', 'Cave of Janin (hand-prints, ~50 m cave)', 'Jibal al-Humaymiyah', 'Jabal al-Rumayminat (caravan-route inscriptions)', 'Bab al-Hallah', 'Qaltat al-Zarqa al-Fawqa & Ghiran Sa\'dun'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7984,7 +8012,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         "Old Al-Ba'ayith is a historic settlement in Al-Sulaimi Governorate covering roughly 36,000 m², with more than 50 traditional Najdi mud-brick houses and ancient wells. The village doubled as a Darb Zubaydah waystation — Al-Hajir station — on the Abbasid pilgrim road, with two reservoirs and building foundations surviving on the banks of Wadi Al-Rummah, and a nearby second listed waystation, Hisi (Al-Ajajah).",
         "The village's old mosque was founded in 1345 AH (1926–27 CE) under the patronage of King Abdulaziz, reflecting the settlement's continued importance into the early Saudi state period."
       ],
-      history: ["Al-Ba'ayith's dual role — a substantial residential Najdi village and a station on the Kufa–Makkah pilgrim road — mirrors other Darb Zubaydah settlements across Hail Province such as Fayd, though on a smaller scale. Its mosque's 1926–27 founding under King Abdulaziz places it within the early consolidation of the Saudi state."],
+      history: [
+        'For about 500 kilometres the pilgrim road from Kufa ran through the land of Hail, with some 22 stations on it. Al-Hajir was one of them. Beside its two pools the ground is still full of broken pottery, glazed ware and glass, left behind by caravans.',
+        'Al-Ba\'ayith\'s dual role — a substantial residential Najdi village and a station on the Kufa–Makkah pilgrim road — mirrors other Darb Zubaydah settlements across Hail Province such as Fayd, though on a smaller scale. Its mosque\'s 1926–27 founding under King Abdulaziz places it within the early consolidation of the Saudi state.'
+      ],
       religious: ["The mosque, endowed under King Abdulaziz in 1345 AH, remains part of the village's religious life; the Darb Zubaydah waystation itself served centuries of Hajj pilgrims passing from Iraq toward Makkah."],
       highlights: ["50+ traditional Najdi mud houses (36,000 m²)", 'Al-Hajir Darb Zubaydah station (2 reservoirs, Wadi Al-Rummah)', "Old mosque (founded 1926–27, King Abdulaziz)", 'Hisi (Al-Ajajah) — a further listed Darb Zubaydah waystation nearby'],
       hours: { summary: 'Open area, daylight hours; mosque open for prayer times', details: [], note: '' },
@@ -9425,6 +9456,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Taif\'s old town grew up around this market as the city\'s role as a trading centre and summer retreat for Makkah\'s elite expanded through the Ottoman and early Saudi periods; Bab Al-Rea was one of several gates controlling access to the walled town.',
+        'Every craft had its own lane: the goldsmiths, the leather workers, the sellers of ghee, cheese and honey. A market leader kept order. Tribes, merchants and poets met here, because Taif lay at a crossing of the caravan and pilgrim roads.',
+        'Some of it lives on. In a shop only a few square metres in size a distiller still makes rose oil in copper pots, as his father and grandfather did.',
         'As Taif expanded in the later 20th century, the new city grew up around the old quarter, leaving Souq Al-Balad and Bab Al-Rea as a preserved historic core alongside nearby palaces such as Shubra and the Qurwa mansions.'
       ],
       highlights: ['Bab Al-Rea, a surviving historic gate tower', 'Traditional shops selling Taif rose products and spices', 'Old-town streets close to Shubra Palace'],
@@ -10672,12 +10705,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [22.194987, 40.834234],
       tagline: 'Two Abbasid-era reservoirs engineered for Hajj caravans on the Kufa–Makkah road.',
       overview: [
-        'In the Wadi Al-Aqiq corridor between Taif and Al-Muwayh, two large circular reservoirs — Birkat Wajrah (also known as Birkat Al-Khurabah) and Birkat Al-Aqiq at Ghamrah — survive as some of the most substantial surviving water infrastructure of Darb Zubaydah, the great Abbasid-era pilgrim road from Kufa to Makkah.',
+        'In the Wadi Al-Aqiq corridor between Taif and Al-Muwayh, two large reservoirs — Birkat Wajrah (also known as Birkat Al-Khurabah) and Birkat Al-Aqiq at Ghamrah — survive as some of the most substantial surviving water infrastructure of Darb Zubaydah, the great Abbasid-era pilgrim road from Kufa to Makkah.',
         'Birkat Wajrah, dated to the 2nd century AH (8th century CE), combines a reservoir with underground channels and an attached palace; Birkat Al-Aqiq is a 50-metre square reservoir from the same period, built alongside an ancient mosque to serve pilgrims resting at this stage of their journey.'
       ],
       history: [
-        'Darb Zubaydah required engineering on an immense scale to support the Hajj caravans travelling overland from Iraq, including reservoirs like these designed to capture and store seasonal floodwater for use by thousands of pilgrims, their animals and accompanying traders.',
-        'The underground channels feeding Birkat Wajrah reflect sophisticated water-management techniques, directing flow from the surrounding wadi into controlled storage rather than relying on unpredictable surface collection alone.'
+        'The road from Kufa to Makkah had 54 stations. By the time pilgrims reached this valley, most of the road lay behind them.',
+        'At Al-Kharabah the flood water first ran through a rectangular basin, where sand and mud sank to the bottom. Only then did it flow into the great round pool, which has steps all the way round, so that many people could reach the water at once.',
+        'Darb Zubaydah required engineering on an immense scale to support the Hajj caravans travelling overland from Iraq, including reservoirs like these designed to capture and store seasonal floodwater for use by thousands of pilgrims, their animals and accompanying traders.'
       ],
       religious: ['As stations on the pilgrim road from Kufa to Makkah, these reservoirs supported the physical journey of countless Hajj pilgrims across the early Islamic centuries, making them part of the tangible infrastructure behind one of Islam\'s five pillars.'],
       highlights: ['Birkat Wajrah — 8th-century reservoir with underground channels and a palace', 'Birkat Al-Aqiq — 50 m square Abbasid-era reservoir with an ancient mosque', 'Major surviving infrastructure of the historic Darb Zubaydah pilgrim road'],
@@ -11980,8 +12014,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Together they give a condensed picture of traditional Najdi life in Na\'am — worship, water management and defence — within walking distance of each other.',
       ],
       history: [
+        'In the sixteenth and seventeenth centuries Na\'am was a fortified place. Its remains spread over about five square kilometres, with watchtowers and a wall some four metres high.',
         'Ibn Irar Mosque, built over two centuries ago, is among the older working mosques in the Al-Hariq area, while the Lasad Dam reflects the long Najdi tradition of small-scale water management to support oasis farming.',
-        'The Tuwaiq tower and the Al-Husayniyah ruins point to the area\'s need for defensible lookout points along the escarpment in earlier, less settled times.',
+        'The Tuwaiq tower and the Al-Husayniyah ruins point to the area\'s need for defensible lookout points along the escarpment in earlier, less settled times.'
       ],
       religious: null,
       highlights: ['Al-Husayniyah ruins', 'The historic Lasad Dam', 'Ibn Irar Mosque (200+ years old)', 'A Tuwaiq escarpment watchtower'],
@@ -16170,7 +16205,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Wadi Tathlith preserves rock art and inscriptions carved into the valley\'s rock faces, part of the broader tradition of open-air rock art found across the wadis of southern Arabia, left by travellers and inhabitants over an uncertain span of centuries before and into the Islamic era.',
         'Na\'am Village Rock Art, centred on the Al-Zarq Center, is a further concentration of carvings and inscriptions near Tathlith, together with Wadi Tathlith forming one of the richer rock-art clusters documented in this part of Asir.'
       ],
-      history: ['Rock art sites like these are among the most valuable records of pre-modern life in areas with few standing buildings, as the carvings — of animals, human figures, inscriptions and tribal marks — were left by successive generations of travellers and herders moving along the wadi.'],
+      history: [
+        'Stone Age people already lived in Wadi Tathlith and left hand axes, scrapers and arrowheads behind.',
+        'At Mount Muraighan a king had his victory carved in stone. The text, in the Sabaean script of Yemen, tells of a campaign of Abraha against the tribes of Ma\'add. It is the same Abraha whom Muslims know from the story of the elephant.',
+        'Rock art sites like these are among the most valuable records of pre-modern life in areas with few standing buildings, as the carvings — of animals, human figures, inscriptions and tribal marks — were left by successive generations of travellers and herders moving along the wadi.'
+      ],
       religious: null,
       highlights: ['Wadi Tathlith rock carvings and inscriptions', 'Na\'am Village rock art (Al-Zarq Center)'],
       hours: { summary: 'Daylight hours', details: [], note: 'Best light for viewing carvings is morning or late afternoon.' },
@@ -17179,7 +17218,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.512553, 40.594328],
       tagline: "A 19th-century stone castle on the slope of Mount Al-Arfa', near Souq Okaz.",
       overview: ["Al-Arfa' Castle stands on the historic Mount Al-Arfa', north-east of Taif and close to Souq Okaz. It protected the trade and travel routes of the area and served as a stronghold for military leaders.", "The castle was built on three levels, the first of stone and the upper two of clay, with separate areas for the ruler and his staff. A round watchtower (mirqab) is crowned with a band of white quartz, and wells inside the castle supplied water through the year."],
-      history: ["It was built in the late 13th century AH (19th century CE). The surrounding Al-Arfa' hills are far older as a site of human activity, with ancient animal drawings, Thamudic inscriptions and Kufic writing.", "In 2025 a team from King Abdulaziz University published a detailed 3D survey of the castle to support its conservation."],
+      history: [
+        'It was built in the late 13th century AH (19th century CE). The surrounding Al-Arfa\' hills are far older as a site of human activity, with ancient animal drawings, Thamudic inscriptions and Kufic writing.',
+        'How old is the human story on this mountain? Stone axes found at Mount Al-Arfa\' are thought to be about 230,000 years old. Much later people left pottery, flint tools and grinding stones, and drew pictures on the rocks.',
+        'In 2025 a team from King Abdulaziz University published a detailed 3D survey of the castle to support its conservation.'
+      ],
       religious: null,
       highlights: ["Round stone watchtower with a white quartz crown", "Rock art and old inscriptions on the nearby hills", "Close to Souq Okaz and Mishrefah Palace"],
       hours: {"summary": "Verification pending — check before visiting", "details": [], "note": "We found no published opening hours; the exterior may be all that can be seen."},
