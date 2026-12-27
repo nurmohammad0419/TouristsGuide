@@ -648,7 +648,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.6478, 46.7107], wiki: 'https://en.wikipedia.org/wiki/National_Museum_of_Saudi_Arabia',
       tagline: 'The story of Arabia from the dinosaurs to the modern Kingdom.',
       overview: ['Set in the King Abdulaziz Historical Centre, the museum has eight galleries covering geology, ancient kingdoms, the Prophet\'s ﷺ mission, the two Saudi states and unification. It is the best introduction to the country.'],
-      history: ['Opened in 1999 to mark 100 years since the recapture of Riyadh. The surrounding park includes the Murabba Palace, King Abdulaziz\'s former residence.'],
+      history: [
+        'A national museum had been discussed since the 1980s. The hundredth anniversary, by the Islamic calendar, of the capture of Riyadh gave the reason and the deadline: it had to be planned and built in only 26 months.',
+        'It opened in January 1999 beside Murabba Palace, the former residence of King Abdulaziz, as part of a plan that renewed the whole Murabba quarter.',
+        'Its eight halls lead from the making of the earth to the Hajj. Among the objects are a large piece of the meteorite from the Wabar craters, the skeleton of an ancient elephant-like animal called Platybelodon, and large models of Diriyah and Makkah.'
+      ],
       religious: ['A dedicated gallery covers the Prophet\'s ﷺ mission and the early Islamic period, with models of Makkah and Madinah and historic manuscripts.'],
       highlights: ['Man and Universe gallery', 'Pre-Islamic kingdoms', 'The Prophet\'s Mission gallery', 'Murabba Palace next door'],
       hours: { summary: 'Reported: Sat and Mon – Wed 9:00 AM – 7:00 PM; Thu 9:00 AM – 10:00 PM; Fri 2:00 PM – 10:00 PM; closed Sun', details: [], note: 'Hours change seasonally and sources differ — check before going, especially for a Sunday.' },
@@ -707,7 +711,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.4098, 49.6879], wiki: 'https://en.wikipedia.org/wiki/Al-Qarah_Mountain_(Saudi_Arabia)',
       tagline: 'Naturally cool limestone caves in the heart of the oasis.',
       overview: ['Jabal Al-Qarah is a 75 m hill riddled with narrow canyons and caves that stay cool even in summer. A visitor path leads through the main cave, and the area hosts a heritage village and pottery workshops.'],
-      history: ['The caves were formed by erosion of soft limestone, and the hill carries historical weight from the ancient Dilmun civilisation that once spanned the Gulf. The site was inscribed by UNESCO in 2018 as part of the Al-Ahsa Oasis World Heritage listing. The nearby pottery tradition at the hill\'s foot has been passed down for generations.'],
+      history: [
+        'The caves were formed by erosion of soft limestone, and the hill carries historical weight from the ancient Dilmun civilisation that once spanned the Gulf. The site was inscribed by UNESCO in 2018 as part of the Al-Ahsa Oasis World Heritage listing. The nearby pottery tradition at the hill\'s foot has been passed down for generations.',
+        'The mountain began to take shape more than 2.5 million years ago. Arab geographers knew it as Ras al-Qarah, and Saudipedia says that kings of Kindah lived on its summit before Islam. The poet Imru\' al-Qais mentions it.',
+        'Four old villages, Al-Qarah, Al-Tuwaithir, Al-Dalwah and Al-Tuhaymiyah, lie around it. Potters had their workshops in some of the caves, and villagers hid important documents in the mountain. There are legends too, such as the one that Judas wandered in and was never seen again.',
+        'Scientists surveyed the caves in 1976. The main one was lit and opened with a museum and cafés as the Land of Civilisations around 2016.'
+      ],
       religious: null,
       highlights: ['Natural cave walk', 'Pottery workshops', 'Sunset over the oasis'],
       hours: { summary: 'Typically daily ~4:00 PM – 11:00 PM (seasonal)', details: [], note: '' },
@@ -1143,7 +1152,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.3483, 35.6948],
       tagline: 'A hilltop fort overlooking Duba\'s old market and harbour.',
       overview: ['King Abdulaziz Castle stands at the highest point of Duba\'s old town, overlooking the town\'s market and the Red Sea coast. A roughly 1,000 m² limestone fort, it served as the regional emirate\'s headquarters.'],
-      history: ['Built in 1352H (1933 CE), partly with stone carried from the older Al-Muwaylih Castle nearby.'],
+      history: [
+        'Duba was a stop on the coastal road of the Egyptian pilgrims long before the castle, and its harbour sheltered trading and fishing boats. Old wells for the caravans once stood in the valley.',
+        'Built in 1352H (1933 CE), partly with stone carried from the older Al-Muwaylih Castle nearby.',
+        'It was built soon after the unification of the Kingdom, so it is one of the youngest forts in Saudi Arabia. A plaque over the eastern gate says that it was built in the reign of King Abdulaziz. It has four watchtowers.',
+        'For years it was the seat of the government of the area. It has been restored, and in 2022 the Heritage Commission put it on the national register of architectural heritage.'
+      ],
       religious: null,
       highlights: ['Hilltop views over Duba', 'Old town and market below', '1933 limestone fort, former emirate headquarters'],
       hours: { summary: 'Unconfirmed — check locally', details: [], note: '' },
@@ -1204,7 +1218,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.05763, 35.16808],
       tagline: "Restored stone and mud-brick houses among doum palms on the NEOM coast.",
       overview: ["Al-Khuraybah is an old coastal village north of Sharma. Its low houses are built of rough stone and mud brick, with palm and timber beams sticking out of the walls, wooden shutters and small courtyards. Some houses have been rebuilt to roof height, while others are kept as low ruins.", "Large groups of doum palms, a palm with a forked trunk, grow between the houses. The shore is close by, with fishing boats and shaded seating beside the water."],
-      history: ["The village stands over the harbour of ancient Aynuna. A Saudi-Polish team that excavated Aynuna in 2014–2018 describes the harbour as covered by the modern town, with a trading post about 3 km inland. They consider Aynuna very probably the Nabataean port of Leuke Kome, although this is still debated.", "The traveller Richard Burton wrote of El-Khuraybah in the 1870s as the seaport of Aynunah. A project sign at the site says NEOM Heritage carried out restoration work at Al-Khuraybah and Al-Muwaylih, planned from March 2025 to March 2026."],
+      history: [
+        'The village stands over the harbour of ancient Aynuna. A Saudi-Polish team that excavated Aynuna in 2014–2018 describes the harbour as covered by the modern town, with a trading post about 3 km inland. They consider Aynuna very probably the Nabataean port of Leuke Kome, although this is still debated.',
+        'Aynuna was in use from the 2nd century BCE. In the 1st century CE it was the last convenient harbour on the sea route from Yemen and India. Incense, pepper, muslin and silk were landed here, packed again and carried by caravan to Petra and Gaza, and on to the Roman Empire.',
+        'The archaeologists found stores for the goods, tombs, glass, bronzes and even remains of the spices. People lived on here until the 8th century, and in Islamic times the place was a stop on the Hajj road from Egypt.',
+        'The traveller Richard Burton wrote of El-Khuraybah in the 1870s as the seaport of Aynunah. A project sign at the site says NEOM Heritage carried out restoration work at Al-Khuraybah and Al-Muwaylih, planned from March 2025 to March 2026.'
+      ],
       religious: null,
       highlights: ["Restored stone and mud-brick houses", "Large groves of forked doum palms", "Harbour area of ancient Aynuna", "Quiet shore with fishing boats"],
       hours: {"summary": "Verification pending — check before visiting", "details": [], "note": "We found no published visiting hours. The village is inside the NEOM area, where access can change."},
@@ -1964,7 +1983,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       muslimSite: true, coords: [24.4672, 39.6158], 
       tagline: 'The resting place of many of the Prophet\'s ﷺ family and companions.',
       overview: ['Al-Baqi is the main cemetery of Madinah, directly south-east of the Prophet\'s Mosque. Graves are simple and unmarked, in keeping with local practice.'],
-      history: ['Used since the time of the Prophet ﷺ, it contains the graves of many of his wives, his daughter Fatimah (according to many accounts), his son Ibrahim, his uncle Abbas, Caliph Uthman ibn Affan and thousands of companions.'],
+      history: [
+        'When the Prophet ﷺ came to Madinah in 622, this was open ground overgrown with boxthorn, and he chose it as a cemetery. The first of the Ansar to be buried here was As\'ad ibn Zurarah, and the first of the emigrants from Makkah was Uthman ibn Maz\'un, around 624.',
+        'The Prophet\'s ﷺ daughter Ruqayyah was buried here in 624, while he was at Badr, and later her sisters Zaynab and Umm Kulthum and his baby son Ibrahim.',
+        'Used since the time of the Prophet ﷺ, it contains the graves of many of his wives, his daughter Fatimah (according to many accounts), his son Ibrahim, his uncle Abbas, Caliph Uthman ibn Affan and thousands of companions.',
+        'Caliph Uthman was first buried just outside. The Umayyad caliph Muawiyah enlarged the cemetery so that his grave lay within it. Hasan ibn Ali, the grandson of the Prophet ﷺ, also rests here.',
+        'Over the centuries domes were raised over many of the graves. They were removed in 1806, when the first Saudi state held Madinah, rebuilt in the 19th century, and removed again in 1925–1926.'
+      ],
       religious: ['The Prophet ﷺ used to visit Al-Baqi and pray for those buried there. Visitors send greetings of peace and supplicate for the deceased, following the Sunnah.'],
       highlights: ['Graves of companions and family of the Prophet ﷺ'],
       hours: { summary: 'Usually opened for men after Fajr and after Asr', details: [], note: 'Women may view from outside the fence.' },
@@ -1978,7 +2003,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       muslimSite: true, coords: [24.4767, 39.5970], 
       tagline: 'Small historic mosques at the site of the Battle of the Trench.',
       overview: ['A group of small mosques on the western slopes of Mount Sal\'a, beside the large modern Al-Khandaq Mosque. The area marks where the Muslims dug a trench to defend Madinah.'],
-      history: ['In 627 CE (5 AH) a confederate army besieged Madinah. On the advice of Salman al-Farsi, the Muslims dug a trench (khandaq) across the open northern approach. After weeks of siege and a fierce storm, the attackers withdrew.'],
+      history: [
+        'In 627 CE (5 AH) a confederate army besieged Madinah. On the advice of Salman al-Farsi, the Muslims dug a trench (khandaq) across the open northern approach. After weeks of siege and a fierce storm, the attackers withdrew.',
+        'The mosques stand where the Prophet ﷺ and his companions are said to have prayed and kept watch. They were first built of stone while Umar ibn Abd al-Aziz was governor of Madinah, about 706 to 712.',
+        'Al-Fath, the largest, and the mosque of Salman al-Farsi were renewed in 575 AH (1179) by the minister Sayf al-Din Abu al-Hayja, and rebuilt under the Ottoman sultan Abdulmejid I in 1851.',
+        'In spite of the name, most lists count six here; some people add the mosque of the two qiblas as the seventh. The mosque of Abu Bakr was taken down in modern times. Others have lately been rebuilt in their old form.'
+      ],
       religious: ['The Battle of the Trench (Al-Ahzab) is described in Surah Al-Ahzab. The mosque of Al-Fath is associated with the place where the Prophet ﷺ supplicated for victory.'],
       highlights: ['Al-Fath Mosque', 'Salman al-Farsi Mosque', 'Al-Khandaq Mosque'],
       hours: { summary: 'Area open daily; mosques open for prayers', details: [], note: '' },
@@ -2139,7 +2169,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.5038, 38.053158],
       tagline: 'The Umayyad and Abbasid-era trading town once known as Qarh.',
       overview: ['Al-Mabiyat, about 20 km south-west of AlUla, was a thriving early Islamic city known in its day as Qarh. In the 10th century it was the main commercial centre of Wadi Al-Qura and an important station on the Syrian Hajj route, with substantial residential and commercial remains still visible at the site.'],
-      history: ['The town flourished under the Umayyad and Abbasid caliphates as a trade hub along the pilgrimage and caravan road linking the Levant to the Hijaz, before being eclipsed by other settlements in the valley.'],
+      history: [
+        'Qurh had a famous market before Islam, on the caravan road that carried incense to the north. The Islamic town took shape in the 7th and 8th centuries and became the capital of Wadi al-Qura.',
+        'In the 10th century the geographer al-Maqdisi called it the second town of the Hijaz after Makkah. A wall about 800 metres long on each side ran round houses, streets and markets, and kilns outside it made pottery and tiles.',
+        'It was abandoned by the end of the 12th century. One scholar connects this with the Crusades, which kept Syrian pilgrims from the road. AlUla, further north, took its place.',
+        'King Saud University excavated the town, which lay under metres of earth. Since 2022 German archaeologists have been surveying its plan with the Royal Commission for AlUla.'
+      ],
       religious: ['As a station on the historic Syrian Hajj route, Al-Mabiyat would have hosted generations of pilgrims travelling toward Makkah and Madinah.'],
       highlights: ['Early Islamic residential ruins', 'Ancient marketplace remains', 'Syrian Hajj route history'],
       hours: { summary: 'Daylight hours', details: [], note: 'Check with the Royal Commission for AlUla for current access.' },
@@ -2172,7 +2207,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Mahd Al-Dhahab ("Cradle of Gold"), also known historically as Ma\'din Bani Sulaym, is one of the oldest gold-mining areas in Arabia, with evidence of extraction dating back to around the 30th century BCE and continuing into the Abbasid period. The site preserves an early Islamic settlement, circular water reservoirs, the ruins of a large palace and traces of a small mosque.',
         'Nearby stands Birkat Al-Ma\'din, a historic reservoir that served both the Darb Zubaydah pilgrim road and the mining settlement\'s water needs.'
       ],
-      history: ['Gold has been extracted here across millennia, from ancient pre-Islamic workings through intensive mining under the Abbasid caliphate, when the settlement grew into a fortified town with its own water infrastructure and religious buildings. The area gives its name to the modern governorate and remains an active mining region today.'],
+      history: [
+        'Gold was dug here in at least three ages. Some accounts put the first mining as early as about 3000 BCE; American geologists found signs of work from around 950 BCE. Miners followed the veins down to 85 metres below the ground.',
+        'In the time of the Prophet ﷺ the mine belonged to the Banu Sulaym. The second great age was under the Abbasids, from 750 to 1258: Kufic inscriptions were found in the waste, and tens of thousands of stone tools for crushing ore still lay about.',
+        'The American engineer Karl Twitchell examined the mine in the 1930s for King Abdulaziz. The Saudi Arabian Mining Syndicate then worked it from 1939 to 1954 and took out 765,768 ounces of gold and about a million ounces of silver.',
+        'It was opened again in the 1980s under King Fahd. Some writers have linked it with the gold mines of King Solomon, but there is no proof.'
+      ],
       religious: null,
       highlights: ['Ancient and Abbasid-era mine workings', 'Early Islamic settlement ruins', 'Circular reservoirs', 'Birkat Al-Ma\'din (Darb Zubaydah station)', 'Palace and mosque remains'],
       hours: { summary: 'Daylight hours', details: [], note: 'Active mining area nearby — keep to marked heritage zones.' },
@@ -2306,7 +2346,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [23.650833, 38.519444],
       tagline: 'Madinah\'s historic Red Sea seaport, in use from the time of Caliph Umar.',
       overview: ['On the Al-Rais coast of Badr governorate, Al-Jar was the principal Red Sea seaport serving Madinah from the time of Caliph Umar ibn Al-Khattab through the following centuries. Surviving remains include ancient walls, the ruins of a harbour, and Islamic-era pottery recovered from the site.'],
-      history: ['Al-Jar handled goods and travellers bound for Madinah for several centuries after the early Islamic conquests, making it a key link in the city\'s maritime supply chain before its role declined in favour of other Red Sea ports.'],
+      history: [
+        'Al-Jar has been called the first seaport of the Islamic state. During a famine in the time of Caliph Umar, his governor in Egypt, Amr ibn al-As, reopened the old canal between the Nile and the Red Sea, so that ships could bring Egyptian grain to the Hijaz.',
+        'Al-Jar handled goods and travellers bound for Madinah for several centuries after the early Islamic conquests, making it a key link in the city\'s maritime supply chain before its role declined in favour of other Red Sea ports.',
+        'The port declined in the 11th and 12th centuries. One reason was the danger from the Crusaders, who threatened Madinah and the trade of the Red Sea. By the early 13th century it was deserted. The place is known today as Al-Buraykah.'
+      ],
       religious: ['As Madinah\'s main port for several centuries, Al-Jar would have received pilgrims and goods supporting the Prophet\'s Mosque and the wider city.'],
       highlights: ['Ancient harbour walls', 'Harbour ruins', 'Islamic-era pottery finds'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -2829,7 +2873,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.1830, 50.3330], wiki: 'https://en.wikipedia.org/wiki/King_Fahd_Causeway',
       tagline: 'A 25 km bridge across the sea to Bahrain.',
       overview: ['The King Fahd Causeway links Saudi Arabia and Bahrain across the Gulf. A central island has towers with restaurants and viewing decks overlooking the sea.'],
-      history: ['Opened in 1986, it is one of the busiest border crossings in the region.'],
+      history: [
+        'The idea goes back to 1954, when King Saud visited Bahrain. In 1965 King Faisal and the Prime Minister of Bahrain took it up again. Bahrain changed from driving on the left to driving on the right in 1967, like its neighbours.',
+        'After years of studies the two states signed the agreement in July 1981, and a plaque marked the start of work on 11 November 1982. The last section of bridge was put in place on 11 April 1985, and the two countries were joined.',
+        'The causeway was opened on 26 November 1986 and named after King Fahd. It took some 350,000 cubic metres of concrete and cost about 3 billion riyals. By 2010 around 25,000 vehicles were crossing it every day.'
+      ],
       religious: null,
       highlights: ['Observation towers', 'Sea views'],
       hours: { summary: 'Open 24 hours', details: [], note: 'Toll applies; crossing to Bahrain requires entry documents.' },
@@ -3423,7 +3471,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Built around 1369–1370 AH (1950 CE), the Rafha pumping station was one of a chain built along the route of Tapline — the Trans-Arabian Pipeline that carried Saudi crude oil overland from the Eastern Province across the kingdom to the Mediterranean coast of Lebanon between 1950 and the mid-1970s.',
         'As with Arar and Turaif further along the line, the arrival of Tapline brought roads, housing, a workforce and services that transformed Rafha from a small desert settlement into a growing town; the station is officially recognized as part of Saudi Arabia\'s registered industrial heritage.'
       ],
-      history: ['Tapline (the Trans-Arabian Pipeline Company) was built by Aramco and US partners starting in the late 1940s to move oil from the Eastern Province to the Mediterranean, bypassing a long sea route around the Arabian Peninsula; its pumping stations across the north — including Rafha, Badnah near Arar, and Turaif — became the nuclei of several modern Northern Borders towns.'],
+      history: [
+        'The Trans-Arabian Pipeline Company was set up in 1944, when ships had to carry Saudi oil all the way round Arabia and through the Suez Canal. Building began in 1947. More than 16,000 people worked on the line, and the last joint was welded on 25 September 1950.',
+        'The line was 1,648 km long and in its day the largest oil pipeline in the world. It ran from the eastern oil fields to Sidon in Lebanon. Five of its six main pumping stations stood in Saudi Arabia: Nariya, Qaisumah, Rafha, Badanah and Turaif.',
+        'The station at Rafha was built around 1950 near the border with Iraq, not far from the old pilgrim road of Darb Zubaydah. Homes and schools for the workers followed, and the service road beside the pipe, the Tapline Road, linked the new towns of the north.',
+        'The civil war in Lebanon disturbed the line from 1975. Pumping to Sidon stopped in 1983, smaller amounts of oil still flowed for some years, and in 1990, with the Gulf crisis, the line was closed for good. In December 2020 it became the first industrial heritage site registered in Saudi Arabia.'
+      ],
       religious: null,
       highlights: ['Tapline pumping station buildings (c. 1950)', 'Registered industrial heritage site'],
       hours: { summary: 'Exterior viewing', details: [], note: '' },
@@ -3519,7 +3572,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Built in the early 1950s, the Tapline pumping station at Badnah, just outside Arar, is recognized as Saudi Arabia\'s first officially registered industrial heritage site — a landmark recognition of the Trans-Arabian Pipeline\'s role in the kingdom\'s modern development.',
         'The station is credited with sparking the growth of modern Arar itself: the workforce, housing, roads and services that came with the pipeline operation transformed what had been a modest desert location into the provincial capital it is today.'
       ],
-      history: ['Tapline (the Trans-Arabian Pipeline), completed in 1950, carried crude oil overland from Saudi Arabia\'s Eastern Province oilfields to the Mediterranean coast at Sidon, Lebanon, cutting the shipping distance to European markets dramatically compared with the sea route around Arabia; its pumping stations across northern Saudi Arabia, including Badnah, Rafha and Turaif, became focal points for new towns.'],
+      history: [
+        'The Trans-Arabian Pipeline Company was set up in 1944, when ships had to carry Saudi oil all the way round Arabia and through the Suez Canal. Building began in 1947. More than 16,000 people worked on the line, and the last joint was welded on 25 September 1950.',
+        'The line was 1,648 km long and in its day the largest oil pipeline in the world. It ran from the eastern oil fields to Sidon in Lebanon. Five of its six main pumping stations stood in Saudi Arabia: Nariya, Qaisumah, Rafha, Badanah and Turaif.',
+        'Homes, schools and dining halls were built around the stations for the workers and their families, and new water wells were drilled along the route. The settlement at Badanah grew into the city of Arar, today the capital of the Northern Borders Province.',
+        'The civil war in Lebanon disturbed the line from 1975. Pumping to Sidon stopped in 1983, smaller amounts of oil still flowed for some years, and in 1990, with the Gulf crisis, the line was closed for good. In December 2020 it became the first industrial heritage site registered in Saudi Arabia.'
+      ],
       religious: null,
       highlights: ['1950s Tapline pumping station buildings', 'Saudi Arabia\'s first registered industrial heritage site', 'Credited with founding modern Arar'],
       hours: { summary: 'Exterior viewing', details: [], note: '' },
@@ -3664,7 +3722,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Turaif\'s Tapline pumping station operated from 1950 to 1976, part of the Trans-Arabian Pipeline chain that carried Saudi crude overland to the Mediterranean and that first put Turaif on the map as a modern town, much as it did for Arar and Rafha.',
         'Today the site pairs the historic station with a modern Tapline Museum featuring digital and interactive displays that explain the pipeline\'s engineering, its role in Saudi Arabia\'s economic development, and daily life in the pipeline-era company towns that grew up alongside it.'
       ],
-      history: ['Tapline operated from 1950 until 1976, when changing economics and regional politics (including pipeline disruptions linked to Middle East conflicts) led to its closure; its former stations across the Northern Borders Province, including Turaif, remain as key physical markers of mid-20th-century Saudi industrial history.'],
+      history: [
+        'The Trans-Arabian Pipeline Company was set up in 1944, when ships had to carry Saudi oil all the way round Arabia and through the Suez Canal. Building began in 1947. More than 16,000 people worked on the line, and the last joint was welded on 25 September 1950.',
+        'The line was 1,648 km long and in its day the largest oil pipeline in the world. It ran from the eastern oil fields to Sidon in Lebanon. Five of its six main pumping stations stood in Saudi Arabia: Nariya, Qaisumah, Rafha, Badanah and Turaif.',
+        'Turaif was the last station before Jordan. Homes, schools and dining halls were built around the stations for the workers and their families, and new water wells were drilled along the route. That is how the town grew. In the 1980s Turaif was the main site of the operations.',
+        'The civil war in Lebanon disturbed the line from 1975. Pumping to Sidon stopped in 1983, smaller amounts of oil still flowed for some years, and in 1990, with the Gulf crisis, the line was closed for good. In December 2020 it became the first industrial heritage site registered in Saudi Arabia.'
+      ],
       religious: null,
       highlights: ['1950–1976 Tapline pumping station', 'Digital/interactive Tapline Museum'],
       hours: { summary: 'Museum open daytime hours, check locally', details: [], note: '' },
@@ -3785,7 +3848,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.9919, 40.1983],
       tagline: 'A hilltop mud-and-stone fort above Sakaka, raised on Nabataean foundations.',
       overview: ['Za\'abal Castle sits on a sandstone ridge overlooking Sakaka, its four distinctive cone-shaped defensive towers visible across the town and its palm groves. The fort as it now stands is roughly 200 years old, but it was built directly on top of much older Nabataean-era foundations, reusing a defensive position that had guarded this stretch of the Wadi al-Sirhan caravan corridor since antiquity. At the base of the ridge lies the Sisira Well (Bir Sisira), a Nabataean-period well cut about 15 metres down through solid sandstone, together with the remains of an underground irrigation channel (qanat-style) that once carried its water out to nearby fields — making the castle and well a single, continuously used defensive-and-water complex rather than two unrelated sites.'],
-      history: ['The current castle is about 200 years old, built on older foundations; it guarded the town and its water supply. The Sisira Well beneath it is considerably older, attributed to the Nabataean period (roughly 1st century BCE – 1st century CE), when Sakaka lay on trade routes linking the incense road network to the north. The well\'s depth and the surviving underground channel point to a level of hydraulic engineering typical of Nabataean water management across northern Arabia.'],
+      history: [
+        'The current castle is about 200 years old, built on older foundations; it guarded the town and its water supply. The Sisira Well beneath it is considerably older, attributed to the Nabataean period (roughly 1st century BCE – 1st century CE), when Sakaka lay on trade routes linking the incense road network to the north. The well\'s depth and the surviving underground channel point to a level of hydraulic engineering typical of Nabataean water management across northern Arabia.',
+        'Opinions about its age differ: the present walls are put at 200, 300 or 400 years, and an earlier fort at about 900. The Saudi historian Hamad al-Jasser thought that it was first built before Islam.',
+        'The castle has one gate, four towers and a cistern. The English traveller Lady Anne Blunt described Sakaka with an old castle perched above it. The historic quarter of Al-Dhala, about 200 years old, still lies on the slope below.'
+      ],
       religious: null,
       highlights: ['Four cone-shaped towers', 'Sisira Well (Bir Sisira), ~15 m deep Nabataean well', 'Underground irrigation channel', 'Sunset view over Sakaka'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -4210,7 +4277,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.4137, 39.5424], wiki: 'https://en.wikipedia.org/wiki/Miqat_Dhu_al-Hulayfah',
       tagline: 'The miqat where pilgrims from Madinah enter the state of ihram.',
       overview: ['Dhul Hulayfah, known today as Abyar Ali, is the miqat — the formal boundary — where residents of and visitors to Madinah enter the state of ihram before travelling on to Makkah for Umrah or Hajj. A large mosque with washing and changing facilities stands on the site to serve pilgrims.'],
-      history: ['This is the miqat the Prophet ﷺ himself used when he set out from Madinah for pilgrimage, making it the furthest of the five main miqat points from Makkah and one of the most historically significant.'],
+      history: [
+        'This is the miqat the Prophet ﷺ himself used when he set out from Madinah for pilgrimage, making it the furthest of the five main miqat points from Makkah and one of the most historically significant.',
+        'He rested under a tree here on his way to Umrah and to the Farewell Pilgrimage, so the mosque is also called Masjid al-Shajarah, the Mosque of the Tree. The first building was put up while Umar ibn Abd al-Aziz governed Madinah, about 706 to 712.',
+        'It was repaired many times. In the Ottoman period an Indian Muslim rebuilt it in 1058 AH (1648–1649) and gave it a minaret.',
+        'King Faisal had it enlarged. The great mosque of today, with its tall minaret, its gardens and its halls for washing and changing, was built in the reign of King Fahd, who ruled from 1982 to 2005.'
+      ],
       religious: ['Pilgrims travelling from Madinah to Makkah for Umrah or Hajj must enter ihram here (or earlier), making the intention (niyyah) at or before this boundary. The mosque offers prayer space and facilities to prepare.'],
       highlights: ['Miqat mosque and facilities', 'Historic site used by the Prophet ﷺ', 'Washing and changing rooms for ihram', 'A key stop for pilgrims leaving Madinah for Makkah'],
       hours: { summary: 'Open at all times', details: [], note: 'Can be very busy with buses of pilgrims, especially around Umrah and Hajj seasons.' },
@@ -4610,7 +4682,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.4142, 49.5833],
       tagline: 'A late 18th-century mud-brick fort in Al-Ahsa\'s twin city.',
       overview: ['Qasr Sahood is a historic mud-brick fort in Al-Mubarraz, one of the two main towns of the Al-Ahsa oasis alongside Hofuf, built in the traditional Najdi defensive style with thick walls and corner towers.'],
-      history: ['Built between about 1790 and 1800 in Al-Mubarraz, Qasr Sahood is one of several fortified mud structures that once protected the oasis\'s farms and settlements against raids from the north. It takes its name from "Sahood," a cannon once mounted inside the fort.'],
+      history: [
+        'Nobody knows for certain who built the fort. Some historians give it to the Bani Khalid, who drove the Ottomans out of Al-Ahsa around 1670 and made Al-Mubarraz their capital. Others say that Imam Saud bin Abdulaziz of the first Saudi state built it around 1800.',
+        'The first Saudi state and the Bani Khalid fought over the oasis from 1762 to 1793, when Al-Mubarraz was besieged and the Bani Khalid lost their power. After that the fort guarded the northern road to Hofuf and the farms around it. The name is also said to come from a cannon called Sahood.',
+        'Its walls are nearly six metres high, and a deep trench outside kept attackers away. Part of the western tower collapsed in May 2022, and the Heritage Commission promised to repair it.'
+      ],
       religious: null,
       highlights: ['Mud-brick fortification walls', 'Traditional Najdi defensive architecture', 'Site of the fort\'s namesake cannon', 'A quieter heritage stop away from central Hofuf'],
       hours: { summary: 'Check current access — may be under restoration or limited opening', details: [], note: 'Confirm whether the interior is open before a special visit.' },
@@ -4959,7 +5035,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.3741, 49.5878],
       tagline: 'Al-Ahsa\'s first government school, now a culture and arts house.',
       overview: ['Al-Amiriya School in Hofuf was Al-Ahsa\'s first government primary school, founded in 1937 in Islamic architectural style. After restoration, it was converted into "Bait Al-Thaqafa" (House of Culture), a centre for cultural and artistic exhibitions.'],
-      history: ['Founded in 1937 as Al-Ahsa\'s first official primary school, reflecting the early expansion of modern state education in the region before later being repurposed as a cultural venue.'],
+      history: [
+        'King Abdulaziz ordered the school, and it was founded in 1356 AH (1937) as the first government school in Al-Ahsa. The oasis had long been known in Arabia as a place to seek knowledge. The building was opened in 1941.',
+        'It is also called the Princes\' School, and some of its pupils later held high office. It began as a primary school for boys and afterwards taught older classes too.',
+        'Over the years it was known as Al-Ahsa Amiriya School, the First School and Hofuf School. After its restoration it became the House of Culture, with a small museum.'
+      ],
       religious: null,
       highlights: ['1937 Islamic-style school building', 'Now a cultural and arts exhibition venue', 'One of Al-Ahsa\'s earliest modern educational landmarks'],
       hours: { summary: 'Check current exhibition hours', details: [], note: '' },
@@ -5099,7 +5179,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.559618, 50.005276],
       tagline: 'The walled city Qatif lost, and the one grand house that survived it.',
       overview: ['Qatif Castle (Qal\'at al-Qatif) was once the walled heart of the city, a fortified town enclosing some 11 mosques, palaces and residential quarters. The castle was demolished in the 1980s as part of urban development, but the Al-Jishi House — a five-storey, more than 400-year-old mansion built in traditional Qatifi style around a wide open courtyard that once held several families — survives as one of the few physical witnesses to the vanished walled city.'],
-      history: ['The castle was originally built in the 3rd century CE under Sassanid rule, and rebuilt by the Ottomans in the 16th century. For centuries it was Qatif\'s fortified administrative and residential centre, before being demolished in the 1980s during an urban redevelopment project. The Al-Jishi House, among the most famous structures to have survived from the old walled city, remains as a rare physical record of what Qatif\'s historic core once looked like — a reminder that even a lost monument\'s history is worth preserving in memory.'],
+      history: [
+        'The oldest walls are said to go back to the 3rd century, when the Sassanids of Persia held this coast. In the middle of the 16th century the Ottomans and the Portuguese fought over Qatif. In 1551 the Portuguese and their allies from Hormuz took the fort and pulled it down.',
+        'The Ottomans later rebuilt it, and the wall was finished in 1039 AH (1630). Inside, about 365 by 275 metres, was a whole town of tall houses and narrow lanes.',
+        'In the 1980s the quarter was cleared as part of a development project, and squares and car parks took its place. Only about 18 old houses were left. The Al-Jishi House is among the best known of them.'
+      ],
       religious: null,
       highlights: ['Site of the historic walled city of Qatif (3rd century Sassanid origins, rebuilt 16th-century Ottoman)', 'Al-Jishi House: a 400+ year old, five-storey courtyard mansion', 'One of the few surviving structures from Qatif\'s demolished old town'],
       hours: { summary: 'Site visible from outside; Al-Jishi House access varies — check locally', details: [], note: '' },
@@ -5440,7 +5524,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.4211, 48.4956],
       tagline: 'A border oil town and the site of the 1991 Gulf War\'s first major ground battle.',
       overview: ['Al-Khafji developed as a town following its first crude oil exports in 1960–1961. It became internationally known as the site of the Battle of Khafji in 1991, the first major ground battle of the Gulf War, when Iraqi forces briefly occupied the town before Saudi and coalition forces recaptured it in a battle in late January 1991 that marked a turning point in the war.'],
-      history: ['The Battle of Khafji (29–31 January 1991) was the first large ground engagement of the Gulf War. Iraqi forces crossed the border and occupied the town; Saudi, Qatari and coalition forces retook it after fierce fighting, a battle widely seen as a turning point that blunted the momentum of the Iraqi ground offensive.'],
+      history: [
+        'In August 1990 Iraq occupied Kuwait, and an international coalition gathered in Saudi Arabia. The air war began on 17 January 1991. Khafji, only a few kilometres from the border and within range of Iraqi guns, was almost empty of people.',
+        'On the night of 29 January Iraqi armoured columns crossed the border at several points. Most were stopped, but one entered the town. Two small American reconnaissance teams were trapped inside.',
+        'The Saudi command decided to take the town back. Battalions of the Saudi National Guard and Qatari tanks attacked from 30 January, with help from coalition aircraft and American artillery. By 1 February Khafji was free again.',
+        'It was the first major ground battle of the Gulf War, and it showed how strongly air power could support the forces on the ground. Kuwait was liberated a few weeks later.'
+      ],
       religious: null,
       highlights: ['Battle of Khafji (29–31 January 1991)', 'First major ground battle of the Gulf War', 'Town built on Saudi Arabia\'s 1960–61 oil-export beginnings'],
       hours: { summary: 'Town is freely accessible; no dedicated battle memorial site open to visit', details: [], note: '' },
@@ -5503,7 +5592,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2167, 42.5047],
       tagline: 'A traditional mud-and-stone palace museum in Abha.',
       overview: ['Shada Palace is a tower-like palace built in traditional Asiri style, now a museum of local crafts, costumes and household objects.'],
-      history: ['Built in the 1920s as a government residence.'],
+      history: [
+        'After Asir joined his state, King Abdulaziz told Abd al-Wahhab Abu Malha, who looked after the finances of Abha, to build a palace for the governor. Its date is given as 1927 or 1929.',
+        'It was built in the style of the region, like a tower, with very few windows. High walls on the roof gave the women of the house privacy. For a time it was the heart of the town. It is also called the White Palace.',
+        'The governor of Asir later had the palace restored, and it opened as a museum of the life of the region in 1987 (2 Muharram 1408 AH).'
+      ],
       religious: null,
       highlights: ['Asiri architecture', 'Local crafts collection'],
       hours: { summary: 'Hours vary — check locally', details: [], note: '' },
@@ -5881,7 +5974,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.2989, 43.9945],
       tagline: 'A museum of the legendary Qassimi camel-caravan traders.',
       overview: ['Al-Oqilat Museum documents the Al-Uqailat, legendary merchant caravaneers from Qassim who led camel caravans across the Arabian Peninsula to the Levant, Egypt, Iraq and India. Displays include documents, manuscripts, tools, maps, saddles and other caravan equipment. Buraydah has more than one Oqaylat-themed collection: alongside the main heritage museum, the separately run Al-Oqilat Historical Museum holds its own archive of documents, trader biographies and keepsakes from the caravan era.'],
-      history: ['Founded by Abdullatif al-Wuhaibi.'],
+      history: [
+        'The Uqaylat were merchants of Qassim who left home with camel caravans for Iraq, the Levant and Egypt. One study traces them back to 1709; most of what is known comes from the 19th century.',
+        'They dealt in camels, Arabian horses, clothing and food, and were known for keeping their word. People recognised them by the way they wore their headband. Some settled abroad and built trading networks as far as India.',
+        'Abdullatif al-Wuhaibi founded this museum to keep their memory. It holds more than ten thousand documents, manuscripts, tools and maps of their routes, as well as thousands of photographs.'
+      ],
       religious: null,
       highlights: ['Caravan trade artefacts', 'Historic maps and documents', 'Traditional gathering spaces'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -6300,7 +6397,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.4751, 44.3670],
       tagline: 'The site of the decisive 1906 Battle of Rawdat Muhanna.',
       overview: ['Abraq Al-Madhbah and Rawdat Muhanna, near Al-Nabqiyah in Al-Shimasiyah governorate, mark the site of the 1906 Battle of Rawdat Muhanna, one of the pivotal clashes of the Al Saud–Al Rashid rivalry during Saudi Arabia\'s unification.'],
-      history: ['The battle was fought on 25 April 1906 between the forces of Abdulaziz Al Saud and Abdulaziz bin Mutaib Al Rashid, the ruler of Ha\'il; Ibn Rashid was killed in the fighting, a major turning point that strengthened Al Saud\'s position in Najd and Qassim.'],
+      history: [
+        'King Abdulaziz had taken Riyadh in 1902 and beaten Ibn Rashid and his Ottoman allies in Qassim in 1904. But the leaders of the Qassim towns fell out with one another, and Ibn Rashid came back and sent men to take Ar Rass.',
+        'A delegation went to Riyadh to ask Abdulaziz for help, and in February 1906 he marched north. The Mutayr tribe, whom Ibn Rashid had raided, joined him.',
+        'The armies met here in April 1906; the 12th is the date usually given. Abdulaziz bin Mutaib Al Rashid, emir of Hail since 1897, was killed in the fighting, still in his thirties.',
+        'The battle decided who would rule Qassim. By the end of October 1906 the Ottoman troops had left the region. Hail itself held out until 1921.'
+      ],
       religious: null,
       highlights: ['1906 Battle of Rawdat Muhanna site', 'Key event in the Saudi unification'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -6637,7 +6739,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Maqsourat Bab Al-Amir (the Al-Amir Gatehouse) is the only surviving gate of Ar Rass\'s old defensive wall, built to protect the town during its most severe historical crisis: the siege by Ibrahim Pasha\'s Ottoman-Egyptian army in 1232 AH (1817), part of the campaign that eventually destroyed the First Saudi State.',
         'Ibrahim Pasha\'s Tunnel (also called the Ar Rass Trench) is a historic trench dug during that siege. The Martyrs\' Cemetery (1232 AH) holds the graves of the First Saudi State\'s defenders who died resisting the siege, and the Milh Al-Juraif Historical Site marks where saltpetre was historically gathered for making gunpowder — vital to the town\'s defence during the months-long blockade.'
       ],
-      history: ['Ibrahim Pasha\'s 1817–1818 siege of Ar Rass was one of the longest and most dramatic episodes of the broader Ottoman-Egyptian campaign against the First Saudi State, with defenders holding out for months using tunnels, trenches and locally produced gunpowder before the town eventually fell.'],
+      history: [
+        'In 1817 Ibrahim Pasha, son of Muhammad Ali of Egypt, set out from Madinah to destroy the first Saudi state. He beat Imam Abdullah bin Saud at Mawiyya and marched on to Ar Rass in Qassim.',
+        'The people refused to accept his authority and held out for about three months against his artillery, while the besiegers cut down palm trees around the town to force them to give in.',
+        'The best-known story of the siege is about the tunnel. Ibrahim Pasha\'s men dug under the wall and meant to blow it up with gunpowder, but the defenders are said to have found out and turned the powder against them.',
+        'In the end Ar Rass fell. The army took Al-Khabra, Unaizah and Buraidah as well and began the siege of Diriyah in April 1818.'
+      ],
       religious: null,
       highlights: ['Al-Amir Gatehouse, the last surviving wall gate', "Ibrahim Pasha's siege tunnel/trench", "1817 Martyrs' Cemetery", 'Historic saltpetre (gunpowder) site'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7005,7 +7112,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Hait is a historic heritage village in Al-Hait Governorate, about 250 km south/south-west of Hail, known historically as Fadak. It is encircled by a roughly 7 km wall of rugged black lava stone, earning it the nickname "City of Walls and Fortresses". Within the walls, the ancient oasis settlement (dated to around 1200 BCE) once held 18 watchtowers, 7 forts and 21 fortified palaces, supplied by a network of historic springs and wells, including Ain Al-Qalah and Ain Juraidah.',
         'The town has an old market dating to the 18th century and has long been a commercial hub, alongside its castles, fortresses and water installations. Rock inscriptions referencing the 6th-century BCE Babylonian king Nabonidus have been found in the surrounding area, and in 2021 a major new discovery — a 26-line cuneiform inscription and rock relief of Nabonidus — was identified nearby, adding further evidence of his presence and that of Babylonian forces in this part of Arabia in the 6th century BCE.'
       ],
-      history: ['The name changed from Fadak to Al-Hait after the early Islamic conquest, when Fadak surrendered following the fall of Khaybar. Long before that, the oasis was already a fortified settlement by around 1200 BCE, and it came under direct Babylonian attention in the 6th century BCE, when King Nabonidus is recorded, via rock inscriptions, as having campaigned through this part of northern Arabia.'],
+      history: [
+        'Al-Hait was already a settled oasis around 1200 BCE. In the 6th century BCE its name appears as Padakku in the texts of Nabonidus, the last king of Babylon, among the oases of his Arabian campaign, when he lived at Tayma.',
+        'The king\'s picture was carved here on a rock with divine symbols. In 2021 the Heritage Commission announced an inscription beside such an image with 26 lines, the longest cuneiform text found in Saudi Arabia.',
+        'In early Islam the oasis was called Fadak. In 628, after the fall of Khaybar, its people made peace with the Prophet ﷺ without a battle and gave half of their harvest. After his death the ownership of Fadak became a famous question between his daughter Fatimah and Caliph Abu Bakr.',
+        'Later the name changed to Al-Hait, "the wall". A rampart of black lava stone about 7 km long runs round the oasis. The site is on Saudi Arabia\'s tentative list for UNESCO together with Tayma, Qurayyah and Dumat al-Jandal.'
+      ],
       religious: null,
       highlights: ['7 km black-lava-stone wall', '18 watchtowers, 7 forts and 21 palaces (c. 1200 BCE oasis settlement)', '18th-century market', 'Historic springs: Ain Al-Qalah and Ain Juraidah', 'Nabonidus 26-line cuneiform inscription and rock relief (discovered 2021)'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7582,7 +7694,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.469074, 44.087364],
       tagline: 'A hilltop watchtower with sweeping views over the Najran valley.',
       overview: ['Raoum Castle sits atop Jabal Raoum, south-west of Najran city, built from stone and mud as a security/observation fortress — also transliterated "Raum Castle" in some references. It became a tourist and archaeological site in 1953; a short hike (around an hour) leads to the summit for panoramic views over the Najran valley and surrounding villages.'],
-      history: ['Dated by Saudipedia to 1929; sources disagree on who built it and on the mountain\'s exact elevation (reports range from about 1,000 m to 1,557 m).'],
+      history: [
+        'The fort was built in 1929 as a lookout over the valley of Najran. One account says that it was a Yemeni fortress, built when Yemeni forces held Najran.',
+        'It has five rooms and a winding stair behind a wall of square stones, and a roof of sidr, tamarisk and palm wood. Rainwater from the castle ran through channels into stone tanks built below it.',
+        'Najran became part of Saudi Arabia, and the Treaty of Taif settled the border with Yemen in 1934. Security patrols used the fort as a lookout until 1953. Since then it has been a place for visitors.'
+      ],
       religious: null,
       highlights: ['Short summit hike', 'Panoramic valley views', 'Restored stone-and-mud fortress ruins'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -7886,7 +8002,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.1602, 42.6511],
       tagline: 'Early-1900s palaces of the Idrisid rulers who governed Jazan before Saudi unification.',
       overview: ['Built between 1906 and 1934, these 15-room palaces of volcanic stone and brick were built for the Idrisid rulers, who governed the Jazan/Asir coastal region as an independent emirate (the Idrisid Emirate of Asir) in the early 20th century before the territory came under Saudi rule. The palaces are among the few substantial surviving structures from that short-lived state.'],
-      history: ['The Idrisid Emirate, led by Muhammad ibn Ali al-Idrisi and his successors, controlled the Tihama coastal strip including Jazan from the early 1900s until it was absorbed into the expanding Saudi state in the 1920s–30s.'],
+      history: [
+        'Old Sabya was founded in 1551 by Durayb ibn Maharish al-Khawaji and was at one time the capital of the Mikhlaf al-Sulaymani, as the Jazan region was then called. In the 19th century the Moroccan scholar Ahmad ibn Idris settled here.',
+        'His descendant Muhammad ibn Ali al-Idrisi, born in Sabya in 1876, founded his own state in 1906 and rose against the Ottomans. Sabya became his capital, and these houses belong to that time.',
+        'In 1915 he made an alliance with Britain, and after the Ottoman collapse in 1918 his state reached as far as Al-Hudaydah in Yemen. After his death in the early 1920s his family quarrelled over the succession, and in 1925 Imam Yahya of Yemen took Al-Hudaydah and other parts of the south.',
+        'The emirate came under the protection of King Abdulaziz and was absorbed into his state around 1930. A revolt by the Idrisids in 1932–1933 failed.'
+      ],
       religious: null,
       highlights: ['15-room early-1900s palace complex', 'Volcanic stone and brick construction', 'Rare surviving Idrisid Emirate architecture'],
       hours: { summary: 'Exteriors viewable in daylight hours', details: [], note: 'Confirm current interior access locally.' },
@@ -8319,7 +8440,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.4205, 39.8733], wiki: 'https://en.wikipedia.org/wiki/Mosque_of_the_Pledge',
       tagline: 'Marks the Pledges of Aqabah that opened the way to the Hijrah.',
       overview: ['A small, open-roofed historic mosque near the Jamarat in Mina, preserved as a heritage site.'],
-      history: ['It marks the place where people from Yathrib (Madinah) secretly pledged allegiance to the Prophet ﷺ in 621 and 622 CE — the First and Second Pledges of Aqabah — which led to the Hijrah. The mosque was built in 144 AH (761 CE) by the Abbasid caliph Abu Ja\'far al-Mansur.'],
+      history: [
+        'In 621 twelve men from Yathrib met the Prophet ﷺ in this mountain pass during the pilgrimage and promised to follow Islam. A year later a larger group came by night, with his uncle Abbas present, and promised to protect him in their town. The Hijrah to Madinah followed in 622.',
+        'The Abbasid caliph al-Mansur built the mosque in 144 AH (761), as two inscriptions on its walls record. It was repaired several times, among others under the Ottomans in the 19th century.',
+        'For centuries it lay hidden behind the hill of Aqabah. In 2007 the hill was cut away to make more room for the pilgrims, and the mosque came into view. It is now part of the Mohammed bin Salman Project for Developing Historical Mosques.'
+      ],
       religious: ['The Pledges of Aqabah were a turning point in the Seerah: the Ansar promised to protect the Prophet ﷺ, preparing the way for the first Muslim community in Madinah.'],
       highlights: ['Abbasid-era stone walls', 'Inscriptions'],
       hours: { summary: 'Viewable from outside; access varies', details: [], note: 'Closed to visitors at times, especially during Hajj.' },
@@ -8388,8 +8513,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its exhibits trace human settlement along Arabia\'s Red Sea coast from prehistoric stone tools through Nabataean, pre-Islamic and early Islamic periods, alongside displays of traditional Hijazi crafts, costumes and daily life.'
       ],
       history: [
-        'The palace was built as a residence for King Abdulaziz Al Saud, one of several royal houses he used in and around Jeddah as the kingdom\'s administration grew in the city during the 1920s–30s.',
-        'It was later converted into a public museum, preserving both the building itself — an example of early Saudi-era palace architecture — and a regional archaeological collection drawn largely from sites across Makkah Province.'
+        'When King Abdulaziz first came to Jeddah he stayed at Nassif House. In 1928 he ordered a palace of his own outside the town. Jeddah builders worked under Mohammed bin Awad bin Laden with limestone from the coast and roofs of Javanese wood, and it was finished in 1932. The name comes from khuzama, the wild lavender that grew here.',
+        'On 29 May 1933 the agreement that began the Saudi oil age was signed here. Finance minister Abdullah Al-Sulaiman signed for the Kingdom and Lloyd Hamilton for Standard Oil of California. The company that grew out of it is today\'s Aramco.',
+        'The king received guests of state and ordinary people in the palace. From 1963 it was a royal guest house, and in 1995 it became the Jeddah Regional Museum.'
       ],
       highlights: ['Pre-Islamic and Nabataean artefacts', 'Traditional Hijazi costumes and jewellery', 'Early Saudi-era palace architecture', 'Ethnographic displays on coastal Red Sea life'],
       hours: { summary: 'Sat – Thu, typically morning and evening sessions', details: ['Closed Friday or open limited hours — check locally'], note: 'Government museum hours can change seasonally.' },
@@ -9202,7 +9328,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Beyond its religious role, Al-Juhfah was once a substantial town; archaeological excavation here has uncovered more than 1,700 artefacts and the remains of a city built largely from black basalt stone, giving the site major historical as well as religious significance.'
       ],
       history: [
+        'The Prophet ﷺ stopped at Al-Juhfah on his journeys, the last time in 632 on the way to the Farewell Pilgrimage, when he prayed here with thousands of companions.',
+        'The town flourished in the 8th century. Archaeologists have found the remains of a large walled Islamic city, with pottery kilns and a water channel.',
         'Historical accounts describe Al-Juhfah as a flourishing settlement on the pilgrim road before being abandoned, reportedly after a devastating flood in the medieval period that destroyed much of the town and scattered its population.',
+        'By the end of the 15th century pilgrims were putting on ihram at nearby Rabigh instead. Today there is a mosque for pilgrims at Al-Juhfah again.',
         'Modern excavations have recovered pottery, coins, tools and building remains that confirm the town\'s long occupation and its role as a stop for both trade caravans and the annual flow of Hajj pilgrims from the north and west.'
       ],
       religious: ['Pilgrims travelling from Syria, Jordan, Lebanon, Egypt, North Africa and parts of Europe who are not passing through one of the other miqat points are required to enter ihram at or before Al-Juhfah; doing so correctly is an essential condition of a valid Hajj or Umrah.'],
@@ -9225,7 +9354,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Forts like Qasr Aliya were part of a broader Abbasid effort to secure and provision the major pilgrim roads into the Hijaz, an investment reflecting the scale and importance of the annual Hajj even in the early Islamic centuries.',
-        'Its roughly 12-metre-deep well would have supplied water to passing caravans as well as the fort\'s own garrison, a crucial resource on this arid coastal route.'
+        'Its roughly 12-metre-deep well would have supplied water to passing caravans as well as the fort\'s own garrison, a crucial resource on this arid coastal route.',
+        'The fort was built of black basalt from the mountains near it. It belongs to the lost town of Al-Juhfah, whose older name was Mahya\'ah. In early Abbasid times this was the largest inhabited miqat in the Islamic world.',
+        'In 2026 the Heritage Commission and the University of Exeter reported on their first season at Al-Juhfah: more than 1,700 finds, six pottery kilns, a water channel and 13 gravestones, some from the Umayyad and Abbasid periods.'
       ],
       highlights: ['Abbasid-era stone fort', 'Ancient well approximately 12 m deep', 'Guards the approach to the Al-Juhfah miqat'],
       hours: { summary: 'Open site, daylight hours', details: [], note: '' },
@@ -9881,7 +10012,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       muslimSite: true, coords: [24.4660, 39.6072], 
       tagline: 'The "Mosque of the Cloud", where the Prophet ﷺ prayed for rain.',
       overview: ['A small, elegant Ottoman-era mosque with grey basalt domes about 500 m south-west of the Prophet\'s Mosque.'],
-      history: ['It stands on the open prayer ground (musalla) where the Prophet ﷺ prayed the Eid prayers and the prayer for rain (istisqa). The present building dates mainly from the Ottoman period and was restored in the 20th century.'],
+      history: [
+        'This square beside the old market of Madinah was the Musalla, the open prayer ground of the Prophet ﷺ. He came out here for the prayers of the two Eids and for the prayer for rain. It is the last place where he is known to have led the Eid prayer.',
+        'Here he also prayed the funeral prayer for the Negus, the king of Abyssinia, who had died far away.',
+        'Umar ibn Abd al-Aziz, governor of Madinah from about 706 to 712, marked the places where the Prophet ﷺ had prayed and built the first mosque here. The Mamluk sultan Hasan had it renewed in the 14th century.',
+        'The mosque we see dates mainly from the time of the Ottoman sultan Abdulmejid I in the 19th century. It was repaired under Abdul Hamid II and again under King Fahd, and it kept most of its older form.'
+      ],
       religious: ['Tradition says a cloud (ghamama) shaded the Prophet ﷺ here, giving the mosque its name. It reminds visitors of the Sunnah of praying together for rain in times of drought.'],
       highlights: ['Ottoman domes', 'Historic musalla site'],
       hours: { summary: 'Viewable at any time; prayer hall opening varies', details: [], note: '' },
@@ -13449,7 +13585,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [20.295556, 41.359167],
       tagline: 'A First Saudi State-era castle named for a local historic hero.',
       overview: ['Bakhroush bin Alas Heritage Castle, in Al-Qura Governorate, is named for a historic local figure of the First Saudi State period (1744–1818), and preserves the fortified stone residence associated with him from that era of early Saudi expansion across the Hijaz and Sarawat highlands.'],
-      history: ['Dated to the time of the First Saudi State, when figures like Bakhroush bin Alas held local authority as the Saudi-led state extended its reach into the southern Hijaz highlands.'],
+      history: [
+        'Bakhroush bin Alas was born in 1757 into the Quraysh clan of Zahran. When the land of Zahran joined the first Saudi state in 1803, he was made governor of all of it. The castle is said to have been built in 1228 AH (1813).',
+        'He became known for his fight against the army that Muhammad Ali Pasha brought from Egypt. In 1814 he fought at Al-Qunfudhah beside Tami bin Shuaib, the emir of Asir, and they won. In the same year a large force under Abidin Bey besieged a fort he held in the Al-Bahah region.',
+        'In 1815, after further battles, Bakhroush was captured. He tried to escape and was killed on 31 March 1815.'
+      ],
       religious: null,
       highlights: ['First Saudi State-era castle', 'Named for a historic local figure'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -14190,10 +14330,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.0397, 36.0194],
       tagline: 'The only surviving Mamluk-era fort in the region, later rebuilt by the Ottomans.',
       overview: [
-        'Al-Azlam Castle (also called Aznam Castle) was originally built under Mamluk rule and is identified as the only surviving Mamluk-era fort in this part of Arabia, a rare survival from a period usually overshadowed by the later, more numerous Ottoman forts along the same coast. It was rebuilt in 916H (1510 CE) after the Ottomans took control of the Hajj route.'
+        'Al-Azlam Castle (also called Aznam Castle) was originally built under Mamluk rule and is identified as the only surviving Mamluk-era fort in this part of Arabia, a rare survival from a period usually overshadowed by the later, more numerous Ottoman forts along the same coast. The Mamluk sultan Qansuh al-Ghuri had it rebuilt in 916 AH (1510 CE), a few years before the Ottomans took over the Hajj route.'
       ],
       history: [
-        'Its Mamluk origins place it earlier than most of the forts protecting this coastline, which are predominantly Ottoman (16th century onward); its 1510 CE rebuilding came as the Ottomans absorbed the Mamluk Sultanate\'s former territories and took over protection of the pilgrim route.'
+        'In Mamluk times the pilgrims from Egypt began again to travel by land, across Sinai and down the coast of the Red Sea. Sultan al-Nasir Muhammad ibn Qalawun, who died in 1341, had a khan built here where they could rest in safety.',
+        'Qansuh al-Ghuri, one of the last Mamluk sultans, rebuilt it in 916 AH (1510), as he repaired wells, passes and forts along the whole road. The Ottomans took over the route only after they conquered Egypt in 1517.',
+        'The castle has a large courtyard with long rooms and half-round towers. Pilgrims from Egypt, Sudan, Central Africa, Morocco and Andalusia passed this way. The Egyptian Hajj Road is now on Saudi Arabia\'s tentative list for UNESCO.'
       ],
       religious: ['Part of the chain of forts protecting the coastal Egyptian Hajj route.'],
       highlights: ['Only known surviving Mamluk-era fort in the region', '1510 CE Ottoman rebuilding'],
@@ -14341,7 +14483,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.5253, 41.7050],
       tagline: 'Remains of the palace of the Al Rashid rulers of Hail.',
       overview: ['Only part of the once-vast Barzan Palace survives — two preserved towers — near Barzan Square in central Hail, recalling the era when Hail was the capital of the Al Rashid emirate. A traditional market, Souq Barzan, sits right beside the ruins, selling handicrafts, spices and traditional goods.'],
-      history: ['Built in 1808, the palace was the seat of the Al Rashid dynasty until Hail joined the Saudi state in 1921.'],
+      history: [
+        'Muhammad ibn Abd al-Muhsin Al Ali, who ruled Hail before the Al Rashid, began the palace in 1808. After the Al Rashid took power in the 1830s, their first emir, Abdullah, went on building, and his son Talal, who ruled from 1848 to 1868, finished it.',
+        'It had three floors: reception halls, kitchens and gardens at the bottom, rooms for guests and envoys above them, and the ruling family at the top. From here the Al Rashid governed an emirate that at its height reached from the borders of Iraq to Wadi ad-Dawasir.',
+        'The English traveller Gertrude Bell photographed the palace when she stayed in Hail in the winter of 1913–1914.',
+        'In 1921 King Abdulaziz took the city, the rule of the Al Rashid came to an end, and he had the palace pulled down. Only its towers were left; they were restored in 2025.'
+      ],
       religious: null,
       highlights: ['Two surviving towers', 'Barzan Square', 'Souq Barzan traditional market next door'],
       hours: { summary: 'Viewable at any time', details: [], note: '' },
@@ -14389,7 +14536,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [31.3949, 37.5014],
       tagline: 'A basalt-and-stone palace-fort near the Jordanian border, also known as Qasr Ibn Shalan.',
       overview: ['Kaf Palace — also known as Qasr Ibn Shalan after the Al-Rwala tribal leader connected with it — stands on a hill in the village of Kaf near Qurayyat, built from dark local basalt with four corner towers enclosing a roughly 3,005-square-metre compound, with sweeping views over the salt plains of Wadi Sirhan. The fort sits within the older heritage village of Kaf itself, whose black-basalt-and-mud houses, historic wells and sulphur-spring date gardens spread out around the base of the hill — so the palace and the surrounding village are best understood as one site, with the fort as its historic administrative and defensive core.'],
-      history: ['The palace was built in 1338 AH (1920 CE), shortly before King Abdulaziz\'s forces extended control over the northern border area in the 1920s, and it served as a fortified residence and local seat of authority during that consolidation. The village of Kaf around it is considerably older, having grown up along the Wadi al-Sirhan caravan corridor between Najd and the Levant, where travellers could draw on its wells and natural sulphur springs.'],
+      history: [
+        'Nawaf ibn Nuri Al Shaalan, whose family led the Ruwala tribe, ruled this area when the palace was built. The work took about two years, and a stone tablet over the main gate gives the date 23 Rajab 1338 AH, in the spring of 1920.',
+        'It was made as a fortress and a seat of government, with rooms to live in, offices and a store for ammunition. Each corner tower has a round lower part of stone and a narrower upper part of mud.',
+        'In 1344 AH (1925–1926) the palace passed to King Abdulaziz. Several of his governors worked here until 1938, when the seat of the emirate moved from Kaf to today\'s town of Qurayyat.',
+        'The village of Kaf below is much older. It grew up beside its wells on the caravan road through Wadi al-Sirhan between Najd and the Levant.'
+      ],
       religious: null,
       highlights: ['Four-towered basalt fort (c. 3,005 m²)', 'Kaf heritage village: basalt houses, wells and sulphur-spring gardens', 'Wadi Sirhan salt-plain views'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -14443,7 +14595,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Qasr Mishref (also recorded as the Al-Mushayt Historic Palace) is among the best known, a tower-house of stacked stone courses typical of Asiri highland architecture, with narrow defensive windows and a flat roof used for lookout and ventilation.',
         'Nearby, Qasr Khazim, Qasr Al-Zahran and Qasr Shaher are further fortified family residences from the same era, each associated with a different leading local family; together with Qasr Mishref they show how pre-unification Khamis Mushait was governed from a scatter of individually fortified household-palaces rather than one central fort.'
       ],
-      history: ['These palaces date to the eighteenth and nineteenth centuries, when the Mushait area was controlled by competing local sheikhs; several were later documented and protected as the Saudi Heritage Commission catalogued Asir\'s vernacular stone architecture.'],
+      history: [
+        'The town has been called Khamis Mushait since the 1760s. Khamis, Thursday, was the day of its market, and Mushait ibn Salim, sheikh of the Shahran tribe, was the guardian of that market.',
+        'His family, the Al Mushait, are still known as leaders of Shahran. Their palaces stand at Dhahban in the south of the town.',
+        'These palaces date to the eighteenth and nineteenth centuries, when the Mushait area was controlled by competing local sheikhs; several were later documented and protected as the Saudi Heritage Commission catalogued Asir\'s vernacular stone architecture.',
+        'Asir joined the state of King Abdulaziz in the early 1920s. Until the 1970s Khamis Mushait was a small town of fewer than 50,000 people; since then it has become one of the largest cities of the south. The Mushait palaces have been restored and are open to visitors.'
+      ],
       religious: null,
       highlights: ['Qasr Mishref (Al-Mushayt Historic Palace)', 'Qasr Khazim', 'Qasr Al-Zahran', 'Qasr Shaher'],
       hours: { summary: 'Exteriors viewable at any time; interior access varies', details: [], note: 'Some palaces are privately held — check locally before assuming entry.' },
@@ -15677,7 +15834,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.8700, 40.1600],
       tagline: 'Near-life-size camel and horse reliefs carved into desert rock faces.',
       overview: ['The Camel Site is a set of around 21 large, near-life-size reliefs of camels and equid (horse-like) animals, carved in high and low relief directly into three rocky spurs in the open desert south-west of Sakaka. First studied in detail by archaeologists in 2016–2018, the carvings are among the most striking examples of monumental rock art known from the Arabian Peninsula, their scale and craftsmanship rivalling far better-known rock-art traditions elsewhere in the ancient world.'],
-      history: ['Weathering analysis and tool-mark studies initially suggested a Neolithic date around 5200–6000 BCE, though subsequent research has debated a somewhat younger range, broadly within the Neolithic to Chalcolithic periods of the 6th–4th millennia BCE; a precise date remains an active research question. Whatever their exact age, the reliefs required sustained effort with stone tools on a vertical rock face, implying a settled or repeatedly revisited community with both the skill and the motivation to create monumental, non-utilitarian art — possibly tied to territorial marking, water-source signalling, or ritual practice at a site that likely once bordered a seasonal water source now vanished from the landscape.'],
+      history: [
+        'The site was reported by Hussain Al-Khalifah, who looked after heritage in Al-Jawf, and was first recorded in 2016. When it became known to the world in 2018, researchers thought that the carvings were about 2,000 years old, because they look like the reliefs of Petra.',
+        'A Saudi, French and German team then studied the tool marks and the weathering of the stone and dug a trench beside the rocks. Bones and stone tools from it could be dated. In 2021 they announced that the carvings are 7,000 to 8,000 years old, older than Stonehenge and the pyramids of Giza.',
+        'People of the New Stone Age came back here over many generations and carved new animals over older ones. The reliefs are probably the oldest large animal reliefs in the world. What they meant to the people who made them is not known.'
+      ],
       religious: null,
       highlights: ['~21 near-life-size camel and horse reliefs', 'Carved directly into natural rock spurs', 'Among the oldest known monumental rock art on the Arabian Peninsula'],
       hours: { summary: 'Daytime', details: [], note: 'Remote; a local guide is strongly advised to locate the site and to view the reliefs respectfully without touching the eroding rock.' },
