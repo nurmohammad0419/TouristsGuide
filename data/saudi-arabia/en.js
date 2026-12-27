@@ -276,6 +276,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Before prophethood, Muhammad ﷺ spent nights in seclusion here, especially during Ramadan. In 610 CE, according to Islamic tradition, the Angel Jibreel (Gabriel) appeared and revealed the first verses of the Qur\'an: "Read in the name of your Lord who created" (Surah Al-Alaq 96:1–5).',
+        'Shaken by what had happened, he went home to his wife Khadijah and asked her to cover him. She comforted him and took him to her cousin Waraqah ibn Nawfal, an old man who knew the scriptures and who told him that this was the same angel who had come to Moses.',
+        'For a time no further revelation came. Then it began again and continued for about 23 years, until the Prophet ﷺ died in 632. The mountain came to be called Jabal al-Nour, the Mountain of Light.',
         'For centuries pilgrims have climbed the mountain to see the cave. The path was improved with steps, and the cultural district at the base opened in 2023.'
       ],
       religious: [
@@ -659,7 +661,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Ushaiger is a traditional village of mud-brick homes, mosques and palm gardens around 200 km north-west of Riyadh, with a small private museum and family-run guesthouses.',
         'The village\'s main heritage museum, Al Salem Museum, holds a private collection of several thousand rare artefacts and is one of the most visited stops in the village. Ushaiger also has more than three historic mosques, some over 700 years old, around its central souq.'
       ],
-      history: ['Settled for more than 1,500 years, Ushaiger was a centre of learning and trade in Najd and produced many scholars and judges.'],
+      history: [
+        'Settled for more than 1,500 years, Ushaiger was a centre of learning and trade in Najd and produced many scholars and judges.',
+        'The village was first called Ukal. Its present name, which means the little red one, comes from a red hill to the north. It belonged above all to the tribe of Tamim.',
+        'Pilgrims from Iraq, Iran and Kuwait rested here on the way to Makkah. Families that later became known across Arabia trace their roots to the village, among them the Al Thani of Qatar, the Al Bassam and the Al al-Sheikh.',
+        'When modern houses were built nearby, the old mud quarter was left empty. The people of the village have since restored its lanes, mosques and houses themselves and opened a museum.'
+      ],
       religious: ['The village is known for its historic mosques and its tradition of religious scholarship in Najd.'],
       highlights: ['Old mosques and towers', 'Al Salem Museum', 'Palm farms', 'Traditional lunch with local families'],
       hours: { summary: 'Daily, daytime', details: [], note: '' },
@@ -761,7 +768,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [16.7022, 42.1183], wiki: 'https://en.wikipedia.org/wiki/Farasan_Islands',
       tagline: 'Untouched coral islands with turquoise waters and gazelles.',
       overview: ['An archipelago of 84 coral islands in the Red Sea, part of a protected marine reserve with mangroves, dolphins, sea turtles and the rare Farasan gazelle.'],
-      history: ['The islands have Roman inscriptions, Ottoman buildings and the Al-Rifai House, a coral-stone merchant house famous for pearl-trade wealth.'],
+      history: [
+        'In Roman times the islands were known as the harbour of Ferresan. A Latin inscription of 144 CE shows that a Roman garrison was stationed here, about 4,000 km from Rome, to watch over the ships of the Red Sea. It was the most distant outpost of the empire known.',
+        'Inscriptions of the Himyarites of Yemen have also been found in Wadi Matar. In the 15th century the great navigator Ahmad ibn Majid described the anchorages, water and food of the islands for sailors.',
+        'The Mamluks of Egypt occupied Farasan in the early 16th century. In the early 20th century the Ottomans held it and allowed Germany to keep a coal store on Qummah island for its ships.',
+        'For centuries the islanders lived by diving for pearls, and merchants sold them as far away as India and Europe. That wealth built the decorated Al-Rifai House and the Najdi Mosque. The trade collapsed in the 1930s and 1940s, when cultured pearls arrived.',
+        'The Idrisid emirate of Asir took the islands in 1915. They came under Saudi rule around 1930, which the Treaty of Taif confirmed in 1934. In 2021 the protected islands became a UNESCO Biosphere Reserve.'
+      ],
       religious: null,
       highlights: ['Snorkelling and diving', 'Al-Rifai House', 'Mangroves', 'Hareed fish festival (spring)'],
       hours: { summary: 'Open at all times', details: [], note: 'Ferry times vary; check at Jazan port.' },
@@ -839,7 +852,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.3828, 36.5566], wiki: 'https://en.wikipedia.org/wiki/Tabuk_Castle',
       tagline: 'An Ottoman fort on the Syrian pilgrim road.',
       overview: ['A small restored two-storey fortress with a museum, mosque and courtyard, beside Ain Al-Sukkar (also called Ain Tabuk), the spring said to be visited by the Prophet ﷺ.'],
-      history: ['Built on earlier Abbasid-era foundations and rebuilt in 1559 CE (967H) by the Ottomans to protect the Hajj route from Damascus; it now houses the Tabuk Castle Museum.'],
+      history: [
+        'Tabuk owes its place in history to its spring. In 630 the Prophet ﷺ led an army of the Muslims here in the heat of summer, on news that the Byzantines were gathering. No battle took place; he stayed for some days, made treaties with the towns of the north, and returned to Madinah.',
+        'Built on earlier Abbasid-era foundations and rebuilt in 1559 CE (967H) by the Ottomans to protect the Hajj route from Damascus; it now houses the Tabuk Castle Museum.',
+        'The fort was one of a chain that guarded the water on the Hajj road from Damascus, with a small garrison and stores for the pilgrims. In the reign of Sultan Mehmed IV, between 1648 and 1687, it was repaired and given the coloured tiles still seen at the entrance.',
+        'An inscription in the mosque records another renewal in 1844 under Sultan Abdulmejid I. The railway took over the pilgrim traffic in the early 20th century. The castle was restored in 1950 and more fully in 1992, and then became a museum.'
+      ],
       religious: ['The Expedition of Tabuk (630 CE) was the last campaign led by the Prophet ﷺ; Tabuk\'s spring is linked to that journey.'],
       highlights: ['Castle museum', 'Hejaz Railway station nearby'],
       hours: { summary: 'Typically Sun – Thu 8:00 AM – 6:00 PM', details: [], note: '' },
@@ -897,7 +915,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Tabuk\'s early-20th-century Hejaz Railway station is one of the best-preserved stops on the historic line that once linked Damascus to Madinah. The site covers around 80,000 m² with 13 restored buildings, including a workshop, a handicrafts hall and a building housing a locomotive, a freight wagon and other railway relics.',
         'Tabuk was one of the line\'s main stations and is said to be the third-largest by area, reflecting the town\'s role as a key stop for Ottoman trains and pilgrims heading south.'
       ],
-      history: ['Built in 1906–1908 as part of the Ottoman Hejaz Railway. Do not confuse this station with the separate Hejaz Railway Museum in Madinah.'],
+      history: [
+        'Sultan Abdul Hamid II ordered the railway in March 1900, to carry pilgrims from Damascus to Madinah. Muslims from many countries gave money for it, and the rails crossed the desert by way of Tabuk to Madinah, which they reached on 1 September 1908.',
+        'Built in 1906–1908 as part of the Ottoman Hejaz Railway. Do not confuse this station with the separate Hejaz Railway Museum in Madinah.',
+        'A journey that had taken about 40 days by camel now took about five. In the First World War the line became a target of the Arab Revolt. A train was blown up south of Tabuk in December 1917, and by 1920 the railway in Arabia was effectively abandoned.',
+        'An attempt to rebuild it in the 1960s stopped after the war of 1967. The station buildings at Tabuk outlived the trains and were restored as a museum.'
+      ],
       religious: null,
       highlights: ['Restored locomotive and freight wagon', 'Workshop and handicrafts hall', '13 renovated buildings'],
       hours: { summary: 'Typically Sun – Thu, daytime hours', details: [], note: 'Opening hours can change — check locally before visiting.' },
@@ -1715,8 +1738,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The climb is harder than Jabal al-Nour, but the view over Makkah and the surrounding valleys is spectacular.'
       ],
       history: [
-        'In 622 CE, when Prophet Muhammad ﷺ and Abu Bakr al-Siddiq left Makkah for Madinah (the Hijrah), they hid in this cave for three nights while the Quraysh searched for them.',
-        'Islamic tradition relates that a spider spun a web and a dove nested at the entrance, so the pursuers believed no one was inside.'
+        'By 622 most of the Muslims of Makkah had already left for Madinah, and the leaders of the Quraysh planned to kill the Prophet ﷺ in his home. He left by night while his cousin Ali lay in his bed.',
+        'The Prophet ﷺ and Abu Bakr al-Siddiq did not take the road north to Madinah, where they would be looked for. They went south to this mountain and hid in the cave for three nights.',
+        'Abu Bakr\'s family kept them safe. His son Abdullah came after dark with the news of the city, his daughter Asma prepared food, and his shepherd Amir ibn Fuhayrah brought milk and drove his sheep over their tracks.',
+        'Islamic tradition relates that a spider spun a web and a dove nested at the entrance, so the pursuers believed no one was inside.',
+        'The searchers came so close that Abu Bakr could see their feet. When the hunt grew quiet, a guide named Abdullah ibn Urayqit brought camels, and they travelled to Madinah by the coast road. The Islamic calendar counts its years from this journey.'
       ],
       religious: [
         'The Qur\'an refers to this moment: "...when he said to his companion, \'Do not grieve; indeed Allah is with us\'" (At-Tawbah 9:40). For Muslims the cave is a powerful reminder of trust in God (tawakkul) and of the friendship of Abu Bakr. Visiting it is not part of Hajj or Umrah rituals.'
@@ -1935,7 +1961,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.4617, 39.6002], wiki: 'https://en.wikipedia.org/wiki/Hejaz_railway',
       tagline: 'The southern terminus of the Ottoman railway to Damascus.',
       overview: ['The restored Anbariya station complex houses a museum with historic locomotives, carriages, photographs and stories of the railway that once carried pilgrims from Damascus to Madinah.'],
-      history: ['The Hejaz Railway opened to Madinah in 1908, cutting the journey from Damascus from about 40 days to a few days. It was repeatedly sabotaged during the First World War and the line south of Jordan never reopened.'],
+      history: [
+        'A railway to the holy cities was first proposed in the 1860s. Sultan Abdul Hamid II gave the order in March 1900, and Muslims around the world helped to pay for it. Before it was built, the road was so hard that up to a fifth of the pilgrims are said to have died on the way.',
+        'The line reached AlUla in September 1907 and Madinah on 1 September 1908. The journey from Damascus fell from about 40 days to about five.',
+        'It carried pilgrims for only a few years. From 1916 the fighters of the Arab Revolt, with British officers such as T. E. Lawrence, blew up tracks and trains to cut off the Ottoman army in Madinah. The city held out until January 1919. By 1920 the railway was effectively abandoned.',
+        'Rebuilding began in the mid-1960s and was given up after the war of 1967. The museum opened in the old station in 2006. In 2018 trains returned to Madinah with the Haramain high-speed line to Makkah and Jeddah.'
+      ],
       religious: ['The railway was built primarily to serve Hajj pilgrims travelling from the Ottoman lands to the holy cities.'],
       highlights: ['Restored station', 'Steam locomotives', 'Historic photographs'],
       hours: { summary: 'Typically daily, morning and evening sessions', details: [], note: 'Hours vary — check locally.' },
@@ -1998,7 +2029,13 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Among the quarter\'s standing landmarks are Al-Shunah, an old watchtower that guarded the port and town, the 19th-century Al-Senussi Mosque, built in traditional Hijazi coastal style, and the stone house associated with T.E. Lawrence, who used Yanbu as a base during the Arab Revolt. Nearby, Souq Al-Lail (the "Night Market") is roughly five centuries old and remains one of the Red Sea coast\'s oldest trading markets, long a meeting point for merchants and caravans.',
         'Offshore, the reefs of the Red Sea offer some of the country\'s best diving and snorkelling.'
       ],
-      history: ['Yanbu has served as the port of Madinah for centuries and was a supply base during the Arab Revolt (1916–18).'],
+      history: [
+        'Yanbu is counted among the oldest ports of the Red Sea. At least 2,500 years ago it was a stop on the road that carried spices and incense from Yemen to Egypt and the Mediterranean.',
+        'In the second year after the Hijrah the Prophet ﷺ came to this district with his companions on the expedition of Al-Ushayrah, looking for a caravan of the Quraysh, and made peace with the tribes who lived here.',
+        'Yanbu has served as the port of Madinah for centuries and was a supply base during the Arab Revolt (1916–18).',
+        'The Ottoman garrison surrendered on 27 July 1916. Ships brought weapons and gold for the Arab army, and T. E. Lawrence lived in the town during the war. In 2020 the state announced that his house would be restored.',
+        'In 1975 a royal decree founded the industrial city of Yanbu Al-Sinaiyah next to the old port, and Yanbu became one of the main outlets for Saudi oil.'
+      ],
       religious: ['Historically, many pilgrims bound for Madinah landed at Yanbu.'],
       highlights: ['Al-Sour Historic District & Visitor Center', 'Souq Al-Lail (Night Market)', 'Lawrence of Arabia\'s House', 'Al-Senussi Historic Mosque', 'Diving and snorkelling', 'Yanbu Flower Festival (spring)', 'Corniche'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -2520,7 +2557,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'shaqra', name: 'Shaqra Old Town', nativeName: 'شقراء التراثية',
       region: 'riyadh', city: 'Shaqra', categories: ['heritage'],
-      coords: [25.2478, 45.2528], wiki: 'https://en.wikipedia.org/wiki/Shaqra',
+      coords: [25.2478, 45.2528],
       tagline: 'A restored mud-brick town in the heart of Najd.',
       overview: [
         'Shaqra\'s historic quarter has restored mud-brick houses, walls, watchtowers and a heritage souq, with cafés in traditional buildings.',
@@ -2703,7 +2740,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.3789, 49.5868], 
       tagline: 'An Ottoman fortress-palace with a domed mosque.',
       overview: ['Ibrahim Palace (Qasr Ibrahim) is a walled fortress in central Hofuf with a large domed mosque, towers and barracks.'],
-      history: ['Built in 1556 during Ottoman rule of Al-Ahsa, Ibrahim Palace served as the main Ottoman military headquarters and garrison for the oasis, blending local Najdi/Hasawi building methods with Ottoman military architecture. It is part of the Al-Ahsa Oasis UNESCO World Heritage Site.'],
+      history: [
+        'The Ottomans took Al-Ahsa around 1550, and their governor built this fortress in Al-Kut, the walled quarter of Hofuf, in about 1555 to 1556. It was the headquarters of their soldiers in the oasis.',
+        'The great domed mosque is the work of a later governor, Ali Pasha. It opened for prayer in 1571, and a single large dome covers the whole prayer hall. Over the next century a prison and a bath were added to the fort.',
+        'Where the name comes from is not certain. Many historians connect it with Ibrahim ibn Ufaysan, governor for the first Saudi state, who repaired the fort in 1801.',
+        'The Ottomans came back in 1871 and kept a garrison here. On 13 April 1913 King Abdulaziz took Hofuf and its fort from them, which opened his way to the Gulf. He strengthened the building with towers and barracks.',
+        'It is now a museum of the history of Al-Ahsa, and one of the 12 parts of the World Heritage Site inscribed in 2018.'
+      ],
       religious: ['Al-Qubba Mosque inside the palace is a fine example of Ottoman-style mosque architecture in eastern Arabia.'],
       highlights: ['Domed mosque', 'Fort walls', 'Nearby Al-Qaisariya Souq'],
       hours: { summary: 'Typically daily, daytime and evening', details: [], note: '' },
@@ -2766,7 +2809,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2148, 42.4936], wiki: 'https://en.wikipedia.org/wiki/Abha',
       tagline: 'Abha\'s art village and its glowing mountain viewpoint.',
       overview: ['Al-Muftaha is a restored traditional quarter turned arts village with galleries and studios. Above the city, the Green Mountain (Jabal Al-Akhdar) is lit up at night and reached by road or cable car for city views.'],
-      history: ['Abha, capital of Asir, sits at about 2,200 m. Al-Muftaha was revived in the late 1980s to support local artists.'],
+      history: [
+        'The mountains of Asir have been home to the Azd since antiquity; tradition says that their tribes moved north from Yemen after the great dam of Marib broke in the 3rd century.',
+        'Abha was the capital of the Al Ayidh, the princes of Asir, and came under the Ottomans before the First World War. In 1918, when the Ottomans withdrew, the Al Ayidh ruled again for a short time. The forces of King Abdulaziz took Asir in 1920, and Shada Palace was built for his governor in 1927.',
+        'For a long time the city could be reached only by hard mountain tracks. The airport opened in 1977 and the coast road to Jeddah was completed in 1979, and Abha became the summer resort of the Kingdom.',
+        'Abha, capital of Asir, sits at about 2,200 m. Al-Muftaha was revived in the late 1980s to support local artists.'
+      ],
       religious: null,
       highlights: ['Al-Muftaha galleries', 'Green Mountain viewpoint', 'Abha Dam Lake', 'Tuesday souq'],
       hours: { summary: 'Village and viewpoints mostly afternoon to night', details: [], note: '' },
@@ -3137,8 +3185,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Fayd was originally inhabited by the Arab tribes of Asad and Tayy before Islam. In the early Islamic and Abbasid periods it grew into a vital administrative centre and open market where pilgrims and caravans rested and resupplied, lying roughly halfway between Kufa and Makkah.',
+        'Wells were already dug at Fayd under Caliph Uthman in the 7th century. The historian al-Tabari records that a trench was made around the town in 145 AH (762–763), in the reign of the Abbasid caliph al-Mansur.',
         'Its importance is recorded by medieval travellers and geographers; Ibn Jubayr and Ibn Battuta, who travelled the pilgrim route, mentioned Fayd in their writings.',
-        'Engineers built an advanced desert water system here — more than 45 early-Islamic-era wells (such as Al-Hamra well), underground channels and connected stone cisterns, often called the Zubaydah pools after Queen Zubaydah, wife of Caliph Harun al-Rashid, who funded works along the road. The fortress is also known locally as Qasr Khirash.'
+        'Engineers built an advanced desert water system here — more than 45 early-Islamic-era wells (such as Al-Hamra well), underground channels and connected stone cisterns, often called the Zubaydah pools after Queen Zubaydah, wife of Caliph Harun al-Rashid, who funded works along the road. The fortress is also known locally as Qasr Khirash.',
+        'Archaeologists have dug at the site in several campaigns since 1998 and found three periods of occupation, of which the early Abbasid was the most important. In 2018 they announced underground water channels, bakers\' ovens and wash basins around the fort.'
       ],
       religious: [
         'For centuries Fayd served Hajj pilgrims from Iraq and beyond on their journey to Makkah. The wells and cisterns of Darb Zubaydah were built as charitable endowments (sadaqah jariyah) so that pilgrims could find water in the desert — an example of the Islamic tradition of serving the guests of Allah.'
@@ -3170,7 +3220,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.0870, 43.9930], wiki: 'https://en.wikipedia.org/wiki/Unaizah',
       tagline: 'Najdi merchant houses in the "Paris of Najd".',
       overview: ['Unaizah has a restored heritage district and the Al-Bassam Heritage House (Qasr Al-Bassam), a traditional merchant home built in 1374–1378 AH (1955–1958) with carved wooden doors and decorated interiors. The town also hosts a famous dates festival.'],
-      history: ['Unaizah was a prosperous trading town whose merchants traded across Arabia, India and the Levant; 19th-century travellers called it the "Paris of Najd".'],
+      history: [
+        'The place is older than Islam: the poet Imru\' al-Qais mentions it in his verses. Later it was a halt for pilgrims travelling to Makkah from Iraq and Persia.',
+        'Under the first Saudi state governors were sent from Diriyah. After Diriyah fell in 1818 (1233 AH) local families struggled for power, and from about 1890 to 1904 the town was under the Al Rashid of Hail, until it joined King Abdulaziz.',
+        'Unaizah was a prosperous trading town whose merchants traded across Arabia, India and the Levant; 19th-century travellers called it the "Paris of Najd".',
+        'The yearly date festival began in the early 2000s, and buyers come to it each September from all over the Gulf.'
+      ],
       religious: null,
       highlights: ['Al-Bassam House', 'Heritage souq', 'Unaizah dates festival'],
       hours: { summary: 'Daytime and evening', details: [], note: '' },
@@ -3935,7 +3990,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.4306, 39.8286], wiki: 'https://en.wikipedia.org/wiki/Jannat_al-Mu%27alla',
       tagline: 'The historic cemetery of Makkah, resting place of Khadijah.',
       overview: ['Jannat al-Mu\'alla is the oldest cemetery of Makkah, about 1 km north of Masjid al-Haram. Graves are simple and unmarked.'],
-      history: ['It has been used since before Islam. According to Islamic tradition it holds the graves of Khadijah bint Khuwaylid, the first wife of the Prophet ﷺ, his grandfather Abd al-Muttalib and his uncle Abu Talib, among many others.'],
+      history: [
+        'It has been used since before Islam. According to Islamic tradition it holds the graves of Khadijah bint Khuwaylid, the first wife of the Prophet ﷺ, his grandfather Abd al-Muttalib and his uncle Abu Talib, among many others.',
+        'The Prophet\'s ﷺ son Qasim, who died as a child, is also believed to lie here. Khadijah died about three years before the Hijrah, in the same year as Abu Talib, which Muslims remember as the Year of Sorrow.',
+        'The Abbasid caliph al-Mansur, founder of Baghdad, is said to be buried here, as are later scholars from many lands, among them Mulla Ali al-Qari and the Indian scholars Rahmatullah Kairanwi and Imdadullah Muhajir Makki.',
+        'In the 17th century the Ottoman traveller Evliya Çelebi counted 75 domed tombs in the cemetery. The domes and buildings over the graves were removed in 1925–1926, and since then the graves have been plain.'
+      ],
       religious: ['Khadijah was the first person to believe in the Prophet\'s ﷺ message and is deeply honoured by Muslims. Visitors send greetings of peace and pray for the deceased, following the Sunnah of visiting graves.'],
       highlights: ['Grave of Khadijah (by tradition)', 'Historic burial ground of Makkah'],
       hours: { summary: 'Usually opened for visitors after Fajr and Asr', details: [], note: 'Women may view from outside the gate.' },
@@ -4712,7 +4772,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.9374, 49.6565], wiki: 'https://en.wikipedia.org/wiki/Jubail_Church',
       tagline: 'The remains of an early Christian church on the Gulf coast.',
       overview: ['Jubail Church is an archaeological site preserving the foundations of an early Christian church, rediscovered in 1986 and excavated the following year — one of the world\'s oldest known Christian churches and evidence of the Church of the East\'s historic presence on the Arabian Gulf coast before the arrival of Islam. The fenced site is preserved in its excavated state.'],
-      history: ['Sources differ on the exact date, placing it in either the 4th or 7th century CE. It belonged to the Church of the East (sometimes called Nestorian Christianity), which had a significant presence around the Gulf in late antiquity, similar to related sites recently found across the water in Bahrain.'],
+      history: [
+        'Sources differ on the exact date, placing it in either the 4th or 7th century CE. It belonged to the Church of the East (sometimes called Nestorian Christianity), which had a significant presence around the Gulf in late antiquity, similar to related sites recently found across the water in Bahrain.',
+        'Its plan, an open court with three rooms at the east end, and its plaster decoration are like those of churches found on Failaka in Kuwait, at Al-Qusur, on Sir Bani Yas in the UAE and on Kharg island in Iran. Crosses were carved beside the doorway to the sanctuary.',
+        'The building was buried by sand and forgotten until 1986, when people on a picnic came across it. The Saudi Department of Antiquities excavated it in 1987 and later fenced it.'
+      ],
       religious: ['One of the rare physical traces of pre-Islamic Christian communities on the Arabian Gulf coast, illustrating the region\'s long history of religious diversity before Islam.'],
       highlights: ['Foundations of an early Christian church', 'Rare pre-Islamic religious archaeology in the Gulf', 'A quiet, little-visited site'],
       hours: { summary: 'Access requires advance permission from local authorities', details: [], note: 'Not a casual walk-in site — arrange a visit ahead of time.' },
@@ -8195,9 +8259,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Today the house is a museum and cultural venue preserving Hijazi domestic architecture and furnishings, and it is one of the anchor sites of the UNESCO-listed Historic Jeddah district.'
       ],
       history: [
-        'The house was built in 1872 by Sheikh Omar Nassif Effendi, a wealthy and influential Jeddah merchant and later mayor, whose family controlled much of the city\'s trade along the Red Sea shipping routes.',
+        'Work on the house began in 1872 for Sheikh Omar Nassif Effendi, a wealthy merchant who was governor of Jeddah, and it was finished by 1881. (Some accounts give an earlier date, 1865.) It has 106 rooms, and its stairs are so wide and low that camels could carry goods up to the kitchen near the roof.',
+        'Until the 1920s the neem tree in front was the only tree in Jeddah, and people called the building the house with the tree.',
         'When King Abdulaziz Al Saud entered Jeddah in 1925 after the fall of the Hijaz to his forces, the Nassif family offered him their home; he lived and governed from it for roughly a decade, using it as both residence and one of the kingdom\'s first administrative offices in the city.',
-        'The house later passed out of daily residential use and was restored as a public heritage museum, becoming a flagship project of the Historic Jeddah preservation programme.'
+        'Later the grandson of the builder, the scholar Muhammad Nassif, filled the house with books and let anyone come and read. His library of about 16,000 volumes is now at King Abdulaziz University. The state bought the house in 1975 and protected it, and since 2009 it has been a museum and cultural centre.'
       ],
       highlights: ['Carved wooden rawasheen balconies on every floor', 'Interior rooms furnished in early-20th-century Hijazi style', 'The ancient neem tree outside — one of Jeddah\'s oldest', 'King Abdulaziz\'s former living quarters and office'],
       hours: { summary: 'Typically open daily, roughly 9:00 AM – 1:00 PM and 4:00 – 9:00 PM', details: ['Hours can shift with Historic Jeddah programme events', 'Closed during prayer times'], note: 'Confirm same-day hours locally — small museums in Al-Balad change hours often.' },
@@ -10167,8 +10232,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'It was rebuilt from the 1980s in a modern reading of Najdi architecture: thick pale walls, triangular vents, timber shutters and shaded colonnades. Friday is the liveliest day, when worshippers fill the mosque and the surrounding souqs.'
       ],
       history: [
-        'A governor\'s palace has stood here since the 18th century. King Abdulaziz used the old Qasr Al-Hukm as his base after retaking Riyadh in 1902, governing from it until the court moved to Murabba Palace in 1938.',
-        'The present building dates from the Qasr Al-Hukm redevelopment, a long project to restore the old centre rather than clear it.'
+        'Dahham bin Dawwas, the ruler of Riyadh, built the first palace here in 1747, together with a wall around the town. He fought Diriyah for many years, until the first Saudi state took Riyadh in 1773.',
+        'After Diriyah was destroyed in 1818, Imam Turki bin Abdullah made Riyadh the capital of the second Saudi state in 1824, rebuilt the palace and governed from it. His son Imam Faisal enlarged it and joined it to the mosque by a covered passage.',
+        'King Abdulaziz retook Riyadh in 1902 and had the ruined palace rebuilt around 1911 to 1912. He governed from it until his court moved to Murabba Palace in 1938.',
+        'The town walls came down around 1950. In 1973 King Faisal ordered a plan to save the old centre, and the work was done in two phases, from 1983 to 1988 and from 1988 to 1992, when the present palace, mosque, squares and gates were completed. People still come here to pledge allegiance to the king.'
       ],
       religious: ['The Imam Turki bin Abdullah Grand Mosque on the square is one of the largest in Riyadh and a major Friday prayer venue. Visitors should not enter during prayers.'],
       highlights: ['Qasr Al-Hukm and Deira Square', 'Imam Turki bin Abdullah Grand Mosque', 'Covered walkway to Masmak Fort', 'Souq Al-Zal and the gold souq nearby', 'Najdi revival architecture'],
@@ -10284,7 +10351,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'sadus', name: 'Sadus Heritage Village', nativeName: 'قرية سدوس التراثية',
       region: 'riyadh', city: 'Sadus, Diriyah', categories: ['heritage', 'archaeology'],
-      coords: [24.9917, 46.2075], wiki: 'https://en.wikipedia.org/wiki/Sadus',
+      coords: [24.9917, 46.2075],
       tagline: 'A ruined mud town and palace on the old Najd caravan road.',
       overview: [
         'Sadus lies in a wadi north-west of Riyadh, a cluster of collapsing mud-brick houses, a fortified palace and an old mosque around palm gardens. Little has been restored, so it feels more like a ruin than a museum.',
@@ -12070,8 +12137,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Uyaynah is best known as the birthplace, around 1703, of Sheikh Muhammad ibn Abd al-Wahhab, the religious scholar whose 1744 alliance with Imam Muhammad bin Saud in Diriyah shaped the religious life of the Arabian Peninsula. Al-Jubaylah, nearby, shares the same Wadi Hanifa heritage landscape.'
       ],
       history: [
-        'Both settlements belong to the string of old Najdi towns along Wadi Hanifa that predate and surround Diriyah\'s rise as the first Saudi state\'s capital in 1727.',
-        'Al-Uyaynah\'s significance comes chiefly from its connection to Sheikh Muhammad ibn Abd al-Wahhab, who began his early teaching there before moving to Diriyah.'
+        'In early Islam this part of the valley belonged to the Banu Hanifa. Near Al-Jubaylah the army of Caliph Abu Bakr, led by Khalid ibn al-Walid, defeated Musaylimah, who claimed to be a prophet, in the Battle of Yamamah soon after 632. Many who knew the Qur\'an by heart were killed, and this led Abu Bakr to have it collected in one book.',
+        'In the 15th century the Al Muammar family bought Al-Uyaynah, and by the early 18th century it was the leading town of Najd.',
+        'Sheikh Muhammad ibn Abd al-Wahhab was born here around 1703. He returned in 1740 and began his reform with the support of the ruler, Uthman ibn Muammar. In 1744 pressure from the Banu Khalid of Al-Ahsa forced him to leave, and he found protection with Imam Muhammad bin Saud in Diriyah.',
+        'A plague and the wars that followed emptied Al-Uyaynah, and it lay almost deserted for generations. Families settled here again in the 20th century.'
       ],
       religious: ['Al-Uyaynah is widely known as the birthplace of Sheikh Muhammad ibn Abd al-Wahhab, central to the religious history of the Arabian Peninsula.'],
       highlights: ['Al-Uyaynah, birthplace of Sheikh Muhammad ibn Abd al-Wahhab', 'Al-Jubaylah\'s historic mud-brick houses', 'Old palm gardens along Wadi Hanifa'],
@@ -12381,7 +12450,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Al-Yamamah gave its name to a wider historical region of central Arabia and was a significant settlement well before and after the advent of Islam, making it one of Najd\'s most historically layered sites.',
-        'The long occupation span found at Al-Binnah, from the Bronze Age to the early Islamic centuries, reflects Al-Yamamah\'s importance as a continuously inhabited centre across millennia.'
+        'Arab legend tells of an ancient woman of the region, Zarqa al-Yamamah, whose eyes could see an army three days away; her people did not believe her warning and were destroyed. In the time of the Prophet ﷺ the region was ruled by Hawdhah ibn Ali of the Banu Hanifa.',
+        'After the Prophet\'s ﷺ death in 632 Musaylimah gathered the Banu Hanifa behind him here. Khalid ibn al-Walid defeated and killed him in the hard-fought Battle of Yamamah.',
+        'From 684 to about 692 the region was the centre of a Kharijite state under Najdah ibn Amir, until the Umayyads put an end to it. In the 10th century al-Hamdani described its forts, palm groves and mines, and in the 11th the Persian traveller Nasir Khusraw found a line of emirs still ruling here.',
+        'The long occupation span found at Al-Binnah, from the Bronze Age to the early Islamic centuries, reflects Al-Yamamah\'s importance as a continuously inhabited centre across millennia.',
+        'By then the great days of the city were over, but the oasis never died. A traveller\'s report of 1865 gives its town about 6,000 people.'
       ],
       religious: ['The Al-Yamamah Archaeological Mosque is a historic place of worship within the ancient city.'],
       highlights: ['Al-Yamamah Archaeological Mosque', 'Al-Binnah ancient settlement (3rd millennium BCE – 5th century AH)', 'Pottery, ancient coins and silver-bronze ornaments found at Al-Binnah'],

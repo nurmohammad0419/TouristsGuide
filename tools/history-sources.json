@@ -250,5 +250,130 @@
    "Asharq Al-Awsat",
    "Saudi Gazette"
   ]
+ },
+ "jabal-al-nour": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Sahih al-Bukhari (Beginning of Revelation)",
+   "Wikipedia: Jabal al-Nour"
+  ]
+ },
+ "jabal-thawr": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Sahih al-Bukhari (Hijrah)",
+   "Wikipedia: Jabal Thawr"
+  ]
+ },
+ "qasr-al-hukm": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Saudipedia: Qasr Al-Hukm",
+   "Wikipedia: Qasr Al-Hukm",
+   "Wikipedia: Qasr Al-Hukm District"
+  ]
+ },
+ "ibrahim-palace": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Qasr Ibrahim",
+   "Islamic Architectural Heritage: Ali Basha Mosque",
+   "Archnet: Masjid al-Qubba",
+   "Arab News",
+   "UNESCO World Heritage Centre"
+  ]
+ },
+ "fayd": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Saudipedia: Fayd Archaeological City",
+   "Arab News",
+   "Muslim Heritage: Darb Zubayda",
+   "Ancient History Sites: Fayd",
+   "Journal of Islamic Archaeology (Faid Pilgrim Station)"
+  ]
+ },
+ "tabuk-castle": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Tabuk Castle",
+   "Wikipedia: Hejaz railway"
+  ]
+ },
+ "tabuk-hejaz-railway-station": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Hejaz railway"
+  ]
+ },
+ "hejaz-railway-museum": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Hejaz railway"
+  ]
+ },
+ "farasan-islands": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Farasan Islands"
+  ]
+ },
+ "al-uyaynah-al-jubaylah": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Al-Uyaynah",
+   "Wikipedia: Al-Yamama"
+  ]
+ },
+ "al-yamamah-ancient-city": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Al-Yamama"
+  ]
+ },
+ "abha-muftaha": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Abha"
+  ]
+ },
+ "nassif-house-jeddah": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Nasseef House",
+   "Saudipedia: Nassif House",
+   "Archnet: Nassif House Museum",
+   "Google Arts & Culture: Jeddah Historic District"
+  ]
+ },
+ "jannat-al-mualla": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Jannat al-Mu'alla"
+  ]
+ },
+ "jubail-church": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Jubail Church"
+  ]
+ },
+ "unaizah": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Unaizah"
+  ]
+ },
+ "yanbu-historic": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Yanbu"
+  ]
+ },
+ "ushaiger": {
+  "checked": "2026-12-27",
+  "sources": [
+   "Wikipedia: Ushaiger"
+  ]
  }
 }
