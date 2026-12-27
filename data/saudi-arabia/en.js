@@ -1925,7 +1925,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.4189, 39.8256], wiki: 'https://en.wikipedia.org/wiki/Abraj_Al-Bait',
       tagline: 'Astronomy and timekeeping exhibits at the top of the Makkah Clock Tower.',
       overview: ['The Makkah Royal Clock Tower (about 601 m) faces the Grand Mosque and has one of the largest clock faces in the world. Its upper floors house a museum about astronomy, the Islamic calendar and timekeeping, with an observation balcony above the clock.'],
-      history: ['The Abraj Al-Bait complex was completed in 2012 on the site of the Ottoman Ajyad Fortress. It includes hotels, malls and prayer areas connected to the Haram.'],
+      history: [
+        'On this hill stood the Ajyad Fortress, which the Ottomans had built in 1780 to protect the Kaaba and the city. In January 2002 it was pulled down for the new buildings. Turkey protested, and many Muslims regretted the loss.',
+        'The seven towers were finished by 2012. They belong to an endowment of King Abdulaziz for the Two Holy Mosques. The clock in the highest tower has four faces of 43 by 43 metres each, the largest in the world.',
+        'The museum in the top four floors opened in the spring of 2019.'
+      ],
       religious: ['Exhibits explain how Muslims determine prayer times, the direction of the Qibla and the lunar Hijri calendar, including moon-sighting for Ramadan and Eid.'],
       highlights: ['Clock-face balcony view of the Kaaba', 'Astronomy galleries', 'Crescent at the top of the spire'],
       hours: { summary: 'Reported: Sat – Thu 9:00 AM – 11:00 PM; Fri 2:00 PM – 11:00 PM', details: [], note: 'Some listings give an earlier closing time, and hours change in Ramadan and Hajj.' },
@@ -2723,7 +2727,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.7684, 46.6045], wiki: 'https://en.wikipedia.org/wiki/Riyadh_Season',
       tagline: 'Riyadh\'s biggest entertainment zone during Riyadh Season.',
       overview: ['Boulevard City is an entertainment district with themed zones, restaurants, concerts, light shows and theatres. It is the heart of Riyadh Season, a huge annual winter festival.'],
-      history: ['Riyadh Season began in 2019 as part of Vision 2030 to grow tourism and entertainment.'],
+      history: [
+        'Riyadh Season began in 2019 as part of Vision 2030 to grow tourism and entertainment.',
+        'The first season began on 11 October 2019, and on 17 October Boulevard City opened. The season was to last two months, but over ten million people came, and the Boulevard stayed open until March 2020.',
+        'In 2022 Boulevard World was added next door, with quarters that show other countries. The season of 2023 to 2024 counted twenty million visits.'
+      ],
       religious: null,
       highlights: ['Themed zones', 'Concerts and shows', 'Dining'],
       hours: { summary: 'Typically afternoon to late night during the season', details: [], note: 'The 2026–27 Riyadh Season was reported to start on 21 October 2026. Check the official app for the closing date.' },
@@ -3605,7 +3613,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Umm Radmah combines a cluster of deep, stone-lined wells with the site of a historic battlefield from 1929 (1348 AH) — part of the turbulent final years of King Abdulaziz\'s consolidation of the Arabian Peninsula, when clashes between the nascent Saudi state and the Ikhwan rebels (and related tribal forces) played out across the northern desert.',
         'The wells themselves, cut deep into the rock to reach groundwater in an otherwise arid landscape, would have made Umm Radmah a strategically important point of control over water in this stretch of the Northern Borders desert, explaining why it became contested ground.'
       ],
-      history: ['The 1929 engagement at Umm Radmah falls within the wider 1927–1930 Ikhwan revolt against King Abdulaziz, a conflict that ended Ikhwan military independence and consolidated the unified Saudi state; the site\'s wells made it a logical staging point for forces moving across the northern frontier.'],
+      history: [
+        'The 1929 engagement at Umm Radmah falls within the wider 1927–1930 Ikhwan revolt against King Abdulaziz, a conflict that ended Ikhwan military independence and consolidated the unified Saudi state; the site\'s wells made it a logical staging point for forces moving across the northern frontier.',
+        'In the late summer of 1929, some months after the battle of Al-Sabilah, a party of about 500 Ikhwan under Uzayyiz, the son of Faisal al-Duwaish, raided in the north. At Umm Radmah they met the men of Shammar under Nida ibn Nuhayyir, who fought for King Abdulaziz. Saudipedia gives 8 September as the day of the battle, other sources August.',
+        'Both leaders fell, and with them about a thousand men. The defeat weakened the revolt.'
+      ],
       religious: null,
       highlights: ['Deep stone-lined wells', '1929 battlefield site'],
       hours: { summary: 'Daytime', details: [], note: 'Remote site, no facilities.' },
@@ -3714,7 +3726,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [31.280278, 40.104167],
       tagline: 'An old village and Tapline station about 100 km west of Arar.',
       overview: ['Hazm Al-Jalamid is a historic village roughly 100 km west of Arar that served both as a traditional desert settlement and, in the 20th century, as a station on the Tapline route — a role shared with several other points along the pipeline corridor. Travelers and caravans used it as a waystation long before the pipeline era.'],
-      history: ['The village\'s dual role — traditional rest stop and later Tapline station — mirrors the pattern across the Northern Borders, where the mid-20th-century pipeline often followed or paralleled much older desert travel routes.'],
+      history: [
+        'The village\'s dual role — traditional rest stop and later Tapline station — mirrors the pattern across the Northern Borders, where the mid-20th-century pipeline often followed or paralleled much older desert travel routes.',
+        'In our time the ground itself brought new life. Under the desert lie more than 500 million tons of phosphate, from which fertiliser is made. From about 2009 on the state company Ma\'aden built a mine and a processing plant here.',
+        'A railway of almost 1,400 kilometres was laid from here through Al-Jawf, Hail and Qassim to the new port of Ras al-Khair on the Gulf. In May 2011 the first train with phosphate made the journey.'
+      ],
       religious: null,
       highlights: ['Historic village remains', 'Former Tapline station'],
       hours: { summary: 'Daytime', details: [], note: 'Remote site.' },
@@ -4052,8 +4068,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'makkah', city: 'Makkah', categories: ['heritage', 'religious'], muslimsOnly: true,
       coords: [21.4461, 39.8081],
       tagline: 'Islamic calligraphy, old maps and relics of the Two Holy Mosques, inside a historic palace.',
-      overview: ['The Mecca Museum occupies Al-Zahir Palace, a late Ottoman-era building north of the Grand Mosque. Its galleries hold historic photographs, Qur\'an manuscripts, calligraphy, old keys and door panels from the Kaaba, and maps showing how Makkah and its mosque have expanded over the centuries.'],
-      history: ['Al-Zahir Palace was built in the late Ottoman period as an administrative residence. It was later converted into a museum dedicated to the history of Makkah, the Two Holy Mosques and the annual Hajj.'],
+      overview: ['The Mecca Museum occupies Al-Zahir Palace, a stone palace from the 1940s north of the Grand Mosque. Its galleries hold historic photographs, Qur\'an manuscripts, calligraphy, old keys and door panels from the Kaaba, and maps showing how Makkah and its mosque have expanded over the centuries.'],
+      history: [
+        'King Abdulaziz had this palace built of cut stone in the middle of the 1940s; the sources name 1944 or 1946. It was his guest house in Makkah, and here he received the leaders of the pilgrims who came from the Muslim countries every year.',
+        'In 1958 the palace became the Al-Zaher elementary school. In 2006 it was restored and turned into a museum. Its halls lead from the land and its animals through the time before Islam to the Holy Qur\'an and Islamic art.'
+      ],
       religious: ['The museum traces the religious history of the Grand Mosque and the Kaaba, including relics such as old coverings (kiswah) and door panels, making it a useful stop for understanding the sites before or after a visit to Masjid al-Haram.'],
       highlights: ['Historic photographs of Makkah\'s expansion', 'Qur\'an manuscripts and calligraphy', 'Old Kaaba door panels and keys', 'Maps and models of the Grand Mosque over time'],
       hours: { summary: 'Check current museum hours', details: [], note: 'Hours can be limited during Hajj and peak Umrah periods.' },
@@ -4105,7 +4124,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Several family-run factories around Al-Hada and Al-Shafa distil Taif\'s Damask roses into rose water, rose oil and perfume, using methods passed down for generations. Al-Gadhi Rose Factory, one of the largest and oldest, is open to visitors and especially lively during the spring harvest.',
         'Visitors can watch the distillation process, see the roses being pressed, and buy rose water, oil and rose-scented oud directly from the producers.'
       ],
-      history: ['Rose cultivation around Taif dates back centuries, taking advantage of the cool highland climate. Al-Kamal, one of the oldest distilleries in the area, was established in 1831; several more factories, including Al-Gadhi and Al-Quraish, followed over the 20th century.'],
+      history: [
+        'No one knows for certain how the rose came to Taif. One legend says that an Ottoman sultan sent young plants to a nobleman in Makkah, who had them set on the cool mountain of Al-Hada. The growers of Al-Hada tell that it came from India. The flower is almost the same as the famous rose of Bulgaria, so the Ottomans may have brought it from the Balkans.',
+        'Rose cultivation around Taif dates back centuries, taking advantage of the cool highland climate. Al-Kamal, one of the oldest distilleries in the area, was established in 1831; several more factories, including Al-Gadhi and Al-Quraish, followed over the 20th century.',
+        'About two centuries ago distillers settled in Taif itself, close to the fields. Rose water from here is used when the Kaaba is washed. In December 2024 UNESCO placed the customs around the Taif rose on its list of intangible heritage.'
+      ],
       religious: null,
       highlights: ['Rose distillation demonstrations', 'Rose water, oil and attar for sale', 'Harvest season (roughly March – May)', 'Family-run, multi-generational businesses'],
       hours: { summary: 'Varies by factory; some run extended hours during the spring harvest', details: ['Peak harvest is roughly March to May', 'Several factories are open to visitors without a ticket'], note: 'Opening times and which factories welcome visitors change by season — ask locally or check VisitSaudi before travelling.' },
@@ -4188,7 +4211,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The Red Sea Museum occupies the restored Bab al-Bunt building in historic Al-Balad, built in 1866 as the sea gateway through which pilgrims and traders once entered Jeddah. It opened to the public on 6 December 2025.',
         'Across several galleries the museum covers maritime navigation, Red Sea trade, local geology, the history of Hajj arrivals by sea, and the cultural diversity that passed through this one gate, displaying around 1,000 historical and contemporary objects.'
       ],
-      history: ['Bab al-Bunt was one of the historic gates of walled Jeddah, the point where sea-borne pilgrims and merchants entered the city before making their way to Makkah. Its restoration and conversion into a museum is part of the wider revival of Historic Jeddah (Al-Balad).'],
+      history: [
+        'The Ottoman governor had the first building put up in 1866 for the pilgrims and traders who came by ship. It was small and made of wood. Later it grew into a great gate with a long row of pointed arches, and for decades these arches were the first thing that pilgrims saw.',
+        'Bab al-Bunt was one of the historic gates of walled Jeddah, the point where sea-borne pilgrims and merchants entered the city before making their way to Makkah. Its restoration and conversion into a museum is part of the wider revival of Historic Jeddah (Al-Balad).',
+        'The restorers worked with the old materials, coral stone and concrete. On 6 December 2025 the house opened as a museum with more than 1,000 objects, among them Chinese porcelain, instruments of navigation and manuscripts.'
+      ],
       religious: ['One gallery theme covers the history of Hajj pilgrims arriving in Jeddah by sea, a key part of the city\'s historic role as the gateway to Makkah.'],
       highlights: ['Restored 1866 Bab al-Bunt building', 'Maritime navigation and trade history', 'Hajj-arrival history', 'Around 1,000 artefacts and contemporary works'],
       hours: { summary: 'Check current museum hours — it opened in December 2025', details: [], note: 'As a newly opened museum, hours and ticketing may still be settling — confirm before visiting.' },
@@ -5378,7 +5405,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.9878, 49.3933],
       tagline: 'One of the Bani Hajar tribe\'s oldest settlements, north-west of Abqaiq.',
       overview: ['Old Ain Dar, north-west of Abqaiq, is historically known as one of the oldest settlements of the Bani Hajar tribe (Jawf Bani Hajar). Its old settlement remains and historic mosque are part of local heritage.'],
-      history: ['A long-standing Bani Hajar tribal settlement that gave its name to the much larger Ain Dar oil field discovered nearby in the 20th century, one of the giant fields underpinning Saudi Arabia\'s oil industry.'],
+      history: [
+        'A long-standing Bani Hajar tribal settlement that gave its name to the much larger Ain Dar oil field discovered nearby in the 20th century, one of the giant fields underpinning Saudi Arabia\'s oil industry.',
+        'The geologist Max Steineke had suspected oil in this region since 1935, and in January 1940 his colleague Ernie Berg made an important discovery here. The war stopped the search. On 10 April 1948 drilling began at Ain Dar, and in the summer oil came up.',
+        'Nobody knew yet how much it was. A year later oil was found at Haradh, some 185 kilometres to the south, and slowly it became clear that everything between belonged to one field: Ghawar, 280 kilometres long, the largest on earth. The first well began regular production in 1951 with 15,600 barrels a day and was still working more than 70 years later.'
+      ],
       religious: null,
       highlights: ['Old Bani Hajar tribal settlement', 'Historic mosque', 'Namesake of the nearby Ain Dar oil field'],
       hours: { summary: 'Check current access', details: [], note: '' },
@@ -5748,7 +5779,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.1094, 48.6250],
       tagline: 'One of Al-Khafji governorate\'s oldest coastal trading centres.',
       overview: ['Ras Mishab is one of the oldest coastal centres and ports of Al-Khafji governorate, historically used by trading ships and, from around 1947, as a point for exporting Saudi crude oil.'],
-      history: ['An important maritime and strategic installation on the Gulf coast since around 1947, Ras Mishab bridges the region\'s older trading-port history and its 20th-century role in the oil export economy.'],
+      history: [
+        'In 1947 this was a bare tongue of sand. Then the Tapline company chose it as the harbour for the greatest pipeline of its time. Ships brought 265,000 tons of pipe, but the water was so shallow that they had to stop three miles from the shore.',
+        'The engineers found a bold answer. They built an island of steel out in the sea and from there a cableway, the \'skyhook\', on which the pipes flew over the water to the land. Here they were welded into pieces 93 feet long and taken by giant trucks into the desert.',
+        'The line was finished in September 1950 and carried oil to Sidon in Lebanon.',
+        'An important maritime and strategic installation on the Gulf coast since around 1947, Ras Mishab bridges the region\'s older trading-port history and its 20th-century role in the oil export economy.'
+      ],
       religious: null,
       highlights: ['Historic coastal trading centre', 'Crude oil export point from c. 1947', 'Strategic Gulf-coast location'],
       hours: { summary: 'Viewable from outside; check current access', details: [], note: '' },
@@ -7252,7 +7288,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.8044, 43.0132],
       tagline: 'A historic mountain named in pre-Islamic Arabic poetry.',
       overview: ['Jabal Aban Al-Asmar is a historic mountain in Al-Nabhaniyah governorate referenced in pre-Islamic Arabic poetry, with traces of an ancient settlement nearby.'],
-      history: ['Mountains named "Aban" recur in early Arabic poetry as landmarks of the pre-Islamic Najd landscape; Jabal Aban Al-Asmar is one of this family of named peaks.'],
+      history: [
+        'Two mountains bear the name Aban, and Wadi Al-Rummah runs between them: the dark one, Al-Asmar, rises to 1,243 metres, and the red one, Al-Ahmar, to 1,315 metres.',
+        'Before Islam the great tribes of the poets lived around them. According to the old scholar al-Isfahani, Ghatafan and Kilab had the middle of the valley and Asad and Abs its lower part.',
+        'Mountains named "Aban" recur in early Arabic poetry as landmarks of the pre-Islamic Najd landscape; Jabal Aban Al-Asmar is one of this family of named peaks.'
+      ],
       religious: null,
       highlights: ['Mountain named in pre-Islamic poetry', 'Traces of ancient settlement'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7669,7 +7709,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Shanan Governorate, part of the volcanic Salma mountain range, is home to two historic villages built inside — or on the rim of — dormant volcanic craters: Old Al-Nu\'ay, a pre-Islamic-era mud settlement inside a crater, and Tabah, a similarly ancient mud village in another crater nearby. Al-Nu\'ay also holds Ain Antarah bin Shaddad, a spring and tomb traditionally associated with the pre-Islamic warrior-poet Antarah ibn Shaddad.',
         'The governorate also has Ain al-Hamra, a historic natural spring at Jabal al-Hamra to the west, and the small Al-Shanan Governorate Museum, displaying regional archaeological and heritage items.'
       ],
-      history: ['Both crater villages are attributed to the pre-Islamic period, taking advantage of the natural shelter and likely water retention of the old volcanic craters. The Antarah ibn Shaddad association at Al-Nu\'ay reflects the same tradition of linking pre-Islamic poet-warriors to specific springs and landmarks seen elsewhere in Hail Province with Hatim al-Tai.'],
+      history: [
+        'Both crater villages are attributed to the pre-Islamic period, taking advantage of the natural shelter and likely water retention of the old volcanic craters. The Antarah ibn Shaddad association at Al-Nu\'ay reflects the same tradition of linking pre-Islamic poet-warriors to specific springs and landmarks seen elsewhere in Hail Province with Hatim al-Tai.',
+        'Antarah lived in the 6th century. His father was a respected warrior of the tribe of Abs, his mother Zabibah an Ethiopian slave, and so he himself grew up as a slave. When enemies attacked, his father called on him to fight. He answered that a slave knew only how to milk. The father promised him freedom if he defended the tribe.',
+        'He became one of the most famous knights of his people in the war of Dahis and al-Ghabra, and his long poem is one of the Mu\'allaqat. His love for his cousin Abla made him the hero of a folk romance that storytellers have told for centuries. What is history in it and what is legend can no longer be separated with certainty.'
+      ],
       religious: null,
       highlights: ['Old Al-Nu\'ay village (inside a volcanic crater)', 'Tabah heritage village (inside a volcanic crater)', 'Ain Antarah bin Shaddad spring & tomb', 'Ain al-Hamra spring, Jabal al-Hamra', 'Al-Shanan Governorate Museum'],
       hours: { summary: 'Open area, daylight hours; museum hours vary', details: [], note: '' },
@@ -9028,8 +9072,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Exhibits include instruments, photographs and recordings tracing the development of Saudi music through the 20th century, displayed inside the building\'s own restored Hijazi architectural features.'
       ],
       history: [
+        'Tariq Abdulhakim was born around 1920 in the Al-Mathnah quarter of Taif and learned the songs and dances of his home as a child. He became a soldier. In 1952 the army sent him to Cairo, the first Saudi to study military music. There he learned to read and write notes.',
+        'Back home he founded the school for army music in 1954 and collected folk songs and instruments. He wrote many songs that Saudis still know. In 1981 he received the international music prize of UNESCO, the first Arab according to some sources. He died in 2012.',
         'Abdulhakim composed, arranged and performed across decades of Saudi Arabia\'s cultural development and is closely associated with the enduring musical arrangement of the Saudi national anthem, making him a foundational figure in the country\'s modern musical heritage.',
-        'The museum was established in Al-Balad as part of the wider Historic Jeddah cultural programme, pairing musical heritage with the preserved merchant-house architecture of the surrounding district.'
+        'The museum is in the restored Al-Manoufi House. It was inaugurated on 28 December 2023.'
       ],
       highlights: ['Personal instruments and recordings of Tariq Abdulhakim', 'History of 20th-century Saudi and Hijazi music', 'Restored historic Al-Balad house setting'],
       hours: { summary: 'Typically open daily, daytime and evening', details: [], note: 'Confirm same-day hours locally.' },
@@ -10496,7 +10542,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The oasis of Madinah (Yathrib) has been famous for its palm groves since long before Islam, and dates were a staple food of the early Muslim community.',
-        'Ajwa from the Al-Aliya highlands, south of the city near Quba, is traditionally considered the finest grade.'
+        'Palms stand at the beginning of many stories of this city. The first mosque of the Prophet ﷺ had palm trunks as columns and palm branches as a roof, and he leaned on a trunk when he spoke. When Salman al-Farsi wanted to buy his freedom, his master demanded three hundred palms. The companions brought young trees, each as many as he could, and the Prophet ﷺ planted them with his own hands.',
+        'Sahih hadiths praise the Ajwa of Madinah: whoever eats seven of them in the morning will not be harmed by poison or magic that day.',
+        'Ajwa from the Al-Aliya highlands, south of the city near Quba, is traditionally considered the finest grade.',
+        'Today the province has more than four million palms with about seventy kinds of dates, among them some 800,000 to 900,000 Ajwa palms.'
       ],
       religious: [
         'The Prophet ﷺ said: "Whoever eats seven Ajwa dates in the morning, neither poison nor magic will harm him that day" (Sahih al-Bukhari). Many pilgrims therefore take Ajwa dates home as a blessed gift.',
@@ -10724,7 +10773,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Kingdom Arena is a fully covered multipurpose venue in Hittin, built to host football, basketball, boxing and large concerts under one roof. It holds Guinness World Records for the largest fully covered stadium by surface area.',
         'It opened with a string of headline boxing cards — including Fury vs Ngannou and Fury vs Usyk — and now also serves as a football venue and concert hall during Riyadh Season.'
       ],
-      history: ['Built as part of the push to bring major global sport and entertainment events to Saudi Arabia, the arena opened in 2023 and quickly became the country\'s leading indoor venue for world-title boxing.'],
+      history: [
+        'Built as part of the push to bring major global sport and entertainment events to Saudi Arabia, the arena opened in 2023 and quickly became the country\'s leading indoor venue for world-title boxing.',
+        'On 28 October 2023 Tyson Fury and Francis Ngannou fought here, and the evening opened that year\'s Riyadh Season. Other great evenings followed: a tennis tournament with Novak Djokovic and Carlos Alcaraz in December 2023, and on 18 May 2024 the fight between Tyson Fury and Oleksandr Usyk.'
+      ],
       religious: null,
       highlights: ['World-title boxing cards', 'Football and basketball fixtures', 'Major international concerts', 'Fully covered indoor seating', 'Beside Boulevard City during Riyadh Season'],
       hours: { summary: 'Open on event days only', details: [], note: 'There is no general sightseeing access — check the event calendar.' },
@@ -11071,7 +11123,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'In a good spring the floor of the basin is carpeted in green and yellow and the whole of Riyadh seems to drive out to camp, picnic and let children run. In summer it reverts to dry scrub.',
         'Within the rawdah, King Abdulaziz Al Saud\'s historic musalla (open-air prayer ground) and coffee majlis have been preserved since 1945, when the king is said to have used the site during his travels.',
       ],
-      history: ['The area has long been protected royal grazing land, which is why it is also called the King\'s Forest, and its acacia woodland is unusually intact for central Arabia. King Abdulaziz\'s musalla and majlis here, preserved since 1945, add a direct link to the kingdom\'s founder.'],
+      history: [
+        'The area has long been protected royal grazing land, which is why it is also called the King\'s Forest, and its acacia woodland is unusually intact for central Arabia. King Abdulaziz\'s musalla and majlis here, preserved since 1945, add a direct link to the kingdom\'s founder.',
+        'Later kings came here too. King Abdullah visited the wild animals of the meadow, and in April 2017 King Salman received leaders of the Gulf states here at the end of the camel festival.',
+        'In 2018 Rawdat Khuraim and the land around it became the Imam Abdulaziz bin Mohammed Royal Reserve. Oryx, gazelles and red-necked ostriches live in it.'
+      ],
       religious: null,
       highlights: ['Spring wildflowers and green grass', 'Acacia and sidr woodland', 'King Abdulaziz\'s preserved musalla and coffee majlis (since 1945)', 'Camping and barbecues', 'Birdwatching on migration', 'Night skies away from the city'],
       hours: { summary: 'Open at all times; the season is roughly January to April', details: ['Peak greenery follows good winter rain — some years it barely greens at all', 'Weekends in spring are extremely busy'], note: 'There are no facilities: no water, no toilets, no shops.' },
@@ -11090,7 +11146,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Rawdat Al-Tanhat is one of the natural meadows in the belt of rawdahs north-east of Riyadh, in the same landscape as Rawdat Khuraim but with far fewer visitors.',
         'Like the other rawdahs it depends entirely on the winter rains: after a wet season the basin fills with grass and wildflowers and becomes a favourite camping ground, and in a dry year there is little to see.'
       ],
-      history: ['The rawdahs of Najd have been seasonal grazing grounds for Bedouin herds for centuries, and are now mainly used for weekend camping by families from the capital.'],
+      history: [
+        'King Abdulaziz stayed here and received his guests. In 1940 he received a delegation from Iraq at Al-Tanhat, in a meeting on drawing the border between the two countries. In 1943 the Lebanese prime minister Riad al-Solh was his guest here, in the year of Lebanon\'s independence.',
+        'On 2 June 2018 a royal order joined the reserves of Al-Tanhat and Al-Khafs with the land around them. Since then they have formed the King Abdulaziz Royal Reserve of about 28,000 square kilometres.',
+        'The rawdahs of Najd have been seasonal grazing grounds for Bedouin herds for centuries, and are now mainly used for weekend camping by families from the capital.'
+      ],
       religious: null,
       highlights: ['Seasonal wildflowers', 'Quiet winter camping', 'Dark skies for stargazing', 'Acacia trees and open desert'],
       hours: { summary: 'Open at all times; the season is roughly January to April', details: [], note: 'No facilities of any kind — bring water, fuel and everything else.' },
@@ -12531,7 +12591,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Uthaythiyah is an old village of traditional Najdi mud houses, including the Al-Halwan Heritage House, and the area carries associations with the childhood of the celebrated Umayyad-era poet Jarir.',
       ],
       history: [
-        'Jarir, one of the most prominent poets of the Umayyad period, is remembered for his poetic rivalries with contemporaries like Al-Farazdaq, and places tied to his early life add a literary layer to Marat governorate\'s heritage.',
+        'Jarir was born about 650 in the tribe of Kulayb, a branch of Tamim. His satire was feared. He left for Iraq, won the favour of the governor al-Hajjaj and recited at the court of the Umayyads in Damascus.',
+        'With al-Farazdaq, who also came from Tamim, he carried on a long battle in verses. The poems were later collected in a book. Of the caliphs, the pious Umar ibn Abd al-Aziz is said to have received only Jarir among all poets. He died about 728, soon after his rival.',
+        'Jarir, one of the most prominent poets of the Umayyad period, is remembered for his poetic rivalries with contemporaries like Al-Farazdaq, and places tied to his early life add a literary layer to Marat governorate\'s heritage.'
       ],
       religious: null,
       highlights: ['Traditional Najdi mud houses', 'Al-Halwan Heritage House', 'Associations with the poet Jarir\'s childhood'],
@@ -12572,7 +12634,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Sayahid, in the Ar Rimahiyah area of Rimah governorate, is a major centre for Arabian desert heritage and traditions, best known as a venue connected to the King Abdulaziz Camel Festival.',
       ],
       history: [
-        'The King Abdulaziz Camel Festival is one of Saudi Arabia\'s largest cultural events celebrating camel culture, breeding and racing, and sites associated with it like Al-Sayahid highlight the deep connection between Najd and camel heritage.',
+        'The festival grew from meetings of the Bedouin, at which owners compared the beauty of their herds. Since about 2000 there was a prize in the name of King Abdulaziz. The King Abdulaziz Foundation then organised the first two official festivals in 2016 and 2017, and since 2018 the Camel Club has been in charge.',
+        'In 2018 1,900 owners brought 38,000 camels, and more than 300,000 people came to see them. The eleventh festival began here on 1 December 2026 and lasts forty days.',
+        'The King Abdulaziz Camel Festival is one of Saudi Arabia\'s largest cultural events celebrating camel culture, breeding and racing, and sites associated with it like Al-Sayahid highlight the deep connection between Najd and camel heritage.'
       ],
       religious: null,
       highlights: ['A centre of Arabian desert heritage', 'Links to the King Abdulaziz Camel Festival', 'Camel culture and tradition on display'],
@@ -15065,6 +15129,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Qassim has been a centre of camel and livestock trading for centuries, on the caravan routes that crossed Najd.',
+        'The men who made this trade great were the Uqailat, merchants from Buraydah, Unaizah and the villages around. They were no tribe but a kind of brotherhood. In late summer they bought camels from the Bedouin and drove them to Iraq, Syria and Egypt; caravans they led were trusted everywhere.',
+        'A British handbook of 1917 calls Damascus the centre of the business, but its biggest merchant was a man from Qassim, Muhammad al-Bassam, with half of the trade in his hands. In the 1920s the motor car began to push the caravans aside. The Al-Uqailat Museum in Buraydah keeps their memory.',
         'The market was moved to the purpose-built Al-An\'am City complex, which gathers camel, sheep, goat and bird sections, feed stores and traders in one place.'
       ],
       religious: null,
@@ -16789,7 +16855,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [30.4500, 38.3000],
       tagline: 'A 2,000-year-old well recorded by the 19th-century Finnish explorer Georg August Wallin.',
       overview: ['Subayha combines a historic well with archaeological ruins roughly two thousand years old, and is another of Tabarjal governorate\'s sites with a documented Western travel-literature record — in this case from Georg August Wallin, the Finnish orientalist and explorer who travelled extensively through Arabia in the 1840s and whose detailed accounts remain an important early European source on the region\'s geography and peoples.'],
-      history: ['Wallin\'s travels (1845–1848) are among the earliest systematic Western scholarly accounts of northern and central Arabia, and his documentation of Subayha\'s well and ruins connects this 2,000-year-old desert site to the wider history of 19th-century European exploration of the Arabian interior, alongside Lady Anne Blunt\'s later account of nearby Al-Nabak Abu Qasr.'],
+      history: [
+        'Wallin\'s travels (1845–1848) are among the earliest systematic Western scholarly accounts of northern and central Arabia, and his documentation of Subayha\'s well and ruins connects this 2,000-year-old desert site to the wider history of 19th-century European exploration of the Arabian interior, alongside Lady Anne Blunt\'s later account of nearby Al-Nabak Abu Qasr.',
+        'Wallin was a Finn who had studied Arabic and lived in Cairo as a simple man under the name Abd al-Wali. In April 1845 he set out into the desert. He was the first European to reach Al-Jawf and Hail, and he went on to Madinah and Makkah.',
+        'He listened, wrote down poems of the Bedouin and made careful notes on the tribes; of some tribes we know today only through him. He died in 1852, one day before his 41st birthday. In Arabic letters his grave in Helsinki bears the name Abd al-Wali.'
+      ],
       religious: null,
       highlights: ['~2,000-year-old archaeological ruins', 'Historic well', 'Recorded by explorer Georg August Wallin (1840s)'],
       hours: { summary: 'Daytime', details: [], note: 'Remote — a local guide is recommended.' },
