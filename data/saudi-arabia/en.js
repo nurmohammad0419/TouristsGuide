@@ -5786,7 +5786,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.5647, 50.0761],
       tagline: 'One of the Qatif region\'s oldest mosques, on an ancient seaside mound.',
       overview: ['Al-Khidr Mosque stands on an ancient mound by the sea in the Al-Rabiyah area of Tarout Island, and is regarded as one of the oldest mosques in the Qatif region. Local tradition associates the site with the footsteps of Al-Khidr, a figure mentioned in the Qur\'an, though this connection is a matter of local tradition rather than established historical record.'],
-      history: ['Built on a mound that has long held religious significance for the local community, reflecting Tarout Island\'s depth of settlement and continuous religious life stretching back millennia.'],
+      history: [
+        'Built on a mound that has long held religious significance for the local community, reflecting Tarout Island\'s depth of settlement and continuous religious life stretching back millennia.',
+        'The island is one of the oldest settled places in Arabia. Some historians put its history at more than five thousand years before Christ. It was a main centre of the kingdom of Dilmun and traded with Mesopotamia.',
+        'People there lived from palm farming and fishing. The island is about 6 km long and has more than 11 heritage sites, and Tarout Castle is the best known. We found no building date for the mosque.'
+      ],
       religious: ['Local tradition links the mosque to Al-Khidr, mentioned in the Qur\'an (Surah Al-Kahf); this is a matter of popular tradition rather than confirmed historical fact.'],
       highlights: ['One of the Qatif region\'s oldest mosques', 'Seaside mound setting', 'Local tradition linking it to Al-Khidr'],
       hours: { summary: 'Open at prayer times', details: [], note: 'Non-Muslim visitors should admire from outside out of respect.' },
@@ -5989,7 +5993,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.4392, 45.9753],
       tagline: 'One of the north\'s oldest traditional markets, near the Abu Musa Al-Ash\'ari wells.',
       overview: ['Located in the Abu Musa Al-Ash\'ari area, the Old Souq of Hafar Al-Batin is one of the town\'s oldest traditional markets, selling traditional Arabian clothing (bisht), handicrafts and items tied to desert life.'],
-      history: ['A long-running market reflecting Hafar Al-Batin\'s role as a trading post on the historic desert and pilgrimage routes of northern Arabia.'],
+      history: [
+        'A long-running market reflecting Hafar Al-Batin\'s role as a trading post on the historic desert and pilgrimage routes of northern Arabia.',
+        'The modern town grew step by step. Its municipality was set up in 1357 AH (1937), and the airport at Al-Qaysumah opened in 1382 AH (1962). In 2018 the municipality was raised to a higher rank, called an amanah.',
+        'People from 23 smaller centres around the town belong to the governorate. We found no written record of the year the souq began.'
+      ],
       religious: null,
       highlights: ['Traditional bisht clothing', 'Handicrafts', 'Desert-life heritage items'],
       hours: { summary: 'Daily, daytime and evening', details: [], note: '' },
@@ -6003,7 +6011,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.8232, 47.5134],
       tagline: 'A private museum with three exhibition rooms of local heritage.',
       overview: ['In the Al-Su\'ayrah area of Hafar Al-Batin, this private heritage museum has three exhibition rooms displaying the region\'s traditional household items, textiles, swords and rare vintage cars.'],
-      history: ['Built from a private collection preserving the material heritage of daily and desert life in the northern Eastern Province.'],
+      history: [
+        'Built from a private collection preserving the material heritage of daily and desert life in the northern Eastern Province.',
+        'Al-Su\'ayrah is one of 23 centres that belong to Hafar Al-Batin. It is a long way out, about 164 km south-east of the city, and it now has its own municipality.',
+        'In such far places people had to keep their own tools, cloth and weapons, and these are the things the museum shows. We found no published opening date.'
+      ],
       religious: null,
       highlights: ['Three exhibition rooms', 'Traditional household items and textiles', 'Swords', 'Rare vintage cars'],
       hours: { summary: 'Check current opening hours — a private museum', details: [], note: '' },
@@ -6090,7 +6102,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.5548, 47.6948],
       tagline: 'An early-20th-century farming village south-east of Qaryat Al-Ulya.',
       overview: ['South-east of Qaryat Al-Ulya, Qaryat Al-Janubiyah is an early-20th-century heritage village known for its fertile farmland, natural resources and traditional local architecture.'],
-      history: ['Included in the Eastern Province Development Authority\'s heritage-revival programme, the village preserves the agricultural and architectural character of the governorate\'s early settlements.'],
+      history: [
+        'Included in the Eastern Province Development Authority\'s heritage-revival programme, the village preserves the agricultural and architectural character of the governorate\'s early settlements.',
+        'Water is the reason for these farms. In Qaryat Al-Ulya it lies very close to the surface and the soil is good. The governorate has about 2,000 farms, and wheat is the main crop.',
+        'Pilgrims from Basra and Bahrain passed through this area on the way to Makkah. In 1355 AH (1936) King Abdulaziz ordered Ali Palace to be built in Qaryat Al-Ulya as a seat of local government.'
+      ],
       religious: null,
       highlights: ['Early-20th-century village architecture', 'Historic farmland', 'Part of the Eastern Province heritage-revival programme'],
       hours: { summary: 'Check current access', details: [], note: '' },
@@ -6104,7 +6120,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.4522, 46.8674],
       tagline: 'A regional museum of desert and Summan-area heritage.',
       overview: ['Located in the Al-Qar\'aa centre of Qaryat Al-Ulya governorate, this regional heritage museum preserves historic items related to the traditional life of the Summan desert region.'],
-      history: ['A local heritage museum documenting desert life in the Summan area, part of the wider heritage-preservation efforts across Qaryat Al-Ulya governorate.'],
+      history: [
+        'A local heritage museum documenting desert life in the Summan area, part of the wider heritage-preservation efforts across Qaryat Al-Ulya governorate.',
+        'Al-Qar\'aa is one of the centres of Qaryat Al-Ulya. The governorate was once a watering place for desert nomads. Later it became a "land port", where old roads between the Kingdom, Kuwait and Iraq met.',
+        'Until 1380 AH (1960) it was a border and customs post for travellers. We found no opening date for the museum.'
+      ],
       religious: null,
       highlights: ['Summan-region desert-life artefacts', 'Local heritage collection'],
       hours: { summary: 'Check current opening hours', details: [], note: '' },
@@ -6689,7 +6709,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.3502, 43.9576],
       tagline: 'A small regional museum of Qassim heritage, designed like a mini Najd fort.',
       overview: ['Buraydah Museum displays artefacts, traditional tools, historical photographs and cultural objects from the Qassim region, along with a library of publications on Buraidah and Al-Qassim Province. A dedicated hall covers the history of the Saudi state, and the museum also displays vintage cars once used by King Abdulaziz.'],
-      history: ['Founded in 1999 on King Abdulaziz Road as the official municipal heritage museum for Buraidah and the wider Qassim region.'], religious: null,
+      history: [
+        'Founded in 1999 on King Abdulaziz Road as the official municipal heritage museum for Buraidah and the wider Qassim region.',
+        'Trade made the city known far away. The Uqaylat were merchants from Qassim who travelled in camel caravans. They were active from the 18th century, and their trade was strongest in the 19th and early 20th centuries. They knew the roads and the markets well.',
+        'Buraydah also has a separate Al-Uqaylat Museum about these traders. About 677,647 people live in the city today, half of the people of Qassim.'
+      ], religious: null,
       highlights: ['Regional heritage artefacts', 'Najdi mud-brick building style', 'Saudi state history hall', "King Abdulaziz's vintage cars", 'Reference library'],
       hours: { summary: 'Check locally', details: [], note: '' },
       tickets: { required: false, price: 'Likely free', how: ['Ask locally.'], links: [] },
@@ -6755,7 +6779,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.7916, 43.5089],
       tagline: 'A private fortress-museum of over 30,000 everyday-life artefacts.',
       overview: ['The Jad\'iyah Museum (Judaya Fortress) in Ar Rass covers about 6,250 m² and houses more than 30,000 heritage objects gathered by collector Khaled bin Mohammed Al-Jedai, documenting traditional life in Ar Rass and wider Qassim — occupations, clothing and everyday domestic life. The site also includes traditional mud buildings and a re-created folk market.'],
-      history: ['Built up as a private fortress-style collection by Khaled bin Mohammed Al-Jedai.'], religious: null,
+      history: [
+        'Built up as a private fortress-style collection by Khaled bin Mohammed Al-Jedai.',
+        'Ar Rass has a strong story to tell. In 1232 AH (1817) the town fought the army of Ibrahim Pasha. Eighty men of the Saudi army lie in the Martyrs\' Cemetery, and the old watchtower of Ar Rass dates from the same year.',
+        'The Bab Al-Amir tower is the last piece left of the wall that once went round the town. South of the town is Milh Al-Jarif, where people took saltpetre to make gunpowder.'
+      ], religious: null,
       highlights: ['30,000+ heritage artefacts', 'Fortress-style building', 'Traditional Qassim daily-life displays'],
       hours: { summary: 'Check locally', details: [], note: '' },
       tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
@@ -6899,7 +6927,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Qasr Buraydah, also known as Qasr Mahanna, is a historic mud-and-stone fort and seat of government in Buraydah\'s old Al-Jarda quarter, associated with the Al Abu Ulayyan and Al-Muhanna families who ruled the town before the Saudi unification.',
         'A short walk away in the same quarter stands Al-Eidan Heritage House, a traditional mud-brick home that now also serves as a family museum of everyday Najdi domestic life.'
       ],
-      history: ['Al-Jarda was one of Buraydah\'s original walled quarters; the castle served successive local emirs before the town was brought fully under Al Saud administration in the early 20th century.'],
+      history: [
+        'Al-Jarda was one of Buraydah\'s original walled quarters; the castle served successive local emirs before the town was brought fully under Al Saud administration in the early 20th century.',
+        'Saudipedia says Buraydah was founded in the 9th century AH (15th century). It grew because great roads met here: the trade roads to Riyadh, Hail and Madinah, and Darb Zubaydah, the old Hajj road from Iraq.',
+        'Qassim joined King Abdulaziz\'s rule after hard fighting. The Battle of Al-Bukayriyah in 1322 AH (1904) took place about 39 km from the city. We found no agreed building date for the castle.'
+      ],
       religious: null,
       highlights: ['Mud-and-stone fort of Buraydah\'s former rulers', 'Al-Eidan family heritage house', 'Historic Al-Jarda quarter'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -6915,7 +6947,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       notice: 'We could not confirm that this museum has opened to visitors. The project was still being planned with a working team in 2021 and we found no report of a public opening. Buraydah Museum is a separate museum in the same city.',
       tagline: 'The provincial museum for Al-Qassim\'s archaeology and history, in Buraydah\'s Al-Iskan district.',
       overview: ['Al-Qassim Regional Museum, in Buraydah\'s Al-Iskan district, is the province-level museum covering the archaeology and history of Al-Qassim as a whole, distinct from Buraydah\'s own municipal heritage museum.'],
-      history: ['Established as the regional counterpart to Saudi Arabia\'s network of provincial museums documenting each region\'s archaeology and history.'],
+      history: [
+        'Established as the regional counterpart to Saudi Arabia\'s network of provincial museums documenting each region\'s archaeology and history.',
+        'The region has much to show. A wide archaeological survey began in Qassim in 1395 AH (1975). By 2022 the Heritage Commission had listed 211 archaeological sites there and 300 heritage buildings.',
+        'The oldest remains are stone circles, long stone lines and standing stones from the New Stone Age. In April 2023 two Dadanitic inscriptions were announced at Al-Dulaymiyah, among the first of this script in Qassim. We found no opening date for the museum.'
+      ],
       religious: null,
       highlights: ['Al-Qassim provincial archaeology and history displays'],
       hours: { summary: 'Opening not confirmed', details: [], note: '' },
@@ -6946,7 +6982,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.3098, 43.9806],
       tagline: 'A village of traditional Najdi houses, palaces and watchtowers beside Buraydah\'s palm groves.',
       overview: ['Buraydah Heritage Village sits in the Al-Sabbakh district next to the city\'s palm gardens, gathering restored examples of traditional Najdi mud-brick architecture, including houses, palaces and watchtowers, in one walkable heritage area.'],
-      history: ['Preserves the mud-brick building style typical of old Qassim towns before the shift to modern construction in the later 20th century.'],
+      history: [
+        'Preserves the mud-brick building style typical of old Qassim towns before the shift to modern construction in the later 20th century.',
+        'An old photograph shows what the city looked like. John Philby took it from above in 1918, and it shows mud houses standing close together. The King Abdulaziz Foundation keeps the picture.',
+        'Mud suited the place. Buraydah has a dry desert climate, sand dunes lie on all sides of it, and only about 146 mm of rain falls in a year. Summer days reach about 43 degrees.'
+      ],
       religious: null,
       highlights: ['Traditional Najdi houses and palaces', 'Historic watchtowers', 'Adjoining palm groves'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -7038,7 +7078,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.28633, 43.86848],
       tagline: 'A site in Buraydah\'s Al-Basr area tied to the early 20th-century Saudi unification campaigns.',
       overview: ['The King Abdulaziz Watchtower and the adjoining Umm Al-Hasa site, in Buraydah\'s Al-Basr area, are associated with the early 20th-century campaigns through which Abdulaziz Al Saud brought Al-Qassim under Saudi control.'],
-      history: ['Dates to the early 1900s–1920s period of Saudi unification, when Qassim\'s towns were contested between the Al Saud and Al Rashid dynasties before coming fully under Al Saud rule.'],
+      history: [
+        'Dates to the early 1900s–1920s period of Saudi unification, when Qassim\'s towns were contested between the Al Saud and Al Rashid dynasties before coming fully under Al Saud rule.',
+        'Two battles of 1322 AH (1904) decided much of this struggle. One was at Al-Bukayriyah, west of Buraydah. The other was at Al-Shinanah, near Ar Rass, on 28 Rajab (7 October 1904). A watchtower still stands at Al-Shinanah as well.',
+        'Towers like these helped people see an enemy from far away on flat land. We found no published building date for the tower at Al-Basr.'
+      ],
       religious: null,
       highlights: ['Site tied to the Saudi unification campaigns', 'Historic watchtower'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -7300,7 +7344,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Rubai\'i Heritage Castle is a historic mud fort with an adjoining residential building in old Unaizah.',
         'Nearby, the Harkhan Wall is a stretch of the town\'s old defensive wall that also enclosed garden plots, and the Northern Watchtower (Al-Marqab Al-Shamali) stands on a hilltop overlooking the town.'
       ],
-      history: ['As a wealthy trading town, Unaizah needed fortification against raids; its mud walls, towers and fortified houses were built up over the 18th and 19th centuries before being largely superseded by the town\'s 20th-century growth.'],
+      history: [
+        'As a wealthy trading town, Unaizah needed fortification against raids; its mud walls, towers and fortified houses were built up over the 18th and 19th centuries before being largely superseded by the town\'s 20th-century growth.',
+        'The town earned its money from the road. It lies south of Wadi Al-Rummah, and caravans and pilgrims from Iraq stopped here on the way to Makkah. Remains of their rest places are known at Al-Ayyariyah, Al-Qaryatayn and Ramah.',
+        'The Al-Ghamis sands lie to the north and west, and ghada bushes grow on the sands to the south. We found no exact building dates for the castle, the wall or the watchtower.'
+      ],
       religious: null,
       highlights: ['Al-Rubai\'i mud fort', 'Harkhan defensive wall', 'Hilltop Northern Watchtower'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -7456,7 +7504,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.8688, 44.2104],
       tagline: 'A private museum of historic weapons, coinage and vintage cars.',
       overview: ['Dar Al-Husayani Heritage Museum, in Al-Mithnab, displays historic weapons, old coins, documents and vintage cars as part of a privately built heritage collection.'],
-      history: ['Part of the wider pattern of private family heritage museums found across Al-Qassim\'s towns.'],
+      history: [
+        'Part of the wider pattern of private family heritage museums found across Al-Qassim\'s towns.',
+        'The name Al-Mithnab is about water. It means a place where floodwater runs down to the land, because several valleys end here. The town also had older names, such as Fayhan and Al-Dhana\'ib.',
+        'Visitors to the museum can also see the old town, called Al-Dirah. It covers 2 square km and has more than 384 houses and the old Al-Majlis market. Nearby Bahilah Palace dates from the 10th century AH (16th century).'
+      ],
       religious: null,
       highlights: ['Historic weapons and coinage', 'Vintage cars'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -7614,7 +7666,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Hilaliyah Heritage Village is an old mud settlement dating to the 11th century AH (17th century CE), with narrow alleyways and traditional wells.',
         'Its Old Grand Mosque, built in the early 11th century AH, served as the village\'s main place of worship.'
       ],
-      history: ['Among the older documented settlements in Al-Bukayriyah governorate, predating the town\'s later growth.'],
+      history: [
+        'Among the older documented settlements in Al-Bukayriyah governorate, predating the town\'s later growth.',
+        'Al-Bukayriyah itself came later. Its founding is given as 1180, 1182 or 1185 AH, around 1766 to 1771. So Al-Hilaliyah is more than a hundred years older than its bigger neighbour.',
+        'Al-Hilaliyah is now an administrative centre, about 5 km south-east of Al-Bukayriyah.'
+      ],
       religious: ['A historic mosque — dress and behave respectfully; avoid visiting during active prayer times unless praying.'],
       highlights: ['11th-century AH mud village', 'Narrow traditional alleyways and wells', 'Old Grand Mosque'],
       hours: { summary: 'Open area; respect mosque prayer times', details: [], note: '' },
@@ -7649,7 +7705,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.1390, 43.6600],
       tagline: 'Three private family museums of Najdi handicrafts and local heritage.',
       overview: ['Al-Bukayriyah has several privately run heritage museums: the Abdulrahman Al-Rajhi Heritage Museum (Najdi handicrafts and artefacts), the Abdullah bin Ali Al-Dukhayyil Heritage Museum (regional artefacts), and the Abu Fahad Al-Khuzaim Museum (a private collection of local heritage).'],
-      history: ['Part of the broader pattern of family-built heritage museums found across Al-Qassim\'s towns.'],
+      history: [
+        'Part of the broader pattern of family-built heritage museums found across Al-Qassim\'s towns.',
+        'The town takes its name from a man called Muhammad Al-Bukayri. He sold this green lowland in the 12th century AH, and the town was founded around 1185 AH (1771).',
+        'Parts of the old town still stand: the Al-Suwaylim and Al-Rajhi towers, and an old wall with gates in the east. The wall is more than two hundred years old and protected the town from attack.'
+      ],
       religious: null,
       highlights: ['Najdi handicrafts and artefacts', 'Three separate private collections'],
       hours: { summary: 'Check locally — private museums, hours vary', details: [], note: '' },
@@ -7664,7 +7724,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.0462, 43.5861],
       tagline: 'A village of about 60 mud buildings with a historic school dating to 1376 AH.',
       overview: ['Al-Nufayed Heritage Village, in Riyadh Al-Khabra governorate, keeps around 60 mud-brick buildings along with a historic school founded in 1376 AH (around 1957).'],
-      history: ['Represents one of several smaller heritage villages that supported the larger walled town of Al-Khabra nearby.'],
+      history: [
+        'Represents one of several smaller heritage villages that supported the larger walled town of Al-Khabra nearby.',
+        'People have used this area since ancient times. At Al-Dulaymiyah, a centre in the same governorate, two rock inscriptions in the Dadanitic script were announced in April 2023. They are among the first of their kind found in Qassim.',
+        'Riyadh Al-Khabra lies about 70 km south-west of Buraydah. We found no building date for the mud houses of Al-Nufayed. The school year, 1376 AH, is the only clear date.'
+      ],
       religious: null,
       highlights: ['~60 mud buildings', '1376 AH historic school'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7692,7 +7756,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.4946, 43.6377],
       tagline: 'A 260-year-old Najdi mud palace and museum.',
       overview: ['Al-Furaih Heritage Palace, also known as Mushrif Palace, is a Najdi mud palace more than 260 years old in Uyun Al-Jiwa, now also serving as a small museum.'],
-      history: ['One of the older documented palace buildings in Uyun Al-Jiwa governorate.'],
+      history: [
+        'One of the older documented palace buildings in Uyun Al-Jiwa governorate.',
+        'The town is much older than the palace. People here link it to Antarah bin Shaddad, the poet and knight who lived before Islam. He named Al-Jiwa in his most famous poem. Thamudic texts on the rock called Hasat Al-Naslah are about two thousand years old.',
+        'Old wells and water channels called Al-Mashaqiq are cut deep into the rock under the town. Some are over 100 metres long and only half a metre wide, and many run below the houses. Nobody knows who dug them.'
+      ],
       religious: null,
       highlights: ['260+ year old Najdi palace', 'On-site museum'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -8427,7 +8495,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [26.1000, 41.6000],
       tagline: 'A three-storey defensive fort topped, since 2023, by a manuscript museum.',
       overview: ['Al-Tuwaiher Castle is a three-storey historic defensive fort and watchtower in Al-Sulaimi Governorate. In 2023 a heritage and manuscript museum was installed on its upper floor, displaying local artefacts and documents alongside the fort itself. A further small private collection, Al-Duhayma Museum, operates nearby in the governorate.'],
-      history: ['The fort\'s exact founding date is not independently confirmed, but it long served as a defensive watchtower for the surrounding settlement before being adapted, in 2023, to also house a museum.'], religious: null,
+      history: [
+        'The fort\'s exact founding date is not independently confirmed, but it long served as a defensive watchtower for the surrounding settlement before being adapted, in 2023, to also house a museum.',
+        'The town around the fort goes back more than 400 years. It grew on the banks of Wadi Al-Rummah, the largest valley in the Arabian Peninsula. Thick acacia trees grow there because of the water.',
+        'Al-Sulaimi lies in the south of Hail Province, close to Qassim and Madinah. In 2022 it had about 17,343 people, one of the smallest numbers in the province.'
+      ], religious: null,
       highlights: ['Three-storey defensive fort', 'Watchtower', 'Heritage & manuscript museum (added 2023)', 'Nearby: Al-Duhayma Museum'],
       hours: { summary: 'Check locally for museum hours; fort exterior viewable at any time', details: [], note: '' },
       tickets: { required: false, price: 'Free or small fee for the museum', how: ['Ask locally.'], links: [] },
@@ -9440,7 +9512,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Ruined walls of traditional mud-brick houses also stand at the site, with some original wooden door frames still in place.'
       ],
       history: [
-        'The Heritage Commission identifies the site as a residential settlement. It is protected under Saudi Arabia\'s Antiquities, Museums and Urban Heritage Law (Royal Decree M/3 of 9/1/1436 AH), which prohibits removing, defacing or writing on any part of it.'
+        'The Heritage Commission identifies the site as a residential settlement. It is protected under Saudi Arabia\'s Antiquities, Museums and Urban Heritage Law (Royal Decree M/3 of 9/1/1436 AH), which prohibits removing, defacing or writing on any part of it.',
+        'Al-Bad\' is an oasis in the middle of Wadi Ifal. It is known as the home of the people of Midian, who are named in the Qur\'an. The rock tombs beside this site are from the Nabataean period.',
+        'Life went on after that. In Islamic times Al-Bad\' was a main stop for Egyptian pilgrims on the way to Makkah and Madinah. We found no published date for the mounds of Al-Usaifir.'
       ],
       religious: null,
       highlights: ['Low settlement mounds with wall foundations', 'Pottery sherds across the surface', 'Ruined mud-brick house walls', 'Short walk from the Madyan Shuaib tombs'],
@@ -10947,7 +11021,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Red mud-brick construction, using local earth rather than quarried stone, was a common building technique in parts of the southern Hijaz and Najd borderlands, prized for its insulating properties against the region\'s heat.',
-        'A complex of this size would have housed an extended family along with storage for grain, water and valuables, functioning as both home and stronghold in an era when local families needed to be largely self-reliant for security.'
+        'A complex of this size would have housed an extended family along with storage for grain, water and valuables, functioning as both home and stronghold in an era when local families needed to be largely self-reliant for security.',
+        'Turubah was already known before Islam. It was the first settled farming town on its valley, and it sent dates to the towns of the Hijaz. In the seventh year of the Hijrah the Prophet ﷺ sent Umar ibn Al-Khattab here with 30 men. Caravans to Makkah also passed this way, so people call Turubah the gate of Najd and the key of the Hijaz.'
       ],
       highlights: ['43-room red mud-brick palace complex', 'Built in 1200 AH (1785 CE)', 'One of the larger fortified family residences in the region'],
       hours: { summary: 'Exteriors viewable anytime', details: [], note: 'Confirm interior access locally.' },
@@ -12190,6 +12265,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       history: [
         'Wells like this one were vital waypoints on the old caravan and pilgrimage routes crossing central Arabia, and many Najdi towns — Afif among them — grew up around a single reliable water source.',
         'Local tradition holds that the well\'s name passed directly to the town that formed around it, making it the namesake and symbolic founding point of Afif.',
+        'The place is still a crossing point. Afif lies about 480 km from Riyadh and touches three other provinces: Qassim, Madinah and Makkah. Main road 50 from Makkah Province to the Kuwaiti border runs through it. The governorate has 31 centres, and about 71,616 people lived there in 2022.'
       ],
       religious: null,
       highlights: ['The historic well itself', 'The town\'s founding landmark and namesake', 'A glimpse of pre-Islamic Najdi water-well architecture'],
@@ -13614,6 +13690,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Fort-palaces of this scale were built by prominent local families to house an extended household securely, and Qasr Bahjah\'s combination of a well and mosque within its walls reflects a design built for self-reliance.',
+        'Wadi Al-Dawasir takes its name from the Dawasir tribe. In older times people called it Al-Aqiq and Aqiq Tamrah. It became an emirate under King Abdulaziz in 1329 AH (1911).',
+        'Saudipedia counts five old palaces in the governorate. The best known is Barzan Palace, which King Abdulaziz ordered to be built. It was restored and used as an office for tourism and antiquities. We found no building date for Qasr Bahjah.'
       ],
       religious: null,
       highlights: ['A 71×30 m fortified complex', 'Six defensive towers', 'An internal well and mosque'],
@@ -14854,7 +14932,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [19.8200, 41.5100],
       tagline: 'A historic defensive fort in Baljurashi Governorate.',
       overview: ['Al-Shaqfah Fort is a historic stone defensive structure in Baljurashi Governorate, one of many such watch-forts built across Al-Bahah\'s highlands to guard villages and farmland.'],
-      history: ['Part of the province-wide tradition of stone qasaba forts and towers.'],
+      history: [
+        'Part of the province-wide tradition of stone qasaba forts and towers.',
+        'Forts in this region were built with great care. The walls are about 96 cm thick. The base is wide, and the tower gets narrower as it goes up. The stairs are like shelves fixed in the wall.',
+        'Many had a small water pool inside, filled by rain through channels in the building, so people could stay in during an attack. We found no written date for Al-Shaqfah.'
+      ],
       religious: null,
       highlights: ['Historic stone fort'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -14882,7 +14964,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.82505, 41.60892],
       tagline: 'A historic village built around a large defensive fort in Baljurashi Governorate.',
       overview: ['Al-Abna\' Village grew up around Al-Hisn Al-Kabir ("the great fort"), one of the larger defensive stone keeps in Baljurashi Governorate, which once protected the surrounding farmland and settlement.'],
-      history: ['The fort\'s scale — larger than the typical single watchtower — suggests it served as a focal defensive point for several surrounding households.'],
+      history: [
+        'The fort\'s scale — larger than the typical single watchtower — suggests it served as a focal defensive point for several surrounding households.',
+        'Villages in Al-Bahah had more than one kind of fort. Small ones, about four metres high, kept the harvest and farm tools safe from weather, birds and insects. The big ones stood in the middle of the village and were at least 12 metres high.',
+        'The big forts held food and supplies for everyone. Inside there could be five or six levels, to take in as many people as possible. We found no date for Al-Hisn Al-Kabir.'
+      ],
       religious: null,
       highlights: ['Al-Hisn Al-Kabir fort', 'Historic village'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -15101,7 +15187,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.2368, 41.5708],
       tagline: 'A combined valley, village and tribal-territory heritage area in Al-Aqiq Governorate.',
       overview: ['This area of Al-Aqiq Governorate combines Wadi Tharad, a valley with historic inscriptions, dam remains and old forts, with the nearby village of Al-Mahwi and the Bani Amir tribal territory, giving a wider picture of settlement, water management and defence across one stretch of the governorate.'],
-      history: ['Reflects the way settlement, farming and defence were organised together around a single valley system in Al-Bahah\'s highlands.'],
+      history: [
+        'Reflects the way settlement, farming and defence were organised together around a single valley system in Al-Bahah\'s highlands.',
+        'Wadi Tharad runs through the east of Al-Aqiq. Its soil is good and it has wells, so people farmed here. Sidr, acacia and juniper trees still grow in the valley.',
+        'Al-Aqiq is the largest governorate of Al-Bahah, with about 3,673 square km. Modern Al-Aqiq Dam, in the south, stores much of the region\'s water. We found no published dates for the inscriptions and old dam in Wadi Tharad.'
+      ],
       religious: null,
       highlights: ['Wadi Tharad inscriptions and dam remains', 'Old forts', 'Al-Mahwi village'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -15152,7 +15242,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.2475, 41.3607],
       tagline: 'A historic defensive and observation fort in Al-Qura Governorate.',
       overview: ['Al-Zahwan Fort is a historic stone defensive and observation structure in Al-Qura Governorate, built in the regional qasaba tradition to watch over approaches to the surrounding villages.'],
-      history: ['Part of the wider network of defensive forts and towers across Al-Bahah\'s highlands.'],
+      history: [
+        'Part of the wider network of defensive forts and towers across Al-Bahah\'s highlands.',
+        'Al-Bahah has about 200 old forts and castles, and some go back about 600 years. Hardly any village was without one. They are usually square or rectangular and rise 20 to 25 metres.',
+        'The top was a place to watch from. Farmers also used it to look at the stars and choose the right time for planting. We found no date for Al-Zahwan Fort itself.'
+      ],
       religious: null,
       highlights: ['Historic defensive fort', 'Observation point'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -15288,7 +15382,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.1075, 41.2858],
       tagline: 'A hilltop archaeological fort in Al-Mandaq Governorate.',
       overview: ['Al-Marwah Archaeological Fort is a historic stone defensive structure built on high ground in Al-Mandaq Governorate, combining archaeological and architectural interest as one of the governorate\'s more substantial fortified sites.'],
-      history: ['Its hilltop position reflects the same defensive logic used across Al-Bahah\'s mountain forts, built to oversee surrounding approaches.'],
+      history: [
+        'Its hilltop position reflects the same defensive logic used across Al-Bahah\'s mountain forts, built to oversee surrounding approaches.',
+        'The name recalls a stone that builders here loved. Al-marw is white quartz. Masons in Al-Bahah set it along the top of their forts, as a white belt or in triangles, so the decoration could be seen from far away.',
+        'Above the last floor came a row of long flat stones and a low wall 1.5 metres high. We do not know if the fort was named after the stone, and we found no building date.'
+      ],
       religious: null,
       highlights: ['Hilltop defensive fort', 'Archaeological interest'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -16091,7 +16189,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: [
         'Jabal Al-Awaysha preserves surface finds of pottery and glass spanning the Nabataean through early Islamic periods, adding to the picture of long settlement around Al-Bad\'.'
       ],
-      history: ['Finds here align chronologically with the nearby Madyan Shuaib tombs and the Al-Malha/Al-Malqata settlement ruins, together sketching a long span of occupation in this corner of Tabuk Province.'],
+      history: [
+        'Finds here align chronologically with the nearby Madyan Shuaib tombs and the Al-Malha/Al-Malqata settlement ruins, together sketching a long span of occupation in this corner of Tabuk Province.',
+        'Other places in Al-Bad\' tell the later part of the story. At Al-Malqatah, Ayat Al-Kursi and Surat Al-Ikhlas were found carved in Kufic letters on a slab of white marble. Al-Bad\' was then a stop on the Egyptian Hajj road.',
+        'Since 2017 a Saudi and French team has worked in Al-Bad\', and its second season was at Al-Malha. We found no report of a dig on Jabal Al-Awaysha itself.'
+      ],
       religious: null,
       highlights: ['Nabataean-to-early-Islamic pottery and glass finds'],
       hours: { summary: 'Open at all times — remote desert site', details: [], note: 'A local guide is recommended.' },
@@ -16311,7 +16413,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Qaza\'a Heritage Palace is a fortified multi-storey stone residence in Ahad Rafidah governorate, built in the tower-house style characteristic of highland Asir, with thick stone walls, small defensive window slits and a flat roof once used for observation.',
         'Nearby, the palace associated with Sheikh Mohammed bin Aedh Abu Hatlah is a similarly fortified residence named for the local sheikh whose family it served as both home and seat of authority before Saudi central administration was extended to the area in the 1920s.'
       ],
-      history: ['Both palaces date from the tribal sheikhdom period before Asir came fully under Saudi control, when leading local families built fortified stone homes that combined residence, storage and defence against raiding or rival clans.'],
+      history: [
+        'Both palaces date from the tribal sheikhdom period before Asir came fully under Saudi control, when leading local families built fortified stone homes that combined residence, storage and defence against raiding or rival clans.',
+        'Builders here used both stone and mud. Saudipedia notes round forts of stone and mud in Ahad Rafidah, while forts farther north, around An-Namas and Balqarn, are square and made only of stone.',
+        'Ahad Rafidah is the town nearest to ancient Jurash, a trading town from before Islam that lived on into the Islamic period. We found no written building dates for the two palaces.'
+      ],
       religious: null,
       highlights: ['Al-Qaza\'a Heritage Palace', 'Abu Hatlah Palace (Sheikh Mohammed bin Aedh)'],
       hours: { summary: 'Exteriors viewable at any time; interiors vary', details: [], note: '' },
@@ -16366,7 +16472,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Rumeih Heritage Palace is a fortified stone residence built in the tower-house style common across inland Asir, serving its founding family as both home and stronghold.',
         'The palace attributed to Saad bin Muaid bin Dajam is a similarly fortified family residence named for the local figure it is associated with, while the heritage fort attributed to Mohammed bin Aboud Al-Hamid is a dedicated defensive structure rather than a residence, built to watch over the surrounding settlements and routes.'
       ],
-      history: ['All three structures date from the period before Saudi central administration reached Sarat Ubaida in the 1920s, when local families maintained their own fortified residences and watch-forts for protection from raiding and rival clans.'],
+      history: [
+        'All three structures date from the period before Saudi central administration reached Sarat Ubaida in the 1920s, when local families maintained their own fortified residences and watch-forts for protection from raiding and rival clans.',
+        'Round forts of stone and mud are typical of Sarat Ubaida, as they are of Abha and Khamis Mushait. The houses here were also built with both materials. In the mountains to the north, people used stone alone.',
+        'The governorate is also known for the old village of Al Khalaf and for its Thursday market. We found no exact building dates for the palaces and the fort.'
+      ],
       religious: null,
       highlights: ['Al-Rumeih Heritage Palace', 'Saad bin Muaid bin Dajam Palace', 'Mohammed bin Aboud Al-Hamid Fort'],
       hours: { summary: 'Exteriors viewable at any time; interiors vary', details: [], note: '' },
@@ -16380,7 +16490,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.0868, 43.1438],
       tagline: 'A traditional weekly market held on the same day for generations.',
       overview: ['Suq Al-Khamis (the "Thursday Market"), also known locally as Khamis Ubaida, is a traditional weekly market that has long served as the main trading point for villages across Sarat Ubaida governorate, where farmers, herders and craftspeople gathered to exchange produce, livestock and goods on a fixed weekly day.'],
-      history: ['Fixed-day weekly markets named for their market day — a pattern repeated across Asir and wider Arabia, as in Khamis Mushait itself — were historically central to rural economic and social life, bringing together otherwise scattered mountain villages once a week.'],
+      history: [
+        'Fixed-day weekly markets named for their market day — a pattern repeated across Asir and wider Arabia, as in Khamis Mushait itself — were historically central to rural economic and social life, bringing together otherwise scattered mountain villages once a week.',
+        'The market is one of the two things that make the town known. The other is the old village of Al Khalaf. The town stands high in the Sarawat mountains, about 85 km from Abha.',
+        'Its place helped the trade. The governorate touches Ahad Rafidah, Khamis Mushait, Tarib, Dhahran Al-Janub and the province of Jazan. In 2022 about 57,123 people lived there. We found no record of the market\'s first year.'
+      ],
       religious: null,
       highlights: ['Weekly traditional trading day', 'Local produce and crafts'],
       hours: { summary: 'Thursdays, daytime', details: [], note: 'Quiet on other days of the week.' },
@@ -16493,7 +16607,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.5600, 42.0600],
       tagline: 'Two family-run museums of Muhayil\'s household and trading history.',
       overview: ['Idris Al-Shaeri Museum and Al-Sunbuqi Museum are small, family-founded collections of household items, tools, costumes and trading-era objects from Muhayil Asir, part of the same grassroots heritage-preservation movement found across the wider Asir region.'],
-      history: ['Both museums were established by local families in recent decades to keep household and craft objects, and material tied to Muhayil\'s historic trading role, from being lost as the town modernised.'],
+      history: [
+        'Both museums were established by local families in recent decades to keep household and craft objects, and material tied to Muhayil\'s historic trading role, from being lost as the town modernised.',
+        'Muhayil is a land of many villages, more than 800 of them. In the past its farmers were known for grain such as millet, and for sesame. They used rain, floodwater and wells. Today they grow vegetables, fruit and citrus.',
+        'Trade had its own days. The Saturday market is the best known, and it now opens every day. There is a Monday market in Qana and a Thursday market in Bahr Abu Sukaynah.'
+      ],
       religious: null,
       highlights: ['Idris Al-Shaeri Museum', 'Al-Sunbuqi Museum'],
       hours: { summary: 'Visiting hours vary — check or call ahead', details: [], note: 'Small, family-run sites without fixed public hours.' },
@@ -16710,7 +16828,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.1150, 42.1350],
       tagline: 'A defensive fort watching over An-Namas\'s highland terraces.',
       overview: ['Mashniyah Fort is a stone defensive structure in An-Namas governorate, built on elevated ground to watch over the surrounding farming terraces and approach routes, in the same tradition as the region\'s fortified palaces.'],
-      history: ['Like the forts found throughout highland Asir, Mashniyah dates from the pre-unification era when local communities needed to defend their land and water sources from raiding.'],
+      history: [
+        'Like the forts found throughout highland Asir, Mashniyah dates from the pre-unification era when local communities needed to defend their land and water sources from raiding.',
+        'People lived in these mountains long before the fort. In Wadi Tarj, near An-Namas, archaeologists found old graves made of carefully chosen stone slabs. Some have two levels, each with its own door.',
+        'The area also has very early mosques. The prayer niche of the mosque in Sadrid village is dated 170 AH (786). An-Namas stands 2,200 to 2,700 metres above the sea. We found no building date for Mashniyah Fort.'
+      ],
       religious: null,
       highlights: ['Hilltop defensive fort', 'Views over the terraces'],
       hours: { summary: 'Exteriors viewable at any time', details: [], note: '' },
@@ -16914,7 +17036,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.9900, 42.6100],
       tagline: 'A preserved older quarter within the city of Bisha.',
       overview: ['Al-Rawshan is a historic district of Bisha city, retaining older stone and mud-brick buildings from before the town\'s modern expansion, giving a sense of Bisha\'s appearance as a settled agricultural market town prior to oil-era development.'],
-      history: ['As Bisha grew into a modern administrative and agricultural centre from the later 20th century onward, districts like Al-Rawshan were preserved as a visible link to the city\'s older built fabric.'],
+      history: [
+        'As Bisha grew into a modern administrative and agricultural centre from the later 20th century onward, districts like Al-Rawshan were preserved as a visible link to the city\'s older built fabric.',
+        'Bisha lies between the centre, the west and the south of the country, so traders have crossed it since old times. Its villages stand on both banks of Wadi Bisha, one of the largest valleys in Saudi Arabia. More than 100 smaller streams feed it.',
+        'Two old castles tell more. Al-Shuqayqah is a mud castle about 300 years old with seven towers, and it was a base of the Saudi army. Bin Shakban castle was built in 1213 AH (1798), in the First Saudi State. We found no date for the houses of Al-Rawshan.'
+      ],
       religious: null,
       highlights: ['Historic district streetscape', 'Older stone and mud-brick buildings'],
       hours: { summary: 'Viewable at any time (exterior)', details: [], note: '' },
@@ -16989,7 +17115,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.9850, 42.6050],
       tagline: 'Two family-run museums of household and craft life in Bisha.',
       overview: ['Um Fayez Heritage Museum and Maydan Al-Turath Museum are family-founded collections of traditional household items, farming tools and costumes from Bisha governorate, part of the same grassroots heritage-preservation effort found across Asir.'],
-      history: ['Both museums were established by local families in recent decades to document household and agricultural life in the Bisha valley before modern development.'],
+      history: [
+        'Both museums were established by local families in recent decades to document household and agricultural life in the Bisha valley before modern development.',
+        'Farming tools have a big place here for a good reason. Bisha has 84.6% of all the palm trees in Asir. Its best-known date is Al-Sufri, and a yearly festival carries that name. Farmers grow mangoes, guavas and pomegranates too.',
+        'Life here goes back before Islam. More than 100 places with rock art and writing have been recorded in the governorate, with over 10,000 drawings and carvings and about 2,000 texts.'
+      ],
       religious: null,
       highlights: ['Um Fayez Heritage Museum', 'Maydan Al-Turath Museum'],
       hours: { summary: 'Visiting hours vary — check or call ahead', details: [], note: '' },
