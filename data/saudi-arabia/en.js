@@ -4295,23 +4295,23 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'prince-majid-park', name: 'Prince Majid Park, Jeddah', nativeName: 'حديقة الأمير ماجد',
-      region: 'makkah', city: 'Jeddah', categories: ['nature', 'coast'],
+      region: 'makkah', city: 'Jeddah', categories: ['nature'],
       coords: [21.5914, 39.1838],
-      tagline: 'A large waterfront park with watersports in north Jeddah.',
-      overview: ['Prince Majid Park is one of Jeddah\'s larger public parks, with lawns, walking paths, play areas and access to the waterfront for watersports and family outings.'],
+      tagline: 'A large public park with a tall interactive fountain in Jeddah\'s Al-Rabwah district.',
+      overview: ['Prince Majid Park is one of Jeddah\'s larger public parks, in the inland Al-Rabwah district. It has lawns, footpaths, cycling tracks, children\'s play areas and a 30-metre interactive fountain, and it is popular for family outings.'],
       history: [
         'The park stands in the Al-Rabwah district. After a full renewal it was opened again in May 2022 by the governor of Jeddah, Prince Saud bin Abdullah bin Jalawi. A parade with stilt walkers and unicyclists marked the day, which was part of Jeddah Season 2022.',
         'Arab News reported an area of 140,000 m², a cost of nearly SR80 million and room for 54,000 people. It has a 30-metre interactive fountain, a children\'s play area of 9,730 m², 900 metres of footpaths and 1,800 metres of tracks for bicycles and scooters.',
         'In 2024 it was the first free zone to open for Jeddah Season, with daily shows, art workshops and food stalls.'
       ],
       religious: null,
-      highlights: ['Waterfront access', 'Walking paths and lawns', 'Children\'s play areas', 'Watersports in the area'],
+      highlights: ['Interactive fountain', 'Walking paths and lawns', 'Children\'s play areas', 'Cycling and scooter tracks'],
       hours: { summary: 'Daily, roughly 08:00 until late evening', details: [], note: 'Busiest on weekend evenings.' },
       tickets: { required: false, price: 'Free', how: ['No ticket.'], links: [] },
-      gettingThere: { airport: 'King Abdulaziz International (JED)', road: 'North Jeddah, on the waterfront.', transport: 'Taxi or ride-hailing.' },
+      gettingThere: { airport: 'King Abdulaziz International (JED)', road: 'In the Al-Rabwah district of Jeddah.', transport: 'Taxi or ride-hailing.' },
       bestTime: 'Evenings, October – April', duration: '1 hour',
       dress: 'Casual.',
-      tips: ['Good spot for a sunset walk by the water.']
+      tips: ['Come in the evening for a walk and the fountain.']
     },
     {
       id: 'al-shallal-theme-park', name: 'Al Shallal Theme Park', nativeName: 'ملاهي الشلال',
