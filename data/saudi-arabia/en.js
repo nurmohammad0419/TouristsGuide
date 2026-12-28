@@ -11858,7 +11858,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       tagline: 'Riyadh\'s big indoor arena for world-title boxing and major concerts.',
       overview: [
         'Kingdom Arena is a fully covered multipurpose venue in Hittin, built to host football, basketball, boxing and large concerts under one roof. It holds two Guinness World Records, awarded in February 2024: the largest covered football stadium by area (37,991 m²) and the highest capacity of any indoor covered stadium.',
-        'It is the home ground of Al-Hilal, one of Saudi Arabia\'s biggest football clubs. Published seating figures range from about 26,000 for football to 30,000. The arena was first called Boulevard Hall, and many people still know it by that name.',
+        'It is the home ground of Al-Hilal, one of Saudi Arabia\'s biggest football clubs. Published seating figures range from about 26,000 for football to 30,000. The arena was first called Boulevard Hall.',
         'It opened with a string of headline boxing cards — including Fury vs Ngannou and Fury vs Usyk — and hosted WWE Night of Champions in 2025 and 2026. During Riyadh Season it is also a concert hall.'
       ],
       history: [
