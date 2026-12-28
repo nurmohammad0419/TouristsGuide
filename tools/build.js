@@ -162,7 +162,7 @@ function shellFor(code) {
   ];
   let out = SHELL;
   swaps.forEach(([a, b]) => { if (out.split(a).length !== 2) throw new Error(`index.html: expected once: ${a}`); out = out.replace(a, () => b); });
-  out = out.replace(/( *)<script src="\/i18n\/en\.js(\?v=\d+)"><\/script>\n/, (m, sp, v) => `${m}${sp}<script src="/i18n/${code}.js${v}"></script>\n`);
+  out = out.replace(/( *)<script defer src="\/i18n\/en\.js(\?v=\d+)"><\/script>\n/, (m, sp, v) => `${m}${sp}<script defer src="/i18n/${code}.js${v}"></script>\n`);
   if (code === 'ar') out = out.replace('&display=swap"', '&family=Tajawal:wght@400;500;700;800&display=swap"');
   return (shells[code] = out);
 }
@@ -399,8 +399,8 @@ function buildNotFound() {
   const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, 'en');
   let page = pageShell({ ...TG_RENDER.renderNotFound(ctx), canonical: abs('/404.html'), noindex: true });
   // Every language's texts: the browser shows the page in the language of the address (/ar/...).
-  const texts = EXTRA_LANGS.map((l) => `<script src="/i18n/${l.code}.js$2"></script>`).join('\n  ');
-  page = page.replace(/(<script src="\/i18n\/en\.js(\?v=\d+)"><\/script>)/, `$1\n  ${texts}`);
+  const texts = EXTRA_LANGS.map((l) => `<script defer src="/i18n/${l.code}.js$2"></script>`).join('\n  ');
+  page = page.replace(/(<script defer src="\/i18n\/en\.js(\?v=\d+)"><\/script>)/, `$1\n  ${texts}`);
   writeFile('404.html', page.replace(/\s*<link rel="canonical"[^>]*>/, '').replace(/\s*<meta property="og:url"[^>]*>/, ''));
 }
 

@@ -337,7 +337,7 @@
     const live = CFG.countries.find((c) => c.status === 'live');
     const html = `
       <section class="hero hero--home">
-        <div class="hero__bg">${img(live.cover, '', 'hero__img', 'loading="eager" fetchpriority="high"')}</div>
+        <div class="hero__bg"><picture>${live.coverTall ? `<source media="(max-width: 640px) and (max-aspect-ratio: 13/20)" srcset="/${esc(live.coverTall)}">` : ''}${img(live.cover, '', 'hero__img', 'loading="eager" fetchpriority="high"')}</picture></div>
         <div class="hero__shade"></div>
         <div class="hero__orbs"><i></i><i></i><i></i></div>
         <div class="container hero__content">
@@ -358,7 +358,7 @@
           <div class="country-grid country-grid--live">
             ${CFG.countries.filter((c) => c.status === 'live').map((c, i) => `
               <a class="country-card country-card--live reveal" style="--d:${i * 60}ms" href="${url.country(c.id)}">
-                ${img(c.cover, cName(c), 'country-card__img', '', 1280)}
+                ${img(c.cover, cName(c), 'country-card__img', `srcset="/${esc(c.cover.replace(/\.webp$/, '-sm.webp'))} 640w, /${esc(c.cover)} 1024w" sizes="(max-width: 700px) 86vw, 33vw"`, 1280)}
                 <div class="country-card__body">
                   <span class="chip chip--live">${t('common.live')}</span>
                   <h3>${c.flag} ${esc(cName(c))}</h3><p>${esc(cTag(c))}</p>

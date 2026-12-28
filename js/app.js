@@ -187,7 +187,7 @@
     const links2 = ((cdata && cdata.travel) || []).map((x) => x.link).filter(Boolean).slice(0, 4);
     $('#footer').innerHTML = `
       <div class="footer__brand">
-        <a href="${U.home()}" class="brand"><img src="/assets/logo-white-sm.png" width="139" height="26" alt="GoSpotGuide" class="brand__logo"></a>
+        <a href="${U.home()}" class="brand"><img src="/assets/logo-white-sm.webp" width="139" height="26" alt="GoSpotGuide" class="brand__logo"></a>
         <p>${esc(t('footer.about'))}</p>
         <div class="social">${TG_RENDER.socialLinks(CFG, t)}</div>
       </div>
@@ -426,6 +426,21 @@
       s.src = src; s.crossOrigin = ''; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
+  }
+  // Leaflet loads with the first country page, not with every page: the home page has no map.
+  // Its stylesheet goes before ours, which overrides parts of it.
+  let leafletReady = null;
+  function loadLeaflet() {
+    if (!leafletReady) {
+      const base = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet';
+      const css = new Promise((resolve) => {
+        const l = document.createElement('link');
+        l.rel = 'stylesheet'; l.href = base + '.css'; l.crossOrigin = ''; l.onload = l.onerror = resolve;
+        document.head.insertBefore(l, document.querySelector('link[href^="/css/styles.css"]'));
+      });
+      leafletReady = Promise.all([loadExt(base + '.js'), css]);
+    }
+    return leafletReady;
   }
   function webglOk() { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (_) { return false; } }
   function loadGL() {
@@ -978,7 +993,7 @@
         const cid = parts[0];
         renderChrome(cid);
         if (!store.countries[cid + ':' + dataLang(cid)] && !hydrating) app.innerHTML = '<div class="loader"><span></span></div>';
-        const data = await loadCountry(cid);
+        const [data] = await Promise.all([loadCountry(cid), loadLeaflet()]);
         if (!data) throw new Error('notfound');
         renderChrome(cid); // again: the Tour Plan link depends on plan.js, which has only just loaded
         if (cid !== lastCountry && !pendingJump) state.filters = { q: '', region: 'all', cat: 'all', sort: 'featured', view: 'grid' };

@@ -525,9 +525,11 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
 /* Reveal animation */
 .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: var(--d, 0ms); }
 .js .reveal.in { opacity: 1; transform: none; }
-/* The page intro (hero / first section) is never hidden, so the heading paints at once.
-   The home hero keeps its fade-in: its centred text would visibly jump when the web fonts arrive. */
-.js #app > :first-child:not(.hero--home) .reveal { opacity: 1; transform: none; transition: none; }
+/* The page intro (hero / first section) is never hidden, so the heading paints at once
+   instead of waiting for the scripts. The home hero still slides up, in CSS alone. */
+.js #app > :first-child .reveal { opacity: 1; transform: none; transition: none; }
+.js .hero--home .reveal { animation: riseup .8s var(--ease) var(--d, 0ms) backwards; }
+@keyframes riseup { from { transform: translateY(24px); } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }

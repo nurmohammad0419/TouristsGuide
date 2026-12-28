@@ -75,7 +75,8 @@ window.TG_CONFIG = {
       tagline: 'Holy cities, Nabataean tombs, coral seas and endless dunes.',
       ar: { name: 'السعودية', tagline: 'مدن مقدسة ومقابر نبطية وبحار مرجانية وكثبان بلا نهاية.' },
       umrah: true, // Umrah Planner at /saudi-arabia/umrah/ (data/saudi-arabia/umrah/)
-      cover: 'assets/photos/hegra/1.webp'
+      cover: 'assets/photos/hegra/1.webp',
+      coverTall: 'assets/photos/hegra/1-tall.webp' // the middle of the same photo, for the home page on phones
     },
     {
       id: 'turkey',
