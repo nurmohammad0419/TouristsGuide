@@ -2861,7 +2861,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Az Zulfi, in Riyadh Province about 260 km north-west of the capital, has an old town of Najdi mud-brick houses, a souq and nearby natural spots such as Wadi Samnan, Rawdat Al-Sabla and Ghayfa Heritage Village at the edge of the Nafud dunes.',
         'South and east of the town, Al-Targhasha adds ancient wells and the remains of old settlement to the same landscape of historic natural valleys as Rawdat Al-Sabla.'
       ],
-      history: ['Az Zulfi is a long-established Najdi oasis town and a stop on the Northern Route.'],
+      history: [
+        'People have known this place since the Stone Age, according to archaeological finds. In the 3rd century AH, the 9th century CE, the writer Al-Isfahani counted Al-Zulfi among the lands of the Bani Tamim tribe. Nobody is sure what the name means. One idea links it to the nearby Tuwaiq Mountains, another to an Arabic word for moving from place to place.',
+        'In the 18th century Al-Zulfi stood in the middle of the wars that made the first Saudi state. In 1165 AH, about 1752, the Saudi leader Abdulaziz bin Muhammad fought and won a battle at nearby Rawdat Al-Sabla. The town changed sides more than once. In 1194 AH, about 1780, its people pledged loyalty and sent a delegation to the capital, Diriyah.',
+        'Modern life came step by step. The first school opened in 1368 AH, about 1949, the first clinic in 1375 AH, the first girls\' school in 1384 AH and the general hospital in 1387 AH, about 1967.',
+        'Az Zulfi is a long-established Najdi oasis town and a stop on the Northern Route.'
+      ],
       religious: null,
       highlights: ['Old town', 'Ghayfa Heritage Village', 'Wadi Samnan', 'Al-Targhasha\'s ancient wells and settlement remains', 'Dune trips'],
       hours: { summary: 'Check locally — hours vary', details: [], note: 'Opening times were not confirmed; confirm with the local municipality or VisitSaudi before travelling.' },
@@ -11930,8 +11935,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The wall is remembered as a witness to the historic Battle of Dilam in 1902, one of the formative clashes in the campaigns through which King Abdulaziz Al Saud began reunifying Najd in the early 20th century.',
       ],
       history: [
-        'Like other Najdi towns, Al-Dilam built defensive walls and towers to protect against raids and conflict between rival tribes and emirates in the centuries before national unification.',
-        'The 1902 Battle of Dilam sits within the wider story of King Abdulaziz\'s early campaigns after retaking Riyadh in 1902, as he worked to bring the towns of central Arabia back under Al Saud control.',
+        'The wall was built in 1796, in the days of Imam Abdulaziz bin Mohammed Al Saud. It stood 3.5 metres high, made of layer upon layer of packed clay, and circled the whole town. A cone-shaped tower eight metres high rose in the middle and was linked to the other towers around the town.',
+        'There were only three gates, on the north, south and west sides. Once they were shut, nobody could enter or leave. In 1837 the wall was used to defend the town against invaders.',
+        'In 1902 a famous battle was fought here. Abdulaziz Ibn Rashid, the Emir of Hail, marched into the Al-Kharj area with a force put at about 4,000 men and camped at nearby Na\'jan. The young King Abdulaziz slipped into Ad-Dilam with 2,000 fighters and took him by surprise. After several clashes, Ibn Rashid left by night, with his campfires still burning to hide his retreat. It was the first direct battle between the two men.',
+        'King Abdulaziz ordered the wall repaired after he recovered Riyadh. The national tourism and heritage commission later restored it again.'
       ],
       religious: null,
       highlights: ['The 8-metre defence tower', '18th-century mud-brick wall construction', 'Connection to the 1902 Battle of Dilam'],
@@ -12706,7 +12713,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Inside the park, the Arabian Gazelle Sanctuary protects a population of native gazelles, giving visitors a chance to see this graceful desert animal in a managed natural setting.',
       ],
       history: [
-        'As one of Najd\'s earlier designated natural parks, Huraymila National Park reflects an early stage of Saudi Arabia\'s efforts to formally protect scenic and ecologically valuable desert landscapes.',
+        'The heart of this green valley was protected long before it was called a park. King Abdulaziz declared the Shuaib Huraymila woodland a hima, a protected land where grazing and cutting were controlled, and his sons kept that protection after him.',
+        'The woodland covers about 25 square kilometres in the Abu Qatadah and Al-Yatah valleys, full of acacia and sidr trees. The nearby town of Huraymila grew in the early 9th century AH, around the 1400s, when its good farmland drew people from the villages around it. It became known for its scholars, and once had more than 50 mosques with study circles.'
       ],
       religious: null,
       highlights: ['Hiking trails through varied terrain', 'The Arabian Gazelle Sanctuary', 'One of Najd\'s oldest designated natural parks'],
@@ -12746,8 +12754,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Malham is an ancient settlement known since the pre-Islamic era, in the eastern part of Huraymila governorate. The historic Malham Dam and Wadi Shuaib Malham, the valley that takes its name from the town, are its main features.',
       ],
       history: [
-        'Settlements that trace their roots to the pre-Islamic period, like Malham, are relatively rare to pin down with confidence, making it a site of real interest for those curious about Najd\'s deeper history.',
-        'The dam reflects the long-standing need across Najd to capture seasonal wadi flows for agriculture, a tradition that shaped settlement patterns across the plateau.',
+        'Malham\'s name appears in poetry from before Islam. The poet Aws ibn Hajar, who lived before the time of the Prophet ﷺ, spoke of the people of Malham in a verse that also names Huraymila. So this small town was already known some 1,400 years ago.',
+        'Later the geographer Al-Bakri described Huraymila as a place facing Malham, and he called Malham a fort belonging to the Banu Ghubar. In his day Malham was the landmark that people used to explain where Huraymila was.',
+        'The dam reflects the long-standing need across Najd to capture seasonal wadi flows for agriculture, a tradition that shaped settlement patterns across the plateau.'
       ],
       religious: null,
       highlights: ['A settlement known since pre-Islamic times', 'The historic Malham Dam', 'Wadi Shuaib Malham'],
@@ -13813,7 +13822,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [26.30, 44.81], wiki: '',
       tagline: 'Al-Zulfi\'s oldest surviving mosques, by the old market and in Al-Rawda.',
       overview: ['Abu Atiq Mosque, by Al-Zulfi\'s old market, and Al-Rawda Mosque, in the southern Al-Rawda area, are among the town\'s oldest surviving historic mosques.'],
-      history: ['Both mosques belong to Al-Zulfi\'s old religious and commercial heart, reflecting the long settled life of the town around its market and residential quarters.'],
+      history: [
+        'Abu Atiq Mosque stands in the centre of the old market and is counted among the oldest mosques in the area. In the old days the shopkeepers\' quarter had several mosques close together, and one of them, Al-Aliwiya, stood just outside the town wall.',
+        'People still tell a story about the nearby Camel Mosque. They say it got its name from a camel that was said to pray on that spot. It is a local tale, not a recorded fact.',
+        'Al-Rawda Mosque, in the Al-Rawda quarter, is named after Saud bin Nasser and was once known simply as the Saud Mosque.'
+      ],
       religious: ['Abu Atiq Mosque and Al-Rawda Mosque are Al-Zulfi\'s oldest historic mosques, both still associated with their original quarters of the town.'],
       highlights: ['Abu Atiq Mosque, by the old market', 'Al-Rawda Mosque, in southern Al-Zulfi'],
       hours: { summary: 'Viewable from outside; open to worshippers at prayer times', details: [], note: 'Respect prayer times and dress modestly when visiting.' },
@@ -13890,7 +13903,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Rawdat Sudair Heritage Village preserves old mud houses, palaces and a historic market, with diwaniyas (traditional reception halls) still open to guests.',
         'Further east, Audat Sudair Heritage Village is considered one of the most beautiful and best-preserved mud-built historic villages of the wider Najd region.'
       ],
-      history: ['Both villages belong to the Sudair region\'s dense cluster of historic Najdi settlements, preserved today as heritage destinations within Al-Majma\'ah governorate.'],
+      history: [
+        'Rawdat Sudair is very old. In the 10th century the geographer Al-Hamdani called it Rawdat Al-Hazimi, a place of palms with a strong fort. Later accounts link its growth to a man named Mazru\' Al-Tamimi, who is said to have arrived in 630 AH, about 1233.',
+        'In the 17th century the town was ruled by a poet, Rumayzan bin Ghashsham. He is credited with building the Al-Sab\'in dam, which held back the floodwater for the farms.',
+        'In 1782 the Al Madi family took the town back with the help of the Banu Khalid, but Saud bin Abdulaziz soon recovered it for the first Saudi state. About 350 mud houses still stand in the old quarter, which had two gates.',
+        'Audat Sudair is said to be one of the oldest settlements in the region, with a history that reaches back to the first century of Islam. The archaeological site of Ghailan lies here, in the lower part of Wadi Al-Faqi.'
+      ],
       religious: null,
       highlights: ['Rawdat Sudair\'s old houses, palaces and market', 'Open diwaniyas for guests', 'Audat Sudair\'s well-preserved mud architecture'],
       hours: { summary: 'Open daily, daylight hours', details: [], note: 'Diwaniyas may be open to visitors by local custom — ask locally.' },
@@ -13925,7 +13943,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         "Harmah, adjoining Al-Majma'ah, is a historic town roughly 800 years old, with gypsum-decorated mud houses and its own traditional market, Qaysariyah Harmah.",
         'Its age and decorative house fronts make it one of the older and more distinctive heritage towns in the Al-Majma\'ah area.'
       ],
-      history: ['Harmah\'s roughly 800-year history places its founding well before the rise of the Saudi state, making it one of the older continuously recognised settlements in Sudair.'],
+      history: [
+        'Harmah\'s roughly 800-year history places its founding well before the rise of the Saudi state, making it one of the older continuously recognised settlements in Sudair.',
+        'In the 18th century, Harmah was caught up in the wars of the first Saudi state. In 1193 AH, about 1779, its people joined Saadun ibn Urayir and the people of Al-Zulfi in an attack on the neighbouring town of Al-Majma\'ah.',
+        'Harmah is also tied to Arabic poetry. The family of Muhammad ibn La\'bun, one of the best-known poets of Nabati verse, the spoken poetry of Arabia, came from this town before they moved to Thadiq. The modern writer and poet Abdullah bin Idris, who died in 2021, was from Harmah too.'
+      ],
       religious: null,
       highlights: ['Gypsum-decorated Najdi mud houses', 'Qaysariyah Harmah traditional market', 'Roughly 800 years of history'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage town — walls are fragile in places.' },
@@ -13944,7 +13966,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Tuwaym is an old settlement of the Sudair region, within Al-Majma\'ah governorate, with historic mud houses and more than one historic mosque.',
         'Among the mosques associated with the wider Al-Majma\'ah/Sudair area is Al-Dakhlah Mosque, a century-old mosque built in traditional Najdi arched style.'
       ],
-      history: ['Al-Tuwaym belongs to the same dense cluster of old Sudair settlements as Jalajil, Rawdat Sudair and Audat Sudair, each preserving its own mud-brick houses and mosques.'],
+      history: [
+        'The story of Al-Tuwaym goes back about 700 years. In the 8th century AH, the 14th century CE, Mudlij bin Hussein Al-Wa\'ili and his clan left the town of Ushaiqer and settled here. They built the town\'s mosque, which is still its oldest landmark.',
+        'Al-Tuwaym Mosque is built of mud and stone, with a roof of tamarisk wood and palm fronds. Its round minaret is a little over 11 metres high, and palm trees grow in its courtyard. In 2002 a safety committee closed it for fear that it would fall, and no one prayed in it for about 20 years. Then it was chosen for the first phase of Crown Prince Mohammed bin Salman\'s historic mosques project. It was rebuilt in its old style and now has room for about 472 people.',
+        'The town had its share of learning. The historian Hamad ibn La\'bun served as imam and preacher of its main mosque.',
+        'Al-Tuwaym belongs to the same dense cluster of old Sudair settlements as Jalajil, Rawdat Sudair and Audat Sudair, each preserving its own mud-brick houses and mosques.'
+      ],
       religious: ['Al-Dakhlah Mosque, built in traditional Najdi arched style, is a century-old place of worship associated with the Al-Majma\'ah/Sudair area.'],
       highlights: ['Al-Tuwaym\'s old mud houses', 'More than one historic mosque', 'Al-Dakhlah Mosque\'s Najdi arched architecture'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage settlement — walls are fragile.' },
@@ -13960,7 +13987,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [25.5977, 45.6179], wiki: '',
       tagline: 'One of the main historic centres of the Sudair region, with an old mud-brick quarter.',
       overview: ["Old Hawtat Sudair is one of the principal historic centres of the wider Sudair region, preserving an old mud-brick residential quarter."],
-      history: ['As one of Sudair\'s main historic towns, Hawtat Sudair sits alongside Jalajil, Rawdat Sudair and Audat Sudair as part of the region\'s network of old Najdi settlements, within Al-Majma\'ah governorate.'],
+      history: [
+        'Hawtat Sudair is identified with an older place called Al-Ha\'it. The geographer Al-Hamdani described Al-Ha\'it in the 10th century as a large settlement with its own market. That means people were trading here more than a thousand years ago.',
+        'Today the town is known across Saudi Arabia for the sky. Its observatory, opened in 2014 and linked to Majmaah University, helps to look for the new crescent moon that starts Ramadan.',
+        'As one of Sudair\'s main historic towns, Hawtat Sudair sits alongside Jalajil, Rawdat Sudair and Audat Sudair as part of the region\'s network of old Najdi settlements, within Al-Majma\'ah governorate.'
+      ],
       religious: null,
       highlights: ['An old mud-brick residential quarter', 'One of Sudair\'s principal historic centres'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'An unrestored heritage quarter — walls are fragile.' },
@@ -17279,7 +17310,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.61278, 46.66944],
       tagline: "A Najdi mud-brick palace of King Abdulaziz on the west bank of Wadi Hanifa.",
       overview: ["Al-Badi'a Palace, also called the King Abdulaziz Palace in Wadi Hanifa, is one of the historic royal palaces of Riyadh. King Abdulaziz used it as a guesthouse for official visitors, for private meetings and as a place to spend summer days outside the old city.", "It is built in the traditional Najdi style: outer walls on foundations of small dressed white stones, inner walls of thick clay courses, and mud-brick parapets, all covered with clay plaster and a thin layer of white gypsum. A mosque in the same style stands within the palace."],
-      history: ["King Abdulaziz ordered the palace to be built in 1353 AH (about 1935), and Hamad bin Qabba' supervised the work. Until Al-Murabba Palace was finished, this was the main place where the king received his guests; he would stay until the sunset prayer and then return to Riyadh.", "From 1954 the northern part housed the Al-Batin police and the southern part a school. The palace has since been restored."],
+      history: [
+        'In 1935, King Abdulaziz ordered a mud palace on the west bank of Wadi Hanifa, between two side valleys, Shuaib Umm Qasr to the north and Shuaib Ghudhwanah to the south. The master builder was Hamad bin Qabba\'. The outer walls stand on foundations of small trimmed white stones, 80 to 120 centimetres deep.',
+        'Until Al-Murabba Palace was finished, this was the main place where the king received his guests. He sat with them here, prayed the sunset prayer, and then went back to Riyadh. The palace had its own mosque, built in the same style, for residents and visitors.',
+        'From 1954 the northern part housed the Al-Batin police and the southern part a school. The palace has since been restored.'
+      ],
       religious: null,
       highlights: ["Najdi mud-brick architecture from the 1930s", "Royal guesthouse used before Al-Murabba Palace", "Palace mosque in the same style"],
       hours: {"summary": "Verification pending — check before visiting", "details": [], "note": "We found no published visiting hours for the palace interior."},
