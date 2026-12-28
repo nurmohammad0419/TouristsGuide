@@ -6504,7 +6504,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [18.2040, 41.5262],
       tagline: 'Mangrove-fringed white-sand beaches and coral reefs on Asir\'s Red Sea coast.',
       overview: ['Al-Birk Governorate\'s coastline includes Zahran Beach, about 14 km north of the governorate centre and surrounded by mangroves, and Al-Mahaji Beach, about 18 km away, known for white sand and coral reefs popular with divers.'],
-      history: ['The Al-Birk coast and islands are considered among the most pristine on the Saudi Red Sea.'], religious: null,
+      history: [
+        'Al-Birk is one of the places linked with Birk Al-Ghimad, a name known in early Islamic history. Abu Bakr passed through Birk Al-Ghimad when he meant to leave Makkah for Abyssinia.',
+        'Before the Battle of Badr, the companion Al-Miqdad ibn Amr used the same name to show how far he would go. He told the Prophet Muhammad ﷺ that they would follow him and fight on, even as far as Birk Al-Ghimad.',
+        'Older traces remain by the sea too. About 10 km south of the town, where Wadi Al-Dahen reaches the shore, there are caves and ancient inscriptions in the mountains above the water.'
+      ], religious: null,
       highlights: ['Mangrove-fringed Zahran Beach', 'Coral reefs at Al-Mahaji Beach', 'Offshore islands'],
       hours: { summary: 'Open daily', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -7231,7 +7235,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.0040, 43.9534],
       tagline: 'A roughly 400,000 m² heritage village and market on Unaizah\'s outskirts.',
       overview: ['Al-Ghada Heritage Village is a large heritage area, covering roughly 400,000 m², combining a traditional Najdi village with an associated market — one of the larger heritage complexes around Unaizah.'],
-      history: ['Represents the scale of Unaizah\'s historic hinterland villages, which supported the main trading town with agriculture and local produce.'],
+      history: [
+        'The village takes its name from the ghada, a desert shrub that means a great deal to the people of Unaizah. A writer in the newspaper Al-Jazirah said they value it as highly as the date palm. A yearly winter festival is named after it.',
+        'By January 2020 the Al-Ghada Festival of Culture and Arts had reached its 18th edition. The emir of Qassim said then that there were talks about turning Al-Ghada village into a permanent tourist town for such events.',
+        'People knew this area long before the village. In the Al-Ghada parks, about 21 km south-west of Unaizah, a black hill about 1 km long carries rock carvings of camels, an ibex, a horseman and a man with raised arms. Pieces of petrified trees lie there too.'
+      ],
       religious: null,
       highlights: ['Large-scale restored heritage village', 'Associated traditional market'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -7419,7 +7427,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.9289, 43.6255],
       tagline: 'An 1844 palace of about 1,300 m² on the bank of Wadi Al-Rummah.',
       overview: ['Qasr Athlah (Athlah Historic Palace) was built in 1260 AH (1844) on the bank of Wadi Al-Rummah, Saudi Arabia\'s longest valley, covering roughly 1,300 m².'],
-      history: ['Represents mid-19th-century Najdi palace construction along the fertile margins of Wadi Al-Rummah.'],
+      history: [
+        'Represents mid-19th-century Najdi palace construction along the fertile margins of Wadi Al-Rummah.',
+        'The palace stands east of the town of Ar-Rass and is counted among its main historic landmarks.',
+        'Other places nearby tell more of the town\'s story. Milh Al-Jurayf, to the south, was the main source of saltpetre for the gunpowder that local people made. The Prince\'s Gate tower is the last visible piece of the wall that once surrounded Ar-Rass. There is also a martyrs\' cemetery.'
+      ],
       religious: null,
       highlights: ['1844 palace, ~1,300 m²', 'On the bank of Wadi Al-Rummah'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -7629,7 +7641,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Jabal Kuwayfir carries early Islamic inscriptions in Kufic script beside an old pilgrim route.',
         'The Sheikh Qirnas Inscription & Cave holds a rare historical inscription from the era of the First Saudi State (1744–1818). Al-Sulayl Park Rock Art depicts wild goats and ostriches carved into the rock.'
       ],
-      history: ['Together these sites span early Islamic Kufic epigraphy through to First Saudi State-era inscriptions, reflecting many centuries of human presence in Al-Nabhaniyah governorate.'],
+      history: [
+        'Qassim lay on caravan and pilgrim roads coming from the east, and travellers left many Islamic inscriptions there. Two of them, in Kufic script, are on Jabal Kuwayfir. Both can still be read clearly.',
+        'The inscription of Sheikh Qirnas is much later. Saudipedia calls it a rare text that records the history of the First Saudi State. Near it is a rock face carved with tribal marks and symbols.',
+        'A drawing of ibexes and ostriches was also found in Al-Sulayl Park. Its age is not given.'
+      ],
       religious: ['Jabal Kuwayfir\'s inscriptions have early Islamic religious significance; treat the site respectfully.'],
       highlights: ['Early Islamic Kufic inscriptions', 'First Saudi State-era cave inscription', 'Rock art of wild goats and ostriches'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8979,7 +8995,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [16.5947, 42.9460],
       tagline: 'An 1834 two-storey fort, a centuries-old market and a 2,400 BCE Red Sea fishing settlement — all in Samtah.',
       overview: ['Hisn Al-Sharif, a two-storey mud-and-brick fort built in 1834 CE (1249 AH) by Sharif Muhammad Al-Khairat, anchors a cluster of historic sites in Samtah Governorate. Beside it are Al-Talibiyah Well and Masbara Well, historic hand-dug wells — Masbara is said to have given Samtah its old name ("Masbara"), and is more than 800 years old. Samtah\'s Monday Market, a weekly traditional market for pottery and farm produce, has been held for generations. Further back in time, the Al-Sahi Archaeological Site preserves a Red Sea fishing settlement dated to roughly 2400–1300 BCE, one of the older securely-dated coastal sites in Jazan.'],
-      history: ['Samtah\'s continuous habitation — from a Bronze Age fishing settlement through to its 19th-century fort and still-running weekly market — makes it one of the most historically layered towns on the southern Tihama coast.'],
+      history: [
+        'Samtah\'s continuous habitation — from a Bronze Age fishing settlement through to its 19th-century fort and still-running weekly market — makes it one of the most historically layered towns on the southern Tihama coast.',
+        'Saudipedia also gives 1834 as the date of the fort. It stands in the south-west of the governorate and is described as one of the important old landmarks of Jazan Province.',
+        'Samtah is one of the southern gateways of Saudi Arabia, and about 47 villages belong to it.'
+      ],
       religious: null,
       highlights: ['1834 Hisn Al-Sharif fort', 'Historic wells over 800 years old', 'Weekly Monday traditional market', 'Bronze Age (c. 2400–1300 BCE) fishing settlement'],
       hours: { summary: 'Fort/wells: daylight hours. Monday Market: Mondays.', details: [], note: '' },
@@ -9154,7 +9174,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [17.430813, 42.913176],
       tagline: 'Unexcavated stone villages across Harub\'s southern Jazan highlands, plus a private folk museum.',
       overview: ['Harub Governorate, in the southern Jazan highlands near the Yemen border, holds a cluster of traditional stone mountain villages that remain largely unexcavated archaeologically: Jabal Manjad\'s hillside stone settlements, the historic highland community of Day\'at Al-Sahalil, the terraced stone dwellings of Jabal Al-Faqarah, the historic settlement of Jabal Na\'mah, the stepped-terrain village of Jabal Al-Juwayn, and the neighbouring villages of Al-Khawjarah, Al-Bazikh and Al-Hayaj. The Umm Yahya Heritage Museum, a private collection of local traditional items, is Harub\'s main dedicated heritage site for visitors.'],
-      history: ['Harub\'s stone mountain villages share the same highland-fortress settlement pattern seen across Jazan\'s mountainous governorates, though most here have not yet been formally excavated or documented in depth.'],
+      history: [
+        'Harub\'s stone mountain villages share the same highland-fortress settlement pattern seen across Jazan\'s mountainous governorates, though most here have not yet been formally excavated or documented in depth.',
+        'Life in these villages met at the weekly market. It is held early every Sunday morning and is one of the best-known heritage places in Harub. Sellers and buyers come from the villages around, and visitors come from Jazan city and further away.',
+        'The market shows how people here used to live: pottery and other traditional tools for eating and drinking, and traditional clothing.'
+      ],
       religious: null,
       highlights: ['Traditional stone mountain villages', 'Stepped/terraced hillside settlement patterns', 'Umm Yahya Heritage Museum'],
       hours: { summary: 'Museum: check locally. Villages: daylight hours.', details: [], note: 'Remote and largely unmarked — a local guide is recommended.' },
@@ -10402,7 +10426,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Coastal towers like Rabigh\'s were built during the Ottoman period to guard against raids from the sea and to protect the steady movement of pilgrims and goods along the coastal route to Makkah and Madinah.',
-        'The Thamudic inscriptions in Wadi Hajar place human activity in this area firmly in the pre-Islamic period, showing that this coastal corridor was already a travelled route long before the castle tower was built.'
+        'The Thamudic inscriptions in Wadi Hajar place human activity in this area firmly in the pre-Islamic period, showing that this coastal corridor was already a travelled route long before the castle tower was built.',
+        'Rabigh is also part of early Islamic history. It was a stop on the route the Prophet Muhammad ﷺ took when he moved from Makkah to Madinah. Saudipedia also links the area with the expedition of Waddan and the battle of Banu Mustaliq.',
+        'Another old building in the governorate is the Alia Palace, also known as the fort of Al-Juhfah.'
       ],
       highlights: ['16th-century Rabigh castle tower', 'Al-Mura\'ishah traditional stone-and-mud village', 'Thamudic rock inscriptions in Wadi Hajar'],
       hours: { summary: 'Open sites, daylight hours', details: [], note: '' },
@@ -10883,7 +10909,9 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Mud-palace construction was the dominant building tradition in Al-Khurmah and the surrounding Najd-Hijaz borderlands before modern materials became widely available, using locally sourced earth reinforced with straw or other binding material.',
-        'Jabbar Palace remains one of the better-preserved examples of this regional style still standing in the governorate.'
+        'Jabbar Palace remains one of the better-preserved examples of this regional style still standing in the governorate.',
+        'The governorate has other old palaces and forts. Al-Musaher Castle, in the Al-Ghurayf centre, is a clay tower 4 metres high. People of the Subay tribe built it about 350 years ago to keep watch and to defend the area.',
+        'On the lava field to the east are older stone buildings linked with the Banu Hilal: forts, stone circles, lookout towers and horse stables. Some of the stones carry carvings and drawings.'
       ],
       highlights: ['Traditional mud-palace construction', 'Representative of Al-Khurmah\'s local architectural style', 'A well-preserved historic residence'],
       hours: { summary: 'Exteriors viewable anytime', details: [], note: 'Confirm interior access locally.' },
@@ -12787,6 +12815,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Fortified family palaces with enclosing walls like Bihawamih\'s were common across Najd, built to protect households and livestock from raids before the region\'s unification brought lasting stability.',
+        'Saudipedia says the palace has stood for more than 200 years. The builder and the exact year are not named.',
+        'It is not the oldest landmark in Dhurma. Al-Fargh Palace, also called the palace of Imam Turki bin Abdullah, is built of clay and is thought to be over 300 years old. The remains of the old village of Qarqara and its market go back to the 9th century.'
       ],
       religious: null,
       highlights: ['A 200+ year old mud palace', 'Surviving defensive walls', 'Traditional Najdi fortified residential architecture'],
@@ -12807,8 +12837,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Elsewhere in Dhurma, in the Al-Ghaziz quarter, a set of ancient archaeological wells once supplied water to the surrounding settlement.',
       ],
       history: [
-        'The Abbasid Caliphate (750–1258 CE) oversaw extensive trade networks across the Arabian interior, and Qarqara\'s market ruins are a local trace of that wider commercial activity.',
-        'Wells like those at Al-Ghaziz were essential infrastructure for any settlement on the Najd plateau, and their survival offers a window into how Dhurma\'s early communities secured water.',
+        'Saudipedia dates Qarqara and its market to the 9th century, in the Abbasid period. The village stood near what is now the southern entrance to Dhurma.',
+        'The name once covered a wider area. Qarqara was the name of the large valley between the Tuwaiq mountains in the east and the Qunayfidhah sands in the west, where several farming towns grew up.',
+        'Wells like those at Al-Ghaziz were essential infrastructure for any settlement on the Najd plateau, and their survival offers a window into how Dhurma\'s early communities secured water.'
       ],
       religious: null,
       highlights: ['Qarqara\'s Abbasid-era settlement and market ruins', 'Al-Ghaziz\'s ancient archaeological wells'],
@@ -14439,7 +14470,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [20.107981, 41.420653],
       tagline: 'A traditional stone settlement built along a mountain slope near Al-Bahah city.',
       overview: ['Al-Mousa is a traditional stone-house settlement built along a hillside in Al-Bahah Governorate, typical of the slope-built villages that make the most of limited level ground in the Sarawat highlands.'],
-      history: ['Part of the same highland building tradition seen across Al-Bahah\'s hill villages, with houses terraced into the slope rather than built on open ground.'],
+      history: [
+        'Part of the same highland building tradition seen across Al-Bahah\'s hill villages, with houses terraced into the slope rather than built on open ground.',
+        'Mohammed Salem Al-Ghamdi, one of the area\'s elders, explained to the Saudi Press Agency how such villages were built. Houses stood close together, with narrow lanes between them, because neighbours needed one another. Most had two floors: animals and fodder below, and the family above.',
+        'In recent years Al-Mousa has been developed for visitors. In 2024 the emir of Al-Bahah named it, with Dhi Ain, Al-Atawilah and Al-Abadilah, among the villages that had become tourist destinations.'
+      ],
       religious: null,
       highlights: ['Hillside stone houses', 'Traditional highland layout'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -15084,7 +15119,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [20.2329, 41.0595],
       tagline: 'A historic trading market and old shopfronts in Al-Hujrah Governorate.',
       overview: ['The Old Al-Hujrah Market preserves a historic trading area and its old shopfronts in Al-Hujrah Governorate, once the commercial centre for the surrounding farming communities, in the same tradition as the province\'s other historic weekly souqs.'],
-      history: ['Served as the commercial heart of Al-Hujrah Governorate before the growth of modern retail centres.'],
+      history: [
+        'Served as the commercial heart of Al-Hujrah Governorate before the growth of modern retail centres.',
+        'The habit of trading here has not ended. Al-Hujrah still has a Sunday market, where people from the Tihama lowlands meet, both from inside the province and from outside it. Saudipedia lists the old market separately, among the governorate\'s historic sites.',
+        'The governorate lies between the mountains and the plains that lead to the Red Sea, about 45 km from Al-Bahah city, and it borders Makkah Province on the north and west.'
+      ],
       religious: null,
       highlights: ['Historic shopfronts', 'Old trading quarter'],
       hours: { summary: 'Check locally for current trading days/hours', details: [], note: '' },
@@ -15140,7 +15179,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.1967, 41.0691],
       tagline: 'A group of smaller traditional stone villages across Al-Hujrah Governorate.',
       overview: ['Al-Hujrah Governorate holds several smaller traditional villages beyond its market and forts: Al-Jurayn and Fudhalah preserve old stone houses; Mutair Al-Aish is a further historic settlement; Al-Kaff and Ghutayt are traditional village sites; and Al-Wa\'d rounds out the governorate\'s scatter of small heritage villages.'],
-      history: ['Each follows the same highland stone-village pattern found across Al-Hujrah Governorate and Al-Bahah Province more widely, without individually documented histories of their own.'],
+      history: [
+        'Each follows the same highland stone-village pattern found across Al-Hujrah Governorate and Al-Bahah Province more widely, without individually documented histories of their own.',
+        'Saudipedia names three of them among the governorate\'s historic sites: Fudhalah, Al-Kaff and Mutair Al-Aish. Mutair Al-Aish is in the Jarda\'a Bani Ali centre, in the east. A mountain road called Aqabat Dhi Mana\'a joins that centre to the rest of Al-Bahah.',
+        'Villages are still the way people live here. Three of the governorate\'s centres alone count 142: 43 in Jarda\'a Bani Ali, 46 in Al-Jarin and 53 in Wadi Rama.'
+      ],
       religious: null,
       highlights: ['Al-Jurayn and Fudhalah villages', 'Mutair Al-Aish settlement', 'Al-Kaff, Ghutayt and Al-Wa\'d villages'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -15599,7 +15642,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The Bada Oasis area preserves prehistoric stone circles, burial cairns and rock art across several named locations (Al-Urf, Khashm Al-Wasil and Tur Al-Wikalah). Nearby, Wadi Antar holds the remains of an Ottoman-era Hajj station with two water reservoirs and four wells, a much later addition to the same desert corridor.'
       ],
       history: [
-        'The prehistoric stone circles and tombs are undated but consistent with similar Neolithic and Bronze Age sites elsewhere in north-west Arabia; the Wadi Antar wells and reservoirs belong to the Ottoman-era Hajj infrastructure built across this region from the 16th–19th centuries.'
+        'The prehistoric stone circles and tombs are undated but consistent with similar Neolithic and Bronze Age sites elsewhere in north-west Arabia; the Wadi Antar wells and reservoirs belong to the Ottoman-era Hajj infrastructure built across this region from the 16th–19th centuries.',
+        'Pilgrims and travellers left another record here. The newspaper Al-Jazirah reported in 2002 that 212 memorial inscriptions had been found at Bada, on the rocks of the northern Jabal Shuhaybat Bada. They were written by people passing along the road.',
+        'Mining also brought people to this part of Tabuk. Small Islamic-period mining villages, built of basalt stone and sometimes with a little prayer place in the middle, have been recorded near Al-Wajh.'
       ],
       religious: null,
       highlights: ['Prehistoric stone circles, cairns and rock art', 'Ottoman-era wells and reservoirs at Wadi Antar'],
@@ -16043,7 +16088,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Sarat Ubaida, a highland governorate named for the Ubaida tribal branch of the wider Qahtan confederation, preserves several stone-built villages typical of Asir\'s Sarawat mountain architecture: terraced slopes, narrow stepped lanes and multi-storey tower-houses built for defence as much as shelter.',
         'Al-Khalaf and Ahl Al-Hisn are both described as "archaeological" villages, meaning they retain substantial original stonework rather than later concrete rebuilding, while Al-Jahamah and Al-Raye Al-Alwan are documented historical settlements of the same type, each tied to a different local family or clan grouping within the governorate.'
       ],
-      history: ['These villages reflect the pre-unification settlement pattern of inland Asir, when extended families and clans built fortified hillside villages for protection and to make the most of limited arable terraces; most were still inhabited within living memory before residents moved to newer housing from the later 20th century onward.'],
+      history: [
+        'Al Khalaf is the best recorded of these villages. It was built about 500 years ago. According to the newspaper Al-Jazirah, it is named after Khalaf bin Ya\'la bin Humaid, the forefather of its people, and it was once the centre of the Bani Bishr. An eight-man council met there to settle wars, killings and land disputes.',
+        'It was built to be defended. Seventeen joined houses share one roof, and winding covered lanes run beneath them like tunnels. Tall mud towers, called qasaba, were used for watching, for fighting and for keeping grain. The paper reported that marks of Turkish cannon fire could still be seen on the palace of its sheikh, Ali bin Muhi.',
+        'In 2020 the village joined an Asir project to improve heritage villages and make them easier to visit.'
+      ],
       religious: null,
       highlights: ['Al-Khalaf Archaeological Village', 'Al-Jahamah Historical Village', 'Ahl Al-Hisn Archaeological Village', 'Al-Raye Al-Alwan Heritage Village'],
       hours: { summary: 'Daylight hours', details: [], note: 'Sites are spread across the governorate, not walkable together.' },
@@ -16305,7 +16354,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Majdour is a historic well that supplied Al-Birk and the surrounding farmland before modern water systems, typical of the wells that sustained settled life along the dry Tihama coastal plain.',
         'Dhahban Archaeological Fort is a defensive structure guarding the approaches to the town, while Jabal Al-Ush and nearby Wadi Al-Dahen preserve rock inscriptions carved into the hillside — an open-air record left by earlier inhabitants and travellers through this stretch of coast.'
       ],
-      history: ['Together these sites reflect the practical needs of a settled Tihama coastal community: water (Al-Majdour), defence (Dhahban Fort) and a long tradition of leaving inscriptions on the area\'s rock faces (Jabal Al-Ush / Wadi Al-Dahen).'],
+      history: [
+        'Together these sites reflect the practical needs of a settled Tihama coastal community: water (Al-Majdour), defence (Dhahban Fort) and a long tradition of leaving inscriptions on the area\'s rock faces (Jabal Al-Ush / Wadi Al-Dahen).',
+        'Wadi Al-Dahen meets the sea about 10 km south of Al-Birk. Saudipedia notes ancient inscriptions and caves there, in mountains that look straight down on the Red Sea.',
+        'The town itself is linked with Birk Al-Ghimad, a place named in accounts of the Prophet\'s time. Abu Bakr reached it when he set out for Abyssinia, and the companion Al-Miqdad ibn Amr spoke of it before the Battle of Badr.'
+      ],
       religious: null,
       highlights: ['Al-Majdour Historic Well', 'Dhahban Archaeological Fort', 'Jabal Al-Ush / Wadi Al-Dahen rock inscriptions'],
       hours: { summary: 'Daylight hours', details: [], note: 'Sites are scattered around Al-Birk, not within walking distance of each other.' },
@@ -16344,7 +16397,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Jahwah Heritage Village is paired with its own archaeological site, preserving both standing stone houses and earlier traces of settlement in the same location.',
         'Al-Niyayh Historic Village and Rabou\' Al-Sarw Heritage Village are further stone-built mountain settlements in An-Namas governorate, each reflecting the terraced-farming, tower-house pattern of the wider Sarawat highlands, and together with Al-Jahwah showing how settlement in An-Namas was spread across a number of separate hillside villages rather than concentrated in the main town.'
       ],
-      history: ['Like the fortified palaces of An-Namas, these villages were largely self-sufficient farming settlements before the mid-20th century, each built on defensible high ground with terraced slopes for cultivation.'],
+      history: [
+        'Like the fortified palaces of An-Namas, these villages were largely self-sufficient farming settlements before the mid-20th century, each built on defensible high ground with terraced slopes for cultivation.',
+        'Saudipedia calls Al-Jahwah an archaeological town and mentions its traditional market, Souq Al-Rass. It also lists ancient tombs in the governorate at Wadi Tarj, Rusus Talah and Wadi Nakab.',
+        'The mountains around the villages also hold writing and rock carvings. Among the places named are Jabal Dhi Al-Ain, Jabal Al-Sijjin and Wadi Awas.'
+      ],
       religious: null,
       highlights: ['Al-Jahwah Heritage Village & Archaeological Site', 'Al-Niyayh Historic Village', 'Rabou\' Al-Sarw Heritage Village'],
       hours: { summary: 'Daylight hours', details: [], note: 'Villages are spread across the governorate, not walkable together.' },
@@ -16600,7 +16657,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.9600, 42.5700],
       tagline: 'A traditional stone village within the Bisha agricultural valley.',
       overview: ['Al-Kulliyat Heritage Village preserves traditional stone houses from Bisha governorate\'s farming communities, built along the fertile Wadi Bisha valley that has supported settled agriculture for a very long span of history.'],
-      history: ['Villages like Al-Kulliyat grew up alongside Bisha\'s farmland rather than in the defensible highlands typical of much of Asir, reflecting the valley\'s relatively settled, lower-lying agricultural character.'],
+      history: [
+        'Saudipedia places Al-Kulliyat in Tabalah and lists it among the archaeological and historic sites of Bishah Governorate.',
+        'The district was busy long ago. Trade caravans passed through Bishah, including those on the incense road, and the area was known for its old markets. The Yemeni pilgrim road, called Darb Al-Fil (the Elephant Trail), also ran here. A stone-paved stretch of it survives 5 km west of Bishah.',
+        'Travellers and settlers left their marks on the rocks. More than 200 archaeological sites are recorded in the governorate, and Tabalah is one of the centres where rock drawings and inscriptions have been found.'
+      ],
       religious: null,
       highlights: ['Traditional stone houses', 'Valley farming setting'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -17091,7 +17152,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.892567, 43.752902],
       tagline: 'A hilltop watchtower crowning Jabal Al-Qahrah in Badr Al-Janub governorate.',
       overview: ['Al-Qishlah Fort stands atop Jabal Al-Qahrah in Badr Al-Janub governorate, a historic observation fort positioned to watch over the surrounding approaches — one of several similarly named "Qishlah" watch-forts found in different Saudi regions, each built independently for the same defensive purpose.'],
-      history: ['Hilltop watch-forts named Qishlah appear in several parts of Saudi Arabia; this one in Badr Al-Janub governorate served the local community\'s own defensive needs on Jabal Al-Qahrah, separate from similarly named forts elsewhere in the country.'],
+      history: [
+        'Hilltop watch-forts named Qishlah appear in several parts of Saudi Arabia; this one in Badr Al-Janub governorate served the local community\'s own defensive needs on Jabal Al-Qahrah, separate from similarly named forts elsewhere in the country.',
+        'Below the fort is the old quarter of Badr Al-Janub, with its ancient mud houses. Among them are the ruins of Al-Qasabah, a tower of seven storeys that was once called the Badr Palaces.',
+        'The governorate also has the ruins of Al-Thaghr Palace, a stone building with a large stone wall around it. A cultural centre was opened on a mountaintop above the town in 2020.'
+      ],
       religious: null,
       highlights: ['Hilltop watch-fort', 'Jabal Al-Qahrah summit views', 'Badr Al-Janub governorate'],
       hours: { summary: 'Daylight hours', details: [], note: 'Ruined — explore carefully.' },
@@ -17631,7 +17696,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [31.37331, 37.59915],
       tagline: 'Old caravan villages on the historic Hijaz–Syria route through Wadi Al-Sirhan.',
       overview: ['Manwah, Al-Washwash and Al-Qarqir are a group of historic villages strung along Wadi Al-Sirhan, the broad desert valley that formed one of the main overland caravan corridors linking the Hijaz to Syria. Each grew up around reliable water sources in the wadi, serving as waystations for travellers and traders moving along this long-distance route.'],
-      history: ['Wadi Al-Sirhan has functioned as a trade and travel corridor since at least Nabataean times, connecting northern Arabia to the Levant; villages such as Manwah, Al-Washwash and Al-Qarqir represent the more settled, agricultural counterpart to the desert wells and forts (like Kaf, Ithra and Al-Sa\'idi Castle) that dot the same corridor, together forming a fuller picture of how people lived along and off this ancient route.'],
+      history: [
+        'Wadi Al-Sirhan has functioned as a trade and travel corridor since at least Nabataean times, connecting northern Arabia to the Levant; villages such as Manwah, Al-Washwash and Al-Qarqir represent the more settled, agricultural counterpart to the desert wells and forts (like Kaf, Ithra and Al-Sa\'idi Castle) that dot the same corridor, together forming a fuller picture of how people lived along and off this ancient route.',
+        'Saudipedia counts these three places among the historic villages of Al-Qurayyat, together with Kaf, Ithra and Ain Al-Hawas.',
+        'Kaf was the most important of them in the early days of the Saudi state, because the governor sat in its palace. Al-Hadithah also had an emirate palace. Older landmarks stand close by, among them Al-Raslaniyah Palace, Umm Qusayr Palace and the hill of Al-Sa\'idi.'
+      ],
       religious: null,
       highlights: ['Historic caravan-route villages', 'Wadi Al-Sirhan water sources', 'Hijaz–Syria route heritage'],
       hours: { summary: 'Daytime', details: [], note: '' },
