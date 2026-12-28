@@ -1448,7 +1448,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.05645, 37.25915],
       tagline: 'A remote stone station of the old Hejaz Railway in the desert south-east of Tabuk.',
       overview: ['Khamisa Station is one of the small stone stations on the old Hejaz Railway corridor in the Tabuk region. Visitor photos show cut-sandstone buildings with arched doorways, carved stone door frames and narrow window slits, now standing open in the desert behind a protective fence.'],
-      history: ['The Hejaz Railway (built 1900–1908) ran from Damascus to Madinah, largely following the old Levant Hajj caravan road. Stations along the remote desert stretches were built at regular intervals to guard the line and store water for the trains.'],
+      history: [
+        'The Hejaz Railway (built 1900–1908) ran from Damascus to Madinah, largely following the old Levant Hajj caravan road. Stations along the remote desert stretches were built at regular intervals to guard the line and store water for the trains.',
+        'Khamisa stands at about kilometre 782 from Damascus, some 90 km down the line from Tabuk. Railway researchers describe it as a fort for 25 men. From here the old line runs beside the modern road 375 towards AlUla.',
+        'The railway came to AlUla on 1 September 1907, and the first train reached Madinah on 22 August 1908.'
+      ],
       religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
       highlights: ['Cut-sandstone station buildings', 'Arched doorways and carved stone door frames', 'Quiet open-air site, good for families'],
       hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Remote desert site with no facilities; it is usually quiet, busiest on Friday mornings. Visit in daylight.' },
@@ -1462,7 +1466,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.88858, 37.36883],
       tagline: 'Stone station ruins and platform remains of the Ottoman Hejaz Railway beside the road south-east of Tabuk.',
       overview: ['Al-Asad Station, also known as Al-Khanzira, is a former station on the Ottoman Hejaz Railway in the Tabuk region. The site has the ruins of its cut-stone station buildings, with arched windows and doorways, and remnants of the original railway platform, set at the foot of rocky hills close to the modern road.'],
-      history: ['Construction of the Hejaz Railway began in 1900 under Ottoman Sultan Abdul Hamid II to link Damascus with Madinah, and the line reached Madinah in 1908. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.'],
+      history: [
+        'Construction of the Hejaz Railway began in 1900 under Ottoman Sultan Abdul Hamid II to link Damascus with Madinah, and the line reached Madinah in 1908. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.',
+        'Railway researchers list Al-Khanzira at about kilometre 807 from Damascus, between Khamisa and Al-Mu\'azzam. They record it as a small fort for 15 men. Many other stops on this stretch had larger forts for 25 men.',
+        'The forts were needed. During the war Turkish forces kept four labour battalions in Ma\'an, Tabuk and Madinah only to repair the damaged line.'
+      ],
       religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
       highlights: ['Ruined cut-stone station buildings', 'Remains of the original railway platform', 'Easy roadside stop on the Tabuk–Madinah route'],
       hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed desert site with no facilities; visitor numbers are light, a little busier on mornings and weekends.' },
@@ -1512,7 +1520,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.53613, 37.62981],
       tagline: 'An Ottoman-era Hejaz Railway station with a three-arched stone front in the desert south-east of Tabuk.',
       overview: ['Khashm Sana\'a Station is one of the Ottoman-era stations of the Hejaz Railway in the Tabuk region. Its cut-stone station building has a front of three round arches with a recessed stone panel above them, and a doorway and staircase inside. Some walls carry modern graffiti.'],
-      history: ['The Hejaz Railway (built 1900–1908) linked Damascus with Madinah, largely following the old Levant Hajj caravan road. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.'],
+      history: [
+        'The Hejaz Railway (built 1900–1908) linked Damascus with Madinah, largely following the old Levant Hajj caravan road. It was repeatedly attacked during the Arab Revolt of 1916–1918 and was never fully reopened south of Jordan.',
+        'Railway researchers who followed the line in 2024/25 place Khashm Sana\'a at about kilometre 853 from Damascus, south of Al-Mu\'azzam. They describe it as a fort for 25 men and also note a store for ballast, the broken stone laid under the rails.',
+        'This part of the line opened soon after Tabuk. The railway reached AlUla on 1 September 1907, and the first train reached Madinah on 22 August 1908.'
+      ],
       religious: ['Part of the railway built to carry Hajj pilgrims from Damascus to Madinah.'],
       highlights: ['Three-arched cut-stone station front', 'Recessed stone panel above the arches', 'Quiet open desert setting'],
       hours: { summary: 'Open-air site — accessible at any time', details: [], note: 'Unstaffed desert site with no facilities.' },
@@ -2341,7 +2353,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.600556, 37.941111], wiki: 'https://en.wikipedia.org/wiki/Hejaz_railway',
       tagline: 'A surviving Ottoman-era Hejaz Railway stop near AlUla town.',
       overview: ['This was one of the main stations of the Ottoman Hejaz Railway, which linked Damascus and Madinah from 1908. Besides the station building, the site preserves a small defensive fort, a water tower and the remains of old railway carriages.'],
-      history: ['Built in the early 20th century under Ottoman rule, the railway cut the Damascus–Madinah pilgrim journey from weeks to days before repeated wartime sabotage during the First World War ended through service.'],
+      history: [
+        'The railway reached AlUla on 1 September 1907, and the first train went on to Madinah on 22 August 1908. AlUla had an engine shed when the line opened, but it was soon moved to Mada\'in Salih.',
+        'The buildings that remain are a two-storey station, a water tower with two tanks and a wind pump, and a fort for 25 men. They have not been restored. Across the road lie the remains of eight wagons. One is almost complete, and others are only frames half buried in the sand.',
+        'Built in the early 20th century under Ottoman rule, the railway cut the Damascus–Madinah pilgrim journey from weeks to days before repeated wartime sabotage during the First World War ended through service.',
+        'Today the station is part of AlManshiyah Plaza, with cafés, food stalls, shops and a children\'s play area. Art from Desert X AlUla was shown here in 2024.'
+      ],
       religious: ['The Hejaz Railway was built primarily to carry Hajj pilgrims, and this station served travellers on the AlUla leg of the journey.'],
       highlights: ['Station building', 'Small defensive fort', 'Historic water tower', 'Old railway carriage remains'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -2465,7 +2482,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.9892, 40.6411],
       tagline: 'A red sandstone mountain carved with prehistoric rock art and ancient scripts.',
       overview: ['Jabal Al-Uhayn, north-east of Al-Hinakiyah, is a red sandstone mountain noted for prehistoric petroglyphs depicting animals and human figures, alongside Thamudic inscriptions and early Islamic-era Arabic writing carved into the rock.'],
-      history: ['The layered inscriptions here, spanning from prehistoric rock art through the Thamudic script to early Arabic, record thousands of years of human presence in the area, making the mountain an open-air record of the region\'s changing cultures.'],
+      history: [
+        'The layered inscriptions here, spanning from prehistoric rock art through the Thamudic script to early Arabic, record thousands of years of human presence in the area, making the mountain an open-air record of the region\'s changing cultures.',
+        'The mountain is the main place for rock art around Al-Hinakiyah. Its drawings of people and animals are grouped with other Neolithic rock art of the Madinah region, which shows daily life, hunting and battles on camels. Writing in the South Arabian Musnad script was found in the Al-Hinakiyah area as well.'
+      ],
       religious: null,
       highlights: ['Prehistoric petroglyphs', 'Thamudic inscriptions', 'Early Islamic Arabic inscriptions'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -3923,7 +3943,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Wadi Al-Shathi preserves Thamudic-Safaitic rock inscriptions alongside a circular stone structure about 10 metres in diameter, typical of the prehistoric-to-pre-Islamic stone circles found across the Northern Borders desert.',
         'A short distance away, Huzum Al-Gharabah (Wadi Al-Gharabah) is a tributary valley with prehistoric stone circles, rock art depicting animals, and further Safaitic inscriptions extending into the Islamic period — together the two sites round out the picture of ancient desert life already visible at Wadi Arar and Wadi Badnah.'
       ],
-      history: ['These two sites form part of the same dense network of rock art and inscriptions documented across Arar\'s surrounding wadis, left by nomadic herding communities over several millennia, from prehistoric stone-circle builders through Thamudic and Safaitic script users into the early Islamic period.'],
+      history: [
+        'These two sites form part of the same dense network of rock art and inscriptions documented across Arar\'s surrounding wadis, left by nomadic herding communities over several millennia, from prehistoric stone-circle builders through Thamudic and Safaitic script users into the early Islamic period.',
+        'In Wadi Al-Shathi, archaeologists recorded two Safaitic inscriptions, three tribal marks, five animals and one human figure, all cut into black basalt. Another spot has five Safaitic and two Kufic inscriptions with seven tribal marks.',
+        'At Wadi Al-Gharabah a Safaitic inscription, drawings and marks were found on high ground that overlooks the valley. Stone circles filled with black rocks face it.'
+      ],
       religious: null,
       highlights: ['Thamudic-Safaitic inscriptions', '~10 m diameter stone circle (Wadi Al-Shathi)', 'Animal rock art (Huzum Al-Gharabah)'],
       hours: { summary: 'Daytime', details: [], note: 'Open desert sites, no facilities.' },
@@ -6771,7 +6795,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.6042, 42.0003],
       tagline: 'A hill in western Qassim, on the Qassim–Madinah highway corridor.',
       overview: ['Jabal Tamiyah is a hill in Uqlat As Suqur Governorate, western Al-Qassim Province, along the general corridor of the Qassim–Madinah highway. The hill carries ancient rock art depicting camels, wild goats and tribal markings.'],
-      history: ['Part of the low desert hill country of western Al-Qassim Province.'], religious: null,
+      history: [
+        'Saudipedia names Jabal Tamiyah among the main rock-art sites of Qassim. Most of the old writing in the region is Thamudic, and the drawings show hunting, war and social life.',
+        'The mountain is even better known for a legend. Tamiyah was once a mountain near Taif. One night, in a flash of lightning, she saw the handsome mountain Qatan far to the north and set out to live beside him. Her jealous cousin Shulayman shot her with an arrow, and she fell before she could reach him. The hole she left behind is called Maqla\' Tamiyah, the great Al-Waaba crater.',
+        'Geologists give another answer: the crater was made by a volcanic explosion, when hot magma met underground water. But the story lives on, and Prince Khaled Al-Faisal used it in a poem about a heart torn out by love.'
+      ], religious: null,
       highlights: ['Roadside desert hill', 'Ancient rock art: camels, wild goats, tribal marks'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -7526,7 +7554,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         '"Maqsoura" denotes a fortified family residence typical of wealthier Najdi households, combining living quarters with defensive walls; several survive in Al-Bukayriyah, named for the families who built them.',
-        'Al-Bukayriyah was still a very young town when Maqsourat Al-Rajhi was built. Sources place the founding of the town between 1180 and 1185 AH (about 1766–1771). It is named after Muhammad Al-Bukayri, who sold the land.',
+        'Al-Bukayriyah was still a very young town when Maqsourat Al-Rajhi was built. Sources place the founding of the town between 1180 and 1185 AH (about 1766–1771). It is named after Muhammad Al-Bukayri, who sold the land. One Saudipedia list dates the maqsoura to 1193 AH (1779), three years later than the date given above.',
         'Today Maqsourat Al-Rajhi and Maqsourat Al-Suwaylim are the most important remains of the old town. Part of the town wall also survives on the eastern side. It is more than 200 years old, had gates, and was built to protect the town from attack.',
         'The town gave its name to the Battle of Al-Bukayriyah in 1322 AH (1904), which King Abdulaziz fought while he was uniting Qassim with his state.'
       ],
@@ -8072,7 +8100,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.520656, 41.707739],
       tagline: 'A 200-year-old mud-brick neighbourhood with two private heritage museums.',
       overview: ['Lubdah is one of Hail city\'s oldest residential quarters, with mud-brick houses and narrow alleyways more than two centuries old. The quarter is also home to Ibn Layla Heritage Palace, a traditional mud palace, and the Laqeet Lil-Madhi Athar Museum, a local heritage museum.'],
-      history: ['The quarter\'s houses and lanes date back over 200 years, making it one of the older residential areas of historic Hail, alongside the Al-Mutlaq and Al-Salam districts.'],
+      history: [
+        'The quarter\'s houses and lanes date back over 200 years, making it one of the older residential areas of historic Hail, alongside the Al-Mutlaq and Al-Salam districts.',
+        'Rashid bin Layla Palace shows how a good house here was built. It covers 1,586 square metres and has two floors and a large courtyard with a small farm in it. Stone was used for the foundations and columns. The walls are mud brick, made in wooden moulds from mud, straw and small pebbles.',
+        'Roofs were made of tamarisk trunks and palm branches. The doors and windows are tamarisk wood painted in bright colours, and gypsum patterns and writing decorate the inside. The coffee room and its hearth are still there.'
+      ],
       religious: null,
       highlights: ['200+-year-old mud-brick houses and alleys', 'Ibn Layla Heritage Palace', 'Laqeet Lil-Madhi Athar Museum'],
       hours: { summary: 'Quarter open at all times; museum hours vary — check locally', details: [], note: '' },
@@ -8258,7 +8290,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [27.385833, 41.175556],
       tagline: 'Stone Age horsemen, prehistoric stone circles and a field of ancient burial cairns.',
       overview: ['Mawqaq Governorate preserves several Stone Age rock-art sites: Jabal Abraq Ghawth (carvings of horsemen and Thamudic inscriptions), Jabal Jarquq, 15 km west of Mawqaq town (eleven prehistoric stone cairns), and Jabal Hattalah, also spelled Ihtalah (prehistoric stone circles and carvings of spear-carrying horsemen).'],
-      history: ['The stone cairns at Jabal Jarquq and the circles at Jabal Hattalah are typical of the funerary and ritual stone structures found across this part of northern Arabia, often associated with prehistoric pastoralist communities that also left behind the region\'s rock art.'],
+      history: [
+        'The stone cairns at Jabal Jarquq and the circles at Jabal Hattalah are typical of the funerary and ritual stone structures found across this part of northern Arabia, often associated with prehistoric pastoralist communities that also left behind the region\'s rock art.',
+        'Two of these places appear in Saudipedia\'s account of prehistoric Hail: Ghawth, for its stone cairns, and Hattalah, for its rock carvings.',
+        'Later, before Islam, thousands of short texts were written on rocks across the province in Thamudic, Nabataean and Palmyrene. Many are prayers. In one, the writer says that he wishes to meet his friends or relatives again.'
+      ],
       religious: null,
       highlights: ['Jabal Abraq Ghawth (horsemen carvings)', 'Jabal Jarquq (11 stone cairns)', 'Jabal Hattalah/Ihtalah (stone circles)'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8370,7 +8406,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [26.7875, 41.3157],
       tagline: 'Eight ancient stone "mustatil" structures and prehistoric stone circles.',
       overview: ["Bada'i Al-Badiyah is an archaeological site in Al-Ghazalah Governorate with eight prehistoric stone mustatil structures — large rectangular stone monuments found across northern Arabia and generally dated to the Neolithic period — along with further stone circles."],
-      history: ['Mustatil structures, found at numerous sites across northern Saudi Arabia, are among the oldest known large-scale stone monuments in the Arabian Peninsula, generally attributed to Neolithic pastoralist communities and sometimes linked to ritual or funerary practices, though their exact purpose remains debated among archaeologists.'],
+      history: [
+        'Mustatil structures, found at numerous sites across northern Saudi Arabia, are among the oldest known large-scale stone monuments in the Arabian Peninsula, generally attributed to Neolithic pastoralist communities and sometimes linked to ritual or funerary practices, though their exact purpose remains debated among archaeologists.',
+        'Saudipedia mentions the stone circles of Bada\'i Al-Badiyah among the prehistoric remains of Hail Province. Most early settlement in the province belongs to the Mesolithic, the Neolithic and the Copper Age.',
+        'People of those times left other traces nearby. Scrapers, axes, borers and arrowheads of stone were found at Jabal Habashi and Jabal Arkan, stone cairns at Ghawth and carvings at Hattalah.'
+      ],
       religious: null,
       highlights: ['8 Neolithic mustatil stone structures', 'Prehistoric stone circles'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8401,7 +8441,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [16.7029, 42.1215],
       tagline: 'A private home-museum of Red Sea marine life and seafaring heritage.',
       overview: ['Zayla\'i Maritime Museum is a private museum on Farasan Island, housed in the home of its founder Zayla\'i Muhammad Dawood. It displays thousands of pieces of fish, shells and crustaceans alongside objects charting Jazan\'s seafaring and marine heritage, including the island\'s pearl-diving past.'],
-      history: ['One of several private heritage museums that have opened on Farasan Island in recent years.'], religious: null,
+      history: [
+        'The museum began as a hobby. Zayla\'i Al-Zayla\'i loved the sea, and in his free time he started to clean and preserve sea animals. In September 2021 he said that he had been doing it for 16 years, so he began around 2005.',
+        'After he retired, he gave it more time, and his wife helped him. Little by little people came to see the collection, first from Farasan, then from the rest of the Kingdom and from abroad.',
+        'By June 2023 the newspaper Al Eqtisadiah spoke of thousands of pieces from the Red Sea and more than 20 years of work. It wrote that the museum joins marine biology with the heritage of the Farasan people.'
+      ], religious: null,
       highlights: ['Marine biodiversity collection (fish, shells, crustaceans)', 'Seafaring and pearl-diving heritage'],
       hours: { summary: 'Check locally', details: [], note: '' },
       tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
@@ -8852,7 +8896,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.0535, 41.3737],
       tagline: 'A cluster of stone villages and forts north of Al-Bahah, including Al-Asada and Shabarqa.',
       overview: ['Bani Hasan Governorate, north of Al-Bahah city, holds a cluster of traditional stone heritage villages, including Al-Asada (about 30 km north of Al-Bahah), Shabarqa/Shabraqah (about 15 km north-west, on the Al-Bahah–Al-Mandaq tourist road), Al-Sughra (about 27 km north-west), Na\'ash and Awirah, alongside forts such as Al-Ayyinah Fort, a pyramidal structure roughly 40 km north of the city, and the historic well of Bir Al-Qalt.'],
-      history: ['Part of a wider network of traditional stone villages across Al-Bahah highlands.'], religious: null,
+      history: [
+        'Bani Hasan was a district centre until 2012, when it was raised to a governorate. It has more than 80 villages, spread between the high Sarawat and the Tihama.',
+        'Al-Ayyinah Fort is the best recorded monument in this group, although Saudipedia places it in Al-Qura Governorate. It has the form of a pyramid with a square base and is 11 m high. The base is 8 m wide and the top 6 m. The walls are made of cut stones of different sizes, fitted tightly together, and the inside is covered with a thick layer of mud.',
+        'Buildings around the fort have stones that stick out along the top of the front wall. They are called buruj and helped to protect the house.'
+      ], religious: null,
       highlights: ['Al-Asada, Shabarqa, Al-Sughra, Na\'ash and Awirah villages', 'Al-Ayyinah pyramidal fort', 'Bir Al-Qalt historic well', 'Traditional stone architecture'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -12959,6 +13007,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Like the better-known Al-Hulwah Castle, these smaller family palaces reflect the same Najdi tradition of fortified mud-brick residences, built by local leaders for protection and prestige before the growth of modern housing.',
+        'One fort of the governorate has a clear date. Imam Turki bin Abdullah, founder of the Second Saudi State, had a castle about 6 km south-west of the town. The mosque inside it was built in 1250 AH (1834) and is still called Al-Qal\'ah, "the castle" mosque.',
+        'People prayed there without a break, and Friday prayers were held in it until about 50 years ago. It is now part of the Prince Mohammed bin Salman project for historic mosques. The building dates of the family palaces listed here are not recorded in the sources we found.'
       ],
       religious: null,
       highlights: ['Qasr Nasr bin Mohammed Al-Talib', 'Qasr Sahood, among the governorate\'s oldest palace ruins', 'The old palace at Al-Sadr (Al-Qasr Al-Qadim bil-Sadr)'],
@@ -14661,7 +14711,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [19.8450, 41.5400],
       tagline: 'A group of defensive forts and watchtowers in Baljurashi Governorate.',
       overview: ['Al-Sahifa holds a cluster of historic defensive forts and watchtowers in Baljurashi Governorate, part of the "1,001 towers" of fortified architecture that once protected Al-Bahah\'s villages and farmland.'],
-      history: ['Built as part of the wider qasaba watchtower tradition found across Al-Bahah Province.'],
+      history: [
+        'Saudipedia names the forts of Al-Sahifa in Baljurashi among the best-known forts of Al-Bahah Province. The province has about 200 forts and castles, and the oldest are about 600 years old.',
+        'Forts of this kind are 20 to 25 m high with three or four main storeys. A person climbed up on steps that look like shelves. The top edge has a frame of long stones called duqun, with a wall about 1.5 m high above it, decorated with white quartz.',
+        'Inside were small rooms and a tank that filled with rainwater, so people could stay there in times of danger. The building date of the Al-Sahifa forts themselves is not given.'
+      ],
       religious: null,
       highlights: ['Multiple defensive forts', 'Watchtowers'],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'Some structures are in ruins — view from a safe distance.' },
@@ -14675,7 +14729,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.8392, 41.5465],
       tagline: 'An old village, mosque and traditional souq south of Baljurashi.',
       overview: ['Hazna Village, south of Baljurashi, combines an old stone settlement with an historic mosque and the traditional Souq Ibn Alwaleed, giving a fuller picture of a working highland village than a single monument alone — homes, place of worship and marketplace together.'],
-      history: ['The three elements — village, mosque and souq — developed together as the working core of the settlement, a pattern repeated in several of Al-Bahah\'s older villages.'],
+      history: [
+        'The three elements — village, mosque and souq — developed together as the working core of the settlement, a pattern repeated in several of Al-Bahah\'s older villages.',
+        'Hazna is also known for its forts. Saudipedia lists "the forts of Hazna village in Bani Kabir" among the notable forts of Al-Bahah Province.',
+        'In such villages there were two kinds of fort. High ones guarded people and gave a view of every approach. The main ones in the middle of a village, at least 12 m high, held food and supplies. Small stores, only about 4 m high, protected the harvest from rain, birds, animals and insects.'
+      ],
       religious: ['The old mosque remains associated with the village; non-Muslim visitors should view respectfully from outside prayer times.'],
       highlights: ['Old stone village', 'Historic mosque', 'Traditional Souq Ibn Alwaleed'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -15045,7 +15103,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.2505, 41.3577],
       tagline: 'A Stone Age archaeological find-spot in Al-Qura Governorate.',
       overview: ['This site in Al-Qura Governorate preserves prehistoric archaeological remains, with Stone Age-era finds that push the governorate\'s documented history back well before its later Islamic-era villages and forts.'],
-      history: ['Represents a much older layer of human presence in the area than the governorate\'s standing heritage villages and castles, extending its documented history into prehistory.'],
+      history: [
+        'The Al-Qura site goes back to the third millennium BC, so it is more than 4,000 years old. It is one of three main prehistoric sites that Saudipedia lists for Al-Bahah Province.',
+        'Two things were found here: rock drawings of different animals, and the remains of buildings made up of units of different sizes.',
+        'The other two sites help to complete the picture. At Bani Kabir there are granite cairns, stone tools and carvings from about 2000 BC. At Abu Al-Husayn plateau there is a carved granite rock with stone circles of different sizes near it.'
+      ],
       religious: null,
       highlights: ['Prehistoric archaeological finds'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -15059,7 +15121,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.308616, 41.401294],
       tagline: 'A group of smaller traditional stone villages across Al-Qura Governorate.',
       overview: ['Al-Qura Governorate holds several smaller traditional stone villages beyond its more prominent heritage sites: Al-Hukman and Al-Jihad are old hillside settlements; Al-Ghatameya is a further stone village in the governorate\'s higher ground; Al-Mahawiyah preserves traditional stone housing; and Ma\'shuqah ("the beloved") is an old agricultural village, its name suggesting a long-held local fondness for the place.'],
-      history: ['Each follows the same highland stone-village pattern seen across Al-Qura Governorate, without individually documented histories of their own.'],
+      history: [
+        'Each follows the same highland stone-village pattern seen across Al-Qura Governorate, without individually documented histories of their own.',
+        'Ma\'shuqah is the oldest name in this group that we can trace. Archaeologists list the "ruins of Ma\'shuqah" among the fortified villages of the Islamic period in Al-Bahah. It is a group of ruins, and each one is the remains of a whole village. A foundation inscription was also recorded there.',
+        'Fortified villages like these stood on plateaus, slopes and valley edges. They had narrow lanes, houses built wall to wall, and an open space in the middle where people met. Old pilgrim and trade roads from southern Arabia crossed the province.'
+      ],
       religious: null,
       highlights: ['Al-Hukman and Al-Jihad villages', 'Al-Ghatameya and Al-Mahawiyah settlements', 'Ma\'shuqah agricultural village'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -15160,7 +15226,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [19.5944, 41.5201],
       tagline: 'An old fortified stone village on a hillside in Ghamid Al-Zinad Governorate.',
       overview: ['Al-Zinad is an ancient archaeological village built on a hillside in Ghamid Al-Zinad Governorate, with old stone fortifications and houses typical of the defensive hill-village pattern seen throughout Al-Bahah Province.'],
-      history: ['Reflects the long-standing highland tradition of fortified hillside settlement, built to combine farmland access with defensible high ground.'],
+      history: [
+        'Al-Zinad is more than 150 years old. Saudipedia includes it in a short list of five heritage villages of Al-Bahah Province, together with the famous Dhi Ayn.',
+        'It was built of stone in the style of southern Arabia. The houses stand on a hill and have between one and three storeys.',
+        'Reflects the long-standing highland tradition of fortified hillside settlement, built to combine farmland access with defensible high ground.'
+      ],
       religious: null,
       highlights: ['Hillside archaeological village', 'Old stone fortifications'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -15235,7 +15305,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.2027, 41.0751],
       tagline: 'A chain of historic defensive forts across Al-Hujrah Governorate.',
       overview: ['Al-Hujrah Governorate carries an unusually dense chain of historic stone forts — Al-Ahad, Uqayrib, Al-Qahb, Qahr and Qarn Al-Bir (the latter beside a historic well) — each a small watch-fort guarding its own stretch of the governorate\'s farmland and approach routes, together forming one of Al-Bahah\'s most concentrated fort clusters.'],
-      history: ['Reflects the intensity of the qasaba watchtower-and-fort tradition in this part of Al-Bahah Province, where defensible high ground was used wherever available.'],
+      history: [
+        'Reflects the intensity of the qasaba watchtower-and-fort tradition in this part of Al-Bahah Province, where defensible high ground was used wherever available.',
+        'Al-Hujrah is the least populated governorate of Al-Bahah, with about 12,000 people in 2022, but it has well over a hundred small villages. They lie in mountains, valleys and flat land that opens towards the Red Sea coast.',
+        'Across the province a fort was a safe place in times of attack. It was also used to store crops and tools, and its high roof was used to watch the stars and choose the right time for planting. No building dates are recorded for these five forts in the sources we found.'
+      ],
       religious: null,
       highlights: ['Al-Ahad Fort', 'Uqayrib Fort', 'Al-Qahb and Qahr Forts', 'Qarn Al-Bir Fort and well'],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'Many structures are in ruins — view from a safe distance.' },
@@ -15432,7 +15506,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'None of these stations is individually a major visitor site, but together they form a continuous trail of the railway\'s engineering along one of its most remote stretches.'
       ],
       history: [
-        'All were built as part of the same 1906–1908 Ottoman construction programme that extended the line from Damascus towards Madinah, each station placed at a roughly consistent interval to allow trains to take on water and fuel.'
+        'All were built as part of the same 1906–1908 Ottoman construction programme that extended the line from Damascus towards Madinah, each station placed at a roughly consistent interval to allow trains to take on water and fuel.',
+        'Halat Ammar saw one of the last fights of the railway war. T. E. Lawrence attacked the line in this area on 19 September 1917. On 28 June 1918 a party of the Bani Atiyah tribe blew up a German-built engine, number 110, near the station. The engine was later cut up for scrap.',
+        'Al-Dar Al-Hamra, further south, is remembered for another reason. It had a fort for 25 men, and the highest point of the whole line, at 1,150 or 1,200 m depending on the source, lies close to it. Distances along the line also differ a little from one source to another.'
       ],
       religious: [
         'Built to serve Hajj pilgrims travelling by rail to the Hijaz, continuing the purpose of the older caravan road the railway replaced.'
@@ -16981,7 +17057,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4950, 44.1150],
       tagline: 'A five-storey Najrani mud tower-house and a neighbouring historic palace in the Al-Faisaliyah area.',
       overview: ['Qasr Khuweiran, also known as Darb Khuweiran, is a traditional five-storey Najrani mud tower-house in the Al-Faisaliyah area, built in the tall, narrow style used by extended families to maximise defensible space on a small footprint. Qasr Abu Saq Kuhailan, nearby, is another well-preserved example of Najran\'s traditional mud palace architecture.'],
-      history: ['Both buildings belong to the same tradition of multi-storey mud construction that let Najrani families build upward rather than outward within crowded old quarters, a response to limited farmland and the need for defence.'],
+      history: [
+        'Both buildings belong to the same tradition of multi-storey mud construction that let Najrani families build upward rather than outward within crowded old quarters, a response to limited farmland and the need for defence.',
+        'In Najran a tall mud house of this kind is called a darb. Saudipedia presents Qasr Khuweiran as a model of the type. Its owners restored it completely, so that it could show visitors the heritage building style of Najran.',
+        'Other mud palaces help to date the tradition. Al-Aan Palace, on top of a hill, was built in 1100 AH (1689) and has four storeys. We found no building date for Khuweiran or Abu Saq.'
+      ],
       religious: null,
       highlights: ['Five-storey mud tower-house', 'Al-Faisaliyah quarter', 'Traditional Najrani palace architecture'],
       hours: { summary: 'Exterior viewable in daylight hours', details: [], note: 'Privately owned — view respectfully from outside.' },
@@ -17009,7 +17089,12 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.489285, 44.082041],
       tagline: 'A Najran valley carrying early Islamic and Kufic inscriptions.',
       overview: ['Sha\'b Barran is a valley (sha\'b) near Najran bearing early Islamic-era and Kufic script inscriptions carved into its rock faces, part of the dense web of inscription sites that surrounds the city alongside the much larger Hima cultural landscape.'],
-      history: ['The early Kufic inscriptions here are consistent with the spread of Islam through the Najran valley in the first Islamic centuries, adding to the record of literacy and travel along the region\'s routes.'],
+      history: [
+        'The early Kufic inscriptions here are consistent with the spread of Islam through the Najran valley in the first Islamic centuries, adding to the record of literacy and travel along the region\'s routes.',
+        'Saudipedia lists Sha\'b Barran with places such as Al-Ukhdud, Jabal Al-Musammah, Hubuna and Hima, where many Arabic texts in Kufic script from the early Islamic period were found.',
+        'Two texts at Sha\'b Barran do have a date, and they are much later: 1171 AH and 1180 AH (about 1757 to 1767). So people were still writing on these rocks more than a thousand years after the first Kufic texts of the region.',
+        'Most of the other texts of this group carry no date. The writers left their names, a prayer, or a verse of the Quran on the rock.'
+      ],
       religious: null,
       highlights: ['Early Islamic Kufic inscriptions', 'Valley rock faces'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -17051,7 +17136,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.470077, 44.220421],
       tagline: 'Four Najran-area rock faces carrying pre-Islamic and early Kufic inscriptions.',
       overview: ['Al-Dharwa, Al-Markab, Qarn Al-Za\'faran and Al-Khalqah are four separate rock-inscription sites around Najran, each preserving a mix of pre-Islamic South Arabian script and early Islamic Kufic writing, part of the valley\'s unusually dense concentration of ancient texts.'],
-      history: ['Together these sites extend the inscriptional record of the Najran valley beyond the better-known Al-Ukhdood and Hima sites, documenting continuous literacy and travel through the area across the pre-Islamic to early Islamic transition.'],
+      history: [
+        'Together these sites extend the inscriptional record of the Najran valley beyond the better-known Al-Ukhdood and Hima sites, documenting continuous literacy and travel through the area across the pre-Islamic to early Islamic transition.',
+        'Al-Markab, east of Najran, and Jabal Al-Dharwa, in the Saqam area south of Wadi Najran, are both listed among the places with early Islamic Kufic inscriptions. Most of these texts have no date. They give people\'s names, prayers and verses of the Quran.',
+        'There is a reason for so much writing. Najran was a station on the trade road to the north-east and north-west of Arabia. Many Sabaean and Thamudic inscriptions and rock drawings line the way from Najran towards the wells of Hima.'
+      ],
       religious: null,
       highlights: ['Pre-Islamic South Arabian inscriptions', 'Early Islamic Kufic script', 'Four separate rock faces'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -17707,7 +17796,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [31.3864, 37.6239],
       tagline: 'A 1st-century-BCE Nabataean palace with early Arabic inscriptions, alongside two related historic structures.',
       overview: ['Ithra Castle, also known as Qasr Al-Mudhahin, is a stone palace in the village of Ithra dating to around the 1st century BCE, carrying early Arabic inscriptions among its Nabataean-era stonework. In the same village stands Al-Raslaniya Palace, another historic stone structure, and to the south lie the ruins of Qasr Umm Qusayr, a black-basalt structure whose remains mark a further Nabataean-era settlement point along this stretch of Wadi al-Sirhan.'],
-      history: ['Ithra\'s 1st-century-BCE dating and its early Arabic inscriptions place it among the more linguistically significant Nabataean-era sites in Al-Jawf, contributing evidence to the study of how Arabic script developed within and alongside the Nabataean Aramaic-script tradition. Al-Raslaniya Palace and Qasr Umm Qusayr, both in the immediate vicinity, round out a small cluster of related Nabataean settlement remains south of Ithra, suggesting a wider zone of activity along this part of the Wadi al-Sirhan corridor rather than a single isolated site.'],
+      history: [
+        'Ithra Castle is a square of 30 by 30 metres, built of polished black basalt. Scholars think it is Nabataean because the building style and the basalt blocks are like those of other Nabataean buildings.',
+        'Look above the north gate. The lintel is a single stone with a raised crescent on it. Over it is another stone with four lines in Kufic Arabic, thought to be from the Umayyad period. This shows that people used the palace again in Islamic times.',
+        'Ithra also has older art. One rock drawing shows a person with long hair and arms stretched out. Al-Raslaniya Palace and Qasr Umm Qusayr stand near the same village.'
+      ],
       religious: null,
       highlights: ['Ithra Castle: 1st-century-BCE Nabataean palace with early Arabic inscriptions', 'Al-Raslaniya Palace, same village', 'Qasr Umm Qusayr ruins to the south'],
       hours: { summary: 'Daytime', details: [], note: '' },
