@@ -5010,27 +5010,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://commons.wikimedia.org/wiki/File:Baha-old-architecture.jpg"
   }
  ],
- "riyadh-season-pop-ups": [
+ "boulevard-world": [
   {
-   "src": "assets/photos/riyadh-season-pop-ups/1.jpg",
-   "thumb": "assets/photos/riyadh-season-pop-ups/1-sm.jpg",
+   "src": "assets/photos/boulevard-world/1.jpg",
+   "thumb": "assets/photos/boulevard-world/1-sm.jpg",
    "credit": "Saudi Press Agency (SPA)",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Boulevard_World_in_Riyadh_(2023).jpg"
   },
   {
-   "src": "assets/photos/riyadh-season-pop-ups/2.jpg",
-   "thumb": "assets/photos/riyadh-season-pop-ups/2-sm.jpg",
+   "src": "assets/photos/boulevard-world/2.jpg",
+   "thumb": "assets/photos/boulevard-world/2-sm.jpg",
    "credit": "Hamza A. Durrani",
    "license": "CC BY 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_Boulevard_World.jpg"
-  },
-  {
-   "src": "assets/photos/riyadh-season-pop-ups/3.jpg",
-   "thumb": "assets/photos/riyadh-season-pop-ups/3-sm.jpg",
-   "credit": "Humanized",
-   "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Boulevard_Riyadh_City.jpg"
   }
  ],
  "sadus": [
