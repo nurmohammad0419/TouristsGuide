@@ -11850,23 +11850,26 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Check which attractions are open on your date before travelling.', 'Check age and height limits before booking.']
     },
     {
-      id: 'kingdom-arena', name: 'Kingdom Arena', nativeName: 'كينغدوم أرينا',
+      id: 'kingdom-arena', name: 'Kingdom Arena', nativeName: 'المملكة أرينا',
       region: 'riyadh', city: 'Riyadh', categories: ['modern'],
       coords: [24.7789, 46.6059], wiki: 'https://en.wikipedia.org/wiki/Kingdom_Arena',
+      seoTitle: 'Kingdom Arena Riyadh: Tickets, Capacity & Location',
+      seoDescription: 'Home of Al-Hilal and of Riyadh\'s big boxing and WWE nights: seating capacity, where to buy tickets, nearest metro and how to reach it beside Boulevard City.',
       tagline: 'Riyadh\'s big indoor arena for world-title boxing and major concerts.',
       overview: [
-        'Kingdom Arena is a fully covered multipurpose venue in Hittin, built to host football, basketball, boxing and large concerts under one roof. It holds Guinness World Records for the largest fully covered stadium by surface area.',
-        'It opened with a string of headline boxing cards — including Fury vs Ngannou and Fury vs Usyk — and now also serves as a football venue and concert hall during Riyadh Season.'
+        'Kingdom Arena is a fully covered multipurpose venue in Hittin, built to host football, basketball, boxing and large concerts under one roof. It holds two Guinness World Records, awarded in February 2024: the largest covered football stadium by area (37,991 m²) and the highest capacity of any indoor covered stadium.',
+        'It is the home ground of Al-Hilal, one of Saudi Arabia\'s biggest football clubs. Published seating figures range from about 26,000 for football to 30,000. The arena was first called Boulevard Hall, and many people still know it by that name.',
+        'It opened with a string of headline boxing cards — including Fury vs Ngannou and Fury vs Usyk — and hosted WWE Night of Champions in 2025 and 2026. During Riyadh Season it is also a concert hall.'
       ],
       history: [
         'Built as part of the push to bring major global sport and entertainment events to Saudi Arabia, the arena opened in 2023 and quickly became the country\'s leading indoor venue for world-title boxing.',
         'On 28 October 2023 Tyson Fury and Francis Ngannou fought here, and the evening opened that year\'s Riyadh Season. Other great evenings followed: a tennis tournament with Novak Djokovic and Carlos Alcaraz in December 2023, and on 18 May 2024 the fight between Tyson Fury and Oleksandr Usyk.'
       ],
       religious: null,
-      highlights: ['World-title boxing cards', 'Football and basketball fixtures', 'Major international concerts', 'Fully covered indoor seating', 'Beside Boulevard City during Riyadh Season'],
+      highlights: ['World-title boxing cards', 'Al-Hilal home matches', 'Major international concerts', 'Fully covered indoor seating', 'Beside Boulevard City during Riyadh Season'],
       hours: { summary: 'Open on event days only', details: [], note: 'There is no general sightseeing access — check the event calendar.' },
-      tickets: { required: true, price: 'Varies greatly by event', how: ['Buy tickets for specific events through the official ticketing platform.'], links: [{ label: 'Webook – tickets', url: 'https://webook.com' }] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Hittin district, beside Boulevard City.', transport: 'Taxi or ride-hailing; expect heavy traffic on event nights.' },
+      tickets: { required: true, price: 'Varies greatly by event', how: ['Buy tickets for specific events through the official ticketing platform.', 'For football, check Al-Hilal\'s official channels for the match you want.'], links: [{ label: 'Webook – tickets', url: 'https://webook.com' }] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Hittin district, beside Boulevard City.', transport: 'KAFD metro station is about 4 km away; take a taxi or ride-hailing car for the last part. Expect heavy traffic on event nights.' },
       bestTime: 'Whenever a major event is scheduled', duration: '3–4 hours for an event',
       dress: 'Casual, as the event requires.',
       tips: ['Check the calendar well ahead — big fights and concerts sell out fast.', 'Combine with Boulevard City if an event falls during Riyadh Season.', 'Book parking or a ride-hailing pickup point in advance for a quick exit.']

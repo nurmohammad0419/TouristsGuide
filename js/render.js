@@ -78,6 +78,7 @@
   }
   // Spot: the tagline, then whole sentences of the first overview paragraph, then the location, while they fit.
   function spotMeta(data, s, r, sep) {
+    if (s.seoDescription) return s.seoDescription;
     // A first overview paragraph that already fits (70–160 characters) stays as it was.
     // (A page whose long text is not translated yet uses only its translated tagline and place.)
     const ov0 = s.partial ? '' : String((s.overview && s.overview[0]) || '').trim();
@@ -100,6 +101,7 @@
   const KEEP_FULL_TITLE = new Set(['al-bad-settlement-ruins', 'al-wajh-pre-islamic-coastal-ruins', 'ancient-dams-of-khaybar']);
   const COLLECTIVE = /\b(Villages|Forts|Palaces|Museums|Stations|Houses|Wells|Springs|Mosques|Dams|Mounds|Sites|Zones|Landmarks|Ruins|Inscriptions)\b/;
   function spotTitle(data, s) {
+    if (s.seoTitle) return s.seoTitle; // written by hand for pages people already search for
     const brand = (n) => `${n} — GoSpotGuide`;
     const withCountry = (n) => `${n} — ${data.name} — GoSpotGuide`;
     if (withCountry(s.name).length <= TITLE_MAX) return withCountry(s.name);

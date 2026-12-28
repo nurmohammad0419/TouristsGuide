@@ -1187,10 +1187,13 @@ TG.registerCountry('turkey', 'en', {
       id: 'olympos-chimaera', name: 'Olympos & the Chimaera Flames', nativeName: 'Olympos ve Yanartaş',
       region: 'mediterranean', city: 'Kumluca, Antalya', categories: ['archaeology', 'nature', 'coast'],
       coords: [36.4514, 30.4703], wiki: 'https://en.wikipedia.org/wiki/Mount_Chimaera',
+      seoTitle: 'Mount Chimaera (Yanartaş): How to See the Eternal Flames',
+      seoDescription: 'Natural flames have burned from bare rock above Çıralı for 2,500 years. When to go, the 30–40 minute walk up, fees, what to bring, and Olympos nearby.',
       tagline: 'Ruins lost in a jungle, and a mountainside that has burned for 2,500 years.',
       overview: [
-        'Olympos is a Lycian city swallowed by forest: tombs, a theatre and a temple gate among fig trees and oleander along a stream that reaches a pebble beach. The valley is known for its treehouse hostels.',
-        'A short drive north at Çıralı, a 30-minute uphill walk leads to Yanartaş, where natural methane seeping from the rock burns in dozens of small permanent flames.'
+        'Mount Chimaera, called Yanartaş ("burning stone") in Turkish, is a rocky hillside above the village of Çıralı where flames rise straight out of the ground, day and night. The gas is mostly methane, with some hydrogen, and it keeps at least 20 large flames alight.',
+        'The walk up from the ticket gate is about 1 km on a rocky, stepped path and takes 30–40 minutes. Just below the flames are the ruins of a temple of Hephaestus, the Greek god of fire.',
+        'Olympos is a Lycian city swallowed by forest: tombs, a theatre and a temple gate among fig trees and oleander along a stream that reaches a pebble beach. The valley is known for its treehouse hostels.'
       ],
       history: [
         'Olympos joined the Lycian League in the 2nd century BCE, was later a pirate base, and finally a Roman and Byzantine town abandoned after medieval raids.',
@@ -1198,8 +1201,8 @@ TG.registerCountry('turkey', 'en', {
       ],
       religious: null,
       highlights: ['The eternal flames of Yanartaş', 'Olympos ruins in the forest', 'Çıralı beach and turtle nests', 'Treehouse accommodation', 'The Lycian Way passes through'],
-      hours: { summary: 'Olympos site daytime hours; Yanartaş open day and night', details: ['The flames are best seen after dark', 'The path up is rough and unlit — bring a torch'], note: 'Flame activity varies; some vents go out and others appear.' },
-      tickets: { required: true, price: 'Small fees for Olympos and for Yanartaş', how: ['Pay at each gate. The Olympos ticket is usually valid for several days.'], links: [] },
+      hours: { summary: 'Olympos site daytime hours; Yanartaş open day and night', details: ['The flames are best seen after dark', 'The path up is rough and unlit — bring a torch', 'Some guides give 22:00 as the last entry, so ask in Çıralı before a late visit'], note: 'Flame activity varies; some vents go out and others appear. The flames are usually stronger in winter.' },
+      tickets: { required: true, price: 'Small fees for Olympos and for Yanartaş', how: ['Pay at each gate. The Olympos ticket is usually valid for several days.', 'Guides gave the Yanartaş fee as about 190 TL in 2025; it changes often. The Museum Pass is not valid there.'], links: [] },
       gettingThere: { airport: 'Antalya (AYT), about 85 km', road: 'Signposted off the D400; the descent to Olympos and Çıralı is steep and narrow.', transport: 'Buses on the Antalya–Kaş route drop at the junction; minibuses run down to the valleys.' },
       bestTime: 'April – June and September – October', duration: '1–2 days',
       dress: 'Walking shoes and a head torch for the flames; swimwear for the beach.',
