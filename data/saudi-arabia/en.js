@@ -1588,7 +1588,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Jabal Al-Safinah ("Ship Mountain") is a sandstone formation in the Hisma Desert, about 80 km west of Tabuk city, eroded by wind and water into a shape resembling a ship anchored on the sand. Tour operators also list it as "Ship Rock" (صخرة السفينة) in the Bajdah Desert.',
         'Its rock faces carry a dense layer of ancient writing: Thamudic inscriptions dating back more than 2,600 years, pre-Islamic Arabic writings, and early Islamic-era inscriptions in the Madani and early Kufic scripts (undotted, dating to the first century of the Hijra). The site also carries Hismaic-script inscriptions — a dialect connected letter-by-letter in a style similar to Nabataean and resembling the Safaitic script — and is cited as one of the first places where early Arabic inscriptions were discovered.'
       ],
-      history: ['Part of the wider Hisma Desert/Jibal Hisma range, a corridor long used by Thamudic, Nabataean and early Arab travellers; its inscriptions span millennia of use before and after the rise of Islam.'],
+      history: [
+        'Caravans crossed the Hisma Desert for thousands of years on their way in and out of Arabia, and this rock was one of the places where people stopped and wrote. The oldest texts, in Thamudic script, are more than 2,600 years old. Nabataeans and other Arab tribes also settled in Hisma and left their own inscriptions on its rocks.',
+        'After Islam the writing went on, now in early Arabic script without dots. One man asks God to forgive Mohammed bin Ibrahim bin Nafi\', and his text is dated 738. Another, Umar bin Suwayd, left a piece of advice: whoever has knowledge should use it to benefit others.'
+      ],
       religious: null,
       highlights: ['Ship-shaped sandstone formation', 'Thamudic inscriptions over 2,600 years old', 'Early Kufic and Madani-script Islamic-era inscriptions', 'Hismaic rock writing'],
       hours: { summary: 'Open at all times — remote desert site', details: [], note: 'No facilities on site; a 4x4 and local guide are recommended.' },
@@ -2268,7 +2271,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Founded by local collector Salem Al-Hajuri, Radhwa Museum displays roughly 100,000 historic artefacts across six exhibition halls, including old coins, weapons, manuscripts and maritime equipment, documenting the heritage and culture of Yanbu and the wider Hejaz region.',
         'It sits in the Al-Sour historic district, within easy walking distance of the Al-Sour Historic District Visitor Center and Souq Al-Lail.'
       ],
-      history: ['The museum grew from one collector\'s decades of gathering everyday objects, documents and maritime tools from Yanbu\'s fishing and trading past, and now serves as one of the city\'s main repositories of local heritage.'],
+      history: [
+        'The museum began in a family home. Salem Al-Hajuri had loved books, magazines and stamps since he was a boy, a habit he took from his father. Over about 30 years he gathered old things of every kind, and in the end he turned his own house into a museum.',
+        'There are now about 100,000 pieces. The coins run from Roman times and the first Islamic states to the latest Saudi issue. The sea has its own section, with fishing tools, shells and preserved Red Sea fish. Another section tells of the meeting between King Abdulaziz and King Farouk of Egypt.'
+      ],
       religious: null,
       highlights: ['Six themed exhibition halls', 'Historic coins and manuscripts', 'Maritime equipment', 'Walking distance from Al-Sour district'],
       hours: { summary: 'Typically mornings and evenings; closed for midday prayer', details: [], note: 'Hours can vary — confirm locally before visiting.' },
@@ -2364,7 +2370,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Sufaynah is a historic village known since pre-Islamic times, traditionally associated with the celebrated Arab poet Al-Khansa and the Bani Sulaym tribe, and it was a major oasis stop on the Darb Zubaydah pilgrim road between Iraq and Makkah.',
         'At its centre stands Qasr Sufaynah, also called Al-Khansa Palace, a historic fort built of mud brick and basalt stone, surrounded by ancient wells and watchtowers that once guarded the oasis and the pilgrim road.'
       ],
-      history: ['Sufaynah\'s long-standing importance as a tribal centre and Darb Zubaydah station made it one of the more substantial stops on the Abbasid-era pilgrim route, with its fortified palace and watchtowers reflecting the need to protect travellers and water sources along the road.'],
+      history: [
+        'The village has kept its name since before Islam. It was the home of Al-Khansa, one of the greatest Arab poets, whose full name was Tumadir bint Amr of the tribe of Sulaym. She is remembered for the poems she wrote after the deaths of her brothers Sakhr and Muawiyah, and in them she names Sufaynah more than once.',
+        'Later the pilgrims of Darb Zubaydah, on the way from Kufa to Makkah, stopped here for fresh water. Watchtowers were built right over some of the wells to guard them. The village palace has a base of black basalt about a metre high, then walls of mud brick, and a roof of tamarisk trunks and palm branches. Between 50 and 60 old houses are still there, inside a wall that also stands.'
+      ],
       religious: ['As a Darb Zubaydah station, Sufaynah hosted generations of Hajj pilgrims travelling the Kufa–Makkah road.'],
       highlights: ['Qasr Sufaynah (Al-Khansa Palace)', 'Ancient wells', 'Watchtowers', 'Darb Zubaydah heritage route'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -3047,7 +3056,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.3078, 50.2319], wiki: 'https://en.wikipedia.org/wiki/Khobar',
       tagline: 'Seafront promenade with the iconic Khobar Water Tower.',
       overview: ['Khobar\'s corniche is a long seaside promenade with parks, cafés, fishing spots and playgrounds. The landmark Khobar Water Tower — 90 m tall and standing on an artificial island north of the corniche — rises at its edge, with an observation deck and restaurant offering views over the city and the Gulf.'],
-      history: ['Khobar grew from a small fishing village into a modern city after oil was discovered nearby in 1938.'],
+      history: [
+        'Khobar grew from a small fishing village into a modern city after oil was discovered nearby in 1938.',
+        'The seafront of today is much newer. The first kilometre of the rebuilt northern corniche opened in 2017, with a walkway, a bicycle path and about 1,500 trees. Its third phase, about 138,000 square metres, opened on 30 December 2021. In the south, work finished in 2022 on the first of two phases, with more green space and a promenade beside the water. The whole corniche is now about 12 km long.'
+      ],
       religious: null,
       highlights: ['Water Tower', 'Sunset walks', 'Seafood restaurants'],
       hours: { summary: 'Corniche open at all times', details: [], note: 'Water Tower opening hours vary.' },
@@ -3721,7 +3733,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Lil-Madi Athar is a large private heritage museum in Rafha holding more than 10,000 artifacts spanning daily life, trade and transport in the Northern Borders region — from coins and household tools to vintage automobiles, assembled over years by a local collector.',
         'Rafha\'s other notable private collection, Al-Jawhara Heritage Museum, focuses more narrowly on old coins, historic maps and items of traditional Arab hospitality such as coffee-serving sets; together the two museums give visitors a sense of the private heritage-collecting tradition common across the Northern Borders\' small towns.'
       ],
-      history: ["Private heritage museums like Lil-Madi Athar reflect a strong local tradition across the Northern Borders Province of individual collectors preserving everyday objects, vehicles and tools from the region\u2019s Tapline-era and pre-oil past before they could be lost."],
+      history: [
+        'Sayyah Al-Shammari started collecting rare things as a child. When his collection of vanishing tools and household goods had grown very large, he decided to share it, and the museum opened in 2014. Visitors enter free, and school groups are especially welcome.',
+        'One of its best pieces is the maqsar, a domed wooden litter covered in woven wool. It was tied on a camel to carry a bride to her wedding, or to shelter old people and children on long journeys. The museum has also taken part in the Darb Zubaydah winter festival in the old village of Linah, in 2023 and 2024.'
+      ],
       religious: null,
       highlights: ['10,000+ cataloged artifacts', 'Vintage car collection', 'Al-Jawhara Heritage Museum (coins, maps, hospitality items) as a nearby second stop'],
       hours: { summary: 'By arrangement — private museum', details: [], note: 'Call ahead or ask locally for visiting hours.' },
@@ -3777,7 +3792,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Established in 2007, the Northern Borders Regional Museum is the official government museum for the province, displaying artifacts that trace human presence in the region from the prehistoric Stone Age through the Thamudic and Safaitic inscription periods to the Islamic era, including finds from the many rock-art and rock-circle sites scattered across Wadi Arar and Wadi Badnah.',
         'The museum gives visitors essential context for the open-air archaeological sites around Arar — the stone circles, tombs and inscriptions are easier to appreciate once seen alongside the museum\'s interpretive displays and recovered artifacts.'
       ],
-      history: ["Regional government museums such as this one were established across Saudi Arabia\u2019s provinces from the 2000s onward as part of a national effort to formally document and display each region\u2019s archaeological and cultural heritage, moving artifacts that had often been in private hands into accessible public collections."],
+      history: [
+        'The government founded the museum in Arar in 2007 to protect and record the antiquities of the province. Its six halls follow time in order. The first shows the land itself, its rocks and its main archaeological sites. The next has stone tools and rock inscriptions from before Islam.',
+        'The Islamic hall presents the stations of Darb Zubaydah, the pilgrim road from Iraq, that lie inside this province. After it come the story of the three Saudi states, the first schools of the region, and a hall of folk life with clothes, weapons, lamps and palm-leaf work.'
+      ],
       religious: null,
       highlights: ['Prehistoric stone tools', 'Safaitic and Thamudic inscriptions', 'Islamic-era artifacts'],
       hours: { summary: 'Government museum hours, typically daytime except Fridays', details: [], note: 'Check locally for current hours.' },
@@ -3960,7 +3978,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [31.53524, 38.30833],
       tagline: 'A twin-peaked mountain with prehistoric stone tools and early human settlement traces.',
       overview: ['Jabal Aqran, also called Jabal Duqrah, is a distinctive twin-peaked mountain near Qasr Duqrah that has yielded prehistoric stone tools and other evidence of early human settlement, adding a Stone Age layer to a landscape otherwise dominated by the nearby Roman/Ghassanid-Umayyad fort.'],
-      history: ['Finds of worked stone tools at sites like Jabal Aqran across northern Arabia are part of a wider pattern of Paleolithic and Neolithic human presence that long predates the historic Darb Zubaydah and Ghassanid-era remains found elsewhere in the province.'],
+      history: [
+        'The name describes the mountain: its top is split in two, like a pair of horns. Its other name, Duqrah, comes from the ruined palace nearby. People were here long before that palace. Heritage Commission digs found traces from the Stone Ages, and stone circles with stone tools lie around the site.',
+        'The palace is a square of large, carefully laid volcanic blocks. Inside are a courtyard with a round well and seven rooms along the western wall. Early studies say it was built before Islam and stayed in use into Umayyad times. Rainwater gathers north of it in a large lake.'
+      ],
       religious: null,
       highlights: ['Twin-peaked mountain landmark', 'Prehistoric stone tools'],
       hours: { summary: 'Daytime', details: [], note: 'Open desert/mountain terrain.' },
@@ -5113,7 +5134,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       notice: 'We could not confirm that the new waterfront museum has opened. Reports in late 2025 said it was close to opening in early 2026, but we found no report of the opening itself. Confirm with the Museums Commission before travelling.',
       tagline: 'Archaeology and heritage of the Eastern Province, on the Dammam waterfront.',
       overview: ['The Dammam Regional Museum covers the archaeology, history and culture of the Eastern Province, including a heritage hall of artefacts, coins and pottery, located within the King Abdullah Park waterfront development.'],
-      history: ['Development of the museum began with a cornerstone laid in 2011 as part of the King Abdullah Park waterfront project, bringing the region\'s archaeological and historical collections together in one purpose-built venue.'],
+      history: [
+        'The first museum of the city opened in 1985 in part of the Dammam public library building. Its halls took visitors from the Stone Age and the Ubaid period, through the time before Islam and the Islamic centuries, to the crafts, coins and pottery of the Eastern Province.',
+        'In June 2011 the foundation stone was laid for a new regional museum in King Abdullah Park on the waterfront: five floors, seven exhibition halls, a workshop for restoring finds and a library.'
+      ],
       religious: null,
       highlights: ['Eastern Province archaeology', 'Heritage hall of coins and pottery', 'Waterfront setting within King Abdullah Park'],
       hours: { summary: 'Opening not confirmed', details: [], note: 'Confirm the museum is open — phases of this project have taken time to complete.' },
@@ -5438,7 +5462,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.4482, 49.5825],
       tagline: 'A hilltop watch-fort from the First Saudi State era, part of Al-Ahsa\'s UNESCO site.',
       overview: ['Muhaires Palace is a military fort built atop a raised hill north of Al-Mubarraz, with a watchtower for observing the surrounding oasis approaches.'],
-      history: ['Built in 1794, during the rule of the First Saudi State, as a defensive watch-post for Al-Mubarraz. It is one of the historic structures included within the Al-Ahsa Oasis UNESCO World Heritage Site.'],
+      history: [
+        'Imam Saud bin Abdulaziz, third ruler of the First Saudi State, had this small fort built in 1208 AH (1794) to watch over and protect the people of Al-Ahsa. It was made of mud brick and stone in a style close to that of Najd, with ceilings of tree trunks and palm fronds, a round two-storey tower and its own well.',
+        'Its walls lean inwards as they rise, up to 10.4 metres. The last job of the fort was to store ammunition. In 2014 a project was announced to restore it with its original materials and lay out a public space around it, and in December 2022 its open-air stage hosted part of the Al-Ahsa Oasis festival.',
+        'It is one of the historic structures included within the Al-Ahsa Oasis UNESCO World Heritage Site.'
+      ],
       religious: null,
       highlights: ['Hilltop watchtower', 'First Saudi State-era military architecture', 'Part of the Al-Ahsa Oasis UNESCO listing'],
       hours: { summary: 'Check current access', details: [], note: 'Confirm whether the interior is open before a special visit.' },
@@ -5517,7 +5545,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.9500, 49.6600],
       tagline: 'Nearly a thousand ancient cairn burials linking Abqaiq to Mesopotamia and the Indus Valley.',
       overview: ['Abqaiq\'s archaeological burial grounds, built in the 3rd millennium BCE, contain close to a thousand stone cairn burials, divided into the "Salt Mine Burials" and "New Abqaiq Burials" areas. Pottery and artefacts recovered here show trade links with ancient Mesopotamia and the Indus Valley civilisation.'],
-      history: ['Dating to the 3rd millennium BCE, these cairn fields are among the Eastern Province\'s significant Bronze Age archaeological sites, offering evidence that this stretch of the Gulf coast was linked into trade networks reaching Mesopotamia and the Indus Valley.'],
+      history: [
+        'Around 2300 BCE this part of Arabia was trading with southern Mesopotamia, the Sindh region and Afghanistan. Abqaiq was one of the places that shared in it, together with Tarout and the Yabrin oasis. Jars from the third millennium BCE found in the graves are part of the proof.',
+        'The dead were buried on rocky high ground. One group of graves lies on a flat rise at the edge of the Umm Al-Hamam salt flat, which is why they are called the Salt Mine burials. The other group, the New Abqaiq burials, runs along the heights near Al-Dughaymiyah. On the edge of Abqaiq, archaeologists also uncovered a cairn cemetery with five chambers, their walls built of nine courses of stone.'
+      ],
       religious: null,
       highlights: ['Nearly 1,000 stone cairn burials', 'Salt Mine and New Abqaiq burial areas', 'Pottery evidence of Mesopotamian and Indus Valley trade'],
       hours: { summary: 'Open-air site, check current access', details: [], note: '' },
@@ -6446,7 +6477,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.6514, 43.5342],
       tagline: 'A traditional multi-storey stone village on the edge of Wadi Al-Areen.',
       overview: ['Al-Moanis is a traditional village in Dhahran Al-Janoub Governorate, about 150 km south-east of Abha, known for its stone castles and forts — some up to six storeys high. It has an upper section called Haydan and a lower section called Dar Al-Arak, both on the edge of Wadi Al-Areen.', 'Its traditional stone houses reflect the settlement pattern of this southern borderland between Asir and Najran province.'],
-      history: ['One of several traditional stone-fort villages in Dhahran Al-Janoub Governorate. Villages along this stretch of southern Asir developed in close contact with Najran\'s trade and tribal networks, given the area\'s position on historic routes linking the two regions.'], religious: null,
+      history: [
+        'This is one of the oldest villages in Asir. About one hundred houses, most of them tall tower houses, stand inside a high wall of stone and mud brick. The wall has three gates, and the best known is Bab al-Salam on the south side.',
+        'The old mosque of the village is linked by tradition to Muadh bin Jabal, a companion of the Prophet ﷺ. Around the forts on Jabal Azzan, just to the north, there are many inscriptions left by older peoples. Between the two parts of the village lie the fields that fed it, with wheat, barley, corn, pomegranates, figs and grapes.'
+      ], religious: null,
       highlights: ['Multi-storey stone forts', 'Haydan and Dar Al-Arak sections', 'Wadi Al-Areen setting'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -7100,7 +7134,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Jawz Historic Mosque was built in 1237 AH (1821) in traditional Najdi mud-brick style.',
         'Khuraizah Historic Mosque is thought to have been founded around 1210 AH (1795), making it one of Unaizah\'s oldest mosques, while Al-Fakheriyah Historic Mosque is a restored old Najdi mud mosque elsewhere in the town.'
       ],
-      history: ['These mosques served Unaizah\'s historic neighbourhoods during the town\'s rise as a Najdi trading centre in the 18th and 19th centuries.'],
+      history: [
+        'These mosques served Unaizah\'s historic neighbourhoods during the town\'s rise as a Najdi trading centre in the 18th and 19th centuries.',
+        'Al-Jawz Mosque is more than 200 years old, and the five daily prayers are still held in it. It stood between the houses and the farms, so it served both the people of the quarter and those working in the fields. The local word jawz means things that come in pairs.',
+        'It was built for the climate. People prayed under the roofed part when the summer sun was strong, and in winter they went down to the khalwa, a prayer room below ground that stays warm in the cold and cool in the heat. The Al-Subaie family of Unaizah paid for its restoration, and Al-Fakheriyah Mosque was restored under the national programme for historic mosques.'
+      ],
       religious: ['Working or formerly working neighbourhood mosques — dress and behave respectfully, and avoid visiting during prayer times unless praying.'],
       highlights: ['Al-Jawz Mosque (1821)', 'Khuraizah Mosque (c. 1795)', 'Al-Fakheriyah restored mosque'],
       hours: { summary: 'Exterior viewable at most times; respect active prayer times', details: [], note: '' },
@@ -7239,7 +7277,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.0304, 43.7664],
       tagline: 'A 1934 Najdi mud mosque with a conical minaret.',
       overview: ['Al-Shubaibiyah Historic Mosque, in Al-Badayea governorate, was built in 1353 AH (1934) in traditional mud-brick style, with the conical minaret characteristic of older Najdi mosques.'],
-      history: ['Built in the early years of the unified Saudi state, reflecting the continuing use of traditional Najdi mosque architecture into the 1930s.'],
+      history: [
+        'The mosque was built in 1353 AH (1934), just two years after the Kingdom was proclaimed, in the plain style of central Arabia. Only the main door is decorated. The minaret, a cone as high as two floors, stands against the outside of the building instead of rising from its roof.',
+        'It was restored in 1429 AH (2008). Inside, the prayer hall is a simple rectangle with a row of round columns at the front.'
+      ],
       religious: ['A working or formerly working neighbourhood mosque — dress and behave respectfully, and avoid visiting during active prayer times unless praying.'],
       highlights: ['1934 Najdi mosque with conical minaret'],
       hours: { summary: 'Exterior viewable at most times; respect active prayer times', details: [], note: '' },
@@ -7680,7 +7721,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.5410, 41.7326],
       tagline: 'A centuries-old mosque in Hail\'s historic Al-Mutlaq district.',
       overview: ['Al-Mutlaq Heritage Mosque is a historic mosque in Hail city, in the Al-Mutlaq district, reported by some sources to be around 400 years old.'],
-      history: ['Reported by some local sources to be around 400 years old; exact founding date not independently confirmed.'], religious: ['An active place of worship with deep local historical roots.'],
+      history: [
+        'Saudipedia places its founding in the 10th century AH, roughly the 16th century, which would make it one of the oldest mosques in Hail. No exact year is recorded. The Al-Mutlaq family, who lived here long ago, built it and have looked after it ever since.',
+        'It is also called the Hadriyeen Mosque, after its quarter. The land here lies lower than the centre of the city and was once full of gardens and date palms. The mosque is small, about 100 square metres with room for around 80 people, and it still has its underground prayer room. Its columns are made of round stones set one on top of another, then plastered.'
+      ], religious: ['An active place of worship with deep local historical roots.'],
       highlights: ['Historic mosque architecture'],
       hours: { summary: 'Open for prayer times', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -7693,7 +7737,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [28.0308, 40.9401],
       tagline: 'A palm-grove private museum of over 2,000 everyday artefacts, near the Jubbah rock art.',
       overview: ['Al-Naif Palace Archaeological Museum sits among Jubbah\'s palm groves, housed in a historic mud palace built in 1171 AH (1758 CE). Founded by Saud bin Nayef Al-Ramali Al-Shammari, its single-level building is divided into seven sections holding roughly 2,165 items, including bagpipes, sewing machines, copper tools and weaponry, set alongside gardens and the owner\'s residence.'],
-      history: ['The palace building itself dates to 1171 AH (1758 CE); it was later converted into a museum by local collector Saud bin Nayef Al-Ramali Al-Shammari. A second private museum in Jubbah, Al-Ayyadah Heritage Museum, is an open-air heritage site built around mud houses more than 150 years old and an ancient well.'], religious: null,
+      history: [
+        'Ateeq bin Muslim bin Farhan built the palace of mud in 1171 AH (1758). The well inside is older still: it was dug first, and the house was built around it. The large sitting room, about 60 square metres, shows how much receiving guests mattered in Jubbah.',
+        'The palace building itself dates to 1171 AH (1758 CE); it was later converted into a museum by local collector Saud bin Nayef Al-Ramali Al-Shammari. A second private museum in Jubbah, Al-Ayyadah Heritage Museum, is an open-air heritage site built around mud houses more than 150 years old and an ancient well.'
+      ], religious: null,
       highlights: ['~2,165 heritage artefacts', 'Housed in an 18th-century mud palace (1758 CE)', 'Palm-grove garden setting', 'Nearby: Al-Ayyadah Heritage Museum (150+-year-old houses and well)'],
       hours: { summary: 'Check locally', details: [], note: '' },
       tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
@@ -7765,7 +7812,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.7884, 41.3211], approx: true,
       tagline: 'A walled archaeological town south of Hail, with buildings dated to the 17th century.',
       overview: ['The Heritage Town in Al-Ghazalah is an archaeological site in Al-Ghazalah Governorate, south of Hail Province. Some of its buildings carry construction dates as early as 1111 AH (1699 CE), and its most notable feature is a mud defensive fort with a double-layered protective wall encircling the settlement. An old mud mosque in the town, dated to 1224 AH (1809 CE), is still standing nearby.'],
-      history: ['Dates on some of its buildings point to construction in 1111 AH (1699 CE), with the surviving mosque added just over a century later in 1224 AH (1809 CE).'], religious: ['The old mud mosque, built in 1809, is one of the heritage town\'s notable surviving religious buildings.'],
+      history: [
+        'Al-Ghazalah was once a watering place of the Bani Asad tribe. The oldest date on its buildings is 1111 AH (1699), and the surviving mosque was added a little over a century later, in 1224 AH (1809).',
+        'The town wall was built on the orders of Imam Turki bin Abdullah, founder of the Second Saudi State. It was made for the age of guns: two thick walls with earth packed between them, so that bullets could not pass through.'
+      ], religious: ['The old mud mosque, built in 1809, is one of the heritage town\'s notable surviving religious buildings.'],
       highlights: ['Historic town wall (double-layered)', 'Mud defensive fort', 'Buildings dated to 1699 CE', 'Old mud mosque (1809 CE)'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -7992,7 +8042,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.1550, 40.2552],
       tagline: "One of Saudi Arabia's largest lava-tube caves, near the Shuwaymis rock art.",
       overview: ["Sha'fan is a lava-tube cave more than 1,500 metres long near Shuwaymis in Al-Ha'it Governorate, formed when the surface of a flowing lava stream cooled and solidified while molten rock continued draining through the tube beneath — one of the longest known lava-tube caves in Saudi Arabia."],
-      history: ["Part of the same volcanic (harrat) landscape that produced the basalt fields across Hail Province; its formation long predates the nearby Shuwaymis rock art, though the cave and the UNESCO-listed petroglyphs sit in the same general area and are often visited together."],
+      history: [
+        'The cave is a tunnel left behind by lava from the Hazm Khadra volcano, in the lava field called Harrat al-Nar, the field of fire. More than nine other caves and over 12 craters have been found close by. Local people call it Ghar Shu\'ayfan.',
+        'There is only one way in. The main tunnel winds from north to south, about eight metres high in places and so low in others that you must crawl. Skulls and scattered bones lie inside, and nobody yet knows how far some of the side passages go.'
+      ],
       religious: null,
       highlights: ['1,500+ m lava-tube passage', 'Volcanic basalt geology', 'Near the Shuwaymis UNESCO rock art'],
       hours: { summary: 'Daylight hours; caving gear and a guide recommended', details: [], note: 'Lava tubes can have unstable footing and low clearance — a local guide and proper lighting are strongly advised.' },
@@ -8211,7 +8264,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [16.6704, 42.1485],
       tagline: 'A restored summer settlement of mud, coral and reed houses, about 400 strong.',
       overview: ['Al-Qassar is one of Farasan Island\'s earliest inhabited settlements, about 5 km from the main town. Originally a summer resort valued for its mild climate and shallow freshwater, it once held around 400 houses of local coral stone, mud, sand and tree fronds, many still bearing the names of their original families over their doorways.'],
-      history: ['Restored and protected by the former Saudi Commission for Tourism and National Heritage; its ruins are dated to the late Islamic period. Farasani families traditionally travelled here each summer, sometimes timing weddings around the move.'],
+      history: [
+        'Fresh water made this village. It lies no more than seven metres down, so people dug wells, planted palms and settled here among the first on the island. Every summer, when the strong north winds of the season called al-Assef blew, the families of Farasan moved here for more than three months.',
+        'Far older visitors left their mark as well. Researchers found stones with writing in the southern Arabian Musnad script from the time of Himyar, others in old Latin letters, and ruins from the Roman period. A fort in the village dates to the late Islamic period.',
+        'Restored and protected by the former Saudi Commission for Tourism and National Heritage; its ruins are dated to the late Islamic period. Farasani families traditionally travelled here each summer, sometimes timing weddings around the move.'
+      ],
       religious: null,
       highlights: ['Traditional coral/mud houses', 'Family names inscribed over doorways', 'Restored summer-settlement layout'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -8900,7 +8957,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.529711, 42.697869],
       tagline: 'A hilltop watchtower-fort and a century-old private heritage museum in Baish Governorate.',
       overview: ['Jabal Maaghis Fort is a historic stone fort and watchtower on a hilltop in the Al-Haku centre of Baish Governorate, built to watch over the surrounding approaches. Nearby, the Al-Jandali Heritage Museum houses a century-old private collection of regional traditional items.'],
-      history: ['Hilltop watchtower-forts like Jabal Maaghis are a recurring feature of the Jazan highlands, built by local communities to monitor movement through the mountain passes.'],
+      history: [
+        'Nobody knows for certain who built the fort on Jabal Maaghis. Local stories tell of a man named Tami bin Shuaib who took refuge on the mountain, and some people believe the fort is older than Islam, though this has not been proved. Its firing holes show that it was used in the tribal wars before the Kingdom was unified.',
+        'Inside the walls are a watchtower, two large two-storey buildings for the chief and the soldiers, and two smaller ones for food and water. An old stone-paved path with steps wide enough for animals climbs to the southern gate. After unification the first Saudi centre of Al-Haqu was run from here. The emirate of Jazan has since built a paved road to the top.'
+      ],
       religious: null,
       highlights: ['Hilltop fort and watchtower', 'Century-old private heritage collection'],
       hours: { summary: 'Fort: daylight hours. Museum: check locally.', details: [], note: '' },
@@ -9455,8 +9515,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its ruined walls and foundations sit close to the ancient market site of Souq Okaz, suggesting the palace may have served travellers, officials or traders connected to that seasonal gathering in its heyday.'
       ],
       history: [
-        'Palaces of this type in the early Islamic Hijaz combined residential, administrative and sometimes agricultural functions, often built by regional governors or landowners who benefited from Taif\'s fertile highland valleys.',
-        'Archaeological surveys of the site have documented stonework techniques typical of the Umayyad-Abbasid transition, helping researchers date the structure.'
+        'The palace dates to the early Islamic period, but people had used this land long before. Pieces of flint, some still showing how they were worked into tools, were picked up on the site itself. About 5 km south of Souq Okaz, the base of a wall 300 metres long joins two hills, and both hilltops carry groups of stone cairns.',
+        'There is rock art here too. It shows men fighting with bows and arrows, dogs hunting ibex, and cattle with horns that point forward.'
       ],
       highlights: ['Umayyad-Abbasid era stonework', 'Proximity to the Souq Okaz archaeological site', 'One of Taif\'s oldest non-dam structures'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'No facilities on site — bring water.' },
@@ -11227,7 +11287,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.5995, 46.6950],
       tagline: 'An interactive science museum and park for families.',
       overview: ['King Salman Science Oasis combines hands-on science exhibits with outdoor park space, aimed squarely at children and school groups, with interactive displays covering physics, space and the environment.'],
-      history: ['Opened as part of Riyadh\'s growing network of family-oriented educational attractions.'],
+      history: [
+        'The idea came from space. In 1985 a Saudi, Prince Sultan bin Salman, flew on the space shuttle Discovery, and his father, then governor of Riyadh and now King Salman, took up the plan for a science centre where everyone could learn. A temporary Science Oasis opened in the Diplomatic Quarter in 1994.',
+        'The permanent home took much longer. Land was set aside in 2004 inside King Abdulaziz City for Science and Technology, the exhibits were ordered in 2015, and the Energy and Life halls were finished in 2018. The governor of Riyadh, Prince Faisal bin Bandar, opened the first phase in January 2022.'
+      ],
       religious: null,
       highlights: ['Interactive science exhibits', 'Outdoor park areas', 'Planetarium-style displays (check current offering)', 'Good for school-age children'],
       hours: { summary: 'Check current opening days and hours', details: [], note: 'Group and school bookings may affect general access on some days.' },
@@ -13344,7 +13407,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'King Abdulaziz Al Saud is said to have stayed at the house during journeys from Riyadh to Makkah that passed through Shaqra, giving it a place in the town\'s royal history alongside its Najdi architecture.'
       ],
       history: [
-        'Bayt Al-Mal (literally "the treasury house") served an administrative role in old Shaqra, and its association with King Abdulaziz\'s travels to Makkah dates it firmly to the early 20th century, during the unification of Saudi Arabia.'
+        'Sheikh Abdullah bin Mohammed Al-Subaie built the house in 1327 AH (1909). Sheikh Abdulrahman bin Abdullah Al-Subaie rebuilt it in 1354 AH (about 1936), which took four years. With 32 rooms around an open courtyard, it was the right size for a royal guest.',
+        'King Abdulaziz stayed here on his journeys between Riyadh and the Hijaz. During the years of unification the house was also a command post for some of the battles, a place where armies were made ready, and the treasury for the Al-Washm and Al-Sir districts. That is where the name Bayt Al-Mal, the treasury house, comes from.',
+        'It was restored in 1411 AH and again, completely, in 1421 AH (about 2000). Look for the window frames painted by hand with lines, circles and bunches of grapes.'
       ],
       religious: null,
       highlights: ['Two-storey restored Najdi palace', 'Associated with King Abdulaziz\'s journeys to Makkah', 'Traditional An-Nakheel quarter setting'],
@@ -13406,7 +13471,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Oshaza Mosque, built in the 15th century CE, is Al-Ghat\'s oldest surviving mosque, standing immediately beside the Old Deira heritage village.',
         'Next to it stands the old Al-Ghat Grand Mosque, the town\'s historic main congregational mosque, forming a pair of historic places of worship at the heart of the old town.'
       ],
-      history: ['Both mosques belong to Al-Ghat\'s old town and reflect the long religious life of the settlement alongside its residential mud-brick architecture.'],
+      history: [
+        'Sources do not agree on the age of Al-Oshaza Mosque. Some say the 15th century, while Saudipedia gives 1115 AH (1703). Either way it is among the oldest in Al-Ghat, and it was the main mosque of the town until Al-Uqdah Mosque was built in the 1350s AH (1930s).',
+        'It overlooks the main street and the old market. Below the prayer hall there is a second one, the khalwa, where people prayed in winter. The mosque also has its own well and a place for washing, and its doors are carved. It was restored in 1428 AH (2007).'
+      ],
       religious: ['Al-Oshaza Mosque is Al-Ghat\'s oldest mosque, dating to the 15th century CE, and stands beside the town\'s historic Grand Mosque.'],
       highlights: ['Al-Oshaza Mosque (15th century CE)', 'Al-Ghat\'s historic Grand Mosque', 'Set within the Old Deira heritage village'],
       hours: { summary: 'Viewable from outside; open to worshippers at prayer times', details: [], note: 'Respect prayer times and dress modestly when visiting.' },
@@ -13590,7 +13658,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Arish King Abdulaziz is a historic rest site and park in the Al-Sulamiyah centre of Al-Kharj governorate, associated with King Abdulaziz Al Saud.',
         'The site remains in use today as a gathering place for Saudi National Day celebrations, linking its royal history to present-day civic life.'
       ],
-      history: ['The site preserves the memory of King Abdulaziz\'s historic presence in the Al-Sulamiyah area and has since become a community park used for national celebrations.'],
+      history: [
+        'An arish is a shelter of palm trunks and fronds. This one was put up in 1919, with a mud wall around it, on the farms of Imam Abdulrahman bin Faisal, the father of King Abdulaziz. It covered only about 100 square metres.',
+        'The king often came to Al-Kharj, above all in summer, and he sat here to receive the people of the area. That went on until a palace was built for him in Al-Saih in 1940. In 2011 the wall, the roof, the gates and the well were restored, and in 2019 the Arish was added to the tourist routes of the Kingdom.'
+      ],
       religious: null,
       highlights: ['Historic site associated with King Abdulaziz', 'A park within the Al-Sulamiyah centre', 'Used for Saudi National Day celebrations'],
       hours: { summary: 'Open daily, daylight and evening hours', details: [], note: 'Busiest around Saudi National Day (23 September) and other civic occasions.' },
@@ -14129,7 +14200,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.5457, 49.7889],
       tagline: 'A desert lake among golden dunes, rich in birdlife.',
       overview: ['Buhayrat al-Asfar is a large lake on the eastern edge of the Al-Ahsa oasis, formed from drainage water and surrounded by sand dunes and reeds. It attracts migratory birds and is popular for dune drives and sunsets.'],
-      history: ['The lake grew from the oasis drainage system built in the 1970s.'],
+      history: [
+        'The lake grew from the oasis drainage system built in the 1970s.',
+        'Water that had already served the farms of the oasis was led out through open drains and gathered between the dunes. The purpose was practical, to stop swamps from forming near the farms, but the result was the largest body of water of its kind among sand dunes in the Gulf region.',
+        'Birds soon found it. Many now stop here twice a year, on the way south and again on the way north. In 2019 the Ministry of Environment, Water and Agriculture announced that the lake and the land around it, about 326 square kilometres, would become a nature reserve.'
+      ],
       religious: null,
       highlights: ['Birdwatching', 'Sand dunes', 'Sunset'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -15104,7 +15179,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Opened in 2004, Tabuk Regional Museum is the province\'s official archaeology and heritage museum, with collections spanning the prehistoric period through to the Islamic era, including artefacts and inscriptions drawn from sites across the province such as Tayma, Qurayyah and the Hisma Desert.'
       ],
       history: [
-        'Established in 2004 as the government regional museum for Tabuk Province, distinct from the smaller private heritage collections in the old town (such as the Mud House Museum).'
+        'The museum opened in 2004 in the exhibition hall of the education department, a space of about 500 square metres. It tells the story of the province from its rocks and first stone tools to the Islamic centuries, then how Tabuk joined the Saudi state and who has governed it since.',
+        'One wing is about schools: how teaching began in Tabuk, with old books, pens and letters. A 2019 report described a far larger regional museum planned at the historic railway site in the centre of the city, on 12,854 square metres.'
       ],
       religious: null,
       highlights: [
@@ -15852,7 +15928,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [17.9218, 43.3677],
       tagline: 'A stone-built village preserving the pre-modern settlement of Al-Harajah governorate.',
       overview: ['Old Al-Harajah Heritage Village is a cluster of traditional multi-storey stone houses that made up the original settlement of what is now Al-Harajah governorate, one of Asir\'s smaller administrative districts, built in the tower-house style shared across the Sarawat highlands.'],
-      history: ['As with most of inland Asir, the village\'s stone houses date from the tribal era before Saudi unification reached the area in the 1920s; residents gradually moved to newer housing through the later 20th century, leaving the old village as a preserved historical settlement.'],
+      history: [
+        'Trade caravans and pilgrims coming up from Yemen met here. The village had a wall all round it with four gates, one for each direction, and forts outside. Its Monday market sold leather, tools, honey, ghee and livestock, and its own coffee was sent as far as Najd by way of Bisha.',
+        'By the southern gate stands an old mosque that is said to be about a thousand years old, with a well cut 30 metres down into the rock. The large mosque opposite is put at around 600 years.',
+        'Many houses rise to six floors, and each floor had its job: stores and animals at the bottom, guests above them, then women and children, and the men at the top, in a room with a view over the whole village. A project to develop the old village opened in 2018.'
+      ],
       religious: null,
       highlights: ['Traditional multi-storey stone houses', 'Original governorate settlement'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -16452,7 +16532,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.6618, 43.5194],
       tagline: 'A heritage village and its historic mosque in Dhahran Al-Janub.',
       overview: ['Al-Hawzah Heritage Village preserves traditional stone houses from one of Dhahran Al-Janub governorate\'s older settlements, close to the Najran border in southern Asir, alongside its own historic mosque that has long anchored the village\'s community life.'],
-      history: ['Dhahran Al-Janub ("southern Dhahran") sits near the historic routes linking Asir to Najran and the wider southern Arabian trade network, and villages like Al-Hawzah reflect the settled farming communities that grew up along this borderland.'],
+      history: [
+        'Local tradition says the first mosque here was built by Ali bin Abi Talib, when the Prophet ﷺ sent him to call the people of Yemen to Islam. The border with Yemen is only about 20 km away. This is a story handed down, not a proven date.',
+        'The recorded history begins later. The villagers repaired and enlarged the mosque in 1213 AH (1798), and in the time of King Abdulaziz rooms were added beside it for travellers. It is now part of the second phase of the Prince Mohammed bin Salman Project for Developing Historic Mosques, which raised its capacity from 100 to 148 worshippers without making it any bigger.'
+      ],
       religious: ['Includes an active historic mosque; dress and behave respectfully, and visit outside prayer times if you wish to view the building without disrupting worship.'],
       highlights: ['Al-Hawzah Heritage Village', 'Al-Hawzah Historic Mosque'],
       hours: { summary: 'Village viewable at any time; mosque open for prayer times', details: [], note: '' },
@@ -16950,7 +17033,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.876944, 40.226944],
       tagline: 'A ruined 12th-century fort beside Thamudic, Nabataean and early Islamic rock inscriptions.',
       overview: ['Qasr Al-Qudayr is a ruined stone fort near Sakaka, with surviving wall foundations dated by an inscription to 518 AH (1124 CE). Close by at Qara, a rock outcrop carries a dense layer of Thamudic, Nabataean and early Islamic inscriptions, spanning well over a thousand years of passing travellers leaving their names and short texts on the same stone surfaces.'],
-      history: ['The fort\'s 1124 CE date places it in the Seljuk-influenced period of the wider Islamic world, built to guard or administer this stretch of the Sakaka oasis. The inscriptions at neighbouring Qara show that the same outcrop had already been a waypoint for far earlier Thamudic and Nabataean travellers, making the combined site a useful cross-section of Al-Jawf\'s long inscriptional record from the pre-Islamic period through to the medieval Islamic era.'],
+      history: [
+        'It is rare for a desert fort to tell you its own age, but this one does. An Arabic inscription gives the year it was built, 518 AH (1124), and a second text with the same year is cut into the rock just to the north. What survives is a room and a watchtower of sandstone and mud.',
+        'The place was in use long before that. Remains of buildings and an old well lie to the north, with broken pottery from the Umayyad and early Abbasid periods. The big rocks around the fort carry Thamudic writing, animals and hunting scenes that are much older. In 2019 work began to fence the site and put up signs.'
+      ],
       religious: null,
       highlights: ['Qasr Al-Qudayr ruins, dated 518 AH / 1124 CE', 'Layered Thamudic, Nabataean and early Islamic inscriptions at Qara'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -17111,7 +17197,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.811186, 39.867053],
       tagline: 'A maze of stone houses and narrow lanes below Marid Castle.',
       overview: ['Al-Dar\'i is the old residential quarter spreading out below Marid Castle in Dumat al-Jandal, built from roughly hewn local stone with narrow winding lanes between the houses and remnants of an old water channel still traceable through parts of the neighbourhood.'],
-      history: ['Al-Dar\'i grew up as the civilian town supporting the castle and mosque above it, part of the historic oasis settlement of Dumat al-Jandal that Assyrian records called Adummatu; its stone architecture and layout reflect centuries of continuous settlement around the fortified core, before the town\'s population gradually moved into newer housing and the old quarter became a heritage site in its own right.'],
+      history: [
+        'The houses you see were built in the Islamic Middle Ages, but they stand on much older ground. Digs under the quarter found Assyrian pottery from the 8th century BCE, and above it layers from the Nabataean period, between the 1st century BCE and the 1st century CE. People were still living here in early Islamic times and after.',
+        'About 40 stone houses remain, most of them with two floors, joined by narrow lanes. The quarter has five entrances: the southern one leads to the Mosque of Umar and the market, and the eastern and western ones to the gardens. Springs nearby sent water through channels between the houses and the palms.',
+        'When the old market of Dumat al-Jandal was pulled down some decades ago, this quarter was spared. That makes it one of the last standing parts of the ancient town.'
+      ],
       religious: null,
       highlights: ['Stone houses and narrow lanes', 'Remnants of an old water channel', 'Views up to Marid Castle'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -17161,7 +17251,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.8300, 39.8600],
       tagline: 'A 13th-century mosque paired with a stone-cut underground water channel.',
       overview: ['Al-Saeedan Mosque, built in 620 AH (1223 CE), stands alongside the Aba al-Jibal Well, which draws on a stone-cut underground water channel — a pairing of religious and water infrastructure typical of how Dumat al-Jandal\'s historic neighbourhoods were organised around both faith and survival in the desert oasis.'],
-      history: ['The mosque\'s 1223 CE foundation places it in the Ayyubid period of the wider Islamic world, continuing Dumat al-Jandal\'s long unbroken record of mosque-building that stretches back to the Mosque of Umar; the Aba al-Jibal underground channel reflects the same qanat-style water engineering seen elsewhere in Al-Jawf, such as beneath Za\'abal Castle in Sakaka.'],
+      history: [
+        'The Al-Saeedan family group built the mosque in 620 AH (1223). In Dumat al-Jandal only the Mosque of Umar is known to be older. Friday prayers were held here, and the mosque was also a court, where disputes from all over Al-Jawf were settled.',
+        'The first judge King Abdulaziz appointed for the region, Sheikh Atallah Al-Dughayman Al-Saeedan, was the imam here. Students came to memorise the Qur\'an in two sessions, one before noon and one from the afternoon prayer until sunset.',
+        'The well beside it feeds a stone-roofed channel under the ground, and steps led down to the water so that people could wash before prayer. That was unusual at the time. Prayers had stopped in the mosque, and it is now in the second phase of the Prince Mohammed bin Salman Project for Developing Historic Mosques.'
+      ],
       religious: ['A working historic mosque dated to 620 AH (1223 CE), part of Dumat al-Jandal\'s continuous Islamic religious heritage.'],
       highlights: ['Mosque dated to 620 AH / 1223 CE', 'Aba al-Jibal stone-cut underground water channel'],
       hours: { summary: 'Outside prayer times for non-worshippers to view exterior', details: [], note: '' },
