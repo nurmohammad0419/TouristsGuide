@@ -1076,7 +1076,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'A low, dry-stone-wall ruin and a scatter of standing stones in a rocky valley near Radmiyah As-Sarw, a few kilometres from Jabal Maqla in the Jabal al-Lawz range.',
         'Some independent tour operators and researchers present the site as the "Altar of Moses" tied to the Exodus account of twelve pillars raised for the twelve tribes of Israel (Exodus 24:4). This is a fringe, disputed claim, not an archaeological or scholarly consensus — the ruin has not been professionally excavated or dated, and mainstream scholarship does not place these Exodus events in Saudi Arabia. It is mentioned here only because it is popular with visitors on self-styled "Mount Sinai in Arabia" tours; treat it as folklore, not established fact.'
       ],
-      history: ['Local stone ruins of undetermined age and origin; popularised in recent decades by alternative-history tour guides alongside Jabal Maqla.'],
+      history: [
+        'The site became known through amateur explorers, not archaeologists. In 1986 two Americans, Ron Wyatt and David Fasold, came to this area looking for the gold of the Exodus. They were arrested for digging without a permit and sent out of the country. Two more, Larry Williams and Bob Cornuke, came secretly in 1988, and books and films followed.',
+        'They described a stone structure with two arms, each about 9 by 20 metres, meeting at a corner, with pieces of marble column beside it. They said it could be the altar from the Book of Exodus.',
+        'The scholar Allen Kerkeslager disagrees. He points out that the marble may well be Nabataean, from between the 2nd century BCE and the 2nd century CE, that the stone rings nearby look like ordinary ancient burial mounds, and that no scientific evidence ties the place to Moses. So the link remains a popular story, not history.'
+      ],
       religious: null,
       highlights: ['Dry-stone wall ruins', 'Scattered stone pillars', 'Part of the disputed "Mount Sinai in Arabia" tour circuit'],
       hours: { summary: 'Daylight hours', details: [], note: 'Remote site with no facilities — access has reportedly been restricted at times; confirm locally before planning a trip.' },
@@ -1093,7 +1097,12 @@ TG.registerCountry('saudi-arabia', 'en', {
         'A cluster of large sandstone boulders near Radmiyah As-Sarw, a few kilometres from Jabal Maqla and the Moses Altar site, carved with petroglyphs that visitors describe as depicting cattle and dancing human figures.',
         'A Saudi Heritage Commission sign at the base, titled "أبا العجل" ("Aba Al-Ajl"), marks it as a protected site, confirming the rock art itself is officially recognised. The "Golden Calf" name and its link to the biblical Exodus narrative (Exodus 32) is a separate, fringe claim promoted by independent tour guides as part of the same disputed "Mount Sinai in Arabia" theory as nearby Jabal Maqla and the Moses Altar — mainstream scholarship does not place these Exodus events in Saudi Arabia. Treat the biblical association as folklore, not established fact; the petroglyphs themselves are genuine ancient rock art.'
       ],
-      history: ['The Heritage Commission sign at the site, headed "Aba Al-Ajl (1)", describes an archaeological site with wall foundations, thick stone buildings, large blocks of marble cut and prepared for dressing (some cylindrical, some oblong), stone circles, animal rock drawings and varied pottery sherds. It gives no date and does not mention the Golden Calf story.', 'Ancient petroglyphs of undetermined date in the Jabal al-Lawz area; protected under a Saudi Heritage Commission marker.'],
+      history: [
+        'The Heritage Commission sign at the site, headed "Aba Al-Ajl (1)", describes an archaeological site with wall foundations, thick stone buildings, large blocks of marble cut and prepared for dressing (some cylindrical, some oblong), stone circles, animal rock drawings and varied pottery sherds. It gives no date and does not mention the Golden Calf story.',
+        'The Golden Calf story was attached to these rocks only in the 1980s. American amateur explorers searching for Mount Sinai saw the drawings of bulls on the boulders and suggested that this was the altar of the calf.',
+        'The scholar Allen Kerkeslager answered that drawings of cattle are common all over north-west Arabia. They may have had a religious meaning, or they may simply show the animals that people lived with. Nothing found here proves a link with the time of Moses.',
+        'Ancient petroglyphs of undetermined date in the Jabal al-Lawz area; protected under a Saudi Heritage Commission marker.'
+      ],
       religious: null,
       highlights: ['Petroglyphs of cattle and human figures', 'Official Heritage Commission signage', 'Part of the disputed "Mount Sinai in Arabia" tour circuit'],
       hours: { summary: 'Daylight hours', details: [], note: 'Remote site with no facilities — access has reportedly been restricted at times; confirm locally before planning a trip.' },
@@ -7363,7 +7372,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Tahti Mosque is Al-Bukayriyah\'s oldest mosque.',
         'More than 200 years of the town\'s old mud defensive wall survive in places, and Jaddat Al-Sawaqi (the Sawaqi Heritage Walk) is a historic path running through old irrigation canals and date-palm groves. The Al-Sawwab Archaeological Area nearby preserves further traces of the historic town.'
       ],
-      history: ['Together these sites trace Al-Bukayriyah\'s old walled core and the irrigation infrastructure that supported its palm groves.'],
+      history: [
+        'Before there was a town, there was a green meadow. The place takes its name from Muhammad Al-Bukayri, who sold that land. The founding of the town is usually dated to about 1771, though some sources say 1766 or 1768.',
+        'The people raised a wall with gates to guard against attack, and parts of it, more than 200 years old, still stand on the eastern side.',
+        'In 1904 the town gave its name to a great battle. King Abdulaziz and Ibn Rashid of Hail fought near here, in one of the turning points on the road to a united Saudi Arabia. In 2022 work began on the Sawaqi heritage walk, a path 1.5 kilometres long through the old town.'
+      ],
       religious: ['Al-Tahti Mosque is a working or formerly working mosque — dress and behave respectfully.'],
       highlights: ['Al-Bukayriyah\'s oldest mosque', '200+ year old defensive wall', 'Sawaqi irrigation-canal heritage walk'],
       hours: { summary: 'Open area; respect mosque prayer times', details: [], note: '' },
@@ -9711,7 +9724,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Windmills of this kind were relatively rare in the Hijaz and Tihamah, making this surviving example an unusual piece of Ottoman-period technology adapted to the strong coastal winds of the Red Sea shore.',
-        'Its later conversion to a fuel depot reflects the 20th-century shift in the regional economy, as modern transport and storage needs overtook traditional grain-milling.'
+        'The mill is more than 200 years old. At first the sea wind turned it to grind grain for the people of the coast.',
+        'Then the motor car arrived, and the old mill found a second job. Kerosene, petrol and oil were stored inside it to supply the mail cars that ran between Makkah, Jeddah, Al-Qunfudhah and Jazan.'
       ],
       highlights: ['Rare surviving Ottoman-era windmill', '18th-century sea-stone construction', 'A record of changing coastal industry over three centuries'],
       hours: { summary: 'Open site, daylight hours', details: [], note: '' },
@@ -9779,6 +9793,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'It is the main place to see the governorate\'s scattered archaeological heritage gathered in one accessible collection, alongside displays of local folk heritage.'
       ],
       history: [
+        'The story behind the museum\'s collection is a long one. An old land route between Yemen and the Levant ran along this coast. The town\'s history is said to begin in 1309, and written records mention it from around the early 15th century.',
+        'Later, armies came. In the 19th century the forces of Muhammad Ali Pasha of Egypt used the port to launch campaigns into Asir. In the last Ottoman years it was a battleground between the Ottomans and the Italians. It joined the Saudi state in 1924.',
         'Many of the museum\'s most significant pieces come from the early Islamic gold-mining settlement at Asham and from the ancient port city of Al-Sirrayn, both important but remote archaeological sites within the governorate.',
         'The museum was established to preserve and present this material so it would not be lost or scattered, consolidating the region\'s pre-Islamic and early Islamic heritage for both researchers and visitors.'
       ],
@@ -10199,7 +10215,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The fort is notable for being mentioned in the travel writings of Ibn Jubayr, the 12th-century Andalusian traveller whose detailed accounts of his pilgrimage through the Hijaz remain a key historical source for understanding the region in that period.'
       ],
       history: [
-        'Khulays\'s position on the Jeddah–Madinah road made it an important waystation for pilgrims and traders, and the fortress on Jabal Al-Hisn would have protected this settlement and controlled movement through the surrounding area.',
+        'The fort goes back to the Abbasid state, whose caliphs ruled from Iraq from the 8th century. It was built of stone on a mountain top for one clear purpose: to protect pilgrims and travellers on the road below.',
+        'It stands on the northern side of the route linked with the Hijrah, the Prophet\'s ﷺ journey from Makkah to Madinah.',
         'Its mention by Ibn Jubayr during his 1183–1185 CE pilgrimage journey gives the fort a documented history stretching back more than 800 years, among the better-attested fortifications in the region.'
       ],
       highlights: ['Square Abbasid-Ottoman stone fort', 'Hilltop position on Jabal Al-Hisn', 'Described by medieval traveller Ibn Jubayr'],
@@ -10609,7 +10626,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its survival for well over three centuries, built from earthen material rather than stone, speaks to both the skill of traditional mud-brick construction techniques and the ongoing maintenance such buildings required from their communities.'
       ],
       history: [
-        'Watchtowers of this kind were a common feature of settlements across the Najd–Hijaz borderlands, where Al-Khurmah sits, giving villages early warning of approaching raiders across open desert terrain.',
+        'The tower was built about 350 years ago by a group from the Subay\' tribe. From the top, guards kept watch over the farms, and if raiders came, they could shoot at them from behind its clay walls.',
+        'There was plenty here to protect. Al-Ghreef had so much water and so many crops that it was once called the Orchard of Banu Amer. Old wells lined with stone can still be seen in the area.',
         'Al-Khurmah itself was the site of significant conflict in the early 20th century during the struggle between Ibn Saud and Sharif Hussein for control of the region, making watchtowers like Al-Musaher part of a landscape that saw real strategic use into modern times.'
       ],
       highlights: ['Two-storey mud-brick watchtower', 'Over 350 years old', 'Example of traditional earthen defensive architecture'],
@@ -10694,6 +10712,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Taken together, the sites span from pre-Islamic burial practice through to early 20th-century political history, all within the same corner of the governorate.'
       ],
       history: [
+        'Al-Khurmah lies between Najd and the Hijaz, and that made it a busy meeting place. Traders stopped here, and so did pilgrim caravans on their way from Wadi ad-Dawasir, Bisha and even Oman.',
+        'On the lava field east of the town there are older traces: stone circles, forts, lookout towers and horse pens, some with carvings and drawings. Local people call these structures zara\'ib and link them to the Banu Hilal tribe.',
         'The circular stone tombs and inscriptions at Hawqan point to a pre-Islamic funerary tradition in this part of Arabia, adding archaeological depth beneath the area\'s better-documented 20th-century history.',
         'The castle linked to Sharif Bin Lu\'ay reflects the turbulent period of consolidation as the modern Saudi state took shape, when forts across this contested Najd-Hijaz frontier changed hands or were newly built to secure territory.'
       ],
@@ -12271,8 +12291,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'South-west of town, Jabal Umm Sariha holds a further site of ancient rock art, about 2.5 km from the town centre, adding to the governorate\'s scattered record of prehistoric and pre-Islamic engravings.',
       ],
       history: [
+        'People are thought to have lived in this area since about 5000 BCE. In old times it was called Sawad Bahilah, after the Arab tribe of Bahilah. The present name comes from the small valley in which the town stands.',
+        'Many of those who passed were on the move. A caravan road has crossed this land since the early days of Islam, and today\'s highway between Riyadh and Taif follows the same line.',
         'Thamudic script is an umbrella term for several ancient North Arabian alphabets used by nomadic and semi-nomadic groups in the centuries before and after the turn of the first millennium CE.',
-        'Sites like Musayqira and Jabal Umm Sariha form part of a wider corpus of rock art and inscriptions found across the Arabian plateau, helping researchers trace the movement and culture of its early inhabitants.',
+        'Sites like Musayqira and Jabal Umm Sariha form part of a wider corpus of rock art and inscriptions found across the Arabian plateau, helping researchers trace the movement and culture of its early inhabitants.'
       ],
       religious: null,
       highlights: ['Musayqira\'s Thamudic and Arabic inscriptions', 'Ancient rock art of people and animals', 'Jabal Umm Sariha\'s rock art site'],
@@ -13368,7 +13390,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: [
         'The Al-Ghat Historical Trail runs through the Old Deira heritage village and climbs to a watchtower on the hilltop above, combining heritage walking with a short hike and a view over the old town.'
       ],
-      history: ['Watchtowers on the hills above Najdi villages were traditionally used to watch over the settlement and its approaches; the one at the end of this trail overlooks Al-Ghat\'s old town.'],
+      history: [
+        'The trail starts in a town named after the sound of water. Al-Ghat is said to come from laght al-sayl, the roar of the flood, because floods used to thunder down this valley from the Tuwaiq heights. The name was once written Lughat.',
+        'The old village at the foot of the trail was brought back to life by the people of the town through their own cooperative society. In 2011 their work won an award from the World Tourism Organization for the best restoration of a heritage town.',
+        'Watchtowers on the hills above Najdi villages were traditionally used to watch over the settlement and its approaches; the one at the end of this trail overlooks Al-Ghat\'s old town.'
+      ],
       religious: null,
       highlights: ['Walk through the Old Deira heritage village', 'Short hike to a hilltop watchtower', 'Views over Al-Ghat\'s old town'],
       hours: { summary: 'Open daily, daylight hours', details: [], note: 'The hilltop section involves a short, uneven climb.' },
@@ -13448,7 +13474,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Nearby, on the wadi\'s east bank close to the inscriptions, Bi\'r Al-Hutay\'ah is a roughly 1,400-year-old well and settlement ruin named after Al-Hutay\'ah, a well-known pre-Islamic and early Islamic-era Arab poet.'
       ],
       history: [
-        'The Thamudic inscriptions and Paleolithic tools at Al-Quwayrah place human presence in this part of Najd across an immense span of time, from the deep prehistoric past through to the pre-Islamic Thamudic period.',
+        'On the west side of Wadi Marakh, ancient travellers cut their words and pictures into the rock: Thamudic letters, horses, camels, ibex, ostriches and human figures.',
+        'On the higher ground nearby, stone tools for cutting and scraping were found. They belong to a time about 80,000 years ago, long before farming or towns. One rock drawing there looks like the disc of the sun. There are also round stone graves with upright pillars, and a circular well cut straight into the rock. The heritage authority announced Stone Age finds in the area in 2011.',
         'Bi\'r Al-Hutay\'ah\'s association with the poet Al-Hutay\'ah, active in the 7th century CE, ties the site to the literary history of early Islamic Arabia.'
       ],
       religious: null,
