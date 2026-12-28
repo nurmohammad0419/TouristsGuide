@@ -5352,7 +5352,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.1545, 49.5693],
       tagline: 'A long, clean family beach and corniche in Jubail.',
       overview: ['Al-Fanateer is a well-kept beach and corniche in Jubail Industrial City, with parks, playgrounds, cycling paths and calm Gulf waters.'],
-      history: ['Developed as part of the planned city of Jubail.'],
+      history: [
+        'In the early days of Islam the Jubail area was known as Ainin. For a very long time it stayed a small coastal village that lived from pearl diving and fishing.',
+        'Everything changed in the 1970s, when Saudi Arabia chose this quiet shore for a giant industrial city, founded in 1975. Al-Fanateer Beach belongs to that new city. The beach covers a little over 19 hectares.'
+      ],
       religious: null,
       highlights: ['Clean beach', 'Cycling and walking paths', 'Sunrise over the Gulf'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -5465,7 +5468,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.3600, 50.1900],
       tagline: 'Two ancient settlement sites on Khobar\'s coast, from stone dwellings to Ubaid-era pottery.',
       overview: ['On Khobar\'s coastline lie two archaeological sites documenting ancient settlement: Al-Rakah, where excavation has revealed stone-built rooms, wells and traditional date-syrup (dibs) pressing installations, along with pottery, glass and soapstone artefacts; and Ain Al-Saih, a site occupied from the Ubaid civilisation (around 4100–3500 BCE) through to the 3rd millennium BCE, with associated ancient burial mounds nearby.'],
-      history: ['Al-Rakah\'s stone chambers and date-syrup presses point to a long-lived agricultural and fishing settlement on the coast. Ain Al-Saih\'s Ubaid-period material connects Khobar\'s coastline to the wider prehistoric trading world of the Gulf, one of the earliest in the region.'],
+      history: [
+        'Ain Al-Saih is the older of the two places. People lived here between about 4100 and 3500 BCE, in the time of the Ubaid culture, and they stayed on into the third millennium BCE. That makes the settlement roughly 6,000 years old. A mound at the site, known as Al-Qal\'a, meaning the fort, holds the remains of a defensive wall.',
+        'Close by, at Dhahran, lies a burial field of about 900 mounds. The oldest graves are from the third millennium BCE, and people went on using the field until the end of the 6th century CE, shortly before Islam.',
+        'Al-Rakah\'s stone chambers and date-syrup presses point to a long-lived agricultural and fishing settlement on the coast. Ain Al-Saih\'s Ubaid-period material connects Khobar\'s coastline to the wider prehistoric trading world of the Gulf, one of the earliest in the region.'
+      ],
       religious: null,
       highlights: ['Al-Rakah: stone dwellings, wells and date-syrup presses', 'Ain Al-Saih: Ubaid-period settlement, c. 4100–3500 BCE', 'Nearby ancient burial mounds'],
       hours: { summary: 'Open-air sites, check current access', details: [], note: '' },
@@ -5507,7 +5514,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.930919, 50.129929],
       tagline: 'An ancient Gulf port, possibly the lost city of Gerrha.',
       overview: ['Ras Qarayyah was an active maritime port and settlement from the 1st millennium BCE into the Islamic era, an important hub of Gulf sea trade. Because of its proximity to the Abqaiq burial fields, researchers consider it a possible location of the lost ancient city of Gerrha.'],
-      history: ['Active for well over a thousand years as a trading port on the Gulf, Ras Qarayyah\'s identification as a candidate site for ancient Gerrha — a city described by classical geographers as a wealthy centre of the overland and maritime spice and incense trade — makes it one of the Eastern Province\'s most historically intriguing archaeological sites, though its exact identification remains debated among scholars.'],
+      history: [
+        'Ras Qarayyah was a thriving settlement in the first millennium BCE. It lies near an old burial ground beside a salt mine, and some researchers think it may be Gerrha, the rich trading city that ancient writers described and that nobody has yet found for certain.',
+        'Active for well over a thousand years as a trading port on the Gulf, Ras Qarayyah\'s identification as a candidate site for ancient Gerrha — a city described by classical geographers as a wealthy centre of the overland and maritime spice and incense trade — makes it one of the Eastern Province\'s most historically intriguing archaeological sites, though its exact identification remains debated among scholars.'
+      ],
       religious: null,
       highlights: ['Ancient port active from the 1st millennium BCE', 'Possible site of the lost city of Gerrha', 'Evidence of long-distance Gulf sea trade'],
       hours: { summary: 'Open-air site, check current access', details: [], note: '' },
@@ -5575,7 +5585,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [26.5613, 49.9932],
       tagline: 'A traditional stone bathhouse fed by a warm sulphur spring.',
       overview: ['Abu Louza Historical Bath is a traditional stone bathhouse built beside the warm sulphur spring "Ain Abu Louza." It was once popular with pearl divers and residents of Qatif Castle, who bathed in its mineral-rich waters as a natural remedy for skin conditions and joint pain.'],
-      history: ['A long-used bathhouse tied to the pearling economy and daily life of old Qatif, reflecting the historic role of the region\'s natural sulphur springs in traditional medicine.', 'The present building is dated to 1289 AH (about 1872). Local builders raised it over the spring with sea stone, gypsum and palm trunks. The Heritage Commission restored it in 2025.'],
+      history: [
+        'The name comes from almonds. People say that thick almond trees once grew all around the spring. The building itself dates to 1289 AH, about 1872, although one local heritage enthusiast says the dome goes back some 450 years and only got its present shape in 1289 AH.',
+        'Local builders used sea stone, gypsum and palm trunks. The men\'s section held the spring and a stone bench for resting. The women\'s section, on the north side, was filled by the water that flowed over from it. Small openings in the roof let in light and air.',
+        'Pearl divers of the Gulf met here to rest, trade dates and swap news. After each pearling season, divers went down to clean the bottom of the spring, which is said to be 22 metres deep. The last of these dives was in 1980. The Heritage Commission restored the building in 2025, and in 2026 it opened to visitors during the Eid al-Adha holiday.'
+      ],
       religious: null,
       highlights: ['Traditional stone bathhouse', 'Warm sulphur spring (Ain Abu Louza)', 'Historically used by pearl divers and Qatif Castle residents'],
       hours: { summary: 'Check current access', details: [], note: 'After restoration the Heritage Commission opened it for Eid al-Adha, 27 May – 1 June 2026, in the afternoons. We found no permanent schedule.' },
@@ -5695,7 +5709,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.1093, 49.5727],
       tagline: 'An ancient settlement site inside Jubail Industrial City, found in 1982.',
       overview: ['Al-Dafi is an ancient archaeological site within Jubail Industrial City, discovered around 1982, providing evidence of the area\'s ancient coastal settlement and trade history.'],
-      history: ['Found during the development of Jubail Industrial City in the early 1980s, Al-Dafi is one of several finds confirming a long history of coastal habitation in the Jubail area well before the modern industrial city was built.'],
+      history: [
+        'Al-Dafi came to light between 1982 and 1986, while the new Jubail Industrial City was growing around it. Archaeologists found stone mounds and pottery from about 300 BCE to 300 CE.',
+        'Those are the same centuries in which the great walled city of Thaj was alive further inland. So while caravans moved through the desert, people were also living here on the Gulf coast.'
+      ],
       religious: null,
       highlights: ['Discovered c. 1982', 'Evidence of ancient coastal settlement', 'Located within Jubail Industrial City'],
       hours: { summary: 'Limited or no public access — within an industrial city', details: [], note: 'Check current access before visiting.' },
@@ -5828,7 +5845,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.2162, 48.4149],
       tagline: 'A pentagon-shaped royal fort and the old desert town around it, about 30 km south of Al-Nariyah.',
       overview: ['In the town of Nita\', about 30 km south of Al-Nariyah, stands a pentagon-shaped fort-palace built in 1928–1930 on the orders of King Abdulaziz Al Saud, used during the Saudi unification era to secure the border routes toward Kuwait and the surrounding local emirates. Around it lies Nita\' Heritage Village, one of Al-Nariyah\'s oldest settlements, in Wadi Al-Miyah, known for its traditional stone, mud and wood architecture and old marketplace — one of twelve historic sites selected by the Eastern Province Development Authority for restoration.'],
-      history: ['Built 1928–1930 (1347–1349 AH) during the Saudi unification period, Qasr Nita\' served as a security post on the frontier routes of the newly forming Saudi state. The surrounding old village of Nita\' represents the settled desert community that grew up around this strategic post.'],
+      history: [
+        'Nita\' is one of the oldest villages in this part of Arabia. The great poet Imru\' al-Qais, who lived before Islam, mentions Nita\' in a poem about horses. The valley around it, now called Wadi Al-Miyah, was once known as Wadi Al-Sattar.',
+        'King Abdulaziz ordered the palace built in 1347 AH, about 1928. It opened in 1349 AH, about 1930, as the seat of government for the area.',
+        'The village was also the post office of the desert. Letters came first by camel and later by car, and at night the people lit fires on high ground to guide drivers who had lost their way. A story is still told of a storm that carried off the emirate\'s strongbox and scattered its papers, and of villagers finding some of them far out in the desert. The first school opened in 1367 AH, about 1948.'
+      ],
       religious: null,
       highlights: ['Pentagon-shaped fort-palace, built 1928–1930', 'Old marketplace and traditional architecture of Nita\' village', 'One of 12 sites chosen for Eastern Province heritage restoration'],
       hours: { summary: 'Check current access', details: [], note: '' },
@@ -7536,7 +7557,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [25.8355, 42.1893],
       tagline: 'A 480 m² Najdi mosque built in 1923.',
       overview: ['Uqlat Al-Suqur Historic Mosque was built in 1341 AH (1923 CE), covering about 480 m² in traditional Najdi mud-brick style.'],
-      history: ['Built in the early years after Saudi control was consolidated over this part of Al-Qassim.'],
+      history: [
+        'The mosque was built in 1923 in the plain style of Najd: walls of mud and stone, and a roof of wooden beams. It served the old town of Uqlat Al-Suqur.',
+        'It was later chosen among the first 30 mosques, spread over ten regions, in the Prince Mohammed bin Salman historic mosques project. After the restoration it has room for 250 worshippers.'
+      ],
       religious: ['A working or formerly working neighbourhood mosque — dress and behave respectfully, and avoid visiting during active prayer times unless praying.'],
       highlights: ['480 m² Najdi mosque (built 1923)'],
       hours: { summary: 'Exterior viewable at most times; respect active prayer times', details: [], note: '' },
@@ -7791,7 +7815,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [27.4153, 41.6190],
       tagline: 'A fortified village south-west of Hail that held off a 19th-century Ottoman-Egyptian attack.',
       overview: ['Kafar (also spelled Qafar) is an old settlement south-west of Hail, preserving the ruins of Qasr Ghiyadh — a defensive fort — alongside a historic mosque in mud and stone. The village is remembered locally for repelling an Ottoman-Egyptian military incursion during the 19th century.'],
-      history: ['Qasr Ghiyadh\'s ruins recall the village\'s role resisting 19th-century Ottoman-Egyptian campaigns into Najd. The adjoining mosque was built between 1334 and 1345 AH (roughly 1916–1927 CE) and has since been restored as part of the Prince Mohammed bin Salman heritage-mosque renovation programme.'],
+      history: [
+        'The old mosque of Qafar was the gift of a woman. After her husband died, Ruqayyah bint Abdullah had it built, some time between 1334 and 1345 AH, about 1916 to 1927. It became the Friday mosque for the town and the places around it.',
+        'It was built of mud and stone with a roof of tamarisk beams and palm fronds, and beneath the prayer hall there is a small room, a khalwa. An inscription on the column by the prayer niche records a first repair in 1385 AH, 1965. In recent years it was restored again in the first phase of the Prince Mohammed bin Salman historic mosques project, and it now holds about 400 people.',
+        'Qasr Ghiyadh\'s ruins recall the village\'s role resisting 19th-century Ottoman-Egyptian campaigns into Najd. The adjoining mosque was built between 1334 and 1345 AH (roughly 1916–1927 CE) and has since been restored as part of the Prince Mohammed bin Salman heritage-mosque renovation programme.'
+      ],
       religious: ['The historic mosque remains an active place of prayer and has been formally restored under the Kingdom\'s historic-mosques renovation initiative.'],
       highlights: ['Qasr Ghiyadh fort ruins', 'Historic mud-and-stone mosque (1916–1927, restored)', '19th-century Ottoman-Egyptian siege history'],
       hours: { summary: 'Open area, daylight hours; mosque open for prayer times', details: [], note: '' },
@@ -10364,8 +10392,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'A short distance away stands the mosque of Jarir ibn Abdullah Al-Bajali, a companion of the Prophet ﷺ, traditionally said to have been established around 10 AH (631–632 CE) — making it one of the oldest mosques in this mountainous region.'
       ],
       history: [
-        'Weekly markets named for a fixed day, like Sayadah\'s Thursday gathering, were the backbone of rural trade across the Hijaz and Asir highlands, giving scattered communities a predictable point to exchange livestock, produce and crafts.',
-        'Jarir ibn Abdullah Al-Bajali was a prominent companion known for leading the tribe of Bajila to Islam and for his role in the early Islamic conquests; a mosque bearing his name in this region reflects the reach of the earliest Islamic missionary and military activity into the Sarawat highlands.'
+        'The mosque is named after Jarir bin Abdullah Al-Bajali. In Ramadan of the 10th year after the Hijrah he came to the Prophet ﷺ and accepted Islam together with his tribe. The Saudi Press Agency reports that the mosque was built in that same year, which would make it one of the oldest in the region.',
+        'It was among the first 30 mosques restored under the Prince Mohammed bin Salman historic mosques project. Some of those mosques had been closed for 40 years before worshippers returned to them.',
+        'Weekly markets named for a fixed day, like Sayadah\'s Thursday gathering, were the backbone of rural trade across the Hijaz and Asir highlands, giving scattered communities a predictable point to exchange livestock, produce and crafts.'
       ],
       religious: ['The mosque\'s traditional attribution to the era of companion Jarir ibn Abdullah Al-Bajali makes it a notable, if less widely known, site connected to the earliest generation of Islam reaching this part of Arabia.'],
       highlights: ['Suq Sayadah — centuries-old weekly Thursday market', 'Jarir ibn Abdullah Al-Bajali Mosque, traditionally founded around 10 AH', 'One of the oldest mosques in the surrounding highlands'],
@@ -14093,7 +14122,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.0039, 41.4730],
       tagline: 'One of Al-Bahah\'s oldest stone settlements, with an adjoining historic mosque.',
       overview: ['Al-Zafir is counted among the oldest settlements in Al-Bahah, a traditional stone village of the kind built across the Sarawat highlands for defence and shelter from the mountain climate. A historic mosque of old Islamic stone-and-wood architecture stands beside the village, serving the community for generations.'],
-      history: ['Local tradition holds Al-Zafir to be one of the province\'s earliest permanent settlements; its mosque reflects the same vernacular stone-building tradition seen across Al-Bahah\'s hill villages.'],
+      history: [
+        'The name Al-Zafir probably comes from the land itself, because the village sits along the back of a ridge above Wadi Qawb. Its stone houses are more than 400 years old, packed closely together, and many are three or four floors high. Four neighbourhoods made up the village: Bani Asim, Al-Ghazba, Al-Abdullah and Al-Musa\'adah.',
+        'This quiet village was once the capital of the whole region. From 1353 AH, about 1934, the province was even called the Emirate of Al-Zafir. In that same year King Abdulaziz\'s government opened the region\'s first formal school here. The capital moved to Baljurashi in 1371 AH, about 1952, and then to the city of Al-Bahah in 1383 AH, about 1963.',
+        'The village mosque is said to go back to the early days of Islam, more than 1,400 years ago. It was a school as well, where people learned the Qur\'an, reading and writing. The present building, with a minaret about 21 metres high, was renewed under the Prince Mohammed bin Salman historic mosques project.'
+      ],
       religious: ['The historic mosque remains associated with the village; non-Muslim visitors should view respectfully from outside prayer times.'],
       highlights: ['One of Al-Bahah\'s oldest villages', 'Traditional stone houses', 'Adjoining historic mosque'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -14183,7 +14216,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.86004, 41.559166],
       tagline: 'An old stone-and-wood mosque in Baljurashi Governorate.',
       overview: ['Al-Safa Historic Mosque is a traditional stone-and-timber mosque in Baljurashi Governorate, built in the vernacular style shared by Al-Bahah\'s older places of worship, with thick stone walls and wooden roof beams.'],
-      history: ['Part of a wider stock of pre-modern mosques across Al-Bahah Province built from local stone and timber before the spread of reinforced concrete construction.'],
+      history: [
+        'Al-Safa is called the oldest mosque in the Al-Bahah region. According to historical accounts and an inscription on its door, a companion of the Prophet ﷺ named Sufyan bin Awf Al-Ghamdi built it in 46 AH, about 666. That is more than 1,350 years ago.',
+        'It is tiny. The whole mosque covers 78 square metres and has room for only 31 people. Two juniper trunks with carved inscriptions hold up the roof. Between the sunset and night prayers the villagers used to stay here to talk over their affairs and settle disputes.',
+        'It has been restored under the second phase of the Prince Mohammed bin Salman historic mosques project, with stone from the Sarawat Mountains and local wood, and kept at its original size.'
+      ],
       religious: ['The mosque remains associated with the local community; non-Muslim visitors should view respectfully from outside prayer times.'],
       highlights: ['Traditional stone-and-timber construction', 'Historic place of worship'],
       hours: { summary: 'Open for prayer times; exterior viewable anytime', details: [], note: '' },
@@ -15996,7 +16033,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.1250, 42.1250],
       tagline: 'A historic stone mosque serving An-Namas\'s highland community.',
       overview: ['Akisah Heritage Mosque is one of An-Namas governorate\'s older mosques, built in the local stone tradition and still serving as an active place of worship for the surrounding community.'],
-      history: ['Like similar historic mosques across Asir, Akisah predates the governorate\'s modern development and has remained in continuous use, anchoring its local village community.'],
+      history: [
+        'The mosque was built more than 100 years ago in the middle of the small town of Akisah, about 6 kilometres from An-Namas. At that time it was the only place in the area where people gathered to pray.',
+        'It was much more than a place of prayer. Children learned the Qur\'an and writing here, and the townspeople met inside to talk over daily matters and settle their quarrels.',
+        'Its walls are of mud and stone in the mountain style of the south, and its minaret is almost 12 metres high. It was one of the first 30 mosques restored under Crown Prince Mohammed bin Salman\'s historic mosques project, and the work was finished in 1442 AH, about 2020.'
+      ],
       religious: ['An active mosque; dress and behave respectfully, and visit outside prayer times if you wish to view the building without disrupting worship.'],
       highlights: ['Historic stone mosque architecture', 'Active place of worship'],
       hours: { summary: 'Open for prayer times', details: [], note: '' },
@@ -17172,7 +17213,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [30.7161, 37.9803],
       tagline: 'A mid-20th-century black-stone mosque in Al-Qurayyat governorate.',
       overview: ['Al-Isawiyah Historic Mosque, built in 1375 AH (1955 CE) from black stone, is one of several surviving mid-20th-century black-basalt mosques scattered across Al-Qurayyat governorate, reflecting the local vernacular building tradition that used the area\'s abundant dark volcanic stone for religious as well as domestic and fortified architecture.'],
-      history: ['Its 1955 construction places it alongside Al-Haditha Historic Mosque as part of the same generation of black-stone mosque-building in this governorate, built as local communities formalised permanent places of worship in the decades following Saudi unification.'],
+      history: [
+        'People also call it the Stone Mosque, because it is built of black stone. Work began in 1373 AH, about 1954, in the reign of King Saud, and the mosque opened in 1375 AH, about 1956.',
+        'It stands in the middle of Al-Isawiyah, about 90 kilometres from Al-Qurayyat, and holds about 166 people. It was one of the first 30 mosques chosen for the Prince Mohammed bin Salman historic mosques project. Carved wooden columns now line the ceiling, and even the air conditioners were coloured like wood to suit the old building.',
+        'Its 1955 construction places it alongside Al-Haditha Historic Mosque as part of the same generation of black-stone mosque-building in this governorate, built as local communities formalised permanent places of worship in the decades following Saudi unification.'
+      ],
       religious: ['A working historic mosque dated to 1375 AH (1955 CE).'],
       highlights: ['Black-stone mid-20th-century mosque architecture'],
       hours: { summary: 'Outside prayer times for non-worshippers to view exterior', details: [], note: '' },
