@@ -12086,10 +12086,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Confirm with recent visitor reports or social media whether the lake currently has water — some years it does not form at all.', 'Carry out all rubbish — this spot has suffered from litter as it became popular.', 'The coordinates are approximate; GPS navigation and a local guide help on the final sandy stretch.']
     },
     {
-      id: 'riyadh-season-pop-ups', name: 'Other Riyadh Season Zones (The Groves, Souq Al-Awaleen, Dunes of Arabia)', nativeName: 'مناطق موسم الرياض الأخرى',
+      id: 'riyadh-season-pop-ups', name: 'The Groves, Souq Al-Awaleen & Dunes of Arabia', nativeName: 'ذا جروفز وسوق الأولين وديونز أوف أرابيا',
       region: 'riyadh', city: 'Riyadh', categories: ['modern'], approx: true,
       coords: [24.7684, 46.6045],
-      tagline: 'A different set of themed Riyadh Season zones every year — check what is open before you go.',
+      tagline: 'Seasonal entertainment zones in different parts of Riyadh. Check what is open before you go.',
       overview: [
         'Riyadh Season adds a changing group of smaller zones each year. They are in other places in the city and are not part of Boulevard City or Boulevard World, which have their own pages.',
         'Recent ones are The Groves (outdoor dining, shopping and live music, in the Al-Rafiah district), Souq Al-Awaleen (a free Najdi-style market with crafts, food and folklore shows) and Dunes of Arabia (camel riding, quad biking, sandboarding and camping near Al-Tuwaiq). Lists for the 2026–27 season include The Groves, but we did not find the other two in them.',
