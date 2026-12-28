@@ -2047,6 +2047,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Slayym",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:The_Boulevard_Riyadh_-_2021.jpg"
+  },
+  {
+   "src": "assets/photos/boulevard-city/3.webp",
+   "thumb": "assets/photos/boulevard-city/3-sm.webp",
+   "credit": "Bahraini Carguy",
+   "license": "Public domain",
+   "page": "https://www.flickr.com/photos/198128242@N04/54317652234"
+  },
+  {
+   "src": "assets/photos/boulevard-city/4.webp",
+   "thumb": "assets/photos/boulevard-city/4-sm.webp",
+   "credit": "Bahraini Carguy",
+   "license": "Public domain",
+   "page": "https://www.flickr.com/photos/198128242@N04/54317652743"
   }
  ],
  "shaqra": [
