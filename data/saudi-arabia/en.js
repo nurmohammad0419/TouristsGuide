@@ -1623,7 +1623,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Bajdah is one of NEOM\'s flagship rewilding sites, a protected desert and canyon landscape in Tabuk Province where Arabian oryx, once locally extinct, have been reintroduced and are now breeding in the wild again.',
         'Visitors highlight the "Secret Garden" — a narrow, winding slot canyon through tall sandstone walls — as the reserve\'s standout feature, alongside open desert plains where oryx and other wildlife can be seen.'
       ],
-      history: ['Part of NEOM\'s nature-reserve network, launched as part of the project\'s stated commitment to protect and rewild roughly 95% of NEOM\'s total area; Arabian oryx reintroductions here have been reported in Saudi and international media.'],
+      history: [
+        'In December 2022 something happened here that people had not seen for generations: Arabian oryx walked these sands again, for the first time in nearly 100 years. They had come from Riyadh in late October and spent some weeks in special pens to get used to the place. Ibex, sand gazelles and mountain gazelles were set free with them.',
+        'The work has gone on since then, together with the National Center for Wildlife. In December 2026 another 1,570 animals were released into the NEOM Nature Reserve. Most were partridges, but there were also gazelles, five Nubian ibex, five ostriches and a pair of caracals, the wild cats of Arabia.'
+      ],
       religious: null,
       highlights: ['Reintroduced Arabian oryx', '"Secret Garden" slot canyon', 'Open desert and sandstone scenery'],
       hours: { summary: 'Typically open mornings, closing mid-afternoon (hours vary)', details: [], note: 'Confirm current opening hours and access rules with NEOM or a local tour operator before visiting — access to NEOM reserve areas can change.' },
@@ -4474,7 +4477,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its collection of more than 60,000 artefacts covers around 2,500 years of local, Islamic and world history.'
       ],
       history: [
-        'The museum was founded by the collector Sheikh Abdul Raouf Khalil and opened to the public in 1999.',
+        'The museum is one man\'s life work. Sheikh Abdul Raouf Khalil spent more than 45 years collecting objects and recording their history. He founded the museum in 1989, and it opened to the public in 1999.',
+        'He built it like the old houses of Jeddah, with carved wooden doors and windows, in 12 buildings on four floors. There are more than 360 halls and rooms, one for every day of the year. In 2019 the complex hosted the Jeddah Global Village festival, with pavilions from about 50 countries.',
         'Exhibits trace Jeddah\'s story from early fishing settlements through the Islamic centuries to the unification of Saudi Arabia under King Abdulaziz.'
       ],
       religious: [
@@ -4607,7 +4611,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [24.4659, 39.6095],
       tagline: 'An immersive, modern exhibition on the Prophet\'s life and the Qur\'an, beside the Haram.',
       overview: ['This exhibition complex near the Prophet\'s Mosque combines the International Exhibition and Museum of the Prophet\'s Biography and Islamic Civilization with a dedicated Qur\'an exhibition, using screens, models and interactive displays to present the life of the Prophet ﷺ, the early Islamic civilisation and the history of the Qur\'an\'s compilation and preservation.'],
-      history: ['Developed as part of Madinah\'s modern museum offerings around the Haram, aimed at giving pilgrims an accessible, technology-driven introduction to the Sira (Prophetic biography) alongside their visit to the mosque.'],
+      history: [
+        'The museum opened on 3 February 2021 beside the Prophet\'s Mosque, under the supervision of the Muslim World League. It was planned as the first of a series of such museums in capitals around the world.',
+        'It has 30 main sections and more than 500 pieces from the age of the Prophet ﷺ. Models show what Makkah and Madinah may have looked like in his time and follow the route of the Hijrah. Its content has been translated from Arabic into six other languages, among them English, Urdu, Turkish and Indonesian.'
+      ],
       religious: ['Covers the life of the Prophet ﷺ, the early Muslim community in Madinah, and the history and preservation of the Qur\'anic text — a widely recommended stop for pilgrims wanting historical context for their visit.'],
       highlights: ['Interactive Sira (Prophetic biography) displays', 'Qur\'an history and manuscript exhibits', 'Multimedia and model presentations', 'Close to the Prophet\'s Mosque'],
       hours: { summary: 'Daily; check current hours, which may extend during Ramadan', details: [], note: '' },
@@ -4845,7 +4852,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The name "Valley of the Jinn" comes from Arabian folklore, which blamed supernatural spirits for the strange movement of cars and the echoing desert winds.',
-        'Another popular myth says the volcanic mountains are magnetic and pull metal cars upward. Scientific assessments have found no magnetic anomaly: the effect is a classic gravity-hill optical illusion. The surrounding mountains hide the true horizon, so a gentle downhill slope looks like an uphill one.'
+        'Another popular myth says the volcanic mountains are magnetic and pull metal cars upward. Scientific assessments have found no magnetic anomaly: the effect is a classic gravity-hill optical illusion. The surrounding mountains hide the true horizon, so a gentle downhill slope looks like an uphill one.',
+        'In recent years the valley has become a regular outing for Umrah pilgrims, many of them from Pakistan and India. Dozens of cars and buses come, most of them in the early morning. Visitors pour water on the asphalt or put a bottle on the road to test the illusion for themselves. One local taxi driver told Arab News that some brokers promote the story simply to earn money.'
       ],
       religious: [
         'Local authorities and religious scholars clarify that the site has no supernatural activity and no special religious status — it is a natural optical illusion, not a place of worship or ziyarat.'
@@ -6320,7 +6328,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'SEVEN Abha is an indoor entertainment complex between Abha and Khamis Mushait, a short distance from Abha International Airport. It was built by Saudi Entertainment Ventures (SEVEN), a company owned by Qiddiya Investment Company.',
         'Attractions announced for the centre include Discovery Adventures with rope courses, climbing walls and zip lines, the Kawaken indoor rides, the Play-Doh Imagination Centre for children, Golfi mini golf, Cyber Bowling and Scene Cinema. Formula E Karting, an indoor electric karting track 428 metres long, opened later.'
       ],
-      history: ['SEVEN Abha was inaugurated on 5 August 2026 as the first of 14 entertainment destinations the company plans in 13 Saudi cities. SEVEN Tabuk followed later the same month.'],
+      history: [
+        'SEVEN Abha was inaugurated on 5 August 2026 as the first of 14 entertainment destinations the company plans in 13 Saudi cities. SEVEN Tabuk followed later the same month.',
+        'The Governor of Asir, Prince Turki bin Talal, opened it. It was placed close to the airport on purpose, so that visitors can start enjoying the region soon after they land. He said the project was meant to reflect the identity of Asir.'
+      ],
       religious: null,
       highlights: ['Discovery Adventures', 'Formula E Karting', 'Kawaken indoor rides', 'Play-Doh Imagination Centre', 'Mini golf, bowling and cinema'],
       hours: { summary: 'Check the current hours on the official SEVEN site or app', details: [], note: 'Each attraction can have its own hours.' },
@@ -7237,7 +7248,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'Year-round, outside prayer times', duration: '20–30 minutes', dress: 'Modest clothes.', tips: ['Ask locally before photographing inside the mosque.']
     },
     {
-      id: 'darb-zubaydah-al-badayea', name: 'Darb Zubaydah Stations in Al-Badayea: Qasr Ramah & Al-Kura\'', nativeName: 'قصر رامة (موقع رامة الأثري) وموقع الكراع الأثري',
+      id: 'darb-zubaydah-al-badayea', name: 'Basra Pilgrim Road Stations in Al-Badayea: Qasr Ramah & Al-Kura\'', nativeName: 'قصر رامة (موقع رامة الأثري) وموقع الكراع الأثري',
       region: 'qassim', city: 'Al-Badayea', categories: ['heritage','archaeology'], approx: true,
       coords: [25.8168, 43.7059],
       tagline: 'A fortified pilgrim-road station and a rest stop on the old Basra–Makkah Hajj route.',
@@ -7245,9 +7256,13 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Qasr Ramah marks the site of the ancient Ramatan station on the Basra pilgrim road, a fortified stone palace measuring about 39 by 30 metres with 12 towers, built to protect and shelter Hajj caravans.',
         'Nearby, Al-Kura\' Historical Site preserves a historic rest stop and military encampment on the same ancient pilgrim route.'
       ],
-      history: ['Both sites belonged to the chain of stations along Darb Zubaydah, the Abbasid-era pilgrim road linking Iraq to Makkah, improved in the 8th century under Caliph Harun al-Rashid\'s wife Zubaydah and used by pilgrim caravans for centuries afterward.'],
+      history: [
+        'Ramah was a station on the pilgrim road from Basra in Iraq to Makkah, a journey of about 1,200 kilometres. Pilgrims coming through Qassim stopped at An-Nabaj, today\'s Al-Asyah, then at Al-Awsajah, then here at Ramah, and then went on to Dariyah.',
+        'Al-Hajjaj ibn Yusuf Al-Thaqafi, the powerful governor of Iraq, looked after this road in the first century of Islam. Most of its buildings were put up later, in the Abbasid age, and two Abbasid caliphs, Abu Ja\'far Al-Mansur and Harun Al-Rashid, travelled it on their way to Hajj.',
+        'It is a different road from the famous Darb Zubaydah, which came from Kufa. The two met further on, near Dhat Irq, and a side branch of the Basra road joined Darb Zubaydah at Al-Nuqrah.'
+      ],
       religious: ['Historically served Hajj pilgrims travelling toward Makkah.'],
-      highlights: ['Qasr Ramah: 39×30 m fortress with 12 towers', 'Al-Kura\' pilgrim rest stop and military camp', 'Darb Zubaydah pilgrim road'],
+      highlights: ['Qasr Ramah: 39×30 m fortress with 12 towers', 'Al-Kura\' pilgrim rest stop and military camp', 'Old Basra–Makkah pilgrim road'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Naif bin Abdulaziz (ELQ)', road: 'Al-Badayea governorate.', transport: 'Car.' },
@@ -7590,7 +7605,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Ma\'din Al-Nuqrah (the Al-Nuqrah Archaeological Station) was an Abbasid-era copper mine and an important station on Darb Zubaydah, the historic pilgrim road from Kufa to Makkah.',
         'Birkat Al-Humaymah Al-Janubiyah (also called Birkat Al-Hasni) is a historic circular reservoir, roughly 28.5 metres across, with surrounding ruins, built to water pilgrim caravans along the same road.'
       ],
-      history: ['Darb Zubaydah, improved and provisioned under the Abbasid Caliphate from the 8th century onward, ran through this part of Al-Qassim; its mining and water stations, like Ma\'din Al-Nuqrah and Birkat Al-Humaymah, kept pilgrim caravans supplied across the arid route to Makkah.'],
+      history: [
+        'Darb Zubaydah, improved and provisioned under the Abbasid Caliphate from the 8th century onward, ran through this part of Al-Qassim; its mining and water stations, like Ma\'din Al-Nuqrah and Birkat Al-Humaymah, kept pilgrim caravans supplied across the arid route to Makkah.',
+        'Al-Nuqrah was a real crossroads. The road from Kufa passed through it, and a branch of the road from Basra joined it here on the way to Madinah. Al-Humaymah was a stop on that same branch.',
+        'It had two pools, a palace and a mosque, which are said to have been built by Khalisah, a servant of Queen Zubaydah. Road markers found in the area once told pilgrims how far they had come.'
+      ],
       religious: ['Historic stations on the Hajj pilgrim road from Iraq to Makkah.'],
       highlights: ['Abbasid-era copper mine', 'Darb Zubaydah pilgrim station', '28.5 m circular historic reservoir'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7625,7 +7644,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Dulaymiyah Archaeological Site, discovered in 2023, holds the first two Dadanitic inscriptions ever recorded in Al-Qassim Province, alongside a historic well — Dadanitic script was used by the ancient Dadan/Lihyan kingdom centred far to the north-west around present-day AlUla, making this an unusually significant find for the region.',
         'Jabal Aban Al-Ahmar is a historic mountain referenced in pre-Islamic Arabic poetry and tied to the history of ancient Arab tribes, distinct from the similarly named Jabal Aban Al-Asmar in neighbouring Al-Nabhaniyah governorate.'
       ],
-      history: ['The 2023 discovery at Al-Dulaymiyah extended the known geographic range of Dadanitic writing further east than previously documented in Al-Qassim.'],
+      history: [
+        'On 15 April 2023 the Heritage Commission announced a surprise from Al-Dulaymiyah. Two memorial inscriptions in Dadanitic, the writing of the ancient kingdom of Dadan at AlUla, had been found on the rocks here, one in the early form of the script and one in the late form.',
+        'Why would someone from so far away write on a rock in Qassim? The likely answer is trade. The find suggests that a caravan road crossed the middle of Arabia and linked Dadan with the kingdom of Kinda, whose capital was at Al-Faw in the south.',
+        'The same rocks also carry Thamudic writing and drawings of camels, ostriches and ibex from the Iron Age.'
+      ],
       religious: null,
       highlights: ['First Dadanitic inscriptions found in Al-Qassim (2023)', 'Historic well', 'Mountain named in pre-Islamic poetry'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
@@ -7640,7 +7663,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [27.4770, 41.6981],
       tagline: 'A regional museum covering Hail\'s geology, history and folk heritage.',
       overview: ['Hail Regional Museum, about 1,500 m² across several halls, covers the region\'s geology in one section and its history in the "Hail Through History" hall, with paintings, texts and historical photos, plus folk heritage displays — traditional industries, clothing, jewellery, cooking utensils and farm tools.'],
-      history: ['Sources differ on the opening date (one source gives 1425 AH / c. 2004, another describes a post-1970s opening).'],
+      history: [
+        'Saudipedia dates the opening of the museum to 1425 AH, about 2004, though another account puts it earlier.',
+        'Its halls follow the story of Hail step by step. They begin with the rocks and the Stone Age, go on through the time before Islam and the Islamic centuries, and end with the Saudi era and the emirs who governed here. One corner remembers the region\'s first schools, with their old books and letters.'
+      ],
       religious: null,
       highlights: ['Geology hall', 'Hail Through History hall', 'Folk heritage artefacts'],
       hours: { summary: 'Check locally for current hours', details: [], note: '' },
@@ -8156,7 +8182,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.1632, 42.6474],
       tagline: 'Finds from Neolithic flints to Islamic-era coins, beside the Al-Adrasah archaeological site.',
       overview: ['The Jazan Museum of Archaeology and Heritage, also called the Jazan Regional Museum, is in the town of Sabya and is the province\'s principal archaeology and heritage museum. It sits next to the Al-Adrasah archaeological site and displays a wide range of finds from the region, spanning from Neolithic flint tools to Islamic-period currency and other relics.'],
-      history: ['Founded in 1983. Run as part of the Jazan region heritage-preservation network alongside the Al-Adrasah site.'], religious: null,
+      history: [
+        'The museum was founded in 1403 AH, about 1983. Its task is to show the people of Jazan, and their guests, how old and how rich the region\'s history is.',
+        'Few regions have so many different worlds side by side, and the collection comes from all of them: the mountains, the plains, the coast and the islands.'
+      ], religious: null,
       highlights: ['Neolithic stone tools', 'Islamic-era coins', 'Adjacent Al-Adrasah archaeological site'],
       hours: { summary: 'Check locally', details: [], note: '' },
       tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
@@ -10781,6 +10810,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Darb Zubaydah, commissioned and developed under the patronage of Zubaydah bint Ja\'far — wife of the Abbasid Caliph Harun al-Rashid — was one of the most ambitious infrastructure projects of the early Islamic period, with wells, reservoirs, milestones and rest stations built across hundreds of kilometres of desert.'
       ],
       history: [
+        'The road is older than its name. People were already using it before Islam, and it became a great pilgrim highway under the Abbasids, between 750 and 1258. Queen Zubaydah, the wife of Harun Al-Rashid, made the Hajj in 176 AH, about 793, and saw how much the pilgrims suffered. That is said to be why she spent so much on the road.',
+        'It ran for about 1,300 kilometres from Kufa to Makkah, with 27 main stations roughly 50 kilometres apart and 58 smaller rest stops in between. In places workers cleared a way about 18 metres wide through black lava fields.',
         'Zubaydah famously funded extensive water engineering works along the pilgrim road bearing her name, reportedly spending vast sums to ensure safe passage and reliable water for the hundreds of thousands who made the Hajj journey from Iraq each year.',
         'Umm Al-Doum\'s position as a stop along this route places the governorate within one of the most historically significant pilgrim infrastructure projects of the early Islamic world, alongside the Darb Zubaydah stations found further north and east.'
       ],
@@ -11064,7 +11095,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'SEVEN Al Hamra is a large entertainment complex in the Al Hamra district of eastern Riyadh, where King Abdullah Road meets the Eastern Ring Road. It was built by Saudi Entertainment Ventures (SEVEN), a company owned by Qiddiya Investment Company.',
         'The project was announced with about 168,000 m² of space. Reported attractions include Formula E Karting, a Transformers experience, indoor skydiving, climbing, surfing, bowling and cinema, with restaurants and shops.'
       ],
-      history: ['The SAR 3.6 billion project is part of the company\'s plan for 14 entertainment destinations in 13 Saudi cities. SEVEN Abha and SEVEN Tabuk opened first, in August 2026.'],
+      history: [
+        'The SAR 3.6 billion project is part of the company\'s plan for 14 entertainment destinations in 13 Saudi cities. SEVEN Abha and SEVEN Tabuk opened first, in August 2026.',
+        'When the plans were shown in December 2025, the developers insisted that it was not a theme park. They described ten zones under one roof, with an indoor Ferris wheel without a hub in the middle and what they called the world\'s first Transformers attraction. The whole programme of 14 destinations was put at SAR 50 billion.'
+      ],
       religious: null,
       highlights: ['Formula E Karting', 'Transformers experience', 'Indoor skydiving, climbing and surfing', 'Bowling and cinema', 'Restaurants and shops'],
       hours: { summary: 'Trial opening — check the current hours on the official SEVEN site or app', details: [], note: 'Hours can change during the trial period.' },
@@ -14885,7 +14919,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Its clear turquoise water, coral reefs and white sand make it popular for swimming, snorkelling, diving and fishing. On clear days you can see Tiran Island and the mountains around Sharm El-Sheikh across the water.'
       ],
       history: [
-        'The cape is known for the abandoned wreck of a Consolidated PBY Catalina amphibious aircraft lying on the sand. In March 1960 an American family flying around the world landed on the beach and was mistakenly fired upon; the family was rescued and taken to Jeddah, but the damaged plane was left on the shore.',
+        'The old aeroplane on this beach belonged to Thomas Kendall, a rich businessman from Los Angeles. In 1959 he set off to fly around the world with his wife, their four children and some friends, in Catalina flying boats that he had turned into flying hotels.',
+        'On 22 March 1960 the family flew out of Luxor in Egypt, saw this beautiful empty beach and came down for the night. They had no permit to land. It was a tense time in the region, and the next afternoon men on the shore, fearing an attack from the air, opened fire. The shooting went on for about 30 minutes and around 300 bullets hit the plane.',
+        'Nobody was hurt. The family was taken to Jeddah and later went home to America, but the plane never flew again. It still lies on the sand, now with a fence around it.',
         'The headland is planned as the western end of THE LINE in NEOM, and has been proposed as the Saudi landing point of a future Saudi–Egypt causeway across the Strait of Tiran.'
       ],
       religious: null,
@@ -15153,7 +15189,10 @@ TG.registerCountry('saudi-arabia', 'en', {
         'SEVEN Tabuk is a fully indoor entertainment centre on King Faisal Road in Tabuk city, made for families and young people and usable in any weather. It is run by Saudi Entertainment Ventures (SEVEN), a company owned by Qiddiya Investment Company.',
         'Its attractions include Discovery Adventures, Hot Wheels E-Karting, Kawaken and Kawaken Junior, Golfi indoor golf, Cyber Bowling and Scene Cinema, along with restaurants and social areas.'
       ],
-      history: ['Work on the project was announced in January 2023. The opening was announced on 16 August 2026, making it the second SEVEN destination in the Kingdom after SEVEN Abha.'],
+      history: [
+        'Work on the project was announced in January 2023. The opening was announced on 16 August 2026, making it the second SEVEN destination in the Kingdom after SEVEN Abha.',
+        'For the north-west of the country it was something new: a large entertainment centre of its own, opened only days after the first one in Abha. The company\'s chairman, Abdullah Al Dawood, said the aim is to build places that are welcoming and close to the communities around them.'
+      ],
       religious: null,
       highlights: ['Discovery Adventures', 'Hot Wheels E-Karting', 'Kawaken and Kawaken Junior', 'Golfi and Cyber Bowling', 'Scene Cinema'],
       hours: { summary: 'Reported: weekdays 4:00 PM – midnight; weekends 4:00 PM – 1:00 AM', details: ['Scene Cinema: reported daily 4:00 PM – 3:30 AM'], note: 'One source lists 10:00 AM – 10:00 PM instead, so check the official SEVEN site or app before going.' },
@@ -15201,7 +15240,8 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Tayma Museum of Archaeology and Ethnography opened in 1987 with six galleries covering the prehistoric, pre-Islamic and Islamic eras of the oasis\'s long history. Al-Fajr Heritage Museum is a smaller private collection in the Haddaj district focused on regional antiquities.'
       ],
       history: [
-        'The official museum (1987) reflects Tayma\'s significance as one of Arabia\'s most thoroughly documented ancient oasis towns; Al-Fajr is one of several privately run local collections found across Tabuk Province.'
+        'The Tayma Museum was built in 1403 AH, about 1983, and opened to visitors in 1407 AH, about 1987. It was made to tell the story of an oasis that was once one of the great trading centres of northern Arabia.',
+        'One of the stars of that story is not in Tayma at all. The famous Tayma Stele, a carved and inscribed stone from the oasis, is kept in the Louvre in Paris. The museum\'s pre-Islamic hall presents it together with the town\'s own landmarks, Qasr Al-Hamra and the great well of Haddaj.'
       ],
       religious: null,
       highlights: [
@@ -16624,7 +16664,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.502688, 44.571918],
       tagline: 'A famous 2nd-millennium-BCE "Hunter\'s Drawing" carving and a caravan-route sandstone mountain of camel, horse and lion art.',
       overview: ['Najd Khayran is home to the renowned "Hunter\'s Drawing," a rock carving dated to the 2nd millennium BCE and one of the best-known individual images within the wider Hima rock-art landscape. Jabal Al-Kawkab, a sandstone mountain along an old caravan route, carries numerous carvings of camels, horses and lions left by travellers over centuries.'],
-      history: ['Both sites belong to the Hima cultural area\'s broader record of rock art produced by generations of travellers and herders moving along the routes crossing this part of Najran, from deep prehistory into the historic period.'],
+      history: [
+        'Najd Khayran is the northernmost part of the Hima World Heritage area. Thousands of pictures cover its cliff. When it rains, a waterfall pours over the overhang, and that may be one reason why people kept coming back. Some scenes show people with great bulls, and in a few of them figures seem to be leaping over the animals.',
+        'Jabal Al-Kawkab holds thousands of inscriptions. In a narrow gorge there, Al-Khushaybah, rainwater gathers in one of the few natural pools of the region. A Japanese team led by Kawatoko studied the gorge in 2002.',
+        'Both sites belong to the Hima cultural area\'s broader record of rock art produced by generations of travellers and herders moving along the routes crossing this part of Najran, from deep prehistory into the historic period.'
+      ],
       religious: null,
       highlights: ['The 2nd-millennium-BCE "Hunter\'s Drawing"', 'Camel, horse and lion carvings at Jabal Al-Kawkab', 'Sandstone caravan-route mountain'],
       hours: { summary: 'Daylight hours', details: [], note: 'Part of a protected UNESCO-area landscape — do not touch the carvings.' },
@@ -16638,7 +16682,13 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.296727, 44.514905],
       tagline: 'A cluster of smaller rock-art and inscription panels scattered through the UNESCO Hima cultural landscape.',
       overview: ['Beyond its best-known panels, the Hima cultural area contains a wide scatter of further sites, each contributing its own carvings and inscriptions: Dhibah, a protected inscription area; Minshaf, a 119-hectare zone of wildlife and horse-rider rock art; Wadi Shas\'a, with more than 20 inscription panels naming the ancient kingdoms of Qataban and Hadramawt; Al-Khushaybah, a rainwater-collection site with 262 recorded inscriptions including Kufic script dated to 23 AH; Farzah Al Hijab, a Bronze-to-Iron-Age stone tomb complex; Jabal Al-Mawaqi\', with prehistoric rock art and inscriptions; Jabal Al-Samma, known for its "dancing figures" and battle scenes; Wadi Al-Musamma, with Thamudic inscriptions and livestock carvings; \'An Al-Na\'amah, with ostrich, camel and Thamudic carvings; and Al-Musannanat, an archaeological site of stone piles arranged comb-like along a ridge.'],
-      history: ['These sites together form the dense secondary layer of the Hima Cultural Area inscribed by UNESCO in 2021 — a landscape shaped by thousands of years of herders, traders and travellers passing through this corridor of the Najran region and leaving a record in stone.'],
+      history: [
+        'Caravans came through here because of water. The wells of Hima, each about 20 metres deep, are believed to have been in use for at least 3,000 years, and they still give water today. While travellers rested, they drew and wrote on the rocks around them.',
+        'Dhibah holds a rare surprise: rock drawings of elephants with their drivers. Researchers link them to the campaign of the ruler Abraha around 570 CE, the year that Arabs remember as the Year of the Elephant.',
+        'At Minshaf the drawings are older. Great bulls and cows, some two metres long and covered with patterns, were cut in the Bronze Age, before this land finally turned to desert.',
+        'The outside world learned of all this in 1951 and 1952, when an expedition led by Philby, Ryckmans and Lippens crossed the area. Lippens even left an inscription of his own at Al-Khushaybah.',
+        'These sites together form the dense secondary layer of the Hima Cultural Area inscribed by UNESCO in 2021 — a landscape shaped by thousands of years of herders, traders and travellers passing through this corridor of the Najran region and leaving a record in stone.'
+      ],
       religious: null,
       highlights: ['Wadi Shas\'a\'s Qataban/Hadramawt inscriptions', 'Al-Khushaybah\'s 262 recorded inscriptions (23 AH Kufic)', 'Jabal Al-Samma\'s "dancing figures"', 'Minshaf\'s 119-hectare wildlife rock art'],
       hours: { summary: 'Daylight hours', details: [], note: 'Part of a protected UNESCO site — do not touch or trace the carvings.' },
