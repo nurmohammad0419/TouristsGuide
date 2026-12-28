@@ -6280,7 +6280,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.1999, 42.4996],
       tagline: 'A hilltop park above Abha with jacaranda trees and city views.',
       overview: ['A green hillside park overlooking Abha, with flower beds, lawns and walking trails. It is especially known for jacaranda trees that bloom purple in spring, alongside other perennial trees, and views over the city below.'],
-      history: ['Part of Abha\'s network of hillside city parks.'], religious: null,
+      history: [
+        'Part of Abha\'s network of hillside city parks.',
+        'Abha has been a leading holiday city since the 1980s. It gets some of the most rain in the Kingdom, 300 to 470 mm a year in the high places, and the average summer high is only about 26 degrees. This is why parks do so well here.',
+        'A cable car has linked New Abha, the Green Mountain, the dam lake and Abu Kheyal Park. In 2017 Abha was chosen as the Arab tourism capital. We found no published opening date for the park.'
+      ], religious: null,
       highlights: ['Jacaranda blooms (spring)', 'City viewpoint', 'Walking trails', 'On-site restaurant'],
       hours: { summary: 'Reportedly open 24 hours; confirm locally', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -6500,7 +6504,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2194, 42.4986],
       tagline: 'A stone arch bridge over the Abha riverbed, possibly the oldest bridge in Saudi Arabia.',
       overview: ['A stone bridge spanning the dry Wadi Abha riverbed, linking the historic Al-Bastah quarter with Adl Park. Built with the thick arches and pointed buttresses typical of Ottoman engineering, it is often cited as one of the oldest — possibly the oldest — bridges in Saudi Arabia.'],
-      history: ['One source dates it to 1872 (1289 AH), from the late Ottoman period. Sources disagree on its exact dimensions (roughly 32–140 m long, about 6 m high).'],
+      history: [
+        'One source dates it to 1872 (1289 AH), from the late Ottoman period. Sources disagree on its exact dimensions (roughly 32–140 m long, about 6 m high).',
+        'Abha was then a town of many separate quarters. It became the capital of Asir in 1242 AH (1827), when Prince Ali bin Mujaththal moved here. Quarters such as Manadhir, Al-Qura and Muftahah slowly grew together into one town.',
+        'Old forts stand on the hills around the town too, such as Shamsan and Al-Duql. Al-Duql Castle was built between 1914 and 1916, high above Wadi Abha.'
+      ],
       religious: null,
       highlights: ['Ottoman stone-arch architecture', 'Riverbed vantage point', 'Al-Bastah historic quarter nearby'],
       hours: { summary: 'Open at all times', details: [], note: '' },
@@ -8746,7 +8754,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [17.0144, 42.3733],
       tagline: 'A Red Sea headland site spanning South Arabian antiquity to the 13th century.',
       overview: ['Ras Tarfah is an archaeological site on a headland within the Red Sea near the Sabya coast, with remains dating from the civilisation of southern Arabia through the early Islamic period to as late as the 13th century.'],
-      history: ['One of several multi-period coastal sites recorded along the Jazan Red Sea coast.'], religious: null,
+      history: [
+        'One of several multi-period coastal sites recorded along the Jazan Red Sea coast.',
+        'Two old roads crossed Jazan between Yemen and the Hijaz. One followed the coast. The other, called Al-Jaddah Al-Sultaniyah, ran through the middle of the plain. Traders and pilgrims used both.',
+        'Other sites on this coast are older still. The fishing village of Al-Sihi has pottery from about 2000 to 1000 BC, and Al-Sharjah was an Islamic port until the 15th century. We found no full dig report for Ras Tarfah.'
+      ], religious: null,
       highlights: ['Multi-period coastal archaeological remains'],
       hours: { summary: 'Open area, daylight hours', details: [], note: 'Remote — a local guide is recommended.' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -8813,7 +8825,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4864, 44.1628],
       tagline: 'A Najran heritage village with over 20 centuries-old mud palaces.',
       overview: ['Al-Lijam is one of Najran\'s 34 recognised heritage villages, known for more than 20 mud houses and palaces of varying height and style, blending ancient and more recent building styles.'],
-      history: ['One of Najran\'s historic mud-architecture villages, now part of local heritage-tourism efforts.'], religious: null,
+      history: [
+        'One of Najran\'s historic mud-architecture villages, now part of local heritage-tourism efforts.',
+        'The valley around the village has been settled for a very long time. The name "Nagran" is written in old stone texts at Al-Ukhdud, and ancient Najran appeared early in the first thousand years before Christ. It was a trading town ruled for a time by the Sabaeans.',
+        'Farmers here still grow vegetables, citrus fruit and dates. We found no exact dates for the mud houses of Al-Lijam.'
+      ], religious: null,
       highlights: ['20+ traditional mud houses and palaces', 'Mix of ancient and modern Najdi/Najrani building styles'],
       hours: { summary: 'Open area, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -8979,7 +8995,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.902085, 41.711793],
       tagline: 'A dam-overlooking park with a corniche walkway in Bani Kabeer, Baljurashi.',
       overview: ['Al-Janabeen Park, in Bani Kabeer, Baljurashi Governorate, sits beside the Al-Janabeen Dam with a corniche walkway running along the park overlooking the reservoir and surrounding mountain scenery.'],
-      history: ['Developed as a municipal park alongside the existing Al-Janabeen Dam reservoir.'], religious: null,
+      history: [
+        'Developed as a municipal park alongside the existing Al-Janabeen Dam reservoir.',
+        'Bani Kabir is also home to the old village of Al-Abadil. It is built beside huge rocks and has covered lanes, courtyards and rock caves, with farm terraces next to it.',
+        'Baljurashi has several other dams, such as Al-Marzuq and Al-Habis. Al-Janabeen is an administrative centre, about 32 km north-east of Baljurashi town. We found no published building date for the dam.'
+      ], religious: null,
       highlights: ['Dam-overlooking corniche walkway', 'Mountain scenery'],
       hours: { summary: 'Daily, daytime to evening', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -9243,7 +9263,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [16.7107, 42.9531],
       tagline: 'A private weapons museum, a 300-year-old Sunday market, and an ancient Sabaean-inscribed city.',
       overview: ['Ahad Al-Masarihah Governorate centres on its Sunday Traditional Market, one of the Tihama\'s largest, with a history of more than 300 years. The Al-Aliyah Museum (also called the Al-Dagharir Archaeological Museum) is a private collection of historic weapons, clothing and documents. The governorate\'s older history runs deeper still: Al-Khasuf Archaeological Site is identified in Sabaean inscriptions as one of the oldest cities in southern Arabia, and the volcanic-stone ruins known as Mahd Al-Husoun carry further Musnad (ancient South Arabian) inscriptions.'],
-      history: ['Sabaean-era inscriptions place Ahad Al-Masarihah among the longest-settled parts of the Jazan Tihama, with its weekly market tradition continuing that long history of trade into the present day.'],
+      history: [
+        'Sabaean-era inscriptions place Ahad Al-Masarihah among the longest-settled parts of the Jazan Tihama, with its weekly market tradition continuing that long history of trade into the present day.',
+        'The place helps to explain the market. Ahad Al-Masarihah lies in the southern plain, about 48 km from Jazan city. The governorates of Samtah, Al-Harth, Al-Aridhah and Abu Arish all border it.',
+        'The old middle road between Yemen and the Hijaz also crossed this plain. About 130,545 people live in the governorate today.'
+      ],
       religious: null,
       highlights: ['300-year-old Sunday traditional market', 'Al-Aliyah private weapons & artefacts museum', 'Sabaean-inscribed ancient city (Al-Khasuf)', 'Musnad-inscribed Mahd Al-Husoun ruins'],
       hours: { summary: 'Market: Sundays. Sites: daylight hours.', details: [], note: '' },
@@ -9347,7 +9371,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [17.7228, 42.2525],
       tagline: 'Pre-Islamic box graves, a well cited in old poetry, and a museum of Abbasid-era coins.',
       overview: ['Al-Darb Governorate holds a scatter of smaller archaeological sites: the Al-Kadrah Box Graves, pre-Islamic stone tombs; Al-Batraj Ancient Well, mentioned in pre-Islamic poetry; and the archaeological sites of Reem (coins, pottery and inscriptions found in its wadi), Jandalah (multi-period inscriptions) and the Khabt bin Jubran, Al-Tahliyah and Al-Khabt sites (historic cannons and Islamic-era ruins). The Nawadir Al-Darb Museum brings a selection of this governorate\'s finds together, including Athari Dinar coins, 18th-century weapons and stone tools.'],
-      history: ['These scattered sites, from pre-Islamic burials to Islamic-era cannon emplacements, reflect Al-Darb\'s long history as a contested and well-travelled stretch of the southern Tihama coast.'],
+      history: [
+        'These scattered sites, from pre-Islamic burials to Islamic-era cannon emplacements, reflect Al-Darb\'s long history as a contested and well-travelled stretch of the southern Tihama coast.',
+        'Al-Darb is the northern door of Jazan, about 125 km from the city of Jazan and next to Asir. Old trade and Hajj roads between Yemen and the Hijaz ran along this plain. People have needed good wells here for a very long time.',
+        'Several big valleys, such as Reem, Itwad and Baydh, cross the area. About 69,000 people live in the governorate.'
+      ],
       religious: null,
       highlights: ['Pre-Islamic Al-Kadrah box graves', 'Al-Batraj Well, cited in old Arabic poetry', 'Nawadir Al-Darb Museum (Athari Dinar coins, 18th-century weapons)'],
       hours: { summary: 'Open area, daylight hours. Museum hours vary.', details: [], note: '' },
@@ -9361,7 +9389,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [17.028073, 43.074039],
       tagline: 'Stone heritage villages, a grain-storage fort and a market over 135 years old.',
       overview: ['Al-Aridhah Governorate\'s historic core includes Madkhal Heritage Village and Al-Jawwah Historical Village, both traditional stone-built villages — Al-Jawwah is additionally known for its old Saturday market. Abu Sammah Fort, a stone fort, served historic military, administrative and grain-storage functions. The Al-Aridhah Traditional Thursday Market, more than 135 years old, remains one of Jazan\'s oldest continuously-run traditional markets. Further into the mountains, the Jabal Sala Archaeological Sites & Ad\'s Canopy preserve pre-Islamic stone forts, wells and rock formations, while the circular Al-Humayrah Ancient Burials and the inscriptions at Jabal Al-Murayya add further pre-Islamic archaeological interest.'],
-      history: ['Al-Aridhah\'s cluster of stone villages, a 135-year-old market and pre-Islamic burial and rock-art sites together trace a long continuity of highland settlement on the Jazan–Asir border.'],
+      history: [
+        'Al-Aridhah\'s cluster of stone villages, a 135-year-old market and pre-Islamic burial and rock-art sites together trace a long continuity of highland settlement on the Jazan–Asir border.',
+        'Al-Aridhah lies in the mountains of eastern Jazan, about 65 km from Jazan city, beside the border with Yemen. The Sala, Qays and Al-Abadil mountains are here. Kadi, a plant with a strong sweet smell, grows in Wadi Khumran.',
+        'About 79,730 people live in the governorate. We found no written founding dates for the two villages.'
+      ],
       religious: null,
       highlights: ['Traditional stone-built heritage villages', 'Thursday market, 135+ years old', 'Abu Sammah grain-storage fort', 'Pre-Islamic burials and rock inscriptions'],
       hours: { summary: 'Market: Thursdays. Villages/sites: daylight hours.', details: [], note: '' },
@@ -10102,7 +10134,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Bahrah\'s location, roughly midway along the historic road, made it a natural place to rest animals, resupply water and break the journey, a role it played for generations of hajjis and traders.',
-        'As modern roads and vehicles replaced camel caravans through the 20th century, the old town\'s original function faded, leaving its historic core as a record of how the Jeddah–Makkah journey was once made.'
+        'As modern roads and vehicles replaced camel caravans through the 20th century, the old town\'s original function faded, leaving its historic core as a record of how the Jeddah–Makkah journey was once made.',
+        'Bahrah is now a governorate with about 94,603 people. It lies about 34 km east of Jeddah and 58 km from Makkah, and main road 40, which runs across the country to Dammam, passes through it.'
       ],
       highlights: ['Historic caravan rest-stop architecture', 'Position on the old Jeddah–Makkah pilgrim road', 'A contrast to Wadi Fatimah\'s more agricultural villages'],
       hours: { summary: 'Open town, daylight hours', details: [], note: '' },
@@ -10445,7 +10478,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The fort would have protected the village\'s grain stores, livestock and water sources, while the surrounding terraces — built up over generations — allowed cultivation on land that would otherwise be too steep to farm.',
-        'Villages of this kind across the Sarawat escarpment developed broadly similar defensive and agricultural patterns in response to shared geography, making Abithah representative of a wider highland way of life.'
+        'Villages of this kind across the Sarawat escarpment developed broadly similar defensive and agricultural patterns in response to shared geography, making Abithah representative of a wider highland way of life.',
+        'Adham has many old forts. Saudipedia names Al-Mushayyad, Al-Jadidah, Al-Qarn, Shabah, Al-A\'la, Al-Qarin and Al-Jubb. Rock carvings are also known here, such as Abu Al-Nuqur in Wadi Haliyah. We found no building date for Hisn Abithah.'
       ],
       highlights: ['Historic stone fort', 'Surrounding terraced farmland', 'A complete example of fort-plus-village highland settlement'],
       hours: { summary: 'Open site, daylight hours', details: [], note: '' },
@@ -10848,7 +10882,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Villages across the Sarawat range developed a shared architectural response to their environment — steep slopes, seasonal rain and the need for defence — using local stone and juniper wood rather than imported materials, giving the region a visually distinct and highly durable vernacular style.',
-        'Al-Kalada\'s long occupation, continuous enough to require two forts and a mosque, suggests it held a more central role within its cluster of villages than its smaller neighbours.'
+        'Al-Kalada\'s long occupation, continuous enough to require two forts and a mosque, suggests it held a more central role within its cluster of villages than its smaller neighbours.',
+        'Bani Saad is one of the six centres of Maysan, about 190 km east of Makkah. Only 28,765 people live in the whole governorate, one of the smallest numbers in Makkah Province.'
       ],
       highlights: ['Al-Kalada village — about 600 years old, with two forts and a mosque', 'Laghab archaeological village', 'Al-Ghadran heritage village, Jedarah area', 'Traditional Sarawat stone-and-juniper architecture'],
       hours: { summary: 'Open villages, daylight hours', details: [], note: '' },
@@ -10869,7 +10904,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Multi-storey stone houses in this region typically kept livestock and stores on the ground floor, with family living quarters above — a practical response to limited flat land and the need to secure both people and resources.',
-        'The accompanying watch towers reflect the same security concerns seen throughout the Sarawat highlands, where villages needed to monitor approaches from the surrounding mountains and valleys.'
+        'The accompanying watch towers reflect the same security concerns seen throughout the Sarawat highlands, where villages needed to monitor approaches from the surrounding mountains and valleys.',
+        'Al-Qari\'ah Bani Malik is one of the six centres of Maysan Governorate, between Taif in the north and Al-Bahah in the south. We found no published founding date for Asfah.'
       ],
       highlights: ['Multi-storey stone houses on a mountain slope', 'Defensive watch towers', 'Traditional southern Hijaz highland village layout'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'A short climb may be needed to reach parts of the village.' },
@@ -10936,7 +10972,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Lava fields like Harrat Sabi\' have been used by nomadic and settled communities for centuries despite their harsh terrain, valued for the wells and shelter they could provide, as shown by the stone enclosures and ruined settlements scattered across the field.',
-        'Caves like Ghar Al-Habashi form through a well-understood volcanic process and, once stable, often attracted use as shelter or waypoints by travellers crossing the otherwise exposed harrat landscape.'
+        'Caves like Ghar Al-Habashi form through a well-understood volcanic process and, once stable, often attracted use as shelter or waypoints by travellers crossing the otherwise exposed harrat landscape.',
+        'Ranyah Governorate is huge, about 62,000 square km. Lava fields, mountains, high plains and the Subay\' sands all meet in it. Granite is one of the stones people quarry there.'
       ],
       highlights: ['Ghar Al-Habashi — a 581 m lava-tube cave, Saudi Arabia\'s second-longest', 'Ancient wells and stone enclosures across the lava field', 'Ruins of the historic settlements of Al-Salsan and Al-Abl'],
       hours: { summary: 'Open site, daylight hours', details: [], note: 'Bring a torch and sturdy shoes for exploring the cave; uneven volcanic terrain throughout.' },
@@ -10979,7 +11016,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'The Banu Hilal tribal confederation and later Ottoman administration both left their mark on fortification styles across this region, and Al-Maghra\'s mixed stone-and-mud construction reflects that layered history.',
-        'Mountain wells like Bir Al-Hijazah were essential infrastructure for both settled villages and passing caravans in this arid terrain, and their survival alongside nearby rock art ties together the settled and nomadic sides of the region\'s history.'
+        'Mountain wells like Bir Al-Hijazah were essential infrastructure for both settled villages and passing caravans in this arid terrain, and their survival alongside nearby rock art ties together the settled and nomadic sides of the region\'s history.',
+        'Old villages stand on both banks of Ranyah\'s great valley. The governorate has mountains named in poems from before Islam, along with caves and carved rocks. It became a governorate in 1400 AH (1980), and about 49,854 people live there.'
       ],
       highlights: ['Hilali and Ottoman-era fortified village', 'Bir Al-Hijazah — a historic mountain-cut well', 'Prehistoric camel-caravan rock art'],
       hours: { summary: 'Open site, daylight hours', details: [], note: '' },
@@ -11508,7 +11546,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Shuaib Umm Qasr is a natural tributary of Wadi Hanifa in the Al-Oraija Al-Wusta district, rehabilitated under the Green Riyadh Project and reopened as a landscaped urban park. A zigzagging elevated "sports bridge" — the site\'s architectural centrepiece — switches back and forth down the slope of the wadi, lit end to end at night.',
         'Beneath and around the bridge are walking, jogging and cycling paths, planted terraces, small waterfalls and water features, with seating areas and restrooms for visitors. After dark the lighting along the whole structure makes it one of Riyadh\'s most photographed new spots.'
       ],
-      history: ['The site is one of several natural valleys the Green Riyadh Project has rehabilitated and reopened as public green space, turning what was previously an unused desert wadi into a landscaped park.'],
+      history: [
+        'The site is one of several natural valleys the Green Riyadh Project has rehabilitated and reopened as public green space, turning what was previously an unused desert wadi into a landscaped park.',
+        'Green Riyadh is one of the four big city projects that King Salman launched on 19 March 2019. It plans to plant more than 7.5 million trees by 2030. Work on the valleys and their side streams, like this one, is part of the plan.',
+        'The project also aims to raise the green share of the city from 1.5% to 9% and to water the plants with treated water.'
+      ],
       religious: null,
       highlights: ['The zigzag elevated sports bridge, lit at night', 'Small waterfalls and water features', 'Walking, jogging and cycling paths', 'Landscaped planting along the valley', 'Free, family-friendly evening outing'],
       hours: { summary: 'Open daily; most photographed and busiest after sunset when the lighting is on', details: [], note: 'A newly reopened public space — facilities are being finished in stages.' },
@@ -12899,6 +12941,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Like many Najdi governorate centres, Al-Rayn developed a modern administrative core next to its historic settlement rather than replacing it outright, leaving the old quarter as a direct physical link to the area\'s past.',
+        'Old Al-Rayn is still an administrative centre of its own, to the north-west of the main town. The governorate lies about 194 km from Riyadh. It is very large, about 40,000 square km, but only 28,243 people live there.',
+        'Wadi Al-Rayn and black mountains such as Dassas and Batran are the landmarks around it. We found no founding date for the old houses.'
       ],
       religious: null,
       highlights: ['Traditional mud-brick settlement remains', 'Direct proximity to the modern governorate centre', 'A tangible link to pre-modern Al-Rayn'],
@@ -14996,7 +15040,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [19.8400, 41.5200],
       tagline: 'Three small stone-built villages scattered through Baljurashi Governorate.',
       overview: ['Baljurashi Governorate holds a number of smaller heritage villages beyond its best-known sites. Al-Ghazi is an old traditional quarter of stone houses; Al-Shukran is a small historic settlement of similar construction; and Al-Mazra\'ah ("the farm") preserves an old agricultural stone village, reflecting the farming life that supported Baljurashi\'s highland communities.'],
-      history: ['Each represents the same basic pattern of small stone-built farming settlements that make up most of Al-Bahah\'s highland villages, without individually documented histories of their own.'],
+      history: [
+        'Each represents the same basic pattern of small stone-built farming settlements that make up most of Al-Bahah\'s highland villages, without individually documented histories of their own.',
+        'The villages belong to an important town. Baljurashi is named after the Baljurashi tribe, part of Ghamid. From 1370 to 1383 AH (1951 to 1963) the government offices of the whole region were here.',
+        'The governorate also has the old Saturday market and Jabal Hazna, 2,211 metres high. Al-Shukran is the name of one of its forests too.'
+      ],
       religious: null,
       highlights: ['Al-Ghazi traditional quarter', 'Al-Shukran historic settlement', 'Al-Mazra\'ah agricultural village'],
       hours: { summary: 'Daytime', details: [], note: '' },
@@ -15400,7 +15448,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.1135, 41.2798],
       tagline: 'Two small private heritage museums in Al-Mandaq Governorate.',
       overview: ['Al-Mandaq Governorate holds two small private heritage museums: the Daws Heritage Museum, displaying items from the local Daws area, and the Al-Deerah Museum, covering traditional everyday life and historic objects — both part of the province\'s wider pattern of family-run heritage collections.'],
-      history: ['Both reflect the private-collector tradition found across Al-Bahah Province, preserving local material culture.'],
+      history: [
+        'Both reflect the private-collector tradition found across Al-Bahah Province, preserving local material culture.',
+        'Daws is more than the name of a museum. It is one of the four centres of Al-Mandaq, about 23 km north-west of the town.',
+        'Farming tools matter in this area. Water runs in the valleys all year, and people grow grapes, pomegranates and figs. We found no opening dates for the two museums.'
+      ],
       religious: null,
       highlights: ['Daws Heritage Museum', 'Al-Deerah Museum'],
       hours: { summary: 'Check locally', details: [], note: '' },
@@ -15414,7 +15466,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [20.2179, 41.2044],
       tagline: 'A wider scatter of stone villages and forts filling out Al-Mandaq Governorate\'s heritage landscape.',
       overview: ['Al-Mandaq Governorate\'s escarpment holds a further scatter of stone villages and defensive forts beyond its named palaces. Al-Halah and Rams are traditional stone villages; Mashniyah Fort and the Al-Nusba Forts are watch-forts guarding the approaches; Al-Qarn is an old stone settlement; Al-Rayhan preserves another traditional village; Dhib marks an older archaeological settlement; and Al-Zahr Fort rounds out the governorate\'s chain of defensive structures.'],
-      history: ['Together these sites show the same dense pattern of small fortified villages seen across Al-Bahah\'s highlands, each guarding its own stretch of farmland along the Al-Mandaq escarpment.'],
+      history: [
+        'Together these sites show the same dense pattern of small fortified villages seen across Al-Bahah\'s highlands, each guarding its own stretch of farmland along the Al-Mandaq escarpment.',
+        'Al-Mandaq has 82 villages on about 500 square km of high land, some 2,240 metres above the sea. Wadi Turubat Zahran, one of the largest valleys in Arabia, begins near here. The rain and good soil made it a land of grapes, pomegranates, apricots and figs.',
+        'Forts guarded this harvest. Across Al-Bahah about 200 of them are known, some up to 600 years old. We found no separate dates for the forts named here.'
+      ],
       religious: null,
       highlights: ['Al-Halah and Rams villages', 'Mashniyah and Al-Nusba forts', 'Al-Qarn and Al-Rayhan settlements', 'Dhib archaeological site', 'Al-Zahr Fort'],
       hours: { summary: 'Daytime', details: [], note: 'Some structures are in ruins — view from a safe distance.' },
@@ -16349,7 +16405,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Bin Afisan Heritage Museum is a family-run collection of traditional Asiri household items, farming tools, weapons and costumes, typical of the small private museums that have multiplied across Khamis Mushait as families work to preserve objects from before the city\'s rapid modernisation from the 1970s oil-era boom onward.',
         'The Ancient Inheritances Museum (Tawaruth Al-Ajdad, "inheritance of the ancestors") similarly gathers inherited household and craft objects, while Madina Al-Jameel Museum recreates a traditional Asiri town scene, with reconstructed shopfronts and dwellings alongside its artefact collection.'
       ],
-      history: ['These museums emerged from private family initiatives from the 2000s onward, part of a wider grassroots heritage-preservation movement across Asir as rapid urban growth put older stone houses and household objects at risk of being lost.'],
+      history: [
+        'These museums emerged from private family initiatives from the 2000s onward, part of a wider grassroots heritage-preservation movement across Asir as rapid urban growth put older stone houses and household objects at risk of being lost.',
+        'Khamis Mushait has long been the main trading town of Asir, so goods from many villages passed through its market. Today it is the biggest city of the region, with about 601,305 people.',
+        'Old houses and round forts here were built of stone and mud together. The museums show the things people used inside such homes. We found no published opening dates for them.'
+      ],
       religious: null,
       highlights: ['Bin Afisan Heritage Museum', 'Ancient Inheritances Museum (Tawaruth Al-Ajdad)', 'Madina Al-Jameel Museum'],
       hours: { summary: 'Visiting hours vary by museum — check or call ahead', details: [], note: 'These are small, family-run sites without fixed public hours.' },
@@ -16434,7 +16494,11 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Ahad Rafidah governorate has an unusually dense cluster of small, family-run heritage museums. The Al-Qaza\'a Village Heritage Museum and Lajwan Heritage Museum each gather inherited household objects, farming tools and traditional dress from villages across the governorate, in the same grassroots preservation spirit seen elsewhere in Asir.',
         'The Al-Shayeb Educational Museum focuses on the history of schooling in the area before and after the spread of formal state education from the mid-20th century, while Saad Mashhour Heritage Museum and Al-Amriyah Museum add further private collections of Asiri household and craft items specific to their founding families.'
       ],
-      history: ['These museums were established mostly from the 2000s onward by local families and community members, part of a broader grassroots effort across Asir to keep household objects, tools and documents from being lost as the region modernised.'],
+      history: [
+        'These museums were established mostly from the 2000s onward by local families and community members, part of a broader grassroots effort across Asir to keep household objects, tools and documents from being lost as the region modernised.',
+        'The land itself is very old. Stone tools from the Acheulean age, made long before farming began, were found at Al-Murabba. Ahad Rafidah is also the town nearest to ancient Jurash, a trading town from before Islam.',
+        'The town stands about 2,000 metres above the sea, 25 km from Khamis Mushait. About 107,894 people live in the governorate.'
+      ],
       religious: null,
       highlights: ['Al-Qaza\'a Village Heritage Museum', 'Lajwan Heritage Museum', 'Al-Shayeb Educational Museum', 'Saad Mashhour Heritage Museum', 'Al-Amriyah Museum'],
       hours: { summary: 'Visiting hours vary by museum — check or call ahead', details: [], note: 'Small, family-run sites without fixed public hours.' },
@@ -16508,7 +16572,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       approx: true, coords: [18.0874, 43.1326],
       tagline: 'Two family-run museums of household life and crafts in Sarat Ubaida.',
       overview: ['Bin Mu\'taq Heritage Museum and Bin Duhaim Heritage Museum are small, family-founded collections of traditional Asiri household items, tools and costumes from villages across Sarat Ubaida, part of the same grassroots heritage-preservation movement seen across the wider governorate and Asir region.'],
-      history: ['Like most of Asir\'s small private museums, these were established in recent decades by local families to prevent household objects and tools from being lost as the governorate modernised.'],
+      history: [
+        'Like most of Asir\'s small private museums, these were established in recent decades by local families to prevent household objects and tools from being lost as the governorate modernised.',
+        'Sarat Ubaida lies high in the Sarawat mountains, about 85 km from Abha. It is known for the old village of Al Khalaf and for its Thursday market. About 57,123 people lived in the governorate in 2022.',
+        'A visit to the museums goes well with a visit to the old village. We found no published opening dates for the two museums.'
+      ],
       religious: null,
       highlights: ['Bin Mu\'taq Heritage Museum', 'Bin Duhaim Heritage Museum'],
       hours: { summary: 'Visiting hours vary — check or call ahead', details: [], note: 'Small, family-run sites without fixed public hours.' },
@@ -16561,7 +16629,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.2200, 42.2700],
       tagline: 'Two family-built defensive forts guarding the approaches to Rijal Almaa.',
       overview: ['Two forts attributed to the Al-Hifzi family — one built by Sheikh Ahmed bin Al-Hassan Al-Hifzi and the other by Sheikh Ahmed bin Abdulkhaliq Al-Hifzi — stand in the hills around Rijal Almaa, built to watch over the approaches to the village and its agricultural terraces at a time when the wealth of Rijal Almaa\'s trading families made it a target worth defending.'],
-      history: ['Rijal Almaa stood on an ancient trade route linking Yemen and the Levant and grew wealthy from this trade; its leading families, including the Al-Hifzi, built defensive forts in the surrounding hills to protect the village from raiding during the pre-unification tribal era.'],
+      history: [
+        'Rijal Almaa stood on an ancient trade route linking Yemen and the Levant and grew wealthy from this trade; its leading families, including the Al-Hifzi, built defensive forts in the surrounding hills to protect the village from raiding during the pre-unification tribal era.',
+        'Rijal was already important in the Middle Ages. In 732 AH (1332) it was the capital of the emirate of Hali under Musa Al-Kinani. The famous stone houses of the village stand side by side on the slope and look down on a valley.',
+        'Watchtowers stood in many places around here. One of them, near Hiswah, covers only 26 square metres. We found no exact building dates for the two Al-Hifzi forts.'
+      ],
       religious: null,
       highlights: ['Sheikh Ahmed bin Al-Hassan Al-Hifzi Fort', 'Sheikh Ahmed bin Abdulkhaliq Al-Hifzi Fort'],
       hours: { summary: 'Exteriors viewable at any time', details: [], note: '' },
@@ -16575,7 +16647,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.5500, 42.0500],
       tagline: 'A fortified stone castle overlooking Muhayil\'s approach to the Tihama escarpment.',
       overview: ['Al-Muqaysirah Castle is a fortified stone structure in Muhayil Asir governorate, built on elevated ground to watch over the routes linking the Asir highlands down to the Tihama coastal plain — a strategically important descent that made Muhayil a historic staging point for trade and travel between the mountains and the Red Sea coast.'],
-      history: ['Castles and watch-forts like Al-Muqaysirah guarded the historic mountain passes between highland Asir and the Tihama, a route of long-standing importance for trade in coffee, textiles and goods moving between the interior and the coast.'],
+      history: [
+        'Castles and watch-forts like Al-Muqaysirah guarded the historic mountain passes between highland Asir and the Tihama, a route of long-standing importance for trade in coffee, textiles and goods moving between the interior and the coast.',
+        'Muhayil lies about 80 km from Abha, on the lower land towards the sea. Wadi Hali runs through the area. Because so many roads and valleys meet here, the town became known for its markets, and its Saturday market now opens every day.',
+        'We found no published building date or builder for the castle.'
+      ],
       religious: null,
       highlights: ['Fortified hilltop castle', 'Views toward the Tihama escarpment'],
       hours: { summary: 'Exteriors viewable at any time', details: [], note: '' },
@@ -16639,7 +16715,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.5700, 42.0200],
       tagline: 'Two defensive forts guarding Muhayil\'s highland-to-Tihama corridor.',
       overview: ['Al-Qaz\'ah and Minsab are two historic forts in Muhayil Asir governorate, built to defend the surrounding settlements and the trade routes descending toward the Tihama, reflecting the strategic importance of the Muhayil corridor between highland Asir and the coast.'],
-      history: ['Like Al-Muqaysirah Castle nearby, these forts date from the pre-unification tribal era, when control of the highland-to-coast routes through Muhayil was a source of both trading wealth and conflict between local groups.'],
+      history: [
+        'Like Al-Muqaysirah Castle nearby, these forts date from the pre-unification tribal era, when control of the highland-to-coast routes through Muhayil was a source of both trading wealth and conflict between local groups.',
+        'There was much farmland to guard. Muhayil has more than 800 villages, and people grew millet and sesame with the help of rain, floods and wells.',
+        'About 230,537 people live in the governorate today. We found no written building dates for the two forts.'
+      ],
       religious: null,
       highlights: ['Al-Qaz\'ah Fort', 'Minsab Fort'],
       hours: { summary: 'Exteriors viewable at any time', details: [], note: '' },
@@ -16932,7 +17012,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.563336, 41.95797],
       tagline: 'A family-run museum of household life in Balqarn governorate.',
       overview: ['Balqarn Heritage Museum gathers traditional household items, tools and costumes from across Balqarn governorate, part of the same grassroots heritage-preservation effort found throughout Asir.'],
-      history: ['Established by local families in recent decades to document household and farming life in Balqarn before modern development reached the governorate.'],
+      history: [
+        'Established by local families in recent decades to document household and farming life in Balqarn before modern development reached the governorate.',
+        'Balqarn is the northern end of Asir, about 227 km from Abha, and it touches Al-Bahah and Makkah provinces. Forts and old houses in this part of the region are square and built only of stone. Farther south, people mixed stone with mud.',
+        'About 60,012 people live in its nine centres. We found no published opening date for the museum.'
+      ],
       religious: null,
       highlights: ['Traditional household and farming tools', 'Local costumes'],
       hours: { summary: 'Visiting hours vary — check or call ahead', details: [], note: '' },
@@ -16964,7 +17048,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [19.572248, 41.955647],
       tagline: 'A defensive fort and a stone village from Balqarn\'s tribal era.',
       overview: ['Al-Arq Fort is a stone defensive structure built to watch over the surrounding farmland in Balqarn governorate, while Al-Touf Heritage Village is a nearby stone-built settlement reflecting the same highland tower-house tradition found across the wider Asir region.'],
-      history: ['Both sites date from the period before Saudi central administration reached Balqarn in the 1920s, when local communities relied on fortified high points like Al-Arq to protect their farmland and water.'],
+      history: [
+        'Both sites date from the period before Saudi central administration reached Balqarn in the 1920s, when local communities relied on fortified high points like Al-Arq to protect their farmland and water.',
+        'Saudipedia describes the old forts of Balqarn and nearby An-Namas as square buildings made only of stone. This sets them apart from the round stone-and-mud forts around Abha and Khamis Mushait.',
+        'Balqarn lies between Al-Bahah in the north and An-Namas in the south. We found no building date for Al-Arq Fort or Al-Touf village.'
+      ],
       religious: null,
       highlights: ['Al-Arq Fort', 'Al-Touf Heritage Village'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -17261,7 +17349,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.494631, 43.611221],
       tagline: 'A broad heritage museum covering household, craft and tribal life in Al-Amoah.',
       overview: ['Al-Rashada Comprehensive Heritage Museum gathers a wide range of material from Al-Amoah governorate — household items, traditional dress, weapons, farming tools and craft objects — presenting a fuller picture of local life than the smaller single-family museums found elsewhere in Asir.'],
-      history: ['As one of the main documented heritage institutions in this small governorate, the museum plays an outsized role in preserving Al-Amoah\'s material history for a wider public.'],
+      history: [
+        'As one of the main documented heritage institutions in this small governorate, the museum plays an outsized role in preserving Al-Amoah\'s material history for a wider public.',
+        'Al-Amwah lies far to the east of Abha, about 170 km away. It is a small place: only 10,969 people lived there in 2022, in eight centres.',
+        'With so few people, a single museum can hold the memory of many families. We found no published opening date for it.'
+      ],
       religious: null,
       highlights: ['Comprehensive household and craft collection', 'Traditional dress and weapons'],
       hours: { summary: 'Visiting hours vary — check or call ahead', details: [], note: '' },
@@ -17383,7 +17475,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.4900, 44.1200],
       tagline: 'An ancient well beside Najran\'s traditional gold market.',
       overview: ['Bir Jureijir is an old well located near Najran\'s traditional gold souq, historically providing water to the market area and surrounding households before piped supplies reached the city.'],
-      history: ['Wells like Bir Jureijir anchored commercial quarters across old Najran, with markets and residential clusters typically growing up around a reliable water source.'],
+      history: [
+        'Wells like Bir Jureijir anchored commercial quarters across old Najran, with markets and residential clusters typically growing up around a reliable water source.',
+        'The heart of old Najran is the Aba Al-Saud quarter. It has several old markets where people sell daggers, leather, cloth and pots of stone and clay. These are the crafts Najran is known for.',
+        'The old Emirate Palace stands in the same quarter and covers 625 square metres. We found no published date for the digging of the well.'
+      ],
       religious: null,
       highlights: ['Historic well', 'Beside the traditional gold market'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -17397,7 +17493,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.5264, 44.1475],
       tagline: 'A Najran archaeological site yielding ancient pottery and inscriptions.',
       overview: ['Al-Ajmah is an archaeological site near Najran where surveys have recovered ancient pottery sherds and inscriptions, adding another data point to the dense record of pre-Islamic and early Islamic activity across the Najran valley.'],
-      history: ['Finds at Al-Ajmah are catalogued alongside other Najran-area sites documenting the long occupation of the valley along the historic incense and trade routes.'],
+      history: [
+        'Finds at Al-Ajmah are catalogued alongside other Najran-area sites documenting the long occupation of the valley along the historic incense and trade routes.',
+        'Najran Province has more than 100 archaeological sites. The oldest finds are stone tools from Shu\'ayb Dahdah, west of Wadi Najran. They are between 1.2 and 1.8 million years old.',
+        'Later, Najran became a stop on the trade road to the north. Many Sabaean and Thamudic texts mark the way from the town to Bir Hima. We found no detailed dig report for Al-Ajmah itself.'
+      ],
       religious: null,
       highlights: ['Ancient pottery finds', 'Historic inscriptions'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -17562,7 +17662,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.7022, 43.8777],
       tagline: 'Ancient carvings of horsemen and weapons along Wadi Bata in Habona governorate.',
       overview: ['The Aram site along Wadi Bata in Habona governorate carries ancient rock carvings depicting horsemen and weapons, part of the wider scatter of rock art documenting travel and conflict scenes across the Najran region\'s valleys.'],
-      history: ['Carvings of mounted figures and weaponry are a recurring theme across southern Arabian rock art, often read as records of tribal movement, hunting or raiding along the valleys that cut through this landscape.'],
+      history: [
+        'Carvings of mounted figures and weaponry are a recurring theme across southern Arabian rock art, often read as records of tribal movement, hunting or raiding along the valleys that cut through this landscape.',
+        'Habona also has early Islamic writing. Kufic texts have been found here and in other parts of the Najran region. Most give the names of people, prayers and verses of the Qur\'an, and most have no date.',
+        'Habona lies about 70 km from Najran city and has about 24,823 people. We found no published age for the carvings of Aram.'
+      ],
       religious: null,
       highlights: ['Horsemen and weapon carvings', 'Wadi Bata setting'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -17594,7 +17698,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.0109, 43.8969],
       tagline: 'A regional heritage museum in Badr Al-Janub governorate.',
       overview: ['Hisn Al-Rihab Museum displays a collection of regional heritage items from Badr Al-Janub governorate, documenting the everyday material culture of this corner of southern Najran province.'],
-      history: ['Museums like Hisn Al-Rihab, often built around a historic fort or house (hisn), are common across Najran\'s governorates, giving each area a place to preserve and display its own local heritage.'],
+      history: [
+        'Museums like Hisn Al-Rihab, often built around a historic fort or house (hisn), are common across Najran\'s governorates, giving each area a place to preserve and display its own local heritage.',
+        'Old Badr had tall mud houses. In the middle of the old quarter stand the remains of Al-Qasabah, a tower with seven floors. People once called these buildings "the palaces of Badr". Al-Qishlah Castle stands on top of Jabal Al-Qaharah.',
+        'The governorate is small, with 7,991 people, about 160 km from Najran city. A cultural centre opened on a hilltop here in 2020.'
+      ],
       religious: null,
       highlights: ['Regional heritage collection', 'Badr Al-Janub governorate'],
       hours: { summary: 'Check locally for current hours', details: [], note: '' },
@@ -17626,7 +17734,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [17.8000, 43.7333],
       tagline: 'Ancient rock art documented by the explorer Harry St John Philby.',
       overview: ['Qahrat Zubaydah and neighbouring Jabal Al-Tannur in Badr Al-Janub governorate carry ancient rock-art carvings that were documented by the British explorer Harry St John Philby during his travels through Arabia in the 20th century.'],
-      history: ['Philby\'s early documentation of sites like this helped bring southern Arabia\'s rock-art heritage to wider scholarly attention, long before the systematic surveys that later identified the Hima cultural area.'],
+      history: [
+        'Philby\'s early documentation of sites like this helped bring southern Arabia\'s rock-art heritage to wider scholarly attention, long before the systematic surveys that later identified the Hima cultural area.',
+        'Rocks and hills in the middle of Badr Al-Janub also carry old drawings and texts. They show that people lived in these mountains in several early periods.',
+        'The governorate sits on the mountains north-west of Najran and covers about 4,200 square km. We found no published age for the carvings at Qahrat Zubaydah.'
+      ],
       religious: null,
       highlights: ['Rock art documented by Harry St John Philby', 'Jabal Al-Tannur carvings'],
       hours: { summary: 'Daylight hours', details: [], note: '' },
@@ -17865,7 +17977,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [29.9400, 40.1700],
       tagline: 'A tell of ancient mud-wall ruins near Sakaka.',
       overview: ['Luqta is a cluster of archaeological mounds (a tell) near Sakaka, preserving the collapsed mud-brick wall foundations of an earlier settlement, now visible mainly as low earthen ridges across the site.'],
-      history: ['Tells of this kind form when generations of mud-brick buildings collapse and are rebuilt on the same spot, gradually raising the ground level; Luqta\'s mounds are a modest but genuine example of this process at the edge of the Sakaka oasis, though detailed excavation has been limited.'],
+      history: [
+        'Tells of this kind form when generations of mud-brick buildings collapse and are rebuilt on the same spot, gradually raising the ground level; Luqta\'s mounds are a modest but genuine example of this process at the edge of the Sakaka oasis, though detailed excavation has been limited.',
+        'Other sites near Sakaka show how long people have lived here. Shuwayhitiyah, 45 km to the north, has stone tools dated to about 1.3 million years ago. The standing stones of Al-Rajajil, 10 km from the city, are about six thousand years old.',
+        'Al-Tuwayr, a district of Sakaka, is an old town buried under sand. We found no published date for Luqta.'
+      ],
       religious: null,
       highlights: ['Mud-wall tell mounds', 'Early settlement foundations'],
       hours: { summary: 'Daytime', details: [], note: '' },
