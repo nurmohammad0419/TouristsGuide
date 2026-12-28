@@ -4364,7 +4364,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [21.7731, 39.0526],
       tagline: 'A private Red Sea beach club in the Obhur area north of Jeddah.',
       overview: ['Silver Sands is a private beach club and resort on the Obhur Road, with calm swimming water, sun loungers, food and drink and watersports rental, popular with Jeddah families for a day or weekend by the sea.'],
-      history: ['One of several private beach developments that grew up along the Obhur coast as Jeddah expanded north.'],
+      history: [
+        'One of several private beach developments that grew up along the Obhur coast as Jeddah expanded north.',
+        'Obhur is one of the best-known seaside areas of Jeddah. It was one of the five zones of the first Jeddah Season, from 8 June to July 2019. We found no published opening date for the resort.'
+      ],
       religious: null,
       highlights: ['Private swimming beach', 'Sun loungers and cabanas', 'Watersports rental', 'Food and drink on site'],
       hours: { summary: 'Daily, daytime; check current hours', details: ['Family and single-visitor days may be separated'], note: 'Policies and pricing change seasonally — confirm before going.' },
@@ -6591,7 +6594,11 @@ TG.registerCountry('saudi-arabia', 'en', {
       coords: [18.3131, 42.8827],
       tagline: 'A reservoir park about 20 km east of Khamis Mushait, popular for walks and birdwatching.',
       overview: ['Tandaha Dam sits on Wadi Tandaha, a tributary of Wadi Bishah, east of Khamis Mushait. Reports give it a length of about 120 m, a height of about 24.5 m and a storage capacity of roughly 4.2 million m³. A road runs across the dam with lake views on both sides, and the surrounding wetland attracts birdlife.'],
-      history: ['Built on Wadi Tandaha, a tributary of Wadi Bishah, as part of Saudi Arabia\'s regional water-storage network.'], religious: null,
+      history: [
+        'Built on Wadi Tandaha, a tributary of Wadi Bishah, as part of Saudi Arabia\'s regional water-storage network.',
+        'A bulletin of the water ministry from May 2020 also gives the storage as 4.2 million cubic metres, but it gives the height as about 16 metres. At that time the lake was almost full, with about 3.96 million cubic metres of water, and the gates were open.',
+        'We found no published building year for the dam.'
+      ], religious: null,
       highlights: ['Lake views from the dam road', 'Birdwatching', 'Picnic/barbecue spots'],
       hours: { summary: 'Open daily, daylight hours', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
@@ -10772,7 +10779,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Some researchers connect this area with the possible ancient location of Souq Hubashah itself, given its position in the same wadi system, though the precise historical footprint of that market remains a subject of ongoing study.',
-        'Whether or not it marks the exact market site, Al-Moaqqas shows how settlement in this valley was organised defensively, with hilltop forts protecting villages from raids along a route known for drawing wealth and travellers.'
+        'Forts in Al-Ardiyat were built from local stone, mud and wood, with very thick walls and small windows. People watched the roads and farms from them, and kept grain and water inside. We found no exact building dates for the forts here.'
       ],
       highlights: ['Hisn Al-Rayyan fortified village ruins', 'Al-Muqas fortified settlement', 'Possible connection to the ancient Souq Hubashah market'],
       hours: { summary: 'Open sites, daylight hours', details: [], note: '' },
@@ -10793,7 +10800,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Mansions of this kind combined the functions of family residence, defensible stronghold and store for the harvest, typical of landowning families in the southern Hijaz highlands before the mid-20th century.',
-        'The Al Wahhas mansions remain one of the more intact examples of this fortified-residential building tradition surviving in Al-Ardiyat Governorate.'
+        'The family is named in an old document from about 1289 AH (1872). It says that Ibn Wahhas of Thurayban carried the banner of Asir in those days. At that time the area belonged to Asir. Later it was joined to Al-Qunfudhah, and then to Makkah Province.',
+        'Thurayban also has the well-known Al-Burhan fort. We found no exact building date for the mansions.'
       ],
       highlights: ['Fortified stone mansion complex', 'Traditional southern Hijaz highland architecture', 'Built by the locally prominent Al Wahhas family'],
       hours: { summary: 'Exteriors viewable anytime', details: [], note: 'Confirm interior access locally.' },
@@ -10814,7 +10822,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Regional heritage museums like this one were established across rural Saudi Arabia to collect and preserve everyday objects — looms, farming tools, costumes — that were at risk of being lost as lifestyles modernised through the late 20th century.',
-        'The collection focuses specifically on items from Al-Ardiyat\'s own villages, giving it a more local and specific character than larger provincial museums.'
+        'The area was once simply called Al-Ardiyah and was tied to Asir. In 1385 AH (1965) it was divided into two parts: the south, with Thurayban as its centre, and the north, with Namirah. We found no published opening date for the museum.'
       ],
       highlights: ['Traditional regional costumes', 'Agricultural tools and equipment', 'Cultural artefacts specific to Al-Ardiyat Governorate'],
       hours: { summary: 'Typically Sat – Thu, daytime hours', details: [], note: 'Confirm current hours locally.' },
@@ -13486,6 +13494,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Markets built in this deliberately traditional style have become common across Saudi governorates in recent years, blending modern retail and event space with a nod to Najdi heritage design.',
+        'Hotat Bani Tamim lies about 180 km south of Riyadh, among the Tuwaiq mountains that give the market its name. Its neighbours are Al-Hariq, Al-Dilam and Al-Aflaj. We found no published opening date for the market.'
       ],
       religious: null,
       highlights: ['Traditional Najdi-style market buildings', 'Local goods and crafts', 'Occasional cultural events'],
@@ -13506,6 +13515,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       history: [
         'Sites that pair a historic mosque with a managed natural area reflect a growing trend in rural Saudi governorates to combine heritage preservation with nature-based tourism.',
+        'Hotat Bani Tamim lies about 180 km south of Riyadh. We found no published opening date for the reserve or building date for the mosque.'
       ],
       religious: null,
       highlights: ['Local wildlife and natural scenery', 'A traditional heritage mosque on site', 'Eco-tourism facilities'],
