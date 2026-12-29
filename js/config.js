@@ -61,7 +61,7 @@ window.TG_CONFIG = {
 
   languages: [
     { code: 'en', label: 'English', short: 'EN', dir: 'ltr' },
-    { code: 'ar', label: 'العربية', short: 'ع', dir: 'rtl', countries: ['saudi-arabia', 'uae'] }
+    { code: 'ar', label: 'العربية', short: 'ع', dir: 'rtl', countries: ['saudi-arabia', 'uae', 'turkey'] }
     // { code: 'bn', label: 'বাংলা', short: 'BN', dir: 'ltr', countries: [] },
   ],
 
@@ -85,7 +85,7 @@ window.TG_CONFIG = {
       region: 'Europe / Asia',
       status: 'live',
       tagline: 'Two continents, ten thousand years of cities, and a coastline that never ends.',
-      ar: { name: 'تركيا', tagline: 'قارتان وعشرة آلاف عام من المدن وساحل لا ينتهي (الدليل بالإنجليزية).' },
+      ar: { name: 'تركيا', tagline: 'قارتان وعشرة آلاف عام من المدن وساحل لا ينتهي.' },
       cover: 'assets/photos/cappadocia-goreme/e1.webp'
     },
     {

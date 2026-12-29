@@ -417,7 +417,7 @@ TG.registerCountry('turkey', 'en', {
       gettingThere: { airport: 'Istanbul Airport (IST)', road: 'Piers at Eminönü, Karaköy, Beşiktaş, Kabataş, Üsküdar and Kadıköy.', transport: 'T1 tram, Marmaray or metro to any of the ferry piers.' },
       bestTime: 'Late afternoon in spring or autumn', duration: 'Short tour 2 hours; full-day trip 6 hours',
       dress: 'Bring a windproof layer — it is cold on deck even in summer.',
-      tips: ['Sit on the right going north for the European shore, then swap on the way back.', 'A regular commuter ferry from Eminönü to Üsküdar costs almost nothing and gives much the same view.', 'Lunch on fried fish at Anadolu Kavağı, then climb to Yoros Castle.']
+      tips: ['Sit on the left going north for the European shore, then swap on the way back.', 'A regular commuter ferry from Eminönü to Üsküdar costs almost nothing and gives much the same view.', 'Lunch on fried fish at Anadolu Kavağı, then climb to Yoros Castle.']
     },
     {
       id: 'eyup-sultan', name: 'Eyüp Sultan Mosque', nativeName: 'Eyüp Sultan Camii',
@@ -1646,7 +1646,7 @@ TG.registerCountry('turkey', 'en', {
       id: 'esrefoglu-mosque', name: 'Eşrefoğlu Mosque, Beyşehir', nativeName: 'Eşrefoğlu Camii',
       region: 'central-anatolia', city: 'Beyşehir, Konya', categories: ['religious', 'heritage'], unesco: true, muslimSite: true,
       coords: [37.6797, 31.7256], wiki: 'https://en.wikipedia.org/wiki/E%C5%9Frefo%C4%9Flu_Mosque',
-      tagline: 'A forest of 48 wooden columns holding up a 700-year-old roof.',
+      tagline: 'A forest of wooden columns holding up a 700-year-old roof.',
       overview: [
         'The Eşrefoğlu Mosque in Beyşehir is the largest and best-preserved of the wooden hypostyle mosques of medieval Anatolia, inscribed by UNESCO in 2023 together with four others at Afyon, Sivrihisar, Ankara and Kastamonu.',
         'Inside, more than forty wooden columns with carved and painted capitals carry a flat wooden ceiling. A square opening in the roof above a sunken basin, the karlık, was filled with snow in winter to humidify the air and preserve the timber.'
@@ -1658,7 +1658,7 @@ TG.registerCountry('turkey', 'en', {
         'The rule of the family lasted only a few decades, but their mosque was never given up. In September 2023 UNESCO put it on the World Heritage List together with four other wooden mosques of Anatolia.'
       ],
       religious: ['A working mosque. Visitors are welcome outside prayer times; the founder\'s tomb is attached to the building.'],
-      highlights: ['The 48 wooden columns and painted capitals', 'Tiled mihrab', 'Carved walnut minbar', 'The karlık snow well in the roof', 'Lake Beyşehir and the Kubadabad Palace site nearby'],
+      highlights: ['The wooden columns and painted capitals', 'Tiled mihrab', 'Carved walnut minbar', 'The karlık snow well in the roof', 'Lake Beyşehir and the Kubadabad Palace site nearby'],
       hours: { summary: 'Open daily outside prayer times', details: [], note: 'A small, working village-town mosque — be quiet and unobtrusive.' },
       tickets: { required: false, price: 'Free', how: ['No ticket.'], links: [] },
       gettingThere: { airport: 'Konya (KYA), about 100 km', road: 'In Beyşehir town centre, beside Lake Beyşehir.', transport: 'Buses from Konya (about 1.5 hours).' },
