@@ -2955,6 +2955,28 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March evenings', duration: '2 hours', dress: 'Casual.', tips: ['Weekend evenings are busy with families.']
     },
     {
+      id: 'al-masani-lake-park', name: 'Al-Masani Lake Park (Wadi Hanifa), Riyadh', nativeName: 'منتزه بحيرة المصانع',
+      region: 'riyadh', city: 'Riyadh', categories: ['nature'], approx: true,
+      coords: [24.5518, 46.7392],
+      tagline: 'A quiet lake with trees and walking paths in the south of Riyadh.',
+      overview: [
+        'Al-Masani Lake Park is one of the parks along Wadi Hanifa. It is in the Al-Masani district near Al-Shifa, in the south of Riyadh. People also write the name Al Masana or Al Msana.',
+        'The water covers about 40,000 square metres, in two parts joined by the stream of the valley. Around it are reeds, trees and rocks, about 4 km of walking paths and 22 sitting places for families.'
+      ],
+      history: [
+        'Al-Masani is an old farming settlement on Wadi Hanifa, south of old Riyadh. Its name is linked to the channels that once carried water to the palm groves.',
+        'The district also has an old stone dam. It is about 4 metres high and nearly 150 metres long, and is believed to be about 700 years old. It was repaired in 1904, in the time of King Abdulaziz. The dam has its own smaller lake, further up the valley.',
+        'The lake park is part of the large project that cleaned Wadi Hanifa and turned it into a chain of parks. That project received the Aga Khan Award for Architecture in 2010.'
+      ],
+      religious: null,
+      highlights: ['Lake with trees and reeds', 'Walking paths of about 4 km', 'Sunset over the water', 'Picnic places for families'],
+      hours: { summary: 'Open at all times', details: [], note: '' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'South of the Southern Ring Road, exit 22, near Arafat Road. The pin marks the lake; follow the small roads to the edge of the park.', transport: 'Car or taxi.' },
+      bestTime: 'November – March, in the afternoon before sunset', duration: '1–2 hours', dress: 'Casual.',
+      tips: ['Do not swim. The lake is reported to be up to 10 metres deep; keep children away from the edge.', 'Stay out of the valley when it rains, because floods can come fast.', 'Bring what you need for a picnic and take your rubbish home.']
+    },
+    {
       id: 'boulevard-city', name: 'Boulevard City', nativeName: 'بوليفارد رياض سيتي',
       region: 'riyadh', city: 'Riyadh', categories: ['modern'],
       coords: [24.7684, 46.6045], wiki: 'https://en.wikipedia.org/wiki/Riyadh_Season',
