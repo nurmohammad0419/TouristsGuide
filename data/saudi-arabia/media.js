@@ -8212,5 +8212,14 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "",
    "page": ""
   }
+ ],
+ "seven-craters-harrat-kishb": [
+  {
+   "src": "assets/photos/seven-craters-harrat-kishb/1.webp",
+   "thumb": "assets/photos/seven-craters-harrat-kishb/1-sm.webp",
+   "credit": "Satellite view. Sentinel-2 cloudless 2016 by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), cropped",
+   "license": "CC BY 4.0",
+   "page": "https://cloudless.eox.at"
+  }
  ]
 } });

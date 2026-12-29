@@ -6382,5 +6382,15 @@
    "Trip.com: Najd Oasis Walkway",
    "Bayut Saudi Arabia: Najd Oasis Walkway"
   ]
+ },
+ "seven-craters-harrat-kishb": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Al-Haqiqa newspaper: seven craters of Harrat Kishb (Dr Abdullah Al-Misnad)",
+   "Desert Team (alsahra.org): trip across Harrat Kishb, 2015",
+   "Saudipedia: Harrat Kishb",
+   "OpenStreetMap: Al-Naziyah",
+   "EOX Sentinel-2 cloudless 2016 (pin position)"
+  ]
  }
 }

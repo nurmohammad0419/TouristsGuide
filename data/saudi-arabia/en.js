@@ -2480,6 +2480,28 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March', duration: '1–2 hours', dress: 'Sturdy shoes, sun protection.', tips: ['A good stop when travelling the Darb Zubaydah heritage route.']
     },
     {
+      id: 'seven-craters-harrat-kishb', name: 'Seven Craters of Harrat Kishb (Al-Sab\'ah Al-Hilyan)', nativeName: 'السبعة الحليان بحرة كشب',
+      region: 'madinah', city: 'Mahd Al-Dhahab', categories: ['nature'],
+      coords: [23.1828, 41.3238],
+      tagline: 'Seven volcanoes in a nearly straight line across a black lava field.',
+      overview: [
+        'Seven dead volcanoes stand one after another in the Harrat Kishb lava field. From the first to the last is a little under 10 km. Several have a pale, almost white floor, so the line is easy to see from the air.',
+        'Travellers who drove past say the view is far better from the air than from the ground, where you see only one or two cones at a time. Passengers have noticed the line from flights between Riyadh and Madinah.'
+      ],
+      history: [
+        'The straight line shows a deep crack in the earth\'s crust. Hot magma used the crack to rise and broke out in one place after another, says the climate professor Abdullah Al-Misnad.',
+        'We found no published exact age for the seven. Their sharp rims suggest that they are fairly young for volcanoes, while a travel report mentions geologists who think of more than one million years.',
+        'The white floors are not snow. Rain water collects in the craters and dries, and leaves salt and silt behind.'
+      ],
+      religious: null,
+      highlights: ['Seven craters in one line', 'White floors of salt and silt', 'Black lava flow just west of the line'],
+      hours: { summary: 'Open desert terrain, no gate or hours', details: [], note: 'There are no signs or facilities at the craters.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED), Madinah', road: 'Near the small village of Al-Naziyah, in the middle of Harrat Kishb. A 2015 travel report used a graded dirt road that leaves the main road at Al-Muwayhiyah, about 17 km north of Al-Wahbah Crater, and reaches the village after about 18 km. We found no newer report, so ask locally first.', transport: '4x4 recommended.' },
+      bestTime: 'November – February, avoiding summer heat', duration: 'Full day, including the approach drive', dress: 'Casual, sturdy closed shoes.',
+      tips: ['Do not leave the dirt road. The lava rock around it is very rough and can cut tyres.', 'Go with a second car, a saved offline map and plenty of water and fuel. Do not count on a phone signal.', 'Combine with Al-Wahbah Crater, which is much easier to reach.', 'The map pin marks the fourth crater. We placed it with satellite images.']
+    },
+    {
       id: 'sufaynah-heritage-village', name: 'Sufaynah Heritage Village & Qasr Sufaynah (Al-Khansa Palace)', nativeName: 'قرية سفينة وقصر سفينة',
       region: 'madinah', city: 'Mahd Al-Dhahab', categories: ['heritage'],
       coords: [23.1403, 40.5519],
