@@ -186,9 +186,10 @@ TG.registerCountry('turkey', 'en', {
         'The interior mixes Byzantine mosaics of Christ, the Virgin and emperors with giant Ottoman calligraphic roundels naming God, the Prophet ﷺ and the first caliphs — a layering found nowhere else.'
       ],
       history: [
-        'The present building was raised in just five years, 532–537 CE, for Emperor Justinian I by the mathematicians Anthemius of Tralles and Isidore of Miletus, replacing two earlier churches destroyed by riots.',
-        'For nearly 900 years it was the cathedral of Constantinople and the heart of Orthodox Christianity. After the Ottoman conquest in 1453, Mehmed II converted it into a mosque; minarets, the mihrab and the calligraphic panels were added over the following centuries.',
-        'Atatürk\'s government turned it into a museum in 1935. In July 2020 it was reconverted into a working mosque, and since January 2024 foreign visitors pay a fee to follow a separate upper-gallery route.'
+        'The present church is the third on this spot. The second one burned down in January 532 in a revolt against Emperor Justinian I. He had the new one built in less than six years, from 532 to 537, by two men of science, Anthemius of Tralles and Isidore of Miletus. The dome was so bold that it fell in 558 after earthquakes. Isidore\'s nephew built it again, higher and steeper, by 562.',
+        'For more than 900 years it was the main church of the Byzantine Empire. In 1204 the knights of the Fourth Crusade robbed it and made it a Catholic church. In 1261 it became Orthodox again.',
+        'On 29 May 1453 Sultan Mehmed II took the city and turned the church into a mosque. Minarets, a prayer niche and fountains were added in the following centuries. In the 16th century the architect Sinan made the building stronger. From 1847 to 1849 the Swiss brothers Fossati repaired it, and the huge round panels with holy names are from that time.',
+        'Under Atatürk it became a museum, which opened in 1935, and the old mosaics were uncovered. In July 2020 it became a mosque again. Since January 2024 foreign visitors pay a fee and see the upper gallery. A large repair of the dome is now going on.'
       ],
       religious: [
         'It functions today as a mosque, with the five daily prayers and Friday congregational prayer held on the ground floor.',
@@ -847,8 +848,10 @@ TG.registerCountry('turkey', 'en', {
         'On the plateau above stands Hierapolis, a Greco-Roman spa city with one of the finest theatres in Anatolia, a huge necropolis, and the Antique Pool where you can swim among fallen marble columns.'
       ],
       history: [
-        'Hierapolis was founded in the 2nd century BCE and became a Roman health resort; people came to bathe, and many came to die, which is why its necropolis holds more than 1,200 tombs.',
-        'Earthquakes destroyed the city repeatedly. Mass tourism damaged the terraces in the 20th century until hotels built on top were demolished and a strict barefoot-only rule was introduced.'
+        'The kings of Pergamon founded Hierapolis, the "holy city", beside the hot springs in the 2nd century BCE. There may have been a smaller settlement before. In 133 BCE it came to Rome together with their kingdom.',
+        'In 60 CE, under Emperor Nero, a great earthquake destroyed the town. It was built again in the Roman style, and the theatre, the baths and the wide main street are from this second city. Sick people came from far away for the warm water. Many of them died here, and that is one reason why the cemetery is so large.',
+        'Beside the temple of Apollo was a cave with deadly gas. The priests showed it as a gate to the underworld and sent animals in to die. The apostle Philip is said to have been killed here around 80 CE, and in the 5th century Christians built an eight-sided church for him on the hill.',
+        'Later earthquakes emptied the city, the last in the 14th century. In the 20th century hotels stood right on the white terraces and took their water. UNESCO listed the site in 1988, and the hotels were later pulled down.'
       ],
       religious: ['The Martyrium of St Philip on the hill above the theatre marks where the apostle Philip is believed to have been martyred around 80 CE; his tomb was identified nearby in 2011.'],
       highlights: ['Walking barefoot down the travertine terraces', 'Hierapolis theatre', 'Antique (Cleopatra\'s) Pool — swim among columns', 'The vast necropolis', 'Martyrium of St Philip', 'Hierapolis Archaeology Museum in the Roman baths'],
@@ -869,8 +872,10 @@ TG.registerCountry('turkey', 'en', {
         'The on-site museum is exceptional: the city had marble quarries next door and a famous school of sculpture, and the Sebasteion reliefs found here are among the finest Roman sculpture anywhere.'
       ],
       history: [
-        'Named for Aphrodite, whose temple stood at its heart, the city flourished under Rome from the 1st century BCE. Its sculptors signed works found across the empire.',
-        'An earthquake and a shifting water table brought decline; the site was partly covered by the village of Geyre until villagers were resettled to allow excavation. UNESCO listed it in 2017.'
+        'People had worshipped a goddess here long before the Greeks called her Aphrodite. The town became great through a man who had been a slave. Zoilos was freed by Octavian, the later Emperor Augustus, came home rich in the 30s BCE and paid for the temple and the theatre. Rome gave the town freedom from taxes.',
+        'White and blue-grey marble lay just outside the walls, and the sculptors of the town were famous as far as Rome. The Sebasteion, a temple street for Aphrodite and the emperors, was covered with their work.',
+        'When Christianity came, the temple was turned into a church. Earthquakes and wars made the town smaller, and in the end only a village was left, Geyre, with ancient stones in its walls.',
+        'In the 1950s the photographer Ara Güler lost his way and saw villagers sitting among Roman columns. His pictures brought the archaeologist Kenan Erim here. He dug from 1961 until his death in 1990 and is buried beside the gate he loved. UNESCO listed the site in 2017.'
       ],
       religious: null,
       highlights: ['The stadium', 'Tetrapylon monumental gateway', 'Temple of Aphrodite, later a basilica', 'Sebasteion reliefs in the museum', 'Theatre and the Bishop\'s Palace', 'Unfinished sculptures in the sculptors\' workshop'],
@@ -939,8 +944,10 @@ TG.registerCountry('turkey', 'en', {
         'The shallow, reliably windy bay at Alaçatı is a world-class windsurfing and kitesurfing spot, with schools for complete beginners.'
       ],
       history: [
-        'The area was Greek until the 1923 population exchange; the stone architecture and the windmills on the ridge are from that period.',
-        'Çeşme Castle was built by the Genoese and rebuilt by Sultan Bayezid II in 1508 to guard the strait against pirates.'
+        'In ancient times the great city of this peninsula was Erythrai, one of the twelve Greek cities of Ionia. Çeşme itself was its small port. The name means "fountain".',
+        'In the Middle Ages merchants from Genoa ruled the nearby island of Chios and used the harbour. In 1508 Sultan Bayezid II had the present castle built against attacks from the sea. In July 1770 the harbour saw one of the worst defeats of the Ottoman navy. A Russian fleet trapped the ships in the bay and burned almost all of them.',
+        'Alaçatı grew up as a Greek town. Workers came from the islands, drained the marsh that had brought malaria, and planted vineyards. Its wine was sent abroad.',
+        'In 1923 Greece and Turkey exchanged their minorities. The Greeks left, and Muslim families from the Balkans and Crete moved into the stone houses. The town was poor and half empty for a long time. Windsurfers found the bay in the 1990s, and in 2001 the first hotel in an old stone house opened. Many others followed.'
       ],
       religious: null,
       highlights: ['Alaçatı\'s stone lanes and markets', 'Windsurfing and kitesurfing bay', 'Çeşme Castle and its museum', 'Ilıca and Altınkum beaches', 'Thermal springs at Şifne', 'Herb Festival each April', 'Ferries to Chios, Greece'],
@@ -961,8 +968,10 @@ TG.registerCountry('turkey', 'en', {
         'All three were harbour cities on a gulf that has since silted up, leaving them stranded several kilometres inland.'
       ],
       history: [
-        'Miletus was the home of Thales and the first Greek philosophers, and its architect Hippodamus invented the grid city plan used at Priene.',
-        'The oracle at Didyma was second only to Delphi. Its temple, begun around 300 BCE, was so enormous it was never finished — which is why unfinished column drums and the architects\' setting-out lines still survive.'
+        'In the 7th and 6th centuries BCE Miletus was the richest Greek city on this coast and founded many colonies around the Black Sea. Thales, often called the first philosopher, lived here. He tried to explain the world by nature and not by the gods.',
+        'In 499 BCE the city led the Greek towns in a revolt against Persia. The Persians won at sea near the island of Lade, took Miletus in 494 BCE and destroyed it, and with it the temple of Didyma. The city was built again with straight streets, a plan linked with the name of Hippodamus of Miletus.',
+        'Alexander the Great passed through in 334 BCE and gave money for the temple of Athena at Priene. The oracle of Didyma spoke again and called him the son of a god. A new temple was begun there, 109 metres long. People worked on it for centuries, but it was never finished.',
+        'The river Maeander brought so much mud that the bay became land. Without the sea the ports lost their trade, and the people left.'
       ],
       religious: null,
       highlights: ['Temple of Apollo at Didyma and its Medusa head', 'Miletus theatre (15,000 seats)', 'İlyas Bey Mosque at Miletus (1404)', 'Priene\'s Temple of Athena and bouleuterion', 'The sacred way between Miletus and Didyma'],
@@ -983,8 +992,10 @@ TG.registerCountry('turkey', 'en', {
         'The peninsula beyond the town has a different village for every mood: Gümüşlük for sunset fish, Yalıkavak for superyachts, Bitez and Türkbükü for beach clubs.'
       ],
       history: [
-        'Halicarnassus was the birthplace of Herodotus, the first historian, and the site of the Mausoleum of Mausolus — one of the Seven Wonders, from which the word "mausoleum" comes. Only foundations remain; much of its stone went into the castle.',
-        'The Knights Hospitaller built the Castle of St Peter from 1402, using blocks from the ruined Mausoleum, and held it until 1523.'
+        'As Halicarnassus this was the home of Herodotus, who was born here in the 5th century BCE and wrote the first great work of history. In the 4th century BCE the ruler Mausolus made the town his capital. His sister and wife Artemisia finished his tomb after his death. It was about 45 metres high and stood for more than 1,500 years, until earthquakes brought it down.',
+        'In 1402 the Mongol conqueror Timur drove the Knights of St John out of İzmir. The sultan let them build a new castle here, and they used the stones of the tomb. They named it after St Peter, in Latin Petronium, and from that comes the name Bodrum. After Süleyman the Magnificent took Rhodes in 1522, the knights had to leave.',
+        'For centuries Bodrum was a small town of fishermen and sponge divers. The writer Cevat Şakir was sent here as a punishment in 1925 and fell in love with it. His books and his boat trips, the "blue voyages", made the coast famous.',
+        'Sponge divers also found old shipwrecks. That is why the castle became a museum of underwater archaeology in the 1960s.'
       ],
       religious: null,
       highlights: ['Bodrum Castle and the Museum of Underwater Archaeology', 'Uluburun Bronze Age shipwreck', 'Site of the Mausoleum', 'Ancient theatre above the town', 'Gulet cruises round the bays', 'Gümüşlük and its sunken city in the shallows', 'Bodrum\'s white-and-blue backstreets'],
@@ -1005,8 +1016,10 @@ TG.registerCountry('turkey', 'en', {
         'Above it rises Babadağ at 1,965 m, with a cable car to the top and tandem paragliding flights that spiral down over the lagoon. The 540 km Lycian Way long-distance path passes through.'
       ],
       history: [
-        'The coast was Lycia, a federation of independent cities with their own language and distinctive rock-cut tombs. Fethiye, ancient Telmessos, has tombs carved into the cliff above the town.',
-        'The abandoned Greek village of Kayaköy nearby was emptied in the 1923 population exchange and has stood roofless ever since.'
+        'This coast was part of ancient Lycia. The nearest city was Telmessos, today\'s Fethiye. Its people cut tombs like temple fronts into the cliff, the finest in the 4th century BCE.',
+        'In early Christian times small churches were built along the shore. Gemiler, an island a short boat ride away, is full of their ruins. It is also called the island of St Nicholas, and pilgrims on the way to the Holy Land probably stopped there.',
+        'Behind the hill lies Kayaköy, once the Greek town of Levissi. Most of its people were driven out during the First World War and the war that followed, and the last ones left in the exchange between Greece and Turkey in 1923. Hundreds of stone houses and two large churches have stood empty since. It is kept as an open-air museum.',
+        'Ölüdeniz itself was hardly known until travellers found it in the later 20th century. The lagoon is now protected. The Lycian Way, marked in 1999, starts in the hills above.'
       ],
       religious: null,
       highlights: ['Ölüdeniz lagoon (a protected nature park)', 'Tandem paragliding from Babadağ', 'Babadağ cable car', 'Butterfly Valley by boat', 'Kayaköy ghost village', 'Lycian rock tombs above Fethiye', 'The Lycian Way trail'],
@@ -1027,8 +1040,10 @@ TG.registerCountry('turkey', 'en', {
         'İztuzu is a 4.5 km sandbar and one of the Mediterranean\'s most important nesting beaches for loggerhead turtles, with strict rules protecting the nests.'
       ],
       history: [
-        'Kaunos was a Carian port city on the far bank, with a theatre, baths and an acropolis. Its harbour silted into the marsh that now surrounds it, which is why the ruins sit among reeds.',
-        'The rock tombs were cut for the city\'s elite, imitating temple façades.'
+        'Kaunos lay on the border between two peoples, the Carians and the Lycians. The Greek writer Herodotus found that the people here had customs of their own. In the 6th century BCE the Persians took the town, and in the 4th century BCE it was under the Carian ruler Mausolus.',
+        'From that time come the best known tombs in the cliff. There are about 150 rock graves around the town, and some 20 of them look like the front of a temple. One of the largest was never finished, so you can see that the workers cut from the top down.',
+        'The town sold salt, fish and slaves. It had a bad name for its unhealthy air, because the marshes were full of mosquitoes with malaria. As the river mud filled the harbour, the trade ended and the people left.',
+        'In 1987 work began on a large hotel at İztuzu Beach. June Haimoff, an Englishwoman who lived there in a hut, protested with friends and scientists, because sea turtles lay their eggs in this sand. The building was stopped, and in 1988 the beach was protected.'
       ],
       religious: null,
       highlights: ['Rock tombs seen from the river', 'Kaunos ruins and theatre', 'İztuzu (Turtle) Beach', 'Mud baths and sulphur springs at Sultaniye', 'Köyceğiz Lake', 'Sea Turtle Research and Rehabilitation Centre'],
@@ -1049,8 +1064,10 @@ TG.registerCountry('turkey', 'en', {
         'Drive west and the Datça Peninsula narrows into a quiet strip of almond groves and small coves, ending at ancient Knidos where two seas meet.'
       ],
       history: [
-        'The castle was rebuilt by Süleyman the Magnificent in 1522 as a staging post for the siege of Rhodes.',
-        'Knidos, at the tip of the peninsula, was a Dorian city famous in antiquity for the Aphrodite of Praxiteles, the first life-size female nude in Greek sculpture.'
+        'In ancient times a small port called Physkos lay in the bay of Marmaris. It belonged to the island of Rhodes for a long time. In 1522 Süleyman the Magnificent gathered his army here before he attacked the Knights of St John on Rhodes, and he had the castle rebuilt. Since 1991 it has been a museum.',
+        'At the far end of the Datça Peninsula was Knidos, a rich Greek city with two harbours. In the middle of the 4th century BCE it bought a statue of Aphrodite by the sculptor Praxiteles. The island of Kos is said to have refused it because the goddess was naked. People sailed to Knidos just to see it. The statue is lost, but many copies survive.',
+        'The astronomer Eudoxus came from Knidos, and so did Sostratus, who is named as the builder of the lighthouse of Alexandria.',
+        'In 1857 and 1858 the Englishman Charles Newton dug here and took a seated Demeter and a huge stone lion to the British Museum. Marmaris itself was a village of fishermen and sponge divers until tourism began in the later 20th century.'
       ],
       religious: null,
       highlights: ['Marmaris Castle and old town', 'Blue Cruise gulet charters', 'Datça town and Eski Datça village', 'Knidos ruins and its double harbour', 'Turunç and İçmeler bays', 'Ferries to Rhodes, Greece'],
@@ -1072,8 +1089,10 @@ TG.registerCountry('turkey', 'en', {
         'Antalya itself is the capital of the Turkish Riviera and the gateway to Lycia, Pamphylia and the Taurus mountains. Its archaeological museum is one of the best in the country.'
       ],
       history: [
-        'Founded as Attaleia by King Attalos II of Pergamon in the 2nd century BCE. Hadrian visited in 130 CE, and the triple-arched Hadrian\'s Gate was built for the occasion — still the finest entrance to the old town.',
-        'The Seljuks took the city in 1207 and added the Yivli Minare; the Ottomans followed in 1391.'
+        'Around 150 BCE King Attalus II of Pergamon wanted a port on the south coast. He founded a city here and gave it his name, Attaleia. From that comes Antalya. In 130 CE Emperor Hadrian visited, and the gate with three arches was built in his honour.',
+        'The Seljuk sultan Kaykhusraw I took the city in 1207, and it became his window to the sea and to trade with Egypt and Italy. The Yivli Minare, with its grooves of brick, is from the early 13th century.',
+        'In 1361 the king of Cyprus captured the city, and a Turkish prince won it back in 1373. Soon after, it came to the Ottomans. Around 1890 it had some 25,000 people, and more than a third were Greeks. They left in the 1920s.',
+        'After the First World War Italian troops held the city from March 1919 until 1921. Kaleiçi means "inside the castle". In 1972 the old quarter was put under protection, and its houses and the harbour were repaired. That was when Antalya began to grow into the tourist city of today.'
       ],
       religious: null,
       highlights: ['Hadrian\'s Gate', 'Yivli Minare (Fluted Minaret)', 'Roman harbour and the cliff lift', 'Antalya Archaeological Museum', 'Hıdırlık Tower at sunset', 'Düden and Kurşunlu waterfalls', 'Konyaaltı and Lara beaches'],
@@ -1094,8 +1113,10 @@ TG.registerCountry('turkey', 'en', {
         'Behind the theatre, on the hill, lie the agora, basilica and nymphaeum, and a long Roman aqueduct runs across the plain.'
       ],
       history: [
-        'Built around 155 CE under Marcus Aurelius by the local architect Zenon, paid for by two brothers of the city.',
-        'The Seljuks later used it as a caravanserai and plastered parts of the interior, which helped preserve it. Restoration began under Atatürk, who is said to have been astonished to find it intact.'
+        'Aspendos lay on the river Eurymedon, and ships could sail up to it. It was one of the first cities in the region to make its own coins, with two wrestlers on them. It sold salt, oil and above all horses.',
+        'Around 466 BCE the Athenians beat the Persian fleet at the mouth of the river. In 333 BCE Alexander the Great came. The city promised him money and horses and then changed its mind. He returned with his army, and it had to pay twice as much.',
+        'The theatre is from the 2nd century, the time of Emperor Marcus Aurelius. An inscription says that two brothers, Curtius Crispinus and Curtius Auspicatus, gave it to the city, and that the architect was Zenon. A local legend says that he won the king\'s daughter with it, because a whisper on the stage could be heard at the top.',
+        'In the 13th century the Seljuks used the stage building as an inn and a palace and kept it in repair. That is why it is still so complete. Since 1994 an opera and ballet festival has been held here.'
       ],
       religious: null,
       highlights: ['The intact stage building and seating', 'The acoustics — test them', 'Roman aqueduct across the plain', 'Upper city: agora, basilica, nymphaeum', 'Aspendos Opera and Ballet Festival (summer)'],
@@ -1116,8 +1137,10 @@ TG.registerCountry('turkey', 'en', {
         'Most of the statues found here are now in the Antalya Museum, which is why the two are best visited together.'
       ],
       history: [
-        'An ancient Pamphylian city said to have been founded after the Trojan War. It flourished under Rome in the 2nd and 3rd centuries CE, when a wealthy citizen, Plancia Magna, paid for much of its monumental architecture.',
-        'St Paul and Barnabas landed here on their first missionary journey and preached in the city (Acts 13:13–14).'
+        'The place is very old. A bronze tablet found in the Hittite capital names a town called Parha beside the river Kastaraya, and most scholars think that this was Perge. Later Greeks settled here. In 333 BCE the city opened its gates to Alexander the Great and gave him guides.',
+        'In the 3rd century BCE Apollonius was born here, one of the great mathematicians of the ancient world. We still use his words for the curves called ellipse, parabola and hyperbola.',
+        'The best time was under Rome in the 2nd century. The most powerful person in the city was then a woman, Plancia Magna. She was priestess of the goddess Artemis, held the highest office, and turned the old round gate into a court full of statues.',
+        'The apostle Paul came through on his first journey. In late Roman times the river filled with mud and the port was lost, and Arab raids followed. Turkish archaeologists have dug here since 1946. Many of the statues are in the museum of Antalya.'
       ],
       religious: ['An early Christian centre; the ruins include two basilicas and a bishop\'s palace.'],
       highlights: ['Colonnaded street and water channel', 'Hellenistic gate and its oval court', 'Roman baths with visible hypocaust', 'The stadium', 'Nymphaeum at the foot of the acropolis'],
@@ -1138,8 +1161,10 @@ TG.registerCountry('turkey', 'en', {
         'The theatre, seating about 15,000, is the largest in the region and unusually free-standing rather than cut into a hill.'
       ],
       history: [
-        'Founded by Aeolian Greeks in the 7th century BCE, Side became wealthy under Rome — partly from the slave trade and from piracy.',
-        'It declined after the 7th century and the site was resettled in the 19th century by Muslim refugees from Crete, whose descendants still live in the town.'
+        'The name is older than the Greeks and means "pomegranate", and the fruit is on the city\'s coins. Greek settlers came in the 7th century BCE, but the people went on using a language of their own. Only a few inscriptions in it are known.',
+        'In the 2nd and 1st centuries BCE pirates from the mountains of Cilicia ruled these waters. They sold their prisoners here, and Side became one of the largest slave markets in the Mediterranean. In 67 BCE the Roman general Pompey ended the pirate rule.',
+        'The city stayed rich under Rome. The theatre, the baths and the temples of Apollo and Athena at the tip of the land are from the 2nd century. In the 7th century Arab fleets burned the city, and the people slowly moved to Antalya. For centuries sand blew over the ruins.',
+        'At the end of the 19th century Muslim families fled from the fighting on Crete. The sultan gave them this place, and they called their village Selimiye. Archaeologists began to dig in 1947.'
       ],
       religious: null,
       highlights: ['Temple of Apollo at sunset', 'Roman theatre', 'Side Museum in the Roman baths', 'Monumental gate and colonnaded street', 'Manavgat waterfall nearby', 'Beaches on both sides of the headland'],
@@ -1160,8 +1185,10 @@ TG.registerCountry('turkey', 'en', {
         'Tombs lie tumbled across the hillside, cracked open by earthquakes and overgrown with trees. Very few people make the climb, so you often have it to yourself.'
       ],
       history: [
-        'The Pisidian people of Termessos were famously fierce. Alexander the Great besieged the city in 333 BCE, judged it impregnable and moved on — one of the few places that turned him away.',
-        'It kept its independence under Rome as an allied city and was abandoned after an earthquake destroyed its aqueduct.'
+        'Nobody knows who founded Termessos. The people called themselves Solymi after the mountain above them, and in legend the hero Bellerophon had fought against them.',
+        'In 333 BCE Alexander the Great stood before the narrow pass below the city. He compared it to an eagle\'s nest, and after a short siege he went on without taking it.',
+        'A few years after his death one of his generals, Alcetas, fled here from his rival Antigonus. The old men wanted to give him up, but the young men had sworn to protect him. While the young were away, Alcetas killed himself so as not to be caught. The elders handed over his body, and the young men later buried it with honour. A rock tomb with a carved rider is shown as his grave.',
+        'Later the city was a friend of Pergamon and an ally of Rome, which let it keep its own laws. It lived from farming and from the road through the pass. When the water supply was broken, probably by an earthquake, people had no choice but to leave. Nobody built here again, and so the ruins lie as they fell.'
       ],
       religious: null,
       highlights: ['The theatre above the ravine', 'Scattered rock-cut sarcophagi', 'Gymnasium and cisterns', 'King\'s Road and the city walls', 'Wild goats and mountain views'],
@@ -1182,8 +1209,10 @@ TG.registerCountry('turkey', 'en', {
         'Boats run east to Kekova Island, where an earthquake dropped part of a Lycian town into the sea: staircases, walls and doorways are visible a metre or two under the surface as you glide over them.'
       ],
       history: [
-        'Kaş was ancient Antiphellos, the port of Phellos. Its theatre of about 4,000 seats looks out over the sea towards the Greek island of Meis (Kastellorizo), 2 km offshore.',
-        'The sunken city at Kekova was destroyed by earthquakes in the 2nd century CE. Simena, on the mainland opposite, is still a village of a few houses under a castle full of sarcophagi.'
+        'Kaş was once Antiphellos, the harbour of the town of Phellos in the hills. It sold cedar wood for ships, and in Roman times its soft sponges were famous. The small theatre by the sea is from the Hellenistic age.',
+        'In the bay of Kekova there were four little Lycian towns. Coins and grave texts show that Simena existed in the 4th century BCE. In the 2nd century CE strong earthquakes struck the coast. Part of the land sank, and the lower streets and houses came to lie under water. In the Middle Ages a castle was built over Simena, and from it the village has its name, Kaleköy, "castle village".',
+        'Until the 1920s Kaş was called Andifli, and Greeks and Turks lived here together. In 1923 the Greeks had to leave.',
+        'In 1982 a sponge diver saw strange "metal biscuits with ears" on the sea bed near Kaş. They were copper bars from the Uluburun ship, which sank more than 3,300 years ago. The finds are in the museum in Bodrum. Tourism became important only in the 1990s, and swimming over the sunken city is not allowed.'
       ],
       religious: null,
       highlights: ['Sunken city of Kekova from a boat', 'Simena (Kaleköy) castle and its tombs', 'Lion Tomb in Kaş old town', 'Antiphellos theatre at sunset', 'Scuba diving and sea kayaking', 'Saklıkent Gorge and Patara as day trips'],
@@ -1204,8 +1233,10 @@ TG.registerCountry('turkey', 'en', {
         'The restored Bouleuterion — the assembly hall of the Lycian League — is the highlight: a federal parliament of the 2nd century BCE whose system of proportional representation was studied by the authors of the US constitution.'
       ],
       history: [
-        'Patara was the chief port of Lycia and the seat of the Lycian League. Its lighthouse, built under Nero in 64 CE and re-erected from its fallen blocks, is among the oldest known.',
-        'St Nicholas — later Santa Claus — was born here around 270 CE before becoming bishop of nearby Myra.'
+        'Patara was the main port of Lycia. It had an oracle of Apollo that was said to be almost as famous as the one in Delphi. The cities of Lycia joined in a league, and their council met in the hall you can see today. Large cities had three votes, middle ones two and small ones one. Patara had three. Thinkers of the 18th century, such as Montesquieu, praised this system.',
+        'In 43 CE Lycia became a Roman province. A pillar found in Patara lists the roads and distances between its towns. Under Emperor Nero, around 64 CE, the governor built a lighthouse "for the safety of sailors".',
+        'St Nicholas, the later bishop of Myra, is said to have been born here in the 3rd century. From the stories of his kindness grew Santa Claus.',
+        'Sand slowly closed the harbour, and dunes covered the city. The lighthouse fell, perhaps in a great sea wave in 1481. Archaeologists found its stones and put it up again, and the work was finished in 2025.'
       ],
       religious: ['The birthplace of St Nicholas of Myra. His church and tomb are at Demre (Myra), 40 km east, a major Orthodox pilgrimage site.'],
       highlights: ['Bouleuterion (Lycian League parliament)', 'Monumental arch of Mettius Modestus', 'Roman lighthouse', 'Theatre half-buried in sand', 'Patara Beach — 18 km and protected', 'Turtle nesting in summer'],
@@ -1226,8 +1257,10 @@ TG.registerCountry('turkey', 'en', {
         'Xanthos is famous for its pillar tombs — tall monoliths topped by burial chambers — and for inscriptions in the Lycian language, which is how the language came to be deciphered.'
       ],
       history: [
-        'Xanthos was twice destroyed in mass suicide rather than surrender: once against the Persian general Harpagus around 540 BCE, and again against Brutus in 42 BCE.',
-        'Many of its finest monuments, including the Nereid Monument and the Harpy Tomb reliefs, were removed to the British Museum in 1842 by Charles Fellows; casts stand in their place.'
+        'Xanthos was the largest city of Lycia, a land with its own language and customs. Around 540 BCE the Persian general Harpagus came with an army. Herodotus tells that the men of Xanthos locked their families and goods in the castle, set it on fire and then went out to fight until the last man fell.',
+        'The city was built up again and had its best time under local princes. For one of them the Nereid Monument was built, a tomb in the form of a Greek temple. In 42 BCE Brutus, one of the murderers of Caesar, came here for money and soldiers. The people refused, and again many chose to die in the flames.',
+        'At Letoon the Lycians honoured the goddess Leto and her children Apollo and Artemis. A stone found there bears the same text in Lycian, Greek and Aramaic, and it has helped scholars to understand the Lycian language.',
+        'The Englishman Charles Fellows came in 1838 and later had many of the sculptures shipped to London. UNESCO listed both places in 1988.'
       ],
       religious: ['Letoon was the federal sanctuary of Lycia, dedicated to Leto and her children Apollo and Artemis. A later Byzantine church stands among the temples.'],
       highlights: ['Harpy Tomb and the pillar tombs', 'Xanthos theatre and agora', 'Lycian and trilingual inscriptions', 'Three temples at Letoon', 'The flooded nymphaeum at Letoon, full of frogs'],
@@ -1251,8 +1284,10 @@ TG.registerCountry('turkey', 'en', {
         'Olympos is a Lycian city swallowed by forest: tombs, a theatre and a temple gate among fig trees and oleander along a stream that reaches a pebble beach. The valley is known for its treehouse hostels.'
       ],
       history: [
-        'Olympos joined the Lycian League in the 2nd century BCE, was later a pirate base, and finally a Roman and Byzantine town abandoned after medieval raids.',
-        'The flames gave rise to the myth of the Chimaera, the fire-breathing monster slain by Bellerophon on the winged horse Pegasus. Ancient sailors used them to navigate.'
+        'The city was probably founded in the time after Alexander the Great, and it became one of the leading members of the Lycian League. In the 1st century BCE it was in the hands of Zeniketes, a leader of pirates. Around 78 BCE a Roman fleet under Servilius Vatia attacked. Zeniketes is said to have burned himself with his house and family so as not to be caught.',
+        'The people of Olympos honoured Hephaestus, the god of fire, above all others. The reason lies up the hill, where flames come out of the rock. Gas rises through cracks from deep in the earth and burns by itself. Ancient writers already described it.',
+        'The Greeks told that here lived the Chimaera, part lion, part goat and part snake, and that the hero Bellerophon killed it from the back of the winged horse Pegasus.',
+        'In Byzantine times there were churches in the city and also beside the flames. Later raids from the sea made life dangerous, and the city was given up in the Middle Ages. Forest grew over it.'
       ],
       religious: null,
       highlights: ['The eternal flames of Yanartaş', 'Olympos ruins in the forest', 'Çıralı beach and turtle nests', 'Treehouse accommodation', 'The Lycian Way passes through'],
@@ -1272,7 +1307,12 @@ TG.registerCountry('turkey', 'en', {
         'Saklıkent — "hidden city" — is one of the deepest canyons in Europe. A boardwalk clings to the rock for the first few hundred metres, then you wade across icy waist-deep water to continue on foot between sheer walls.',
         'Only about 4 km is accessible without equipment, and only in summer when the water drops.'
       ],
-      history: ['The gorge was cut by the Eşen stream through the Akdağlar massif, and only opened as a national park in 1996.'],
+      history: [
+        'The gorge is about 18 kilometres long. Over a very long time the Karaçay stream cut it into the limestone of the Akdağ mountains. In some places the walls are only a few metres apart, and the sun hardly reaches the bottom. The stream then joins the Eşen river, which was called Xanthos in ancient times.',
+        'The name means "hidden city". There is no city inside, but the entrance is so narrow that you could pass by without seeing it. Local people tell that a shepherd found the gorge while he was looking for his lost goats.',
+        'The land around it is very old farming country. Tlos, one of the great cities of Lycia, stands on a hill about 15 kilometres away. Xanthos and Letoon lie further down the same valley.',
+        'For a long time only people from the villages knew the place. On 6 June 1996 it became a national park, and a wooden walkway now leads visitors over the wild water at the entrance.'
+      ],
       religious: null,
       highlights: ['The entrance boardwalk over the torrent', 'Wading the river crossing', 'Mud baths at the canyon mouth', 'Trout restaurants on platforms over the water', 'Tubing and rafting in season'],
       hours: { summary: 'Open roughly April – October, daylight hours', details: ['Closed or impassable in winter and spring when meltwater is high'], note: 'The water is snow-fed and genuinely cold all year.' },
@@ -1292,8 +1332,10 @@ TG.registerCountry('turkey', 'en', {
         'At the foot of the rock stands the octagonal Red Tower of 1226 and the Seljuk shipyard (Tersane), the only one of its kind to survive.'
       ],
       history: [
-        'The Seljuk sultan Alaeddin Keykubad I took the town in 1221 and made it his winter capital and naval base, building the castle, the Red Tower and the shipyard.',
-        'The name Alanya comes from Alaiye, the city the sultan founded.'
+        'The rock was a stronghold from early on. Under the name Korakesion it was a nest of pirates in the 2nd and 1st centuries BCE. In 67 BCE the Roman general Pompey beat their fleet in a sea battle just below it.',
+        'In 1221 the Seljuk sultan Alaeddin Keykubad I took the castle from its Christian lord, Kyr Vart. Some sources give 1220. The two men made peace. Kyr Vart was given land at Akşehir, and the sultan married his daughter, Mahperi Hunat Hatun. He gave the city his own name, Alaiye, and spent his winters here.',
+        'He had walls built around the whole rock. The Red Tower was finished in 1226 to guard the harbour, and the shipyard followed in 1227. With them the Seljuks, a people from the steppe, became a power at sea.',
+        'After the Seljuks smaller princes ruled the town, and in 1471 the Ottomans took it. Trade moved elsewhere, and Alanya became a quiet place. The name Alanya is said to come from a telegram in the 1930s in which Alaiye was written wrongly. Atatürk, who visited the town in February 1935, kept the new form.'
       ],
       religious: null,
       highlights: ['Cable car to the citadel', 'Red Tower (Kızıl Kule) and its museum', 'Seljuk shipyard', 'Süleymaniye Mosque in the inner castle', 'Damlataş Cave', 'Cleopatra Beach', 'Boat trips to the pirate caves'],
@@ -1314,8 +1356,10 @@ TG.registerCountry('turkey', 'en', {
         'The setting, on a mountain shelf with peaks behind and a valley below, is as memorable as the ruins.'
       ],
       history: [
-        'A Pisidian city that surrendered to Alexander in 333 BCE and grew rich under Rome as "first city of Pisidia". Its pottery was exported across the eastern Mediterranean.',
-        'Earthquakes in the 6th and 7th centuries CE and a plague ended the city; it was left to mountain shepherds. Excavation by a Belgian team began in 1990.'
+        'The people of these mountains, the Pisidians, were known as good fighters. When Alexander the Great came in 333 BCE, they met him on the slope in front of the city. He won the battle and took Sagalassos.',
+        'Under Rome, from 25 BCE on, the city became rich. It sold grain and olives and made a fine red pottery that was traded over a wide area. Emperor Hadrian made it the centre of the imperial cult in Pisidia. In his time and after it the great fountains, a library and huge baths were built.',
+        'Around 500 an earthquake did heavy damage, and in 541 to 543 the plague killed a great many people. The city was repaired, but it grew poorer and smaller. After another earthquake in the early 7th century only a few people stayed on.',
+        'A French traveller, Paul Lucas, saw the ruins in 1706 and thought of an enchanted city. Marc Waelkens and his team from Leuven in Belgium have dug here since 1990. They put the great fountain together again, and since 2010 its water has been running as it did in Roman times.'
       ],
       religious: null,
       highlights: ['Antonine Nymphaeum with running water', 'The upper agora and heroon', 'Theatre with the mountains behind', 'Roman baths complex', 'Burdur Museum\'s Sagalassos statues'],
@@ -1332,10 +1376,15 @@ TG.registerCountry('turkey', 'en', {
       coords: [37.5500, 29.6833], wiki: 'https://en.wikipedia.org/wiki/Lake_Salda',
       tagline: 'White mineral sand and turquoise water that NASA compares to Mars.',
       overview: [
-        'Salda is a deep crater lake ringed in places by brilliant white shores of hydromagnesite, which turns the shallow water an intense turquoise. The combination is unlike anywhere else in Türkiye.',
+        'Salda is a deep lake ringed in places by brilliant white shores of hydromagnesite, which turns the shallow water an intense turquoise. The combination is unlike anywhere else in Türkiye.',
         'NASA has studied the lake as an analogue for Jezero Crater on Mars, where the Perseverance rover landed, because similar minerals formed there.'
       ],
-      history: ['The lake fills a tectonic depression and reaches about 184 m deep. It has been a protected special environmental area since 2019 after unmanaged tourism damaged the white shores.'],
+      history: [
+        'The lake lies in a basin that movements of the earth\'s crust opened long ago. No river leaves it. Water only goes away into the air, and so the minerals stay behind.',
+        'The white shore is made of hydromagnesite. Tiny living things, mats of microbes, helped to build it up into mounds under the water. Pieces that broke off became the white sand and gravel. Old shorelines above the beach show that the lake was once higher.',
+        'This makes it special for science. NASA says it is the only lake known on earth with minerals and river deltas like those in Jezero Crater on Mars. In the summer of 2019 American and Turkish researchers worked here to learn what to look for. In February 2021 the rover Perseverance landed in that crater, where there was a lake about 3.5 billion years ago.',
+        'Pictures on the internet brought huge crowds. In 2019 the lake became a specially protected area. Swimming and walking are no longer allowed on the most sensitive part, the so-called White Islands, and nobody may take the sand away.'
+      ],
       religious: null,
       highlights: ['The white beach at Doğanbaba ("Maldives of Türkiye")', 'Turquoise shallows', 'Walking trails round the shore', 'Stargazing — very dark skies', 'Sagalassos and Pamukkale within reach'],
       hours: { summary: 'Open daily; the protected white beach area has controlled access', details: ['Swimming is allowed only in designated zones', 'Taking the white sand away is prohibited'], note: 'Restrictions change as the conservation plan develops — check locally.' },
@@ -1348,7 +1397,7 @@ TG.registerCountry('turkey', 'en', {
     {
       id: 'hatay-antakya', name: 'Hatay (Antakya)', nativeName: 'Hatay (Antakya)',
       region: 'mediterranean', city: 'Antakya, Hatay', categories: ['heritage', 'religious', 'archaeology'], status: 'check',
-      notice: 'Antakya was severely damaged in the February 2023 earthquakes. Much of the old city, including the Habib-i Neccar Mosque, was destroyed and is being rebuilt. Check what is open before travelling.',
+      notice: 'Antakya was severely damaged in the February 2023 earthquakes. Much of the old city, including the Habib-i Neccar Mosque, was destroyed. The mosque reopened in December 2025, but rebuilding goes on. Check what is open before travelling.',
       coords: [36.2024, 36.1613], wiki: 'https://en.wikipedia.org/wiki/Antakya',
       tagline: 'Ancient Antioch: Roman mosaics, the first Christian church, and the best food in Türkiye.',
       overview: [
@@ -1356,12 +1405,14 @@ TG.registerCountry('turkey', 'en', {
         'The province has long been a crossroads of Arab, Turkish, Armenian, Greek and Jewish communities, and its cuisine — künefe, muhammara, sour kebabs — is famous across the country.'
       ],
       history: [
-        'Founded in 300 BCE by Seleucus I, Antioch grew to perhaps half a million people and was a centre of early Christianity.',
-        'Hatay joined Türkiye in 1939 after a referendum. On 6 February 2023 two earthquakes devastated the province; tens of thousands died in Hatay alone and most of the historic centre collapsed. Reconstruction is ongoing.'
+        'Seleucus, a general of Alexander the Great, founded the city in 300 BCE and named it Antioch after his father. Under Rome it was one of the largest cities in the world, after Rome and Alexandria. The apostles Peter and Paul taught here.',
+        'Its history is also one of earthquakes. The one of 526 killed a huge number of people. Muslim armies took the city in 638. The knights of the First Crusade captured it in 1098 after a long siege, and in 1268 the Mamluk sultan Baybars destroyed it. It was a small town for centuries, and since 1516 it was Ottoman.',
+        'After the First World War the area came under France together with Syria. It was a small state of its own for a short time in 1938, and in 1939 it joined Turkey.',
+        'In the early hours of 6 February 2023 two great earthquakes struck. More than 20,000 people died in the province, and over 80 percent of the old town was destroyed. Some landmarks have opened again, among them the Habib-i Neccar Mosque in December 2025, but the rebuilding of the old centre will take many more years.'
       ],
       religious: [
         'It was in Antioch that the followers of Jesus were first called Christians (Acts 11:26). The Church of St Peter, a cave church on the mountainside, is claimed as one of the oldest Christian places of worship.',
-        'The Habib-i Neccar Mosque, the first mosque in Anatolia, was destroyed in 2023 and is being rebuilt.'
+        'The Habib-i Neccar Mosque, known as the first mosque in Anatolia, was destroyed in the 2023 earthquake. It was rebuilt and opened for prayer again in December 2025.'
       ],
       highlights: ['Hatay Archaeology Museum mosaics', 'Church of St Peter (Senpiyer)', 'Hatay Museum Hotel, built over excavated ruins', 'Titus Tunnel at Samandağ', 'Künefe and Antakya cuisine', 'Harbiye (Daphne) waterfalls'],
       hours: { summary: 'Museums keep daytime hours; many sites remain closed or restricted', details: ['Confirm the status of each site before travelling'], note: 'Accommodation is limited while the city rebuilds.' },
@@ -1406,8 +1457,10 @@ TG.registerCountry('turkey', 'en', {
         'It could reportedly shelter many thousands of people with their livestock. Nearby Kaymaklı is shallower but wider, and a tunnel is said to have connected the two.'
       ],
       history: [
-        'The upper levels may have been dug by the Phrygians; the complex was greatly extended in the Byzantine period as a refuge from Arab–Byzantine raids.',
-        'It was rediscovered in 1963 when a resident knocked through a wall of his house and found a passage behind it, and opened to visitors in 1969.'
+        'Nobody can say exactly how old the city is, because an empty room cut in rock cannot be dated easily. Many researchers think that the Phrygians dug the first levels in the 8th or 7th century BCE. The soft volcanic stone is easy to cut and becomes harder in the air.',
+        'The Christians of Byzantine times made it much larger. From the 8th to the 12th century Arab and other armies raided this land again and again. When danger came, people went underground with their animals and food and rolled round stones in front of the passages. The stones could be moved only from the inside. Deep shafts gave them air and water.',
+        'The Greek people of the town, which was then called Malakopea, still knew and used the caves in the 19th and early 20th centuries. In 1923 they had to leave for Greece, and the tunnels were forgotten.',
+        'In 1963 a man was repairing his house and broke through a wall. Behind it was a room, and behind that another. The city opened to visitors in 1969. Only a part of it can be seen, and there are many more underground places in Cappadocia.'
       ],
       religious: ['The lower levels include a cruciform church and a baptistery, used by Christians sheltering from raids.'],
       highlights: ['The ventilation shaft, 55 m deep', 'Rolling stone doors', 'Underground church and school', 'Wine and oil presses', 'Stables with tethering holes'],
@@ -1428,8 +1481,10 @@ TG.registerCountry('turkey', 'en', {
         'After the hot bare plateau above, the valley floor is startlingly green and cool — and far less crowded than Göreme.'
       ],
       history: [
-        'More than a hundred rock churches and thousands of dwellings were cut into the canyon between the 6th and 13th centuries, when it was a major monastic retreat.',
-        'The frescoes show two styles: an early Cappadocian manner with strong Syrian and Coptic influence, and later Byzantine work.'
+        'The rock of the valley is soft tuff, ash from the volcano Hasan Dağı that became stone. The Melendiz river cut its way through it. In Greek times the valley was called Peristrema.',
+        'From about the 7th century monks came here. They found water, quiet and walls in which a house could be dug with simple tools. They made cells, stores, dovecotes and churches. The paintings near Ihlara show old local forms with signs of Syria and Persia. Those near Belisırma are from the 10th and 11th centuries and follow the style of Constantinople. At the end of the valley, in Selime, a whole monastery with a large church was cut into the cliff.',
+        'The coming of the Turks did not end this life. In the church of St George a painting from between 1283 and 1295 names both the Byzantine emperor Andronikos II and the Seljuk sultan Mesud II. It was given by a Christian couple, Basil and Tamar, and it shows that the two faiths lived side by side.',
+        'Greek Christians stayed in the villages until the exchange of peoples in 1923. After that only farmers used the caves.'
       ],
       religious: ['Churches such as Ağaçaltı (Church Under the Tree), Yılanlı (Snake Church) and Kokar Kilise retain frescoes. They are former places of worship — do not touch the paintings or use flash.'],
       highlights: ['The 380-step descent', 'Ağaçaltı Church and its Ascension fresco', 'Yılanlı (Snake) Church', 'Riverside walk to Belisırma village', 'Selime Cathedral at the valley mouth', 'Trout restaurants on platforms over the river'],
@@ -1450,8 +1505,10 @@ TG.registerCountry('turkey', 'en', {
         'The changing of the guard happens on the hour, and the underground museum covers the War of Independence with dioramas, Atatürk\'s personal effects and his library.'
       ],
       history: [
-        'Atatürk, founder and first president of the Republic of Türkiye, died in 1938. An international competition chose the design by Emin Onat and Orhan Arda, and the mausoleum was completed in 1953.',
-        'The architecture deliberately blends Hittite, Seljuk and Ottoman motifs with modernist lines, to place the republic in a long Anatolian lineage.'
+        'Mustafa Kemal Atatürk, founder and first president of the Republic of Turkey, died in Istanbul on 10 November 1938. His body was brought to Ankara and laid in the Ethnography Museum until a tomb was ready.',
+        'The hill of Rasattepe was chosen because it could be seen from the whole city. Under it were burial mounds from the time of the Phrygians, which were dug out first. An international competition was held in 1941 and 1942, and nearly 50 designs came in. The Turkish architects Emin Onat and Orhan Arda won. Building began in October 1944 and took nine years.',
+        'On 10 November 1953, exactly 15 years after his death, Atatürk was carried here in a great procession. He lies in the ground deep under the stone that visitors see. İsmet İnönü, his fellow fighter and the second president, died in 1973 and is buried on the other side of the court.',
+        'The building mixes old Anatolian forms, such as the Hittite lions, with a plain modern style. It is meant to show the young state as heir of all the peoples who lived here. Every year on 10 November at 9.05, the minute of his death, the whole country stands still.'
       ],
       religious: null,
       highlights: ['Road of Lions', 'Hall of Honour and the sarcophagus', 'Changing of the guard', 'War of Independence Museum and panoramas', 'Atatürk\'s cars and library', 'View over Ankara from the terrace'],
@@ -1472,7 +1529,10 @@ TG.registerCountry('turkey', 'en', {
         'Highlights include the Çatalhöyük wall paintings and the seated mother goddess, Hittite reliefs and sphinxes, and the Phrygian furniture and bronzes from the Gordion tumulus.'
       ],
       history: [
-        'Atatürk asked for a Hittite museum in the new capital in 1921. The two Ottoman buildings were restored to hold it and the museum opened in 1968. It was named European Museum of the Year in 1997.'
+        'The museum began in 1921, before the Republic was even founded. Atatürk wanted a museum for the Hittites, the old people of Anatolia, in the new capital. The first finds were kept in a tower of the castle and in other old buildings.',
+        'Soon there were too many. Two empty Ottoman buildings below the castle were chosen as a new home. One is a covered market that Mahmud Pasha, a vizier of Mehmed the Conqueror, had built between 1464 and 1471. Goods such as fine wool cloth from Ankara were sold there. The other is the Kurşunlu Han, an inn for merchants from about the same time. Both had stood in ruins since a fire in the 19th century.',
+        'The repairs lasted from 1938 to 1968, but the first rooms opened in 1943, in the middle of the Second World War. The work was led by the museum\'s director Hamit Zübeyr Koşay.',
+        'In 1968 the museum was complete. In 1997 it was chosen as European Museum of the Year.'
       ],
       religious: null,
       highlights: ['Çatalhöyük mother goddess and wall paintings', 'Hittite orthostat reliefs from Karkamış', 'Bronze Age Alacahöyük standards', 'Urartian metalwork', 'Gordion tumulus furniture', 'Ankara Castle, a short walk uphill'],
@@ -1493,8 +1553,10 @@ TG.registerCountry('turkey', 'en', {
         'A short drive away, the open-air sanctuary of Yazılıkaya has rock reliefs showing a procession of the Hittite gods — the best surviving Hittite art.'
       ],
       history: [
-        'The Hittites made Hattusa their capital around 1650 BCE. At its height the empire controlled much of Anatolia and northern Syria.',
-        'The archive of about 30,000 clay tablets found here, written in cuneiform, is how the Hittite language was recovered — including the Treaty of Kadesh of 1259 BCE, the oldest known peace treaty. The city was destroyed around 1200 BCE in the Bronze Age collapse.'
+        'Before the Hittites the people of Hatti lived here, and merchants from Assyria had a trading post in the town. Around 1700 BCE King Anitta destroyed it and wrote a curse on anyone who would build it again. About 50 years later a king did just that. He made it his capital and called himself Hattusili, "the man of Hattusa".',
+        'For some 450 years kings ruled from here over a large part of Anatolia and Syria. They fought Egypt and later made peace with Ramesses II. Around 1200 BCE the kingdom broke down. The city seems to have been mostly empty before it burned.',
+        'Then the Hittites were forgotten. The Frenchman Charles Texier saw the ruins in 1834 and did not know whose they were. In 1906 Hugo Winckler and Theodor Makridi began to dig and found thousands of clay tablets, and so the name of the city was known again. German archaeologists still work here.',
+        'Many tablets and two sphinxes went to Berlin for repair. The last sphinx came back in 2011. In 2023 a tablet was found with a language that nobody had known, that of the land of Kalašma. UNESCO listed the site in 1986.'
       ],
       religious: ['Yazılıkaya was the principal Hittite sanctuary; its two rock chambers show the storm god Teshub, the sun goddess Hepat and a procession of twelve running gods.'],
       highlights: ['Lion Gate and Sphinx Gate', 'Yerkapı tunnel — walk through it', 'Great Temple of the Storm God', 'Green Stone in the temple', 'Yazılıkaya rock reliefs', 'Boğazkale Museum'],
@@ -1515,8 +1577,10 @@ TG.registerCountry('turkey', 'en', {
         'A tunnel lets visitors walk into the mound to the chamber itself. The site museum displays the furniture and bronze vessels found inside.'
       ],
       history: [
-        'Gordion was the capital of Phrygia. The tomb was long called the Tomb of Midas; it is now thought to hold his father or a predecessor, with Midas himself ruling at the end of the 8th century BCE.',
-        'The Gordian Knot was tied here, and the legend says whoever untied it would rule Asia. Alexander the Great, arriving in 333 BCE, cut it with his sword. UNESCO inscribed the site in 2023.'
+        'The Phrygians came to Anatolia after the fall of the Hittites and made Gordion their capital. Around 800 BCE a great fire destroyed the citadel. They built it again, higher and stronger.',
+        'Their best known king is Midas. In the Greek story everything he touched became gold. The real king lived in the late 8th century BCE, and the Assyrians wrote about him as "Mita of Mushki". In 1957 the American Rodney Young opened the largest burial mound with the help of coal miners. Inside lay a man of about 60 with bronze cauldrons and fine wooden furniture, but no gold. The wood was cut around 740 BCE, so he was probably the father of Midas.',
+        'Later the Lydians and then the Persians ruled the city. In 333 BCE Alexander the Great came through. An old cart was kept here, tied with a knot that nobody could open. He is said to have cut it with his sword.',
+        'The brothers Gustav and Alfred Körte first dug here in 1900. The University of Pennsylvania has worked here since 1950. UNESCO listed the site in 2023.'
       ],
       religious: null,
       highlights: ['Walking inside the Midas tumulus', 'The wooden burial chamber', 'Citadel mound and its monumental gate', 'Gordion Museum', 'Phrygian mosaics — among the oldest known'],
@@ -1537,8 +1601,10 @@ TG.registerCountry('turkey', 'en', {
         'It receives millions of visitors a year, Muslim and non-Muslim, and the atmosphere is one of pilgrimage rather than sightseeing.'
       ],
       history: [
-        'Mevlâna Jalal ad-Din Rumi (1207–1273), poet and mystic, spent most of his life in Konya, then the Seljuk capital. His followers founded the Mevlevi order after his death.',
-        'The lodge was closed in 1925 when Sufi orders were banned, and reopened as a museum in 1926. The Mevlevi sema ceremony is on UNESCO\'s list of Intangible Cultural Heritage.'
+        'Jalal ad-Din Rumi was born in 1207, by tradition in Balkh in today\'s Afghanistan. His father, a famous preacher, left with the family and after years of travel came to Konya. The Seljuk sultan Alaeddin Keykubad welcomed him. When he died in 1231, he was buried in the sultan\'s rose garden, on the spot where the museum stands today.',
+        'Rumi became a teacher like his father. In 1244 he met the wandering dervish Shams of Tabriz, and this changed his life. He turned to poetry, music and the love of God. Shams disappeared a few years later, and nobody knows for sure what happened to him. Out of his longing Rumi wrote thousands of verses and later his great work, the Masnavi.',
+        'He died on 17 December 1273. The tomb was built in 1274, and the green dome was added later. His son Sultan Walad and his friends founded the Mevlevi order, known in Europe as the "whirling dervishes".',
+        'In 1925 the new Republic closed all dervish lodges. This one opened as a museum the next year. It has had the name Mevlâna Museum since 1954.'
       ],
       religious: [
         'Rumi\'s tomb is a major place of visit for Muslims, and his poetry is read far beyond Islam. Visitors of all faiths are welcome.',
@@ -1562,8 +1628,10 @@ TG.registerCountry('turkey', 'en', {
         'Two excavation areas are roofed and open to visitors, along with a reconstructed house that shows the plastered walls, ovens and bull-horn installations.'
       ],
       history: [
-        'Occupied from about 7400 to 6000 BCE, with up to 8,000 people at its peak — not a city in the later sense, but a dense community with no obvious palaces, temples or social hierarchy.',
-        'James Mellaart began excavating in 1958; Ian Hodder led a long modern project from 1993. The wall paintings and the seated goddess found here are in Ankara. UNESCO listed it in 2012.'
+        'About 9,400 years ago people settled on the plain of Konya beside a river. They grew wheat and peas, kept sheep and goats and hunted wild cattle. When a house was old, they filled it in and built a new one on top. So the hill grew to 21 metres in more than a thousand years.',
+        'All houses were nearly the same size. The dead were laid under the floors, and the walls were painted again and again with hunters, animals and patterns. In 2025 a study of the DNA of 131 people buried in 35 houses was published. It showed that those who were buried in the same house were mostly related through their mothers. That may mean that women stayed and men moved in.',
+        'Around 6000 BCE people moved to a second hill on the other side of the river, and later they left the place.',
+        'The British archaeologist James Mellaart found the mound in 1958 and dug in the 1960s. His finds were a sensation, because nobody had expected so large a settlement so early. After him the site rested for almost 30 years. Ian Hodder led new work from 1993 to 2018 with experts from many countries. UNESCO listed it in 2012.'
       ],
       religious: null,
       highlights: ['The roofed North and South excavation shelters', 'Reconstructed Neolithic house', 'Visitor centre and finds display', 'The scale of the mound itself'],
@@ -1581,11 +1649,13 @@ TG.registerCountry('turkey', 'en', {
       tagline: 'A forest of 48 wooden columns holding up a 700-year-old roof.',
       overview: [
         'The Eşrefoğlu Mosque in Beyşehir is the largest and best-preserved of the wooden hypostyle mosques of medieval Anatolia, inscribed by UNESCO in 2023 together with four others at Afyon, Sivrihisar, Ankara and Kastamonu.',
-        'Inside, 48 cedar columns with carved and painted capitals carry a flat wooden ceiling. A square opening in the roof above a sunken basin, the karlık, was filled with snow in winter to humidify the air and preserve the timber.'
+        'Inside, more than forty wooden columns with carved and painted capitals carry a flat wooden ceiling. A square opening in the roof above a sunken basin, the karlık, was filled with snow in winter to humidify the air and preserve the timber.'
       ],
       history: [
-        'Built between 1296 and 1299 by Eşrefoğlu Süleyman Bey, ruler of one of the small Turkish beyliks that followed the Seljuks.',
-        'The mihrab and the minbar are covered in tilework and fine wood carving; the minbar is signed and dated by its craftsman.'
+        'When the Mongols broke the power of the Seljuks, small Turkish princes began to rule their own lands. One of them was Eşrefoğlu Süleyman Bey, who chose Beyşehir by the lake as his capital. The great mosque was his gift to the city.',
+        'It was built between 1296 and 1299, and with it a bath, a covered market and an inn, so that their income could pay for the mosque. The prince died a few years later. His tomb with its pointed roof and blue tiles stands beside the wall.',
+        'Mosques with a forest of wooden columns came to Anatolia with craftsmen from Central Asia, who had fled from the Mongols. Wood was easy to find here, and it is warmer than stone. Over the centuries fire and rot destroyed most of them. This one still has its old columns, beams and painted flowers.',
+        'The rule of the family lasted only a few decades, but their mosque was never given up. In September 2023 UNESCO put it on the World Heritage List together with four other wooden mosques of Anatolia.'
       ],
       religious: ['A working mosque. Visitors are welcome outside prayer times; the founder\'s tomb is attached to the building.'],
       highlights: ['The 48 wooden columns and painted capitals', 'Tiled mihrab', 'Carved walnut minbar', 'The karlık snow well in the roof', 'Lake Beyşehir and the Kubadabad Palace site nearby'],
@@ -1606,8 +1676,10 @@ TG.registerCountry('turkey', 'en', {
         'Merchants stayed three days free of charge, with food, stabling, a bath, a doctor and a blacksmith provided by the endowment.'
       ],
       history: [
-        'Built in 1229 for Sultan Alaeddin Keykubad I on the Konya–Aksaray road, burnt and rebuilt in 1278.',
-        'Dozens of these hans survive across Anatolia; this one covers about 4,500 m² and is the largest.'
+        'The Seljuk sultans wanted trade to pass through their land. So they built safe inns along the roads, about a day\'s walk of a camel apart. The road from Konya to Aksaray was one of the main ones, a part of the route between Persia and the Mediterranean.',
+        'Sultan Alaeddin Keykubad I had this inn built, and the inscription names the year 1229. The architect was a man called Muhammad from Syria. A foundation paid the costs, so a merchant could stay for three days without paying, whatever his faith. The thick walls and the single gate, closed at night, kept out robbers.',
+        'In 1278 the inn was restored, by some accounts after a fire, and made larger. At about 4,500 square metres it is the largest in Anatolia.',
+        'When ships took over the trade, the camels stopped coming and the building fell into ruin. It was repaired in the 20th century and again in recent years. The little town that grew around it has the same name and became known for weaving and repairing carpets.'
       ],
       religious: ['The raised köşk mosque in the middle of the courtyard is one of the most distinctive features of Seljuk caravanserai design.'],
       highlights: ['The carved marble entrance portal', 'Courtyard mosque on arches', 'Vaulted winter hall', 'Stone masonry and geometric carving', 'Agzıkarahan caravanserai nearby'],
@@ -1628,8 +1700,10 @@ TG.registerCountry('turkey', 'en', {
         'The mosque and the hospital (darüşşifa) attached to it form a single complex, one of the first UNESCO World Heritage Sites inscribed in Türkiye, in 1985.'
       ],
       history: [
-        'Built in 1228–1229 for Ahmet Shah of the Mengücek dynasty and his wife Turan Melek, who endowed the hospital.',
-        'The hospital treated patients with water, light and music as well as medicine, and its domed central hall has a pool and a carved ramp.'
+        'In the early 13th century a small Turkish dynasty, the Mengujekids, ruled this mountain valley. In 1228 its prince Ahmed Shah began the mosque. At the same time his wife, Turan Melek, paid for the hospital that is built against it.',
+        'An inscription names the master as Hürremşah from Ahlat on Lake Van. Craftsmen from different countries probably worked with him, because no two doors are alike. Some of the stone flowers stand out so far from the wall that they look as if they had been set on top.',
+        'The hospital cared for sick people, among them the mentally ill. The sound of water in the basin of the main hall is said to have helped to calm them. Later the building was used as a school.',
+        'UNESCO listed the complex in 1985, among the first sites in Türkiye. Damp and salt had damaged the stone, and a restoration of about nine years was needed. The mosque opened again on 6 May 2024.'
       ],
       religious: ['A working mosque. The hospital next door is a monument.'],
       highlights: ['The North (Paradise) Portal', 'Shadow portraits said to appear on the portal at certain hours', 'Carved stone minbar inside', 'The hospital\'s domed hall and pool', 'Divriği castle above the town'],
@@ -1650,7 +1724,10 @@ TG.registerCountry('turkey', 'en', {
         'The Odunpazarı Modern Museum (OMM), a stack of timber boxes by Kengo Kuma, opened in 2019 and put the city on the international art map.'
       ],
       history: [
-        'The city stands on ancient Dorylaeum. Its name means "old city". Meerschaum (lületaşı), a soft white mineral found almost only here, has been carved into pipes in Eskişehir for centuries.'
+        'The city stands on ancient Dorylaeum, whose mound, Şarhöyük, lies on the edge of the modern town. In July 1097 the knights of the First Crusade beat the Seljuk army near here and opened their way across Anatolia. In 1176 the Seljuks defeated the Byzantines, and the town became Turkish for good. Its name means "old city".',
+        'Odunpazarı, "the wood market", is the hill where the Turkish town grew. In the 16th century the Kurşunlu Mosque was built here together with a school, a kitchen and an inn. The tall painted houses are from the later Ottoman centuries. The quarter has been on Turkey\'s tentative list for UNESCO since 2012.',
+        'The railway from Istanbul arrived in 1892, and large repair shops followed. They made Eskişehir an industrial town. In 1961 workers here built Devrim, "revolution", the first car made in Turkey. Only a few were made, and one is still on show.',
+        'Meerschaum, a soft white mineral called lületaşı, is dug from the ground near the city. Craftsmen have carved it into pipes for centuries, and there is a small museum for it in Odunpazarı.'
       ],
       religious: null,
       highlights: ['Odunpazarı painted houses', 'Odunpazarı Modern Museum (OMM)', 'Meerschaum Museum and carvers\' workshops', 'Porsuk river gondolas', 'Kurşunlu Mosque complex', 'Eskişehir\'s çibörek pastries'],
@@ -1670,7 +1747,12 @@ TG.registerCountry('turkey', 'en', {
         'Türkiye\'s second-largest lake is also one of its shallowest — barely a metre deep in winter and almost completely dry by August, leaving a crust of salt up to 30 cm thick that you can walk out onto for hundreds of metres.',
         'In July and August an alga turns parts of the water pink. The lake supplies a large share of Türkiye\'s table salt.'
       ],
-      history: ['The lake lies in a closed basin with no outlet; everything that flows in evaporates. It is a protected Special Environmental Protection Area and an important breeding site for greater flamingos.'],
+      history: [
+        'In ancient times the lake was called Tatta. Long before that, in a wetter age, a much larger lake with fresh water filled this plain. As the climate became dry, it shrank, and the salt stayed behind.',
+        'The lake has no way out to the sea. Water comes in from rain, small streams and the ground, and in summer the sun takes it away. By August a crust of salt about 30 centimetres thick is left. People have gathered salt here since ancient times. Today three salt works produce more than half of the salt used in Turkey.',
+        'Every spring thousands of flamingos come to breed on the islands of mud in the lake. In 2013 some 22,000 pairs were counted. To protect them the lake and the land around it became a specially protected area in 2000 or 2001; sources give both years.',
+        'The lake is in danger. Farms pump more and more water out of the ground, and rain has become less. In 2021 it dried up so early that many young flamingos died. NASA wrote that year that the lake now rarely covers an area much larger than a puddle.'
+      ],
       religious: null,
       highlights: ['Walking on the dry salt crust', 'Pink water in late summer', 'Flamingo colonies', 'Sunset reflections in the thin water film', 'Roadside salt shops'],
       hours: { summary: 'Open at all times; roadside access points on the Ankara–Aksaray highway', details: ['Best in late July and August when the surface is dry and pink'], note: 'Do not drive onto the lakebed — vehicles sink through the crust.' },
@@ -1691,8 +1773,10 @@ TG.registerCountry('turkey', 'en', {
         'Many houses are now small hotels, so you can sleep in one — with painted ceilings, built-in cupboards and a rotating cabinet that let women serve food without being seen.'
       ],
       history: [
-        'The town prospered from the 13th century on the main caravan route between Gerede and the Black Sea coast, and reached its peak in the 18th and 19th centuries.',
-        'When the railway and modern industry went to neighbouring Karabük instead, Safranbolu stagnated — and so survived. UNESCO listed it in 1994. Saffron, which gives the town its name, is still grown nearby.'
+        'The town took its name from saffron, the costly spice that was grown here. Turks conquered the place at the end of the 12th century.',
+        'From the 13th century on it was a stop for caravans on the main road between east and west. In the 17th century trade with the Black Sea brought even more business. The great inn Cinci Han and the baths beside it were built in the 1640s by Cinci Hoca, a powerful judge at the court of Sultan İbrahim, who came from this town.',
+        'Rich families had two houses: one in the valley for winter and one with gardens on the hill for summer. Craftsmen worked in streets of their own, and the shoemakers\' market can still be seen.',
+        'The railway took the caravan trade away in the early 20th century. A big steelworks was built in nearby Karabük at the end of the 1930s, and people found work there. The old town was left as it was. UNESCO listed it in 1994.'
       ],
       religious: null,
       highlights: ['Cinci Han caravanserai and the Cinci Hamam', 'Kaymakamlar House museum', 'Hıdırlık Hill viewpoint over the roofs', 'The covered bazaar and blacksmiths\' street', 'Saffron farms at Davutobası', 'Crystal Terrace at Tokatlı Canyon', 'Turkish delight (lokum) shops'],
@@ -1713,8 +1797,10 @@ TG.registerCountry('turkey', 'en', {
         'The approach through fir forest and the first sight of the buildings in the mist are as memorable as the frescoes.'
       ],
       history: [
-        'Founded, by tradition, in 386 CE around an icon of the Virgin said to have been painted by St Luke and carried here by angels. The present buildings are mostly 13th century onwards, endowed by the emperors of Trebizond.',
-        'The monks left in 1923 with the population exchange. After years of rockfall danger the monastery was closed for restoration from 2015 and has reopened in stages.'
+        'The legend tells of two monks from Athens, Barnabas and Sophronios. The Virgin Mary is said to have shown them in a dream where to find her icon, and they came upon it in a cave in this cliff, around 386. Historians cannot prove this story.',
+        'What is certain is that the emperors of Trebizond gave the monastery land and money. Alexios III rebuilt it in the 14th century, and an inscription of 1360 named him as its founder.',
+        'After the Ottomans took Trabzon in 1461, the sultans left the monastery its rights and protected it by decree. In the 18th and 19th centuries it was rich again, and most of the wall paintings you see and the large house for monks and pilgrims are from then.',
+        'In 1923 the Greeks of the region had to leave, and Sumela stood empty. On 15 August 2010 the first service in 88 years was held. The site was closed in 2015 because of falling rocks, and it has opened again step by step.'
       ],
       religious: [
         'A Greek Orthodox monastery dedicated to the Virgin Mary. A liturgy is celebrated here on 15 August, the feast of the Dormition, by special permission — the first was held in 2010 after 88 years.'
@@ -1736,7 +1822,12 @@ TG.registerCountry('turkey', 'en', {
         'Uzungöl — "long lake" — formed when a landslide dammed a mountain stream. The village mosque reflected in the water, with wooded slopes rising steeply on all sides, is one of the most reproduced images in Turkish tourism.',
         'Above the village, rough tracks lead up to the high summer pastures (yaylas) at Şekersu and Demirkapı, where the views open out above the cloud.'
       ],
-      history: ['The valley was settled by Greek-speaking and Turkish mountain communities who moved up to the yaylas each summer with their animals — a transhumance still partly practised today.'],
+      history: [
+        'The lake is young. Scientists think that in the 17th century a large piece of the mountain slid down and blocked the Haldizen stream, and the water rose behind it.',
+        'The village was once called Şerah. It appears in Ottoman tax papers of the 17th century, and a record from 1681 speaks of about twelve households. People lived from cattle, maize and a little tea and hazelnuts further down, and every summer they moved with their animals to the high pastures.',
+        'In the villages of this district, Çaykara, some older people still speak Romeyka. It is a Greek language that kept very old forms because the valleys were so cut off.',
+        'The lake and the forest around it became a nature park in 1989. Since then Uzungöl has changed from a quiet village to one of the busiest places on the Black Sea, with many visitors from the Arab countries. New hotels have been much criticised.'
+      ],
       religious: null,
       highlights: ['The lake and the mosque reflection', 'Walks round the shore', '4x4 trips to the high yaylas', 'Trout restaurants over the stream', 'Cloud forest and waterfalls'],
       hours: { summary: 'Open all year; the yayla tracks are closed by snow in winter', details: ['Heavy development has crowded the lakeshore — the upper valley is quieter'], note: 'Very popular with Gulf visitors in July and August; traffic jams the single road.' },
@@ -1755,7 +1846,12 @@ TG.registerCountry('turkey', 'en', {
         'Ayder is a highland village of wooden houses at 1,350 m, with thermal baths and waterfalls, serving as the base for the Kaçkar Mountains — a range of granite peaks rising to 3,937 m with glacial lakes and summer pastures.',
         'The valleys below are terraced with tea, and medieval stone arch bridges cross the rivers. The Zilkale fortress stands on a spur in the Fırtına valley.'
       ],
-      history: ['The Hemşin people of these valleys have their own dialect and traditions. The stone bridges and the castles date from the medieval period of the Empire of Trebizond and after.'],
+      history: [
+        'The people of these valleys are called Hemşin. According to old chronicles, an Armenian prince named Hamam settled here with his people around 790, and his name lives on in the word Hemşin. For centuries they lived as a small Christian land of their own in the mountains.',
+        'The Ottomans took the region in the 15th century. Most people became Muslims, mainly in the 17th and 18th centuries. Some Armenian words are still heard in their Turkish and in the names of places.',
+        'The castle of Zilkale on its rock guarded the road through the valley in the Middle Ages. The high stone bridges over the Fırtına stream carried people and loaded animals on the way to the pastures.',
+        'Families took their cattle up to Ayder and further each summer, and many still do. The hot spring drew sick people long before there were tourists. In 1994 the Kaçkar Mountains became a national park.'
+      ],
       religious: null,
       highlights: ['Ayder hot springs', 'Trekking to Kaçkar peaks and glacial lakes', 'Zilkale and Kale-i Bala fortresses', 'Pokut and Sal yaylas above the cloud', 'Ottoman arch bridges in the Fırtına valley', 'Tea plantations and muhlama (cheese fondue)'],
       hours: { summary: 'Accessible year-round; high trails are snow-free roughly July – September', details: ['Yayla roads need a 4x4 or a local minibus'], note: 'Mountain weather changes fast — do not trek without checking forecasts.' },
@@ -1775,8 +1871,10 @@ TG.registerCountry('turkey', 'en', {
         'A castle crowns the ridge, and a tunnel of unknown purpose — the "Maiden\'s Palace" steps — descends inside the cliff.'
       ],
       history: [
-        'Amasya was the capital of the Kingdom of Pontus from about 300 BCE, and the birthplace of the geographer Strabo around 64 BCE.',
-        'Under the Ottomans it was where crown princes were sent to learn government; several sultans served their apprenticeship here, which is why the town has an unusual density of fine mosques and medreses.'
+        'In the 3rd century BCE Mithridates I made this narrow valley the capital of a new kingdom, Pontus. He and the kings after him were buried in the great tombs that you see in the cliff. The last great king of the family, Mithridates VI, fought Rome for decades and lost.',
+        'The geographer Strabo was born here around 64 BCE. He travelled widely and described the known world in 17 books, and his home town with them.',
+        'Under the Ottomans Amasya was a school for future sultans. Princes were sent here as governors to learn how to rule, among them the later Mehmed II and Bayezid II. Selim I was born here. In 1555 Süleyman the Magnificent signed a peace with the shah of Iran in the town.',
+        'On 22 June 1919 Mustafa Kemal and his friends sent out a message from here, the Amasya Circular. It said that only the will of the nation could save the country. It counts as the beginning of the Turkish War of Independence.'
       ],
       religious: ['The Bimarhane (1308) was a Mongol-era hospital that treated mental illness with music. The Sultan Bayezid II Mosque complex of 1486 is among the finest in Anatolia.'],
       highlights: ['Pontic rock tombs lit at night', 'Ottoman houses on the riverbank', 'Amasya Castle and the Harşena cliff', 'Sultan Bayezid II Mosque complex', 'Bimarhane (Mongol hospital)', 'Hazeranlar Mansion museum', 'Amasya apples'],
@@ -1797,8 +1895,10 @@ TG.registerCountry('turkey', 'en', {
         'It is the prettiest town on the western Black Sea, known for seafood, carved wooden souvenirs and the coastal road east towards Sinop.'
       ],
       history: [
-        'Founded as Sesamus and renamed Amastris in the 3rd century BCE. The Genoese held it from 1270 until the Ottoman conquest in 1460.',
-        'The Kuşkayası Road Monument nearby, a Roman relief carved into the rock, marks an ancient road.'
+        'The first name of the town was Sesamos, and it already appears in the Iliad. Greek settlers from Miletus came around the 6th century BCE.',
+        'Around 300 BCE it got a new name from a woman. Amastris was a Persian princess and the ruler of Heraclea, further west on this coast. She joined four small towns into one city and gave it her name. In Roman times Pliny the Younger was governor here, and he wrote to Emperor Trajan about the beauty of the city.',
+        'In the 13th century merchants from Genoa received trading rights from the Byzantines and later held the town and its castle. Their coats of arms are still on the walls.',
+        'Mehmed II took Amasra in 1460. The story says that he saw it from the hills and asked his teacher if this was the "eye of the world". It gave itself up without a battle. The old church inside the walls became the Fatih Mosque.'
       ],
       religious: null,
       highlights: ['Genoese castle walls and gates', 'Kemere (Roman) Bridge to Boztepe island', 'Amasra Museum', 'Fish restaurants on the harbour', 'Carved boxwood souvenirs', 'The coastal road to Çakraz and Kurucaşile'],
@@ -1819,8 +1919,10 @@ TG.registerCountry('turkey', 'en', {
         'A carved stone frieze of Adam and Eve runs across the south porch, unusual in Byzantine art and showing Seljuk and Georgian influence.'
       ],
       history: [
-        'Built between 1238 and 1263 under Manuel I of Trebizond. It became a mosque after the Ottoman conquest of 1461, a museum in 1964 after British-led restoration, and a mosque again in 2013.',
-        'Some frescoes are now screened or curtained during prayer; arrangements have varied.'
+        'When the knights of the Fourth Crusade took Constantinople in 1204, a branch of the imperial family set up its own small empire here on the Black Sea. It lasted until 1461, longer than Byzantium itself.',
+        'Emperor Manuel I had this church built as part of a monastery between about 1238 and 1263. It shows that his court wanted to be seen as the true heir of Constantinople, and it even took the name of the great church there.',
+        'After the Ottoman conquest the church became a mosque, and the pictures were later covered. In the First World War the Russian army held Trabzon, and scholars began to study the building.',
+        'From 1957 a team from Edinburgh with David Winfield uncovered and cleaned the frescoes, a work of about six years. The building opened as a museum in 1964. In 2013 it became a mosque again. That decision was much discussed. Since 2020 the frescoes can be seen outside prayer times.'
       ],
       religious: ['A working mosque today. Visitors are welcome outside prayer times.'],
       highlights: ['Fresco cycle in the narthex and dome', 'Adam and Eve stone frieze', 'The separate bell tower', 'Garden setting above the sea', 'Atatürk Pavilion and Boztepe viewpoint nearby'],
@@ -1840,7 +1942,12 @@ TG.registerCountry('turkey', 'en', {
         'Yedigöller — "Seven Lakes" — is a small national park where landslides dammed a valley to create a chain of lakes surrounded by beech, oak, hornbeam and fir.',
         'It is one of the most photographed autumn landscapes in Türkiye, with mist on the water and the whole forest turning red, orange and gold in late October.'
       ],
-      history: ['Declared a national park in 1965. The forest is old-growth in places and home to deer, wild boar, bears and more than a hundred bird species.'],
+      history: [
+        'The seven lakes were made by landslides. Earth and rock slid down into the narrow valley and stopped the stream in several places. Behind each wall of earth the water rose. The lakes are linked with one another. Each has its own name, such as Büyükgöl, "big lake", and Nazlıgöl. We found no date for the landslides.',
+        'The mountains north of Bolu are wet and hard to reach, so the old forest was not cut down as in many other places. Beech, oak, hornbeam, alder, pine and fir grow side by side. That is why the autumn here has so many colours.',
+        'In 1965 about 1,600 hectares were made a national park, one of the early ones in Turkey. In 1969 a station for breeding trout was opened by the lakes. By one report it was the first in the country.',
+        'For a long time only foresters and a few campers came. Pictures of the red and golden trees have made the park famous, and on autumn weekends it is now very full. In winter snow often closes the road.'
+      ],
       religious: null,
       highlights: ['Büyükgöl and Deringöl lakes', 'Autumn colour in late October', 'Walking trails between the lakes', 'Kapankaya viewpoint', 'Camping and bungalows inside the park'],
       hours: { summary: 'Open daily; the access road can close after heavy snow', details: ['Autumn weekends are extremely busy — go on a weekday'], note: 'The final 40 km from Bolu is a rough forest road.' },
@@ -1862,8 +1969,10 @@ TG.registerCountry('turkey', 'en', {
         'The emptiness is the point. There is no modern town, no café inside the walls, and the scale of the ruins against the plateau is extraordinary.'
       ],
       history: [
-        'Ani was the capital of the Bagratid Kingdom of Armenia from 961 and one of the largest cities in the world at its peak, on a branch of the Silk Road.',
-        'It was sacked by the Seljuks in 1064, devastated by an earthquake in 1319 and gradually abandoned. The Cathedral of Ani (1001) was designed by Trdat, the architect who also repaired the dome of Hagia Sophia. UNESCO listed the site in 2016.'
+        'In 961 the Armenian king Ashot III of the Bagratid family moved his capital here. The deep gorges protected the city on two sides, and strong double walls closed the third. Caravans on the Silk Road made it rich. It was called the city of 1,001 churches.',
+        'The golden time lasted less than a century. In 1045 the Byzantine Empire took the city, and in 1064 the Seljuk sultan Alp Arslan captured it after a siege of 25 days. A Kurdish Muslim dynasty, the Shaddadids, ruled next and built the mosque beside the cliff.',
+        'Around 1200 Ani blossomed again under an Armenian family that served the Georgian queen. Many painted churches are from that time.',
+        'Then the Mongols sacked the city in the 1230s, and an earthquake in 1319 brought down the dome of the cathedral. The trade routes moved away, and the people followed. By the 18th century nobody was left. Russian archaeologists began to dig in 1892. UNESCO listed Ani in 2016.'
       ],
       religious: ['Ani was a major centre of Armenian Christianity. The Church of St Gregory of Tigran Honents (1215) retains remarkable frescoes. The Menuchehr Mosque is among the oldest Turkish mosques in Anatolia.'],
       highlights: ['Cathedral of Ani', 'Church of St Gregory of Tigran Honents and its frescoes', 'Church of the Redeemer, split in half by lightning', 'Menuchehr Mosque above the gorge', 'The Lion Gate and the city walls', 'The ruined bridge over the Akhurian river'],
@@ -1884,8 +1993,11 @@ TG.registerCountry('turkey', 'en', {
         'The island is planted with almond trees that blossom in spring, and seagulls nest among the ruins.'
       ],
       history: [
-        'Built between 915 and 921 for King Gagik I Artsruni of Vaspurakan by the architect-monk Manuel, as a palatine church beside a royal palace that no longer survives.',
-        'It was abandoned in 1915 and left derelict until a restoration completed in 2007. Since 2010 a Divine Liturgy has been celebrated once a year.'
+        'In the early 10th century King Gagik I ruled the Armenian kingdom of Vaspurakan around the lake. He built a palace, gardens and a harbour on the island. Only the church is left, built between 915 and 921 by the monk Manuel. On the west wall you can see the king himself, giving the church to Christ.',
+        'Later the island was a monastery and for centuries, until 1895, the seat of an Armenian church leader, a catholicos. In 1915, when the Armenians of the region were deported and killed, the monks were murdered or fled, and the place stood empty.',
+        'In 1951 the church was to be torn down. The young journalist Yaşar Kemal, later a famous writer, heard about it by chance and managed to have the work stopped.',
+        'The Turkish state restored the church, and it opened as a museum in 2007. On 19 September 2010 the first service for 95 years was held here, and there has been one almost every year since.',
+        'A legend explains the name. A young man swam each night to a girl named Tamar, following her lamp. One night the light went out, and he drowned with the words "Ah, Tamar".'
       ],
       religious: ['An Armenian Apostolic church, now a monument museum. An annual liturgy is held, usually in September, drawing Armenian pilgrims from around the world.'],
       highlights: ['The exterior relief carvings', 'Frescoes inside the church', 'Almond blossom in April', 'Boat crossing over turquoise water', 'Van Castle and the old city ruins', 'Van cats with odd-coloured eyes', 'Van breakfast (kahvaltı) — a local institution'],
@@ -1906,8 +2018,10 @@ TG.registerCountry('turkey', 'en', {
         'It was one of the first buildings in the region with central heating, fed through ducts in the walls.'
       ],
       history: [
-        'Begun in 1685 and completed in 1784 by the local Çıldır dynasty, chiefly Çolak Abdi Pasha and his son İshak Pasha, who governed this frontier district semi-independently.',
-        'The gold-plated palace doors were removed to Russia in 1917 and are said to be in the Hermitage.'
+        'The palace stood on a branch of the Silk Road close to the border with Iran. The local lords of the Çıldır family collected taxes from the caravans and lived almost like kings, far from the sultan.',
+        'Çolak Abdi Pasha began the building in 1685. His descendants went on with it, and İshak Pasha finished it in 1784, after 99 years. The family wanted to impress guests. The gate looks Seljuk, other parts recall Ottoman, Persian, Armenian and Georgian buildings.',
+        'Its great days were short. In the wars of the 19th century the Russian army came several times, and the palace was damaged and robbed. The town that lay beside it was slowly given up, and people moved down to the plain, where Doğubayazıt is today.',
+        'Repairs began in the 20th century. The latest large work, with the glass and wood roof, was done around 2011. The palace has been on Türkiye\'s list of candidates for UNESCO since 2000.'
       ],
       religious: ['The palace mosque is still intact, with carved stone decoration and a dome.'],
       highlights: ['The carved main portal', 'Harem courtyard and the domed mosque', 'Views to Mount Ararat', 'Eski Bayazıt mosque and castle ruins above', 'The meteor crater and "Noah\'s Ark" formation nearby'],
@@ -1928,8 +2042,10 @@ TG.registerCountry('turkey', 'en', {
         'It is climbed as a non-technical but high-altitude trek, usually over four to five days with a camp at about 4,200 m, through a licensed agency with a permit.'
       ],
       history: [
-        'The Book of Genesis says Noah\'s Ark came to rest "on the mountains of Ararat", and the peak has been identified with that story for centuries, though the text names a region, not this summit.',
-        'The first recorded modern ascent was by Friedrich Parrot in 1829. The mountain is a national symbol for Armenians, for whom it is visible from Yerevan.'
+        'The Book of Genesis says that the ark of Noah came to rest on the "mountains of Ararat". That was the name of a whole kingdom, Urartu. Only later did people link the story with this one peak, the highest in Türkiye at 5,137 metres.',
+        'For a long time local people believed that nobody could or should climb it. On 9 October 1829 the scientist Friedrich Parrot reached the top on his third try. With him went the young Armenian writer Khachatur Abovian and a few soldiers and villagers.',
+        'In 1840 an earthquake struck, and perhaps an eruption with it. A great mass of rock and ice came down and buried the village of Akhuri and a monastery on the north side.',
+        'The mountain is on the coat of arms of Armenia, though the border puts it in Türkiye. That was settled in 1921 in the treaties of Moscow and Kars. Many expeditions have looked for the ark, but no find has convinced scientists.'
       ],
       religious: ['Ararat has deep significance in Jewish, Christian and Islamic tradition through the story of Noah. The Durupınar formation 30 km away is claimed by some as the Ark\'s remains; most geologists consider it a natural feature.'],
       highlights: ['The summit climb (guided, with permit)', 'Views from the Doğubayazıt plain', 'Little Ararat', 'Meteor crater at Gürbulak', 'Durupınar "Noah\'s Ark" site', 'Lake Balık for trout'],
@@ -1950,8 +2066,10 @@ TG.registerCountry('turkey', 'en', {
         'A set of nine swords found here, from around 3000 BCE, are among the oldest in the world. A protective shelter and walkways let visitors see the mud-brick architecture in place.'
       ],
       history: [
-        'Occupied from at least the 5th millennium BCE through the Hittite and Neo-Hittite periods, when stone lion sculptures — "arslan tepe", the hill of lions — gave the site its modern name.',
-        'Italian archaeologists have excavated here since 1961. UNESCO inscribed the mound in 2021.'
+        'More than 5,000 years ago, before there was writing here, people on this hill already had officials and stores. Around 3400 to 3100 BCE they built a large complex with temples, halls and storerooms. Thousands of clay seals show who took food out and who controlled it. It is one of the earliest signs of a state.',
+        'Around 3100 BCE a fire destroyed the complex. In one room lay nine swords of copper with arsenic, among the oldest known in the world. Soon after, a chief was buried here with rich metal gifts.',
+        'Later the city was called Melid. The Hittite king Suppiluliuma took it in the 14th century BCE. After the end of the Hittite Empire it had its own kings, and from their time come the stone lions that gave the hill its name. In 712 BCE the Assyrian king Sargon II destroyed the city.',
+        'The Frenchman Louis Delaporte began to dig in the 1930s, and an Italian team has worked here since 1961. UNESCO listed the hill in 2021.'
       ],
       religious: null,
       highlights: ['The 4th-millennium palace complex', 'Wall paintings in situ', 'Neo-Hittite lion gate sculptures (casts)', 'Visitor walkways over the excavation', 'Malatya Museum and the apricot orchards'],
@@ -1972,8 +2090,10 @@ TG.registerCountry('turkey', 'en', {
         'Palandöken, rising directly above the city to 3,125 m, has the longest ski runs in Türkiye and a season that can last into April.'
       ],
       history: [
-        'A frontier city fought over by Byzantines, Arabs, Seljuks, Mongols, Safavids, Ottomans and Russians. The Erzurum Congress of 1919, chaired by Mustafa Kemal, was a decisive moment in the national movement.',
-        'The city hosted the 2011 Winter Universiade, which built most of its modern ski infrastructure.'
+        'The city lies at about 1,900 metres on the main road between Anatolia, Iran and the Caucasus, and every empire wanted it. The Romans made it a fortress and called it Theodosiopolis after Emperor Theodosius.',
+        'After the battle of Manzikert in 1071 a Turkish dynasty, the Saltukids, ruled here for more than a century. They built the Great Mosque. Under the Seljuks and the Mongols followed the two famous schools, the Çifte Minareli and the Yakutiye, from the 13th and early 14th century.',
+        'The Ottomans held the city from the 16th century on. Russia took it three times in less than 90 years: in 1829, in 1878 and in February 1916. During the First World War the Armenians of the city, a large part of its people, were deported and most of them died.',
+        'On 23 July 1919 Mustafa Kemal opened a congress here with 56 delegates. It declared that the country must not be divided, and it became one of the first steps to the new Turkish state.'
       ],
       religious: ['The Great Mosque (Ulu Cami) of 1179 and the Lala Mustafa Pasha Mosque are working mosques in the old centre.'],
       highlights: ['Çifte Minareli Medrese', 'Yakutiye Medrese and its Turkish-Islamic Arts Museum', 'Üç Kümbetler tombs', 'Erzurum Castle and its clock tower', 'Palandöken ski resort', 'Oltu stone jewellery', 'Cağ kebabı, cooked horizontally'],
@@ -2020,8 +2140,10 @@ TG.registerCountry('turkey', 'en', {
         'The old city around it is a warren of stone courtyards, the Gümrük Han coffee house, a copper bazaar and the covered Kapalı Çarşı, where men still play the saz and sing at evening gatherings (sıra gecesi).'
       ],
       history: [
-        'Edessa was a centre of early Syriac Christianity and of learning. The city was renamed Şanlıurfa — "glorious Urfa" — for its resistance during the War of Independence.',
-        'Two Corinthian columns on the castle hill are known as the Throne of Nimrod.'
+        'The oldest known life-size statue of a human, "Urfa Man", was found near the fish pool in 1993. It is about 11,000 years old and stands in the city\'s museum. The city itself was founded again by Seleucus I, a general of Alexander the Great, around 303 BCE and named Edessa.',
+        'It became the capital of a small kingdom. According to an old Christian story King Abgar V wrote a letter to Jesus and received an answer. Edessa was one of the first Christian cities and the home of the Syriac language and its books. Muslim Arabs took it in the 7th century.',
+        'In 1098 knights of the First Crusade made it the capital of the first Crusader state. At Christmas 1144 Zengi, the ruler of Mosul and Aleppo, captured it. This shocked Europe and led to the Second Crusade.',
+        'Pilgrims already wrote about the holy fish pools in late ancient times. The mosque and school on the north side are from the 18th century. After the First World War the people drove out the French soldiers. For that parliament gave the city the name Şanlı, "glorious", in 1984.'
       ],
       religious: [
         'Islamic tradition holds that Abraham (Ibrahim) was born in a cave here and that King Nimrod had him thrown from the castle into a fire, which God turned into water and the burning logs into fish — hence the sacred carp, which must not be caught or eaten.',
@@ -2045,8 +2167,10 @@ TG.registerCountry('turkey', 'en', {
         'A few beehive houses are kept as a visitor centre, where you can sit inside and feel how effectively the shape keeps out 45 °C heat.'
       ],
       history: [
-        'Harran appears in Genesis as the place where Abraham\'s family settled on the way from Ur to Canaan, and where he lived before departing for Canaan.',
-        'It was a famous centre of the moon god Sin, then of a pagan community that survived into Islamic times, and in the 8th–9th centuries a hub of Greek-to-Arabic translation. The Grand Mosque of Harran was built in the 740s; its tall square minaret still stands.'
+        'Harran stood where the roads between Mesopotamia, Syria and Anatolia met. By 2000 BCE it already had a famous temple of the moon god Sin. Kings of Assyria and Babylon repaired it and asked the god for advice. In the Bible, Abraham lived here with his family before he went on to Canaan.',
+        'The Romans called the city Carrhae. In 53 BCE the Parthians destroyed the army of Crassus near here, one of the worst defeats Rome ever suffered. Crassus himself was killed.',
+        'Many people kept to the old worship of moon and stars long after the coming of Christianity and Islam. From 744 to 750 Harran was the capital of the last Umayyad caliph, Marwan II, who built the great mosque. In the 9th century scholars from Harran were famous in Baghdad. Thabit ibn Qurra translated Greek books and was a great mathematician and astronomer.',
+        'The Mongols took the city in 1260. In 1271 they moved the people to Mardin and Mosul and left the city in ruins. The beehive houses are much younger. The ones you see were mostly built from the 19th century on, with bricks from the ruins, but their form is very old.'
       ],
       religious: ['Harran\'s Abrahamic associations make it a point of interest for Jews, Christians and Muslims alike. The ruined Ulu Cami is among the earliest monumental mosques in Anatolia.'],
       highlights: ['Beehive houses', 'Ruins of the Grand Mosque and its minaret', 'Harran Castle', 'The university mound (Höyük)', 'Shadow puppets and local hospitality', 'Border-plain sunsets'],
@@ -2067,8 +2191,10 @@ TG.registerCountry('turkey', 'en', {
         'Visitors climb in the dark to the east terrace for sunrise, then cross to the west terrace, which catches the evening light.'
       ],
       history: [
-        'Built around 62 BCE by Antiochus I Theos of Commagene, a small kingdom between Rome and Parthia. The statues merge Greek and Persian deities, matching his claim of descent from both Alexander and Darius.',
-        'An inscription sets out the rites to be performed at his tomb. The burial chamber itself has never been found. UNESCO listed the site in 1987.'
+        'Commagene was a small, rich kingdom between the Romans and the Parthians. Its king Antiochus I said that he came from Alexander the Great on one side and from the Persian king Darius on the other. In the 1st century BCE he built this monument at a height of more than 2,100 metres, so that his grave would be close to the gods.',
+        'He put his own statue in a row with gods that were Greek and Persian at the same time. A long text orders feasts here every month with food and wine for all. A stone lion covered with stars shows a position of the planets that many scholars read as 7 July 62 BCE.',
+        'In 72 CE Rome took over the kingdom, and the mountain was forgotten by the world. In 1881 Karl Sester, a German engineer, reported it. Two years later Osman Hamdi Bey, the director of the museum in Istanbul, came to study it.',
+        'The American archaeologist Theresa Goell worked here from the 1950s and looked for the grave for many years. Tunnels and modern instruments have not found it. UNESCO listed the site in 1987, and a national park followed in 1988.'
       ],
       religious: ['The terraces were a hierothesion — a royal tomb-sanctuary where the king intended to be worshipped alongside the gods.'],
       highlights: ['Sunrise on the east terrace', 'The fallen colossal heads', 'The lion horoscope relief', 'Arsameia, Karakuş tumulus and the Roman Cendere Bridge nearby', 'The Euphrates and Atatürk Dam'],
@@ -2089,8 +2215,10 @@ TG.registerCountry('turkey', 'en', {
         'The most famous fragment is a woman\'s face known as the Gypsy Girl, displayed alone in a darkened room; her missing pieces, taken to the USA decades ago, were returned in 2018.'
       ],
       history: [
-        'Zeugma was founded by a general of Alexander and became a Roman garrison town on the frontier with Parthia, wealthy from the crossing point it guarded on the Euphrates.',
-        'It was sacked by the Sasanians around 253 CE. Part of the site remains above the waterline and can be visited.'
+        'The name means "bridge". Around 300 BCE Seleucus, one of the generals of Alexander the Great, founded a town here, where boats tied together made a crossing over the Euphrates.',
+        'Rome later made it a border city against the Parthians. A legion of about 5,000 men, the Fourth Scythica, had its camp here. Officers and merchants became rich and built villas on the slope above the river, with painted walls and floors of the finest mosaic.',
+        'Around 253 the Persian king Shapur I took and burned the city. The houses fell in, and soil from the hill covered them for more than 1,700 years.',
+        'In 2000 the lake of the new Birecik Dam began to rise. Archaeologists from several countries worked against time, helped by a gift of five million dollars from the American David Packard. What they saved is now in this museum, which opened in 2011. Pieces belonging to the Gypsy Girl mosaic had been sold in the United States long before; they came home in 2018.'
       ],
       religious: null,
       highlights: ['The Gypsy Girl mosaic', 'Reconstructed villa rooms with floors and frescoes', 'Mars statue in bronze', 'Zeugma site and the Euphrates', 'Gaziantep Castle and the Emine Göğüş Culinary Museum', 'Gaziantep pistachio baklava'],
@@ -2111,8 +2239,10 @@ TG.registerCountry('turkey', 'en', {
         'Churches, mosques and medreses stand within a few streets of each other, reflecting a city where Syriac Christians, Arabs, Kurds and Turks have long lived together.'
       ],
       history: [
-        'Mardin has been Roman, Byzantine, Arab, Artuqid, Mongol, Akkoyunlu and Ottoman. The Artuqid period in the 12th–14th centuries gave the city most of its finest stone buildings.',
-        'The nearby Deyrulzafaran Monastery was the seat of the Syriac Orthodox Patriarchate for more than 600 years, until 1932.'
+        'The rock above the town is a natural fortress, and whoever held it watched over the plain of Mesopotamia. Romans, Byzantines and Arabs all ruled here.',
+        'The best time came with the Artuqids, a Turkmen dynasty that made Mardin its capital in the early 12th century and held it for about 300 years. The Great Mosque and the finest schools are from their time. In 1394 the conqueror Timur came, and the Artuqid ruler had to submit to him. In the 16th century the town became Ottoman.',
+        'The area is an old home of the Syriac Christians. The monastery Deyrulzafaran, just outside the town, stands on the remains of an older temple that is said to have been for the worship of the sun. For centuries, until 1932, it was the seat of the Syriac Orthodox patriarch.',
+        'In the 20th century many Christians left. The old town was never replaced by new buildings, and so its stone houses on the slope are still there.'
       ],
       religious: [
         'Deyrulzafaran (Saffron Monastery), founded in the 5th century, is still a working Syriac Orthodox monastery where services are held in Aramaic, the language of Jesus.',
@@ -2136,8 +2266,10 @@ TG.registerCountry('turkey', 'en', {
         'Below them, between the walls and the Tigris, lie the Hevsel Gardens, 700 hectares of market gardens farmed continuously for thousands of years, which were listed with the walls by UNESCO in 2015.'
       ],
       history: [
-        'The walls were rebuilt in their present form by the Roman emperor Constantius II in 349 CE and repeatedly extended by Arab, Marwanid, Artuqid and Ottoman rulers, who each left inscriptions.',
-        'The Great Mosque of Diyarbakır, converted from a church in the 7th century, is one of the oldest in Anatolia and reuses Roman columns.'
+        'The old name of the city is Amida. In the 4th century the Roman prince Constantius, later emperor, gave it strong walls and towers, because it lay close to the Persian border. The black stone is basalt from the volcano Karacadağ.',
+        'In 359 the Persian king Shapur II attacked with a huge army. The siege lasted 73 days. The Roman officer Ammianus Marcellinus was inside, escaped at the last moment and wrote down what he had seen. The walls were made larger in the years that followed.',
+        'Muslim armies took the city around 639. The Arab tribe of Bakr settled here, and from them comes the later name Diyar Bakr, "land of Bakr". Each ruler repaired the walls and left inscriptions and carved animals on the towers.',
+        'Below the walls the Hevsel Gardens have fed the city for a very long time. UNESCO listed the walls and gardens together in 2015. A few months later there was heavy fighting in the old town between Turkish forces and Kurdish militants, and large parts of the quarter of Sur were destroyed.'
       ],
       religious: ['The Ulu Cami (Great Mosque) is a working mosque and a major early Islamic monument. The old city also holds the Armenian Surp Giragos Church, reopened in 2022, and a Chaldean church.'],
       highlights: ['Walking the ramparts between Mardin Gate and Keçi Burcu', 'Great Mosque of Diyarbakır', 'Hevsel Gardens and the Ten-Eyed Bridge', 'Surp Giragos Armenian Church', 'Hasan Paşa Hanı for breakfast', 'Diyarbakır watermelons'],
@@ -2158,7 +2290,10 @@ TG.registerCountry('turkey', 'en', {
         'The town is also known for its "black rose", a local Damask rose whose deep crimson flowers appear almost black in the soil and climate here.'
       ],
       history: [
-        'Halfeti\'s history goes back to Assyrian settlements on the Euphrates. Rumkale, a dramatic fortress on a bluff upstream, was a Hittite, Roman, Byzantine and Armenian stronghold and is reached by the same boats.'
+        'The written story of this place begins in 855 BCE, when the Assyrian king Shalmaneser III took a town called Shitamrat here on the Euphrates. Later came Greeks, Romans, Byzantines and Arabs. All of them wanted the rock of Rumkale, high above a bend of the river.',
+        'Around 1150 Rumkale, in Armenian Hromkla, became the seat of the Catholicos, the head of the Armenian Church. Under Nerses the Gracious it was a centre of poetry, learning and beautiful painted books. In 1292 the Mamluk sultan al-Ashraf Khalil took it after a siege of about 33 days and led the Catholicos away as a prisoner. The church moved its seat to Sis in Cilicia.',
+        'In the following centuries Halfeti was a quiet town of stone houses and gardens on the river bank.',
+        'In 2000 the water behind the new Birecik Dam rose and covered a large part of it, with old houses, orchards and graves. The families moved to a new town less than 10 kilometres away. What stayed above the water, and the lonely minaret of Savaşan, now draws visitors from everywhere.'
       ],
       religious: ['Rumkale was an Armenian patriarchal seat; a ruined church and monastery survive on the rock.'],
       highlights: ['Boat trip over the sunken village', 'The half-submerged minaret at Savaşan', 'Rumkale fortress', 'The black rose gardens', 'Pistachio terraces along the river'],
@@ -2180,8 +2315,10 @@ TG.registerCountry('turkey', 'en', {
         'The Ilısu Dam flooded the valley in 2020. Eight major monuments, including the Zeynel Bey Tomb and the El Rızk Mosque minaret, were moved on rails to a new archaeological park above the water line. Parts of the cliff and the upper citadel remain visible.'
       ],
       history: [
-        'Occupied for perhaps 12,000 years, Hasankeyf was Roman Cephe, then an Artuqid and Ayyubid capital. The Old Tigris Bridge of 1116 was once the largest in Anatolia.',
-        'Campaigns to save the site ran for decades and failed; the reservoir filled in 2020 despite international protest.'
+        'People have lived at this bend of the Tigris for about 12,000 years. They cut homes into the soft rock, and some families still lived in caves in the 20th century. The Romans had a border fortress here against Persia.',
+        'In the 12th century the Artuqids made the town their capital. Their stone bridge was one of the largest of its age. An older date for it, 1116, is often given, but newer studies place it around the middle of the century. The Ayyubids, the family of Saladin, followed and built mosques. The tiled tomb of Zeynel Bey is from the 15th century.',
+        'The plan for a dam at Ilısu is decades old. People from the town and from all over the world protested because so much history would be lost.',
+        'From 2017 on several monuments were moved to higher ground, first the tomb of Zeynel Bey, which weighs about 1,100 tonnes and travelled in one piece. In 2019 the lake began to fill, and by the spring of 2020 the old town was under water. The people live in a new town on the other side.'
       ],
       religious: ['The Zeynel Bey Tomb, a cylindrical tiled Akkoyunlu mausoleum of the 15th century, was relocated intact and is the most striking survivor.'],
       highlights: ['Zeynel Bey Tomb in the new cultural park', 'Relocated El Rızk Mosque minaret', 'Remaining piers of the Old Tigris Bridge', 'Upper citadel viewpoint', 'Boat trips on the reservoir'],
