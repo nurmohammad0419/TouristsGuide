@@ -3160,6 +3160,26 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: 'Half a day', dress: 'Modest swimwear on public beaches.', tips: ['Bring shade — the sun is strong.']
     },
     {
+      id: 'joy-town-half-moon-beach', name: 'Joy Town, Half Moon Beach', nativeName: 'جوي تاون',
+      region: 'eastern', city: 'Dhahran', categories: ['modern', 'coast'], approx: true,
+      coords: [26.18415, 50.06071],
+      tagline: 'A seasonal family fun town on the sand of Half Moon Beach.',
+      overview: [
+        'Joy Town is a seasonal entertainment place on Half Moon Beach, on King Fahd Road in Dhahran, south of Khobar. It has rides, a giant slide, a karting track, stage shows, food stalls and a small market.',
+        'Families can also sit facing the sea, on lounges, loungers and beach cabanas, and walk along a boardwalk. Cartoon characters, contests and kids shows are on stage every evening, with folk music and car meets on selected nights.'
+      ],
+      history: [
+        'Joy Town is a new place. Its own website says this season runs until 31 January 2027. We found no official opening date, and no date yet for the next season.'
+      ],
+      religious: null,
+      highlights: ['Giant slide and rides', 'Karting track', 'Stage shows and cartoon characters', 'Seating by the sea at sunset', 'Food stalls and market'],
+      hours: { summary: 'Sun–Thu 4 pm – midnight; Fri–Sat 2 pm – 2 am, until 31 January 2027', details: [], note: 'This is a seasonal place. After 31 January 2027, check its website before you go. Some days are for ladies only.' },
+      tickets: { required: true, price: 'Entry SAR 15 (December 2026); free for disability card holders', how: ['Buy online on the Joy Town website, choose your day, and show the ticket code at the gate.', 'One ticket is for one person, one day and one entry. Tickets are not refunded.'], links: [{ label: 'Joy Town – tickets', url: 'https://joytown.app/en' }] },
+      gettingThere: { airport: 'King Fahd International (DMM)', road: 'On King Fahd Road beside Half Moon Beach. The map pin is approximate, so open the location on the Joy Town website. Parking is nearby on King Fahd Road.', transport: 'Car or taxi.' },
+      bestTime: 'Winter evenings, during the season', duration: '2–4 hours', dress: 'Modest clothes.',
+      tips: ['The entry ticket covers the beach, the seating and the stage shows. Ask at the gate about the price of rides and karting.', 'Come before sunset to enjoy the beach first, then stay for the evening shows.']
+    },
+    {
       id: 'tarout-castle', name: 'Tarout Castle', nativeName: 'قلعة تاروت',
       region: 'eastern', city: 'Qatif', categories: ['heritage', 'archaeology'],
       coords: [26.5689, 50.0650], wiki: 'https://en.wikipedia.org/wiki/Tarout_Castle',

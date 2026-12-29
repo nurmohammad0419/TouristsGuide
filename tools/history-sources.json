@@ -6296,5 +6296,11 @@
    "SRTM elevation data (OpenTopoData)",
    "OpenStreetMap: Kathib Al-Hannan"
   ]
+ },
+ "joy-town-half-moon-beach": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Joy Town: official website (joytown.app), home, about, FAQ and contact pages"
+  ]
  }
 }
