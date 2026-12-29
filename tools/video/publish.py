@@ -6,7 +6,7 @@ only when the page has them. YouTube's limits: title 100 characters, description
 at 0:00, at least three, each 10 seconds or longer; only the first three hashtags are shown."""
 import json, re
 from PIL import Image, ImageFilter
-from common import (ROOT, COUNTRIES, F, AR, SD, K, px, P, ACCENT, FLAG, NAVY, WHITE, canvas, cover, wrap, chip, chapter_time)
+from common import (ROOT, COUNTRIES, F, AR, SD, K, px, P, ACCENT, FLAG, SOFT, NAVY, WHITE, canvas, cover, wrap, chip, chapter_time)
 
 UNKNOWN = re.compile(r'unconfirmed|verification|not published|unknown|check (locally|before|with|current)|confirm|varies|n/a', re.I)
 FOLLOW = ['Follow GoSpotGuide:', 'YouTube: https://www.youtube.com/@gospotguide', 'Facebook: https://www.facebook.com/gospotguide', 'TikTok: https://www.tiktok.com/@gospotguide']
@@ -209,7 +209,7 @@ def covers(out_dir, pics, title, native, label, hook, logo, wide=True, short=Tru
             d.text((50, y - 58), label.upper(), font=lf, fill=soft + (255,)); y = draw_lines(d, 50, y, f, L, shadow=False)
             if fits_ar(d, 42, 490): d.text((50, y + 16), native, font=AR(42), fill=soft + (255,))
             put_logo(img, (50, H - 70), 32); save(img, path)
-        if beside: panel(pic(0), FLAG, (190, 240, 208), out_dir / 'thumbnail.jpg'); panel(pic(2), NAVY, ACCENT, out_dir / 'thumbnail-3.jpg')
+        if beside: panel(pic(0), FLAG, SOFT, out_dir / 'thumbnail.jpg'); panel(pic(2), NAVY, ACCENT, out_dir / 'thumbnail-3.jpg')
         else:
             # 1: the photo, the name down the left side
             img = shade(cover(pic(0), px(W), px(H)), W, H, 'left'); d = SD(img)
@@ -217,7 +217,7 @@ def covers(out_dir, pics, title, native, label, hook, logo, wide=True, short=Tru
             chip(d, 60, y - 76, label.upper(), F('Inter-Bold', 34), 1, pad=(22, 10)); y = draw_lines(d, 60, y, f, L)
             if fits_ar(d, 50, 760): d.text((60, y + 18), native, font=AR(50), fill=ACCENT + (255,))
             put_logo(img, (60, H - 70), 34); save(img, out_dir / 'thumbnail.jpg')
-            panel(pic(2), FLAG, (190, 240, 208), out_dir / 'thumbnail-3.jpg')
+            panel(pic(2), FLAG, SOFT, out_dir / 'thumbnail-3.jpg')
         # 2: another photo, a question or fact people look for along the bottom
         img = shade(cover(pic(1), px(W), px(H)), W, H, 'bottom'); d = SD(img)
         f, L = fitted(d, title, 1160, 230, 132, lines=2); y = H - 150 - len(L) * f.size * 1.04

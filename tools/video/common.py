@@ -12,6 +12,18 @@ NAVY = (11, 18, 32); NAVY2 = (19, 29, 48); WHITE = (255, 255, 255); MUTED = (160
 FLAG = (0, 108, 53)          # Saudi flag green #006C35: filled chips and buttons, with white words
 ACCENT = (56, 196, 112)      # the same green, lighter: words, lines and pins on the dark background
 GREEN = (0, 145, 72); RED = (214, 88, 64); AMBER = (232, 140, 40)
+SOFT = (190, 240, 208)       # small words on a FLAG coloured panel
+# The names above are Saudi Arabia's colours (and the default). The others, from their flags:
+# Türkiye red and white; the UAE desert gold with its flag's green (the map) and red (highlights), so no two countries look alike.
+THEMES = {
+    'turkey': dict(FLAG=(200, 16, 30), ACCENT=(255, 98, 98), GREEN=(196, 24, 38), RED=(232, 140, 40), AMBER=(232, 140, 40), SOFT=(255, 214, 214)),
+    'uae': dict(FLAG=(140, 92, 14), ACCENT=(240, 190, 92), GREEN=(0, 132, 61), RED=(214, 52, 56), AMBER=(214, 52, 56), SOFT=(255, 232, 190)),
+}
+def theme(country, *modules):
+    """Puts the country's colours in this module and in the given modules' variables. Saudi Arabia: nothing changes."""
+    for names in (globals(), *modules):
+        for k, v in THEMES.get(country, {}).items():
+            if k in names: names[k] = v
 
 import progress, sound
 VOICES = list(sound.VOICES) + list(sound.ALIASES)   # accepted --voice values (old Piper names map to Kokoro voices)
@@ -90,7 +102,8 @@ def wrap(d, s, font, maxw):
         else: cur = (cur + ' ' + w_).strip()
     return out + [cur]
 
-def chip(d, x, y, s, font, a, bg=FLAG, fg=WHITE, pad=(16, 8)):
+def chip(d, x, y, s, font, a, bg=None, fg=WHITE, pad=(16, 8)):
+    bg = bg or FLAG
     w = d.textlength(s, font=font); h = font.size + pad[1] * 2
     if a <= 0: return w + pad[0] * 2
     d.rounded_rectangle((x, y, x + w + pad[0] * 2, y + h), radius=h // 2, fill=bg + (int(255 * a),))

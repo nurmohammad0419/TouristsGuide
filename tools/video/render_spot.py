@@ -22,7 +22,7 @@ from PIL import Image, ImageCms, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, ACCENT, WHITE, MUTED, FLAG, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, site_spots, site_media,
-                    COUNTRIES, country_of, outline, safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
+                    COUNTRIES, theme, country_of, outline, safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
 from sound import VOICE_NOTE
 import film, progress, publish
 
@@ -41,6 +41,7 @@ ap.add_argument('--pack', action='store_true', help='covers, titles, description
 A = ap.parse_args()
 
 COUNTRY = country_of(A.spot); C = COUNTRIES[COUNTRY]
+theme(COUNTRY, globals(), vars(film), vars(publish))
 data = site_spots(COUNTRY)
 BY_ID = {s['id']: s for s in data['spots']}
 if A.spot not in BY_ID: raise SystemExit(f'unknown spot: {A.spot}')

@@ -27,6 +27,8 @@ ap.add_argument('--still', nargs='*', type=float)
 ap.add_argument('--pack', action='store_true', help='covers and YouTube text only (no chapters), no video')
 A = ap.parse_args()
 H_ = COUNTRY[A.country]; C = COUNTRIES[A.country]; FILE = H_['file']
+_was = {name: getattr(common, name) for name in ('AMBER', 'RED')}
+common.theme(A.country, vars(publish))       # before the covers are made
 OUT = Path(A.out or HERE / 'out' / FILE); OUT.mkdir(parents=True, exist_ok=True)
 load = lambda p: json.load(open(p, encoding='utf-8'))
 
@@ -97,13 +99,21 @@ else:
     PW, PH, PX, PY = 960, 820, 60, 290; TX0, TX1, TY, BR = 90, 990, 190, (90, 70)
 NAVY = (11, 18, 32); NAVY2 = (21, 32, 54); WHITE = (255, 255, 255); MUTED = (165, 175, 196)
 ACCENT = (56, 196, 112); FLAG = (0, 108, 53); GREEN = (0, 145, 72); AMBER = (232, 140, 40)
+common.theme(A.country, globals())
+def recolour(x):
+    """history_data.py marks highlights with the usual amber and red; the country's own take their place."""
+    if isinstance(x, dict): return {k: recolour(v) for k, v in x.items()}
+    if isinstance(x, tuple) and x in _was.values(): return getattr(common, next(k for k, v in _was.items() if v == x))
+    return type(x)(recolour(v) for v in x) if type(x) in (list, tuple) else x
+H_ = recolour(H_)
 def F(name, size): return common.AR(size) if name == 'AR' else common.F(name, size)
 def ease(x): x = min(max(x, 0.0), 1.0); return 1 - (1 - x) ** 3
 def rgba(c, a): return c + (int(255 * max(0, min(1, a))),)
 def text(d, xy, s, font, color, a=1.0, anchor='la'):
     if a > 0: d.text(xy, s, font=font, fill=rgba(color, a), anchor=anchor)
 wrap = common.wrap
-def chip(d, x, y, s, a, bg=FLAG):
+def chip(d, x, y, s, a, bg=None):
+    bg = bg or FLAG
     f = F('Inter-Bold', 30); h = 58
     if a <= 0: return y
     w = d.textlength(s, font=f); x += 30 * (1 - a)
