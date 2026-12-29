@@ -65,6 +65,17 @@ Darin=dɑːɹˈiːn; Marat=maɹˈɑːt; Nasser=nˈɑːsəɹ; Suleiman=sʊleɪmˈ
 Salam=salˈɑːm; Batin=bˈɑːtɪn; Hafar=hˈafaɹ; Rijal=ɹɪdʒˈɑːl; Almaa=ˈalmɑː; Alma=ˈalmə; Fifa=fˈaɪfə; Fayfa=fˈeɪfə; Zahra=zˈɑːɹə; Aqiq=akˈiːk; Bukayriyah=bʊkeɪɹˈiːə; Salwa=sˈalwə; Rabigh=ɹˈɑːbɪɡ; Khulays=kʊlˈeɪs; Lith=lˈiːθ; Mahd=mˈahad
 """)
 
+# Türkiye and the UAE (words in Turkish letters come from turkish() below)
+_add("""
+Istanbul=ˌɪstanbˈʊl; Ankara=ˈaŋkəɹə; Anatolia=ˌanətˈəʊliə; Anatolian=ˌanətˈəʊliən; Konya=kˈɒnjə; Bursa=bˈɜːsə; Edirne=ɛdˈɪəneɪ; Antalya=antˈaljə; Trabzon=tɹabzˈɒn; Samsun=samsˈuːn; Bosphorus=bˈɒsfəɹəs; Dardanelles=dˌɑːdənˈɛlz
+Hattusa=hˈatuːsˌɑː; Gordion=ɡˈɔːdiən; Phrygia=fɹˈɪdʒiə; Lydians=lˈɪdiənz; Sardis=sˈɑːdɪs; Pergamon=pˈɜːɡəmən; Ephesus=ˈɛfəsəs; Nemrut=nɛmɹˈuːt; Commagene=kˌɒmədʒˈiːni; Antiochus=antˈaɪəkəs; Manzikert=mˈanzɪkˌɜːt; Cappadocia=kˌapədˈəʊʃə
+Rum=ɹˈuːm; Hagia=hˈaɪə; Sophia=səʊfˈiːə; Ayasofya=ˌaɪəsˈɒfjə; Mehmed=mɛmˈɛd; Mehmet=mɛmˈɛt; Kemal=kəmˈɑːl; Seljuk=sˈɛldʒuːk; Seljuks=sˈɛldʒuːks; Mevlana=mɛvlˈɑːnə; Rumi=ɹˈuːmi; Mimar=miːmˈɑː; Sinan=sɪnˈɑːn; Gallipoli=ɡəlˈɪpəli
+Ottoman=ˈɒtəmən; Ottomans=ˈɒtəmənz; Byzantine=bɪzˈantaɪn; Constantinople=kˌɒnstantɪnˈəʊpəl; Süleyman=sˌuːleɪmˈɑːn; Atatürk=ˈatətˌɜːk; Çatalhöyük=tʃˌatalhˈɜːjuːk; Göbekli=ɡɜːbˈɛkliː; Tepe=tˈɛpeɪ; Topkapı=tˈɒpkapˌi; Hittites=hˈɪtaɪts
+Emirates=ˈɛmɪɹəts; emirates=ˈɛmɪɹəts; Emirati=ˌɛmɪɹˈɑːti; Dhabi=dˈɑːbi; Dubai=duːbˈaɪ; Sharjah=ʃˈɑːdʒə; Ajman=adʒmˈɑːn; Fujairah=fʊdʒˈaɪɹə; Khaimah=kˈaɪmə; Quwain=kuːwˈeɪn; Hatta=hˈatə; Mleiha=mlˈeɪhə; Faya=fˈɑːjə; Hafit=hafˈiːt
+Hili=hˈiːli; Nar=nˈɑː; Marawah=mˈaɹəwə; Julfar=dʒʊlfˈɑː; Khor=kˈɔː; Fakkan=fakˈɑːn; Dibba=dˈɪbə; Yas=jˈɑːs; Qasimi=kˈɑːsɪmi; Hosn=hˈʊsən; Maktoum=maktˈuːm; Zayed=zˈaɪɛd; Nahyan=nəhjˈɑːn; Shaif=ʃˈeɪf; Burj=bˈɜːdʒ; Khalifa=kalˈiːfə
+Wurayah=wʊɹˈeɪə; Majid=mˈadʒɪd; falaj=fˈaladʒ; Falaj=fˈaladʒ; aflaj=aflˈɑːdʒ; Louvre=lˈuːvɹə; abra=ˈabɹə; Trucial=tɹˈuːʃəl; Das=dˈɑːs; Dur=dˈʊə; Ed=ɛd
+""")
+
 # ---------- Arabic names from their English spelling ----------
 _CONS = [('kh', 'k'), ('gh', 'ɡ'), ('sh', 'ʃ'), ('th', 'θ'), ('dh', 'ð'), ('ch', 'tʃ'), ('q', 'k'), ('j', 'dʒ'), ('g', 'ɡ'), ('r', 'ɹ'), ('c', 'k'), ('x', 'ks'), ('y', 'j')]
 _VOW = r'aa|ee|oo|ou|ai(?!y)|ay(?![aeiouy])|au|aw(?![aeiouw])|ei|ey(?![aeiou])|[aeiou]'
@@ -123,6 +134,29 @@ def arabic(word):
     if iya: out += 'ˈiːə'
     return out
 
+# ---------- Turkish names (any word with a letter only Turkish uses here) ----------
+_TR = {'a': 'a', 'e': 'ɛ', 'ı': 'ɪ', 'i': 'iː', 'o': 'ɒ', 'ö': 'ɜː', 'u': 'uː', 'ü': 'uː', 'b': 'b', 'c': 'dʒ', 'ç': 'tʃ', 'd': 'd', 'f': 'f', 'g': 'ɡ', 'h': 'h', 'j': 'ʒ', 'k': 'k', 'l': 'l', 'm': 'm', 'n': 'n', 'p': 'p', 'r': 'ɹ',
+       's': 's', 'ş': 'ʃ', 't': 't', 'v': 'v', 'w': 'w', 'y': 'j', 'z': 'z', 'x': 'ks', 'q': 'k'}
+_TURKISH = re.compile('[ışğİçöüŞÇÖÜ]'); _NOT_TURKISH = {'Rüppell'}
+def turkish(word):
+    """IPA for a Turkish name: spelling is regular, ğ is silent after a vowel, stress on the last syllable (place names in -ye, -ya: the one before)."""
+    w = word.replace('İ', 'i').replace('I', 'ı').lower().translate(str.maketrans('âîû', 'aiu')); w = re.sub("['’]", '', w)
+    if not all(c in _TR or c == 'ğ' for c in w): return None
+    vs = [i for i, c in enumerate(w) if c in 'aeıioöuü']
+    if not vs: return None
+    st = vs[-2] if len(vs) > 1 and re.search('(ye|ya)$', w) else vs[-1]; out = ''
+    for i, c in enumerate(w):
+        if c == 'ğ': continue
+        if i == st: out += 'ˈ'
+        if c == 'a' and (i == st or w[i + 1:i + 2] == 'ğ'): out += 'ɑː'
+        elif c == 'e' and i == len(w) - 1: out += 'eɪ' if i == st else 'ə'
+        elif c == 'i' and i != st and i != len(w) - 1: out += 'ɪ'
+        elif c == 'u' and i != st: out += 'ʊ'
+        elif c == 'y' and i and w[i - 1] in 'aeou' and (i == len(w) - 1 or w[i + 1] not in 'aeıioöuü'): out += 'ɪ'
+        elif i and w[i - 1] == c: continue
+        else: out += _TR[c]
+    return out.replace('ɛɪ', 'eɪ')
+
 # ---------- putting it into a sentence ----------
 HERE = Path(__file__).resolve().parent
 _f = HERE / 'names.txt'
@@ -133,7 +167,7 @@ _TOK = re.compile(rf"({_ART}|Al (?=[A-Z]))?({_W})(['’](?![A-Za-z]))?")
 
 def lookup(word):
     w = re.sub('[’ʿʾ]', "'", word)
-    return LEX.get(w) or (arabic(w) if w in NAMES else None)
+    return LEX.get(w) or (turkish(w) if _TURKISH.search(w) and w not in _NOT_TURKISH else arabic(w) if w in NAMES else None)
 
 def ipa_for(art, word):
     poss = ''
@@ -184,6 +218,7 @@ if __name__ == '__main__':
         t = ' '.join(v for s in site_spots()['spots'] for v in re.findall(r'"((?:[^"\\]|\\.)*)"', __import__('json').dumps(s, ensure_ascii=False)) if not v.startswith('http'))
         ws = {re.sub("['’]s$", '', re.sub('[’ʿʾ]', "'", w)) for w in re.findall(_W, t)}
         ws = {w for w in ws if w[0].isupper() and len(w) > 2 and w[1:].islower() and w not in english and w.lower() not in english and w not in skip and w not in LEX and re.fullmatch("[A-Za-z']+", w)}
+        ws |= NAMES                       # names added by hand (UAE) stay
         _f.write_text('\n'.join(sorted(ws)) + '\n', encoding='utf-8'); print(len(ws), 'names')
     else:
         from kokoro_onnx.tokenizer import Tokenizer

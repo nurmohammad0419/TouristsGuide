@@ -8,7 +8,8 @@ Usage (from the repo root):
   python3 tools/video/render_spot.py --spot hegra --still 5 20          # preview frames only
   python3 tools/video/render_spot.py --spot hegra --pack                # covers and YouTube text only (publish.py), no video
 
-Every sentence comes from the spot's own fields in data/saudi-arabia/en.js. Pictures: the spot page's own photos (owner,
+Works for every country on the site (common.COUNTRIES); the country is found from the spot's id.
+Every sentence comes from the spot's own fields in data/<country>/en.js. Pictures: the spot page's own photos (owner,
 public domain / CC0, CC BY and CC BY-SA, credited on screen) and, with --media DIR, uploaded photos and video clips.
 """
 import argparse, io, json, math, os, re, subprocess, sys, tempfile, time
@@ -21,7 +22,7 @@ from PIL import Image, ImageCms, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, ACCENT, WHITE, MUTED, FLAG, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, site_spots, site_media,
-                    safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
+                    COUNTRIES, country_of, outline, safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
 from sound import VOICE_NOTE
 import film, publish
 
@@ -39,15 +40,16 @@ ap.add_argument('--media', help='folder with extra photos and video clips (jpg, 
 ap.add_argument('--pack', action='store_true', help='covers, titles, description, tags and subtitles only, no video')
 A = ap.parse_args()
 
-data = site_spots()
+COUNTRY = country_of(A.spot); C = COUNTRIES[COUNTRY]
+data = site_spots(COUNTRY)
 BY_ID = {s['id']: s for s in data['spots']}
 if A.spot not in BY_ID: raise SystemExit(f'unknown spot: {A.spot}')
 S = BY_ID[A.spot]
-all_media = site_media()
+all_media = site_media(COUNTRY)
 REGIONS = {r['id']: r for r in data['regions']}
 CATS = data.get('categories', {})
 OUT = Path(A.out or HERE / 'out' / f'spot-{A.spot}'); OUT.mkdir(parents=True, exist_ok=True)
-URL = f'https://gospotguide.com/saudi-arabia/{A.spot}/'
+URL = f'https://gospotguide.com/{COUNTRY}/{A.spot}/'
 
 # ---------- narration from the page ----------
 def sentences(s):
@@ -107,8 +109,12 @@ def groups(rows, n): return [rows[i:i + n] for i in range(0, len(rows), n)]
 def build_script():
     name = S['name']; region = REGIONS.get(S.get('region'), {}).get('name', '')
     city = S.get('city') or ''
-    where = f'in {city}, {region}' if city and city not in region else (f'in {region}' if region else 'in Saudi Arabia')
+    where = f'in {city}, {region}' if city and city not in region else (f'in {region}' if region else f"in {C['the']}")
     if city.lower().startswith('near '): where = f'near {city[5:]}' + (f', {region}' if region else '')
+    if COUNTRY != 'saudi-arabia':
+        spot_in = 'near ' + city[5:] if city.lower().startswith('near ') else 'in ' + city if city else ''
+        area = f'the {region} of ' if region.endswith('Region') else '' if not region or region in city else f'the emirate of {region}, in '
+        where = ', '.join(x for x in (spot_in, f"in {area}{C['the']}") if x)
     short = re.sub(r'\s*\([^)]*\)', '', name).strip() or name
     # opening: the page's tagline as the hook, then the name as a beat of its own; the place follows
     intro = ([clause(S['tagline']) + '.'] if S.get('tagline') else []) + [f'This is {short}.' if S.get('status') else f'This is {short}: here is what to know before you visit.']
@@ -176,6 +182,10 @@ def speakable(t):
     r = t.replace('\ufdfa', ', peace be upon him,').replace('—', ', ').replace('–', ' to ').replace('~', 'about ').replace('approx.', 'about').replace('Approx.', 'About')
     r = re.sub(r'\bSAR\s?([\d,]+)', r'\1 Saudi riyals', r)
     r = re.sub(r'([\d,]+)\s?SAR\b', r'\1 Saudi riyals', r)
+    for a_, b_ in ((r'\bAED', 'dirhams'), ('€', 'euros')):
+        n_ = r'\d[\d,.]*\d|\d'
+        r = re.sub(rf'{a_}\s?({n_})(\s?(?:to|-)\s?)({n_})', rf'\1\2\3 {b_}', r); r = re.sub(rf'{a_}\s?({n_})', rf'\1 {b_}', r); r = re.sub(rf'({n_})\s?{a_}(?!\w)', rf'\1 {b_}', r)
+    r = re.sub(r'([\d,]+)\s?TL\b', r'\1 lira', r)
     r = re.sub(r'(\d[\d,.]*)\+(?=\s)', r'more than \1', r); r = r.replace('≈', 'about ')
     r = re.sub(r'(\d)\s?km\b', r'\1 kilometres', r); r = re.sub(r'(\d)\s?m\b', r'\1 metres', r)
     r = re.sub(r'\bc\.\s?(\d)', r'around \1', r)
@@ -211,7 +221,7 @@ sacred = S['id'] not in MUSIC_OK and ('religious' in (S.get('categories') or [])
 # ---------- the film plan: map flight, dates, chapter changes and their sounds ----------
 _id = (S['id'] + ' ' + S['name']).lower(); _cats = set(S.get('categories') or [])
 _story = ' '.join((S.get('overview') or []) + (S.get('history') or []))
-PLACE = 'coast' if 'coast' in _cats else 'city' if ('modern' in _cats and 'nature' not in _cats) or re.search(r'museum|souq|souk|market|palace|street|tower', _id) else 'desert'
+PLACE = 'coast' if 'coast' in _cats else 'city' if (_cats & {'modern', 'museums', 'shopping', 'entertainment'} and 'nature' not in _cats) or re.search(r'museum|souq|souk|market|palace|street|tower|bazaar|mall', _id) else 'desert'
 TRAIN = 'hejaz railway' in (_id + ' ' + _story).lower() and re.search(r'station|railway', _id) and 'darb' not in _id
 def film_plan(name, P, texts):
     """Works out, from the finished narration, when the map flies, when each date lands and which sounds go with the picture."""
@@ -346,10 +356,11 @@ def slides(P, fly=None):
 SLIDES = {k_: slides(v_, FILM[k_]['fly']) for k_, v_ in PLANS.items()}
 USED = [PH[i] for i in sorted({n for sl in SLIDES.values() for _, _, n in sl})]
 print('pictures:', len(PH), 'shown:', {k_: len({n for _, _, n in sl}) for k_, sl in SLIDES.items()})
+FAITH = 'In Islamic tradition' if COUNTRY == 'saudi-arabia' else 'Faith and tradition'
 TEXT = dict(script); TEXT.update(SHORT_SC)
 SHORT = re.sub(r'\s*\([^)]*\)', '', S['name']).strip() or S['name']
-geo = json.load(open(HERE / 'sau.geo.json'))['features'][0]['geometry']['coordinates'][0]
-LON0, LON1, LAT0, LAT1 = 34.2, 56.0, 15.8, 32.6
+geo = outline(COUNTRY)
+LON0, LON1, LAT0, LAT1 = C['bounds']
 logo = Image.open(ROOT / 'assets' / 'logo-white.png').convert('RGBA')
 def logo_h(h):
     """logo at logical height h (the image is K times larger; use lw() for its logical width)"""
@@ -406,7 +417,7 @@ class Layout:
         self.logo_s = logo_h(28); self.logo_b = logo_h(64 if self.vert else 70)
         # mini map
         mw = 200 if self.vert else 220
-        kx = mw / (LON1 - LON0); ky = kx * 1.095
+        kx = mw / (LON1 - LON0); ky = kx * C['aspect']
         mh = int((LAT1 - LAT0) * ky) + 12
         self.mini = (mw + 12, mh, kx, ky)
 
@@ -443,14 +454,14 @@ class Layout:
         img = canvas(bw, bh, NAVY); d = SD(img)
         if self.vert: x0, y0, mw = (bw - 600) / 2, 150 * Z, 600
         else: x0, y0, mw = (W * (Z - 1) / 2) + 690, (H * (Z - 1) / 2) + 110, 540
-        kx = mw / (LON1 - LON0); ky = kx * 1.095
-        pts = [(x0 + (lo - LON0) * kx, y0 + (LAT1 - la) * ky) for lo, la in geo]
-        d.polygon(pts, fill=(255, 255, 255, 12))
+        kx = mw / (LON1 - LON0); ky = kx * C['aspect']
+        rings = [[(x0 + (lo - LON0) * kx, y0 + (LAT1 - la) * ky) for lo, la in r_] for r_ in geo]
+        for pts in rings: d.polygon(pts, fill=(255, 255, 255, 12))
         others = [x['coords'] for x in data['spots'] if x['id'] != A.spot]
         for la, lo in others:
             x, y = x0 + (lo - LON0) * kx, y0 + (LAT1 - la) * ky
             d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=ACCENT + (70,))
-        d.line(pts + [pts[0]], fill=ACCENT + (255,), width=3)
+        for pts in rings: d.line(pts + [pts[0]], fill=ACCENT + (255,), width=3)
         la, lo = S['coords']; px, py = x0 + (lo - LON0) * kx, y0 + (LAT1 - la) * ky
         for r, al in ((46, 30), (30, 60), (18, 110)): d.ellipse((px - r, py - r, px + r, py + r), fill=ACCENT + (al,))
         d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=WHITE, outline=ACCENT, width=3)
@@ -516,8 +527,7 @@ class Layout:
         mw, mh, kx, ky = self.mini
         layer = canvas(mw, mh, (0, 0, 0, 0), 'RGBA'); d = SD(layer)
         d.rounded_rectangle((0, 0, mw - 1, mh - 1), 14, fill=NAVY + (int(225 * a),))
-        pts = [(6 + (lo - LON0) * kx, 6 + (LAT1 - la) * ky) for lo, la in geo]
-        d.polygon(pts, fill=(255, 255, 255, int(20 * a)), outline=ACCENT + (int(230 * a),))
+        for r_ in geo: d.polygon([(6 + (lo - LON0) * kx, 6 + (LAT1 - la) * ky) for lo, la in r_], fill=(255, 255, 255, int(20 * a)), outline=ACCENT + (int(230 * a),))
         la, lo = S['coords']; px, py = 6 + (lo - LON0) * kx, 6 + (LAT1 - la) * ky
         ph = (t * 0.8) % 1; r = 6 + 10 * ph
         d.ellipse((px - r, py - r, px + r, py + r), outline=ACCENT + (int(255 * a * (1 - ph)),), width=2)
@@ -740,7 +750,7 @@ def sc_end(L, t, dur, m):
     top = int(L.H * 0.12) if L.vert else 70
     l = L.logo_b.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * k))); img.paste(l, P((L.LX, top + 20 * (1 - k))), l)
     text(d, (L.LX, top + 100), 'gospotguide.com', F('InterDisplay-Bold', 54), ACCENT, k)
-    y = block(d, L, top + 172, f'/saudi-arabia/{A.spot}/', F('Inter-Medium', 24), MUTED, k)
+    y = block(d, L, top + 172, f'/{COUNTRY}/{A.spot}/', F('Inter-Medium', 24), MUTED, k)
     y = block(d, L, y + 14, '@gospotguide', F('Inter-Bold', 26), WHITE, k)
     y = block(d, L, y, 'YouTube  ·  Facebook  ·  TikTok', F('Inter-Medium', 24), WHITE, k)
     a = ease((t - 0.8) / 0.6)
@@ -765,7 +775,7 @@ def sc_end(L, t, dur, m):
 FN = {'intro': sc_intro, 'history': sc_history, 'today': sc_today, 'visit': sc_visit, 'see': sc_see, 'next': sc_next, 'end': sc_end, 'short': sc_short, 'cta': sc_cta}
 FN.update(see=sc_rows('see', SHORT.upper()[:44], "Don't miss", False), today=sc_rows('today', 'BEFORE YOU GO', 'Opening hours' if not S.get('status') else 'The site today', False),
           visit=sc_rows('visit', 'PLAN YOUR VISIT', 'Tickets and tips'), go=sc_rows('go', 'PLAN YOUR VISIT', 'Getting there'), next=sc_rows('next', 'BEFORE YOU GO', 'Tips and nearby'),
-          faith=lambda L, t, dur, m: sc_history(L, t, dur, m, 0, 'IN ISLAMIC TRADITION'))
+          faith=lambda L, t, dur, m: sc_history(L, t, dur, m, 0, FAITH.upper()))
 for _i in range(2, 60): FN[f'history{_i}'] = (lambda i: lambda L, t, dur, m: sc_history(L, t, dur, m, i - 1))(_i)
 
 OTHERS = [x['coords'] for x in data['spots'] if x['id'] != A.spot and x.get('coords')]
@@ -773,7 +783,7 @@ def where_lines():
     reg = REGIONS.get(S.get('region'), {}).get('name', ''); city = S.get('city') or reg
     big = re.sub(r'\s*\([^)]*\)', '', city); big = big[:1].upper() + big[1:]
     la, lo = S['coords']; small = 'Map location is approximate' if S.get('approx') else f'{abs(la):.2f}° N   {abs(lo):.2f}° E'
-    return ('WHERE IT LIES', big, (reg + ', Saudi Arabia') if reg and reg not in big else 'Saudi Arabia', small)
+    return ('WHERE IT LIES', big, f"{reg}, {C['name']}" if reg and reg not in big else C['name'], small)
 
 def bites(subs, most=72):
     """Tall video: a long sentence is shown a few words at a time, so it never covers the picture."""
@@ -802,7 +812,7 @@ def make_frame(L, P):
         k, s, e, m = scenes[i]; L.now = now; L.key = k
         if fly and fly[0] <= now < fly[1]:
             u = now - fly[0]; span = fly[1] - fly[0]
-            im = film.map_flight(L, u, min(2.8, span * 0.62), geo, (LON0, LON1, LAT0, LAT1), S['coords'], OTHERS, where_lines())
+            im = film.map_flight(L, u, min(2.8, span * 0.62), geo, C, S['coords'], OTHERS, where_lines())
             L.corner_logo(im)
             edge = min(1, (fly[1] - now) / 0.6) if fly[1] < e - 0.05 else 1        # in and out inside a scene: a dissolve
             if fly[0] > s + 0.05: edge = min(edge, u / 0.5)
@@ -839,10 +849,10 @@ for name, (sc_, subs_, audio_, total_) in PLANS.items():
     write_srt(subs_, OUT / ('subtitles.srt' if name == 'wide' else 'subtitles-short.srt'))
 CREDITS = list(dict.fromkeys(' '.join(x for x in (credit_line(p), p.get('page'), licence_url(p.get('license'))) if x) for p in USED if credit_line(p)))
 scenes = (PLANS.get('wide') or PLANS['short'])[0]
-LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today' if S.get('status') else 'Opening hours', 'see': "Don't miss", 'visit': 'Tickets and tips', 'go': 'Getting there', 'faith': 'In Islamic tradition', 'next': 'Tips and nearby places', 'end': 'Sources'}
+LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today' if S.get('status') else 'Opening hours', 'see': "Don't miss", 'visit': 'Tickets and tips', 'go': 'Getting there', 'faith': FAITH, 'next': 'Tips and nearby places', 'end': 'Sources'}
 reg = REGIONS.get(S.get('region'), {}).get('name', '')
 SRC = ['GoSpotGuide (' + URL + ')'] + (history_sources() or (['Wikipedia'] if S.get('wiki') else [])) + [l.get('label', '') for l in ((S.get('tickets') or {}).get('links') or [])[:2]] + CREDITS
-yt = publish.spot(OUT, S, REGIONS, URL, [(sc[1], LAB[sc[0]]) for sc in scenes if sc[0] in LAB], (PLANS.get('wide') or PLANS['short'])[3], SRC,
+yt = publish.spot(OUT, S, REGIONS, COUNTRY, URL, [(sc[1], LAB[sc[0]]) for sc in scenes if sc[0] in LAB], (PLANS.get('wide') or PLANS['short'])[3], SRC,
                   SA_NOTICE if any(is_sharealike(p) for p in USED) else '')
 print('title:', yt['title'], '| tags', len(yt['tags']))
 def cover_pics(L):
@@ -853,7 +863,7 @@ def cover_pics(L):
     return sorted(out, key=lambda im: im.width / im.height < 1.2)
 for name, size in FORMATS:
     PL = PLANS[name]; L = Layout(*size, SLIDES[name], FILM[name]); fr = make_frame(L, PL)
-    publish.covers(OUT, cover_pics(L), publish.cover_name(S), S.get('nativeName'), publish.cover_label(S, REGIONS),
+    publish.covers(OUT, cover_pics(L), publish.cover_name(S), S.get('nativeName'), publish.cover_label(S, REGIONS, C['name']),
                    publish.spot_hook(S), logo, wide=name == 'wide', short=name == 'short', beside=sacred)
     if A.pack: continue
     encode(fr, size, PL[3], wavs[name], OUT / f'{A.spot}-{name}.mp4', name)

@@ -192,17 +192,57 @@ def write_srt(subs, path):
 def chapter_time(t):
     t = int(t); return f'{t // 60}:{t % 60:02d}'
 
-def site_spots():
-    """All Saudi spots straight from data/saudi-arabia/en.js (full objects)."""
+# ---------- the countries on the site ----------
+# name = as on the site; the = inside a sentence; search = the word people type; geo = outline (Natural Earth, public domain);
+# bounds = lon, lat of the map; aspect = how much taller a degree of latitude is than one of longitude there.
+COUNTRIES = {
+    'saudi-arabia': dict(name='Saudi Arabia', the='Saudi Arabia', search='Saudi Arabia', own=r'saudi', ar='السعودية', geo='sau.geo.json', bounds=(34.2, 56.0, 15.8, 32.6), aspect=1.095, grid=2,
+        hash='#SaudiArabia', visit='#VisitSaudi', visit_tag='Visit Saudi', heritage='SaudiHeritage', travel='SaudiArabiaTravel',
+        main=('Riyadh', 'Jeddah', 'Dammam', 'Tabuk', 'Abha'),
+        cities=[('Riyadh', 24.71, 46.68), ('Jeddah', 21.49, 39.19), ('Makkah', 21.42, 39.83), ('Madinah', 24.47, 39.61), ('Tabuk', 28.38, 36.57), ('Dammam', 26.43, 50.10),
+                ('Abha', 18.22, 42.51), ('Hail', 27.52, 41.69), ('Buraydah', 26.33, 43.97), ('Najran', 17.49, 44.13), ('Jazan', 16.89, 42.55), ('Sakaka', 29.97, 40.21),
+                ('Arar', 30.98, 41.04), ('AlUla', 26.61, 37.92), ('Yanbu', 24.09, 38.06), ('Al-Ahsa', 25.38, 49.59)],
+        sea=('RedSea', ['Red Sea Saudi Arabia', 'beaches in Saudi Arabia']), seas={'eastern': ('ArabianGulf', ['Arabian Gulf Saudi Arabia', 'beaches in Saudi Arabia'])}),
+    'turkey': dict(name='Türkiye', the='Türkiye', search='Turkey', own=r'turk|türk', ar='تركيا', geo='tur.geo.json', bounds=(25.2, 45.2, 35.5, 42.5), aspect=1.287, grid=2,
+        hash='#Türkiye', visit='#Turkey', visit_tag='Visit Turkey', heritage='TurkishHeritage', travel='TurkeyTravel',
+        main=('Istanbul', 'Ankara', 'İzmir', 'Antalya', 'Trabzon', 'Van'),
+        cities=[('Istanbul', 41.01, 28.96), ('Ankara', 39.93, 32.85), ('İzmir', 38.42, 27.14), ('Antalya', 36.89, 30.70), ('Trabzon', 41.00, 39.72), ('Van', 38.50, 43.38),
+                ('Bursa', 40.19, 29.06), ('Konya', 37.87, 32.49), ('Kayseri', 38.72, 35.49), ('Gaziantep', 37.06, 37.38), ('Diyarbakır', 37.91, 40.24), ('Erzurum', 39.90, 41.27),
+                ('Samsun', 41.29, 36.33), ('Edirne', 41.68, 26.56), ('Çanakkale', 40.15, 26.41), ('Adana', 37.00, 35.32), ('Şanlıurfa', 37.16, 38.79), ('Kars', 40.60, 43.10), ('Muğla', 37.22, 28.36)],
+        sea=('Mediterranean', ['Mediterranean Turkey', 'beaches in Turkey']),
+        seas={'aegean': ('AegeanSea', ['Aegean Turkey', 'beaches in Turkey']), 'black-sea': ('BlackSea', ['Black Sea Turkey']), 'marmara': ('SeaOfMarmara', ['Marmara Turkey']),
+              'eastern-anatolia': ('EasternTurkey', ['Eastern Turkey'])}),
+    'uae': dict(name='United Arab Emirates', the='the United Arab Emirates', search='UAE', own=r'uae|emirates', ar='الإمارات', geo='are.geo.json', bounds=(51.3, 56.7, 22.4, 26.3), aspect=1.099, grid=0.5,
+        hash='#UAE', visit='#VisitUAE', visit_tag='Visit UAE', heritage='EmiratiHeritage', travel='UAETravel',
+        main=('Abu Dhabi', 'Dubai', 'Al Ain', 'Fujairah', 'Ras Al Khaimah'),
+        cities=[('Abu Dhabi', 24.45, 54.38), ('Dubai', 25.20, 55.27), ('Al Ain', 24.21, 55.75), ('Fujairah', 25.13, 56.33), ('Ras Al Khaimah', 25.79, 55.94), ('Sharjah', 25.35, 55.41),
+                ('Umm Al Quwain', 25.56, 55.55), ('Hatta', 24.80, 56.12), ('Liwa', 23.13, 53.77), ('Khor Fakkan', 25.34, 56.35), ('Al Dhafra', 23.65, 53.70)],
+        sea=('ArabianGulf', ['Arabian Gulf UAE', 'beaches in UAE']), seas={'fujairah': ('GulfOfOman', ['Fujairah beaches', 'beaches in UAE'])}),
+}
+
+def country_of(spot):
+    """The country a place belongs to (ids are unique on the whole site)."""
+    for c in COUNTRIES:
+        if re.search(rf"\bid: *['\"]{re.escape(spot)}['\"]", (ROOT / 'data' / c / 'en.js').read_text(encoding='utf-8')): return c
+    raise SystemExit(f'unknown spot: {spot}')
+
+def outline(country):
+    """The country's border as rings of (lon, lat), the mainland first, then islands."""
+    g = json.load(open(HERE / COUNTRIES[country]['geo'], encoding='utf-8'))['features'][0]['geometry']
+    rings = [g['coordinates'][0]] if g['type'] == 'Polygon' else [p[0] for p in g['coordinates']]
+    return sorted(rings, key=len, reverse=True)
+
+def site_spots(country='saudi-arabia'):
+    """The country's whole data file, data/<country>/en.js (regions, categories, all spots)."""
     p = subprocess.run(['node', '-e', '''
 let d; global.TG = { registerCountry: (c, l, x) => { d = x; } }; global.window = global;
-require(process.argv[1]); process.stdout.write(JSON.stringify(d));''', str(ROOT / 'data' / 'saudi-arabia' / 'en.js')], check=True, capture_output=True, text=True)
+require(process.argv[1]); process.stdout.write(JSON.stringify(d));''', str(ROOT / 'data' / country / 'en.js')], check=True, capture_output=True, text=True)
     return json.loads(p.stdout)
 
-def site_media():
+def site_media(country='saudi-arabia'):
     p = subprocess.run(['node', '-e', '''
 let m = {}; global.TG = { registerMedia: (c, x) => { m = x; } }; global.window = global;
-require(process.argv[1]); process.stdout.write(JSON.stringify(m));''', str(ROOT / 'data' / 'saudi-arabia' / 'media.js')], check=True, capture_output=True, text=True)
+require(process.argv[1]); process.stdout.write(JSON.stringify(m));''', str(ROOT / 'data' / country / 'media.js')], check=True, capture_output=True, text=True)
     return json.loads(p.stdout).get('spots', {})
 
 def is_owner(m): return m.get('credit') == 'Shared by site owner'
@@ -232,6 +272,8 @@ def credit_line(m):
     if is_visitor(m):   # a named contributor is named; the unnamed ones are the site owner's own photos
         c = (m.get('credit') or '').strip()
         return 'Photo: GoSpotGuide' if not c or c == 'Photo contributed by a TouristsGuide visitor' else f'Photo: {c[:40]}, used with permission'
-    c = (m.get('credit') or '').split('(')[0].strip()
-    if len(c) > 40 or not c or 'No machine-readable' in c: c = 'Wikimedia Commons contributor'
-    return f"Photo: {c}, {m.get('license')}, via Wikimedia Commons"
+    c = (m.get('credit') or '').split('(')[0].strip(); page = m.get('page') or ''
+    commons = 'wikimedia.org' in page or not page
+    if commons and (len(c) > 40 or not c or 'No machine-readable' in c): c = 'Wikimedia Commons contributor'
+    elif len(c) > 60: c = c[:59].rsplit(' ', 1)[0].rstrip(' ,;·') + '…'
+    return f"Photo: {c or 'unnamed'}, {m.get('license')}" + (', via Wikimedia Commons' if commons else ', via Flickr' if 'flickr.com' in page else '')

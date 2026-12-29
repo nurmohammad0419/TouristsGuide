@@ -6,7 +6,7 @@ only when the page has them. YouTube's limits: title 100 characters, description
 at 0:00, at least three, each 10 seconds or longer; only the first three hashtags are shown."""
 import json, re
 from PIL import Image, ImageFilter
-from common import (ROOT, F, AR, SD, K, px, P, ACCENT, FLAG, NAVY, WHITE, canvas, cover, wrap, chip, chapter_time)
+from common import (ROOT, COUNTRIES, F, AR, SD, K, px, P, ACCENT, FLAG, NAVY, WHITE, canvas, cover, wrap, chip, chapter_time)
 
 UNKNOWN = re.compile(r'unconfirmed|verification|not published|unknown|check (locally|before|with|current)|confirm|varies|n/a', re.I)
 FOLLOW = ['Follow GoSpotGuide:', 'YouTube: https://www.youtube.com/@gospotguide', 'Facebook: https://www.facebook.com/gospotguide', 'TikTok: https://www.tiktok.com/@gospotguide']
@@ -22,10 +22,10 @@ def cut(s, n):
     t = s[:n]; i = max(t.rfind('. '), t.rfind('؟ '), t.rfind('! '))
     return t[:i + 1] if i > n * 0.4 else t[:n - 1].rsplit(' ', 1)[0].rstrip(' ,;:–-') + '…'
 
-def arabic():
-    """English sentence -> Arabic sentence, from the site's own translation files."""
+def arabic(country='saudi-arabia'):
+    """English sentence -> Arabic sentence, from the site's own translation files (none for a country that is only in English)."""
     out = {}
-    for p in sorted((ROOT / 'i18n' / 'text' / 'saudi-arabia' / 'ar').rglob('*.json')):
+    for p in sorted((ROOT / 'i18n' / 'text' / country / 'ar').rglob('*.json')):
         out.update({k: v for k, v in json.loads(p.read_text(encoding='utf-8')).items() if isinstance(v, str)})
     return out
 
@@ -47,10 +47,10 @@ def place(s, regions):
     city = re.sub(r'^near\s+', '', city, flags=re.I).split(',')[0].strip()
     return city, reg
 
-TOPIC = {'religious': ['Islamic sites in Saudi Arabia'], 'heritage': ['Saudi heritage', 'historical places in Saudi Arabia'], 'archaeology': ['archaeology Saudi Arabia'],
-         'nature': ['nature in Saudi Arabia'], 'coast': ['Red Sea Saudi Arabia', 'beaches in Saudi Arabia'], 'modern': ['modern Saudi Arabia']}
-HASH = {'religious': 'IslamicHistory', 'heritage': 'SaudiHeritage', 'archaeology': 'Archaeology', 'nature': 'Nature', 'coast': 'RedSea', 'modern': 'SaudiArabiaTravel'}
-GULF = {'eastern'}           # this coast is on the Gulf, not the Red Sea
+TOPIC = {'heritage': ['{} heritage', 'historical places in {}'], 'archaeology': ['archaeology {}'], 'nature': ['nature in {}'], 'modern': ['modern {}'],
+         'museums': ['museums in {}'], 'shopping': ['shopping in {}'], 'entertainment': ['things to do with kids in {}', 'theme parks in {}']}
+HASH = {'religious', 'heritage', 'archaeology', 'nature', 'modern', 'museums', 'shopping', 'entertainment'}
+ISLAMIC = re.compile(r'mosque|masjid|jami\b|cami|islam|quran|mevlana|shrine|tomb of', re.I)
 
 def tag_length(tags): return sum(len(t) + (2 if ' ' in t else 0) for t in tags) + max(0, len(tags) - 1)   # as YouTube counts
 def fit_tags(tags, most=480):
@@ -81,24 +81,34 @@ def write(out_dir, d):
     (out_dir / 'youtube.txt').write_text('\n\n'.join(f'{a}\n{b}' for a, b in parts if b) + '\n', encoding='utf-8')
     return d
 
-def spot(out_dir, s, regions, url, chapters, total, sources, notice=''):
-    ar = arabic(); name = short_name(s); city, reg = place(s, regions); closed = bool(s.get('status'))
+def spot(out_dir, s, regions, country, url, chapters, total, sources, notice=''):
+    C = COUNTRIES[country]; land, find = C['name'], C['search']; saudi = country == 'saudi-arabia'; say = land if country == 'turkey' else find   # find = the word people search with
+    ar = arabic(country); name = short_name(s); city, reg = place(s, regions); closed = bool(s.get('status'))
     hr, tk = s.get('hours') or {}, s.get('tickets') or {}; hours, price = hr.get('summary') or '', tk.get('price') or ''
+    arabic_name = bool(re.search(r'[\u0600-\u06ff]', s.get('nativeName') or ''))
+    islamic = saudi or bool(ISLAMIC.search(s['name'] + ' ' + (s.get('nativeName') or '')))
+    sea = C['seas'].get(s.get('region'), C['sea'])
+    def topics(c):
+        if c == 'religious': return [f"{'Islamic' if islamic else 'religious'} sites in {find}"]
+        return [x.format('Saudi' if saudi and c == 'heritage' and x.startswith('{} ') else find) for x in TOPIC.get(c, [])]
+    def tagword(c):
+        return {'religious': 'IslamicHistory' if islamic else 'ReligiousHeritage', 'heritage': C['heritage'], 'archaeology': 'Archaeology', 'nature': 'Nature', 'coast': sea[0],
+                'modern': C['travel'], 'museums': 'Museums', 'shopping': 'Shopping', 'entertainment': 'FamilyTravel'}[c]
     # ---- titles: the name comes first, because that is what people type
-    where = ', Saudi Arabia' if 'saudi' not in name.lower() else ''
+    where = f', {say}' if not re.search(C['own'], name.lower()) else ''
     has = (['History'] if s.get('history') else []) + (['Hours'] if known(hours) and not closed else []) + (['Tickets'] if known(price) and not closed else [])
     if closed: t1 = [f'{name}{where}: History and Current Access', f'{name}{where}: History']
     else: t1 = [f"{name}{where}: {', '.join(has)} & Travel Guide" if has else f'{name}{where}: Travel Guide', f'{name}{where}: Travel Guide', f'{name}{where}', name, f'{cover_name(s)}{where}: Travel Guide']
     area = city if city and city.lower() not in name.lower() else reg if reg and reg.split()[0].lower() not in name.lower() else ''
     t2 = [f'{name}: Is It Open? What We Know'] if closed else [f"Visiting {name}{' in ' + area if area else ''}: What to Know Before You Go", f'Visiting {name}: What to Know Before You Go', f'Visiting {cover_name(s)}: What to Know Before You Go']
     tag = clean(s.get('tagline')).rstrip('.')
-    t3 = [f'{name}: {tag}', f"{name} | {reg or 'Saudi Arabia'}", f'{name}{where}', f"{cover_name(s)} | {reg or 'Saudi Arabia'}"]
+    t3 = [f'{name}: {tag}', f"{name} | {reg or say}", f'{name}{where}', f"{cover_name(s)} | {reg or say}"]
     titles = list(dict.fromkeys(next((x for x in c if len(x) <= m), cut(c[-1], 100)) for c, m in ((t1, 90), (t2, 95), (t3, 100))))
     # ---- description: the first two lines show in search results
     alt = [x for x in names(s)[1:] if x.lower() not in name.lower() and name.lower().replace('-', ' ') != x.lower()][:3]
     native = s.get('nativeName') or ''
-    lies = ', '.join(dict.fromkeys(x for x in (city, reg, 'Saudi Arabia') if x))
-    lead = f"{name}{' (' + native + ')' if native else ''}: {sentence(tag)}" if tag else f"{name}{' (' + native + ')' if native else ''}."
+    lies = ', '.join(dict.fromkeys(x for x in (city, reg, land) if x))
+    lead = f"{name}{' (' + native + ')' if native and native.lower() not in s['name'].lower() else ''}: {sentence(tag)}" if tag else f"{name}{' (' + native + ')' if native else ''}."
     facts = [f'📍 Where: {lies}'] + ([f'Also known as: {", ".join(alt)}'] if alt else [])
     if s.get('muslimsOnly'): facts.append('🕌 Entry: Muslims only')
     if closed and s.get('notice'): facts.append('⚠️ Access: ' + cut(s['notice'], 250))
@@ -109,7 +119,7 @@ def spot(out_dir, s, regions, url, chapters, total, sources, notice=''):
         if s.get('duration'): facts.append(f"⏳ Time needed: {clean(s['duration'])}")
     if s.get('coords') and not s.get('approx'): facts.append('🗺️ Map: https://www.google.com/maps/search/?api=1&query={:.5f},{:.5f}'.format(*s['coords']))
     cats = s.get('categories') or []
-    hashes = [hashtag(cover_name(s)), '#SaudiArabia'] + ([hashtag(city or reg)] if city or reg else []) + [('#ArabianGulf' if c == 'coast' and s.get('region') in GULF else '#' + HASH[c]) for c in cats[:1] if c in HASH] + ['#VisitSaudi']
+    hashes = [hashtag(cover_name(s)), C['hash']] + ([hashtag(city or reg)] if city or reg else []) + ['#' + tagword(c) for c in cats[:1] if c in HASH or c == 'coast'] + [C['visit']]
     hashes = [h for h in dict.fromkeys(hashes) if 2 < len(h) <= 40][:5]
     ch = fit_chapters(chapters, total)
     tail = (['Chapters:'] + [f'{chapter_time(t)} {lab}' for t, lab in ch] + [''] if ch else []) + ([notice, ''] if notice else []) + \
@@ -118,30 +128,30 @@ def spot(out_dir, s, regions, url, chapters, total, sources, notice=''):
     room = 4900 - len('\n'.join(head + tail)); about = cut(' '.join(s.get('overview') or []), max(200, min(900, room)))
     desc = '\n'.join(head + ([about, ''] if about else []) + tail)
     # ---- tags: names and spellings first, then the place, then the subject
-    coast = ['Arabian Gulf Saudi Arabia', 'beaches in Saudi Arabia'] if s.get('region') in GULF else TOPIC['coast']
-    nm = names(s); nm = [x for x in nm if len(x) <= 45] or [cover_name(s)]; rs = re.sub(r'\s*Province$', '', reg)
-    tags = nm + ([native, native + ' السعودية'] if native and len(native) <= 45 else []) + [f'{nm[0]} Saudi Arabia', f'{nm[0]} history', f'visit {nm[0]}'] + \
-           ([city, f'{city} Saudi Arabia', f'things to do in {city}', f'places to visit in {city}'] if city else []) + ([reg, f'{rs} tourism'] if reg else []) + \
-           (['UNESCO Saudi Arabia'] if s.get('unesco') else []) + [x for c in cats for x in (coast if c == 'coast' else TOPIC.get(c, []))] + \
-           ['Saudi Arabia travel', 'Saudi Arabia travel guide', 'places to visit in Saudi Arabia', 'Saudi Arabia tourism', 'Visit Saudi', 'GoSpotGuide']
+    nm = names(s); nm = [x for x in nm if len(x) <= 45] or [cover_name(s)]; rs = re.sub(r'\s*(?:Province|Region)$', '', reg)
+    tags = nm + ([native] + ([f"{native} {C['ar']}"] if arabic_name else []) if native and len(native) <= 45 else []) + [f'{nm[0]} {find}', f'{nm[0]} history', f'visit {nm[0]}'] + \
+           ([city, f'{city} {find}', f'things to do in {city}', f'places to visit in {city}'] if city else []) + ([reg, f'{rs} tourism'] if reg else []) + \
+           ([f'UNESCO {find}'] if s.get('unesco') else []) + [x for c in cats for x in (sea[1] if c == 'coast' else topics(c))] + \
+           [f'{find} travel', f'{find} travel guide', f'places to visit in {find}', f'{find} tourism'] + ([land] if land != find else []) + [C['visit_tag'], 'GoSpotGuide']
     tags = fit_tags(tags)
     # ---- Arabic title and description (YouTube Studio > Subtitles > Arabic): found by people who search in Arabic
     A = lambda x: ar.get(x, '') if x else ''
-    title_ar = next((x for x in (f"{native}: {'التاريخ وحالة الدخول' if closed else 'التاريخ ومعلومات الزيارة'} | السعودية", f'{native} | السعودية', native) if len(x) <= 100), cut(native, 100)) if native else ''
+    title_ar = next((x for x in (f"{native}: {'التاريخ وحالة الدخول' if closed else 'التاريخ ومعلومات الزيارة'} | {C['ar']}", f"{native} | {C['ar']}", native) if len(x) <= 100), cut(native, 100)) if native else ''
     row = lambda lab, x: [f'{lab}: {A(x)}'] if A(x) else []
     desc_ar = '\n'.join([f"{native}: {A(s.get('tagline'))}" if A(s.get('tagline')) else native, 'الدليل الكامل والخريطة: ' + url.replace('gospotguide.com/', 'gospotguide.com/ar/'), ''] +
                         ([cut(' '.join(filter(None, map(A, s.get('overview') or []))), 900), ''] if A((s.get('overview') or [''])[0]) else []) +
                         (row('تنبيه', s.get('notice')) if closed else row('أوقات الزيارة', hours) + row('التذاكر', price) + row('أفضل وقت', s.get('bestTime')) + row('مدة الزيارة', s.get('duration'))) +
-                        ['', 'قد تتغير الأوقات والأسعار، فراجع المصادر الرسمية قبل السفر.']) if native else ''
-    st = next(x for x in ([f'{name}: Is It Open? #Shorts'] if closed else [f'{name}, Saudi Arabia: Know Before You Go #Shorts' if where else f'{name}: Know Before You Go #Shorts']) + [f'{name} #Shorts', cut(name, 90) + ' #Shorts'] if len(x) <= 100)
-    sh = [hashes[0], '#SaudiArabia', '#Shorts']
+                        ['', 'قد تتغير الأوقات والأسعار، فراجع المصادر الرسمية قبل السفر.']) if arabic_name else ''
+    if not arabic_name: title_ar = ''
+    st = next(x for x in ([f'{name}: Is It Open? #Shorts'] if closed else [f'{name}, {say}: Know Before You Go #Shorts' if where else f'{name}: Know Before You Go #Shorts']) + [f'{name} #Shorts', cut(name, 90) + ' #Shorts'] if len(x) <= 100)
+    sh = [hashes[0], C['hash'], '#Shorts']
     return write(out_dir, {
         'title': titles[0], 'titles': titles, 'description': desc, 'tags': ', '.join(tags), 'hashtags': ' '.join(hashes),
         'title_ar': title_ar, 'description_ar': desc_ar,
         'shorts_title': st, 'shorts_description': '\n'.join([lead, f'📍 {lies}', '', 'Full video on our channel. Full guide: ' + url] + ([notice] if notice else []) + ['', ' '.join(sh)]),
         'comment': f'Have you been to {name}? Tell us what it was like 👇\nMap, hours and directions: {url}',
         'caption': '\n\n'.join([lead, f'📍 {lies}', f'Plan your visit: {url}', ' '.join(hashes)]),
-        'settings': [['Playlist', f"{reg or 'Saudi Arabia'} Travel Guide"], ['Category', 'Travel & Events'], ['Video language', 'English'], ['Location', lies], ['Audience', 'Not made for kids']]})
+        'settings': [['Playlist', f"{reg or land} Travel Guide"], ['Category', 'Travel & Events'], ['Video language', 'English'], ['Location', lies], ['Audience', 'Not made for kids']]})
 
 # ---------- covers ----------
 def save(img, path, most=1_900_000):
@@ -174,9 +184,9 @@ def draw_lines(d, x, y, f, L, shadow=True):
         d.text((x, y), ln, font=f, fill=WHITE + (255,)); y += f.size * 1.04
     return y
 
-def cover_label(s, regions, most=26):
+def cover_label(s, regions, land='Saudi Arabia', most=26):
     city, reg = place(s, regions)
-    if not city or city.lower() in reg.lower(): return reg or 'Saudi Arabia'
+    if not city or city.lower() in reg.lower(): return reg or land
     return next(x for x in (f'{city} · {reg}' if reg else city, city) if len(x) <= most or x == city)
 def covers(out_dir, pics, title, native, label, hook, logo, wide=True, short=True, beside=False):
     """thumbnail.jpg, -2 and -3 (three looks, for YouTube's "Test & compare") and thumbnail-short.jpg.
@@ -231,5 +241,5 @@ def spot_hook(s):
     if s.get('muslimsOnly'): return 'KNOW BEFORE YOU GO'
     if s.get('unesco'): return 'UNESCO WORLD HERITAGE'
     p = (s.get('tickets') or {}).get('price') or ''
-    if re.match(r'free\b', p, re.I) and known(p) and not re.search(r'likely|some|extra|paid|SAR', p): return 'FREE TO VISIT'
+    if re.match(r'free\b', p, re.I) and known(p) and not re.search(r'likely|some|extra|paid|SAR|AED|€|TL\b', p): return 'FREE TO VISIT'
     return 'KNOW BEFORE YOU GO'

@@ -7,6 +7,7 @@ Nothing here is copied into `dist/` or affects the website.
 bash tools/video/setup.sh                                    # once: Kokoro TTS + voice model (not committed)
 
 python3 tools/video/render_history.py                        # Saudi Arabia history: 16:9 + Short -> out/history/
+python3 tools/video/render_history.py --country turkey       # Türkiye (or uae): wide + Short -> out/turkey-history/
 python3 tools/video/render_history.py --format short --short-style classic   # the old history Short layout
 python3 tools/video/render_spot.py --spot hegra              # one spot: 16:9 + Short           -> out/spot-hegra/
 python3 tools/video/render_spot.py --spot hegra --format short --voice joe --speed 1.3 --photos 1,3
@@ -39,6 +40,10 @@ Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and 
   Spot Shorts (`render_spot.py`) keep their own design and per-spot music (Islamic places get no instruments).
 - `history_full.py` + `saudi-history-full.json`: the complete 16:9 history (40 scenes, about 10 minutes; approved by the owner 26 Dec 2026). Left out on purpose:
   the 1979 Grand Mosque seizure, King Faisal's death, the war in Yemen. `history_short.py` stays the Short.
+- `history_country.py` + `history_data.py` + `turkey-history-*.json`, `uae-history-*.json`: the history of Türkiye and the UAE in the same design. What each scene
+  shows is in `history_data.py`, the words are in the JSON files (same scene keys). Only photos without a share-alike licence. They are short overviews; left out:
+  Türkiye: the events of 1915 concerning the Armenians, the 1923 population exchange, the military coups, Cyprus; UAE: the Buraimi and islands disputes.
+- Countries: `COUNTRIES` in `common.py` (border file, map size, cities, words). `render_spot.py` finds the country of a spot by itself.
 - `render_history.py` + `saudi-history.json`: the country history video. Every fact comes from
   `data/saudi-arabia/en.js` (country overview, province histories, UNESCO list, stats).
 - The 16:9 spot video leaves nothing out: the whole overview, history and religious text, every highlight, then hours, tickets and how to book,

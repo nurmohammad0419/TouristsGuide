@@ -1,6 +1,6 @@
 """Reads the GitHub issue (and the newest comment) that Studio wrote and turns it into job settings.
 
-Issue body lines (any order):   job: history | spot      spot: <spot-id>      format: wide | short | both
+Issue body lines (any order):   job: history | spot      country: saudi-arabia | turkey | uae  (history only)      spot: <spot-id>      format: wide | short | both
                                 voice: george | lewis | michael | adam | onyx | fenrir   (old: norman | john | joe | bryce)          speed: 1.2         photos: 1,3
                                 media: none | upload-...  (release in this repo with uploaded photos and clips)
 An edited narration can come in a fenced block:   ```script  [ ["intro", ["..."]], ... ]  ```
@@ -14,7 +14,7 @@ out = {}
 
 def read(text):
     for line in (text or '').splitlines():
-        m = re.match(r'^\s*(job|spot|format|voice|speed|photos|media)\s*:\s*(\S.*?)\s*$', line, re.I)
+        m = re.match(r'^\s*(job|spot|country|format|voice|speed|photos|media)\s*:\s*(\S.*?)\s*$', line, re.I)
         if m: out[m.group(1).lower()] = m.group(2)
 
 read(issue.get('body'))
@@ -26,11 +26,12 @@ if comment:
         c = comment.get('body') or ''
         read(c)
         blocks += re.findall(r'```script\s*\n(.*?)```', c, re.S)
-        run = bool(re.search(r'আবার|again|^\s*(job|spot|format|voice|speed|photos|media)\s*:|```script', c, re.I | re.M))
+        run = bool(re.search(r'আবার|again|^\s*(job|spot|country|format|voice|speed|photos|media)\s*:|```script', c, re.I | re.M))
 
 job = out.get('job', 'spot' if out.get('spot') else 'history').lower()
 ok = {'job': job in ('history', 'spot'),
       'spot': job != 'spot' or bool(re.fullmatch(r'[a-z0-9-]{2,80}', out.get('spot', ''))),
+      'country': out.get('country', 'saudi-arabia') in ('saudi-arabia', 'turkey', 'uae'),
       'format': out.get('format', 'both') in ('wide', 'short', 'both'),
       'voice': out.get('voice', 'george') in ('george', 'lewis', 'michael', 'adam', 'onyx', 'fenrir', 'norman', 'john', 'joe', 'bryce'),
       'speed': bool(re.fullmatch(r'(0\.[89]|1(\.\d)?|2(\.0)?)', out.get('speed', '1.2'))),
@@ -50,6 +51,6 @@ if blocks:
 with open(os.environ.get('GITHUB_OUTPUT', '/dev/stdout'), 'a') as f:
     f.write(f"run={'true' if run else 'false'}\n")
     f.write(f"bad={','.join(bad)}\n")
-    f.write(f"job={job}\nspot={out.get('spot', '')}\nformat={out.get('format', 'both')}\n")
+    f.write(f"job={job}\nspot={out.get('spot', '')}\ncountry={out.get('country', 'saudi-arabia')}\nformat={out.get('format', 'both')}\n")
     f.write(f"voice={out.get('voice', 'george')}\nspeed={out.get('speed', '1.2')}\nphotos={re.sub(r'[^0-9,]', '', out.get('photos', ''))}\nscript={script}\n")
     f.write(f"media={'' if out.get('media', 'none') == 'none' or 'media' in bad else out['media']}\n")

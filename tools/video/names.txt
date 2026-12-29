@@ -16,8 +16,10 @@ Abd
 Abdulhakim
 Abdulilah
 Abdulkhaliq
+Abdulla
 Abdullatif
 Abdulmajeed
+Abdulqader
 Abdur
 Abi
 Abithah
@@ -68,9 +70,11 @@ Ajmah
 Ajuz
 Ajwa
 Ajyad
+Akab
 Akhawain
 Akhawayn
 Akhdar
+Akil
 Akisah
 Akra
 Akran
@@ -126,6 +130,7 @@ Aqil
 Aqila
 Aqran
 Aqsa
+Arabi
 Arafah
 Araniyah
 Arbia'a
@@ -188,6 +193,7 @@ Awaysha
 Awayshah
 Awdah
 Awf
+Awir
 Awirah
 Awrash
 Awshaziyah
@@ -204,6 +210,7 @@ Ayyam
 Ayyas
 Ayyinah
 Azd
+Azhar
 Aziziyah
 Aziziyyah
 Azlam
@@ -223,6 +230,7 @@ Bahla
 Bahr
 Bahrah
 Bahran
+Bahyah
 Baida
 Baish
 Baisiyah
@@ -236,6 +244,7 @@ Balash
 Balda
 Balqarn
 Banadiq
+Baniyas
 Baqaa
 Baqarah
 Baqi
@@ -247,13 +256,18 @@ Bariq
 Barqa
 Barrah
 Barran
+Barsha
 Barzan
 Basr
 Basri
 Bassam
 Basta
 Bastah
+Bastak
+Bastakiya
 Bata
+Batayih
+Bateen
 Batha
 Bathrah
 Batn
@@ -279,7 +293,9 @@ Binnah
 Birk
 Birkat
 Bouqari
+Bridi
 Bughaz
+Buhaira
 Buhayrat
 Bukhari
 Bulaydah
@@ -294,11 +310,13 @@ Burraqah
 Buruj
 Busaylah
 Busayta
+Bustan
 Buwaitan
 Careem
 Da'i
 Daashoush
 Dabab
+Dafan
 Daffa
 Dafi
 Dagharir
@@ -318,6 +336,7 @@ Dakhul
 Dalaah
 Dalagan
 Dalaghan
+Dalmouk
 Damad
 Damas
 Dar'i
@@ -326,17 +345,21 @@ Dariyah
 Dassas
 Dawasir
 Dawood
+Dawwama
 Day'at
 Dayer
 Deera
 Deerah
 Deirat
 Dhabiyyah
+Dhafeer
 Dhafir
 Dhahab
 Dhahban
+Dhaher
 Dhaifan
 Dhais
+Dhanna
 Dharah
 Dharr
 Dharwa
@@ -351,10 +374,12 @@ Dhubh
 Dhubyan
 Dhul
 Dhurma
+Digdaga
 Dila
 Dilam
 Dilmun
 Dirah
+Diwan
 Diwaniyas
 Diwaniyat
 Diyam
@@ -378,6 +403,7 @@ Duwaili
 Duwaish
 Duwayd
 Eidan
+Eissa
 Elim
 Elyasa
 Emara
@@ -389,6 +415,7 @@ Fahad
 Faid
 Faihani
 Faim
+Faiq
 Faisaliah
 Faisaliyah
 Fakheriyah
@@ -431,6 +458,8 @@ Furayshah
 Furqan
 Futah
 Gadhi
+Gahwa
+Garhoud
 Ghabra
 Ghabrah
 Ghada
@@ -452,6 +481,7 @@ Gharamil
 Gharat
 Gharbi
 Gharib
+Gharn
 Ghars
 Ghatameya
 Ghatghat
@@ -466,9 +496,13 @@ Ghazwat
 Ghimad
 Ghiran
 Ghiyadh
+Ghorfat
 Ghouta
 Ghrayyin
 Ghreef
+Ghubaiba
+Ghubash
+Ghubbah
 Ghufaili
 Ghuna
 Ghunaim
@@ -490,6 +524,7 @@ Hadiqah
 Haditha
 Hadraj
 Hadramawt
+Hafeet
 Hafr
 Hafsiya
 Hait
@@ -497,6 +532,7 @@ Hajar
 Hajir
 Hajjani
 Hajuri
+Hala
 Halah
 Halat
 Hali
@@ -505,10 +541,12 @@ Halwan
 Hamamiyat
 Hamdan
 Hami
+Hamim
 Hammad
 Hammam
 Hamoud
 Hamra
+Hamriya
 Hamsan
 Hanabij
 Hanadir
@@ -533,6 +571,7 @@ Hasat
 Hasawi
 Hashah
 Hashash
+Hasher
 Hashr
 Hasni
 Hatil
@@ -556,6 +595,7 @@ Hayy
 Hazm
 Hazmi
 Hazna
+Hazza
 Heet
 Hifzi
 Hijazah
@@ -596,6 +636,7 @@ Hukum
 Hulayfah
 Hulayt
 Hulwah
+Humaid
 Humaida
 Humaydiyah
 Humaymah
@@ -605,6 +646,7 @@ Humayrah
 Hummah
 Hunainah
 Hunayn
+Hurair
 Hurayd
 Huraymila
 Husaak
@@ -643,6 +685,7 @@ Isawiyah
 Iskan
 Islamiah
 Ithlib
+Ittihad
 Iyadi
 Iyal
 Izam
@@ -652,10 +695,13 @@ Jabri
 Jabrid
 Jad'a
 Jad'iyah
+Jadaf
 Jadar
+Jaddaf
 Jaddah
 Jaddat
 Jadidah
+Jafiliya
 Jahamah
 Jahiliyyah
 Jahl
@@ -696,7 +742,9 @@ Jawatha
 Jawhara
 Jawwah
 Jawz
+Jazeera
 Jazirah
+Jazirat
 Jazrah
 Jedai
 Jedarah
@@ -710,6 +758,7 @@ Jildah
 Jildiyah
 Jirsan
 Jishi
+Jisrain
 Jiwa
 Ju'aifirah
 Jubair
@@ -721,8 +770,10 @@ Judaya
 Judham
 Judur
 Jufaliyah
+Juha
 Juhfah
 Jul'ud
+Juma
 Jumaih
 Jumaymah
 Jumeirah
@@ -748,19 +799,23 @@ Kaf
 Kafar
 Kaff
 Kahf
+Kalaa
 Kalada
 Kamil
 Kanawir
 Kar
+Karamah
 Karkamah
 Kasbat
 Katibah
 Kawakib
+Kayali
 Kedmi
 Khabra
 Khabt
 Khadr
 Khafs
+Khail
 Khair
 Khairah
 Khairat
@@ -770,6 +825,7 @@ Khalaf
 Khalaqah
 Khalas
 Khalda
+Khaleej
 Khalij
 Khalq
 Khalqah
@@ -792,6 +848,7 @@ Khatmah
 Khattab
 Khattam
 Khatwah
+Khawaneej
 Khawjarah
 Khawlani
 Khaybari
@@ -830,6 +887,7 @@ Kulliyat
 Kumait
 Kurayn
 Kut
+Kuwaitat
 Kuwayfir
 Kuwaykib
 Labbat
@@ -866,6 +924,7 @@ Mabiyat
 Mabroom
 Madani
 Madaq
+Madbasa
 Madhbah
 Madheeq
 Madhi
@@ -876,9 +935,11 @@ Madsus
 Maghlah
 Maghra
 Maghwa
+Maha
 Mahaji
 Mahajjah
 Mahaliyah
+Mahalusa
 Mahanna
 Maharraq
 Mahawiyah
@@ -892,6 +953,7 @@ Majami
 Majannah
 Majardat
 Majaridah
+Majarrah
 Majaz
 Majdour
 Majnun
@@ -911,6 +973,7 @@ Manaa
 Manakhah
 Manara
 Manarah
+Manaseer
 Manazil
 Mandaq
 Manfar
@@ -923,6 +986,7 @@ Manshalah
 Manshiyah
 Mansi
 Mansiyah
+Mansoori
 Mansur
 Manwah
 Manzil
@@ -934,6 +998,8 @@ Maqna
 Maqsoura
 Maqsouras
 Maqsourat
+Maqta
+Maqta'a
 Mar'i
 Marakh
 Marasi
@@ -948,6 +1014,7 @@ Marjan
 Marqab
 Marqiyyah
 Marr
+Marsa
 Marwah
 Mas'a
 Masahab
@@ -983,6 +1050,9 @@ Mazad
 Mazloum
 Mazra'ah
 Medid
+Meydan
+Mezaira'a
+Midfa
 Midmar
 Mifa'a
 Mikhlaf
@@ -1014,7 +1084,10 @@ Mu'azzam
 Mu'taq
 Muaid
 Muazzam
+Mubarak
 Mubarraz
+Mubdia
+Mudarissa
 Mudhahin
 Mufa
 Mufaijer
@@ -1044,6 +1117,7 @@ Mundafin
 Munifah
 Munikh
 Munkhali
+Muntasir
 Muntazah
 Muqas
 Muqaysirah
@@ -1051,16 +1125,22 @@ Muqbil
 Mura'ishah
 Murabba
 Murabba'ah
+Murabbaa
 Muraighan
+Muraikhi
 Muraydisiyah
 Murayghan
 Murayya
+Mureijah
+Mureikhah
+Murjan
 Murtami
 Muruj
 Musaed
 Musaher
 Musalla
 Musamma
+Musandam
 Musannanat
 Musawkaf
 Musay'it
@@ -1080,6 +1160,7 @@ Mutair
 Mutala
 Muthara'iyyah
 Mutlaq
+Muwaihat
 Muwaisan
 Muwala
 Muwayh
@@ -1105,13 +1186,16 @@ Naeem
 Nafahat
 Nafaq
 Nafi
+Nahda
 Naifa
 Naila
 Naimyyah
 Najaj
 Najjari
+Najmat
 Najrani
 Nakheel
+Nakhil
 Nakhl
 Nakhlain
 Namar
@@ -1139,6 +1223,7 @@ Niyayh
 Nizar
 Nour
 Nu'ay
+Nuaimi
 Nufay'ah
 Nufayed
 Nufud
@@ -1165,6 +1250,7 @@ Otaibah
 Otaibi
 Othaim
 Ouda
+Ousha
 Owaidi
 Owais
 Qaa
@@ -1188,6 +1274,7 @@ Qalt
 Qaltat
 Qamis
 Qamus
+Qana
 Qandal
 Qanhari
 Qanun
@@ -1252,6 +1339,7 @@ Qudaid
 Qudayr
 Quds
 Qunainah
+Quoz
 Qura
 Qurad
 Quraina
@@ -1268,6 +1356,7 @@ Quss
 Qusur
 Quswa
 Qutayl
+Qutuf
 Quway
 Quway'iyah
 Quwayrah
@@ -1275,7 +1364,9 @@ Qwai
 Raat
 Rabad
 Rabadhah
+Rabdan
 Rabeeah
+Rabi
 Rabi'iyah
 Rabiyah
 Rabou
@@ -1287,6 +1378,7 @@ Radmiyah
 Radwa
 Rafa'a
 Rafdi
+Rafia
 Rafidah
 Rafiea
 Raghadan
@@ -1305,6 +1397,7 @@ Rakah
 Ramah
 Ramali
 Ramatan
+Ramtha
 Ramz
 Rann
 Ranuna
@@ -1315,6 +1408,7 @@ Raqdi
 Raqmat
 Raqoush
 Rashada
+Rashidiya
 Rashrashiyah
 Raslaniya
 Raum
@@ -1447,6 +1541,7 @@ Saqrah
 Sarat
 Sariha
 Sarw
+Satwa
 Sawani
 Sawaqi
 Sawda
@@ -1491,7 +1586,9 @@ Shallal
 Shamal
 Shamali
 Shamaliyah
+Shamash
 Shami
+Shamkha
 Shamlani
 Shamli
 Shammam
@@ -1500,6 +1597,7 @@ Shammas
 Shamnaseer
 Shamran
 Shamsan
+Shamsi
 Shanan
 Shanana
 Shannah
@@ -1508,6 +1606,7 @@ Shaq
 Shaqfah
 Shaqqat
 Sharaan
+Sharaf
 Sharari
 Shareef
 Sharfa
@@ -1515,6 +1614,7 @@ Sharifa
 Sharifah
 Sharjah
 Sharm
+Sharqi
 Sharurah
 Shas'a
 Shash
@@ -1549,7 +1649,9 @@ Shunah
 Shuqaiq
 Shuquq
 Shura
+Shurooq
 Shuwaier
+Shuwaiheen
 Shuwayhitiyah
 Shuwaymis
 Shuyukh
@@ -1558,14 +1660,18 @@ Sibaq
 Siddiq
 Sidrah
 Sieh
+Sikkat
 Sina'iyyah
 Sinaiyah
+Siniyah
 Sinman
 Sira
 Sirdab
 Sirhan
+Sirra
 Sirrayn
 Sisira
+Sobha
 Soudah
 Su'ayrah
 Subaie
@@ -1579,6 +1685,7 @@ Sudud
 Sufaynah
 Sufyan
 Sughra
+Suhail
 Sukaynah
 Sukhnah
 Sukkar
@@ -1599,6 +1706,7 @@ Summan
 Sunaid
 Sunbuqi
 Sunqur
+Suqeim
 Suqur
 Suqya
 Suwaid
@@ -1609,6 +1717,7 @@ Suwaiq
 Suwaj
 Suwayr
 Suwayriqiyah
+Taawun
 Tabah
 Tabalah
 Tabarjal
@@ -1645,10 +1754,12 @@ Tarib
 Tarikh
 Tarikhiyah
 Tariq
+Tawaash
 Tawaruth
 Tawbad
 Tawbah
 Tawil
+Tawiyean
 Tawz
 Taybat
 Taybeen
@@ -1765,9 +1876,11 @@ Wallin
 Waqba
 Waqfa
 Warakh
+Warqa
 Washm
 Washwash
 Wasil
+Wasl
 Watan
 Watih
 Waziyah
@@ -1776,6 +1889,7 @@ Wikalah
 Wuhaibi
 Wusta
 Wuul
+Yabbana
 Yadamah
 Yadhbul
 Yadi
@@ -1790,6 +1904,7 @@ Yawm
 Yousef
 Za'abal
 Za'faran
+Zaab
 Zafir
 Zaha
 Zahir

@@ -1,5 +1,5 @@
 // GoSpotGuide Studio: a private page (gospotguide.com/studio) for the video bot.
-// Start a video (Saudi history or one spot), watch progress, play/download the results, edit the narration, run again.
+// Start a video (a country's history or one spot), watch progress, play/download the results, edit the narration, run again.
 //
 // Runs as its own small Cloudflare Worker on the route gospotguide.com/studio* — the rest of the site is untouched.
 // The page (studio.html) is read from the site repo on GitHub, so editing it there updates Studio within 10 minutes.
@@ -15,7 +15,8 @@ import * as poster from "./poster.js";
 
 const REPO_DEFAULT = "nurmohammad0419/gospotguide-video-bot";
 const PAGE_URL = "https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/studio/studio.html";
-const DATA_URL = "https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/data/saudi-arabia/en.js";
+const DATA_URL = (country) => `https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/data/${country}/en.js`;
+const COUNTRIES = { "saudi-arabia": "Saudi Arabia", turkey: "Türkiye", uae: "United Arab Emirates" };
 const DAY = 86400;
 
 function json(data, status = 200, extra = {}) {
@@ -141,7 +142,7 @@ async function job(env, n) {
   }
   const fail = [...comments].reverse().find((c) => isBot(c) && c.body.startsWith("❌"));
   const settings = {};
-  for (const k of ["job", "spot", "format", "voice", "speed", "photos", "media"]) settings[k] = field(issue.body, k);
+  for (const k of ["job", "spot", "country", "format", "voice", "speed", "photos", "media"]) settings[k] = field(issue.body, k);
   for (const c of comments.filter((c) => !isBot(c))) for (const k of Object.keys(settings)) settings[k] = field(c.body, k) || settings[k];
   const up = UPLOAD_TAG.test(settings.media) && releases.find((r) => r.tag_name === settings.media);
   return {
@@ -157,22 +158,24 @@ async function job(env, n) {
 // ---------- spots list (read from the site's own data, cached for an hour) ----------
 async function spots() {
   const cache = caches.default;
-  const key = new Request("https://gospotguide.com/studio/cache/spots-v1");
+  const key = new Request("https://gospotguide.com/studio/cache/spots-v2");
   const hit = await cache.match(key);
   if (hit) return hit.json();
-  const r = await fetch(DATA_URL);
-  if (!r.ok) throw new Error(`data ${r.status}`);
-  const src = await r.text();
+  const files = await Promise.all(Object.keys(COUNTRIES).map(async (country) => {
+    const r = await fetch(DATA_URL(country));
+    if (!r.ok) throw new Error(`data ${r.status}`);
+    return [country, await r.text()];
+  }));
   const out = [];
-  const re = /\n\s*\{\s*\n\s*id:\s*'([a-z0-9-]+)'/g;
+  const re = /\n\s*\{\s*\n\s*id:\s*['"]([a-z0-9-]+)['"]/g;
   const str = (block, k) => {
     const m = block.match(new RegExp(`\\b${k}:\\s*(?:'((?:[^'\\\\]|\\\\.)*)'|"((?:[^"\\\\]|\\\\.)*)")`));
     return m ? (m[1] ?? m[2]).replace(/\\(['"])/g, "$1") : "";
   };
-  let m;
-  while ((m = re.exec(src))) {
+  for (const [country, src] of files) for (const m of src.matchAll(re)) {
     const block = src.slice(m.index, m.index + 700);
-    out.push({ id: m[1], name: str(block, "name"), region: str(block, "region"), city: str(block, "city") });
+    const region = str(block, "region");
+    if (region) out.push({ id: m[1], country, name: str(block, "name"), region, city: str(block, "city") });      // the list of regions has the same shape
   }
   await cache.put(key, new Response(JSON.stringify(out), { headers: { "content-type": "application/json", "cache-control": "max-age=3600" } }));
   return out;
@@ -194,8 +197,8 @@ function settingsLines(b) {
   return lines;
 }
 function scriptBlock(script) {
-  if (!Array.isArray(script) || !script.length || script.length > 20) return "";
-  const ok = script.every((x) => Array.isArray(x) && typeof x[0] === "string" && Array.isArray(x[1]) && x[1].length <= 12 && x[1].every((s) => typeof s === "string" && s.length <= 400));
+  if (!Array.isArray(script) || !script.length || script.length > 60) return "";
+  const ok = script.every((x) => Array.isArray(x) && typeof x[0] === "string" && Array.isArray(x[1]) && x[1].length <= 40 && x[1].every((s) => typeof s === "string" && s.length <= 400));
   if (!ok) throw new Error("bad script");
   const data = script.map(([k, s]) => [k.replace(/[^a-z0-9_]/gi, "").slice(0, 20), s.map((x) => x.replace(/[\r\n`]+/g, " ").trim()).filter(Boolean)]).filter((x) => x[1].length);
   return "\n```script\n" + JSON.stringify(data) + "\n```";
@@ -203,7 +206,9 @@ function scriptBlock(script) {
 
 async function newJob(env, body) {
   const kind = body.job === "history" ? "history" : "spot";
-  let title = "Saudi Arabia: history", spot = "";
+  const country = body.country || "saudi-arabia";
+  if (!Object.hasOwn(COUNTRIES, country)) return json({ ok: false, error: "country" }, 400);
+  let title = `${COUNTRIES[country]}: history`, spot = "";
   if (kind === "spot") {
     spot = clean(body.spot, 80);
     if (!/^[a-z0-9-]{2,80}$/.test(spot)) return json({ ok: false, error: "spot" }, 400);
@@ -211,7 +216,7 @@ async function newJob(env, body) {
     if (!s) return json({ ok: false, error: "spot" }, 400);
     title = s.name;
   }
-  const text = [`title: ${title}`, `job: ${kind}`, spot && `spot: ${spot}`, ...settingsLines(body)].filter(Boolean).join("\n");
+  const text = [`title: ${title}`, `job: ${kind}`, spot && `spot: ${spot}`, kind === "history" && `country: ${country}`, ...settingsLines(body)].filter(Boolean).join("\n");
   const i = await ghJson(env, "/issues", { method: "POST", body: JSON.stringify({ title: `ভিডিও: ${title}`, body: text }) });
   return json({ ok: true, n: i.number });
 }

@@ -43,7 +43,7 @@ def blend(kind, a, b, p):
     return Image.blend(a, b, inout(p))
 
 # ---------- dates ----------
-_UNIT = r'(?:m|km|kg|metres?|meters?|kilomet\w+|square|people|visitors|pilgrims|hectares|sq|palms?|tonnes?|years?|seats?|rooms?|SAR|riyals?|species|shops?|houses|men)\b'
+_UNIT = r'(?:m|km|kg|metres?|meters?|kilomet\w+|square|people|visitors|pilgrims|hectares|sq|palms?|tonnes?|years?|seats?|rooms?|SAR|AED|TL|riyals?|dirhams?|euros?|lira|species|shops?|houses|men)\b'
 _DATE = re.compile(r'(?P<cent>(?:\d{1,2}(?:st|nd|rd|th)\s?(?:[–-]|to|and)\s?)?\d{1,2}(?:st|nd|rd|th)[- ]century(?:\s(?:BCE|CE|BC|AD|AH))?)'
                    r'|(?<![\d,.])(?P<era>\d{1,4}(?:\s?[–-]\s?\d{1,4})?(?:\s?(?:BCE|CE|AH|H)|\s(?:BC|AD)))\b'
                    r'|(?<![\d,.\-–/])(?P<year>(?:1[0-9]{3}|20[0-2][0-9])(?:s|\s?–\s?\d{2,4}s?)?)(?![\d,]\d|\d|\w|\s?%|[\s-]' + _UNIT + ')')
@@ -82,34 +82,32 @@ def draw_date(d, L, y, lab, k, out, passed, values, now):
     r = 6 + 5 * k; d.ellipse((X(now) - r, y + 9 - r, X(now) + r, y + 9 + r), fill=WHITE + (int(255 * a),), outline=ACCENT + (int(255 * a),), width=3)
 
 # ---------- the map flight ----------
-CITIES = [('Riyadh', 24.71, 46.68), ('Jeddah', 21.49, 39.19), ('Makkah', 21.42, 39.83), ('Madinah', 24.47, 39.61), ('Tabuk', 28.38, 36.57), ('Dammam', 26.43, 50.10),
-          ('Abha', 18.22, 42.51), ('Hail', 27.52, 41.69), ('Buraydah', 26.33, 43.97), ('Najran', 17.49, 44.13), ('Jazan', 16.89, 42.55), ('Sakaka', 29.97, 40.21),
-          ('Arar', 30.98, 41.04), ('AlUla', 26.61, 37.92), ('Yanbu', 24.09, 38.06), ('Al-Ahsa', 25.38, 49.59)]
-
-def map_flight(L, t, fly, geo, bounds, spot, others, lines, approx=False):
+def map_flight(L, t, fly, geo, C, spot, others, lines, approx=False):
     """From the whole country down to the place. t = seconds since the map appeared, fly = length of the flight.
-    lines = (small label, big name, second line, small print)."""
-    W, H = L.W, L.H; lon0, lon1, lat0, lat1 = bounds; la0, lo0 = spot
+    geo = rings of the border (common.outline), C = the country (common.COUNTRIES), lines = (small label, big name, second line, small print)."""
+    W, H = L.W, L.H; lon0, lon1, lat0, lat1 = C['bounds']; asp, g_ = C['aspect'], C['grid']; la0, lo0 = spot
     e = inout(t / fly); land = ease((t - fly * 0.85) / 0.5)
     fit = 620 if L.vert else 600; k0 = fit / (lon1 - lon0)
     cx, cy = (W / 2, H * 0.33) if L.vert else (W * 0.70, H * 0.47)
-    sx = cx + (lo0 - (lon0 + lon1) / 2) * k0; sy = cy - (la0 - (lat0 + lat1) / 2) * k0 * 1.095
-    kx = k0 * (3.1 ** e) * (1 + 0.012 * max(0, t - fly)); ky = kx * 1.095
+    sx = cx + (lo0 - (lon0 + lon1) / 2) * k0; sy = cy - (la0 - (lat0 + lat1) / 2) * k0 * asp
+    kx = k0 * (3.1 ** e) * (1 + 0.012 * max(0, t - fly)); ky = kx * asp
     x0, y0 = sx + (cx - sx) * e, sy + (cy - sy) * e
     XY = lambda la, lo: (x0 + (lo - lo0) * kx, y0 - (la - la0) * ky)
     img = canvas(W, H, NAVY); d = SD(img)
-    for g in range(30, 62, 2): x, _ = XY(la0, g); d.line((x, 0, x, H), fill=WHITE + (9,), width=1)
-    for g in range(10, 40, 2): _, y = XY(g, lo0); d.line((0, y, W, y), fill=WHITE + (9,), width=1)
-    pts = [XY(la, lo) for lo, la in geo]
-    d.polygon(pts, fill=(255, 255, 255, 16)); d.line(pts + [pts[0]], fill=ACCENT + (230,), width=3)
+    a_, o_ = math.floor(lat0 / g_) - 4, math.floor(lon0 / g_) - 3            # grid lines well past the border
+    for g in range(o_, o_ + 15): x, _ = XY(la0, g * g_); d.line((x, 0, x, H), fill=WHITE + (9,), width=1)
+    for g in range(a_, a_ + 15): _, y = XY(g * g_, lo0); d.line((0, y, W, y), fill=WHITE + (9,), width=1)
+    for ring in geo:
+        pts = [XY(la, lo) for lo, la in ring]
+        d.polygon(pts, fill=(255, 255, 255, 16)); d.line(pts + [pts[0]], fill=ACCENT + (230,), width=3)
     for la, lo in others:
         x, y = XY(la, lo)
         if -5 < x < W + 5 and -5 < y < H + 5: d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=ACCENT + (60,))
-    for nm, la, lo in CITIES:
+    for nm, la, lo in C['cities']:
         x, y = XY(la, lo); f = F('Inter-Medium', 15); w = d.textlength(nm, font=f)
         near = math.hypot(x - x0, y - y0)
         if not (20 < x < W - w - 24 and 30 < y < H - 40) or near < 46 or (not L.vert and x < L.LX + 500) or (L.vert and y > H * 0.52) or (y < 70 and x > W - 260): continue
-        if e < 0.5 and nm not in ('Riyadh', 'Jeddah', 'Dammam', 'Tabuk', 'Abha'): continue
+        if e < 0.5 and nm not in C['main']: continue
         d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=WHITE + (170,)); text(d, (x + 8, y - 9), nm, f, WHITE, 0.62)
     if land > 0:
         for i in range(2):

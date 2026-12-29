@@ -27,6 +27,7 @@ ap.add_argument('--speed', default=os.environ.get('SPEED') or '1.2')
 ap.add_argument('--script', help='narration; default saudi-history-full.json (saudi-history.json for the classic styles)')
 ap.add_argument('--out', default=str(HERE / 'out' / 'history'))
 ap.add_argument('--still', nargs='*', type=float)
+ap.add_argument('--country', default='saudi-arabia', choices=['saudi-arabia', 'turkey', 'uae'], help='turkey and uae are made by history_country.py')
 ap.add_argument('--pack', action='store_true', help='covers and YouTube text only, no video')
 ap.add_argument('--short-style', default=os.environ.get('SHORT_STYLE') or 'new', choices=['new', 'classic'],
                 help='new: the Short has its own phone design (history_short.py); classic: the old re-arranged 16:9 scenes')
@@ -34,6 +35,13 @@ ap.add_argument('--wide-style', default=os.environ.get('WIDE_STYLE') or 'new', c
                 help='new: the 16:9 video in the same design as the new Short (history_short.py --layout wide); classic: the old one')
 ap.add_argument('--short-speed', default=os.environ.get('SHORT_SPEED') or '0.9', help='voice pace of the new Short (bigger = slower)')
 A = ap.parse_args()
+if A.country != 'saudi-arabia':
+    cmd = [sys.executable, str(Path(__file__).resolve().parent / 'history_country.py'), '--country', A.country, '--format', A.format, '--voice', A.voice, '--speed', A.speed, '--short-speed', str(A.short_speed)]
+    if A.out != ap.get_default('out'): cmd += ['--out', A.out]
+    if A.script: cmd += ['--script', A.script]
+    if A.pack: cmd += ['--pack']
+    if A.still: cmd += ['--still'] + [str(x) for x in A.still]
+    import subprocess; sys.exit(subprocess.run(cmd).returncode)
 if not A.script: A.script = str(HERE / ('saudi-history-full.json' if A.wide_style == 'new' and A.short_style == 'new' else 'saudi-history.json'))
 VOICE = A.voice
 OUT = Path(A.out); OUT.mkdir(parents=True, exist_ok=True)

@@ -30,7 +30,7 @@ jobs:
           exit 1
       - name: Say started
         if: steps.req.outputs.run == 'true'
-        run: gh issue comment "$N" --body "⏳ ভিডিও তৈরি শুরু হয়েছে — ৫–১৫ মিনিট লাগবে।"
+        run: gh issue comment "$N" --body "⏳ ভিডিও তৈরি শুরু হয়েছে — ৫–৩০ মিনিট লাগবে।"
       - name: Get the site (data, photos and video tools)
         if: steps.req.outputs.run == 'true'
         uses: actions/checkout@v4
@@ -60,6 +60,7 @@ jobs:
         env:
           JOB: ${{ steps.req.outputs.job }}
           SPOT: ${{ steps.req.outputs.spot }}
+          COUNTRY: ${{ steps.req.outputs.country }}
           FORMAT: ${{ steps.req.outputs.format }}
           VOICE: ${{ steps.req.outputs.voice }}
           SPEED: ${{ steps.req.outputs.speed }}
@@ -73,7 +74,7 @@ jobs:
             [ -d media ] && ARGS+=(--media "$PWD/media")
             python3 site/tools/video/render_spot.py --spot "$SPOT" "${ARGS[@]}"
           else
-            python3 site/tools/video/render_history.py "${ARGS[@]}"
+            python3 site/tools/video/render_history.py --country "$COUNTRY" "${ARGS[@]}"
           fi
           [ -f out/script.json ] || cp site/tools/video/saudi-history.json out/script.json
       - name: Deliver
