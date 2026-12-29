@@ -6706,19 +6706,20 @@ TG.registerCountry('saudi-arabia', 'en', {
       id: 'al-maqar-palace', name: 'Al-Maqar Palace (Heritage Civilization Palace Museum), Al-Namas', nativeName: 'قصر المقر — متحف قصر الحضارات',
       region: 'asir', city: 'Al-Namas', categories: ['heritage'],
       coords: [19.1177, 42.1193],
-      tagline: 'An Andalusian-Islamic-style heritage palace and museum in Al-Namas.',
-      overview: ['Al-Maqar Palace, also called the Palace of Civilizations, is a heritage palace-museum in Al-Namas Governorate, built in a mix of Andalusian and Islamic architectural styles. A small zoo with animals from the surrounding slopes sits on its western side.'],
+      tagline: 'An Andalusian-style palace and museum in the Al Meger Tourist Village, Al-Namas.',
+      overview: ['Al-Maqar Palace, also called the Palace of Civilizations, is a heritage palace-museum in Al-Namas Governorate, built in a mix of Andalusian and Islamic architectural styles. A small zoo with animals from the surrounding slopes sits on its western side.',
+        'The palace stands in the Al Meger Tourist Village (قرية المقر السياحية), about 2,400 metres above sea level on the edge of the Sarawat Mountains. Around it are gardens, places to eat and natural seating at the top of the cliff. On a clear day you look down over Tihama, and on wet days fog rises from below.'],
       history: [
         'This palace is the dream of one man. Mohammed Al-Meger lost his parents early, had three years of school and herded the sheep of his village. Later he became an officer, travelled the world and saw the palaces of Andalusia.',
         'He built for 35 years, with more than two million stones from the surrounding mountains, and spent 80 million riyals. In 2009 the palace was finished. It has seven domes for the continents and more than 365 columns for the days of the year.',
         'Inside he gathered old manuscripts, among them many handwritten copies of the Qur\'an and books on medicine, mathematics and the stars.'
       ],
       religious: null,
-      highlights: ['Andalusian-Islamic architecture', 'Small zoo', 'Historic exhibits'],
-      hours: { summary: 'Check locally', details: [], note: '' },
-      tickets: { required: false, price: 'Unconfirmed', how: ['Ask locally.'], links: [] },
+      highlights: ['Andalusian-Islamic architecture', 'Cliff-top view over Tihama', 'Small zoo', 'Historic exhibits'],
+      hours: { summary: 'Usually daily 7:00 AM – 7:30 PM', details: [], note: 'From visitor guides, not an official source. Call or check Google Maps before a long drive.' },
+      tickets: { required: false, price: 'About SAR 20 for the palace, from visitor reports', how: ['Pay at the palace entrance. The price may have changed.'], links: [] },
       gettingThere: { airport: 'Abha (AHB) or Al-Bahah (ABT)', road: 'Al-Namas Governorate.', transport: 'Car.' },
-      bestTime: 'June – September', duration: '1 hour', dress: 'Modest clothes.', tips: ['Combine with the An-Namas Museum and Al-Namas town.']
+      bestTime: 'June – September', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Combine with the An-Namas Museum and Al-Namas town.']
     },
     {
       id: 'jurash-archaeological-site', name: 'Jurash Archaeological Site', nativeName: 'موقع جرش الأثري',
