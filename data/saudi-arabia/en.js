@@ -4756,6 +4756,29 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'After Fajr', duration: '30 minutes', dress: 'Modest clothes.', tips: ['Keep quiet and respectful; photography is discouraged.']
     },
     {
+      id: 'jabal-khandama', name: 'Jabal Khandama Viewpoint, Makkah', nativeName: 'جبل خندمة',
+      region: 'makkah', city: 'Makkah', categories: ['nature', 'heritage'], muslimsOnly: true,
+      coords: [21.42037, 39.83978],
+      tagline: 'A mountain beside the Haram with a wide view over Makkah.',
+      overview: [
+        'Jabal Khandama is a long rocky mountain on the eastern side of Makkah, behind Jabal Abu Qubays. From its high roads you can see Masjid al-Haram, the Clock Tower and the city between the hills.',
+        'Families of Makkah and Umrah visitors come here in the evening to sit, drink coffee and take photos. It is a natural hillside with homes around it, not a park with services.'
+      ],
+      history: [
+        'Khandama is remembered for the conquest of Makkah in 8 AH, in January 630. The Prophet Muhammad ﷺ sent Khalid ibn al-Walid to enter the city from its lower side.',
+        'A group of Quraysh, among them Ikrimah ibn Abi Jahl and Safwan ibn Umayya, met him at Khandama. After a short fight they fled. It was one of the few clashes of that day, and both men later became Muslims.',
+        'Today paved roads cross the slopes, and the Second Ring Road runs past the mountain.'
+      ],
+      religious: ['People come for the view and for its place in history. A visit is not part of Umrah or Hajj, and no special prayer is linked to the mountain.'],
+      highlights: ['View of Masjid al-Haram and the Clock Tower', 'Sunset and night lights of Makkah', 'Site of the clash on the day Makkah was opened'],
+      hours: { summary: 'Open at all times', details: [], note: 'No official hours. Roads may close in Hajj and Ramadan.' },
+      tickets: { required: false, price: 'Free; private evening tours by car start from about SAR 300', how: ['No booking.'], links: [] },
+      access: 'Located inside Makkah — Muslims only.',
+      gettingThere: { airport: 'King Abdulaziz International (JED)', road: 'About 3 km by road from Masjid al-Haram. The way up is steep and winding.', transport: 'Taxi or ride-hailing. Arrange the ride back before you go up.' },
+      bestTime: 'Before sunset, or after Fajr', duration: '1–2 hours', dress: 'Modest clothes and shoes with a good grip.',
+      tips: ['Stay away from the rocky edges, above all after dark and with children.', 'People live here. Keep your voice low, and do not take photos of homes or families.', 'There are no shops at the viewpoint, so bring water and take your rubbish back.']
+    },
+    {
       id: 'kiswa-complex', name: 'Kiswa Complex & Two Holy Mosques Architecture Exhibition', nativeName: 'مجمع الملك عبدالعزيز لكسوة الكعبة المشرفة ومعرض عمارة الحرمين',
       region: 'makkah', city: 'Makkah', categories: ['religious', 'heritage'], muslimsOnly: true, featured: true,
       coords: [21.4338, 39.7544], wiki: 'https://en.wikipedia.org/wiki/The_Two_Holy_Mosques_Architecture_Exhibition',

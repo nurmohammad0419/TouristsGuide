@@ -246,7 +246,7 @@ TG.registerPlanner('saudi-arabia', {
   // Itinerary building blocks: ordered spot ids per city cluster
   clusters: {
     makkah_umrah: { title: 'Makkah — Umrah & the Haram', city: 'Makkah', muslimsOnly: true, minSpots: 1, spots: ['masjid-al-haram', 'clock-tower-museum'] },
-    makkah_ziyarat: { title: 'Makkah — Ziyarat (historic sites)', city: 'Makkah', muslimsOnly: true, spots: ['jabal-al-nour', 'jabal-thawr', 'arafat-mina', 'jannat-al-mualla', 'masjid-al-bayah', 'kiswa-complex', 'masjid-aisha', 'masjid-jiranah', 'mecca-museum'] },
+    makkah_ziyarat: { title: 'Makkah — Ziyarat (historic sites)', city: 'Makkah', muslimsOnly: true, spots: ['jabal-al-nour', 'jabal-thawr', 'arafat-mina', 'jannat-al-mualla', 'jabal-khandama', 'masjid-al-bayah', 'kiswa-complex', 'masjid-aisha', 'masjid-jiranah', 'mecca-museum'] },
     madinah_core: { title: 'Madinah — The Prophet\'s Mosque & nearby', city: 'Madinah', minSpots: 1, spots: ['masjid-an-nabawi', 'al-baqi', 'masjid-ghamama', 'masjid-abu-bakr-omar', 'sira-quran-exhibition', 'hejaz-railway-museum', 'dar-al-madinah'] },
     madinah_ziyarat: { title: 'Madinah — Ziyarat', city: 'Madinah', spots: ['quba-mosque', 'masjid-al-jumuah', 'masjid-qiblatain', 'masjid-al-ijabah', 'masjid-al-suqya', 'miqat-dhul-hulayfah', 'seven-mosques', 'mount-uhud', 'madinah-dates-market', 'wadi-al-jinn', 'as-safiyyah-museum-park', 'mount-al-rumah', 'mount-ayr', 'wadi-al-aqiq-madinah', 'thaniyat-al-wada'] },
     jeddah: { title: 'Jeddah', city: 'Jeddah', spots: ['historic-jeddah', 'king-fahd-fountain', 'tayebat-museum', 'red-sea-museum', 'house-of-islamic-arts', 'obhur', 'fakieh-aquarium', 'silver-sands-jeddah', 'al-shallal-theme-park', 'prince-majid-park', 'fayhaa-park-jeddah', 'jeddah-yacht-club-marina'] },
