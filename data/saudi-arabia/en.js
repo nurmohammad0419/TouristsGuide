@@ -2977,6 +2977,27 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Do not swim. The lake is reported to be up to 10 metres deep; keep children away from the edge.', 'Stay out of the valley when it rains, because floods can come fast.', 'Bring what you need for a picnic and take your rubbish home.']
     },
     {
+      id: 'najd-oasis-walkway', name: 'Najd Oasis Walkway (Oasis Park), Riyadh', nativeName: 'ممشى واحة نجد',
+      region: 'riyadh', city: 'Riyadh', categories: ['nature', 'modern'],
+      coords: [24.72907, 46.66465],
+      tagline: 'A green park with palms and water channels in the middle of Riyadh.',
+      overview: [
+        'Najd Oasis Walkway is a calm garden between King Fahd Road and Olaya Street, beside the Ministry of Municipalities and Housing. In some videos it is called Oasis Park.',
+        'Paths run under palms and big old trees, along channels of water with small red bridges. There are lawns, benches and lights at night, and visitors have seen ducks and rabbits. The twisted Majdoul Tower rises in the distance.'
+      ],
+      history: [
+        'The garden lies on the land of the ministry, which also looks after it. We found no published opening date.',
+        'Do not mix it up with Al-Waha Park, a small neighbourhood park in the Al-Waha district further east. The two have almost the same name.'
+      ],
+      religious: null,
+      highlights: ['Water channels with red bridges', 'Shade of palms and old trees', 'Evening walk under the lights', 'Food trucks'],
+      hours: { summary: 'Open 24 hours', details: [], note: 'Visitors report that part of the park is sometimes closed for works.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'In King Fahd District, at the corner of King Fahd Road and King Abdullah Road. Parking is limited.', transport: 'Riyadh Metro: STC station on Olaya Street is a short walk away. Taxi or car.' },
+      bestTime: 'November – March; early morning or evening', duration: '1–2 hours', dress: 'Casual.',
+      tips: ['Keep children close to you near the water and the busy roads around the park.', 'Bring a mat and a picnic, and take your rubbish with you.']
+    },
+    {
       id: 'boulevard-city', name: 'Boulevard City', nativeName: 'بوليفارد رياض سيتي',
       region: 'riyadh', city: 'Riyadh', categories: ['modern'],
       coords: [24.7684, 46.6045], wiki: 'https://en.wikipedia.org/wiki/Riyadh_Season',
