@@ -6763,15 +6763,19 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'asir', city: 'Rijal Almaa', categories: ['nature'],
       coords: [18.2014, 42.2852],
       tagline: 'A popular apiary and honey-tasting stop near Rijal Almaa.',
-      overview: ['A small apiary and honey-tasting attraction near the UNESCO-listed Rijal Almaa heritage village, where visitors can see beehives and sample more than a dozen types of local honey. It has become a popular social-media stop in the region.'],
+      overview: [
+        'A wooden cottage and honey museum in the hills near Rijal Almaa heritage village. It is also called the Bees Tower Honey Refinery. An old wooden mill stands at the entrance, and the cottage is on the top floor of the owner\'s house.',
+        'Inside you can see beehives made in hollow tree trunks, learn how honey is collected and taste many kinds of honey. There is a traditional majlis, a café with speciality coffee and a shop that sells the honey.'
+      ],
       history: [
         'Part of the wider beekeeping tradition of Rijal Almaa and the Asir highlands.',
+        'Mohammed Al Almai founded the cottage to share the culture and nature of Rijal Almaa with visitors. It was built with local wood and stone, much of it reused.',
         'Honey is taken seriously here. Rijal Almaa has its own honey festival, and so do Abha and Al-Majaridah. We found no published opening date for the cottage.'
       ], religious: null,
-      highlights: ['Apiary visit', 'Honey tasting (15+ varieties)', 'Near Rijal Almaa village'],
-      hours: { summary: 'Check locally', details: [], note: '' },
-      tickets: { required: true, price: 'Small entry/tasting fee (often bundled with Rijal Almaa tours)', how: ['Ask locally or book via an Abha day-tour operator.'], links: [] },
-      gettingThere: { airport: 'Abha International (AHB)', road: 'Near Rijal Almaa village, about 45 km west of Abha.', transport: 'Car or tour.' },
+      highlights: ['Honey museum in a wooden cottage', 'Tasting many kinds of honey', 'Café with a mountain view', 'Near Rijal Almaa village'],
+      hours: { summary: 'Daily 8:00 AM – 10:00 PM', details: [], note: 'These are the hours on Visit Saudi. Another guide gives 7:00 AM – 8:30 PM, so come before evening to be safe.' },
+      tickets: { required: false, price: 'About SAR 20; some visitors report SAR 10', how: ['Pay at the entrance. Many day tours from Abha also stop here; ask if the ticket is included.'], links: [] },
+      gettingThere: { airport: 'Abha International (AHB)', road: 'About 10 minutes by car from Rijal Almaa heritage village, which is about 45 km west of Abha. The mountain road is winding.', transport: 'Car or tour.' },
       bestTime: 'Year-round', duration: '30–45 minutes', dress: 'Casual.', tips: ['Combine with a Rijal Almaa village visit — tours often bundle both.']
     },
     {
