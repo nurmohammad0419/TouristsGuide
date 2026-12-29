@@ -1832,8 +1832,9 @@ TG.registerCountry('uae', 'en', {
         'It tells how a small port on the Creek became a world city, using old objects next to modern displays.'
       ],
       history: [
-        'The fort was built around 1787 to defend the town. It served as the Ruler\'s home, a garrison and a prison before becoming Dubai Museum in 1971.',
-        'After redevelopment it reopened on 26 November 2026 under its original name.'
+        'The fort was built around 1787 to defend the town, and it is the oldest building in Dubai that still stands. It served as the Ruler\'s home, a garrison and a prison.',
+        'In 1971, the year the United Arab Emirates was founded, it opened as Dubai Museum.',
+        'It closed in 2021 for restoration. After redevelopment it reopened on 26 November 2026 under its original name, with six main galleries and more than 700 objects.'
       ],
       religious: null,
       highlights: ['Original fort walls and courtyard', 'Underground galleries', 'Coins Museum included in the ticket'],
@@ -1854,7 +1855,9 @@ TG.registerCountry('uae', 'en', {
         'The Sheikh Mohammed Centre for Cultural Understanding hosts Emirati meals here where you can ask any question about local life.'
       ],
       history: [
-        'Merchants from the Bastak area of Persia settled here from the late 19th century and built in coral, gypsum and palm wood. Part of the quarter was pulled down in the 1980s before the rest was saved and restored.'
+        'Merchants from the Bastak area of Persia settled here from the late 19th century and built in coral, gypsum and palm wood. That is why the quarter was long called Al Bastakiya. Its wind towers were a sign of wealth.',
+        'In the 1980s about half of the quarter was pulled down for an office building, and in 1989 the rest was to follow. The British architect Rayner Otter, who lived here, fought against it. It is told that he invited Prince Charles, who asked for the houses to be saved during his visit.',
+        'The demolition was stopped. Dubai Municipality began a restoration project in 2005, and the houses are now used for galleries, museums and cultural groups.'
       ],
       religious: null,
       highlights: ['Wind towers', 'Part of the old city wall', 'Cultural breakfasts and lunches', 'Coffee Museum and Coins Museum'],
@@ -1875,7 +1878,8 @@ TG.registerCountry('uae', 'en', {
         'Staff roast and brew in different styles on the ground floor.'
       ],
       history: [
-        'Coffee has been the sign of welcome in Arabian homes for centuries. This private collection opened in 2014.'
+        'Coffee has been the sign of welcome in Arabian homes for centuries. The museum grew out of the private collection of Khalid Al Mulla, who still directs it, and it opened in 2014.',
+        'Old coffee tools and equipment fill two floors. According to him it is one of 17 large coffee museums in the world.'
       ],
       religious: null,
       highlights: ['Live roasting and brewing', 'Antique grinders and pots'],
@@ -1896,7 +1900,8 @@ TG.registerCountry('uae', 'en', {
         'It is a short visit, best combined with the fort.'
       ],
       history: [
-        'The collection shows how far traders reached, from early Islamic mints to the money used in the Emirates before the dirham was introduced in 1973.'
+        'The collection shows how far traders reached, from early Islamic mints to the money used in the Emirates before the dirham was introduced in 1973.',
+        'There are more than 470 rare coins, and the oldest are from the 7th century. We found no reliable record of when the museum opened.'
       ],
       religious: null,
       highlights: ['Early Islamic coins', 'Money used in the Gulf before the dirham'],
@@ -1917,7 +1922,8 @@ TG.registerCountry('uae', 'en', {
         'The Perfume House, with its smelling stations, and the Creek film are the favourites.'
       ],
       history: [
-        'Shindagha was where Dubai\'s rulers lived, watching over the entrance to the Creek. The museum opened in stages from 2019.'
+        'Shindagha was where Dubai\'s rulers lived, watching over the entrance to the Creek. The family home of the Al Maktoum was here from 1896 to 1958.',
+        'The old houses of the quarter were later restored and joined into one large museum. It opened in stages from 2019 and is described as the largest heritage museum in the country.'
       ],
       religious: null,
       highlights: ['Perfume House', 'Dubai Creek: Birth of a City', 'Waterfront walk'],
@@ -1940,7 +1946,9 @@ TG.registerCountry('uae', 'en', {
         'It is one of the finest examples of traditional building in the city.'
       ],
       history: [
-        'It was built in 1896 by Sheikh Maktoum bin Hasher so that he could watch ships entering the Creek. Sheikh Saeed, who ruled from 1912 to 1958, lived here with his family.'
+        'It was built in 1896 by Sheikh Maktoum bin Hasher so that he could watch ships entering the Creek.',
+        'Sheikh Saeed, who ruled from 1912 to 1958, lived here with his family. When he died in 1958 the time of the house as the ruler\'s home came to an end.',
+        'It was restored in 1986 with its traditional features. Today it is a museum with objects and pictures of old Dubai and belongs to Al Shindagha Museum.'
       ],
       religious: null,
       highlights: ['Four wind towers', 'Creek-side courtyard'],
@@ -1963,7 +1971,9 @@ TG.registerCountry('uae', 'en', {
         'One gold ring found there inspired the logo of Expo 2020 Dubai.'
       ],
       history: [
-        'Sheikh Mohammed bin Rashid noticed unusual patterns in the dunes from a helicopter in 2002, and digging has continued since. The museum opened in 2016 in a 1928 house.'
+        'Sheikh Mohammed bin Rashid noticed unusual patterns in the dunes from a helicopter in 2002, and digging has continued since. The place lies deep in the southern desert of Dubai.',
+        'People came there from about 2600 to 550 BC. In the Iron Age it was a large centre for melting and working metal. The finds number in the thousands, among them jewellery of gold and of electrum, a mix of gold and silver.',
+        'The museum opened in 2016 in a house that Sheikh Juma bin Maktoum built in Shindagha in 1928.'
       ],
       religious: null,
       highlights: ['Gold jewellery and bronze snakes', 'The ring behind the Expo logo'],
@@ -1984,7 +1994,8 @@ TG.registerCountry('uae', 'en', {
         'A historic textile that once covered the Kaaba\'s door is among its best-known pieces.'
       ],
       history: [
-        'It was founded by the Emirati collector Ahmed Obaid Al Mansoori and opened in 2014 in a restored 1950s family house.'
+        'It was founded by the Emirati collector Ahmed Obaid Al Mansoori and opened on 27 January 2014. The house once belonged to Sheikh Hasher bin Maktoum Al Maktoum.',
+        'The private collection holds old objects, handwritten books and weapons. Among them is a very old curtain of the Kaaba and a pistol from the Ottoman Empire of the 18th century. Later the founder opened more museums, one of them for weapons.'
       ],
       religious: null,
       highlights: ['Kaaba textile', 'Old maps and manuscripts'],
@@ -2005,7 +2016,9 @@ TG.registerCountry('uae', 'en', {
         'Outside stands Union House, the round glass building where the agreement was signed, restored to look as it did that day.'
       ],
       history: [
-        'On 2 December 1971 the rulers met here, raised the new flag and formed the United Arab Emirates. The museum opened to visitors in January 2017.'
+        'On 2 December 1971 the rulers met here in Union House, sat at a round table and signed the agreement. They raised the new flag and formed the United Arab Emirates.',
+        'In the same days British forces left the region, and the new state signed a treaty of friendship with Britain.',
+        'Union House was later restored and a museum was built beside it. The museum opened to visitors on 7 January 2017.'
       ],
       religious: null,
       highlights: ['Union House', 'Giant flagpole', 'Rulers\' personal belongings and passports'],
@@ -2028,7 +2041,9 @@ TG.registerCountry('uae', 'en', {
         'When open, they have original rooms, classroom scenes and carved plaster panels.'
       ],
       history: [
-        'Heritage House was built in 1890. Pearl merchant Sheikh Ahmed bin Dalmouk founded the school in 1912; it taught until 1958 and became a museum in the 1990s.'
+        'Heritage House was built in 1890. The school next to it was founded in 1912 by the pearl merchant Sheikh Ahmed bin Dalmouk and is named after him. He died before it was finished, and his son Mohammed completed it.',
+        'It is considered the oldest regular school in Dubai. Sources disagree about when lessons ended: some name 1962 or 1963.',
+        'The building was restored in the 1990s and turned into a museum of education in 2000.'
       ],
       religious: null,
       highlights: ['Carved gypsum panels', 'Courtyard with wind tower'],
@@ -2049,7 +2064,9 @@ TG.registerCountry('uae', 'en', {
         'The poetry room, on Ousha bint Khalifa, known as the "girl of the Arabs", is a highlight.'
       ],
       history: [
-        'The house was known as Bait Al Banat after unmarried women who once lived here. Professor Rafia Ghubash opened it as a museum in 2012.'
+        'The house was known as Bait Al Banat, the house of the girls, after unmarried women who once lived here. It is reported that they were three sisters in the 1950s.',
+        'Professor Rafia Ghubash, a psychiatrist from the Emirates, planned the museum and paid for it herself. It opened at the end of 2012.',
+        'Its best-known part is about Ousha bint Khalifa, one of the most famous Arabic poets of the last century.'
       ],
       religious: null,
       highlights: ['Poet Ousha bint Khalifa room', 'Historic documents signed by women'],
@@ -2071,7 +2088,9 @@ TG.registerCountry('uae', 'en', {
         'Inside Naif police station, a small museum shows uniforms, weapons and photographs from the early days of Dubai Police.'
       ],
       history: [
-        'A guard tower was built here in 1939 on the edge of the old town. The Dubai Police force was founded in the fort in 1956.'
+        'The fort was built in 1939 on the orders of Sheikh Rashid bin Saeed Al Maktoum, on the edge of the old town. Its tower was used as a prison.',
+        'The Dubai Police force was founded in the fort on 1 June 1956 with 29 members.',
+        'In 1997 the new Naif police station was opened and part of the fort became a museum. The police still work next door.'
       ],
       religious: null,
       highlights: ['Early uniforms and weapons', 'Restored fort tower'],
@@ -2092,7 +2111,9 @@ TG.registerCountry('uae', 'en', {
         'From the water you see dhows loaded with goods for Iran and East Africa, wind towers on one side and the souks on the other.'
       ],
       history: [
-        'The Creek is the reason Dubai exists. It sheltered pearl boats and traders, and dredging in the early 1960s let bigger ships in and set off the city\'s growth.'
+        'The Creek is the reason Dubai exists. It sheltered pearl boats and traders.',
+        'Sheikh Rashid asked the British firm William Halcrow and Partners for a study and had the Creek dredged between about 1959 and 1961. Much of the money was a loan from Kuwait. Bigger ships could come in, and the city\'s growth took off.',
+        'On 23 May 1963 Al Maktoum Bridge opened as the first permanent crossing. The small abra boats still carry people from one bank to the other.'
       ],
       religious: null,
       highlights: ['AED 1 abra crossing', 'Dhow wharf in Deira', 'Sunset from the water'],
@@ -2113,7 +2134,8 @@ TG.registerCountry('uae', 'en', {
         'Rugs, coffee pots, rifles and old radios are left as they might have been in the 1960s.'
       ],
       history: [
-        'Built in 1955 as the summer retreat of Sheikh Rashid bin Saeed Al Maktoum, it was where he received visitors and talked over plans for the city.'
+        'Built in 1955 as the summer retreat of Sheikh Rashid bin Saeed Al Maktoum, it stood among date palms and the houses of fishermen. It is said to take its name from a pearl bank called Umm Al Sheif.',
+        'Here he received visitors and talked over public affairs and plans for the city. Today Dubai Culture looks after the building.'
       ],
       religious: null,
       highlights: ['Upstairs majlis', 'Garden with falaj channels'],
@@ -2134,7 +2156,8 @@ TG.registerCountry('uae', 'en', {
         'A small visitor centre shows pottery, glass and coins from the dig.'
       ],
       history: [
-        'The settlement was busy around the 9th to 11th centuries, in the Abbasid period, and was first excavated in 1969.'
+        'The settlement was busy around the 9th to 11th centuries, in the Abbasid period.',
+        'It was first excavated in 1969 by a team from the American University of Beirut. A mosque, an inn for caravans, houses and glazed pottery came to light. The work has gone on since then, and about 12 buildings are known.'
       ],
       religious: null,
       highlights: ['Foundations of an early mosque', 'Caravanserai'],
@@ -2157,7 +2180,8 @@ TG.registerCountry('uae', 'en', {
         'It is of interest mainly to people who already love archaeology.'
       ],
       history: [
-        'The site belongs to the Umm an-Nar period, about 2500–2000 BC. Excavations in the 1990s found pottery, beads and human remains.'
+        'The site belongs to the Umm an-Nar period, about 2500–2000 BC. According to Gulf News it was discovered in 1988.',
+        'In the excavation of 1994–1995 a round tomb was uncovered. It held human remains, pottery, bronze weapons and a great many beads. Other graves dug into the ground were found as well.'
       ],
       religious: null,
       highlights: ['Umm an-Nar period tomb'],
@@ -2178,7 +2202,9 @@ TG.registerCountry('uae', 'en', {
         'Friendly guided visits explain how Muslims pray and what the Five Pillars mean, followed by questions over coffee, dates and Emirati snacks.'
       ],
       history: [
-        'Sheikh Rashid bin Saeed Al Maktoum commissioned the mosque, which opened in 1979. It was the first in Dubai to welcome visitors of other faiths.'
+        'Sheikh Rashid bin Saeed Al Maktoum gave the mosque to the city. Work began in the mid-1970s, and it opened in 1979.',
+        'The building follows the Fatimid style of Egypt, with a large dome between two tall minarets. It is pictured on the 500-dirham banknote.',
+        'It was the first in Dubai to welcome visitors of other faiths. The tours are run by the Sheikh Mohammed Centre for Cultural Understanding under the motto "Open doors, open minds".'
       ],
       religious: ['An active mosque. Muslims may enter to pray at any prayer time; other visitors join the guided visit.'],
       highlights: ['Guided cultural visit', 'Fatimid-style stone carving', 'Beautifully lit at night'],
@@ -2199,7 +2225,8 @@ TG.registerCountry('uae', 'en', {
         'Most visitors admire it from outside.'
       ],
       history: [
-        'It is one of the older community mosques of Bur Dubai and recalls the long links between the Creek and the Persian coast.'
+        'The mosque was built in 1979 for the Shia community near the old Textile Souk. It is also known as the Ali ibn Abi Talib Mosque.',
+        'Its coloured tiles follow the building style of Persia and recall the long links between the Creek and the Persian coast.'
       ],
       religious: ['An active Shia mosque. The interior is for worshippers; ask politely before going in.'],
       highlights: ['Persian tilework'],
@@ -2220,7 +2247,8 @@ TG.registerCountry('uae', 'en', {
         'The Islamic centre next door runs tours, a library and lessons.'
       ],
       history: [
-        'First built in 1986, the mosque was rebuilt on a larger scale and reopened in 2011.'
+        'First built in 1986, the mosque was rebuilt on a larger scale and reopened on 29 July 2011. The businessman Khalaf Al Habtoor paid for it as a gift to the people of Dubai.',
+        'The outside follows the famous Blue Mosque in Istanbul, and the design joins Ottoman and Andalusian style. There is room for about 2,000 people. It is named after Omar ibn Al Khattab, the second caliph, who was called Al Farooq, the one who tells right from wrong.'
       ],
       religious: ['One of the largest mosques in Dubai, open for all prayers.'],
       highlights: ['Painted central dome', 'Guided tours in English and Arabic'],
@@ -2241,7 +2269,9 @@ TG.registerCountry('uae', 'en', {
         'At ground level the tower rises from a lake where the Dubai Fountain dances in the evening.'
       ],
       history: [
-        'Construction began in 2004 and the tower opened on 4 January 2010, named after Sheikh Khalifa bin Zayed. The three-winged plan was inspired by a desert flower.'
+        'Construction began in 2004 under the name Burj Dubai. The architect was Adrian Smith, and the three-winged plan was inspired by a desert flower.',
+        'More than 12,000 workers were on the site, and the work took about 22 million hours. The outside was finished in 2009.',
+        'The tower opened on 4 January 2010. It was named after Sheikh Khalifa bin Zayed, the President of the UAE at that time. Reports link the new name to financial help during the crisis. At about 828 metres it is the tallest building in the world.'
       ],
       religious: null,
       highlights: ['Outdoor deck on level 124', 'Level 148 deck', 'Light shows on the façade'],
@@ -2262,7 +2292,8 @@ TG.registerCountry('uae', 'en', {
         'You can get closer on a floating walkway or from a wooden boat on the lake.'
       ],
       history: [
-        'It opened in 2009. After five months of renovation it returned in October 2025, and new water sculptures were being added during 2026.'
+        'The fountain was designed by the Californian company WET Design, which also made the Bellagio fountains in Las Vegas. It cost about 218 million US dollars, and the first show was on 8 May 2009.',
+        'On 19 April 2025 it closed for renovation, with new tiles, lights and sound. It returned on 1 October 2025, and new water sculptures were being added during 2026.'
       ],
       religious: null,
       highlights: ['Free shows from the promenade', 'Lake boat ride', 'Floating boardwalk'],
@@ -2285,7 +2316,8 @@ TG.registerCountry('uae', 'en', {
         'Inside, visitors used to travel to an imagined 2071. New exhibitions are being built.'
       ],
       history: [
-        'Designed by Killa Design, it opened on 22 February 2022.'
+        'The building was designed by the architect Shaun Killa. It is a ring of stainless steel, 77 metres high, and covered with Arabic writing that also serves as its windows.',
+        'The opening was put off several times, also because of the pandemic. In the end it was held on 22 February 2022, a date chosen because it reads the same from both sides. Within a year more than one million people from 163 countries came.'
       ],
       religious: null,
       highlights: ['Calligraphy façade', 'Lit up after dark'],
@@ -2308,7 +2340,9 @@ TG.registerCountry('uae', 'en', {
         'While it is closed for restoration, enjoy it from the public beach at Umm Suqeim or from Souk Madinat Jumeirah.'
       ],
       history: [
-        'It opened in December 1999 and quickly became the symbol of modern Dubai.'
+        'Construction began in 1994. The design was led by the architect Tom Wright of the firm Atkins, who gave the hotel the shape of a sail.',
+        'First an island had to be made in the sea, about 280 metres from the shore. For the hotel 230 concrete piles, each 40 metres long, were driven into the sand.',
+        'It opened in December 1999 and quickly became the symbol of modern Dubai. At 321 metres it was then the tallest hotel in the world.'
       ],
       religious: null,
       highlights: ['View from Sunset Beach', 'Night lighting'],
@@ -2331,7 +2365,8 @@ TG.registerCountry('uae', 'en', {
         'It has opened and closed several times since it was built, so treat it as a bonus rather than the reason for your trip.'
       ],
       history: [
-        'It opened in October 2021, stopped in March 2022 for long works and began turning for visitors again in late 2024.'
+        'The wheel was announced in February 2013 together with the new island of Bluewaters. Work on the wheel itself began in May 2015.',
+        'It opened in October 2021. At 250 metres it was the tallest observation wheel in the world. In March 2022 it stopped for long works, and on 25 December 2024 it began turning for visitors again.'
       ],
       religious: null,
       highlights: ['View over the Marina and the Palm', 'Lit wheel at night'],
@@ -2352,7 +2387,9 @@ TG.registerCountry('uae', 'en', {
         'Small exhibitions show the fishing-village past and an imagined future.'
       ],
       history: [
-        'The design by Fernando Donis won a 2009 competition, and the Frame opened to visitors in January 2018.'
+        'The design by Fernando Donis won a 2009 competition in which 926 ideas were sent in.',
+        'The architect later went to court against the municipality, because he said he had received neither a contract nor payment. The city answered that the finished building was very different from his plan.',
+        'The Frame opened to visitors in January 2018.'
       ],
       religious: null,
       highlights: ['Glass floor at 150 metres', 'Two contrasting views'],
@@ -2373,7 +2410,9 @@ TG.registerCountry('uae', 'en', {
         'From the ground it looks like an ordinary smart district. The View, on level 52 of the Palm Tower, is where the shape appears.'
       ],
       history: [
-        'Work began in 2001 using dredged sand and rock, and the first residents moved in in 2006–2007. The View opened in 2021.'
+        'Work began in June 2001. The developer Nakheel had sand taken from the bottom of the Gulf and rock brought from the mountains, and out of them an island in the shape of a palm tree was built.',
+        'The first residents moved in in 2006–2007, and about 500 families lived here by October 2007. Atlantis, the first hotel, opened in 2008, and the monorail came a year later.',
+        'The View, high up in The Palm Tower, opened in 2021.'
       ],
       religious: null,
       highlights: ['Deck at 240 metres', 'Palm Monorail', 'Boardwalk on the crescent'],
@@ -2394,7 +2433,8 @@ TG.registerCountry('uae', 'en', {
         'Hotel guests enter the water park free; everyone else can buy a day pass.'
       ],
       history: [
-        'The resort opened in September 2008 and the water park was greatly enlarged in 2021. Its neighbour Atlantis The Royal opened in 2023.'
+        'The resort opened in September 2008 as the first hotel on Palm Jumeirah. In November a big party followed, with 100,000 fireworks, about seven times as many as at the opening of the Olympic Games in Beijing.',
+        'The water park was greatly enlarged in 2021. The neighbour, Atlantis The Royal, opened in early 2023.'
       ],
       religious: null,
       highlights: ['Over a hundred slides and attractions', 'Lost World Aquarium', 'Private beach'],
@@ -2415,7 +2455,8 @@ TG.registerCountry('uae', 'en', {
         'Dinner cruises, water taxis and the Dubai Ferry leave from here, and the beach at JBR is a short walk away.'
       ],
       history: [
-        'Until the late 1990s this was empty shore. The first towers were finished in 2003, and the twisted Cayan Tower followed in 2013.'
+        'Until the late 1990s this was empty shore. On 17 October 2000 the company Emaar held the opening ceremony of the project, a new town around a man-made canal of about 3 kilometres.',
+        'The first towers were finished in 2003. The twisted Cayan Tower followed in 2013.'
       ],
       religious: null,
       highlights: ['Marina Walk', 'Dhow and yacht cruises', 'XLine zip line over the water'],
@@ -2436,7 +2477,8 @@ TG.registerCountry('uae', 'en', {
         'Water sports, a floating play park and an outdoor cinema are all close by.'
       ],
       history: [
-        'The Jumeirah Beach Residence towers were completed in 2007, and the low-rise shopping area called The Beach opened in 2014.'
+        'The Jumeirah Beach Residence was announced in August 2002 by the company Dubai Properties. It cost about 6 billion dirhams, and the towers were completed in 2007.',
+        'The low-rise shopping area called The Beach, on the sand in front of the towers, opened in 2014.'
       ],
       religious: null,
       highlights: ['Free public beach', 'Camel rides and water sports', 'Evening street life'],
@@ -2457,7 +2499,8 @@ TG.registerCountry('uae', 'en', {
         'Madame Tussauds Dubai has more than 70 wax figures of stars from the Arab world, Bollywood, Hollywood and sport, with the mirror-filled illusion City next door.'
       ],
       history: [
-        'The island was built from 2013 and opened in stages from 2018. Madame Tussauds arrived in October 2021 as the first in the Gulf.'
+        'The island was announced in February 2013 together with the big wheel, and building began in the same year. It opened in stages from 2018.',
+        'In autumn 2021 two new attractions came: Madame Tussauds, the first in the Middle East, and the wheel Ain Dubai, which opened in October.'
       ],
       religious: null,
       highlights: ['Madame Tussauds', 'Sea-view restaurants', 'Footbridge to JBR'],
@@ -2478,7 +2521,9 @@ TG.registerCountry('uae', 'en', {
         'Terra, the Sustainability Pavilion, takes you under a forest and into the ocean to look at how we use the planet.'
       ],
       history: [
-        'Expo 2020 Dubai was held from October 2021 to March 2022. The site reopened as Expo City in October 2022 and hosted the COP28 climate conference in 2023.'
+        'Expo 2020 Dubai was held from 1 October 2021 to 31 March 2022, and more than 24 million visits were counted.',
+        'In June 2022 Sheikh Mohammed bin Rashid announced that the site would become a new city. About 80 percent of what had been built was kept. It reopened as Expo City on 1 October 2022, exactly one year after the Expo had begun.',
+        'It hosted the COP28 climate conference in 2023.'
       ],
       religious: null,
       highlights: ['Al Wasl dome and projections', 'Surreal water feature', 'Terra pavilion'],
@@ -2499,7 +2544,8 @@ TG.registerCountry('uae', 'en', {
         'The season runs from ballet and opera to comedy and Arabic music, and backstage tours are offered.'
       ],
       history: [
-        'It opened in August 2016 with a performance by Plácido Domingo.'
+        'Sheikh Mohammed bin Rashid announced the plan in March 2012. The architects of Atkins, led by Janus Rostock, gave the building the shape of a dhow, the old trading ship of the Gulf.',
+        'It opened on 31 August 2016 with a performance by Plácido Domingo. The first season also brought Bizet\'s opera The Pearl Fishers. The hall has about 2,000 seats, and it can be changed into a flat floor for other events.'
       ],
       religious: null,
       highlights: ['Dhow-shaped architecture', 'Rooftop view of the fountain'],
@@ -2520,7 +2566,8 @@ TG.registerCountry('uae', 'en', {
         'The Treasures exhibition shows rare Qur\'ans, atlases and manuscripts.'
       ],
       history: [
-        'It opened in June 2022 as one of the largest libraries in the region.'
+        'Sheikh Mohammed bin Rashid announced the library in February 2016, which was the "Year of Reading" in the UAE. The building has seven floors and the shape of an open book on a book stand.',
+        'It cost one billion dirhams and opened to the public on 16 June 2022. There are nine smaller libraries inside, each for a different subject.'
       ],
       religious: null,
       highlights: ['Treasures of the Library', 'Creek-side café and views'],
@@ -2562,7 +2609,8 @@ TG.registerCountry('uae', 'en', {
         'Wandering is free, and there is usually something new to see.'
       ],
       history: [
-        'The Alserkal family turned a marble factory site into an arts district from 2008 and doubled it in 2015.'
+        'The Alserkal family owned warehouses and a marble factory in the industrial area of Al Quoz. In 2007 Abdelmonem Alserkal decided to give some of the buildings to art galleries.',
+        'Ayyam Gallery was the first to open, in 2008. By September 2012 there were 20 art spaces, and in 2015 the district was doubled. Today there are more than 70 galleries, organisations and small businesses.'
       ],
       religious: null,
       highlights: ['Contemporary galleries', 'Cinema Akil', 'Weekend farmers\' market'],
@@ -2583,7 +2631,8 @@ TG.registerCountry('uae', 'en', {
         'There is a good library, a shop and a respected restaurant on the waterfront.'
       ],
       history: [
-        'It was opened in November 2018 by the independent organisation Art Jameel.'
+        'It was opened on 11 November 2018 by the independent organisation Art Jameel. The Art Newspaper called it the first art space of its kind in Dubai that was not set up by the government.',
+        'Serie Architects had won the design competition in 2014. They were inspired by old Arab houses with their courtyards, so each of the ten galleries has a small desert garden beside it. More than 13,000 visitors came in the first days.'
       ],
       religious: null,
       highlights: ['Changing exhibitions', 'Desert plant gardens', 'Creek-side sculpture park'],
@@ -2604,7 +2653,8 @@ TG.registerCountry('uae', 'en', {
         'It is quiet on ordinary days and packed during Dubai Design Week in November.'
       ],
       history: [
-        'The district was launched in 2013 and its first buildings opened in 2015.'
+        'The district was launched in 2013 to bring design, fashion and art companies together in one place. Its first 11 buildings opened in 2015 with a festival called Meet d3.',
+        'In the same year the city held its first Dubai Design Week.'
       ],
       religious: null,
       highlights: ['Regional fashion and furniture labels', 'Street art and installations'],
@@ -2625,7 +2675,8 @@ TG.registerCountry('uae', 'en', {
         'Inside The Green Planet, a four-storey indoor rainforest grows around a giant man-made tree, with sloths, birds, monkeys and more than 3,000 plants and animals.'
       ],
       history: [
-        'City Walk opened in stages from 2013, and The Green Planet followed in 2016.'
+        'City Walk was built by the developer Meraas and opened in stages from 2013. The second part was opened in 2016, after a tour by Sheikh Mohammed bin Rashid.',
+        'The Green Planet followed in 2016. It is a bio-dome that recreates a tropical forest with its plants and animals. The Coca-Cola Arena opened in June 2019.'
       ],
       religious: null,
       highlights: ['Indoor rainforest with sloths', 'Wall murals', 'Coca-Cola Arena concerts next door'],
@@ -2646,7 +2697,8 @@ TG.registerCountry('uae', 'en', {
         'It is a stylish and expensive place aimed at adults. Families looking for a simple beach day will be happier at Kite Beach or JBR.'
       ],
       history: [
-        'La Mer opened in 2017 as a colourful beach district. Its south end closed in 2022 for rebuilding and opened gradually as J1 Beach from October 2024.'
+        'La Mer was built by the developer Meraas and opened in October 2017 as a colourful beach district.',
+        'Its south end closed in 2022 for rebuilding. It opened gradually as J1 Beach from October 2024, with 13 restaurants and beach clubs.'
       ],
       religious: null,
       highlights: ['Beachfront restaurants', 'Sunset views'],
@@ -2667,7 +2719,9 @@ TG.registerCountry('uae', 'en', {
         'You can also stay the night, have afternoon tea or see a show in the ship\'s theatre.'
       ],
       history: [
-        'Launched by Queen Elizabeth II in 1967, the ship sailed more than five million miles before retiring to Dubai in November 2008. It opened as a hotel in 2018.'
+        'Queen Elizabeth II launched and named the ship on 20 September 1967. The first voyage, from Southampton to New York, began on 2 May 1969.',
+        'In May 1982 the ship was used in the Falklands War and carried 3,000 soldiers. In all it sailed more than five million miles.',
+        'It arrived in Dubai on 26 November 2008 to become a hotel, but the financial crisis delayed the plan for almost ten years. The hotel opened on 18 April 2018.'
       ],
       religious: null,
       highlights: ['Captain\'s bridge', '1960s design', 'Afternoon tea'],
@@ -2688,7 +2742,9 @@ TG.registerCountry('uae', 'en', {
         'It is cheap to enter, loud, colourful and loved by local families.'
       ],
       history: [
-        'It began in 1997 as a row of kiosks on the Creek and moved to its present site in 2005. Season 31 opened on 14 October 2026 and runs until May 2027.'
+        'It began as a row of kiosks on the Creek opposite the municipality. Most reports give the year 1997, some 1996.',
+        'Then it was held for five years in Oud Metha next to Wafi, and for three years at Dubai Festival City, because it kept growing. In 2005 it moved to its present site on Sheikh Mohammed bin Zayed Road.',
+        'In 2025 it celebrated its 30th season. Season 31 opened on 14 October 2026 and runs until May 2027.'
       ],
       religious: null,
       highlights: ['Country pavilions', 'Street food', 'Fireworks on selected nights', 'Carnival rides'],
@@ -2709,7 +2765,9 @@ TG.registerCountry('uae', 'en', {
         'It opens only in the cooler months.'
       ],
       history: [
-        'It opened on Valentine\'s Day 2013. Season 15 started on 8 October 2026 and is due to run until the end of May 2027.'
+        'It opened on Valentine\'s Day 2013. The idea came from the engineer Abdel Naser Rahhal and his company Akar. In the same year the garden got a Guinness record for the largest vertical garden.',
+        'In 2016 a model of an Emirates A380 aircraft followed, covered with more than 500,000 flowers and plants. It was recorded as the largest structure made of flowers.',
+        'Season 15 started on 8 October 2026 and is due to run until the end of May 2027.'
       ],
       religious: null,
       highlights: ['Emirates A380 covered in flowers', 'Heart tunnel', 'Floating lady'],
@@ -2730,7 +2788,8 @@ TG.registerCountry('uae', 'en', {
         'It is right beside the Miracle Garden and, unlike it, stays open in summer.'
       ],
       history: [
-        'It opened in 2015 as the first indoor butterfly garden in the region.'
+        'It opened in 2015 as the first indoor butterfly garden in the region. It was made by Akar, the same company that had opened the Miracle Garden next door two years before.',
+        'It is reported to have about 15,000 butterflies of 26 kinds.'
       ],
       religious: null,
       highlights: ['Walk-through domes', 'Butterfly museum'],
@@ -2772,7 +2831,9 @@ TG.registerCountry('uae', 'en', {
         'Lions, elephants, giraffes and hippos live here alongside rare Arabian animals.'
       ],
       history: [
-        'The park opened in December 2017 and took in the animals of the old Dubai Zoo in Jumeirah, which had closed that year.'
+        'The story began in Jumeirah. Otto Bulart, an engineer from Austria, built a small zoo there with the permission of Sheikh Rashid. It opened in May 1967 and was the first zoo on the Arabian Peninsula.',
+        'After fifty years it closed on 5 November 2017, and the animals moved to the new park in Al Warqa, which was built on a former rubbish dump.',
+        'The new park opened on 12 December 2017. It was closed for improvements later and opened again in October 2020.'
       ],
       religious: null,
       highlights: ['Explorer Safari Tour', 'African Village', 'Arabian desert animals'],
@@ -2793,7 +2854,8 @@ TG.registerCountry('uae', 'en', {
         'It is fully air-conditioned.'
       ],
       history: [
-        'It opened in August 2016.'
+        'The letters IMG stand for the founders, Ilyas and Mustafa Galadari. The park is part of the big Dubailand plan, which came to a stop in the property crisis of 2008.',
+        'It opened at the end of August 2016. With about 1.5 million square feet under one roof it was then called the largest indoor theme park in the world.'
       ],
       religious: null,
       highlights: ['Velociraptor coaster', 'Marvel zone', 'Dinosaur boat ride'],
@@ -2814,7 +2876,8 @@ TG.registerCountry('uae', 'en', {
         'The DreamWorks area is indoors; the big coasters are outside.'
       ],
       history: [
-        'It opened in December 2016. After a closure in 2026 it reopened in October 2026.'
+        'The park belongs to Dubai Parks and Resorts, which brought several parks together at one place. Motiongate opened on 16 December 2016 as the last of the first parks, and two days later the whole resort was officially opened. Its theme is the films of Hollywood.',
+        'In March 2026 the resort closed for more than six months. It welcomed visitors again on 7 October 2026.'
       ],
       religious: null,
       highlights: ['John Wick: Open Contract coaster', 'DreamWorks indoor zone', 'Smurfs Village'],
@@ -2835,7 +2898,8 @@ TG.registerCountry('uae', 'en', {
         'The water park next door lets children build their own raft. There is also a Legoland hotel.'
       ],
       history: [
-        'The parks opened in 2016–2017 as the first Legoland in the Middle East, and reopened on 7 October 2026 after a closure.'
+        'Legoland Dubai opened on 31 October 2016 as the first Legoland in the Middle East. It was also the first part of Dubai Parks and Resorts to open, together with the Riverland area. The water park followed.',
+        'The parks were closed from March 2026 and reopened on 7 October 2026.'
       ],
       religious: null,
       highlights: ['Miniland', 'Driving school', 'Build-a-raft river'],
@@ -2856,7 +2920,9 @@ TG.registerCountry('uae', 'en', {
         'It suits football fans and families; the rides are fewer than at Motiongate next door.'
       ],
       history: [
-        'It opened in April 2024 on the site of Bollywood Parks Dubai, which had closed in 2023.'
+        'At this place Bollywood Parks Dubai opened on 17 November 2016, a park about Indian cinema. It closed for good in 2023.',
+        'In November 2023 a new park with the Spanish football club Real Madrid was announced. It opened in April 2024.',
+        'Like its neighbours it was closed from March 2026 and reopened on 7 October 2026.'
       ],
       religious: null,
       highlights: ['Hala Madrid wooden coaster', 'Football skill zones', 'Club museum'],
@@ -2877,7 +2943,8 @@ TG.registerCountry('uae', 'en', {
         'It is smaller than Aquaventure, which means less walking and often shorter queues.'
       ],
       history: [
-        'It opened in 1999 and was the city\'s first big water park.'
+        'It opened in 1999 beside the Jumeirah Beach Hotel and was the city\'s first big water park. Most sources name August as the month.',
+        'The park tells the story of Juha, the well-known figure of Arabic folk tales, and his friend Sinbad the Sailor, who are shipwrecked together.'
       ],
       religious: null,
       highlights: ['Jumeirah Sceirah', 'Wave pool', 'Lazy river'],
@@ -2898,7 +2965,8 @@ TG.registerCountry('uae', 'en', {
         'You can see the main window from the mall for free.'
       ],
       history: [
-        'It opened with the mall in November 2008.'
+        'It opened with the mall in November 2008. The main tank holds 10 million litres of water, and a tunnel leads through it.',
+        'Its huge window was entered in the Guinness book as the largest acrylic panel in the world.'
       ],
       religious: null,
       highlights: ['48-metre tunnel', 'Penguin Cove', 'Shark dives and glass-bottom boat'],
@@ -2919,7 +2987,8 @@ TG.registerCountry('uae', 'en', {
         'The Snow Park has sledging, a chairlift ride and a daily penguin march.'
       ],
       history: [
-        'It opened in December 2005 as the first indoor ski slope in the Middle East.'
+        'Ski Dubai opened at the end of 2005 as the first indoor ski slope in the Middle East. Some sources name November, others December.',
+        'It was a project of the businessman Majid Al Futtaim, who was later called the man who brought skiing to Dubai. The snow area covers 22,500 square metres, and penguins live there too.'
       ],
       religious: null,
       highlights: ['Ski slopes and lessons', 'Penguin encounters', 'Snow Park for children'],
@@ -2960,7 +3029,8 @@ TG.registerCountry('uae', 'en', {
         'You do not have to be a diver: snorkelling and a guided walk on a shallow ledge are open to beginners.'
       ],
       history: [
-        'It opened in July 2021 and holds 14 million litres of fresh water.'
+        'It opened in July 2021. Days before, on 27 June, Guinness had named it the deepest pool for diving in the world, at just over 60 metres. The deepest one before it was in Poland, with 45 metres.',
+        'The building looks like an oyster, in memory of the pearl divers of the Emirates. It holds 14 million litres of fresh water, about as much as six Olympic pools, and a "sunken city" to explore.'
       ],
       religious: null,
       highlights: ['Sunken city', 'Beginner dives with an instructor', 'Viewing windows in the café'],
@@ -3002,7 +3072,8 @@ TG.registerCountry('uae', 'en', {
         'A tea bar projects flowers into your cup.'
       ],
       history: [
-        'It opened in The Dubai Mall in 2024 as a branch of the original museum on Jeju Island.'
+        'The idea comes from South Korea, where the company d\'strict opened the original museum on Jeju Island. The Dubai branch opened in The Dubai Mall on 19 February 2024 as the first in the Middle East.',
+        'Two of the works were made especially for Dubai. In October 2024 eight new ones were added, among them a garden about life in the UAE.'
       ],
       religious: null,
       highlights: ['Giant wave room', 'Live drawing wall for children'],
@@ -3023,7 +3094,8 @@ TG.registerCountry('uae', 'en', {
         'Kitesurfers gather at the northern end when the wind is up.'
       ],
       history: [
-        'Kitesurfers gave the beach its name, and it was developed with paths and cafés in the 2010s.'
+        'Kitesurfers gave the beach its name. In the early 2010s they came for the good wind, and paths and cafés followed.',
+        'A plan for 500 million dirhams to renew 3.1 kilometres of the shore was approved by Sheikh Hamdan bin Mohammed. Work was due to begin in early 2026, so parts may be closed.'
       ],
       religious: null,
       highlights: ['Running track', 'Water sports', 'Sunset over the sea'],
@@ -3044,7 +3116,8 @@ TG.registerCountry('uae', 'en', {
         'It is cheaper and calmer than the beaches further south.'
       ],
       history: [
-        'The municipality opened the park in 1994 between the open sea and the Mamzar lagoon.'
+        'The municipality opened the park in 1994 between the open sea and the Mamzar lagoon. It covers about 99 hectares.',
+        'The public beaches beside it are being rebuilt for 500 million dirhams. The first part, Khor Al Mamzar Beach, opened on 5 May 2026 with a floating walkway and night swimming.'
       ],
       religious: null,
       highlights: ['Sheltered swimming', 'Picnic lawns', 'Women-only days'],
@@ -3064,7 +3137,8 @@ TG.registerCountry('uae', 'en', {
         'A large lawn and lake park with jogging tracks, a skate park, barbecue areas and skyline views. The Dubai Frame and Garden Glow are inside its fence.'
       ],
       history: [
-        'It opened in 2005 on land from the old Zabeel palace area.'
+        'Sheikh Hamdan bin Rashid opened the park at the end of December 2005, on land from the old Zabeel palace area. It was called the first park in the Gulf with technology as its theme.',
+        'Many of the city\'s large celebrations have been held here, and since 2018 the Dubai Frame has stood in the park. In 2025 it turned 20.'
       ],
       religious: null,
       highlights: ['Boating lake', 'Skyline views', 'Weekend markets in winter'],
@@ -3106,7 +3180,8 @@ TG.registerCountry('uae', 'en', {
         'Aventura, a treetop zip-line park, is a favourite with older children.'
       ],
       history: [
-        'Set up in 1974, it is one of the oldest parks in the city and protects the ghaf, the national tree of the UAE.'
+        'It is one of the oldest parks in the city. Some sources say it was set up in 1974, others name 1980. The National writes that it was made as an "international village".',
+        'The park protects a natural forest of ghaf, the national tree of the UAE. It covers more than 5 square kilometres.'
       ],
       religious: null,
       highlights: ['Hiking and mountain-bike trails', 'Aventura zip lines', 'Wild gazelles and birds'],
@@ -3127,7 +3202,8 @@ TG.registerCountry('uae', 'en', {
         'The Cave of Miracles tells stories of the prophets with light and sound, and a lake in the middle recalls the parting of the sea.'
       ],
       history: [
-        'Dubai Municipality opened the park in March 2019 to present the Islamic view of plants and healing to visitors of all backgrounds.'
+        'Dubai Municipality opened the park on 29 March 2019 to present the Islamic view of plants and healing to visitors of all backgrounds. It covers about 60 hectares and cost 200 million dirhams.',
+        'In it grow plants that are named in the Holy Quran. A lake recalls the story of the Prophet Moses, for whom the sea was parted. About 100,000 people came in the first week.'
       ],
       religious: ['The displays explain verses that mention plants, fruit and the miracles of the prophets. People of all faiths are welcome.'],
       highlights: ['Glass House', 'Cave of Miracles', 'Lake and evening lights'],
@@ -3150,7 +3226,8 @@ TG.registerCountry('uae', 'en', {
         'Visitors watch from small wooden hides with telescopes.'
       ],
       history: [
-        'It has been protected since 1985 and became the first Ramsar wetland site in the UAE in 2007.'
+        'The end of the Creek, with its shallow water and mangroves, is an old resting place for birds on their long journeys. It has been protected since 1985, and a decree of 1999 made it a wildlife sanctuary.',
+        'On 29 August 2007 it became the first Ramsar wetland site in the UAE. The flamingos grew in number: in the 1990s there were only 60 to 70 in summer, and in November 2010 about 2,700 were counted.'
       ],
       religious: null,
       highlights: ['Greater flamingos', 'Bird hides'],
@@ -3171,7 +3248,8 @@ TG.registerCountry('uae', 'en', {
         'Love Lake, a few minutes away, is shaped like two joined hearts. Cyclists use the smooth track that loops through the desert.'
       ],
       history: [
-        'The lakes were dug in the desert reserve of Saih Al Salam in the 2010s and soon attracted more than a hundred species of birds.'
+        'The lakes were dug in the desert reserve of Saih Al Salam in the 2010s and soon attracted more than a hundred species of birds. Love Lake, Crescent Moon Lake and Flamingo Lake are in the area too.',
+        'Many visitors came, and some left their rubbish behind. Birds and fish died. After public concern the area became part of the new Al Marmoom reserve in January 2018.'
       ],
       religious: null,
       highlights: ['Sunrise and sunset over the water', 'Al Qudra cycle track', 'Love Lake'],
@@ -3192,7 +3270,8 @@ TG.registerCountry('uae', 'en', {
         'Licensed companies offer camel rides, dune drives and overnight camps. In season you can watch camel racing nearby.'
       ],
       history: [
-        'It was announced as a reserve in 2018. Finds at Saruq Al Hadid, inside the area, show people worked metal here 3,000 years ago.'
+        'Finds at Saruq Al Hadid, inside the area, show people worked metal here 3,000 years ago.',
+        'The reserve was announced in January 2018 by Sheikh Mohammed bin Rashid. It covers about a tenth of the land of Dubai and is described as the first reserve in the UAE without a fence. The lakes of Al Qudra belong to it.'
       ],
       religious: null,
       highlights: ['Arabian oryx', 'Camel racing at Al Marmoom track in winter', 'Stargazing'],
@@ -3213,7 +3292,8 @@ TG.registerCountry('uae', 'en', {
         'Only a few approved companies may bring visitors, on drives, camel walks and dinners under the stars.'
       ],
       history: [
-        'It was set up in 2002–2003 as the country\'s first national park, building on the reserve around Al Maha resort, where oryx were brought back to the wild.'
+        'It began with the Al Maha resort, which opened in 1999 inside a protected area of 27 square kilometres. Arabian oryx were brought back there, about 70 animals at the start.',
+        'In 2002–2003 a much larger area was made a reserve, with money from the airline Emirates and the government. The herd has since grown to more than 600.'
       ],
       religious: null,
       highlights: ['Arabian oryx herds', 'Quiet dunes', 'Traditional camp dinners'],
@@ -3234,7 +3314,8 @@ TG.registerCountry('uae', 'en', {
         'You can also walk up to viewpoints or drive on to the wooden boardwalks at Leem Lake.'
       ],
       history: [
-        'The dam was built in the 1990s to supply water and power to the area. A pumped-storage hydropower station has been added above it.'
+        'The dam was built in the 1990s to supply water and power to the area.',
+        'In 2019 the contract for a new kind of power station was given. Water is pumped up to a second reservoir in the mountains, and when electricity is needed it runs back down through a tunnel of 1.2 kilometres. The plant can give 250 megawatts, and it was almost finished in early 2025.'
       ],
       religious: null,
       highlights: ['Kayaking', 'Dam mural', 'Mountain views'],
@@ -3255,7 +3336,9 @@ TG.registerCountry('uae', 'en', {
         'Two round towers on the hills above can be reached on foot and give a fine view of the palm gardens.'
       ],
       history: [
-        'The village is thought to go back several centuries. The Juma Mosque, from 1780, is the oldest building in Hatta, and the fort was built in 1896.'
+        'The village is thought to go back several centuries. The Juma Mosque, from 1780, is the oldest building in Hatta, and the fort was built in 1896.',
+        'Two round towers stand above the village. They were built in the 1880s, when Sheikh Hasher bin Maktoum ruled.',
+        'About 30 houses of mud, stone, reeds and palm wood were restored, and the place opened as a heritage village in 2001.'
       ],
       religious: null,
       highlights: ['Hatta Fort', 'Juma Mosque of 1780', 'Two watchtowers'],
@@ -3297,7 +3380,8 @@ TG.registerCountry('uae', 'en', {
         'It is also the way in to the Burj Khalifa deck and the fountain, so nearly every visitor ends up here.'
       ],
       history: [
-        'It opened in November 2008, and the Fashion Avenue wing was doubled in 2018.'
+        'The mall was built by Emaar as part of the new town around the Burj Khalifa. It was first planned for 2006 and opened on 4 November 2008. About 600 shops were ready on the first day.',
+        'The Fashion Avenue wing was doubled in 2018. Today there are about 1,200 shops, and in June 2024 Emaar announced another expansion for 1.5 billion dirhams.'
       ],
       religious: null,
       highlights: ['Fashion Avenue', 'Dubai Dino, a 155-million-year-old diplodocus', 'Aquarium window', 'Human waterfall sculpture'],
@@ -3318,7 +3402,8 @@ TG.registerCountry('uae', 'en', {
         'It is strong on fashion, home goods and beauty, with a very large Carrefour.'
       ],
       history: [
-        'It opened in September 2005 and is being expanded with new shops and entertainment.'
+        'It opened in September 2005. The businessman Majid Al Futtaim had it built for about 3 billion dirhams. Two months later the ski slope followed.',
+        'For its 20th birthday in 2025 an expansion for 5 billion dirhams was announced, with new shops, restaurants and a place for culture.'
       ],
       religious: null,
       highlights: ['Ski Dubai', 'Fashion Dome', 'Large cinema'],
@@ -3339,7 +3424,8 @@ TG.registerCountry('uae', 'en', {
         'Prices are moderate and there are small displays about his journeys.'
       ],
       history: [
-        'It opened in 2005 and is named after Ibn Battuta, who set out from Tangier in 1325 and travelled for almost 30 years.'
+        'The mall opened in April 2005 and was built by the developer Nakheel. It is named after Ibn Battuta, who set out from Tangier in 1325 and travelled for almost 30 years.',
+        'Its six courts stand for lands on the way of his travels: China, India, Persia, Egypt, Tunisia and Andalusia. In 2016 the mall was enlarged.'
       ],
       religious: null,
       highlights: ['Persia Court dome', 'Chinese junk ship', 'Ibn Battuta exhibits'],
@@ -3360,7 +3446,8 @@ TG.registerCountry('uae', 'en', {
         'The IMAGINE show uses lasers, fountains and flames, and is free to watch from the promenade.'
       ],
       history: [
-        'The mall opened in 2007 and the IMAGINE show set two Guinness World Records in 2016.'
+        'The mall opened in 2007 as the heart of the new Festival City of the Al-Futtaim group. Later the group spent 1.5 billion dirhams on renewing it.',
+        'Part of this was the IMAGINE show. It was first seen in December 2016 with a Guinness record for the largest picture thrown on water, and in May 2017 it won another for the largest permanent projection.'
       ],
       religious: null,
       highlights: ['IMAGINE light show', 'Waterfront restaurants'],
@@ -3422,7 +3509,8 @@ TG.registerCountry('uae', 'en', {
         'Around 300 shops and restaurants, a cinema and a rooftop terrace at the centre of the Palm. The View observation deck is entered from here.'
       ],
       history: [
-        'It opened in November 2019 as Nakheel Mall and was renamed Palm Jumeirah Mall in September 2025.'
+        'It opened in November 2019 as Nakheel Mall, named after the company that had built the Palm. It has more than 350 shops and restaurants on five floors.',
+        'On 3 September 2025 Dubai Holding renamed it Palm Jumeirah Mall, when a rebuilt part was opened.'
       ],
       religious: null,
       highlights: ['Entrance to The View', 'Rooftop restaurants'],
@@ -3443,7 +3531,8 @@ TG.registerCountry('uae', 'en', {
         'Close to the airport and on the metro, it is handy for last-minute shopping.'
       ],
       history: [
-        'It opened in 1995 and shaped the mall culture that followed.'
+        'It opened on 28 November 1995 and was then the largest mall in the country. Majid Al Futtaim built it for about 300 million dirhams, and it shaped the mall culture that followed.',
+        'In 2011 it got 55 new shops, and in 2013 the middle of the mall was renewed and the way to the metro made easier. In 2025 it celebrated 30 years.'
       ],
       religious: null,
       highlights: ['Jewellery court', 'Hypermarket for dates and sweets'],
@@ -3483,7 +3572,8 @@ TG.registerCountry('uae', 'en', {
         'A mid-size mall with fashion, electronics, a cinema and a food court, right between old Bur Dubai and Karama.'
       ],
       history: [
-        'It opened in 1991 and was rebuilt and enlarged in the 2000s.'
+        'It opened in November 1991 and is one of the oldest malls in Dubai. People who knew the city at that time call it the first luxury mall.',
+        'In 2002 a big enlargement for 500 million dirhams was announced. Another rebuilding followed from 2011, and the renewed part opened in August 2014.'
       ],
       religious: null,
       highlights: ['Direct metro access', 'Carrefour and cinema'],
@@ -3504,7 +3594,8 @@ TG.registerCountry('uae', 'en', {
         'Under it, Khan Murjan recreates a covered market with crafts from across the Arab world around an open-air restaurant.'
       ],
       history: [
-        'The complex opened in 1991. Khan Murjan was modelled on a 14th-century market building in Baghdad.'
+        'The complex opened in 1991 and was one of the first malls in Dubai. Its pyramids, sphinxes and an obelisk recall ancient Egypt, and even the hotels follow this theme.',
+        'Khan Murjan, the market below the mall, was modelled on a 14th-century market building in Baghdad.'
       ],
       religious: null,
       highlights: ['Khan Murjan Souk', 'AYA Universe', 'Stained-glass pyramids'],
@@ -3545,7 +3636,8 @@ TG.registerCountry('uae', 'en', {
         'Dragon Mart 2 next door is a more normal mall with restaurants.'
       ],
       history: [
-        'The first building opened in 2004, 1.2 km long and curved like a dragon. Dragon Mart 2 followed in 2015.'
+        'The first building opened in 2004, 1.2 km long and curved like a dragon. Nakheel built it together with the Chinese company Chinamex.',
+        'It did so well that a second building was put up beside it. Dragon Mart 2 followed in 2015.'
       ],
       religious: null,
       highlights: ['Home goods and gadgets', 'Chinese food'],
@@ -3627,7 +3719,8 @@ TG.registerCountry('uae', 'en', {
         'Purity is checked by the government, and prices follow the daily gold rate plus a charge for the work.'
       ],
       history: [
-        'Traders from India and Iran set up shops here in the early 20th century, and the souk grew quickly after the 1940s.'
+        'Little was written down about the early years of the market. Traders from India and Iran set up shops here in the early 20th century, when their ships stopped at the Creek on the way between the Gulf and India.',
+        'In the 1930s the pearl trade broke down because of cultured pearls from Japan, and gold took on a bigger role. By the 1940s people spoke of the Gold Souk, and free trade then brought more and more dealers.'
       ],
       religious: null,
       highlights: ['Najmat Taiba, the giant ring', 'Bridal jewellery', 'Nearby Perfume and Spice souks'],
@@ -3647,7 +3740,8 @@ TG.registerCountry('uae', 'en', {
         'Narrow lanes beside the Creek smell of cardamom, rose petals, frankincense and Iranian saffron. Shopkeepers are happy to explain what everything is for.'
       ],
       history: [
-        'The market grew up beside the wharves where dhows brought spices from India, Iran and East Africa.'
+        'The market grew up beside the wharves where dhows brought spices from India, Iran and East Africa. One newspaper account puts its beginnings in the 1850s.',
+        'It long stayed small. A trader who came in 1967 remembers only six shops for herbs and spices. In the 1970s the number of shops grew. Most of the traders came from Iran, drawn by low customs duties.'
       ],
       religious: null,
       highlights: ['Saffron and dried rosebuds', 'Frankincense and burners'],
@@ -3688,7 +3782,8 @@ TG.registerCountry('uae', 'en', {
         'Tailors nearby can copy a shirt or dress in a day or two.'
       ],
       history: [
-        'This side of the Creek was the centre of the Indian merchant community from the 19th century.'
+        'This side of the Creek was the centre of the Indian merchant community from the 19th century. Gulf News describes the Souq Baniyan here as about 200 years old. Its name comes from the word for the Indian traders.',
+        'The market linked buyers in the Gulf with the cloth makers of South Asia.'
       ],
       religious: null,
       highlights: ['Fabrics and pashminas', 'Tailors', 'Abra station at the end of the street'],
@@ -3749,7 +3844,8 @@ TG.registerCountry('uae', 'en', {
         'The view of the Burj Al Arab from its bridges is one of the most photographed in the city.'
       ],
       history: [
-        'The Madinat Jumeirah resort opened in 2004.'
+        'The Madinat Jumeirah resort was officially opened in October 2004. It looks like an old Arabian trading town with canals, but everything was newly built, the souk too.',
+        'The resort grew step by step. Its last part, the hotel Jumeirah Al Naseem, opened on 1 December 2016.'
       ],
       religious: null,
       highlights: ['Canal-side dining', 'Theatre of Digital Art', 'Abra ride on the canals'],
@@ -3770,7 +3866,8 @@ TG.registerCountry('uae', 'en', {
         'It is a lovely evening walk with boats passing by.'
       ],
       history: [
-        'It opened in 2017 on the historic shoreline where pearl divers once came ashore. The buildings are new.'
+        'Al Seef was built by the developer Meraas along 1.8 kilometres of the Creek. It opened in 2017 on the historic shoreline where pearl divers once came ashore.',
+        'The buildings are new. One part follows the old souks that lined the Creek in the 1950s, when it was the centre of trade and fishing. The other part is modern.'
       ],
       religious: null,
       highlights: ['Creek-side cafés', 'Floating market boats', 'Traditional-style lanes'],
@@ -3791,7 +3888,8 @@ TG.registerCountry('uae', 'en', {
         'The streets around it have some of the best Indian, Pakistani and Filipino restaurants in Dubai.'
       ],
       history: [
-        'Karama was built in the 1970s for the workers and families who were building the modern city.'
+        'Karama was built in the 1970s for the workers and families who were building the modern city. In 1978 Sheikh Rashid had a large housing estate put up for people with small incomes.',
+        'Low rents drew many families from South Asia, who stayed for decades. Many of the old buildings have since been replaced, but the market is still known for low prices.'
       ],
       religious: null,
       highlights: ['Souvenirs', 'Wall murals', 'South Indian breakfasts'],
@@ -3812,7 +3910,8 @@ TG.registerCountry('uae', 'en', {
         'Choose your fish and have it cleaned and grilled on the spot.'
       ],
       history: [
-        'It opened in 2017 and took over from the fish market beside the Gold Souk.'
+        'Its forerunner was the Deira Fish Market, which was set up in 1958 a few steps from the Creek. For decades it was the main place to buy fresh fish in Dubai.',
+        'In 2017 the company Ithra Dubai moved the traders to a new building on the Deira Corniche. The old market closed for good.'
       ],
       religious: null,
       highlights: ['Cooked-to-order seafood', 'Dates and spices'],
@@ -3832,7 +3931,8 @@ TG.registerCountry('uae', 'en', {
         'Local farmers, small brands, food stalls, a petting corner and live music on the lawns of the Police Academy park.'
       ],
       history: [
-        'It started as a small organic vegetable stall around 2011 and is now the best-known outdoor market in the city.'
+        'It started as a small organic vegetable stall around 2011. Becky Balderstone, who had moved here from Britain, saw that fresh food from local farms was hard to find.',
+        'At first the market was held in different places from week to week. In 2018 it got a permanent home in the new Dubai Police Academy Park. In October 2026 it began its 15th season.'
       ],
       religious: null,
       highlights: ['UAE-grown vegetables and honey', 'Handmade gifts', 'Children\'s activities'],

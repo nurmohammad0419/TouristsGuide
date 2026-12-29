@@ -7800,5 +7800,776 @@
    "The National",
    "Google Arts & Culture: Castles and Towers in Al Dhafra"
   ]
+ },
+ "al-fahidi-fort-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Khaleej Times",
+   "Gulf News",
+   "Euronews"
+  ]
+ },
+ "al-fahidi-historical-neighbourhood": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Al Bastakiya",
+   "Lonely Planet",
+   "Google Arts & Culture",
+   "Yahoo"
+  ]
+ },
+ "al-shindagha-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Google Arts & Culture: Al Shindagha Historical District",
+   "The National",
+   "Wikipedia: Al Shindagha"
+  ]
+ },
+ "saeed-al-maktoum-house": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Google Arts & Culture",
+   "Wikipedia: Sheikh Saeed House",
+   "The National"
+  ]
+ },
+ "saruq-al-hadid-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Dubai Culture",
+   "Wikipedia: Saruq Al Hadid",
+   "Gulf News",
+   "Khaleej Times"
+  ]
+ },
+ "etihad-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Google Arts & Culture: The Union House",
+   "Wikipedia: Etihad Museum",
+   "Gulf News",
+   "The National"
+  ]
+ },
+ "al-ahmadiya-school-heritage-house": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Al Ahmadiya School",
+   "Gulf News",
+   "The National",
+   "Lonely Planet"
+  ]
+ },
+ "womens-museum-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Bayut",
+   "Lonely Planet",
+   "The National",
+   "Audiala"
+  ]
+ },
+ "naif-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Khaleej Times",
+   "Dubai Media Office",
+   "The National"
+  ]
+ },
+ "dubai-creek-abra": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National: Dubai Creek, the making of Sheikh Rashid's first mega-project",
+   "Gulf News",
+   "Wikipedia: Dubai Creek"
+  ]
+ },
+ "majlis-umm-al-sheif": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Majlis Ghorfat Umm Al Sheif",
+   "Google Arts & Culture",
+   "Dubai Culture"
+  ]
+ },
+ "jumeirah-archaeological-site": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Jumeirah Archaeological Site",
+   "Gulf News",
+   "The National",
+   "Khaleej Times"
+  ]
+ },
+ "al-sufouh-archaeological-site": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Dubai Culture",
+   "Wikipedia: Al Sufouh Archaeological Site",
+   "Gulf News"
+  ]
+ },
+ "jumeirah-mosque": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Jumeirah Mosque",
+   "Google Arts & Culture",
+   "The National",
+   "Mosqpedia"
+  ]
+ },
+ "hatta-heritage-village": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Hatta Heritage Village",
+   "Khaleej Times",
+   "Lonely Planet",
+   "Dubai Media Office"
+  ]
+ },
+ "burj-khalifa": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Burj Khalifa",
+   "The National",
+   "Institution of Civil Engineers",
+   "Arabian Business"
+  ]
+ },
+ "dubai-fountain": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "The National",
+   "Wikipedia: Dubai Fountain"
+  ]
+ },
+ "museum-of-the-future": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Museum of the Future",
+   "Dubai Media Office",
+   "CNN",
+   "The National"
+  ]
+ },
+ "burj-al-arab": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Burj Al Arab",
+   "Designing Buildings",
+   "The National",
+   "Gulf News"
+  ]
+ },
+ "ain-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Ain Dubai",
+   "The National",
+   "Gulf Business",
+   "Gulf News"
+  ]
+ },
+ "dubai-frame": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Frame",
+   "Gulf Business",
+   "Arab Gulf States Institute",
+   "Sotheby's Realty Journal"
+  ]
+ },
+ "palm-jumeirah-the-view": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Wikipedia: Palm Jumeirah",
+   "Gulf News",
+   "MEED"
+  ]
+ },
+ "atlantis-aquaventure": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Wikipedia: Atlantis, The Palm",
+   "Wikiwand: Atlantis, The Palm"
+  ]
+ },
+ "dubai-marina": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Wikipedia: Dubai Marina",
+   "Property Finder",
+   "Rough Guides"
+  ]
+ },
+ "jbr-the-walk": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Marina",
+   "Khaleej Times",
+   "Property Finder"
+  ]
+ },
+ "bluewaters-island": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Bluewaters Island",
+   "Wikipedia: Ain Dubai",
+   "Property Finder"
+  ]
+ },
+ "expo-city-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Dubai Media Office",
+   "Expo City Dubai",
+   "Monocle",
+   "Bayut"
+  ]
+ },
+ "alserkal-avenue": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Google Arts & Culture",
+   "Dubai Culture",
+   "The National",
+   "Galerie Magazine"
+  ]
+ },
+ "queen-elizabeth-2-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Queen Elizabeth 2",
+   "Khaleej Times",
+   "Royal Museums Greenwich",
+   "NBC News",
+   "The National"
+  ]
+ },
+ "global-village-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Gulf News",
+   "The National",
+   "Wikipedia: Global Village (Dubai)"
+  ]
+ },
+ "gold-souk-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Wikipedia: Dubai Gold Souk",
+   "Finshots",
+   "VoiceMap"
+  ]
+ },
+ "coffee-museum-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "South China Morning Post",
+   "The National",
+   "Google Arts & Culture",
+   "Wikipedia: Dubai Coffee Museum"
+  ]
+ },
+ "coins-museum-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "The National"
+  ]
+ },
+ "crossroads-of-civilizations-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "The National",
+   "Lonely Planet",
+   "Property Finder"
+  ]
+ },
+ "iranian-mosque-bur-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Iranian Mosque, Bur Dubai",
+   "Afar",
+   "GPSmyCity"
+  ]
+ },
+ "al-farooq-mosque-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Al Farooq Omar Bin Al Khattab Mosque",
+   "Khaleej Times",
+   "The National",
+   "Al Farooq Centre"
+  ]
+ },
+ "dubai-opera": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Google Arts & Culture",
+   "Gulf News",
+   "Euronews",
+   "Wikipedia: Dubai Opera"
+  ]
+ },
+ "mohammed-bin-rashid-library": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Mohammed Bin Rashid Library",
+   "The National",
+   "Dubai Media Office"
+  ]
+ },
+ "jameel-arts-centre": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Art Jameel",
+   "Dezeen",
+   "The Art Newspaper",
+   "ArchDaily"
+  ]
+ },
+ "dubai-design-district": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Design District",
+   "Wallpaper",
+   "Gulf News",
+   "TECOM Group"
+  ]
+ },
+ "city-walk-green-planet": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Trade Arabia",
+   "The National",
+   "Wikipedia: City Walk, Dubai"
+  ]
+ },
+ "j1-beach-la-mer": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Gulf Business",
+   "Khaleej Times",
+   "Gulf News"
+  ]
+ },
+ "dubai-miracle-garden": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Miracle Garden",
+   "CNN",
+   "Gulf News",
+   "The National"
+  ]
+ },
+ "dubai-butterfly-garden": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Miracle Garden",
+   "Gulf News"
+  ]
+ },
+ "dubai-safari-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Zoo",
+   "Gulf News: Timeline of Dubai Zoo",
+   "Gulf Business",
+   "Blooloop"
+  ]
+ },
+ "img-worlds-of-adventure": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Zawya",
+   "Wikipedia: IMG Worlds of Adventure",
+   "Trade Arabia",
+   "Blooloop"
+  ]
+ },
+ "motiongate-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Parks and Resorts",
+   "The National",
+   "Khaleej Times"
+  ]
+ },
+ "legoland-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Parks and Resorts",
+   "The National"
+  ]
+ },
+ "real-madrid-world": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Theme Park Insider",
+   "Wikipedia: Dubai Parks and Resorts",
+   "Coasterpedia",
+   "The National"
+  ]
+ },
+ "wild-wadi-waterpark": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Jumeirah",
+   "Coasterpedia",
+   "Park World",
+   "Wikipedia: Wild Wadi Water Park"
+  ]
+ },
+ "dubai-mall": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Mall",
+   "The National",
+   "Zawya",
+   "CNN"
+  ]
+ },
+ "dubai-aquarium-underwater-zoo": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dubai Mall",
+   "Blooloop",
+   "Zawya"
+  ]
+ },
+ "mall-of-the-emirates": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Wikipedia: Mall of the Emirates",
+   "Khaleej Times",
+   "Yahoo"
+  ]
+ },
+ "ski-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Ski Dubai",
+   "The National",
+   "Zawya"
+  ]
+ },
+ "ibn-battuta-mall": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Wikipedia: Ibn Battuta Mall",
+   "Nakheel"
+  ]
+ },
+ "dragon-mart": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dragon Mart",
+   "Malls.com"
+  ]
+ },
+ "city-centre-deira": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Gulf News",
+   "Gulf Business"
+  ]
+ },
+ "deep-dive-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "NPR",
+   "Euronews",
+   "CNBC",
+   "Khaleej Times"
+  ]
+ },
+ "dubai-festival-city-mall": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Guinness World Records",
+   "Al-Futtaim",
+   "Blooloop",
+   "Panasonic"
+  ]
+ },
+ "ras-al-khor-wildlife-sanctuary": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Ramsar Sites Information Service",
+   "Gulf News",
+   "Khaleej Times",
+   "BirdLife International"
+  ]
+ },
+ "al-qudra-lakes": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Wikipedia: Al Marmoom Desert Conservation Reserve",
+   "Emirates 24/7"
+  ]
+ },
+ "al-marmoom-reserve": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Al Marmoom Desert Conservation Reserve",
+   "Gulf News",
+   "Dubai Media Office"
+  ]
+ },
+ "dubai-desert-conservation-reserve": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "CNN",
+   "Emirates",
+   "Wikipedia: Dubai Desert Conservation Reserve",
+   "Gulf News"
+  ]
+ },
+ "hatta-dam": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "DEWA",
+   "Dubai Media Office",
+   "Power Technology",
+   "Gulf Business"
+  ]
+ },
+ "quranic-park-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "WAM",
+   "Gulf News",
+   "Dubai Municipality",
+   "Dawn"
+  ]
+ },
+ "al-seef-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Al Seef",
+   "Gulf News",
+   "Property Finder"
+  ]
+ },
+ "deira-waterfront-market": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Waterfront Market",
+   "Wikipedia: Waterfront Market",
+   "Trade Arabia",
+   "Gulf News"
+  ]
+ },
+ "karama-market": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Jadaliyya",
+   "Wikipedia: Al Karama, Dubai",
+   "Khaleej Times"
+  ]
+ },
+ "textile-souk-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News: Souq Baniyan",
+   "Wikipedia: Dubai Textile Souk",
+   "Rough Guides",
+   "Insight Guides"
+  ]
+ },
+ "spice-souk-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Gulf News",
+   "The National",
+   "Wikipedia: Dubai Spice Souk"
+  ]
+ },
+ "ripe-market-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Khaleej Times",
+   "The National",
+   "Wamda"
+  ]
+ },
+ "wafi-city": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Wafi Mall",
+   "Wikipedia: Wafi City",
+   "Khaleej Times"
+  ]
+ },
+ "burjuman": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: BurJuman",
+   "Khaleej Times",
+   "Middle East Construction News",
+   "Gulf News"
+  ]
+ },
+ "zabeel-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Gulf News",
+   "Wikipedia: Zabeel Park"
+  ]
+ },
+ "mushrif-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Lonely Planet",
+   "Visit Dubai",
+   "The National",
+   "Key Biodiversity Areas"
+  ]
+ },
+ "souk-madinat-jumeirah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Emirates: The Building of Madinat Jumeirah",
+   "The National",
+   "Hospitality Net"
+  ]
+ },
+ "palm-jumeirah-mall": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Dubai Media Office",
+   "Gulf News",
+   "The National",
+   "Khaleej Times"
+  ]
+ },
+ "arte-museum-dubai": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Ticket Fairy",
+   "My Modern Met",
+   "Property Finder",
+   "Arte Museum Dubai"
+  ]
+ },
+ "al-mamzar-beach-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Dubai Municipality",
+   "Dubai Media Office",
+   "Gulf News",
+   "The National"
+  ]
+ },
+ "kite-beach": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Bayut",
+   "Gulf News",
+   "Connecting Travel",
+   "Emirates"
+  ]
  }
 }
