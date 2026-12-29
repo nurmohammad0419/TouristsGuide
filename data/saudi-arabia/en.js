@@ -478,6 +478,27 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Modest clothing, comfortable shoes for the hill.', tips: ['Many hotels offer combined "ziyarat" tours: Uhud, Quba and the Seven Mosques.', 'Bring water and a hat — little shade on the hill.']
     },
     {
+      id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
+      region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
+      coords: [24.52374, 39.61817],
+      tagline: 'A terrace high on Mount Uhud with all of Madinah below.',
+      overview: [
+        'The Uhud Eye is a stone and wood viewing terrace high on Mount Uhud. On a clear day you can see Madinah spread out below, with the Prophet\'s Mosque in the middle, and after sunset the city lights.',
+        'Shared GMC cars carry visitors up from the foot of the mountain. Visitors say there is a café with seating at the top, and a restaurant with a small menu.'
+      ],
+      history: [
+        'The Battle of Uhud was fought at the foot of this mountain in 3 AH, in March 625. The martyrs\' cemetery and the Archers\' Hill are down in the valley, not at this terrace.',
+        'Madinah\'s official visitor site lists the Mount Uhud Experience from 1 October 2025. We found no opening date for the terrace itself.'
+      ],
+      religious: ['The Prophet Muhammad ﷺ said that Uhud is a mountain that loves us and we love it. Going up to the terrace is a sightseeing trip, not a rite of Umrah or Hajj.'],
+      highlights: ['View over Madinah and the Prophet\'s Mosque', 'Ride up the mountain by GMC', 'Sunset and city lights', 'Café and restaurant at the top'],
+      hours: { summary: 'Listed as 7 am – midnight', details: [], note: 'These hours are for the Mount Uhud Experience on Madinah\'s visitor site. Another listing gives 9 am – 6:30 pm, so ask before you go.' },
+      tickets: { required: 'partial', price: 'Shared GMC ride about SAR 35–50 per person, as visitors reported in 2026', how: ['Buy the ride at the base of the mountain or on Webook. The restaurant is paid separately.'], links: [{ label: 'Webook – tickets', url: 'https://webook.com' }] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz International (MED)', road: 'Go to the GMC boarding point at the foot of Mount Uhud, about 10 to 15 minutes by car from the Prophet\'s Mosque. The pin marks the terrace at the top.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'Late afternoon to sunset, October – March', duration: '1–2 hours', dress: 'Modest clothes and shoes with a good grip.',
+      tips: ['Ask how long the car waits at the top. One visitor was given about 30 minutes.', 'You can also hike up, but the path is steep and rocky. One visitor needed about 50 minutes. Do not go alone or in the heat.']
+    },
+    {
       id: 'hegra', name: 'Hegra (Al-Hijr / Mada\'in Salih)', nativeName: 'الحِجر (مدائن صالح)',
       region: 'madinah', city: 'AlUla', categories: ['archaeology', 'heritage'], unesco: true, featured: true,
       coords: [26.7920, 37.9530], wiki: 'https://en.wikipedia.org/wiki/Hegra_(Mada%27in_Salih)',
@@ -4972,6 +4993,27 @@ TG.registerCountry('saudi-arabia', 'en', {
       gettingThere: { airport: 'Prince Mohammad bin Abdulaziz International (MED)', road: 'King Abdullah Branch Road, northern Madinah, near Al Noor Mall.', transport: 'Taxi or ride-hailing.' },
       bestTime: 'After sunset, all year', duration: '1–2 hours', dress: 'Modest clothes.',
       tips: ['You may not bring food and drinks from outside.', 'It gets crowded at weekends, so come early in the evening.']
+    },
+    {
+      id: 'qisat-almkan', name: 'Qisat Almkan VR Experience', nativeName: 'قصة المكان',
+      region: 'madinah', city: 'Madinah', categories: ['modern', 'heritage'],
+      coords: [24.48494, 39.57981],
+      tagline: 'Early Islamic history told through a virtual reality headset in Madinah.',
+      overview: [
+        'Qisat Almkan means Story of the Place. You sit in a moving chair or put on a virtual reality headset, and the scene around you changes to Arabia of more than 1,400 years ago.',
+        'The shows cover events such as the birth and mission of the Prophet Muhammad ﷺ, the Hijrah, the Night Journey and the story of the Prophet\'s Mosque, and stories of the prophets Ibrahim, Musa and Isa. One show lasts about 10 to 15 minutes, and many languages are offered.',
+        'There are several branches in Madinah, among them Al-Qiblatayn, Al-Mughaisilah and the Old Souq, and one in the departure areas of Madinah airport.'
+      ],
+      history: [
+        'The Saudi Press Agency wrote about Qisat Almkan in 2020 as a cinema museum that tells the story of Madinah. We found no exact opening date.'
+      ],
+      religious: ['This is a modern show made for learning. It is not a religious site, and a visit is not part of Umrah or Hajj.'],
+      highlights: ['Virtual reality show about the Hijrah', 'Moving interactive chair', 'Many languages for visitors', 'Suitable for families'],
+      hours: { summary: 'Different at each branch; mostly evenings', details: [], note: 'Sources give different hours, from 5 pm or 6 pm until after midnight up to all day. Check the time when you book.' },
+      tickets: { required: 'partial', price: 'From about SAR 30 for the headset; the interactive chair costs more, about SAR 59 (2026)', how: ['Book online for the branch you want, for example on Tktah.'], links: [{ label: 'Tktah – Al-Qiblatayn branch', url: 'https://www.tktah.com/activity/story-of-the-place-vr-experience-al-qiblatayn-branch' }] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz International (MED)', road: 'The pin marks the branch near Al-Qiblatayn Mosque.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'Evenings', duration: '30 minutes', dress: 'Modest clothes.',
+      tips: ['The show can feel very real. If headsets make you dizzy, or you are travelling with small children, tell the staff first.']
     },
     {
       id: 'king-fahd-central-park', name: 'King Fahd Central Park, Madinah', nativeName: 'حديقة الملك فهد المركزية',
@@ -15174,6 +15216,28 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'King Fahd International (DMM)', road: 'Central Dammam seafront.', transport: 'Taxi.' },
       bestTime: 'October – April evenings', duration: '2 hours', dress: 'Casual modest.', tips: ['Weekend evenings are lively with families.']
+    },
+    {
+      id: 'khor-dammam', name: 'Khor Dammam (Dammam Creek)', nativeName: 'خور الدمام',
+      region: 'eastern', city: 'Dammam', categories: ['coast', 'modern'], approx: true,
+      coords: [26.45367, 50.13225],
+      tagline: 'Dammam\'s new creekside walk with sand, shade and blue turtles.',
+      overview: [
+        'Khor Dammam is a new seafront on the eastern side of the Dammam corniche. The first part is 1.2 km long and covers more than 60,000 square metres.',
+        'It has walking paths, benches, curved white shades, trees, interactive games and a sandy beach. Blue turtle sculptures sit along the path.'
+      ],
+      history: [
+        'The Eastern Province Municipality awarded the project in November 2024, and announced the start of work in October 2025.',
+        'In late November 2026 the municipality said the first part was in its final works, the fences were coming down and many people were already visiting. We found no date for the official opening.',
+        'The second part is planned to be 4.8 km long, with a mangrove area, a boat marina, restaurants and cafés, and more beach.'
+      ],
+      religious: null,
+      highlights: ['Creekside walking path', 'Blue turtle sculptures', 'Sandy beach', 'Interactive games for children'],
+      hours: { summary: 'Open seafront; no official hours found', details: [], note: 'Work may still be going on in some parts.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'King Fahd International (DMM)', road: 'Along King Abdullah Road on the eastern beach side of Dammam. The pin is approximate.', transport: 'Car or taxi.' },
+      bestTime: 'October – April evenings', duration: '1–2 hours', dress: 'Casual modest.',
+      tips: ['We found no information about lifeguards, so do not count on swimming here.']
     },
     {
       id: 'yellow-lake', name: 'Yellow Lake (Al-Asfar), Al-Ahsa', nativeName: 'بحيرة الأصفر',

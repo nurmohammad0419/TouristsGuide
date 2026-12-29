@@ -6311,5 +6311,29 @@
    "Tafaseel Events (details.sa): Al Shubaily Winter, Al Khobar 2026-2027",
    "Saudi Guide: Al Shubaily Grand Mall Winter"
   ]
+ },
+ "uhud-eye": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Al Munawarah (almunawarah.sa): Mount Uhud Experience",
+   "Wanderlog: Jabal Uhud Viewpoint, visitor reviews 2026"
+  ]
+ },
+ "qisat-almkan": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Saudi Press Agency: Qisat Almkan, a cinema museum",
+   "Tktah: Qisat Almkan, Al-Qiblatayn branch",
+   "Middle East Online: Madinah tells its history with technology, 5 September 2026",
+   "Madinah airport: Qisat Almakan"
+  ]
+ },
+ "khor-dammam": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Annahar: Khor Dammam, 30 November 2026",
+   "Jehat News: Khor Dammam project awarded, 20 November 2024",
+   "Alhqyq: work starts on Khor Dammam, 13 October 2025"
+  ]
  }
 }
