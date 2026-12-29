@@ -13,7 +13,7 @@ FLAG = (0, 108, 53)          # Saudi flag green #006C35: filled chips and button
 ACCENT = (56, 196, 112)      # the same green, lighter: words, lines and pins on the dark background
 GREEN = (0, 145, 72); RED = (214, 88, 64); AMBER = (232, 140, 40)
 
-import sound
+import progress, sound
 VOICES = list(sound.VOICES) + list(sound.ALIASES)   # accepted --voice values (old Piper names map to Kokoro voices)
 
 # ---------- fonts ----------
@@ -137,6 +137,7 @@ def synth(out_dir, key, sentences, voice, speed):
         if not ((out_dir / f).exists() and stamp.exists() and stamp.read_text() == want):
             sf.write(str(out_dir / f), sound.tts(txt, voice, speed), sound.SR, subtype='PCM_16')
             stamp.write_text(want)
+        progress.tick('voice')
         w = wave.open(str(out_dir / f)); seg.append([f, w.getnframes() / w.getframerate(), txt])
     return seg
 
@@ -171,9 +172,9 @@ def encode(frame_fn, size, total, wav, out, label=''):
                            '-i', str(wav), '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-maxrate', '10M', '-bufsize', '20M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
                            '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', str(out)], stdin=subprocess.PIPE)
-    n = int(total * FPS)
+    n = int(total * FPS); progress.begin('draw', label, n)
     for i in range(n):
-        ff.stdin.write(frame_fn(i / FPS).tobytes())
+        ff.stdin.write(frame_fn(i / FPS).tobytes()); progress.tick('draw', label)
         if i % 480 == 0: print(f'{label} {i}/{n}', flush=True)
     ff.stdin.close(); ff.wait()
     if ff.returncode: raise SystemExit('ffmpeg failed')

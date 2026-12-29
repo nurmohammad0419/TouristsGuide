@@ -100,6 +100,21 @@ function status(issue, comments) {
   return "idle";
 }
 
+// how far a running video is: the bot keeps it, as JSON, in its last comment
+function progressOf(comments) {
+  const last = comments.filter(isBot).pop();
+  if (!last || !last.body.startsWith("⏳")) return null;
+  const out = { began: last.created_at, at: last.updated_at };
+  try {
+    const p = JSON.parse((last.body.match(/<!-- progress (\{.*?\}) -->/) || [])[1]);
+    if (Number.isFinite(p.pct)) out.pct = Math.max(0, Math.min(99, p.pct));
+    if (/^(prep|voice|draw|send)$/.test(p.stage)) out.stage = p.stage;
+    if (Number.isFinite(p.eta)) out.eta = p.eta;
+    if (p.parts && typeof p.parts === "object") out.parts = Object.fromEntries(["wide", "short"].filter((k) => Number.isFinite(p.parts[k])).map((k) => [k, p.parts[k]]));
+  } catch {}
+  return out;
+}
+
 async function jobs(env) {
   const [issues, comments] = await Promise.all([
     ghJson(env, "/issues?state=all&per_page=40&sort=created&direction=desc"),
@@ -114,6 +129,7 @@ async function jobs(env) {
     n: i.number, title: titleOf(i), created: i.created_at,
     kind: field(i.body, "job") || "spot",
     status: status(i, byIssue[i.number] || []),
+    progress: progressOf(byIssue[i.number] || []),
   }));
 }
 
@@ -146,7 +162,7 @@ async function job(env, n) {
   for (const c of comments.filter((c) => !isBot(c))) for (const k of Object.keys(settings)) settings[k] = field(c.body, k) || settings[k];
   const up = UPLOAD_TAG.test(settings.media) && releases.find((r) => r.tag_name === settings.media);
   return {
-    n, title: titleOf(issue), uploads: up ? up.assets.map((a) => a.name).sort() : [], status: status(issue, comments), made: rel ? rel.created_at : null, files, settings,
+    n, title: titleOf(issue), uploads: up ? up.assets.map((a) => a.name).sort() : [], status: status(issue, comments), progress: progressOf(comments), made: rel ? rel.created_at : null, files, settings,
     script: Array.isArray(script) ? script : null,
     youtube: yt && { title: String(yt.title || ""), shorts_title: String(yt.shorts_title || ""), description: String(yt.description || ""),
       shorts_description: String(yt.shorts_description || ""), tags: String(yt.tags || "") },

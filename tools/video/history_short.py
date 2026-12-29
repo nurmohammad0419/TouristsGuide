@@ -470,7 +470,7 @@ if A.still is not None:
     sys.exit()
 
 # ---------- render: one file per scene, then join ----------
-parts = []
+parts = []; common.progress.begin('draw', A.layout, sum(int(round(s * FPS)) for _, s in SC))
 for k, s in SC:
     tmp = WORK / f'part_{k}.tmp.mp4'; fin = WORK / f'part_{k}.mp4'
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
@@ -478,7 +478,7 @@ for k, s in SC:
                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-maxrate', '10M', '-bufsize', '20M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', str(tmp)], stdin=subprocess.PIPE)
     n = int(round(s * FPS))
     for i in range(n):
-        t = i / FPS; ff.stdin.write(frame(k, t, s, START[k] + t).tobytes())
+        t = i / FPS; ff.stdin.write(frame(k, t, s, START[k] + t).tobytes()); common.progress.tick('draw')
     ff.stdin.close(); ff.wait()
     if ff.returncode: raise SystemExit('ffmpeg failed on ' + k)
     os.replace(tmp, fin); parts.append(fin); print('scene', k, flush=True)

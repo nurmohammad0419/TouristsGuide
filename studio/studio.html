@@ -63,6 +63,9 @@ input[type=text],input[type=password],input[type=search],select,textarea{width:1
 .stats a{padding:12px 4px;text-align:center;text-decoration:none;color:var(--mut);font-size:13px}.stats b{display:block;font-size:24px;color:var(--ink);line-height:1.2}.stats a+a{border-left:1px solid var(--line)}
 .live{display:block;text-decoration:none;color:inherit}
 .bar{height:8px;border-radius:99px;background:var(--soft);overflow:hidden;margin:12px 0 8px}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+.stg{list-style:none;margin:12px 0 0;padding:0;font-size:14px;color:var(--mut)}.stg li{display:flex;gap:10px;align-items:center;padding:5px 0;margin:0}.stg li::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;font-size:11px;font-weight:700}
+.stg .ok1::before{content:"✓";background:var(--greenbg);color:var(--green);border-color:transparent}.stg .now{color:var(--ink);font-weight:600}.stg .now::before{border-color:var(--gold);background:radial-gradient(var(--gold) 45%,transparent 50%)}.stg span{margin-left:auto;font-weight:400}
+.pc{display:flex;justify-content:space-between;gap:10px;font-weight:700}.upp:empty{display:none}.act .upp{display:block;margin-bottom:10px}
 .hs{display:flex;gap:12px;overflow-x:auto;margin:0 -14px;padding:2px 14px 6px;scroll-snap-type:x proximity;scrollbar-width:none}.hs::-webkit-scrollbar{display:none}
 .sug{flex:0 0 150px;scroll-snap-align:start;border:0;background:none;padding:0;text-align:left;font-weight:600;font-size:14px;line-height:1.35}
 .sug .pic{width:150px;height:104px;border-radius:14px;margin-bottom:6px}
@@ -225,7 +228,16 @@ async function loadJobs() {
 }
 // how long a render has been going: known when it was started on this phone, else from the first request
 const started = (n, created, made) => Number(ls.get("run-" + n)) || (made ? 0 : Date.parse(created));
-function progress(n, created, made) {
+// p = what the bot itself reports (real progress); without it (just started, or an old run) the time is all we know
+const STAGE = [["prep", "প্রস্তুতি"], ["voice", "কণ্ঠ তৈরি"], ["draw", "ভিডিও আঁকা"], ["send", "ফাইল জমা"]];
+const PART = { wide: "YouTube", short: "Short" };
+function progress(n, created, made, p) {
+  if (p && p.pct !== undefined) {
+    const m = Math.max(0, Math.round((Date.now() - Date.parse(p.began)) / 60000)), old = Math.round((Date.now() - Date.parse(p.at)) / 60000), i = STAGE.findIndex(([k]) => k === p.stage);
+    return { real: true, pct: p.pct, name: i < 0 ? "" : STAGE[i][1], text: [m < 1 ? "এইমাত্র শুরু হয়েছে" : `${bn(m)} মিনিট হয়েছে`, p.eta ? `আর প্রায় ${bn(Math.max(1, Math.round(p.eta / 60)))} মিনিট` : ""].filter(Boolean).join(" · "),
+      late: old >= 15 ? `${bn(old)} মিনিট ধরে নতুন খবর আসেনি। আরও কিছুক্ষণ পরেও না বদলালে আবার বানাতে হতে পারে।` : "",
+      list: STAGE.map(([k, t], x) => `<li class="${x < i ? "ok1" : x === i ? "now" : ""}">${t}${k === "draw" && x === i && p.parts ? `<span>${Object.keys(p.parts).map((q) => `${PART[q]} ${bn(p.parts[q])}%`).join(" · ")}</span>` : ""}</li>`).join("") };
+  }
   const at = started(n, created, made); if (!at) return { pct: 30, text: "৫–৩০ মিনিট লাগে" };
   const m = Math.max(0, (Date.now() - at) / 60000);
   return { pct: Math.round(94 * (1 - Math.exp(-m / 6))) + 3, text: m < 1 ? "এইমাত্র শুরু হয়েছে" : `${bn(Math.round(m))} মিনিট হয়েছে · সাধারণত ৫–৩০ মিনিট লাগে` };
@@ -239,7 +251,7 @@ const SPIN = `<div class="empty"><span class="spin"></span></div>`;
 async function showHome() {
   frame({ tab: "home", refresh: true });
   app.innerHTML = `<div class="quick"><a class="a" href="#new/1">${I("pin")}<span>একটা স্পটের ভিডিও<small>সৌদি আরব, তুরস্ক, আরব আমিরাত</small></span></a>
-    <a class="b" href="#new/history">${I("book")}<span>দেশের ইতিহাস<small>তিন দেশ থেকে বাছুন</small></span></a></div><div id="hb">${SPIN}</div>`;
+    <a class="b" href="#new/history">${I("book")}<span>দেশের ইতিহাস<small>তিন দেশ থেকে বাছুন</small></span></a></div><div class="upp card" style="margin:14px 0 0"></div><div id="hb">${SPIN}</div>`; paintUp();
   let last = "";
   const load = async () => {
     try { await Promise.all([loadJobs(), loadSpots(), mediaReady]); } catch (e) { if (!quiet(e) && !last) { $("#hb").innerHTML = `<div class="err">লোড হয়নি: ${esc(e.message)}</div><button class="btn" id="rt">আবার চেষ্টা করুন</button>`; $("#rt").onclick = route; } return; }
@@ -247,7 +259,7 @@ async function showHome() {
     const live = JOBS.filter((j) => busy(j.status)), cnt = (f) => bn(JOBS.filter(f).length);
     const made = new Set(JOBS.map((j) => j.title)), own = (s) => (MEDIA[s.id] || []).some((m) => m.credit === "Shared by site owner");
     const sug = SPOTS.filter((s) => own(s) && !made.has(s.name)).concat(SPOTS.filter((s) => !own(s) && !made.has(s.name) && pics(s.id).filter((m) => m.ok).length >= 4)).slice(0, 12);
-    const html = live.map((j) => { const p = progress(j.n, j.created); return `<a class="card live" style="margin:14px 0 0" href="#job/${j.n}"><div style="display:flex;gap:10px;align-items:center"><span class="spin"></span><b style="flex:1">${esc(j.title)}</b><span class="chip ${j.status}">${STATUS[j.status]}</span></div><div class="bar"><i style="width:${p.pct}%"></i></div><div class="hint">${p.text}। অ্যাপ বন্ধ করলেও কাজ চলবে।</div></a>`; }).join("")
+    const html = live.map((j) => { const p = progress(j.n, j.created, 0, j.progress); return `<a class="card live" style="margin:14px 0 0" href="#job/${j.n}"><div style="display:flex;gap:10px;align-items:center"><span class="spin"></span><b style="flex:1">${esc(j.title)}</b><span class="chip ${j.status}">${STATUS[j.status]}</span></div><div class="bar"><i style="width:${p.pct}%"></i></div><div class="hint">${p.real ? `<b>${bn(p.pct)}% · ${p.name}</b><br>` : ""}${p.text}। অ্যাপ বন্ধ করলেও কাজ চলবে।</div></a>`; }).join("")
       + `<div class="stats"><a href="#videos"><b>${cnt((j) => j.status === "done")}</b>তৈরি</a><a href="#videos/live"><b>${cnt((j) => busy(j.status))}</b>চলছে</a><a href="#videos/failed"><b>${cnt((j) => j.status === "failed")}</b>সমস্যা</a></div>`
       + `<div class="sec"><h2>সাম্প্রতিক ভিডিও</h2><a href="#videos">সব দেখুন</a></div>` + (JOBS.slice(0, 4).map(jobRow).join("") || `<div class="card empty">এখনো কোনো ভিডিও নেই। ওপরের বাটন চেপে প্রথমটা বানান।</div>`)
       + (sug.length ? `<div class="sec"><h2>এগুলোর ভিডিও বানাতে পারেন</h2></div><p class="hint" style="margin:-6px 2px 10px">ছবি আছে, কিন্তু ভিডিও হয়নি</p><div class="hs">${sug.map((s) => `<button class="sug" data-make="${esc(s.id)}">${pic(s.id)}${esc(short(s.name))}</button>`).join("")}</div>` : "");
@@ -351,35 +363,65 @@ async function shrink(f) {
 function send(path, blob, onp) {
   return new Promise((ok, no) => {
     const x = new XMLHttpRequest(); x.open("POST", "/studio/api/" + path);
-    x.upload.onprogress = (e) => onp(e.loaded);
-    x.onload = () => x.status === 200 ? ok() : no(new Error(x.status === 413 ? "ফাইল অনেক বড়" : "আপলোড হয়নি (" + x.status + ")"));
-    x.onerror = () => no(new Error("ইন্টারনেট কেটে গেছে")); x.send(blob);
+    let t; const alive = (s) => { clearTimeout(t); t = setTimeout(() => { x.abort(); no(new Error("ইন্টারনেট খুব ধীর")); }, s * 1000); };   // nothing moved for a while: give up this try
+    x.upload.onprogress = (e) => { alive(60); onp(e.loaded); };
+    x.upload.onload = () => alive(180);
+    x.onload = () => { clearTimeout(t); x.status === 200 ? ok() : no(Object.assign(new Error(x.status === 401 ? "আবার লগইন করুন" : x.status === 413 ? "ফাইল অনেক বড়" : "আপলোড হয়নি (" + x.status + ")"), { stop: [400, 401, 413].includes(x.status) })); };
+    x.onerror = () => { clearTimeout(t); no(new Error("ইন্টারনেট কেটে গেছে")); };
+    alive(60); x.send(blob);
   });
+}
+// what is being sent now, drawn in every .upp box on the page (the screen that sends, and the home page)
+let UPNOW = null, SET = null;
+function paintUp() {
+  const u = UPNOW, h = !u ? "" : `<div class="pc"><span>${u.prep ? "ছবি প্রস্তুত হচ্ছে" : "আপলোড হচ্ছে"}</span><span>${bn(u.pct)}%</span></div><div class="bar"><i style="width:${u.pct}%"></i></div><div class="hint">${u.text}</div>${u.note ? `<div class="warn">${u.note}</div>` : ""}<div class="hint"><b>শেষ না হওয়া পর্যন্ত অ্যাপ খোলা রাখুন।</b></div>`;
+  $$(".upp").forEach((x) => { x.innerHTML = h; });
 }
 // returns the upload set's name for the job; earlier = the set already on the job, kept = names in it
 async function uploadAll(btn, earlier = "", kept = []) {
-  const keep = KEEP;
-  if (!UP.length) return earlier ? (keep ? earlier : "none") : undefined;
-  if (keep && kept.length + UP.length > MAX_FILES) throw new Error(`আগেরগুলোসহ সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল দেওয়া যায়`);
-  const label = btn.textContent;
+  const keep = KEEP, files = [...UP];
+  if (!files.length) return earlier ? (keep ? earlier : "none") : undefined;
+  if (UPNOW) throw new Error("আগের আপলোড এখনো চলছে");
+  if (keep && kept.length + files.length > MAX_FILES) throw new Error(`আগেরগুলোসহ সর্বোচ্চ ${bn(MAX_FILES)}টা ফাইল দেওয়া যায়`);
+  const label = btn.textContent, all = files.length, box = document.createElement("div"); box.className = "upp";
+  const act = btn.closest(".act"); act ? act.prepend(box) : btn.before(box);
+  let lock = null; const awake = async () => { try { if (!document.hidden && navigator.wakeLock) lock = await navigator.wakeLock.request("screen"); } catch {} };   // a sleeping phone stops the upload
+  const up = (x) => { UPNOW = x; paintUp(); };
+  document.addEventListener("visibilitychange", awake); awake();
   try {
-    btn.textContent = "ফাইল প্রস্তুত হচ্ছে…";
-    const blobs = []; for (const f of UP) blobs.push(isVid(f) ? f : f._cr ? await withCredit(await shrink(f), f._cr) : await shrink(f));
-    const media = keep ? earlier : (await api("upload", { method: "POST" })).media;
-    const start = keep ? Math.max(0, ...kept.map((x) => parseInt(x.slice(1), 10))) : 0;
-    const total = blobs.reduce((a, b) => a + b.size, 0); let done = 0;
-    const show = (n) => { btn.textContent = `আপলোড হচ্ছে… ${bn(Math.min(100, Math.round((done + n) / total * 100)))}%`; };
-    for (let i = 0; i < blobs.length; i++) {
-      const name = "u" + String(start + i + 1).padStart(2, "0") + (isVid(UP[i]) ? (/quicktime/.test(UP[i].type) || /\.mov$/i.test(UP[i].name) ? ".mov" : ".mp4") : ".jpg");
-      show(0);
-      for (let t = 1; ; t++) {   // weak internet: up to 4 tries
-        try { await send(`upload/${media}/${name}?size=${blobs[i].size}`, blobs[i], show); break; }
-        catch (e) { if (t === 4) throw e; await new Promise((r) => setTimeout(r, 2000 * t)); }
-      }
-      done += blobs[i].size;
+    btn.textContent = "একটু অপেক্ষা করুন…";
+    for (let i = 0; i < all; i++) {
+      up({ prep: true, pct: Math.round(i / all * 100), text: `${bn(i)}/${bn(all)} ফাইল` }); const f = files[i];
+      if (!f._b) f._b = isVid(f) ? f : f._cr ? await withCredit(await shrink(f), f._cr) : await shrink(f);
     }
-    return media;
-  } finally { btn.textContent = label; }
+    // a second try goes on where the first one stopped: files already sent are not sent again
+    const base = keep ? earlier : "";
+    if (!SET || SET.base !== base || [...SET.sent].some((f) => !files.includes(f))) SET = { base, sent: new Set(), names: new Map(), next: keep ? Math.max(0, ...kept.map((x) => parseInt(x.slice(1), 10))) + 1 : 1, media: base };
+    if (!SET.media) SET.media = (await api("upload", { method: "POST" })).media;
+    const S = SET, total = files.reduce((a, f) => a + f._b.size, 0), t0 = Date.now(); let done = files.reduce((a, f) => a + (S.sent.has(f) ? f._b.size : 0), 0), note = "", most = 0; const had = done;
+    const show = (n) => {
+      const now = Math.min(total, done + n), sec = (Date.now() - t0) / 1000, got = now - had; most = Math.max(most, got);
+      const left = sec > 8 && most > 0 ? (total - now) * sec / most : 0;
+      up({ pct: Math.min(99, Math.floor(now / total * 100)), text: `${bn(S.sent.size)}/${bn(all)} ফাইল উঠেছে · ${bn((now / 1e6).toFixed(1))} / ${mb(total)}${left ? ` · আর প্রায় ${left < 60 ? "১ মিনিটের কম" : bn(Math.round(left / 60)) + " মিনিট"}` : ""}`, note });
+    };
+    for (const f of files) {
+      if (S.sent.has(f)) continue;
+      if (!S.names.has(f)) S.names.set(f, "u" + String(S.next++).padStart(2, "0") + (isVid(f) ? (/quicktime/.test(f.type) || /\.mov$/i.test(f.name) ? ".mov" : ".mp4") : ".jpg"));
+      show(0);
+      for (let t = 1; ; t++) {   // weak internet: up to 6 tries
+        try { await send(`upload/${S.media}/${S.names.get(f)}?size=${f._b.size}`, f._b, show); break; }
+        catch (e) {
+          if (t === 6 || e.stop) throw e;
+          note = `${e.message}। নিজে থেকে আবার চেষ্টা করছি (${bn(t + 1)}/৬)`; show(0); await new Promise((r) => setTimeout(r, 2000 * t));
+        }
+      }
+      note = ""; S.sent.add(f); done += f._b.size; show(0);
+    }
+    return S.media;      // SET stays: if the next request fails, pressing again does not send the files again
+  } catch (e) {
+    if (SET && SET.sent.size && !quiet(e)) e.message += `। ${bn(SET.sent.size)}টা ফাইল উঠে গেছে, আবার চাপলে বাকিগুলো থেকে শুরু হবে।`;
+    throw e;
+  } finally { document.removeEventListener("visibilitychange", awake); if (lock) lock.release().catch(() => {}); UPNOW = null; paintUp(); box.remove(); btn.textContent = label; }
 }
 
 // ---------- free photos from Wikimedia Commons (only when the person opens this part and picks one) ----------
@@ -511,7 +553,7 @@ function showReview() {
     <p class="hint">তৈরি হতে সাধারণত ৫–৩০ মিনিট লাগে। শুরু হওয়ার পর অ্যাপ বন্ধ করলেও কাজ চলবে।${UP.length ? " <b>তবে আপলোড শেষ না হওয়া পর্যন্ত অ্যাপ খোলা রাখুন।</b>" : ""}</p>`;
   if ($("#cov")) $("#cov").style.cssText += ";width:100%;height:190px;border-radius:18px";
   bar(true, "🎬 ভিডিও বানান", "#new/3", async () => {
-    const go = $("#nx"), ne = $("#ne"); go.disabled = true; ne.hidden = true; const back = $(".act .back"); if (back) back.hidden = true;
+    const mine = D, go = $("#nx"), ne = $("#ne"); go.disabled = true; ne.hidden = true; const back = $(".act .back"); if (back) back.hidden = true;
     try {
       const body = { job: D.job, format: D.format, voice: D.voice, speed: D.speed };
       for (const k of ["format", "voice", "speed"]) ls.set(k, D[k]);
@@ -519,8 +561,8 @@ function showReview() {
       if (!h) { body.spot = D.spot.id; const ph = photosValue(D.spot.id, D.off); if (ph) body.photos = ph; body.media = await uploadAll(go); }
       go.textContent = "পাঠানো হচ্ছে…";
       const d = await api("new", { method: "POST", body: JSON.stringify(body) });
-      ls.set("run-" + d.n, Date.now()); seen[d.n] = "starting"; D = null; UP = []; toast("শুরু হয়েছে"); location.replace("#job/" + d.n);
-    } catch (e) { if (quiet(e) || !go.isConnected) return; go.disabled = false; go.textContent = "🎬 আবার চেষ্টা করুন"; if (back) back.hidden = false; ne.hidden = false; ne.textContent = "হয়নি: " + e.message; }
+      ls.set("run-" + d.n, Date.now()); seen[d.n] = "starting"; if (D === mine) { D = null; UP = []; } toast("ভিডিও তৈরি শুরু হয়েছে"); if (go.isConnected) location.replace("#job/" + d.n);
+    } catch (e) { if (quiet(e)) return; if (!go.isConnected) return void toast("হয়নি: " + e.message); go.disabled = false; go.textContent = "🎬 আবার চেষ্টা করুন"; if (back) back.hidden = false; ne.hidden = false; ne.textContent = "হয়নি: " + e.message; }
   });
 }
 
@@ -543,7 +585,7 @@ async function showJob(n) {
     const s = (SPOTS || []).find((x) => x.id === j.settings.spot);
     $("#top .t").textContent = isH ? LAND[landOf(j.settings)].h : short(j.title);
     const vids = Object.keys(f).filter((k) => k.endsWith(".mp4")).sort((a, b) => a.includes("short") - b.includes("short"));
-    const state = live ? `<div class="card"><div style="display:flex;gap:10px;align-items:center"><span class="spin"></span><b>${vids.length ? "নতুন করে বানানো হচ্ছে" : "ভিডিও তৈরি হচ্ছে"}</b></div><div class="bar"><i id="pb"></i></div><div class="hint" id="pt"></div><p class="hint" style="margin-top:6px">অ্যাপ বন্ধ করতে পারেন, পরে এসে দেখুন।${vids.length ? " নিচে আগের ভিডিওটা আছে।" : ""}</p></div>`
+    const state = live ? `<div class="card"><div style="display:flex;gap:10px;align-items:center"><span class="spin"></span><b>${vids.length ? "নতুন করে বানানো হচ্ছে" : "ভিডিও তৈরি হচ্ছে"}</b></div><div class="bar"><i id="pb"></i></div><div class="pc" id="pc"></div><div class="hint" id="pt"></div><div class="warn" id="pl" hidden></div><ul class="stg" id="ps"></ul><p class="hint" style="margin-top:6px">অ্যাপ বন্ধ করতে পারেন, পরে এসে দেখুন।${vids.length ? " নিচে আগের ভিডিওটা আছে।" : ""}</p></div>`
       : j.status === "failed" ? `<div class="card"><span class="chip failed">সমস্যা হয়েছে</span><p style="margin-top:8px;overflow-wrap:anywhere">${esc(j.failText.replace(/^❌\s*(সমস্যা হয়েছে।?)?\s*/, "").replace(/\s*(আবার চালাতে কমেন্টে লিখুন: আবার)?\s*—\s*বিস্তারিত:.*$/s, ""))}</p><p class="hint" style="margin-top:6px">“বদলান” ট্যাবে গিয়ে আবার বানান। বারবার হলে স্ক্রিনশট রেখে দিন।</p>${/^https:\/\/github\.com\//.test(j.failLink) ? `<a class="btn" style="margin-top:10px" href="${esc(j.failLink)}" target="_blank" rel="noopener">বিস্তারিত দেখুন</a>` : ""}</div>` : "";
     const video = vids.length ? vids.map((k) => { const sh = k.includes("short"); return `<div class="card"><h3>${sh ? "Short / Reels / TikTok" : "YouTube ভিডিও"}</h3><video class="big ${sh ? "tall" : ""}" controls playsinline preload="metadata" ${f[sh ? "thumbnail-short.jpg" : "thumbnail.jpg"] ? `poster="${fileUrl(f[sh ? "thumbnail-short.jpg" : "thumbnail.jpg"], "jpg")}"` : ""} src="${fileUrl(f[k], "mp4")}"></video><a class="btn gold" style="margin-top:12px" data-dl="${esc(k)}" data-size="${f[k].size}" href="${fileUrl(f[k], "mp4", k)}">${I("down")} ফোনে নামান · ${mb(f[k].size)}</a></div>`; }).join("")
         + `${covers(f)}<div class="card"><h3>অন্য ফাইল</h3>${Object.keys(FILE_BN).filter((k) => f[k]).map((k) => `<a class="dl" data-dl="${k}" data-size="${f[k].size}" href="${fileUrl(f[k], k.split(".").pop(), k)}"><span>${FILE_BN[k][0]}<small>${FILE_BN[k][1]}</small></span>${I("down")}</a>`).join("")}</div>`
@@ -569,7 +611,7 @@ async function showJob(n) {
     const go = (t) => { tab = t; stopVoice(); $$("[data-t]").forEach((b) => { b.classList.toggle("on", b.dataset.t === t); b.setAttribute("aria-selected", b.dataset.t === t); }); $$("[data-p]").forEach((x) => x.hidden = x.dataset.p !== t); if (t !== "video") $$("video.big").forEach((x) => x.pause()); };
     bindPostBoxes();
     $(".jtabs").onclick = (e) => { const b = e.target.closest("[data-t]"); if (b) { go(b.dataset.t); window.scrollTo(0, 0); } }; go(tab);
-    const pt = () => { if (!$("#pb")) return; const p = progress(n, j.created0 || new Date().toISOString(), j.made); $("#pb").style.width = p.pct + "%"; $("#pt").textContent = p.text; };
+    const pt = () => { if (!$("#pb")) return; const p = progress(n, j.created0 || new Date().toISOString(), j.made, j.progress); $("#pb").style.width = p.pct + "%"; $("#pt").textContent = p.text; $("#pc").innerHTML = p.real ? `<span>${p.name}</span><span>${bn(p.pct)}%</span>` : j.status === "starting" ? "সারিতে আছে, বট চালু হচ্ছে" : ""; $("#ps").innerHTML = p.list || ""; $("#pl").hidden = !p.late; $("#pl").textContent = p.late || ""; };
     clearInterval(tick); if (live) { pt(); tick = setInterval(pt, 5000); return; }
     if (!isH) wireMedia(j.settings.spot, off);
     wireChoices($("#ech"), c);

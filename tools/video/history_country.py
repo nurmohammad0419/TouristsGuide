@@ -326,6 +326,7 @@ SAY = dict(SCRIPT); LEAD, GAP, TAIL = (.6, .55, .8) if WIDE else (.35, .3, .5)
 SC, VO, SUBS, acc = [], [], [], 0.0
 if A.still is None:
     import soundfile as sf
+    common.progress.begin('voice', A.layout, sum(len(s) for _, s in SCRIPT))
     for k, sents in SCRIPT:
         t = LEAD; MARKS[k] = []
         for f, d_, tx in common.synth(WORK, k, sents, A.voice, A.speed):
@@ -352,10 +353,10 @@ silent = WORK / 'video.mp4'
 ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                        '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
                        '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-maxrate', '10M', '-bufsize', '20M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', str(silent)], stdin=subprocess.PIPE)
-i = 0
+i = 0; common.progress.begin('draw', A.layout, TOTAL * FPS)
 for k, s in SC:
     while i / FPS < START[k] + s - 1e-6:
-        g = i / FPS; ff.stdin.write(frame(k, g - START[k], s, g).tobytes()); i += 1
+        g = i / FPS; ff.stdin.write(frame(k, g - START[k], s, g).tobytes()); i += 1; common.progress.tick('draw', A.layout)
     print(A.layout, 'scene', k, flush=True)
 ff.stdin.close(); ff.wait()
 if ff.returncode: raise SystemExit('ffmpeg failed')

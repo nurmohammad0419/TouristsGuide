@@ -18,6 +18,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       N: ${{ github.event.issue.number }}
+      PROGRESS_DIR: ${{ github.workspace }}/progress
     steps:
       - uses: actions/checkout@v4
       - name: Read request
@@ -30,7 +31,10 @@ jobs:
           exit 1
       - name: Say started
         if: steps.req.outputs.run == 'true'
-        run: gh issue comment "$N" --body "⏳ ভিডিও তৈরি শুরু হয়েছে — ৫–৩০ মিনিট লাগবে।"
+        run: |
+          CID=$(gh api "repos/$GITHUB_REPOSITORY/issues/$N/comments" -f body="⏳ ভিডিও তৈরি শুরু হয়েছে — ৫–৩০ মিনিট লাগবে।" -q .id)
+          echo "CID=$CID" >> "$GITHUB_ENV"
+          CID=$CID python3 progress.py say 2 prep || true
       - name: Get the site (data, photos and video tools)
         if: steps.req.outputs.run == 'true'
         uses: actions/checkout@v4
@@ -44,6 +48,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core > /dev/null
           pip install -q kokoro-onnx soundfile "pillow>=11" numpy
           python3 -c "from PIL import features; assert features.check('raqm'), 'Arabic text shaping (raqm) missing'"
+          python3 progress.py say 7 prep || true
       - uses: actions/cache@v4
         if: steps.req.outputs.run == 'true'
         with:
@@ -67,6 +72,8 @@ jobs:
           PHOTOS: ${{ steps.req.outputs.photos }}
           SCRIPT: ${{ steps.req.outputs.script }}
         run: |
+          python3 progress.py watch &
+          trap "kill $! 2>/dev/null || true" EXIT
           ARGS=(--format "$FORMAT" --voice "$VOICE" --speed "$SPEED" --out "$PWD/out")
           [ -n "$SCRIPT" ] && ARGS+=(--script "$PWD/$SCRIPT")
           if [ "$JOB" = "spot" ]; then
@@ -80,6 +87,7 @@ jobs:
       - name: Deliver
         if: steps.req.outputs.run == 'true'
         run: |
+          python3 progress.py say 96 send || true
           TAG="video-$N-${{ github.run_id }}"
           FILES=$(ls out/*.mp4 out/thumbnail*.jpg out/subtitles*.srt out/youtube.txt out/youtube.json out/script.json 2>/dev/null)
           gh release create "$TAG" $FILES --title "ভিডিও #$N" --notes "Issue #$N" --prerelease

@@ -24,7 +24,7 @@ from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, ACCENT, WHITE, MUTED, FLAG,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, site_spots, site_media,
                     COUNTRIES, country_of, outline, safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
 from sound import VOICE_NOTE
-import film, publish
+import film, progress, publish
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--spot', required=True)
@@ -206,6 +206,7 @@ def plan(sc, tag):
         tts.append([key, seg])
     return layout(tts, end_extra=1.5)
 WIDE_SC, SHORT_SC = split_script(script)
+progress.begin('voice', 'all', sum(len(s) for k_, sc in (('wide', WIDE_SC), ('short', SHORT_SC)) if A.format in (k_, 'both') for _, s in sc))
 PLANS = {}
 if A.format in ('wide', 'both'): PLANS['wide'] = plan(WIDE_SC, 'w')
 if A.format in ('short', 'both'): PLANS['short'] = plan(SHORT_SC, 's')
@@ -861,6 +862,8 @@ def cover_pics(L):
     out = []
     for n in dict.fromkeys(n for _, _, n in L.slides): out.append(Image.open(L.clips[n][len(L.clips[n]) // 2]).convert('RGB') if n in L.clips else open_photo(PH[n]['path']))
     return sorted(out, key=lambda im: im.width / im.height < 1.2)
+for name, _ in FORMATS:
+    if not A.pack: progress.begin('draw', name, PLANS[name][3] * FPS)
 for name, size in FORMATS:
     PL = PLANS[name]; L = Layout(*size, SLIDES[name], FILM[name]); fr = make_frame(L, PL)
     publish.covers(OUT, cover_pics(L), publish.cover_name(S), S.get('nativeName'), publish.cover_label(S, REGIONS, C['name']),

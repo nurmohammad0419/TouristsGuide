@@ -16,7 +16,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import publish
+import progress, publish
 from common import (K, px, P as PP, canvas, SD, HERE, ROOT, NAVY, NAVY2, ACCENT, WHITE, MUTED, GREEN, RED, AMBER, F, AR, ease, inout, text, wrap, chip,
                     subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, site_spots, VOICES)
 
@@ -56,6 +56,7 @@ def LL(id_): la, lo = spots[id_]; return (lo, la)
 
 script = json.load(open(A.script, encoding='utf-8'))
 json.dump(script, open(OUT / 'script.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)     # Studio shows this one for editing
+progress.begin('voice', 'wide', sum(len(s) for _, s in script))
 tts = [[key, synth(OUT, key, sentences, VOICE, A.speed)] for key, sentences in script]
 scenes, subs, audio, TOTAL = layout(tts)
 print('total', round(TOTAL, 1))
