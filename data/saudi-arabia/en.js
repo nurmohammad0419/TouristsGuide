@@ -2908,22 +2908,49 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'November – March evenings', duration: '2 hours', dress: 'Casual.', tips: ['Weekend evenings are busy with families.']
     },
     {
-      id: 'boulevard-city', name: 'Boulevard City & Riyadh Season', nativeName: 'بوليفارد رياض سيتي',
+      id: 'boulevard-city', name: 'Boulevard City', nativeName: 'بوليفارد رياض سيتي',
       region: 'riyadh', city: 'Riyadh', categories: ['modern'],
       coords: [24.7684, 46.6045], wiki: 'https://en.wikipedia.org/wiki/Riyadh_Season',
-      tagline: 'Riyadh\'s biggest entertainment zone during Riyadh Season.',
-      overview: ['Boulevard City is an entertainment district with themed zones, restaurants, concerts, light shows and theatres. It is the heart of Riyadh Season, a huge annual winter festival.'],
+      tagline: 'Riyadh\'s big entertainment district, with theatres, a dancing fountain and Wonder Garden inside.',
+      overview: [
+        'Boulevard City is an entertainment district of about 900,000 square metres in Hittin, northern Riyadh. It has nine inner areas with shops, restaurants, theatres, a dancing fountain, an artificial lake and a walkway about 3 km long.',
+        'The best-known area is the Square, with giant screens like Times Square in New York. Others are Trocadero, with a London look, the Studio, Music, Sport and Garden areas, and the theatres, which include the Mohammed Abdo Arena and the Abu Bakr Salem Stage.',
+        'Wonder Garden, a family garden with rides and shows, is inside Boulevard City in the 2026–27 season and has its own ticket. Boulevard World is a different place next door, joined to Boulevard City by a cable car.'
+      ],
       history: [
         'Riyadh Season began in 2019 as part of Vision 2030 to grow tourism and entertainment.',
         'The first season began on 11 October 2019, and on 17 October Boulevard City opened. The season was to last two months, but over ten million people came, and the Boulevard stayed open until March 2020.',
         'In 2022 Boulevard World was added next door, with quarters that show other countries. The season of 2023 to 2024 counted twenty million visits.'
       ],
       religious: null,
-      highlights: ['Themed zones', 'Concerts and shows', 'Dining'],
-      hours: { summary: 'Typically afternoon to late night during the season', details: [], note: 'The 2026–27 Riyadh Season was reported to start on 21 October 2026. Check the official app for the closing date.' },
+      highlights: ['The Square and its giant screens', 'Dancing fountain and lake', 'Wonder Garden (in season)', 'Concerts and shows', 'Dining'],
+      hours: { summary: 'Daily 4 pm – 1 am during the 2026–27 season', details: ['Boulevard City: listed until 6 February 2027', 'Wonder Garden: daily 4 pm – midnight; guides give the last day as 5 or 20 January 2027'], note: 'Dates and zones change every season. Check Webook or the official Riyadh Season app before you go.' },
       tickets: { required: true, price: 'Paid entry (varies by zone/event)', how: ['Buy tickets online on Webook, the official ticketing platform for Riyadh Season.'], links: [{ label: 'Webook – tickets', url: 'https://webook.com' }] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'Northern Riyadh, Hittin district.', transport: 'Taxi or ride-hailing.' },
       bestTime: 'Riyadh Season (winter)', duration: '3–5 hours', dress: 'Smart casual.', tips: ['Book popular shows early.']
+    },
+    {
+      id: 'boulevard-world', name: 'Boulevard World', nativeName: 'بوليفارد وورلد',
+      region: 'riyadh', city: 'Riyadh', categories: ['modern'],
+      coords: [24.7767, 46.6004], wiki: 'https://en.wikipedia.org/wiki/Boulevard_World',
+      tagline: 'Countries of the world around one big lake, next to Boulevard City.',
+      overview: [
+        'Boulevard World is an entertainment zone in Hittin, northern Riyadh, next to Boulevard City. Each area copies the buildings, food, markets and music of a country, and all of them stand around a big artificial lake.',
+        'In the 2026–27 season the areas include Saudi Arabia, Kuwait, Türkiye, Iran, Japan, China, France, Italy, Morocco, Greece, Mexico, Egypt, the United States, India, South Korea, Indonesia and Spain, with African, Asian and Levantine areas too.',
+        'There are also water taxis and boats on the lake, a cable car, the Vuz Dome cinema with 360-degree screens, a water ride, the rides of BLVD Pier and a dolphinarium.'
+      ],
+      history: [
+        'Turki Al-Sheikh, head of the General Entertainment Authority, opened Boulevard World on Monday 21 November 2022, during Riyadh Season. It was 1.2 km long, with 10 country pavilions and more than 120 activities, and was the largest zone of that season.',
+        'The first countries were the United States, France, Italy, Morocco, Greece, India, China, Japan, Spain and Mexico. A cable car able to carry 3,000 visitors an hour joined the zone to Boulevard City.',
+        'For the season of 2023 to 2024 the zone grew by more than 40 percent and was divided into 20 smaller areas, with new places such as Egypt and the Levant.',
+        'It opened again on 30 October 2026, in the seventh Riyadh Season. That was its fifth year in a row.'
+      ],
+      religious: null,
+      highlights: ['Country areas with their own food and markets', 'Boats and water taxis on the lake', 'Cable car', 'Vuz Dome cinema', 'Rides and games for families'],
+      hours: { summary: 'Daily 4 pm – 1 am during the 2026–27 season', details: ['Guides give the last day as 5 or 22 May 2027'], note: 'Dates change every season. Check Webook before you go.' },
+      tickets: { required: true, price: 'Entry from SAR 30; children under 5 free; many rides and shows cost extra', how: ['Buy tickets online on Webook, the official ticketing platform for Riyadh Season.'], links: [{ label: 'Webook – tickets', url: 'https://webook.com' }] },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Northern Riyadh, Hittin district.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'Riyadh Season (winter)', duration: '3–5 hours', dress: 'Smart casual.', tips: ['Boulevard World and Boulevard City have separate gates, so check which one your ticket is for.']
     },
     {
       id: 'shaqra', name: 'Shaqra Old Town', nativeName: 'شقراء التراثية',
@@ -12059,13 +12086,14 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Confirm with recent visitor reports or social media whether the lake currently has water — some years it does not form at all.', 'Carry out all rubbish — this spot has suffered from litter as it became popular.', 'The coordinates are approximate; GPS navigation and a local guide help on the final sandy stretch.']
     },
     {
-      id: 'riyadh-season-pop-ups', name: 'Riyadh Season Pop-Up Zones (Souq Al-Awaleen, Dunes of Arabia, The Groves, Wonder Garden, Boulevard Runway)', nativeName: 'مناطق موسم الرياض المتجددة',
+      id: 'riyadh-season-pop-ups', name: 'The Groves, Souq Al-Awaleen & Dunes of Arabia', nativeName: 'ذا جروفز وسوق الأولين وديونز أوف أرابيا',
       region: 'riyadh', city: 'Riyadh', categories: ['modern'], approx: true,
       coords: [24.7684, 46.6045],
-      tagline: 'A different set of themed Riyadh Season zones every year — check what is open before you go.',
+      tagline: 'Seasonal entertainment zones in different parts of Riyadh. Check what is open before you go.',
       overview: [
-        'Each edition of Riyadh Season (roughly October to April) adds a changing line-up of themed zones alongside the fixed Boulevard City and Kingdom Arena. Recent editions have included Souq Al-Awaleen (a free, Najdi-style traditional market with crafts, food and folklore shows), Dunes of Arabia (desert camel riding, quad biking, sandboarding and camping near Al-Tuwaiq), The Groves (an upscale outdoor dining, shopping and live-music village) and Wonder Garden (a family theme-park zone with rides and a parade).',
-        'Boulevard Runway, a 2024 zone built inside three retired Boeing 777 aircraft turned into a restaurant, a haunted house and a games area, is a good example of how specific these zones are: they do not necessarily return, and when they do their location inside Riyadh often changes.'
+        'Riyadh Season adds a changing group of smaller zones each year. They are in other places in the city and are not part of Boulevard City or Boulevard World, which have their own pages.',
+        'Recent ones are The Groves (outdoor dining, shopping and live music, in the Al-Rafiah district), Souq Al-Awaleen (a free Najdi-style market with crafts, food and folklore shows) and Dunes of Arabia (camel riding, quad biking, sandboarding and camping near Al-Tuwaiq). Lists for the 2026–27 season include The Groves, but we did not find the other two in them.',
+        'Some zones last only one season. Boulevard Runway, in 2024, was built inside three retired Boeing 777 aircraft with a restaurant, a haunted house and games.'
       ],
       history: [
         'Riyadh Season began in 2019 under Vision 2030 to build a year-round entertainment calendar for the capital. New zones are announced each season and advertised through the official General Entertainment Authority channels.',
@@ -12073,13 +12101,13 @@ TG.registerCountry('saudi-arabia', 'en', {
         'About 11 million people came in the first two months. The 2024 season reached 20 million visitors.'
       ],
       religious: null,
-      highlights: ['Souq Al-Awaleen traditional market and crafts', 'Dunes of Arabia desert activities', 'The Groves dining and live music', 'Wonder Garden family rides', 'Past zones like Boulevard Runway\'s aircraft venues'],
-      hours: { summary: 'Only during Riyadh Season (roughly October – April); exact dates and zones vary every year', details: ['The 2026–27 season was reported to start on 21 October 2026, with zones opening on different dates; Wonder Garden was listed from 18 November', 'Souq Al-Awaleen has historically been free to enter', 'Other zones charge entry or per-activity fees'], note: 'Which of these zones exists, and where, changes every season — check the official Riyadh Season app or site before planning around any one of them.' },
+      highlights: ['Souq Al-Awaleen traditional market and crafts', 'Dunes of Arabia desert activities', 'The Groves dining and live music', 'Past zones like Boulevard Runway\'s aircraft venues'],
+      hours: { summary: 'Only during Riyadh Season (roughly October – April); exact dates and zones vary every year', details: ['The 2026–27 season was reported to start on 21 October 2026, with zones opening on different dates', 'Souq Al-Awaleen has historically been free to enter', 'Other zones charge entry or per-activity fees'], note: 'Which of these zones exists, and where, changes every season — check the official Riyadh Season app or site before planning around any one of them.' },
       tickets: { required: 'partial', price: 'Varies by zone — some free, some ticketed', how: ['Book through the official Riyadh Season platform or app for the current season.'], links: [{ label: 'Riyadh Season (official)', url: 'https://riyadhseason.sa' }] },
-      gettingThere: { airport: 'King Khalid International (RUH)', road: 'Zones are usually around Boulevard City in Hittin or the eastern showgrounds, but this varies by year.', transport: 'Taxi or ride-hailing; confirm the exact zone location for the current season.' },
+      gettingThere: { airport: 'King Khalid International (RUH)', road: 'These zones are spread over the city and their places change. The map pin marks only the Boulevard area, not each zone.', transport: 'Taxi or ride-hailing; confirm the exact zone location for the current season.' },
       bestTime: 'During the current Riyadh Season', duration: 'A few hours per zone',
       dress: 'Casual; warm layers for desert evenings.',
-      tips: ['Check the official Riyadh Season app each year rather than relying on an old list of zones — the line-up changes completely from season to season.', 'Combine a visit with Boulevard City and Kingdom Arena, which are the more permanent anchors of the season.']
+      tips: ['Check the official Riyadh Season app each year rather than relying on an old list of zones — the line-up changes completely from season to season.', 'Boulevard City, Boulevard World and Kingdom Arena have their own pages.']
     },
     /* ======================= ROUND 5: RIYADH PROVINCE ======================= */
     {

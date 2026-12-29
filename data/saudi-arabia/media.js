@@ -2047,6 +2047,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Slayym",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:The_Boulevard_Riyadh_-_2021.jpg"
+  },
+  {
+   "src": "assets/photos/boulevard-city/3.webp",
+   "thumb": "assets/photos/boulevard-city/3-sm.webp",
+   "credit": "Bahraini Carguy",
+   "license": "Public domain",
+   "page": "https://www.flickr.com/photos/198128242@N04/54317652234"
+  },
+  {
+   "src": "assets/photos/boulevard-city/4.webp",
+   "thumb": "assets/photos/boulevard-city/4-sm.webp",
+   "credit": "Bahraini Carguy",
+   "license": "Public domain",
+   "page": "https://www.flickr.com/photos/198128242@N04/54317652743"
   }
  ],
  "shaqra": [
@@ -5010,27 +5024,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": "https://commons.wikimedia.org/wiki/File:Baha-old-architecture.jpg"
   }
  ],
- "riyadh-season-pop-ups": [
+ "boulevard-world": [
   {
-   "src": "assets/photos/riyadh-season-pop-ups/1.jpg",
-   "thumb": "assets/photos/riyadh-season-pop-ups/1-sm.jpg",
+   "src": "assets/photos/boulevard-world/1.jpg",
+   "thumb": "assets/photos/boulevard-world/1-sm.jpg",
    "credit": "Saudi Press Agency (SPA)",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Boulevard_World_in_Riyadh_(2023).jpg"
   },
   {
-   "src": "assets/photos/riyadh-season-pop-ups/2.jpg",
-   "thumb": "assets/photos/riyadh-season-pop-ups/2-sm.jpg",
+   "src": "assets/photos/boulevard-world/2.jpg",
+   "thumb": "assets/photos/boulevard-world/2-sm.jpg",
    "credit": "Hamza A. Durrani",
    "license": "CC BY 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_Boulevard_World.jpg"
-  },
-  {
-   "src": "assets/photos/riyadh-season-pop-ups/3.jpg",
-   "thumb": "assets/photos/riyadh-season-pop-ups/3-sm.jpg",
-   "credit": "Humanized",
-   "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Boulevard_Riyadh_City.jpg"
   }
  ],
  "sadus": [
