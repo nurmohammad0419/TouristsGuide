@@ -8571,5 +8571,604 @@
    "Connecting Travel",
    "Emirates"
   ]
+ },
+ "mleiha-faya": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "UNESCO World Heritage Centre",
+   "Gulf News",
+   "The Art Newspaper",
+   "Sharjah Archaeology Authority"
+  ]
+ },
+ "heart-of-sharjah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Gulf News",
+   "Wikipedia: Heart of Sharjah",
+   "Zawya"
+  ]
+ },
+ "al-hisn-sharjah-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Sharjah Fort",
+   "Gulf News",
+   "Google Arts & Culture",
+   "Khaleej Times",
+   "The National"
+  ]
+ },
+ "bait-al-naboodah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "WAM",
+   "The National",
+   "Gulf News",
+   "Wikipedia: Bait Al Naboodah"
+  ]
+ },
+ "sharjah-museum-islamic-civilization": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "The National",
+   "Khaleej Times",
+   "Wikipedia: Sharjah Museum of Islamic Civilization"
+  ]
+ },
+ "sharjah-art-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Sharjah Art Museum",
+   "WAM",
+   "Sharjah 24",
+   "The Art Newspaper"
+  ]
+ },
+ "sharjah-calligraphy-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Sharjah Calligraphy Museum",
+   "Bayut",
+   "The National"
+  ]
+ },
+ "sharjah-heritage-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Sharjah Heritage Museum",
+   "Bayut",
+   "Property Finder"
+  ]
+ },
+ "al-qasimia-school-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Gulf Today",
+   "Al Eslah School Museum (Sharjah Events)",
+   "Wikipedia: Al-Islah School Museum"
+  ]
+ },
+ "sharjah-archaeology-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Sharjah Archaeology Museum",
+   "Sharjah 24",
+   "Sharjah Archaeology Authority",
+   "Gulf News"
+  ]
+ },
+ "sharjah-aquarium-maritime-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Sharjah Maritime Museum",
+   "Bayut",
+   "Zawya",
+   "Trawell"
+  ]
+ },
+ "al-mahatta-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Wikipedia: Mahatta Fort",
+   "Khaleej Times",
+   "The National",
+   "WAM"
+  ]
+ },
+ "house-of-wisdom-sharjah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Foster + Partners",
+   "Dezeen",
+   "Publishing Perspectives",
+   "The National",
+   "Gulf News"
+  ]
+ },
+ "sharjah-mosque": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "WAM",
+   "Mosqpedia",
+   "Gulf News",
+   "The National",
+   "Wikipedia: Sharjah Mosque"
+  ]
+ },
+ "al-noor-mosque-sharjah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Lonely Planet",
+   "The National",
+   "Khaleej Times",
+   "Bayut"
+  ]
+ },
+ "king-faisal-mosque-sharjah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Bayut"
+  ]
+ },
+ "blue-souk-sharjah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Sharjah Central Souq",
+   "Gulf News",
+   "The National"
+  ]
+ },
+ "khorfakkan-fort-resistance-monument": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Wikipedia: Khor Fakkan",
+   "National Library and Archives of the UAE",
+   "Gulf Today"
+  ]
+ },
+ "bait-sheikh-saeed-kalba": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Gulf News",
+   "Bayut",
+   "Wikipedia: Kalba"
+  ]
+ },
+ "kalba-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Kalba Fort",
+   "The National",
+   "Khaleej Times"
+  ]
+ },
+ "khor-kalba-mangrove": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Ramsar Sites Information Service",
+   "Wikipedia: Kalba Mangrove reserve",
+   "Sharjah 24",
+   "WAM"
+  ]
+ },
+ "dibba-al-hisn": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dibba Al-Hisn",
+   "Sharjah Archaeology Authority",
+   "Khaleej Times",
+   "Gulf News"
+  ]
+ },
+ "wadi-al-helo": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Sharjah Archaeology Authority",
+   "UNESCO tentative list",
+   "University of Tübingen",
+   "The National"
+  ]
+ },
+ "al-dhaid-fort-oasis": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dhaid Fort",
+   "Sharjah 24"
+  ]
+ },
+ "wasit-wetland-centre": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Wikipedia: Wasit Wetland Centre",
+   "Domus",
+   "The National"
+  ]
+ },
+ "buhais-geology-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Buhais Geology Park",
+   "Khaleej Times",
+   "Gulf News"
+  ]
+ },
+ "rain-room-sharjah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Sharjah Art Foundation",
+   "The Art Newspaper",
+   "Wikipedia: Rain Room"
+  ]
+ },
+ "ajman-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Ajman Fort",
+   "Gulf News",
+   "The National",
+   "Google Arts & Culture"
+  ]
+ },
+ "ajman-dhow-yard": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Bayut",
+   "Lonely Planet",
+   "Gulf News"
+  ]
+ },
+ "masfout-museum-castle": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "UN Tourism",
+   "Khaleej Times",
+   "The National",
+   "WAM"
+  ]
+ },
+ "umm-al-quwain-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Umm Al Quwain Fort",
+   "Bayut",
+   "Lonely Planet",
+   "Google Arts & Culture"
+  ]
+ },
+ "ed-dur": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "UNESCO tentative list",
+   "Wikipedia: Ed-Dur",
+   "Khaleej Times",
+   "The National",
+   "WAM"
+  ]
+ },
+ "tell-abraq": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Tell Abraq",
+   "D. T. Potts, Ancient Magan (2000)",
+   "Archaeology Magazine"
+  ]
+ },
+ "falaj-al-mualla-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Falaj Al Mualla",
+   "Bayut",
+   "Property Finder"
+  ]
+ },
+ "al-sinniyah-island": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Wikipedia: Siniyah Island",
+   "NBC News"
+  ]
+ },
+ "jais-flight": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Ras Al Khaimah Government Media Office",
+   "Gulf News",
+   "National Geographic",
+   "The National"
+  ]
+ },
+ "national-museum-ras-al-khaimah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Department of Antiquities and Museums, Ras Al Khaimah",
+   "Google Arts & Culture",
+   "Lonely Planet",
+   "The National"
+  ]
+ },
+ "dhayah-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dhayah Fort",
+   "The National",
+   "Gulf News",
+   "Department of Antiquities and Museums, Ras Al Khaimah"
+  ]
+ },
+ "al-jazirah-al-hamra": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Department of Antiquities and Museums, Ras Al Khaimah",
+   "Wikipedia: Al Jazirah Al Hamra",
+   "Al Jazeera",
+   "The National",
+   "Khaleej Times"
+  ]
+ },
+ "shimal-shebas-palace": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "UNESCO tentative list",
+   "Department of Antiquities and Museums, Ras Al Khaimah",
+   "Wikipedia: Shimal",
+   "The National"
+  ]
+ },
+ "julfar": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "UNESCO tentative list",
+   "Wikipedia: Julfar",
+   "UCL Discovery",
+   "Department of Antiquities and Museums, Ras Al Khaimah"
+  ]
+ },
+ "mohammed-bin-salem-mosque": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Visit Ras Al Khaimah",
+   "Lonely Planet",
+   "Gulf News"
+  ]
+ },
+ "khatt-springs": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Khatt",
+   "Department of Antiquities and Museums, Ras Al Khaimah",
+   "Visit Ras Al Khaimah"
+  ]
+ },
+ "al-marjan-island": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Gulf News",
+   "Wikipedia: Wynn Al Marjan Island"
+  ]
+ },
+ "wadi-wurayah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "UNESCO World Heritage Centre",
+   "WAM",
+   "The National",
+   "Khaleej Times"
+  ]
+ },
+ "al-bidya-mosque": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Fujairah Tourism",
+   "Archaeology Magazine",
+   "Khaleej Times",
+   "Wikipedia: Al Bidya Mosque",
+   "Gulf News"
+  ]
+ },
+ "fujairah-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Fujairah Fort",
+   "The National",
+   "Qatar Digital Library"
+  ]
+ },
+ "fujairah-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Fujairah Museum",
+   "Property Finder",
+   "Fujairah Tourism"
+  ]
+ },
+ "al-bithnah-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Al Bithnah Fort",
+   "Wikipedia: Al Bithnah",
+   "Bayut"
+  ]
+ },
+ "al-hayl-castle": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Fujairah Tourism",
+   "Tribulus (Ziolkowski and Al-Sharqi)",
+   "Wikipedia: Al Hayl Fort",
+   "Bayut"
+  ]
+ },
+ "sheikh-zayed-mosque-fujairah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Lonely Planet",
+   "Expedia"
+  ]
+ },
+ "dibba-al-fujairah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Dibba",
+   "Wikipedia: Battle of Dibba"
+  ]
+ },
+ "friday-market-masafi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Fujairah Tourism",
+   "The National",
+   "Property Finder",
+   "travel blogs"
+  ]
+ },
+ "khorfakkan-amphitheatre-waterfall": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf Today",
+   "Khaleej Times",
+   "Gulf News",
+   "Wikipedia: Khor Fakkan Amphitheatre"
+  ]
+ },
+ "suwaidi-pearl-farm": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Outlook Traveller",
+   "Visit Ras Al Khaimah",
+   "Khaleej Times"
+  ]
+ },
+ "al-zorah-nature-reserve": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Ramsar Sites Information Service",
+   "Gulf News",
+   "Wikipedia: Al Zorah"
+  ]
+ },
+ "awhala-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Awhala Fort",
+   "Fujairah Tourism"
+  ]
+ },
+ "al-falayah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Al Falayah Fort",
+   "Department of Antiquities and Museums, Ras Al Khaimah",
+   "Qatar Digital Library"
+  ]
+ },
+ "fili-fort-heritage": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "WAM",
+   "Sharjah 24",
+   "Khaleej Times",
+   "Gulf Today",
+   "Wikipedia: Fili Fort"
+  ]
+ },
+ "al-manama-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "WAM",
+   "Visit Ajman"
+  ]
+ },
+ "souq-al-arsah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Sharjah 24",
+   "Wikipedia: Heart of Sharjah",
+   "Middle East Online"
+  ]
+ },
+ "al-qasba": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Wikipedia: Al Qasba Sharjah",
+   "Bayut"
+  ]
  }
 }

@@ -3953,7 +3953,9 @@ TG.registerCountry('uae', 'en', {
         'The Mleiha Archaeological Centre tells the story clearly and is the starting point for guided drives to Fossil Rock and Camel Rock, sandboarding and stargazing.'
       ],
       history: [
-        'Mleiha was a wealthy caravan town from about the 3rd century BC, burying horses with golden bridles beside their owners. The Faya Palaeolandscape was added to the UNESCO World Heritage List in July 2025.'
+        'Layers in the ground at Jebel Faya show that people lived in this desert again and again between about 210,000 and 6,000 years ago. They tell of the first humans who left Africa.',
+        'Mleiha was a wealthy caravan town from about the 3rd century BC, burying horses with golden bridles beside their owners. An Iraqi team discovered it in 1973 and dug there first.',
+        'The Faya Palaeolandscape was added to the UNESCO World Heritage List in July 2025, after about three decades of digging. It is the second World Heritage site of the UAE, after Al Ain.'
       ],
       religious: null,
       highlights: ['Archaeological Centre built around a 4,000-year-old tomb', 'Fossil Rock and Camel Rock', 'Stargazing nights'],
@@ -3974,7 +3976,9 @@ TG.registerCountry('uae', 'en', {
         'Several museums, art spaces and cafés are within a few minutes\' walk of each other.'
       ],
       history: [
-        'The long-term plan began in 2010 and works street by street. It is on the UAE\'s tentative list for UNESCO World Heritage.'
+        'More than two centuries ago the first families settled here and built their houses of stone.',
+        'The long-term plan began in 2010 and works street by street. It is led by the authority Shurooq, with the aim of showing the quarter as it looked about the middle of the last century. Al Hisn Fort, Souq Al Arsah and Souq Al Shanasiyah were among the first parts.',
+        'The end was planned for 2025, but we found no report that everything is finished. The quarter is on the UAE\'s tentative list for UNESCO World Heritage.'
       ],
       religious: null,
       highlights: ['Restored lanes and wind towers', 'Sharjah Heritage Days festival', 'Art Foundation galleries'],
@@ -3994,7 +3998,9 @@ TG.registerCountry('uae', 'en', {
         'A square fort of coral stone stands alone among bank towers. Its rooms show the ruling family\'s life, the old prison, weapons and films of the city as it was.'
       ],
       history: [
-        'The fort was built in 1823 as the home of the ruling Al Qasimi family. Much of it was pulled down in 1969–70; Sheikh Sultan bin Muhammad Al Qasimi stopped the work and later rebuilt it from his own notes and photographs. It opened as a museum in 1997 and again, after restoration, in 2015.'
+        'The fort was built in the 1820s under Sheikh Sultan bin Saqr as the home of the ruling Al Qasimi family. Most sources say 1823, some 1820. The government sat here too.',
+        'In 1969–70 the ruler of that time had much of it pulled down. Sheikh Sultan bin Muhammad Al Qasimi was a student in Cairo. He hurried home and tried to stop the work. Only the tower Al Kabs was left, and doors and windows were kept.',
+        'He became Ruler himself, and later rebuilt the fort from his own notes and photographs. It opened as a museum in 1997 and again, after restoration, in 2015.'
       ],
       religious: null,
       highlights: ['Al Mahalusa tower', 'Ruler\'s rooms', 'Archive films'],
@@ -4014,7 +4020,8 @@ TG.registerCountry('uae', 'en', {
         'Two floors of rooms surround a wide courtyard with carved plaster, painted ceilings and Greek-style wooden columns. Displays explain family life and the pearl trade.'
       ],
       history: [
-        'Built around 1845, it belonged to Obaid bin Eissa Al Shamsi, known as Al Naboodah, who traded pearls with India, Africa and France. It opened to visitors in 1995 and again after restoration in 2018.'
+        'Built around 1845, it belonged to Obaid bin Eissa Al Shamsi, known as Al Naboodah, who traded pearls with India, Africa and France. The nickname was given to him by other traders.',
+        'It opened to visitors in 1995 after a first restoration. A second one began in 2014, and Sheikh Sultan opened the house again in April 2018. The rooms now tell about the pearl trade and family life.'
       ],
       religious: null,
       highlights: ['Teak columns', 'Wind scoops in the walls'],
@@ -4035,7 +4042,8 @@ TG.registerCountry('uae', 'en', {
         'Look up inside the central dome: it is covered with a mosaic of the zodiac and night sky.'
       ],
       history: [
-        'The building opened as Souq Al Majarrah in 1987 and became this museum in June 2008.'
+        'The building opened as Souq Al Majarrah in 1987. It was one of the first cooled markets in Sharjah and very popular, and its golden dome became a landmark.',
+        'The collection is older than the museum in this place. An Islamic museum opened in the old quarter in 1996. On 6 June 2008 it moved here. You can still see the arched ceilings and the rows of small shops.'
       ],
       religious: ['The Islamic Faith gallery explains the Five Pillars, the Qur\'an and the pilgrimage to Makkah in simple words.'],
       highlights: ['Part of the Kaaba covering', 'Working models of historic inventions', 'Night-sky dome'],
@@ -4056,7 +4064,8 @@ TG.registerCountry('uae', 'en', {
         'The museum is one of the main venues of the Sharjah Biennial.'
       ],
       history: [
-        'It opened in April 1997 beside the old quarter and reopened in December 2026 after a closure.'
+        'It opened in April 1997 beside the old quarter, during the third Sharjah Biennial, a large art show that takes place every two years.',
+        'After a closure it reopened in December 2026, and the foundation gave it 28 works.'
       ],
       religious: null,
       highlights: ['Modern Arab masters', 'Art library'],
@@ -4076,7 +4085,7 @@ TG.registerCountry('uae', 'en', {
         'Works in ink, wood and paint by calligraphers from the Arab world, Iran, Türkiye and beyond show how far one alphabet can be stretched.'
       ],
       history: [
-        'It opened in June 2002 in the old house of Hamad Al Midfa.'
+        'It opened on 12 June 2002 in the old house of Hamad Al Midfa. The whole museum is about one art, the art of beautiful Arabic writing.'
       ],
       religious: null,
       highlights: ['Classic and modern scripts', 'Hands-on activities for children'],
@@ -4098,7 +4107,8 @@ TG.registerCountry('uae', 'en', {
         'When open, its galleries show clothes, jewellery, games, stories and beliefs from the coast, the desert and the mountains.'
       ],
       history: [
-        'It is one of the group of house-museums in the old quarter and moved to its present building in 2012.'
+        'It is one of the group of house-museums in the old quarter. It opened in 2005 and moved to its present building in 2012.',
+        'This house once belonged to Saeed Al Taweel Al Shamsi. He was a tawash, a pearl trader.'
       ],
       religious: null,
       highlights: ['Traditional dress and jewellery'],
@@ -4118,7 +4128,8 @@ TG.registerCountry('uae', 'en', {
         'Old desks, books, photographs and the voices of former pupils bring back the first formal school in the emirate.'
       ],
       history: [
-        'The restored school opened as Sharjah\'s newest museum on 29 January 2025.'
+        'The story begins with Al Eslah, a school that Sheikh Mohammad bin Ali Al Mahmood founded in 1935. The pearl trade broke down, and money became scarce. Then Sheikh Sultan bin Saqr took over the costs, and in the 1940s the school was named Al Qasimia after him.',
+        'It is thought to be the first regular school in the country. The restored school opened as Sharjah\'s newest museum on 29 January 2025.'
       ],
       religious: null,
       highlights: ['Restored classrooms', 'Pupils\' memories'],
@@ -4139,7 +4150,8 @@ TG.registerCountry('uae', 'en', {
         'It is quiet and relaxed, and there is a traditional coffee house for a rest.'
       ],
       history: [
-        'Camel caravans once unloaded in the open space (arsah) here, and goods were traded with Iran and India. The souq was restored in the 1990s.'
+        'Camel caravans once unloaded in the open space (arsah) here, and goods were traded with Iran and India. It is often called the oldest market in the UAE. Its age is given as about 180 or 200 years.',
+        'The souq was restored in the 1990s and again as one of the first parts of the Heart of Sharjah project.'
       ],
       religious: null,
       highlights: ['Antiques and Bedouin silver', 'Old coffee house'],
@@ -4160,7 +4172,8 @@ TG.registerCountry('uae', 'en', {
         'Models and films make it easy to follow, even for children.'
       ],
       history: [
-        'It opened in 1993 and moved here in May 1997. Excavations in Sharjah have been going on since 1973.'
+        'Excavations in Sharjah have been going on since 1973, when a team from Iraq came as the first. The emirate set up its own team in 1993 under Professor Sabah Jasim.',
+        'In the same year the museum was opened. Four years later it got more room and moved to its present building in Halwan in May 1997.'
       ],
       religious: null,
       highlights: ['Gold bridle from Mleiha', 'Early South Arabian inscriptions', 'Little Archaeologist hall for children'],
@@ -4201,7 +4214,8 @@ TG.registerCountry('uae', 'en', {
         'The Maritime Museum beside it displays real wooden dhows, pearl divers\' tools and natural Gulf pearls.'
       ],
       history: [
-        'The aquarium opened in June 2008. The Maritime Museum began in the old quarter in 2003 and moved here in June 2009.'
+        'The Maritime Museum began in the old quarter on 9 April 2003. The aquarium opened in June 2008 in Al Khan, and the museum moved here beside it in 2009.',
+        'In the middle of the hall stands Al Samaa, a large pearl-diving ship. One of the oldest pearls in the world is shown too; it was found in an old cemetery on the coast of Sharjah.'
       ],
       religious: null,
       highlights: ['Walk-through tunnel', 'Shark feeding on some days', 'Traditional dhows', 'Gulf pearls'],
@@ -4223,7 +4237,8 @@ TG.registerCountry('uae', 'en', {
         'The old airfield terminal, with its tower and hangar, holds early aeroplanes and explains how passengers stopped here on the way from London to India.'
       ],
       history: [
-        'Imperial Airways opened the airfield in 1932 with a fort-like rest house for its passengers. It worked until 1977; the main road beside it was once the runway.'
+        'On 5 October 1932 the aircraft "Hanno" of the British company Imperial Airways landed here, on the way between India and Britain. It was the first airport of the region. A fort-like rest house was built for the passengers, and it is called the first hotel in the country.',
+        'The airfield worked until 1977, when the new Sharjah International Airport opened. The main road beside it was once the runway. The museum opened on 14 March 2000.'
       ],
       religious: null,
       highlights: ['Historic aircraft', '1930s rest house'],
@@ -4286,7 +4301,8 @@ TG.registerCountry('uae', 'en', {
         'Outside stands The Scroll, a tall spiral sculpture by Gerry Judah.'
       ],
       history: [
-        'Designed by Foster + Partners, it opened in December 2020 to mark Sharjah\'s year as UNESCO World Book Capital in 2019. The name recalls the great library of Baghdad.'
+        'Sharjah was the UNESCO World Book Capital in 2019. To mark this, Foster + Partners designed the library, and it opened in December 2020. The name recalls the great library of Baghdad.',
+        'Its wide roof reaches 15 metres beyond the walls and gives shade. Beside it stands The Scroll by the British artist Gerry Judah, a sculpture of 79 tons that was unveiled in April 2019.'
       ],
       religious: null,
       highlights: ['The Scroll sculpture', 'Reading rooms around courtyards'],
@@ -4327,7 +4343,8 @@ TG.registerCountry('uae', 'en', {
         'Visitors have their own gates, walkways, a small museum, a shop and a café with a view of the mosque.'
       ],
       history: [
-        'Work began in 2014 and Sheikh Sultan bin Muhammad Al Qasimi opened the mosque in May 2019.'
+        'Work began in 2014, and Sheikh Sultan bin Muhammad Al Qasimi opened the mosque on 10 May 2019. It cost about 300 million dirhams.',
+        'With room for about 25,000 people it is the largest mosque in the emirate. Before that, King Faisal Mosque was the largest.'
       ],
       religious: ['An active mosque. Muslims may join all prayers; visitors of other faiths are welcome in the visitor areas outside prayer times.'],
       highlights: ['Central dome 45 metres high', 'Gold and stone calligraphy', 'Night lighting'],
@@ -4347,7 +4364,8 @@ TG.registerCountry('uae', 'en', {
         'Thirty-four domes rise in steps above the lagoon in the Turkish Ottoman style. In February, during the Sharjah Light Festival, the whole mosque becomes a screen of colour.'
       ],
       history: [
-        'It opened in 2005 and was the first mosque in Sharjah to offer regular visits for non-Muslims.'
+        'The mosque stands on Khalid Lagoon and opened in 2005. It follows the Ottoman style, with the Blue Mosque in Istanbul as its model, and has 34 domes.',
+        'It was the first mosque in Sharjah to offer regular visits for non-Muslims. The free tours are led by the Sharjah Centre for Cultural Communication.'
       ],
       religious: ['An active mosque with room for about 1,800 worshippers.'],
       highlights: ['Cascade of domes', 'Reflection in the lagoon'],
@@ -4367,7 +4385,8 @@ TG.registerCountry('uae', 'en', {
         'Its two slim minarets and wide prayer hall overlook Al Ittihad Square. Before Sharjah Mosque was built, it was the largest in the emirate, with room for about 16,000 people.'
       ],
       history: [
-        'It opened in 1987 and is named after King Faisal of Saudi Arabia, who is remembered for his support of the emirate.'
+        'It opened in 1987 and is named after King Faisal of Saudi Arabia, who is remembered for his support of the emirate.',
+        'It has room for more than 16,000 people. For over 30 years it was the largest mosque in Sharjah, until Sharjah Mosque opened in 2019.'
       ],
       religious: ['An active Friday mosque, open to Muslims for all prayers.'],
       highlights: ['Large prayer hall', 'Islamic library'],
@@ -4428,7 +4447,8 @@ TG.registerCountry('uae', 'en', {
         'Cafés, play areas and an art centre line a canal about one kilometre long that joins Khalid and Al Khan lagoons. Small boats take visitors along the water in the evening.'
       ],
       history: [
-        'The canal was dug and opened in the early 2000s. The big wheel that once stood here has moved to Al Montazah Parks.'
+        'The canal was dug to join the two lagoons Khalid and Al Khan, and the Ruler of Sharjah opened it in the early 2000s.',
+        'For years a big wheel, the Eye of the Emirates, turned beside the water. In 2018 it was moved to Al Montazah Parks.'
       ],
       religious: null,
       highlights: ['Canal boats', 'Maraya Art Centre'],
@@ -4488,7 +4508,8 @@ TG.registerCountry('uae', 'en', {
         'A former rubbish dump has become a wetland where hundreds of species of birds have been recorded. The low building, half underground, has long windows onto the aviaries and hides over the lakes.'
       ],
       history: [
-        'Sharjah cleaned and replanted the site and opened the centre in 2015. Its architecture won an Aga Khan Award in 2019.'
+        'This green place was once a rubbish dump. Sharjah cleaned it and replanted it; one report says the work began in 2005.',
+        'The centre opened in 2015 and was designed by X-Architects. In May 2019 the reserve became a Ramsar wetland of international importance, and in the same year the architecture won an Aga Khan Award.'
       ],
       religious: null,
       highlights: ['Aviaries seen from a glass gallery', 'Bird hides'],
@@ -4550,7 +4571,8 @@ TG.registerCountry('uae', 'en', {
         'Five shiny round pavilions, inspired by fossil sea urchins, explain how the mountains rose from the sea floor. A short walk outside passes real fossils and ancient graves.'
       ],
       history: [
-        'It opened in January 2020. The hill beside it has one of the oldest burial grounds in the country, used from the Stone Age.'
+        'The rocks here tell a story that began at least 93 million years ago.',
+        'People came much later. The hill beside the park has one of the oldest burial grounds in the country, used from the Stone Age. The Ruler of Sharjah opened the park on 20 January 2020.'
       ],
       religious: null,
       highlights: ['Fossils in the rock', '3D film about the region\'s geology'],
@@ -4570,7 +4592,8 @@ TG.registerCountry('uae', 'en', {
         'Sensors stop the falling water wherever you stand, so you move through a dark room of rain without getting wet. It is a work of art by the group Random International.'
       ],
       history: [
-        'After shows in London, New York and Shanghai, it found its first permanent home here in 2018, run by the Sharjah Art Foundation.'
+        'The artists\' group Random International made the work in 2012. It was first shown at the Barbican in London, then in New York in 2013, in Shanghai in 2015 and in Los Angeles until 2017.',
+        'In Sharjah it found its first permanent home. The Sharjah Art Foundation opened it at the end of April 2018, in Al Majarrah.'
       ],
       religious: null,
       highlights: ['Timed visits in small groups'],
@@ -4590,7 +4613,8 @@ TG.registerCountry('uae', 'en', {
         'Six hundred shops fill two long buildings with blue tiles and wind towers. The ground floor is mostly gold; upstairs you find carpets, antiques, pashminas and curios.'
       ],
       history: [
-        'It was built in 1978 and appears on the five-dirham note.'
+        'Sheikh Sultan bin Muhammad Al Qasimi wanted a new market in the traditional Islamic style. The British architects Michael Lyle & Partners drew the plans, and it was completed in 1978.',
+        'The two long buildings are joined by bridges and hold more than 600 shops. The blue tiles on the walls gave the market its name. It appears on the five-dirham note.'
       ],
       religious: null,
       highlights: ['Persian and Afghan carpets', 'Gold jewellery', 'Blue-tiled façade'],
@@ -4671,7 +4695,9 @@ TG.registerCountry('uae', 'en', {
         'The Al Dhaid Wildlife Museum, a short walk away, uses screens and virtual reality to explain desert animals.'
       ],
       history: [
-        'Al Dhaid grew around its falaj, a stop for caravans crossing the peninsula. The fort reopened in February 2022; the market, the wildlife museum and Al Mudarissa Tower opened on 7 February 2026.'
+        'Al Dhaid grew around its falaj, a stop for caravans crossing the peninsula. The fort is said to have been built in 1750.',
+        'The Ruler of Sharjah had the fort restored and the project widened: the falaj and the farms were brought back to life too. The channel runs for 1,500 metres.',
+        'The fort reopened in February 2022; the market, the wildlife museum and Al Mudarissa Tower opened on 7 February 2026.'
       ],
       religious: null,
       highlights: ['Fort museum', 'Ancient falaj', 'Souq Sharia\'t Al Dhaid'],
@@ -4691,7 +4717,8 @@ TG.registerCountry('uae', 'en', {
         'The fort guarded a water channel on the caravan route. After restoration you can see its tower, store rooms and a model of how the falaj worked. A heritage market and a petting farm are next to it.'
       ],
       history: [
-        'The project was opened on 15 February 2026. The fort has been on the ICESCO list of Islamic World heritage since 2024.'
+        'Before there were roads, travellers between the two coasts stopped in Fili. The fort is thought to have been built around 1850 from earth and local stone, with roofs of palm wood. A falaj brought water to the farms.',
+        'The fort has been on the ICESCO list of Islamic World heritage since 2024. The Ruler of Sharjah opened the restored fort on 15 February 2026, with a heritage market of 16 shops and a new road of about 5.5 km.'
       ],
       religious: null,
       highlights: ['Falaj model', 'Heritage souq', 'Petting farm for children'],
@@ -4712,7 +4739,9 @@ TG.registerCountry('uae', 'en', {
         'Rock carvings and old wells are scattered along the valley.'
       ],
       history: [
-        'Copper was melted here more than 4,000 years ago. The valley is a protected area and is on the UAE\'s tentative list for UNESCO.'
+        'Wadi Al Helo shows the earliest proof of metalwork in southeastern Arabia. Copper was melted here from the end of the Stone Age and in the Bronze Age, more than 4,000 years ago. Archaeologists from Tübingen in Germany and from Sharjah found workshops, hammers and anvils.',
+        'The copper, which was very pure, was sent on to other places, among them Tell Abraq, Kalba and Umm Al Nar. Much later a watchtower was built at the entrance of the valley.',
+        'The valley is a protected area and is on the UAE\'s tentative list for UNESCO.'
       ],
       religious: null,
       highlights: ['Restored watchtower and village', 'Mountain scenery'],
@@ -4752,7 +4781,8 @@ TG.registerCountry('uae', 'en', {
         'A stone theatre with more than 3,500 seats looks over the bay. Next to it a 45-metre man-made waterfall runs down the mountain and is lit after dark.'
       ],
       history: [
-        'The complex opened in December 2020.'
+        'Sheikh Sultan bin Muhammad Al Qasimi opened the complex on 14 December 2020. The theatre is new, but it follows the Roman style and has room for 3,600 people.',
+        'At the opening the film "Khorfakkan" was shown. It tells of the Portuguese attack of 1507 and is based on a book by the Ruler himself. Thousands of people came in the first week.'
       ],
       religious: null,
       highlights: ['Evening lights on the waterfall', 'Concerts and shows in season'],
@@ -4772,7 +4802,8 @@ TG.registerCountry('uae', 'en', {
         'Hisn Khor Fakkan is a museum about the east coast, from Bronze Age graves to the pearl and dhow trade. The nearby monument remembers the people killed when the Portuguese attacked in 1507.'
       ],
       history: [
-        'The old fort had disappeared by the 1980s; it was rebuilt and opened as a museum on 13 April 2019.'
+        'In 1507 Portuguese ships under Afonso de Albuquerque attacked Khor Fakkan on their way to Hormuz, and the town was sacked. The Portuguese later built a fort of their own here, in about 1620. By 1666 it was a ruin.',
+        'The fort you see today follows a different building. That one was put up in the 1940s and pulled down in 1985. It was rebuilt and opened as a museum on 13 April 2019.'
       ],
       religious: null,
       highlights: ['Finds from local tombs', 'Story of the 1507 invasion'],
@@ -4854,7 +4885,8 @@ TG.registerCountry('uae', 'en', {
         'The restored house of Kalba\'s former ruler has rooms around a courtyard with weapons, coins, instruments and household objects.'
       ],
       history: [
-        'It was built between 1898 and 1901, when Kalba was governed by its own branch of the Al Qasimi family.'
+        'The house was built between 1898 and 1901, right across from the fort, for Sheikh Saeed bin Hamad Al Qasimi. Kalba was then governed by its own branch of the Al Qasimi family. The affairs of the town and its surroundings were run from here until 1937, the year he died.',
+        'It first opened as a museum in 1999. After another restoration it opened again in April 2021.'
       ],
       religious: null,
       highlights: ['Traditional wind-cooled rooms', 'Kalba Fort opposite'],
@@ -4874,7 +4906,8 @@ TG.registerCountry('uae', 'en', {
         'A restored fort with round towers stands near the sea in the old part of Kalba. It is a short stop on a drive along the east coast.'
       ],
       history: [
-        'The site was used by the Portuguese in the 17th century, and the fort later defended the town and its palm gardens.'
+        'The site was used by the Portuguese in the 17th century. The fort that stands here now is believed to have been built around 1745 and added to in about 1820. It defended the town and its palm gardens.',
+        'Sheikh Sultan bin Muhammad Al Qasimi had it restored as a museum. It opened in April 2021 together with the house of Sheikh Saeed across the road.'
       ],
       religious: null,
       highlights: ['Round towers and cannon'],
@@ -4895,7 +4928,8 @@ TG.registerCountry('uae', 'en', {
         'Boardwalks lead over the creek, and kayak trips can be booked.'
       ],
       history: [
-        'The area became a reserve in 2012 and a Ramsar wetland in 2013. The visitor centre opened to the public in 2021.'
+        'This is described as the oldest mangrove forest in the UAE. The area became a reserve in 2012, and on 10 March 2013 it was listed under the Ramsar Convention as a wetland of international importance, with about 1,494 hectares.',
+        'The visitor centre opened to the public in 2021. The design of its buildings was inspired by the shell of a sea urchin, and turtles are cared for here too.'
       ],
       religious: null,
       highlights: ['Arabian collared kingfisher', 'Boardwalk and bird hide', 'Kayaking'],
@@ -4936,7 +4970,9 @@ TG.registerCountry('uae', 'en', {
         'A salted fish festival is held here most years in late summer.'
       ],
       history: [
-        'Dibba was one of the great markets of Arabia before Islam. Archaeologists found a rich tomb here from about the 1st century, with glass and ivory from Rome and India.'
+        'Dibba was one of the great markets of Arabia before Islam. People have lived here since the Stone Age.',
+        'The digging began in 2004, after a local resident found a piece of old pottery in the garden. Archaeologists have found a rich tomb here from about the 1st century, with glass and ivory from Rome and India.',
+        'From 2020 to 2023 they also uncovered the walls and bastions of a Portuguese fort. The site was added to the UAE\'s tentative list for UNESCO World Heritage.'
       ],
       religious: null,
       highlights: ['Fish market', 'Al Hisn Island promenade'],
@@ -4957,7 +4993,8 @@ TG.registerCountry('uae', 'en', {
         'Pottery and jewellery from graves at Al Muwaihat go back about 5,000 years.'
       ],
       history: [
-        'The fort dates from the 18th century and was the Ruler\'s residence until 1970. It became a museum about ten years later.'
+        'The fort dates from the late 18th century. British ships destroyed it, and it was built up again in the 1820s. In 1920 the headman of the neighbouring village of Al Heera seized it.',
+        'It was the Ruler\'s residence until 1970 and then the police headquarters, until about 1978. After that it was restored for three years. Most sources say the museum opened in 1981; others give 1991.'
       ],
       religious: null,
       highlights: ['Wind tower', 'Finds from Al Muwaihat', 'Recreated old souq'],
@@ -4978,7 +5015,8 @@ TG.registerCountry('uae', 'en', {
         'The water is calm, so guided kayak trips suit beginners.'
       ],
       history: [
-        'The reserve is part of the Al Zorah waterfront, which has a marina, beaches and an 18-hole golf course. It has been a Ramsar wetland site since 2016.'
+        'Al Zorah was once an empty sandy island among mangroves. In 2004 the Ruler of Ajman made it a nature reserve by decree.',
+        'On 27 September 2016 its 195 hectares became a Ramsar wetland of international importance, the seventh in the UAE. The reserve is part of the Al Zorah waterfront, which has a marina, beaches and an 18-hole golf course.'
       ],
       religious: null,
       highlights: ['Guided kayaking', 'Flamingos in winter'],
@@ -5018,7 +5056,8 @@ TG.registerCountry('uae', 'en', {
         'On the north bank of the creek, craftsmen shape large wooden dhows with simple tools and few drawings. The yard also makes fibreglass racing boats.'
       ],
       history: [
-        'Dhows carried pearls, dates and timber for centuries. This is one of the largest dhow-building yards left in the world.'
+        'Dhows carried pearls, dates and timber for centuries. This is one of the largest dhow-building yards left in the world.',
+        'The craft is passed down in families. The National wrote about a boat builder who had once dived for pearls and still worked here with his sons at 85. Today boats are made of fibreglass too, and building only with wood is in danger of dying out.'
       ],
       religious: null,
       highlights: ['Boats in every stage of building'],
@@ -5059,7 +5098,9 @@ TG.registerCountry('uae', 'en', {
         'The area has walking trails, honey farms and quiet roads for cycling.'
       ],
       history: [
-        'The castle was built in the 19th century and restored in the late 1940s. In 2025 UN Tourism named Masfout one of its Best Tourism Villages.'
+        'Masfout was once a lonely mountain village that lived from its own means. Bandits raided it. A former Ruler of Ajman is remembered for protecting it and for setting up a school.',
+        'The castle was built in the 19th century and restored in the late 1940s. It now holds the museum.',
+        'In October 2025 UN Tourism named Masfout one of its Best Tourism Villages, chosen from 270 villages in 65 countries. In February 2026 the new Masfout Gate opened.'
       ],
       religious: null,
       highlights: ['Museum in the old fort', 'Hilltop castle', 'Mountain trails'],
@@ -5080,7 +5121,8 @@ TG.registerCountry('uae', 'en', {
         'The white-stone Hassa Buweid Castle, built in 1976, stands on a hill in a nearby village.'
       ],
       history: [
-        'The fort dates from the time of Sheikh Rashid bin Humaid Al Nuaimi, who ruled from 1928 to 1981. The museum was formally opened in October 2026.'
+        'The fort dates from the time of Sheikh Rashid bin Humaid Al Nuaimi, who ruled from 1928 to 1981. For a time it held a small museum with weapons, Bedouin jewellery and crafts.',
+        'It was then developed into a museum with 13 rooms and a central courtyard. Sheikh Ammar bin Humaid Al Nuaimi, Crown Prince of Ajman, opened it in October 2026.'
       ],
       religious: null,
       highlights: ['Bedouin silver', 'Falaj-watered palms', 'Hassa Buweid Castle'],
@@ -5161,7 +5203,8 @@ TG.registerCountry('uae', 'en', {
         'The streets around it still have a few ruined coral houses.'
       ],
       history: [
-        'The fort was built in 1768, when the town grew up around it. It was the Ruler\'s home until 1969, then a police station, and opened as a museum in 2000.'
+        'Sheikh Rashid bin Majid built the fort in 1768 as the home of the ruling family, and the town grew up around it. The family lived here until 1969. Then it was a police station.',
+        'It opened as a museum in 2000. Later it was restored for nine years and opened again in 2015. The museum keeps finds from Ed-Dur and Tell Abraq, among them two falcon statues without heads.'
       ],
       religious: null,
       highlights: ['Finds from Ed-Dur', 'Ruler\'s majlis'],
@@ -5183,7 +5226,9 @@ TG.registerCountry('uae', 'en', {
         'Low walls, tombs, a square fort and a small temple mark one of the largest ancient towns on the Gulf coast. Roman glass and coins show how widely it traded.'
       ],
       history: [
-        'It flourished in the 1st century BC and 1st century AD and was linked with Mleiha inland. It is on the UAE\'s tentative list for UNESCO.'
+        'It flourished in the 1st century BC and 1st century AD and was linked with Mleiha inland. It was probably an important port. Some researchers think it is Omana, a port named in ancient writings, but this is not certain.',
+        'An Iraqi team was the first to dig here, in 1973–74. In the late 1980s Belgian archaeologists found a temple. An inscription in Aramaic, mostly damaged, has one clear word: Shamash, the name of the sun god.',
+        'About 500 tombs were found too, with pearls, iron, pottery and glass. The site is on the UAE\'s tentative list for UNESCO.'
       ],
       religious: null,
       highlights: ['Temple of the sun god Shamash', 'Square fort'],
@@ -5205,7 +5250,9 @@ TG.registerCountry('uae', 'en', {
         'A tall mound on the border with Sharjah hides a massive round fortress tower and a communal tomb where hundreds of people were buried.'
       ],
       history: [
-        'People lived here from about 2500 to 300 BC. It was once on the coast and traded with Mesopotamia, Bahrain and the Indus Valley.'
+        'People lived here from the Bronze Age, about 2500 to 2200 BC, through the Iron Age. It was once on the coast and traded with Mesopotamia, Bahrain and the Indus Valley. It was probably one of the main places of Magan, a land named in Sumerian texts.',
+        'It had a round tower about 40 metres wide. Next to it is a round tomb with the bones of more than 300 people. It was never robbed, because it had been covered by layers of earth since about 2000 BC.',
+        'A team from Copenhagen led by Daniel Potts dug here from 1989 to 1998. They found ivory combs, some still lying at the back of the skulls.'
       ],
       religious: null,
       highlights: ['Bronze Age tower', 'Umm an-Nar period tomb'],
@@ -5225,7 +5272,8 @@ TG.registerCountry('uae', 'en', {
         'Two round and two square towers stand at the corners of this well-restored fort, with three watchtowers nearby. Inside is a small museum about the oasis.'
       ],
       history: [
-        'It was built in the 19th century to protect farms watered by the falaj.'
+        'The fort was built about 1825 by the Ruler Abdullah bin Rashid Al Mualla, some 30 kilometres inland from the coast. It protected farms watered by the falaj.',
+        'The restoration lasted from 2009 to 2015. The fort now holds a museum.'
       ],
       religious: null,
       highlights: ['Four corner towers', 'Watchtowers in the palm groves'],
@@ -5246,7 +5294,8 @@ TG.registerCountry('uae', 'en', {
         'Archaeologists have found a monastery and a pearling town here. You need a boat to reach it, and there are no shops or toilets.'
       ],
       history: [
-        'The monastery dates from the late 6th to mid-8th century. The pearling town next to it, announced in 2023, is the oldest known in the Gulf.'
+        'The monastery was announced on 3 November 2022. Tests on its foundations point to the years between 534 and 656, and it was in use until about the mid-8th century. It is the second one found in the UAE, after Sir Bani Yas.',
+        'The pearling town next to it, announced in 2023, is the oldest known in the Gulf. Researchers think this may have been the centre of the lost town and region of Tu\'am.'
       ],
       religious: null,
       highlights: ['Birds and gazelles', 'Monastery and pearling town'],
@@ -5349,7 +5398,7 @@ TG.registerCountry('uae', 'en', {
         'The line is 2.83 km long, and riders used to fly face down at up to 150 km/h above the valleys.'
       ],
       history: [
-        'It opened in February 2018 and entered the Guinness World Records.'
+        'It opened at the beginning of February 2018 and entered the Guinness World Records as the longest zip line in the world, with 2.83 kilometres. The record before that was held by a line in Puerto Rico of 2.2 kilometres.'
       ],
       religious: null,
       highlights: ['2.83-km zip line'],
@@ -5370,7 +5419,8 @@ TG.registerCountry('uae', 'en', {
         'Restoration goes on in stages, so one or two rooms may be shut.'
       ],
       history: [
-        'The fort was rebuilt after British forces destroyed the town\'s defences in 1819–1820. It was the Al Qasimi family\'s home until 1964, then a police headquarters and prison, and became a museum in 1987. Renewed galleries opened in November 2025.'
+        'A first fort on this site is dated to the time of Persian rule here, between 1736 and 1749. British forces attacked the town in 1809 and again in December 1819, and its defences were destroyed. The fort was then rebuilt.',
+        'It was the Al Qasimi family\'s home until 1964, then a police headquarters and prison, and became a museum in 1987. Renewed galleries opened in November 2025.'
       ],
       religious: null,
       highlights: ['Julfar and archaeology galleries', 'Madbasa (date syrup store)', 'Traditional silver'],
@@ -5390,7 +5440,8 @@ TG.registerCountry('uae', 'en', {
         'The last hill fort in the UAE stands on a cone of rock between palm gardens, mountains and the sea. A stepped path climbs to its two small towers.'
       ],
       history: [
-        'In December 1819 a few hundred local people held out here for days against a British force. The mud-brick fort was restored in the late 1990s and is on the UAE\'s tentative list for UNESCO.'
+        'In December 1819 a few hundred local people held out here for days against a British force. The town of Ras Al Khaimah had already fallen on 9 December. On 18 December troops landed at Rams and fought their way inland through the palm gardens. On 22 December the fort had to give up.',
+        'The fall of the fort led to the peace treaty of January 1820 between Britain and the Gulf sheikhs. The mud-brick fort was restored in the late 1990s and is on the UAE\'s tentative list for UNESCO.'
       ],
       religious: null,
       highlights: ['Sunset view', 'Bronze Age tombs at the foot of the hill'],
@@ -5411,7 +5462,9 @@ TG.registerCountry('uae', 'en', {
         'Parts have been restored, and an art festival fills the lanes every winter.'
       ],
       history: [
-        'The Zaab tribe lived here by pearls, fishing and trade. Most families moved away between 1968 and 1971. It is on the UAE\'s tentative list for UNESCO.'
+        'The Zaab tribe is said to have founded the village in the late 16th century. They lived by pearls, fishing and trade. Around 1900 there were about 500 houses and 25 pearling boats. In the 1920s the pearl trade broke down, when cultured pearls came on the market.',
+        'Most families moved away between 1968 and 1971, many of them to Abu Dhabi, after a dispute with the Ruler of that time. The village has hardly been changed since then.',
+        'The village has been restored step by step since about 2010. The village is on the UAE\'s tentative list for UNESCO.'
       ],
       religious: null,
       highlights: ['Merchant\'s house with wind tower', 'Old mosque', 'Ras Al Khaimah Art Festival'],
@@ -5431,7 +5484,8 @@ TG.registerCountry('uae', 'en', {
         'A rough path climbs to the ruins of a medieval palace and water tank above the palm gardens. In the plain below lie more than a hundred prehistoric tombs.'
       ],
       history: [
-        'People call it the palace of the Queen of Sheba or Queen Zenobia, but it was built for the rulers of Julfar in the Middle Ages. The tombs are far older, from the Umm an-Nar and Wadi Suq periods.'
+        'People call it the palace of the Queen of Sheba or Queen Zenobia, but it was built for the rulers of Julfar in the Middle Ages. The heritage department dates it to the 13th to 16th centuries and calls it the only old Islamic palace known in the UAE.',
+        'The tombs at Shimal are far older, from the Umm an-Nar and Wadi Suq periods. The oldest were built between 2600 and 2000 BC. Archaeologists dug here in the 1980s, and in 1989 the government put Shimal under protection.'
       ],
       religious: null,
       highlights: ['Palace ruins and cistern', 'Wadi Suq tombs'],
@@ -5453,7 +5507,8 @@ TG.registerCountry('uae', 'en', {
         'A summer residence of the Al Qasimi family with a tower, a mosque and palm gardens stands quietly inland from the city.'
       ],
       history: [
-        'In January 1820 the General Maritime Treaty between Britain and the Gulf sheikhs was signed here, shaping the region for the next 150 years.'
+        'Al Falayah was the summer home of the ruling Al Qasimi family. The fort was built in the 18th century among palm gardens, away from the heat of the town.',
+        'After the British attack of December 1819 the Gulf sheikhs signed the General Maritime Treaty with Britain, from January 1820. Several of them signed it here. Sources do not fully agree on who signed here and who signed in the town. The treaty shaped the region for the next 150 years.'
       ],
       religious: null,
       highlights: ['Historic mosque', 'Watchtower'],
@@ -5475,7 +5530,8 @@ TG.registerCountry('uae', 'en', {
         'Under low mounds near the shore north of the city lies one of the great ports of the medieval Gulf, known for pearls and trade with India and China.'
       ],
       history: [
-        'It was at its height from the 14th to the 16th century. The famous navigator Ahmad ibn Majid is said to have been born here.'
+        'Julfar had two places. The first was the fortified port of Kush, from the 5th to the 13th century. Then came a new town, which was at its height from the 14th to the 16th century. It was a famous and rich trading town of the lower Gulf.',
+        'In time the waterways silted up. In the late 16th century life and trade moved south to Ras Al Khaimah. The famous navigator Ahmad ibn Majid is said to have been born in Julfar.'
       ],
       religious: null,
       highlights: ['Site of a historic port'],
@@ -5515,7 +5571,8 @@ TG.registerCountry('uae', 'en', {
         'The oldest mosque in the city has a low roof on rows of thick pillars built from coral stone and beach rock. It was carefully restored and is used for prayer.'
       ],
       history: [
-        'It dates from the late 18th century, on the site of an even earlier mosque.'
+        'The mosque dates from the late 18th century, on the site of an even earlier mosque. British forces destroyed the mosque in about 1820, and it was built again.',
+        'The walls are made of coral and beach stones with plaster, and the restoration used the same old method. It is the largest old mosque still standing in the UAE.'
       ],
       religious: ['An active mosque in simple Gulf style, open to Muslims for prayer.'],
       highlights: ['Coral-stone columns'],
@@ -5535,7 +5592,8 @@ TG.registerCountry('uae', 'en', {
         'A boat takes you through mangroves to a floating platform where guides explain how divers worked and how pearls are grown today. You see an oyster opened.'
       ],
       history: [
-        'Abdulla Al Suwaidi set up the farm in memory of his grandfather, one of the last pearl divers of Ras Al Khaimah.'
+        'Abdulla Al Suwaidi set up the farm in memory of his grandfather Mohammed, one of the last pearl divers of Ras Al Khaimah. Sources give 2004 or 2005 as the year.',
+        'It is known as the first farm for cultured pearls in the region. It lies in the lagoon of Al Rams, a fishing village, and still sells its pearls to jewellers.'
       ],
       religious: null,
       highlights: ['Boat ride below the mountains', 'Oyster opening'],
@@ -5598,7 +5656,7 @@ TG.registerCountry('uae', 'en', {
         'Warm mineral water of about 40 °C feeds separate bathing pools for men and women. A hotel and spa stand on the hill above.'
       ],
       history: [
-        'The springs have watered palm gardens here for thousands of years, and many ancient tombs are nearby.'
+        'The springs have watered palm gardens here for thousands of years, and many ancient tombs are nearby. Khatt shows more than 5,000 years of settlement and is called the longest inhabited place in the emirate.'
       ],
       religious: null,
       highlights: ['Hot mineral pools', 'Palm gardens'],
@@ -5618,7 +5676,8 @@ TG.registerCountry('uae', 'en', {
         'Big family resorts line white beaches on this man-made group of islands. It also hosts the famous New Year\'s Eve fireworks of Ras Al Khaimah.'
       ],
       history: [
-        'The islands reach about 4.5 km into the sea and were built from the 2000s. A very large resort, Wynn Al Marjan Island, is under construction.'
+        'The islands reach about 4.5 km into the sea and were built from the 2000s.',
+        'A very large resort, Wynn Al Marjan Island, is under construction. Its beach of 550 metres was completed in 2026. The opening was first planned for early 2027 and has been moved to September 2027.'
       ],
       religious: null,
       highlights: ['Hotel beaches', 'New Year fireworks'],
@@ -5799,7 +5858,9 @@ TG.registerCountry('uae', 'en', {
         'You cannot simply drive in. Small guided groups are taken during the hiking season to protect the valley.'
       ],
       history: [
-        'The valley became the country\'s first mountain protected area in 2009 and closed to the public in 2013. Guided visits began in January 2026, and UNESCO added it to the World Heritage List on 25 July 2026, the first natural site in the UAE.'
+        'The valley became the country\'s first mountain protected area in 2009 and closed to the public in 2013. Reports also call it the first national park of the UAE. It covers about 220 square kilometres.',
+        '1,099 kinds of animals and plants have been recorded here. Guided visits began in January 2026.',
+        'UNESCO added it to the World Heritage List on 25 July 2026, at a meeting in Busan in South Korea. It is the first natural site in the UAE and the third World Heritage site of the country.'
       ],
       religious: null,
       highlights: ['Year-round waterfall', 'Rare freshwater life'],
@@ -5820,7 +5881,8 @@ TG.registerCountry('uae', 'en', {
         'Two watchtowers on the hill behind it give a fine view over palms and sea.'
       ],
       history: [
-        'It is also called the Ottoman Mosque. Tests on its foundations date it to about 1599, although older dates are also quoted. It was restored and reopened in 2003.'
+        'It is also called the Ottoman Mosque. For a long time its age was disputed, because there is no wood in the building that could be tested. Years such as 1446 were quoted. In 2017 the result of a test on samples from the foundations, done in a laboratory in the United States, was announced: about 1599, give or take nine years.',
+        'One pillar in the middle carries all four domes. The mosque was restored and reopened in March 2003.'
       ],
       religious: ['An active mosque, used for daily prayers.'],
       highlights: ['Unique four-domed roof', 'Watchtowers above'],
@@ -5840,7 +5902,7 @@ TG.registerCountry('uae', 'en', {
         'White granite and marble, 65 domes and tall minarets rise against the mountains. The mosque and its courtyards can hold about 28,000 worshippers.'
       ],
       history: [
-        'It opened in 2015 and is named after the founding President of the UAE.'
+        'It opened in 2015 and is named after the founding President of the UAE. It follows the Ottoman style and is the second largest mosque in the country. Sources differ on how many people it holds, from 20,000 to 32,000.'
       ],
       religious: ['An active Friday mosque, open to Muslims for all prayers.'],
       highlights: ['Mountain backdrop', 'Night lighting'],
@@ -5860,7 +5922,9 @@ TG.registerCountry('uae', 'en', {
         'Round and square towers grow out of a rocky mound over the ruins of the old village. It is one of the oldest and most handsome forts in the country.'
       ],
       history: [
-        'It was built around the 16th century. A British warship shelled it in 1925 and destroyed three towers; it was later restored.'
+        'It was built around the first half of the 16th century and renewed between about 1650 and 1700.',
+        'On 20 April 1925 a British warship shelled it for an hour and a half, after a dispute with Sheikh Hamad bin Abdullah, and destroyed three towers. He also had to pay a fine.',
+        'After that the fort stood neglected for decades. It was restored from 1997 to 2000 with the same materials it was built with.'
       ],
       religious: null,
       highlights: ['Views to sea and mountains', 'Restored houses at its foot'],
@@ -5880,7 +5944,7 @@ TG.registerCountry('uae', 'en', {
         'Archaeology halls show soapstone vessels, copper and pottery from local graves. Heritage halls cover farming, fishing, crafts, clothes and weapons.'
       ],
       history: [
-        'A small display began in a library in 1969; the museum opened in November 1991.'
+        'A small display began in a library in 1969, with coins, farm tools, pottery and weapons. The museum opened in November 1991, when the emirate also set up its department for antiquities and heritage.'
       ],
       religious: null,
       highlights: ['Bronze and Iron Age finds', 'Model palm-frond house'],
@@ -5900,7 +5964,8 @@ TG.registerCountry('uae', 'en', {
         'A simple, strong mud-brick fort stands among palms in the narrow valley that joins the coast with the interior.'
       ],
       history: [
-        'It was probably built in the 18th century to control the pass. An Iron Age tomb and carved stones found nearby show that the route is thousands of years old.'
+        'The fort guards Wadi Ham, the old way through the mountains between the coast and the inland. A battle was fought at this place around 1745. The fort was built some time after that and certainly stood by 1808, when it was in the hands of troops of the first Saudi state.',
+        'An older fortress from the Iron Age had stood here before. An Iron Age tomb and carved stones found nearby show that the route is thousands of years old.'
       ],
       religious: null,
       highlights: ['Palm gardens', 'Mountain pass scenery'],
@@ -5920,7 +5985,8 @@ TG.registerCountry('uae', 'en', {
         'The restored palace, with a watchtower on the hill above it, looks over ruined stone houses and old farm terraces.'
       ],
       history: [
-        'It was built around 1830 as a residence of the ruling Al Sharqi family. Rock carvings can be found in the valley.'
+        'Sheikh Abdullah bin Hamdan Al Sharqi, of the ruling family, built the fortified house in 1932, together with a mosque, a majlis and the watchtower. Some guides give a date around 1830, but the research about the house names 1932.',
+        'He lived here until 1958, when he moved to a house in Mirbah. The tower was first the home of his younger brother Suhail. Rock carvings can be found in the valley.'
       ],
       religious: null,
       highlights: ['Hilltop watchtower', 'Old village'],
@@ -5942,7 +6008,8 @@ TG.registerCountry('uae', 'en', {
         'Near the Oman border, a restored mud-brick fort stands inside the walls of a much larger and older fortress.'
       ],
       history: [
-        'The outer walls are about 3,000 years old; the present fort is from the 18th or 19th century.'
+        'Under the fort lie the remains of a much older one. Its outer walls are about 3,000 years old, from the Iron Age, and it was one of the largest buildings of that time in southeastern Arabia. Pieces of pottery show that people were here even earlier.',
+        'The present fort was probably built in the 18th century. Archaeologists from the University of Sydney dug here in 1996, and the fort was restored between 2003 and 2005.'
       ],
       religious: null,
       highlights: ['Iron Age walls'],
@@ -6022,7 +6089,8 @@ TG.registerCountry('uae', 'en', {
         'A quiet beach and a busy small harbour lie beneath the high cliffs of Musandam. Dhow trips go north to bays for swimming and dolphin watching.'
       ],
       history: [
-        'Dibba was a famous market town before Islam and saw one of the battles that followed the Prophet Muhammad\'s death, in 632–633.'
+        'Dibba was a famous market town before Islam. The old writer Ibn Habib says that merchants came here from Sindh, India and China, and from East and West.',
+        'One of the battles that followed the Prophet Muhammad\'s death was fought here, in about 632–633. Laqit bin Malik Al Azdi led the rebels, and Hudhayfah led the Muslim army. Laqit was killed in the battle.'
       ],
       religious: null,
       highlights: ['Dhow cruises', 'Dibba Fort'],
@@ -6102,7 +6170,8 @@ TG.registerCountry('uae', 'en', {
         'Roadside stalls stretch along the mountain highway with carpets, pottery, plants, toys, honey and fresh mangoes in season.'
       ],
       history: [
-        'It started as a few farmers selling to weekend drivers and grew into a landmark. Masafi, next door, gave its name to the famous bottled water.'
+        'Nobody wrote down exactly how the market began. The story told here is that three farmers came to the mosque on Fridays. After the prayer they unloaded their trucks and sold their produce beside the road.',
+        'It grew into a landmark and has long been open every day, but the name stayed. Masafi, next door, gave its name to the famous bottled water.'
       ],
       religious: null,
       highlights: ['Carpets and clay pots', 'Local fruit and honey'],
