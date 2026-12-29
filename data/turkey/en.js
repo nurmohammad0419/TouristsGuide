@@ -212,9 +212,10 @@ TG.registerCountry('turkey', 'en', {
         'Its nickname comes from the blue-and-white İznik tiles — more than 20,000 of them — that line the galleries, along with 200 stained-glass windows.'
       ],
       history: [
-        'Built between 1609 and 1617 for the young Sultan Ahmed I by the architect Sedefkâr Mehmed Ağa, a pupil of Mimar Sinan, on the site of the Byzantine Great Palace.',
-        'Its six minarets caused controversy, since only the Grand Mosque in Makkah had six at the time; the Sultan is said to have paid for a seventh minaret in Makkah to settle the matter.',
-        'A long structural restoration finished in 2023, and the interior is once again fully open.'
+        'Sultan Ahmed I was a teenager when he ordered this mosque. In 1606 he had signed an unwelcome peace with Austria, and he hoped to win God\'s favour with a great building. Sultans before him had paid for their mosques with the riches of a victory. Work began in 1609 under Sedefkâr Mehmed Ağa, who had learned from Sinan.',
+        'The place was chosen with care: beside the old Byzantine hippodrome, on the ground of the emperors\' Great Palace, and right in front of Hagia Sophia.',
+        'The six minarets caused trouble, because scholars said that so many did not suit a mosque outside Makkah. A well-known story says that the sultan paid for a seventh minaret in Makkah to end the quarrel. Historians doubt it.',
+        'The mosque was finished around 1617, and Ahmed died in the same year, only 27 years old. His tomb is beside it. A large restoration began in 2018, and the mosque reopened completely in April 2023.'
       ],
       religious: ['It is a working mosque, one of Istanbul\'s busiest for Friday prayers, and visitors are welcome outside prayer times.'],
       highlights: ['İznik tilework in the upper galleries', 'The painted central dome', 'Marble mihrab and mother-of-pearl minbar', 'The courtyard and ablution fountain', 'Hippodrome obelisks on the square outside'],
@@ -235,8 +236,10 @@ TG.registerCountry('turkey', 'en', {
         'Highlights include the Imperial Treasury with the Topkapı Dagger and the 86-carat Spoonmaker\'s Diamond, the Sacred Relics rooms, and the Harem — the private quarters of the sultan\'s household.'
       ],
       history: [
-        'Mehmed II began the palace in the 1460s, soon after the conquest of Constantinople. It was the main residence and seat of government of the Ottoman sultans until the 1850s, when the court moved to Dolmabahçe.',
-        'It became a museum in 1924, one of the first acts of the young republic.'
+        'Mehmed II took Constantinople in 1453 and began this palace about six years later, on the headland where the old Greek city had stood. The first buildings were ready by about 1478. For almost four centuries the sultans lived here and governed the empire from its courtyards.',
+        'The palace was never finished in one plan. Each sultan added rooms, kiosks and gardens. The harem, the private home of the family, moved here in the 1530s, in the time of Süleyman the Magnificent. In 1574 a fire destroyed the kitchens, and the architect Sinan rebuilt them with the tall chimneys you still see.',
+        'In the 19th century the court wanted a modern palace in the European style. In 1856 Sultan Abdülmecid I moved to Dolmabahçe, and Topkapı kept only the treasury, the library and the relics.',
+        'A decree of 3 April 1924, less than six months after the republic was founded, turned the palace into a museum.'
       ],
       religious: ['The Chamber of the Sacred Relics holds items attributed to the Prophet Muhammad ﷺ, including a mantle, a seal and hairs of his beard, together with swords of the early caliphs. The Qur\'an is recited continuously in the room, a practice kept up since the 16th century.'],
       highlights: ['Imperial Treasury', 'Sacred Relics chambers', 'The Harem (separate ticket)', 'Baghdad and Revan Kiosks with Bosphorus views', 'Palace kitchens and the Chinese porcelain collection', 'Hagia Irene church in the first courtyard'],
@@ -257,8 +260,10 @@ TG.registerCountry('turkey', 'en', {
         'Two of the column bases are carved Medusa heads, one upside down and one on its side — nobody knows why.'
       ],
       history: [
-        'Constructed in 532 CE under Justinian I, fed by aqueducts from the Belgrade Forest 19 km away, and large enough to hold about 80,000 cubic metres of water.',
-        'It was forgotten after the Ottoman conquest and rediscovered in the 16th century when a scholar found locals drawing water — and fish — through holes in their basement floors. A major restoration added new lighting and art installations before it reopened in 2022.'
+        'In January 532 a revolt called the Nika riots burned down much of Constantinople. Emperor Justinian rebuilt the city, and this store of water was part of the work. It lay under a large public hall, a basilica, which gave it its name.',
+        'Water came through aqueducts from the forests outside the city and served the palace and the buildings around it. The builders saved time and money by taking columns from older buildings. That is why so many of them do not match.',
+        'After the Ottoman conquest the palace no longer needed it, and the cistern was almost forgotten. Around 1545 the French scholar Petrus Gyllius heard that people nearby lowered buckets through holes in their floors and even caught fish. He found the way down and wrote about it.',
+        'From 1985 workers cleaned out the mud, and the cistern opened to visitors in 1987. Nobody knows where the two Medusa heads came from. After another long restoration it opened again in 2022.'
       ],
       religious: null,
       highlights: ['The two Medusa heads', 'The "Hen\'s Eye" weeping column', 'Contemporary sculpture and light installations', 'Raised walkways over the water'],
@@ -279,8 +284,10 @@ TG.registerCountry('turkey', 'en', {
         'The complex (külliye) around it included madrasas, a hospital, a soup kitchen, a caravanserai and baths — a whole social welfare system in stone. The terrace behind it looks out over the Golden Horn.'
       ],
       history: [
-        'Built 1550–1557 for Sultan Süleyman the Magnificent by Mimar Sinan, the chief imperial architect, at the height of Ottoman power.',
-        'Sinan called it his "journeyman work" (he reserved "masterpiece" for the Selimiye in Edirne). The tombs of Süleyman and his wife Hürrem Sultan (Roxelana) stand in the garden; Sinan\'s own modest tomb is just outside the wall.'
+        'Süleyman the Magnificent ruled the Ottoman Empire at its strongest. He gave his chief architect Sinan the task of building a mosque worthy of it. Work began in 1550 and took about seven years, very fast for such a building.',
+        'It was much more than a mosque. Around it stood schools, a hospital, a kitchen that fed the poor, baths and an inn. Süleyman was buried in the garden in 1566, near his wife Hürrem Sultan, and Sinan lies in a small tomb at the corner.',
+        'The great fire of 1660 damaged the mosque, and in the earthquake of 1766 part of the dome fell. In the 19th century the Fossati brothers repainted the inside in a baroque style that hid much of Sinan\'s work.',
+        'During the First World War weapons were stored in the courtyard, and some of them exploded and started a fire. The damage was not fully repaired until 1956. Another large restoration, from 2007 to 2010, brought back part of the older decoration.'
       ],
       religious: ['A working mosque with a large congregation. The tombs of Süleyman and Hürrem are open to visitors separately.'],
       highlights: ['The main dome and its acoustics', 'Tombs of Süleyman and Hürrem Sultan', 'Mimar Sinan\'s tomb', 'Golden Horn terrace view', 'The surrounding külliye and old bean-stew restaurants'],
@@ -301,8 +308,10 @@ TG.registerCountry('turkey', 'en', {
         'The oldest part, the Cevahir Bedesten, still deals in antiques and silver. Beyond the gates the market spills downhill through hans and side streets all the way to the Spice Bazaar.'
       ],
       history: [
-        'Begun in 1455 under Mehmed II as a small bedesten, it grew over centuries into a vast covered quarter and survived fires and earthquakes, being rebuilt each time.',
-        'It was the commercial heart of the Ottoman Empire and, for a long period, effectively its stock exchange.'
+        'The market began in 1455, two years after the Ottoman conquest. Mehmed II built a strong stone hall, a bedesten, for cloth and jewels, and its rent paid for the upkeep of Hagia Sophia. A second hall, the Sandal Bedesten, followed. Traders opened shops in the streets between and around them.',
+        'The streets were later roofed, and the market became a town of its own with gates that were locked at night. Each trade had its street, and many street names still tell you which. An old survey from 1890 counted 4,399 shops.',
+        'Fire and earthquakes struck again and again: the records tell of great fires in 1701, 1750, 1791 and 1826 and an earthquake in 1766. The worst blow came with the earthquake of 1894, after which the market was rebuilt somewhat smaller.',
+        'The last great fire was in 1954. The repairs took about five years. Merchants still trade here under the same vaults.'
       ],
       religious: null,
       highlights: ['Cevahir (Inner) Bedesten antiques', 'Jewellers\' Street (Kalpakçılar Caddesi)', 'Zincirli Han and other courtyards', 'Hand-painted Kütahya ceramics', 'Turkish delight and coffee shops'],
@@ -323,8 +332,10 @@ TG.registerCountry('turkey', 'en', {
         'It sits in the Eminönü waterfront quarter beside the New Mosque, the Galata Bridge fishermen and the ferry terminals, with the city\'s best fish sandwich stalls just outside.'
       ],
       history: [
-        'Completed in 1664 as part of the New Mosque (Yeni Cami) complex, funded by duties on goods from Egypt — hence its Turkish name, the "Egyptian Bazaar".',
-        'For centuries it was the city\'s main market for spices, medicines and herbal remedies.'
+        'The story begins with two powerful women. In 1597 Safiye Sultan, mother of Mehmed III, began a mosque on this shore. When her son died, she lost her power, and the building stood unfinished for more than half a century. Turhan Sultan, mother of Mehmed IV, took it up again around 1660.',
+        'The market was built beside the New Mosque so that its rents could pay for the mosque and its school. It was finished around 1664. The taxes from Egypt helped to pay for it, and that is why it is called the Egyptian Bazaar, Mısır Çarşısı in Turkish.',
+        'The shops sold spices, herbs and medicines. For a long time people came here as we go to a pharmacy: the sellers knew which plant was used for which illness.',
+        'Two large fires damaged the building. It took its present form in the restoration of 1940 to 1943, and it was restored again in the years up to 2018.'
       ],
       religious: null,
       highlights: ['Spices, saffron and herbal teas', 'Turkish delight and baklava shops', 'Hidden wholesale lanes behind the bazaar', 'New Mosque (Yeni Cami) next door', 'Galata Bridge and fish sandwiches'],
@@ -342,11 +353,13 @@ TG.registerCountry('turkey', 'en', {
       tagline: 'European opulence on the Bosphorus, and the room where Atatürk died.',
       overview: [
         'Dolmabahçe is the opposite of Topkapı: one enormous symmetrical building, 285 rooms and 46 halls, stretching 600 m along the Bosphorus behind a white marble gate.',
-        'The Ceremonial Hall has a 36 m dome and a 4.5-tonne Bohemian crystal chandelier, a gift from Queen Victoria. The Crystal Staircase has banisters of Baccarat crystal.'
+        'The Ceremonial Hall has a 36 m dome and a 4.5-tonne Bohemian crystal chandelier. It was long said to be a gift from Queen Victoria, but a receipt found in 2006 shows that the sultan paid for it. The Crystal Staircase has banisters of Baccarat crystal.'
       ],
       history: [
-        'Built 1843–1856 for Sultan Abdülmecid I, who wanted a palace to match those of Europe, at a cost that helped bankrupt the treasury.',
-        'It served as the main imperial residence until 1922. Mustafa Kemal Atatürk used it as his Istanbul base and died here on 10 November 1938 at 09:05 — every clock in the palace is still set to that time.'
+        'Sultan Abdülmecid I found old Topkapı too medieval for his time. Between 1843 and 1856 he had this palace built on the shore. Hacı Said Ağa led the works, and the architects were Garabet Balyan and his son Nigoğayos, from an Armenian family that served the sultans.',
+        'The price was enormous: about five million gold coins, or some 35 tonnes of gold. That was roughly a quarter of the yearly taxes, at a time when the empire was already short of money. About 14 tonnes of gold leaf went on the ceilings.',
+        'Six sultans lived here. Abdülhamid II did not feel safe by the water and moved up the hill to Yıldız Palace. The sultanate was abolished in 1922. The last of the family to live here was the caliph Abdülmecid Efendi, who had to leave the country in March 1924.',
+        'Atatürk used the palace when he was in Istanbul. He died in a room of the palace on 10 November 1938 at five past nine in the morning. The palace opened as a museum in 1984.'
       ],
       religious: null,
       highlights: ['Ceremonial Hall and the great chandelier', 'Crystal Staircase', 'Atatürk\'s bedroom', 'The Harem apartments', 'Clock Tower and Bosphorus gardens', 'National Palaces Painting Museum next door'],
@@ -367,8 +380,10 @@ TG.registerCountry('turkey', 'en', {
         'The quarter below is full of coffee roasters, music shops, design stores and the Galata Mevlevi Lodge where dervish ceremonies are still performed.'
       ],
       history: [
-        'Built in 1348 by the Genoese, who ran a self-governing colony here, as "Christea Turris" — the Tower of Christ — the tallest building in the city at the time.',
-        'The Ottomans used it as a fire watchtower. Legend says the 17th-century aviator Hezârfen Ahmed Çelebi glided from the tower across the Bosphorus on artificial wings.'
+        'Merchants from Genoa ran their own walled town here, across the water from Byzantine Constantinople. They finished this tower in 1348 as the strongest point of their walls. It is usually said that they called it the Tower of Christ, though newer research prefers the name Tower of the Holy Cross.',
+        'When the Ottomans took Constantinople in 1453, Galata gave itself up without a fight. The top of the tower was changed soon after. Later it was used as a prison, and then as a lookout for fires, a constant danger in a city of wooden houses.',
+        'Fires damaged the tower itself, and it was repaired in 1794 and in the 1830s. In 1875 its cone was lost, and for about 90 years the tower stood without one. The present cone was added in the restoration of 1965 to 1967.',
+        'A famous story from the 17th century says that Hezârfen Ahmed Çelebi flew from here to the Asian side with wings he had made. Only one writer of the time, Evliya Çelebi, tells it. Since 2020 the tower has been a museum.'
       ],
       religious: null,
       highlights: ['360° viewing balcony', 'Museum floors inside the tower', 'Galata Mevlevi Lodge Museum', 'Karaköy cafés and the steep Kamondo Steps', 'Tünel — the world\'s second-oldest underground railway (1875)'],
@@ -389,8 +404,10 @@ TG.registerCountry('turkey', 'en', {
         'The cheapest and best way to see it is the Şehir Hatları public ferry from Eminönü up to Anadolu Kavağı, a full-day round trip with a long lunch stop at the top.'
       ],
       history: [
-        'Control of the strait has shaped history for three thousand years: Jason and the Argonauts in myth, Darius\' bridge of boats, the Byzantine chain across the Golden Horn, and Mehmed II\'s Rumeli Fortress built in 1452 to cut Constantinople off before the conquest.',
-        'The 1936 Montreux Convention still governs passage through the strait.'
+        'Whoever holds this strait controls the only way by sea between the Black Sea and the Mediterranean. In 513 BCE the Persian king Darius crossed it with his army on a bridge of boats, built by Mandrocles of Samos.',
+        'The Ottomans closed it step by step. Sultan Bayezid I built the fortress Anadolu Hisarı on the Asian shore in the 1390s. In 1452 Mehmed II raised Rumeli Hisarı on the other side, at the narrowest point, in about four months. No ship could now bring help to Constantinople, and the city fell the next year.',
+        'In later centuries it was a place of pleasure. Sultans built palaces on the water, and rich families built wooden summer houses called yalı.',
+        'The Montreux Convention of 1936 lets merchant ships pass freely but limits warships. The first bridge between the two continents opened in 1973, and since 2013 trains have run through the Marmaray tunnel under the sea bed.'
       ],
       religious: null,
       highlights: ['Rumeli Fortress (Rumeli Hisarı)', 'Ortaköy Mosque under the 15 July Martyrs Bridge', 'Wooden yalı mansions at Kanlıca and Yeniköy', 'Anadolu Kavağı and Yoros Castle', 'Küçüksu and Beylerbeyi palaces', 'Sunset from the deck'],
@@ -411,8 +428,10 @@ TG.registerCountry('turkey', 'en', {
         'The courtyard, shaded by an ancient plane tree and lined with İznik tiles, is full of families: this is where many Istanbul boys are brought before their circumcision ceremony, and where newlyweds come to pray.'
       ],
       history: [
-        'Abu Ayyub died during the Arab siege of Constantinople around 674 CE and was buried outside the city walls. His grave was said to have been rediscovered after the Ottoman conquest.',
-        'Mehmed II built the mosque over it in 1458, the first large mosque the Ottomans raised in the city. Sultans were girded with the sword of Osman here on their accession — the Ottoman equivalent of a coronation. The present mosque dates largely from a rebuilding in 1800.'
+        'Abu Ayyub al-Ansari opened his house in Madinah to the Prophet Muhammad ﷺ after the hijra. Many years later, already an old man, he came with a Muslim army to besiege Constantinople and died here, around 674. He asked to be buried close to the walls.',
+        'When Mehmed II had taken the city in 1453, people looked for the grave. According to the tradition, the sultan\'s teacher Akşemseddin saw the place in a dream. The mosque beside the tomb was built in 1458, five years after the conquest.',
+        'From then on it had a special role. Each new sultan came here to put on the sword of the dynasty, and this ceremony took the place of a coronation. Important people wished to be buried nearby, and so a great cemetery of carved stones grew up the hill.',
+        'The earthquake of 1766 damaged the first mosque so badly that it could not be saved. In 1798 it was taken down to its foundations, and the present one opened in 1800 under Sultan Selim III.'
       ],
       religious: [
         'Abu Ayyub al-Ansari is revered as the host of the Prophet ﷺ in Madinah and as a Companion who died in battle at a great age. His tomb is the most visited ziyarat site in Istanbul.',
@@ -436,8 +455,10 @@ TG.registerCountry('turkey', 'en', {
         'The building stands in the old Edirnekapı quarter beside the Theodosian land walls, away from the tourist centre.'
       ],
       history: [
-        'A monastery stood here from the 4th century, "in the country" (chora) outside Constantine\'s walls. The present church is 11th–12th century.',
-        'Between 1315 and 1321 the statesman and scholar Theodore Metochites paid for the decoration that made it famous. It became a mosque in the 16th century, a museum in 1945, and was reconverted to a mosque, reopening to visitors in 2024.'
+        'A monastery stood here in early Byzantine times, outside the first city walls. The word chora means "in the country". When Emperor Theodosius II built new walls in the 5th century, the monastery came to lie just inside them, but it kept its name.',
+        'The church you see is mostly from the 11th and 12th centuries. Its fame comes from one man, Theodore Metochites, a scholar and the most powerful minister of the empire. Between about 1315 and 1321 he paid for new mosaics and wall paintings. Over the inner door he had himself shown giving the church to Christ.',
+        'Around 1511, under Sultan Bayezid II, the church became a mosque. The pictures were covered, and that helped to save them.',
+        'In the middle of the 20th century American experts cleaned and repaired the mosaics for years, and the building became a museum. In 2020 it was made a mosque again. After long repairs it opened for prayer and for visitors on 6 May 2024.'
       ],
       religious: ['It functions as a mosque today. Some mosaics are screened during prayer; visitors are welcome outside prayer times.'],
       highlights: ['Anastasis (Harrowing of Hell) fresco', 'Mosaic cycle of the life of the Virgin', 'Deesis mosaic', 'Donor portrait of Theodore Metochites', 'The Theodosian land walls nearby'],
@@ -458,8 +479,10 @@ TG.registerCountry('turkey', 'en', {
         'The two districts have filled with antique dealers, third-wave coffee shops and small design studios without quite losing their old neighbourhood feel.'
       ],
       history: [
-        'Greeks settled in Fener after the conquest, and the Ecumenical Patriarchate of Constantinople — still the senior see of Orthodox Christianity — has been based here since 1601.',
-        'Sephardic Jews expelled from Spain in 1492 were resettled in Balat by the Ottomans; the Ahrida Synagogue dates from that period.'
+        'After the conquest of 1453 many of the city\'s Greeks lived in Fener. Around 1600 the Ecumenical Patriarchate moved here too, and it has stayed ever since. It is the first seat among the Orthodox churches of the world.',
+        'Some Greek families of Fener became very rich and powerful in the 18th century. They were called Phanariots, after the Greek name of the quarter. They served the sultan as interpreters and even as princes of what is now Romania.',
+        'Next door in Balat lived Jews. Many of them were descended from the families that Spain had driven out in 1492 and that the Ottomans had welcomed. Their language, a form of old Spanish, was heard in these streets for centuries.',
+        'In the 20th century most Greeks and Jews left, and poorer families from Anatolia moved into the old houses. Many houses were close to falling down. A repair programme paid for by the European Union began in 2003, and artists and cafés followed.'
       ],
       religious: ['The Ecumenical Patriarchate (Church of St George) is open to visitors. Ahrida Synagogue requires advance permission from the Chief Rabbinate.'],
       highlights: ['Coloured houses on Kiremit and Merdivenli Yokuş streets', 'Bulgarian St Stephen Church, built of cast iron', 'Ecumenical Patriarchate, Church of St George', 'Phanar Greek Orthodox College ("the Red Castle")', 'Antique shops and cafés', 'Golden Horn waterfront walk'],
@@ -480,8 +503,10 @@ TG.registerCountry('turkey', 'en', {
         'The collection spans the whole former empire — Mesopotamia, Egypt, Anatolia, the Levant and the classical world.'
       ],
       history: [
-        'Founded in 1891 by the painter and archaeologist Osman Hamdi Bey, who excavated the royal necropolis at Sidon and brought back the sarcophagi that made the museum famous.',
-        'The main building reopened after a long restoration, with galleries rearranged chronologically.'
+        'The museum is the work of one man above all. Osman Hamdi Bey was a painter who had studied in Paris. In 1881 he became director of the imperial museum, at a time when foreign diggers carried many finds out of the country. He fought for rules that kept them here.',
+        'In 1887 he led the digging of the royal tombs of Sidon, in today\'s Lebanon. He found a whole group of splendid stone coffins. The finest is called the Alexander Sarcophagus. It was not made for Alexander himself, but shows him in battle, with traces of the first colours.',
+        'The coffins were too big and too many for the old rooms, so a new building was needed. The architect Alexandre Vallaury designed it, and it opened on 13 June 1891.',
+        'The Museum of the Ancient Orient next door was first an art school. It keeps a clay tablet with the Treaty of Kadesh between Egypt and the Hittites, one of the oldest peace treaties known.'
       ],
       religious: null,
       highlights: ['The Alexander Sarcophagus', 'Sarcophagus of the Mourning Women', 'The Treaty of Kadesh — the oldest known peace treaty (1259 BCE)', 'Ishtar Gate lions from Babylon', 'Tiled Kiosk with early Ottoman ceramics', 'Statues from Ephesus, Aphrodisias and Miletus'],
@@ -502,8 +527,10 @@ TG.registerCountry('turkey', 'en', {
         'Private cars are banned. People get around on foot, by bicycle and in electric buggies, which replaced the horse-drawn carriages in 2020.'
       ],
       history: [
-        'Byzantine emperors exiled unwanted princes and princesses to monasteries here, which is how the islands got their name.',
-        'In the 19th and early 20th centuries they became summer retreats for Istanbul\'s Greek, Armenian and Jewish communities. Leon Trotsky lived on Büyükada from 1929 to 1933.'
+        'In Byzantine times the islands were places of prayer and of punishment. Princes, bishops and empresses who had lost their power were sent to the monasteries here. A convent on Büyükada held the empresses Irene, Zoe and Theophano. Irene had once ruled the whole empire on her own.',
+        'The islands stayed quiet fishing villages until steam ferries began to run in the 19th century. Then wealthy families from the city, many of them Greek, Armenian and Jewish, built the wooden summer houses that you still see.',
+        'On a hill of Büyükada stands one of the largest wooden buildings in Europe. It was built in 1898 as a hotel, but Sultan Abdülhamid II gave no permission to open it. From 1903 to 1964 it was an orphanage for Greek children. Now it is empty and in danger of falling.',
+        'The Russian revolutionary Leon Trotsky lived on Büyükada from 1929 to 1933, after Stalin had driven him out of the Soviet Union. For generations people here travelled by horse carriage. In 2020 electric vehicles took their place.'
       ],
       religious: ['The Greek Orthodox monastery of Aya Yorgi (St George) on Büyükada\'s southern hill is a working pilgrimage site; many Turkish visitors tie a thread along the path up and make a wish.'],
       highlights: ['Aya Yorgi monastery and hilltop view', 'Wooden mansions of Büyükada', 'Trotsky\'s abandoned house', 'Cycling round Heybeliada', 'Swimming coves and seafood restaurants', 'Halki Theological School (Heybeliada)'],
@@ -524,8 +551,10 @@ TG.registerCountry('turkey', 'en', {
         'It reopened in 2023 after a thorough restoration.'
       ],
       history: [
-        'A fortified post has stood here since about 408 BCE, when the Athenians built a customs station to control the strait. The Byzantines added a tower, and the Ottomans rebuilt it repeatedly — the present form dates from 1763 with a 19th-century top.',
-        'It has served as a lighthouse, a quarantine station and a naval depot. Legend tells of a princess shut up here to escape a prophecy of death by snakebite, only for the snake to arrive hidden in a basket of fruit.'
+        'In ancient times the Athenians are said to have kept a customs post near here to control the ships in the strait. The Byzantines later had a tower on the rock, and a wall in the sea joined it to the Asian shore.',
+        'The Ottomans kept a guard post here. The great earthquake of 1509 damaged the tower. In 1721 it burned down, and the grand vizier Damad İbrahim Pasha had it rebuilt. The main building of today goes back to 1763.',
+        'It was used as a lighthouse, and during the cholera of the 1830s sick travellers were kept apart here. In the 20th century it was a radar and watch station. Around 2000 it opened to visitors as a café.',
+        'The best-known story tells of a king who heard that his daughter would die of a snake bite. He sent her to live on the rock, but a snake came hidden in a basket of fruit. A second story, of Leander who drowned while swimming to his love, really belongs to the Dardanelles. The tower opened again in 2023 after a full restoration.'
       ],
       religious: null,
       highlights: ['Boat ride across the strait', 'Terrace view back at the old city skyline', 'Small museum inside', 'Sunset from Üsküdar\'s Salacak shore'],
@@ -548,8 +577,10 @@ TG.registerCountry('turkey', 'en', {
         'The Grand Mosque (Ulu Cami) of 1399 has twenty domes and walls covered in monumental calligraphy; the Green Mosque and Green Tomb are faced in turquoise İznik tile.'
       ],
       history: [
-        'Bursa was taken by Orhan Gazi in 1326 and became the first real capital of the Ottoman state. The early sultans Osman and Orhan are buried here.',
-        'For centuries it was the end point of the Silk Road in Anatolia; the Koza Han silk caravanserai of 1491 still sells silk and the cocoon market still runs each summer.'
+        'The city is older than the Ottomans. It was called Prusa, after a king of Bithynia, and the Romans came for its hot springs.',
+        'Orhan, son of Osman, took it in 1326 after a siege that had lasted for years. It became the first real capital of the Ottomans. He and the sultans after him each built a group of buildings outside the old walls: a mosque with a school, baths, a kitchen for the poor and a tomb. Around each of them a new quarter grew. This way of building a city became the model for the whole empire.',
+        'Villages around Bursa were given to these foundations and sent them their income. Cumalıkızık is the best preserved of them, with houses that go back up to a few hundred years.',
+        'The capital later moved to Edirne and then to Istanbul, but Bursa stayed rich through silk. Caravans brought it from the east, and later it was made here. UNESCO listed Bursa and Cumalıkızık in 2014.'
       ],
       religious: ['The tombs of Osman and Orhan Gazi, founders of the Ottoman dynasty, are places of visit. Ulu Cami and the Green Mosque are working mosques — visit outside prayer times.'],
       highlights: ['Ulu Cami and its calligraphy', 'Green Mosque and Green Tomb (Yeşil Türbe)', 'Koza Han silk market', 'Tombs of Osman and Orhan', 'Cumalıkızık village', 'İskender kebab, invented here', 'Uludağ cable car'],
@@ -570,8 +601,10 @@ TG.registerCountry('turkey', 'en', {
         'The Teleferik cable car from Bursa is one of the longest in the world and climbs the mountain in about 20 minutes.'
       ],
       history: [
-        'The Greeks knew it as Mysian Olympus, home of the gods in local legend, and Byzantine monks kept hermitages in its forests.',
-        'The ski resort developed from the 1930s onward and is now a cluster of hotels in two zones.'
+        'In ancient times this was one of several mountains called Olympus. People named it Mysian or Bithynian Olympus to tell it from the famous one in Greece.',
+        'From the 4th century on Christian monks looked for quiet in its forests. In the 8th and 9th centuries it was one of the great centres of monks in the Byzantine world, before Mount Athos took that place. The Ottomans therefore called it Keşiş Dağı, the Mountain of the Monks. After they took Bursa in 1326, Muslim dervishes used some of the empty monasteries.',
+        'The new name, Uludağ, means "great mountain". It dates from 1925. Skiing began in the 1930s, and this became the first ski resort of the country.',
+        'The forest and the peaks became a national park in 1961. Turkey\'s first cable car started here in 1963. It was completely renewed in 2014 and now goes up to the hotels.'
       ],
       religious: null,
       highlights: ['Cable car from Bursa', 'Ski runs and snowboarding (Dec – Mar)', 'Uludağ National Park trails and crater lakes', 'Summer picnics and cool air', 'Views over the Sea of Marmara on a clear day'],
@@ -592,8 +625,10 @@ TG.registerCountry('turkey', 'en', {
         'Under the lake\'s shallow water, 2 km offshore, lies a submerged basilica discovered in 2014 and visible from the air.'
       ],
       history: [
-        'As Nicaea it hosted the First Ecumenical Council in 325 CE, which produced the Nicene Creed, and the Seventh Council in 787. It was briefly the capital of the Byzantine Empire in exile after 1204.',
-        'Taken by the Ottomans in 1331, it became the centre of a ceramics industry whose cobalt-blue, turquoise and "Armenian red" tiles clad the great mosques of Istanbul and Edirne in the 16th century.'
+        'Antigonus, one of the generals of Alexander the Great, founded the city around 316 BCE. His rival Lysimachus soon took it and named it Nicaea after his wife.',
+        'In 325 Emperor Constantine called bishops from the whole Christian world here. They agreed on the text that became the Nicene Creed, which churches still say today. Another great council met here in 787 and allowed holy pictures again.',
+        'In 1204 the knights of the Fourth Crusade took Constantinople, and the Byzantine court fled to Nicaea. For almost 60 years this small town was the capital, until the emperors won their city back in 1261. The Ottoman ruler Orhan took Nicaea in 1331 after a siege of about three years.',
+        'In the 16th century its workshops made the finest tiles in the Muslim world. Orders later became fewer, and the secret of the strong red was lost. In 2014 pictures from the air showed the walls of an early church under the water of the lake.'
       ],
       religious: ['The ruined Hagia Sophia of Nicaea — now a working mosque — stands on the site of the Council of 787. The 325 council met in a building near the lake that no longer survives.'],
       highlights: ['City walls and the Istanbul and Lefke gates', 'Hagia Sophia of Nicaea (Ayasofya Mosque)', 'Green Mosque (Yeşil Cami) with its tiled minaret', 'İznik tile workshops and the tile museum', 'The sunken basilica in the lake', 'Lakeside sunset and olive groves'],
@@ -614,8 +649,10 @@ TG.registerCountry('turkey', 'en', {
         'Inside, eight piers carry the dome so lightly that the space feels like a single unbroken volume filled with light. It became a UNESCO World Heritage Site in 2011.'
       ],
       history: [
-        'Commissioned by Sultan Selim II and built between 1569 and 1575 by Mimar Sinan, then in his eighties, who wrote that this was the building in which he proved himself a master.',
-        'Edirne had been the Ottoman capital from 1369 until 1453 and remained the second city of the empire, the place where sultans hunted and armies gathered before marching into Europe.'
+        'Edirne was the Ottoman capital before Istanbul, and the sultans kept a love for it. Selim II, son of Süleyman the Magnificent, chose this city for his great mosque. The first stone was laid in 1568.',
+        'His architect Sinan was then about 80 years old and had already built hundreds of works. He wanted a dome as great as that of Hagia Sophia, because people said that no Muslim builder could do it. He rested it on eight pillars set close to the walls, so that nothing breaks the wide space below.',
+        'Selim died in December 1574 and never saw the mosque complete. It opened for prayer in 1575. Sinan himself called it his masterpiece.',
+        'Lightning struck in 1584, and Sinan repaired the damage himself. An earthquake in 1752 did only little harm. UNESCO listed the mosque with its schools and market in 2011. A new large restoration began at the end of 2021.'
       ],
       religious: ['A working mosque with a full congregation; visitors are welcome outside prayer times.'],
       highlights: ['The dome and its eight supporting piers', 'Marble minbar carved from a single block', 'The upside-down tulip carving on a column base', 'Muezzin\'s platform over a small fountain', 'Arasta bazaar beneath the mosque', 'Old Mosque and Üç Şerefeli Mosque nearby'],
@@ -636,8 +673,10 @@ TG.registerCountry('turkey', 'en', {
         'The excellent Troy Museum, a rust-coloured cube opened in 2018, stands a short distance away and explains what the mound alone cannot.'
       ],
       history: [
-        'Heinrich Schliemann began digging in 1870 convinced he had found Homer\'s Troy, and famously removed a hoard he called "Priam\'s Treasure" — cutting through several layers in the process.',
-        'Layer VI or VIIa, destroyed around 1180 BCE, is the usual candidate for the city of the Trojan War. Excavation has continued ever since, and UNESCO listed the site in 1998.'
+        'People lived on this hill for about 3,000 years, and each town was built on the ruins of the one before. Archaeologists count nine main layers. The first dates from around 3000 BCE. The sixth had the great sloping walls that you walk along today.',
+        'An earthquake probably damaged Troy VI around 1300 BCE, and Troy VIIa burned around 1180 BCE. One of these two is usually linked with the war that Homer sang about in the Iliad. Greeks and Romans later honoured the place as holy ground and built a new town here, Ilion.',
+        'Frank Calvert, who lived nearby, believed that the hill of Hisarlık was Troy and began to dig in the 1860s. He had little money and told Heinrich Schliemann about it. Schliemann dug from 1870 with great haste, cut a deep trench through the hill and destroyed much of what he was looking for.',
+        'In 1873 he found a hoard of gold and called it Priam\'s Treasure. In fact it is about a thousand years older than the time of the Trojan War. Most of it is now in the Pushkin Museum in Moscow. Later teams worked with far more care, among them Dörpfeld, Blegen and Korfmann. UNESCO listed Troy in 1998.'
       ],
       religious: null,
       highlights: ['The excavated layers and the east wall of Troy VI', 'Bouleuterion and Roman odeon', 'The modern wooden horse at the entrance', 'Troy Museum and its gold jewellery', 'The wooden horse from the 2004 film, displayed in Çanakkale town'],
@@ -658,8 +697,10 @@ TG.registerCountry('turkey', 'en', {
         'The standard route takes in Anzac Cove, Lone Pine, Chunuk Bair, the Nek and the 57th Regiment Memorial, ending at the Çanakkale Martyrs\' Memorial on the southern cape.'
       ],
       history: [
-        'In April 1915 Allied forces — including large Australian and New Zealand contingents — landed to try to force the Dardanelles and take Constantinople. Ottoman forces under Mustafa Kemal, later Atatürk, held the heights.',
-        'The Allies withdrew in January 1916. The campaign is central to national memory in Türkiye, Australia and New Zealand, and 25 April is commemorated as Anzac Day with a dawn service at Anzac Cove.'
+        'The Dardanelles are the sea road to Istanbul. In 1915, during the First World War, Britain and France wanted to open it, knock the Ottoman Empire out of the war and reach their ally Russia. On 18 March their warships tried to force the strait, but mines and guns sank three of them.',
+        'On 25 April soldiers landed on the beaches, among them many from Australia and New Zealand. The hills were steep, and the Ottoman troops held the heights. One of their commanders was Mustafa Kemal, later known as Atatürk. The two sides dug trenches, sometimes only a few metres apart.',
+        'In August the Allies tried once more, at Chunuk Bair and Suvla, and failed. In December they began to leave, and the last men were gone on 9 January 1916. The retreat cost almost no lives.',
+        'The campaign itself had cost more than 100,000 lives, and each side lost about 250,000 men if you count the wounded and sick. The cemeteries were laid out after the war. Every year on 25 April people come at dawn to remember the dead.'
       ],
       religious: null,
       highlights: ['Anzac Cove and Ari Burnu', 'Lone Pine Memorial', 'Chunuk Bair and the Atatürk Memorial', '57th Infantry Regiment Memorial', 'Çanakkale Martyrs\' Memorial', 'Kabatepe Simulation Centre museum'],
@@ -680,8 +721,10 @@ TG.registerCountry('turkey', 'en', {
         'The ancient city walls, necropolis, agora and theatre spread down the slope between the two.'
       ],
       history: [
-        'Founded by Aeolian Greeks around 1000 BCE. The Temple of Athena was built about 530 BCE and is the only Doric temple in Anatolia.',
-        'Aristotle founded a school of philosophy here around 348 BCE and lived in Assos for three years. St Paul passed through on his third missionary journey.'
+        'Greek settlers from the island of Lesbos, just across the water, founded the town in the first centuries of the first millennium BCE. They built with the dark local stone. The Temple of Athena on the top dates from about 530 BCE.',
+        'In the 4th century BCE a ruler named Hermias, who had studied philosophy himself, invited scholars to his court. Aristotle came around 348 BCE and taught here for about three years. He watched animals and plants along this coast and married Pythias, a relative of Hermias. Then the Persians captured Hermias and killed him.',
+        'Later the town belonged to Pergamon and to Rome. St Paul walked here from Troas and took a ship from the harbour, as the Book of Acts tells.',
+        'American archaeologists dug here from 1881 to 1883, on one of the first digs of their country in the ancient world. Some of the carved stones they found are in Boston today. Turkish teams continue the work.'
       ],
       religious: null,
       highlights: ['Temple of Athena at sunset', 'Views over the Gulf of Edremit to Lesbos', 'Ancient theatre and city walls', 'Ottoman stone bridge and mosque in the village', 'The old harbour and its seafood restaurants'],
@@ -703,8 +746,10 @@ TG.registerCountry('turkey', 'en', {
         'The covered Terrace Houses, a separate ticket, preserve mosaic floors and frescoed walls of wealthy Roman homes, excavated and roofed like an indoor archaeological site.'
       ],
       history: [
-        'Founded by Ionian Greeks around the 10th century BCE, Ephesus grew rich as the port city of the province of Asia, with perhaps 200,000 people at its peak — one of the largest cities in the Roman world.',
-        'Its Temple of Artemis was one of the Seven Wonders of the Ancient World; only a single reconstructed column stands today. The harbour silted up over centuries and the city was gradually abandoned, which is why so much survives.'
+        'A legend says that Androklos, a prince of Athens, founded the city. Greek settlers came around the 10th century BCE. Around 560 BCE King Croesus of Lydia took Ephesus and helped to pay for its Temple of Artemis, later counted among the Seven Wonders of the Ancient World. The Persians followed in 546 BCE.',
+        'The harbour kept filling with mud. Around 290 BCE King Lysimachus moved the whole city to its present place. The people did not want to go, so he is said to have blocked the drains during a storm and flooded them out.',
+        'Under Rome, Ephesus was one of the greatest cities of the eastern Mediterranean, and most of what you see today is from that time. The Library of Celsus was built in the early 2nd century as the tomb of a Roman governor.',
+        'Goths burned the city and the temple around 262. Ephesus recovered, but the sea moved further and further away, and people slowly left for the hill of Selçuk. Digging began in 1863, when the British engineer John Turtle Wood searched for the lost temple, and he found it in 1869. Austrian archaeologists have worked here since 1895. UNESCO listed the site in 2015.'
       ],
       religious: [
         'St Paul lived and preached in Ephesus for about three years and wrote 1 Corinthians here; the riot of the silversmiths described in Acts 19 took place in the great theatre.',
@@ -728,8 +773,10 @@ TG.registerCountry('turkey', 'en', {
         'The atmosphere is quiet and devotional rather than touristic; the queue moves through the tiny interior in a few minutes.'
       ],
       history: [
-        'The site was identified in the 19th century from the visions of the German mystic Anne Catherine Emmerich and confirmed by expeditions from İzmir in 1891.',
-        'Popes Paul VI, John Paul II and Benedict XVI all visited; the Catholic Church has never formally pronounced on the authenticity but permits pilgrimage.'
+        'According to the Gospel of John, Jesus on the cross gave his mother into the care of the apostle John. Another old tradition says that John later lived in Ephesus. From these two came the belief that Mary lived here too.',
+        'The house itself was found through a book. Anne Catherine Emmerich was a sick nun in Germany who never left her country. She described in visions a stone house on a hill near Ephesus, and the poet Clemens Brentano wrote it down. The book came out in 1852, after her death.',
+        'In 1881 the French priest Julien Gouyet followed the description and found these ruins, but few people believed him. Ten years later the nun Marie de Mandat-Grancey urged priests from İzmir to search again. They found the place on 29 July 1891, and learned that local Christians had long held it holy.',
+        'Many scholars doubt the story, and the Catholic Church has never ruled on it. Pope Paul VI came in 1967, John Paul II in 1979 and Benedict XVI in 2006.'
       ],
       religious: [
         'A Catholic shrine and pilgrimage site, with Mass celebrated regularly. Muslims also honour Mary — Maryam has a chapter of the Qur\'an named after her — and many Turkish Muslim visitors come to pray here too.'
@@ -752,8 +799,10 @@ TG.registerCountry('turkey', 'en', {
         'It is touristy but genuinely pretty, and the surrounding vineyards and peach orchards make good walking country.'
       ],
       history: [
-        'The village was Greek Orthodox until the 1923 population exchange between Türkiye and Greece, when its inhabitants left for Greece and Turkish families from Thessaloniki moved in.',
-        'The name means "pretty"; the older name was reportedly less flattering, chosen by former slaves who did not want neighbours moving in.'
+        'The village is said to have been founded by people who had left Ephesus, when its harbour was lost to mud. Another story tells of freed slaves. They are said to have called their village Çirkince, "ugly", so that nobody would wish to follow them.',
+        'In the 19th century it was a well-off Greek village, known for its figs, olives and wine. Most of the stone houses with their many windows are from that time, and so are the two churches.',
+        'In 1923 Greece and Turkey agreed to exchange their minorities. The Greeks of the village had to go to Greece, and Muslim families from the area around Kavala and Salonica took over the empty houses. In 1926 the governor of İzmir gave the village a new name: Şirince, "pretty".',
+        'Many houses fell into ruin in the years that followed. Visitors began to come in the 1970s, and since then the old houses have been repaired one by one.'
       ],
       religious: ['The Church of St John the Baptist (1805) and the smaller Church of St Demetrius survive from the Greek period and can be visited.'],
       highlights: ['Church of St John the Baptist', 'Fruit wine tastings', 'Village market lanes', 'Olive oil and soap workshops', 'Vineyard walks and boutique guesthouses'],
@@ -774,8 +823,10 @@ TG.registerCountry('turkey', 'en', {
         'The Acropolis theatre is cut into the hillside at an extraordinary angle — 80 rows, the steepest surviving from antiquity — with the valley falling away below the top row.'
       ],
       history: [
-        'Pergamon became the capital of the Attalid kingdom in the 3rd century BCE and one of the great Hellenistic cities, with a library said to rival Alexandria\'s. Parchment (pergamena) is named after it.',
-        'Its Great Altar of Zeus was removed to Berlin in the 19th century, where it gives the Pergamon Museum its name. The Asklepion was among the most famous medical centres of the Roman world, where Galen trained.'
+        'After the death of Alexander the Great, one of his generals left a treasure on this hill under the guard of an officer, Philetaerus. Around 282 BCE Philetaerus changed sides and kept both the money and the hill. His family, the Attalids, ruled from here for about 150 years.',
+        'They were clever allies of Rome and used their wealth for art and learning. Under Eumenes II, in the 2nd century BCE, the city got its great library, the steep theatre and the huge altar with its battle of gods and giants.',
+        'The last king, Attalus III, had no children. When he died in 133 BCE, he left his whole kingdom to Rome in his will. The doctor Galen, whose books were used for more than a thousand years, was born here in the 2nd century CE.',
+        'In the 1870s the German engineer Carl Humann saw that local people were burning old marble for lime. He dug out the altar, and with permission of the Ottoman state it went to Berlin. UNESCO listed Pergamon in 2014.'
       ],
       religious: ['Pergamon is one of the Seven Churches of Revelation, addressed in Revelation 2:12–17 as the place "where Satan has his throne" — usually read as a reference to the altar or the imperial cult.'],
       highlights: ['Acropolis theatre', 'Temple of Trajan', 'Site of the Great Altar of Zeus', 'Asklepion sacred way and healing tunnel', 'Red Basilica in the town', 'Cable car up to the Acropolis'],
@@ -840,8 +891,10 @@ TG.registerCountry('turkey', 'en', {
         'It was added to the UNESCO World Heritage List in 2025 as "Sardis and the Lydian Tumuli of Bin Tepe".'
       ],
       history: [
-        'Sardis was the capital of the Lydian kingdom, whose last king Croesus was a byword for wealth. The world\'s first coins of standardised precious metal were struck here in the 7th century BCE, using gold from the Pactolus stream.',
-        'It fell to Cyrus the Great in 546 BCE, then passed to Alexander, the Seleucids and Rome. Its synagogue, built into the Roman gymnasium, is the largest known from the ancient world and shows a prosperous Jewish community.'
+        'This was the capital of Lydia, a rich kingdom of the 7th and 6th centuries BCE. Gold came down with the Pactolus stream. Archaeologists have found the workshop where it was cleaned, and the Lydians were among the first people in the world to use coins.',
+        'The last king was Croesus. The Greek writer Herodotus tells that he asked the oracle whether to attack Persia. The answer was that a great empire would fall. It did, but it was his own: around 546 BCE Cyrus the Great took Sardis after a siege of 14 days.',
+        'Under the Persians the city was the western end of the Royal Road, which led over 2,000 kilometres to Susa in Iran. Later it was Greek and then Roman. The Romans built the great bath and gymnasium, and part of it became the largest synagogue known from the ancient world.',
+        'American archaeologists have worked here since 1958 and put the high front of the gymnasium up again. In 2025 UNESCO listed Sardis together with the royal mounds of Bin Tepe.'
       ],
       religious: ['Sardis is one of the Seven Churches of Revelation (Revelation 3:1–6). The ancient synagogue is a major monument of Jewish history in Anatolia.'],
       highlights: ['Marble Court of the gymnasium', 'The ancient synagogue and its mosaics', 'Byzantine shops along the colonnaded street', 'Temple of Artemis', 'Bin Tepe burial mounds', 'Gold refinery remains by the Pactolus'],
@@ -862,8 +915,10 @@ TG.registerCountry('turkey', 'en', {
         'Kemeraltı is the historic bazaar quarter: covered lanes, hans, coffee houses, the Hisar Mosque, synagogues and the Roman Agora, all in one walkable district.'
       ],
       history: [
-        'Smyrna was one of the oldest cities of the Aegean, claimed as Homer\'s birthplace, and a great Ottoman trading port where Greeks, Armenians, Jews, Levantines and Turks lived side by side.',
-        'A catastrophic fire in September 1922, at the end of the Greco-Turkish War, destroyed much of the old city. Kemeraltı, which grew from a 17th-century inner harbour, survived.'
+        'People lived on the mound of Bayraklı, on the edge of today\'s city, some 5,000 years ago. Later it was the Greek town of Smyrna, one of the places that claimed the poet Homer as their own.',
+        'In the 4th century BCE, after the time of Alexander the Great, the city moved to the slopes of Kadifekale and down to the sea. An earthquake destroyed it in 178, and Emperor Marcus Aurelius paid to build it up again. The arches of the agora are from that time.',
+        'Under the Ottomans İzmir became the great port of the Aegean. Ships took figs, cotton and carpets to Europe, and merchants from many countries lived here. The bazaar of Kemeraltı grew where an old inner harbour had filled up, which is why its main street runs in a curve.',
+        'In September 1922, at the end of the war between Greece and Turkey, a great fire burned for days and destroyed the Greek and Armenian quarters. Most of their people fled or were killed. The bazaar and the Turkish and Jewish quarters survived.'
       ],
       religious: ['Kemeraltı holds several historic synagogues of the once-large Sephardic community, open on guided visits, alongside Ottoman mosques and the Catholic church of St Polycarp.'],
       highlights: ['Kemeraltı bazaar and its hans', 'Kızlarağası Han coffee courtyard', 'Roman Agora of Smyrna', 'Asansör historic lift and the Jewish quarter of Karataş', 'Kordon waterfront at sunset', 'Konak Clock Tower', 'Boyoz pastry and kumru sandwiches'],
@@ -1327,8 +1382,10 @@ TG.registerCountry('turkey', 'en', {
         'The Göreme Open Air Museum is the core of the UNESCO site: a cluster of rock-cut monastic churches whose 10th–12th century frescoes are among the best-preserved Byzantine painting anywhere. The Dark Church (Karanlık Kilise), which had almost no light to fade its colours, needs an extra ticket and is worth it.'
       ],
       history: [
-        'Hittites, Persians and Romans all passed through. From the 4th century CE Christian monks and, later, communities hiding from raids cut churches and refuges into the rock.',
-        'The valleys stayed inhabited into the 20th century; some villagers still lived in cave houses until the 1950s. Many of those houses are now cave hotels.'
+        'The rock is volcanic ash that turned to soft stone. It can be cut with simple tools and becomes harder in the air. People used this from early times to make homes, stores and stables.',
+        'Christians settled here in the first centuries of the faith. From about the 7th century monks cut monasteries and chapels into the rock. During the wars between Byzantium and the Arabs, from the 7th to the 10th century, the hidden valleys gave shelter. Most of the painted churches in the Göreme museum are from the 10th to the 12th century.',
+        'In 1071 the Seljuk Turks defeated the Byzantine army at Manzikert and soon ruled the region. Christians and Muslims went on living side by side for more than 800 years.',
+        'That ended in 1923, when Greece and Turkey exchanged their minorities. The Greek Orthodox people of Cappadocia had to leave for Greece. Turkish families still lived in cave houses in the 20th century, because they stay cool in summer and mild in winter. UNESCO listed Göreme and the rock sites in 1985.'
       ],
       religious: ['The rock churches of Göreme were monastic foundations. Their frescoes depict the life of Christ and the saints, and some chapels are still used for occasional services. Visit respectfully and do not touch the paintings.'],
       highlights: ['Hot-air balloon flight at sunrise', 'Göreme Open Air Museum and the Dark Church', 'Uçhisar Castle, the highest point', 'Red and Rose Valley sunset walk', 'Paşabağ (Monks Valley) and Devrent', 'Zelve Open Air Museum', 'Avanos pottery workshops on the Kızılırmak', 'Staying in a cave hotel'],
@@ -1939,8 +1996,10 @@ TG.registerCountry('turkey', 'en', {
         'They were built by hunter-gatherers around 9500–8000 BCE — roughly 6,000 years before Stonehenge — which overturned the assumption that farming had to come before monumental architecture. A modern shelter covers the main excavation, with walkways above it.'
       ],
       history: [
-        'Noticed in a 1963 survey but dismissed as a medieval cemetery, the site was recognised for what it was by Klaus Schmidt in 1994, who excavated it until his death in 2014.',
-        'Only a fraction has been dug; geophysics suggests many more enclosures remain buried. UNESCO inscribed it in 2018. Nearby Karahan Tepe, part of the same "Taş Tepeler" culture, is now also open.'
+        'The oldest enclosures were built around 9500 BCE, before pottery, metal and the wheel. People cut pillars of up to 5.5 metres from the limestone nearby and moved them with nothing but human strength and stone tools.',
+        'Researchers from Istanbul and Chicago saw flint tools here in a survey in 1963, but took the tops of the pillars for gravestones. In 1994 the German archaeologist Klaus Schmidt recognised what lay beneath. He dug here from 1995 until he died in 2014.',
+        'Schmidt believed that hunters came here only to worship and that nobody lived on the hill. Newer digs have found houses, tools for everyday work and places to collect water. The present team therefore sees a settlement with special buildings, not only a temple.',
+        'Only a small part has been dug. UNESCO listed the hill in 2018. Karahan Tepe and other hills in the area belong to the same world and are being studied now.'
       ],
       religious: ['The enclosures are usually interpreted as ritual or gathering places rather than dwellings — which is why Göbekli Tepe is often called the world\'s first temple, though archaeologists debate the term.'],
       highlights: ['Enclosures C and D with the tallest pillars', 'Animal carvings on the pillars', 'The visitor centre film and models', 'Şanlıurfa Archaeology Museum, with a full-size replica enclosure', 'The Urfa Man statue, the oldest life-size human sculpture', 'Karahan Tepe, 60 km away'],

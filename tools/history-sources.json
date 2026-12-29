@@ -6392,5 +6392,261 @@
    "OpenStreetMap: Al-Naziyah",
    "EOX Sentinel-2 cloudless 2016 (pin position)"
   ]
+ },
+ "topkapi-palace": {
+  "checked": "2026-12-29",
+  "sources": [
+   "UNESCO Silk Roads: The Topkapı Palace Museum",
+   "Wikipedia: Topkapı Palace",
+   "Istanbul Tarihi: Topkapı Palace",
+   "History Hit"
+  ]
+ },
+ "grand-bazaar": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Turkish Ministry of Culture and Tourism: Grand Bazaar",
+   "Istanbul Culture Directorate: Bazaars",
+   "Daily Sabah",
+   "Wikipedia: Grand Bazaar, Istanbul"
+  ]
+ },
+ "ephesus": {
+  "checked": "2026-12-29",
+  "sources": [
+   "World History Encyclopedia: Ephesos",
+   "History.com: Ephesus",
+   "Wikipedia: Ephesus"
+  ]
+ },
+ "cappadocia-goreme": {
+  "checked": "2026-12-29",
+  "sources": [
+   "UNESCO World Heritage Centre: Göreme (search extract)",
+   "Wikipedia: Göreme",
+   "Wikipedia: Rock-cut architecture of Cappadocia"
+  ]
+ },
+ "troy": {
+  "checked": "2026-12-29",
+  "sources": [
+   "World History Encyclopedia: Discovery of Troy",
+   "National Geographic History",
+   "EBSCO Research Starters: Excavation of Ancient Troy"
+  ]
+ },
+ "gobekli-tepe": {
+  "checked": "2026-12-29",
+  "sources": [
+   "DAI: The Tepe Telegrams",
+   "History.com: Göbekli Tepe",
+   "Wikipedia: Göbekli Tepe"
+  ]
+ },
+ "blue-mosque": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Wikipedia: Blue Mosque, Istanbul",
+   "EBSCO Research Starters: Construction of the Blue Mosque",
+   "Daily Sabah",
+   "CTV News / CNN 2026"
+  ]
+ },
+ "basilica-cistern": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Wikipedia: Basilica Cistern",
+   "Smithsonian Magazine",
+   "Istanbul.com"
+  ]
+ },
+ "galata-tower": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Wikipedia: Galata Tower",
+   "Koç University: A reevaluation for the Genoese period of the Galata Tower",
+   "Archnet: Galata Kulesi"
+  ]
+ },
+ "dolmabahce-palace": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Wikipedia: Dolmabahçe Palace",
+   "Turkish Cultural Foundation",
+   "History Hit",
+   "Istanbul.com"
+  ]
+ },
+ "suleymaniye-mosque": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Wikipedia: Süleymaniye Mosque",
+   "Harvard: The Fall of an Empire, Süleymaniye",
+   "Sacred Destinations"
+  ]
+ },
+ "spice-bazaar": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Harvard: The Spice Market",
+   "Hürriyet Daily News",
+   "Wikipedia: Spice Bazaar",
+   "Daily Sabah 2018"
+  ]
+ },
+ "princes-islands": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Wikipedia: Princes' Islands",
+   "Wikipedia: Büyükada",
+   "Istanbul.com"
+  ]
+ },
+ "maidens-tower": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Üsküdar Municipality: Kız Kulesi",
+   "Wikipedia: Maiden's Tower",
+   "Oxford Business Group"
+  ]
+ },
+ "chora-church": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Cambridge University Press: The Chora Monastery of Constantinople",
+   "Wikipedia: Chora Church",
+   "The Art Newspaper, May 2024",
+   "Hyperallergic 2024"
+  ]
+ },
+ "eyup-sultan": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Daily Sabah: Eyüp Sultan Mosque",
+   "Hürriyet Daily News: the Ottomans' coronation mosque",
+   "Wikipedia: Eyüp Sultan Mosque"
+  ]
+ },
+ "bosphorus-cruise": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Istanbul.com: Rumeli Fortress",
+   "The National",
+   "Wikipedia: Bosporus",
+   "Lonely Planet: Rumeli Hisarı"
+  ]
+ },
+ "istanbul-archaeology": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Google Arts & Culture: The Birth of the Turkish Museum",
+   "Wikipedia: Istanbul Archaeology Museums",
+   "Wikipedia: Osman Hamdi Bey",
+   "Daily Sabah 2022"
+  ]
+ },
+ "balat-fener": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Wikipedia: Fener",
+   "Wikipedia: Balat, Fatih",
+   "Daily Sabah: Fener and Balat",
+   "The Culture Trip"
+  ]
+ },
+ "selimiye-mosque": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Turkish Ministry of Culture and Tourism: Selimiye Mosque",
+   "Smarthistory",
+   "Wikipedia: Selimiye Mosque, Edirne"
+  ]
+ },
+ "iznik": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Livius: Nicaea",
+   "Turkish Ministry of Culture and Tourism: İznik",
+   "Wikipedia: Nicaea",
+   "Wikipedia: Siege of Nicaea (1328-1331)",
+   "Biblical Archaeology Society"
+  ]
+ },
+ "bursa-cumalikizik": {
+  "checked": "2026-12-29",
+  "sources": [
+   "UNESCO World Heritage Centre: Bursa and Cumalıkızık (search extract)",
+   "Bursa Site Management: Outstanding Universal Value",
+   "Daily Sabah"
+  ]
+ },
+ "uludag": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Uludağ centennial 1925-2025 (uludaginfo.com)",
+   "Wikipedia: Uludağ",
+   "Advantour: Bursa Teleferik"
+  ]
+ },
+ "gallipoli": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Anzac Portal, Australian Government",
+   "NZ History: Gallipoli in brief",
+   "Imperial War Museums",
+   "National Army Museum"
+  ]
+ },
+ "assos": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Livius: Assos",
+   "Archaeology Magazine",
+   "Heidelberg: Clarke, Investigations at Assos, 1881",
+   "Wikipedia: Assos"
+  ]
+ },
+ "izmir-kemeralti": {
+  "checked": "2026-12-29",
+  "sources": [
+   "İzmir Culture Directorate: History of İzmir",
+   "İzmir Culture Directorate: Agora",
+   "Wikipedia: Smyrna",
+   "Hürriyet Daily News"
+  ]
+ },
+ "pergamon": {
+  "checked": "2026-12-29",
+  "sources": [
+   "World History Encyclopedia: Pergamon",
+   "Livius: Pergamon",
+   "EBSCO: Attalid Dynasty",
+   "Wikipedia: Kingdom of Pergamon"
+  ]
+ },
+ "sardis": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Metropolitan Museum: Sardis",
+   "World History Encyclopedia: Sardis",
+   "Wikipedia: Sardis"
+  ]
+ },
+ "house-virgin-mary": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Wikipedia: House of the Virgin Mary",
+   "Wikipedia: Julien Gouyet",
+   "National Catholic Register"
+  ]
+ },
+ "sirince": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Wikipedia: Şirince",
+   "Le Petit Journal Istanbul",
+   "Turkey from the Inside",
+   "The Lausanne Project"
+  ]
  }
 }
