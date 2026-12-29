@@ -6300,7 +6300,16 @@
  "joy-town-half-moon-beach": {
   "checked": "2026-12-29",
   "sources": [
-   "Joy Town: official website (joytown.app), home, about, FAQ and contact pages"
+   "Joy Town: official website (joytown.app), home, about, FAQ and contact pages",
+   "Tafaseel Events (details.sa): Joy Town festival 2026-2027"
+  ]
+ },
+ "al-shubaily-lake": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Saudi Gazette: Al Shubaily Grand Mall announces phased soft opening, 29 October 2026",
+   "Tafaseel Events (details.sa): Al Shubaily Winter, Al Khobar 2026-2027",
+   "Saudi Guide: Al Shubaily Grand Mall Winter"
   ]
  }
 }

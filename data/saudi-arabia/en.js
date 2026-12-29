@@ -3161,23 +3161,45 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'joy-town-half-moon-beach', name: 'Joy Town, Half Moon Beach', nativeName: 'جوي تاون',
-      region: 'eastern', city: 'Dhahran', categories: ['modern', 'coast'], approx: true,
-      coords: [26.18415, 50.06071],
+      region: 'eastern', city: 'Dhahran', categories: ['modern', 'coast'],
+      coords: [26.14116, 50.07643],
       tagline: 'A seasonal family fun town on the sand of Half Moon Beach.',
       overview: [
         'Joy Town is a seasonal entertainment place on Half Moon Beach, on King Fahd Road in Dhahran, south of Khobar. It has rides, a giant slide, a karting track, stage shows, food stalls and a small market.',
         'Families can also sit facing the sea, on lounges, loungers and beach cabanas, and walk along a boardwalk. Cartoon characters, contests and kids shows are on stage every evening, with folk music and car meets on selected nights.'
       ],
       history: [
-        'Joy Town is a new place. Its own website says this season runs until 31 January 2027. We found no official opening date, and no date yet for the next season.'
+        'Joy Town is a new place. Its own website says this season runs until 31 January 2027. An events guide gives its first day as 29 April 2026. We found no date yet for the next season.'
       ],
       religious: null,
       highlights: ['Giant slide and rides', 'Karting track', 'Stage shows and cartoon characters', 'Seating by the sea at sunset', 'Food stalls and market'],
       hours: { summary: 'Sun–Thu 4 pm – midnight; Fri–Sat 2 pm – 2 am, until 31 January 2027', details: [], note: 'This is a seasonal place. After 31 January 2027, check its website before you go. Some days are for ladies only.' },
       tickets: { required: true, price: 'Entry SAR 15 (December 2026); free for disability card holders', how: ['Buy online on the Joy Town website, choose your day, and show the ticket code at the gate.', 'One ticket is for one person, one day and one entry. Tickets are not refunded.'], links: [{ label: 'Joy Town – tickets', url: 'https://joytown.app/en' }] },
-      gettingThere: { airport: 'King Fahd International (DMM)', road: 'On King Fahd Road beside Half Moon Beach. The map pin is approximate, so open the location on the Joy Town website. Parking is nearby on King Fahd Road.', transport: 'Car or taxi.' },
+      gettingThere: { airport: 'King Fahd International (DMM)', road: 'On King Fahd Road beside Half Moon Beach. Parking is nearby on King Fahd Road.', transport: 'Car or taxi.' },
       bestTime: 'Winter evenings, during the season', duration: '2–4 hours', dress: 'Modest clothes.',
       tips: ['The entry ticket covers the beach, the seating and the stage shows. Ask at the gate about the price of rides and karting.', 'Come before sunset to enjoy the beach first, then stay for the evening shows.']
+    },
+    {
+      id: 'al-shubaily-lake', name: 'Al Shubaily Lake & Grand Mall', nativeName: 'بحيرة الشبيلي والشبيلي جراند مول',
+      region: 'eastern', city: 'Khobar', categories: ['modern'],
+      coords: [26.22737, 50.20846],
+      tagline: 'A lake around Khobar\'s big new mall, with a winter event of music, food and crafts.',
+      overview: [
+        'Al Shubaily Grand Mall stands on King Fahd Road in the Al-Hamra district of Khobar. A lake curves around the back of the mall, and its waterfront side, The Promenade, looks out over the water.',
+        'In winter the outdoor lake area hosts Al Shubaily Winter, also called the Winter Lake. It has local crafts, live music, outdoor seating, food and family activities, with heritage shows at weekends.',
+        'Inside the mall there are shops, restaurants, cinemas, go-kart tracks, children\'s play areas and arcade games. The Valley is its main dining area, and De L\'Avenue is for luxury brands.'
+      ],
+      history: [
+        'The mall began a soft opening on Thursday 29 October 2026 at 4 pm. Shops and other parts are opening step by step, and the grand opening is planned for 2027.',
+        'The first Al Shubaily Winter opened beside the lake on 17 December 2026, as part of the trial opening of the lake area.'
+      ],
+      religious: null,
+      highlights: ['Lakeside winter event', 'The Promenade on the waterfront', 'Live music and heritage shows', 'Go-karts, cinema and children\'s play areas', 'Restaurants of The Valley'],
+      hours: { summary: 'Winter event: 17 December 2026 – 16 January 2027, afternoon and evening', details: ['Guides list four visits a day of two hours each, starting at 2 pm, 4:30 pm, 7 pm and 9:30 pm'], note: 'The mall first announced 6 February as the last day, but Webook lists 16 January. Check Webook before you go. The mall has its own hours.' },
+      tickets: { required: 'partial', price: 'Winter event: adults SAR 15 on weekdays and SAR 25 at weekends; ages 6–14 SAR 10 and 15. The mall is free to enter.', how: ['Book the winter event on Webook and choose your time. These prices come from event guides in December 2026.'], links: [{ label: 'Webook – tickets', url: 'https://webook.com' }] },
+      gettingThere: { airport: 'King Fahd International (DMM)', road: 'On King Fahd Road, Al-Hamra district, Khobar. The pin marks the lake side, behind the mall.', transport: 'Car or taxi.' },
+      bestTime: 'Winter evenings', duration: '2–4 hours', dress: 'Modest clothes.',
+      tips: ['Wear warm clothes in the evening. Food, drinks and pets may not be brought into the winter event.', 'Do not count on a boat ride or a private seat with the entry ticket. Ask before you pay.']
     },
     {
       id: 'tarout-castle', name: 'Tarout Castle', nativeName: 'قلعة تاروت',
