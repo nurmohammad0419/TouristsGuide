@@ -1404,7 +1404,8 @@ TG.registerCountry('uae', 'en', {
         'There are separate bathing pools for men and women, a small lake, playgrounds and simple chalets.'
       ],
       history: [
-        'The desert valley was planted as a public park around the hot springs, and it has been a favourite winter weekend place for families ever since.'
+        'A dam was built here in 1955 to store water for the farms. In early 1995 Sheikh Zayed walked along the foot of Jebel Hafit. After months of drilling, hot water shot out of the ground on 4 July 1995.',
+        'The dry ground was turned into a green park, and one report says it opened to the public in 2004. The water is about 40 °C; it is heated deep in the earth, not by a volcano.'
       ],
       religious: null,
       highlights: ['Warm-water channels', 'Picnic lawns', 'View up to Jebel Hafit'],
@@ -3552,7 +3553,7 @@ TG.registerCountry('uae', 'en', {
         'Over 400 shops plus iFLY, two wind tunnels where beginners can float on air, and play areas for children.'
       ],
       history: [
-        'It opened in March 2010 for the fast-growing eastern suburbs.'
+        'It opened as Mirdif City Centre on 16 March 2010. On the first day 350 of its 430 shops were ready.'
       ],
       religious: null,
       highlights: ['iFLY indoor skydiving', 'SuperPark indoor adventure'],
@@ -3615,7 +3616,7 @@ TG.registerCountry('uae', 'en', {
         'Painted façades and a glass roof make this small mall look like an Italian piazza. It has about 140 shops, a supermarket and a cinema.'
       ],
       history: [
-        'It opened in 2002.'
+        'Sheikh Mohammed bin Rashid Al Maktoum opened the mall on 28 October 2002.'
       ],
       religious: null,
       highlights: ['Venetian-style interior', 'Friendly size'],
@@ -3823,7 +3824,7 @@ TG.registerCountry('uae', 'en', {
         'Stone arches and lanterns give this small mall the look of an old market. Restaurants with terraces over the lake are its main attraction.'
       ],
       history: [
-        'It opened in 2007 on the Old Town island beside the Burj Khalifa.'
+        'It opened on the Old Town island beside the Burj Khalifa. Some give 2007 as the year; Wikipedia names November 2008.'
       ],
       religious: null,
       highlights: ['Terraces facing the Dubai Fountain', 'Craft and carpet shops'],
@@ -4280,7 +4281,7 @@ TG.registerCountry('uae', 'en', {
         'About a hundred cars, from the 1910s to the 1980s, shine in one big hall: Rolls-Royces, Mercedes, American cruisers and a few that belonged to the ruling family.'
       ],
       history: [
-        'It opened in 2008 beside the old-car club near the airport.'
+        'It opened in 2008 beside the old-car club near the airport. The cars belong to the collection of the Ruler of Sharjah. In 2013 the museum was renewed and opened again.'
       ],
       religious: null,
       highlights: ['1934 Rolls-Royce Phantom', 'Cars from every decade of the 20th century'],
@@ -4407,7 +4408,8 @@ TG.registerCountry('uae', 'en', {
         'After dark the paths and trees are lit in changing colours.'
       ],
       history: [
-        'The island was landscaped and opened to visitors in 2015.'
+        'The authority Shurooq turned the island in Khalid Lagoon into a park for 80 million dirhams. The Ruler of Sharjah opened it in mid-December 2015, and he also gave butterflies for the butterfly house.',
+        'In 2026 the island celebrated its tenth birthday. By then more than 500 events had been held here.'
       ],
       religious: null,
       highlights: ['Butterfly House', 'Evening lights', 'Torus sculpture'],
@@ -4551,7 +4553,8 @@ TG.registerCountry('uae', 'en', {
         'The basic ticket covers only a walk in the first area, so choose Silver or Gold to see the big animals.'
       ],
       history: [
-        'It opened in February 2022 in Al Bridi reserve, where thousands of African trees were planted.'
+        'Sheikh Sultan bin Muhammad Al Qasimi opened the safari on 17 February 2022 after years of work. It lies in Al Bridi reserve near Al Dhaid and covers about 8 square kilometres. It is called the largest safari park outside Africa.',
+        'More than 100,000 African acacia trees were planted here. Since a decree of 2018 nothing may be done in the reserve that harms nature.'
       ],
       religious: null,
       highlights: ['White and black rhinos', 'Guided drives through African landscapes'],
@@ -4845,7 +4848,8 @@ TG.registerCountry('uae', 'en', {
         'An easy 1.8-km loop follows the old water channels and palm gardens of Wadi Shees.'
       ],
       history: [
-        'The park opened in 2020 next to the old village of Shees, which has been farmed for centuries.'
+        'The village of Shees has been farmed for centuries, with falaj channels that carry the water. The park beside it was built in eight months, and the Ruler of Sharjah opened it in October 2020.',
+        'Wadi Shees is on the ICESCO list of Islamic World heritage. In December 2026 UN Tourism named Shees one of the 49 Best Tourism Villages of the year.'
       ],
       religious: null,
       highlights: ['Waterfall and terraces', 'Falaj and palm groves'],
@@ -5142,7 +5146,7 @@ TG.registerCountry('uae', 'en', {
         'Fashion, electronics, a large Carrefour, a cinema and a children\'s play centre in one place.'
       ],
       history: [
-        'It opened in 1998 and has since been enlarged and renewed.'
+        'It opened on 1 December 1998. From July 2016 it was rebuilt, and in December 2017 a new wing with 39 shops was opened.'
       ],
       religious: null,
       highlights: ['Hypermarket', 'Cinema'],
@@ -5182,7 +5186,8 @@ TG.registerCountry('uae', 'en', {
         'This rebuilt traditional market has timber beams and small shops for cloth, clothes, pashminas and gifts. It is known for tailoring.'
       ],
       history: [
-        'The market has been widened and restored as part of a heritage walk from the Corniche to Ajman Museum.'
+        'This is probably the oldest market in Ajman. It began with about ten small shops. People say that a man named Saleh built the first of them and gave the market its name.',
+        'The municipality had it renewed for 7 million dirhams, and it grew to more than 80 shops. The market is part of a heritage walk from the Corniche to Ajman Museum.'
       ],
       religious: null,
       highlights: ['Tailors and textiles', 'Evening atmosphere'],
@@ -5315,7 +5320,8 @@ TG.registerCountry('uae', 'en', {
         'Mangroves, mudflats and sandbanks spread between the mainland and the islands. Kayaks and paddle boards can be hired, and thousands of wading birds rest here in winter.'
       ],
       history: [
-        'The lagoon fed people for thousands of years. A 7,000-year-old fishing camp was found on nearby Akab Island.'
+        'The lagoon fed people for thousands of years. A 7,000-year-old fishing camp was found on nearby Akab Island. Its people went out in boats to catch tuna and used hooks made of shell.',
+        'French archaeologists also found a mound of dugong bones there, built between 3500 and 3200 BC, with the skulls all facing east. It is the oldest known ritual place in Arabia.'
       ],
       religious: null,
       highlights: ['Kayaking', 'Crab plover and flamingos'],
@@ -5335,7 +5341,7 @@ TG.registerCountry('uae', 'en', {
         'One of the oldest and largest water parks in the country has more than 30 rides, a wave pool, a high-salinity pool and shady gardens for picnics.'
       ],
       history: [
-        'It has been a family favourite since the 1990s.'
+        'The park opened in 1997, when there were very few water parks in the country. The press called it the largest in the world at that time. It has been a family favourite ever since.'
       ],
       religious: null,
       highlights: ['Kamikaze slide', 'Lazy river', 'Overnight camping'],
@@ -5757,7 +5763,7 @@ TG.registerCountry('uae', 'en', {
         'A big family park with a lake, playgrounds, arcades and barbecue places.'
       ],
       history: [
-        'It was opened in 1991 by Sheikh Saqr bin Mohammed Al Qasimi, Ruler from 1948 to 2010.'
+        'Work began in 1989 under Sheikh Saqr bin Mohammed Al Qasimi, Ruler from 1948 to 2010, and the park was opened in 1991. It was the largest green public space in the emirate. A skatepark was added later.'
       ],
       religious: null,
       highlights: ['Boating lake', 'Playgrounds'],
@@ -5837,7 +5843,7 @@ TG.registerCountry('uae', 'en', {
         'Small shops in the streets of the old town sell cloth, spices, kitchen goods and gold. It is an ordinary working market with friendly people.'
       ],
       history: [
-        'The street is one of the oldest shopping areas in the city; its buildings are mostly from the 1960s and 1970s.'
+        'The street is one of the oldest shopping areas in the city; its buildings are mostly from the 1960s and 1970s. It is also called the Kuwaiti Souq, after a hospital in the middle of the market that the government of Kuwait had built.'
       ],
       religious: null,
       highlights: ['Tailors and textiles', 'Cheap local food'],
@@ -6130,7 +6136,8 @@ TG.registerCountry('uae', 'en', {
         'Walking and cycling paths, beach umbrellas, playgrounds and cafés run beside the Gulf of Oman, with tankers waiting on the horizon.'
       ],
       history: [
-        'Fujairah is the only emirate entirely on the east coast, and its port is among the largest ship-fuelling harbours in the world.'
+        'Fujairah is the only emirate entirely on the east coast. The building of its port began in 1978, and in 1983 the port was in full operation.',
+        'During the war between Iran and Iraq in the 1980s many tankers waited off this coast, and they took on fuel here. Today the port is among the largest ship-fuelling harbours in the world.'
       ],
       religious: null,
       highlights: ['Sunrise over the sea', 'Beach cafés'],

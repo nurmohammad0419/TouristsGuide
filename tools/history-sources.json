@@ -9170,5 +9170,137 @@
    "Wikipedia: Al Qasba Sharjah",
    "Bayut"
   ]
+ },
+ "al-noor-island": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Zawya",
+   "Gulf News",
+   "Gulf Today"
+  ]
+ },
+ "sharjah-safari": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "WAM",
+   "The National",
+   "Gulf Today",
+   "Khaleej Times",
+   "Business Wire"
+  ]
+ },
+ "sharjah-classic-cars-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Bayut",
+   "Sharjah 24",
+   "Sotheby's"
+  ]
+ },
+ "shees-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Shees Park",
+   "UN Tourism news in The National",
+   "Khaleej Times",
+   "Sharjah Archaeology Authority"
+  ]
+ },
+ "saleh-souq": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Visit Ajman",
+   "Khaleej Times"
+  ]
+ },
+ "khor-al-beidah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Antiquity (Cambridge)",
+   "INRAP",
+   "Gulf News",
+   "The National",
+   "Wikipedia: Akab Island"
+  ]
+ },
+ "dreamland-aqua-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "The National"
+  ]
+ },
+ "saqr-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Visit Ras Al Khaimah",
+   "Bayut",
+   "Wikipedia: History of Ras Al Khaimah"
+  ]
+ },
+ "ras-al-khaimah-old-souq": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wow RAK",
+   "Property Finder"
+  ]
+ },
+ "fujairah-corniche": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Fujairah Port",
+   "S&P Global",
+   "AGBI"
+  ]
+ },
+ "green-mubazzarah": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Khaleej Times",
+   "Wikipedia: Mubazzara Dam"
+  ]
+ },
+ "mercato-mall": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News"
+  ]
+ },
+ "city-centre-mirdif": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News"
+  ]
+ },
+ "city-centre-ajman": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: City Centre Ajman"
+  ]
+ },
+ "souk-al-bahar": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Souk Al Bahar"
+  ]
  }
 }
