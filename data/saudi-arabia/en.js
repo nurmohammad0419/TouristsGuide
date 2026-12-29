@@ -9513,7 +9513,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'bahah', city: 'Al-Mandaq', categories: ['nature'],
       approx: true, coords: [20.1105, 41.2828],
       tagline: 'Cliff-edge gardens over the Tihama plains, about 40 km from Al-Bahah.',
-      overview: ['Al-Mandaq Governorate, on the heights of the Sarawat Mountains overlooking the Tihama, holds several viewpoint parks: Al-Khulb Park ("Lady Cloud"), with panoramic Tihama views and photography installations; Alborj Garden (Al-Khalab Park), centred on a seven-floor tower with cafes and restaurants; Dhuhr Al-Ghuna Park at a mountaintop; and Barahrah Garden, overlooking Wadi Tirbah.'],
+      overview: ['Al-Mandaq Governorate, on the heights of the Sarawat Mountains overlooking the Tihama, holds several viewpoint parks: Al-Khulb Park, with panoramic Tihama views, the Lady of the Clouds viewpoint and a tower with cafes and restaurants; Dhuhr Al-Ghuna Park at a mountaintop; and Barahrah Garden, overlooking Wadi Tirbah.'],
       history: [
         'Al-Mandaq stands about 2,240 m above the sea on the edge of the Sarawat, so cool air and views came long before the parks. Summer days do not go above 30 degrees, and in winter fog covers the town.',
         'The rain and rich soil of the Al-Khulb forests made this a farming land known for grapes, pomegranates, apricots, apples, peaches and figs. Wadi Turabah, one of the largest valleys of Arabia, begins near here.',
@@ -9525,6 +9525,28 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free (cafes/restaurants paid)', how: ['No booking for general entry.'], links: [] },
       gettingThere: { airport: 'Al-Baha (ABT)', road: 'About 40 km north-west of Al-Bahah city.', transport: 'Car.' },
       bestTime: 'June – September, for fog and cloud views', duration: '1–2 hours', dress: 'Light jacket for wind.', tips: ['Summer fog rolling over the escarpment is the signature sight here.']
+    },
+    {
+      id: 'al-khulb-park', name: 'Al-Khulb Park, Al-Mandaq', nativeName: 'منتزه الخلب',
+      region: 'bahah', city: 'Al-Mandaq', categories: ['nature', 'modern'],
+      coords: [20.17413, 41.26631],
+      tagline: 'A mountain park in the clouds above the Tihama plain.',
+      overview: [
+        'Al-Khulb Park, also written Al-Khalab, stands about 2,170 metres above the sea in the north of Al-Mandaq Governorate. The mountain drops away steeply to the west, so on a clear day you look far down over the valleys and Tihama. In the rains, cloud and fog blow across the park.',
+        'The park covers 91,914 square metres, with lawns, a walkway of more than 600 metres, children\'s play areas, a prayer room and toilets.',
+        'Its best-known parts are Lady of the Clouds, a round project with wide views at the top of the park, the Butterfly Garden, and the Tower Garden, where a tall tower holds dining halls. There are cafés, a restaurant and private seating too.'
+      ],
+      history: [
+        'The park opened in the summer of 2018 (1439 AH), as a project of the municipality of Al-Mandaq. Its design mixes old Al-Bahah building style with modern forms.',
+        'Prince Hussam bin Saud, governor of Al-Bahah, laid the foundation stone of Lady of the Clouds inside the park. The project covers more than 29,000 square metres.'
+      ],
+      religious: null,
+      highlights: ['Fog and clouds over the mountain edge', 'Lady of the Clouds viewpoint', 'Tower with dining halls', 'Butterfly Garden for children'],
+      hours: { summary: 'No official hours found', details: [], note: 'The restaurant and cafés have their own hours. Check on Google Maps before a long drive.' },
+      tickets: { required: false, price: 'Free entry; private rooms and seating are paid', how: ['No booking for the park. One guide gives SAR 50 an hour for a glass-fronted room and SAR 20 for floor seating outside.'], links: [] },
+      gettingThere: { airport: 'Al-Baha (ABT)', road: 'In the north of Al-Mandaq Governorate, about 7 km in a straight line from the town of Al-Mandaq and 40 to 60 km from Al-Bahah city.', transport: 'Car.' },
+      bestTime: 'June – September for cool air and clouds', duration: '2–3 hours', dress: 'Light jacket for wind.',
+      tips: ['Drive slowly with your lights on when there is fog; the mountain roads have sharp bends.', 'Keep children away from the edge.']
     },
 
     /* ======================= ROUND 3: JAZAN / AL-BAHAH ======================= */
