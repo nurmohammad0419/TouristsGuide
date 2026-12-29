@@ -4885,6 +4885,27 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Contact the complex or a tour operator ahead of time — casual walk-in visits are not guaranteed.']
     },
     {
+      id: 'reef-al-bustan-garden', name: 'Reef Al Bustan Garden', nativeName: 'منتزه ريف البستان',
+      region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
+      coords: [24.49652, 39.60317],
+      tagline: 'An evening garden under the palms of Madinah, with a bird house and rides for children.',
+      overview: [
+        'Reef Al Bustan is a family garden in the north of Madinah, on King Abdullah Branch Road. It has wide paths between date palms, fountains, heritage-style corners, a restaurant and cafés.',
+        'There is a bird house with its own ticket, a play area where rides are paid for one by one, and small stalls where local families sell home-made food. Visitors also buy dates here.'
+      ],
+      history: [
+        'Madinah is known for its date palms, and this garden is laid out among them. The city\'s official visitor site lists it among the green spaces of Madinah, and describes its palm trees and heritage features.',
+        'It lies about 1 km from the area of Mount Uhud, where the Battle of Uhud was fought in 625 CE. We found no published opening date for the garden.'
+      ],
+      religious: null,
+      highlights: ['Paths between date palms', 'Bird house', 'Rides for children', 'Food stalls and dates'],
+      hours: { summary: 'Evenings only, from 4 pm to midnight or later', details: ['The official Madinah visitor site gives 4 pm – 12 am', 'Another guide, checked in October 2026, gives 5 pm – 1:30 am, and 2:30 am on Thursday and Friday'], note: 'Sources differ, so check the hours before a late visit.' },
+      tickets: { required: false, price: 'SAR 5 per person; children under 10 free; bird house about SAR 15; rides cost extra', how: ['Pay at the gate.'], links: [{ label: 'Madinah visitor site', url: 'https://www.almunawarah.sa/en/tourism-and-entertainment-path/detail-1/greenspace/reef-al-bustan-garden' }] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz International (MED)', road: 'King Abdullah Branch Road, northern Madinah, near Al Noor Mall.', transport: 'Taxi or ride-hailing.' },
+      bestTime: 'After sunset, all year', duration: '1–2 hours', dress: 'Modest clothes.',
+      tips: ['You may not bring food and drinks from outside.', 'It gets crowded at weekends, so come early in the evening.']
+    },
+    {
       id: 'king-fahd-central-park', name: 'King Fahd Central Park, Madinah', nativeName: 'حديقة الملك فهد المركزية',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.4158, 39.6080],
