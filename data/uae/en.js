@@ -161,8 +161,9 @@ TG.registerCountry('uae', 'en', {
         'It was planned from the start to welcome visitors of every background. Free guided tours explain the design, which borrows from several Muslim civilisations, and after dark the lighting shifts with the phases of the moon.'
       ],
       history: [
-        'The mosque was the vision of Sheikh Zayed bin Sultan Al Nahyan, the founding father of the UAE. Construction began in 1996 and the mosque opened in 2007.',
-        'Sheikh Zayed died in 2004, before it was finished, and is buried in the grounds, where the Qur\'an is recited beside his tomb.'
+        'The mosque was the vision of Sheikh Zayed bin Sultan Al Nahyan, the founding father of the UAE. Planning began in the late 1980s, and construction began on 5 November 1996.',
+        'The Syrian architect Yusef Abdelki designed it. He took ideas from Mughal and Persian buildings, with some Moorish forms. The great carpet of the main hall was made by Iran\'s Carpet Company from a design by the artist Ali Khaliqi, and the seven chandeliers came from the Faustig company in Munich.',
+        'Sheikh Zayed died in 2004, before the mosque was finished, and is buried in the grounds, where the Qur\'an is recited beside his tomb. The mosque opened for worship at Eid al-Adha in 2007. Sources give different figures for its capacity, from about 41,000 to 50,000 people.'
       ],
       religious: ['A working mosque for the five daily prayers and the Friday prayer. The main prayer hall is closed to sightseers around Friday prayers.'],
       highlights: ['Marble courtyard with inlaid flowers', 'Hand-knotted carpet and chandeliers of the main hall', 'Reflecting pools at dusk', 'Free guided cultural tours'],
@@ -183,7 +184,9 @@ TG.registerCountry('uae', 'en', {
         'The galleries tell one shared human story, placing works from different cultures and periods side by side, with loans from French museums next to the museum\'s own collection.'
       ],
       history: [
-        'The museum was created under a 2007 agreement between the UAE and France and designed by the architect Jean Nouvel. It opened in November 2017 as the first museum in the Saadiyat Cultural District.'
+        'On 6 March 2007 the UAE and France signed an agreement between the two governments for a new museum on Saadiyat Island. Abu Dhabi agreed to pay for the right to use the Louvre name for 30 years. Euronews put this part at 525 million dollars.',
+        'The French architect Jean Nouvel had been chosen in 2006. He put a wide dome over the museum, about 180 metres across. It is built of eight layers of star shapes from Arab patterns, 7,850 stars in all.',
+        'The museum opened to the public on 11 November 2017 as the first in the Saadiyat Cultural District.'
       ],
       religious: null,
       highlights: ['The "rain of light" dome', 'Permanent galleries arranged by theme and era', 'Children\'s Museum', 'Kayaking around the building'],
@@ -204,7 +207,9 @@ TG.registerCountry('uae', 'en', {
         'Modern and contemporary art is arranged by theme rather than date, with artists from the region shown alongside international names and many works commissioned for the building.'
       ],
       history: [
-        'The project was announced in 2006 and delayed for years. The building, designed by Frank Gehry, finally opened to the public on 11 December 2026.'
+        'The museum was first announced in 2006. It is a partnership between the Department of Culture and Tourism – Abu Dhabi and the Solomon R. Guggenheim Foundation, and Frank Gehry was the architect.',
+        'Work began in 2011 but was soon stopped, and it did not start again until 2019. In between there was a dispute with a group that campaigned about the conditions of the migrant workers. Planned openings in 2017, 2023 and 2025 all passed.',
+        'The museum has collected modern and contemporary art since 2009. It opened on 11 December 2026 with 30 galleries around a central atrium, and it is described as the largest museum that Gehry designed.'
       ],
       religious: null,
       highlights: ['Ten sculptural cones and the central atrium', '28 galleries on five levels', 'Works commissioned for the museum'],
@@ -225,7 +230,9 @@ TG.registerCountry('uae', 'en', {
         'Five steel towers shaped like a falcon\'s wing feathers rise above the galleries. They work like traditional wind towers, drawing hot air out of the building.'
       ],
       history: [
-        'The museum honours Sheikh Zayed bin Sultan Al Nahyan, the founding father of the UAE. It was designed by Norman Foster\'s practice and opened on 3 December 2025, the day after the country\'s National Day.'
+        'The museum honours Sheikh Zayed bin Sultan Al Nahyan, the founding father of the UAE. The British office Foster + Partners won the design competition in 2007.',
+        'Five tall towers rise from the building. They look like the wings of a falcon, a sign of Sheikh Zayed\'s love of falconry.',
+        'It opened to the public on 3 December 2025, the day after National Day. About 1,500 objects in seven galleries cover some 300,000 years of history, and a Magan boat is on display as well.'
       ],
       religious: null,
       highlights: ['An 8,000-year-old natural pearl', 'The five wing towers', 'Galleries on Sheikh Zayed\'s life', 'Garden with a falaj water channel'],
@@ -246,7 +253,9 @@ TG.registerCountry('uae', 'en', {
         'One section looks at Abu Dhabi seven million years ago, when rivers and grassland covered what is now desert and prehistoric elephants lived here.'
       ],
       history: [
-        'The museum opened on 22 November 2025. Its architecture copies the look of basalt columns, with planted terraces around the outside.'
+        'The museum was announced in March 2022. At the same time it became known that Stan, one of the best-known Tyrannosaurus rex skeletons, would come to Abu Dhabi. The Dutch office Mecanoo led the design, which follows the rock formations of the region.',
+        'It opened to the public on 22 November 2025 with 35,000 square metres of space. Stan is about 67 million years old and is shown in a fight with another T. rex over a triceratops.',
+        'Another treasure is a piece of the Murchison meteorite, which fell in Australia in 1969. The museum says that it holds grains around 7 billion years old.'
       ],
       religious: null,
       highlights: ['Stan, one of the most complete T. rex skeletons ever found', 'The Murchison meteorite, older than the solar system', 'Fossils from the UAE\'s western desert', 'Dino play zone for under-sixes'],
@@ -267,7 +276,9 @@ TG.registerCountry('uae', 'en', {
         'There is no fixed route. You wander between large connected rooms, some dry and some with shallow water.'
       ],
       history: [
-        'The venue opened in April 2025 in the Saadiyat Cultural District, next to the Natural History Museum.'
+        'teamLab is an art collective that was founded in 2001. In 2022 the Department of Culture and Tourism – Abu Dhabi announced plans for two new museums on Saadiyat Island. One of them turned out to be this venue.',
+        'The department built it together with the developer Miral. MZ Architects led the design with teamLab\'s own architects, and the building covers 17,000 square metres.',
+        'It opened on 18 April 2025. The works follow an idea that teamLab calls "Environmental Phenomena": they do not exist by themselves, but are created by the environment around them.'
       ],
       religious: null,
       highlights: ['Light Vortex', 'Order in Chaos', 'Wet and dry zones', 'Japanese patisserie'],
@@ -288,8 +299,10 @@ TG.registerCountry('uae', 'en', {
         'In the same block, artisans demonstrate palm weaving, Bedouin sadu weaving and talli embroidery at the House of Artisans, and Bait Al Gahwa shows how Arabic coffee is prepared.'
       ],
       history: [
-        'It began in the 18th century as a watchtower guarding the island\'s fresh water and coast, and grew into a fort and the home of the ruling Al Nahyan family.',
-        'It has since been the seat of government, home of the National Consultative Council and a national archive. After a long restoration it reopened as a museum in 2018.'
+        'The oldest part is a watchtower, built in about 1760 by Sheikh Dhiyab bin Isa, leader of the Bani Yas. It guarded the only freshwater well of Abu Dhabi.',
+        'Sheikh Shakhbut bin Dhiyab moved the Bani Yas from Liwa to Abu Dhabi, and in the 1790s he built the inner fort of coral and sea stone. The old tower became one of its corners, and the fort was the home of the ruling Al Nahyan family.',
+        'Sheikh Shakhbut bin Sultan, the last ruler to live here, added the large outer palace. Most sources date it to 1939 or the 1940s. After 1966 Sheikh Zayed lived in another palace but kept his office here. The fort has also been linked with the National Consultative Council and a national archive.',
+        'In the 1980s the walls were covered with cement and white gypsum. Damp collected behind this layer, so restorers removed much of it and showed the old coral stone again. After about ten years of work the fort reopened as a museum in December 2018.'
       ],
       religious: null,
       highlights: ['The original watchtower', 'House of Artisans', 'Bait Al Gahwa coffee ritual', 'Al Hosn Festival early each year'],
@@ -310,7 +323,9 @@ TG.registerCountry('uae', 'en', {
         'Its Children\'s Library fills three floors with soft "dunes" to read on and a falaj channel that carries books instead of water.'
       ],
       history: [
-        'Opened in 1981, the building is one of the landmarks of modern Abu Dhabi. It reopened in stages from 2018 after a full restoration.'
+        'The building was designed in the 1970s by The Architects\' Collaborative, the office founded by Walter Gropius, with the architect Hisham Al Ashkouri. It opened in 1981 with the first national library, a hall for performances and an exhibition centre.',
+        'It closed around 2008 or 2010; the sources differ. It then reopened in stages from 2018 after a full restoration, which also brought back the open view between the building and Qasr Al Hosn.',
+        'Today it is registered as part of the cultural heritage of Abu Dhabi and is seen as an important example of Postmodern architecture in the UAE.'
       ],
       religious: null,
       highlights: ['Changing art exhibitions', 'Abu Dhabi Children\'s Library', 'Modernist tiled arcades'],
@@ -331,7 +346,9 @@ TG.registerCountry('uae', 'en', {
         'The scale is the point: white granite and limestone outside, and thousands of hand-cut geometric patterns inside.'
       ],
       history: [
-        'The palace was completed in 2017 and opened to visitors in March 2019, so that people could see how the country is governed and where its cabinet meets.'
+        'The name means "palace of the nation". The palace was built between 2010 and 2017 as the meeting place of the UAE Cabinet and of the Federal Supreme Council, the council of the rulers.',
+        'The Great Hall in the middle measures 100 by 100 metres, and its dome is 37 metres across. The hall was also planned for summits of the Arab League and the Gulf Cooperation Council.',
+        'The palace opened to visitors on 11 March 2019. Its library, the House of Knowledge, holds about 50,000 books on the political, social and cultural history of the country.'
       ],
       religious: null,
       highlights: ['The Great Hall', '"Spirit of Collaboration" council chamber', 'House of Knowledge with historic manuscripts', 'Palace in Motion light show'],
@@ -373,7 +390,9 @@ TG.registerCountry('uae', 'en', {
         'Its seven spires stand for the seven emirates, and the carvings include camels and falcons beside scenes from Hindu tradition.'
       ],
       history: [
-        'The land was given by the UAE leadership. The temple was inaugurated in February 2024 and opened to the public on 1 March 2024.'
+        'In August 2015, during the first visit of the Indian prime minister Narendra Modi to the UAE, Abu Dhabi announced that it would give land for a temple. Sheikh Mohamed bin Zayed Al Nahyan, then Crown Prince, gave the plot. Sources give its size as 13.5 or 27 acres.',
+        'The foundation stone was laid in April 2019, and building work started in December that year. Pink sandstone from Rajasthan in northern India was chosen for the outside.',
+        'Mahant Swami Maharaj and the Indian prime minister inaugurated the temple on 14 February 2024, and it opened to the public on 1 March 2024. It is described as the first traditional Hindu stone temple in the Middle East.'
       ],
       religious: ['An active place of worship for the Hindu community. Visitors of other faiths are welcome if they follow the rules.'],
       highlights: ['Hand-carved stone façade', 'Seven spires for seven emirates', 'Evening aarti ceremony'],
@@ -394,7 +413,8 @@ TG.registerCountry('uae', 'en', {
         'Craftsmen make pottery, glass and woven goods in the workshops, and the beach side looks straight across to the Corniche towers.'
       ],
       history: [
-        'The village was built to keep the skills of the desert, oasis and coast alive as the city modernised. It is a reconstruction, not an original settlement.'
+        'The village was set up in 1993 on the instructions of Sheikh Zayed bin Sultan Al Nahyan and belongs to the Emirates Heritage Club. It is meant to help young people know the old ways of life. It is a reconstruction, not an original settlement.',
+        'There is a traditional souk, a mosque and a camp. In the workshops people blow glass, form pots and spin yarn, and a small museum shows old objects.'
       ],
       religious: null,
       highlights: ['Craft workshops', 'Bedouin tent and well', 'Skyline view across the water'],
@@ -415,8 +435,9 @@ TG.registerCountry('uae', 'en', {
         'The museum in the old customs building covers the defence of the island and the history of the Abu Dhabi police.'
       ],
       history: [
-        'The watchtower in the channel dates from the late 18th century. The customs house was built in the 1950s to check people entering the island, and the first Maqta bridge followed in the 1960s.',
-        'The museum reopened in spring 2025 after a major restoration.'
+        'The watchtower guarded the crossing to Abu Dhabi island. It is usually dated to the late 18th century, in the time of Sheikh Shakhbut bin Dhiyab, though one source says the early 19th century.',
+        'In the 1950s a rough causeway was laid across the channel, and a customs house was built to check goods and travellers. It worked until 1971. When the UAE was founded, goods no longer had to be checked at this border.',
+        'The first part of the Maqta Bridge opened in 1968 and gave the island its first bridge to the mainland. The customs house is now a museum. It reopened in April 2025 after a restoration led by the culture department together with Abu Dhabi Police.'
       ],
       religious: null,
       highlights: ['Watchtower standing in the channel', 'Police uniforms and vintage patrol vehicles', 'View to the Grand Mosque'],
@@ -437,7 +458,8 @@ TG.registerCountry('uae', 'en', {
         'The names of the fallen are engraved inside the round Pavilion of Honour. Across the water, the pool mirrors the domes of the Sheikh Zayed Grand Mosque.'
       ],
       history: [
-        'The memorial was unveiled in November 2016 on Commemoration Day, 30 November, which marks the death of Salem Suhail bin Khamis in 1971, regarded as the country\'s first martyr.'
+        'The memorial was unveiled in November 2016 on Commemoration Day, 30 November. The day marks the death of Salem Suhail bin Khamis in 1971, regarded as the country\'s first martyr.',
+        'The British artist Idris Khan made it with the company UAP. The monument is 90 metres long. Its 31 large tablets, covered in aluminium, lean on one another, and the tallest is 23 metres high.'
       ],
       religious: null,
       highlights: ['31 leaning tablets', 'Pavilion of Honour', 'Best reflection view of the Grand Mosque'],
@@ -458,7 +480,9 @@ TG.registerCountry('uae', 'en', {
         'A small centre shows films and recordings of the founding father, and guides explain his life and ideas.'
       ],
       history: [
-        'The memorial opened to the public in 2018, declared the Year of Zayed to mark a hundred years since his birth.'
+        'Sheikh Zayed bin Sultan Al Nahyan ruled Abu Dhabi from 1966 to 2004 and was the founding father of the UAE. The year 2018 was declared the Year of Zayed, to mark a hundred years since his birth.',
+        'The memorial opened to the public in April 2018 after about six years of design and building.',
+        'Its centre is The Constellation, a work by the artist Ralph Helmick. It hangs in a pavilion 30 metres high and is made of 1,327 geometric shapes on 1,110 cables.'
       ],
       religious: null,
       highlights: ['The Constellation, best after dark', 'Elevated walkway with Corniche views', 'Garden of native plants and a falaj'],
@@ -479,7 +503,9 @@ TG.registerCountry('uae', 'en', {
         'You do not need a room to see it. Visitors come for coffee dusted with 24-carat gold, dinner or a guided tour.'
       ],
       history: [
-        'The hotel opened in 2005 and is now run by Mandarin Oriental. It has hosted Gulf summits and state guests.'
+        'Construction began in December 2001. About 20,000 people worked on the building for three years, and most sources give the cost as around 3 billion dollars. The design came from the office WATG, where John Elliott was the chief architect.',
+        'The hotel opened in 2005; some sources say February and others November. It has hosted Gulf summits and state guests.',
+        'Kempinski ran it first, and Mandarin Oriental has run it since 1 January 2020.'
       ],
       religious: null,
       highlights: ['Great dome and marble lobby', 'Gold-topped coffee', 'Private beach with a day pass'],
@@ -500,7 +526,8 @@ TG.registerCountry('uae', 'en', {
         'It works as a café, and it is known for its afternoon tea.'
       ],
       history: [
-        'The five Etihad Towers were completed in 2011. The complex holds the Conrad hotel, offices, flats and a small luxury mall.'
+        'The Australian office DBI Design drew the five towers. They reached their full height around 2010 and were completed in 2011. The tallest is 305 metres high.',
+        'The observation deck is on the 74th floor. The hotel in the complex was first a Jumeirah and became the Conrad on 1 October 2020.'
       ],
       religious: null,
       highlights: ['360-degree city and sea view', 'Afternoon high tea', 'Bird\'s-eye view of Emirates Palace'],
@@ -521,7 +548,9 @@ TG.registerCountry('uae', 'en', {
         'Offices and a hotel fill the inside. For most visitors it is a photo stop, best seen from the exhibition centre next door.'
       ],
       history: [
-        'It was completed in 2011 by the Abu Dhabi National Exhibitions Company. The floors are stacked straight up to the 12th storey and then step outwards to create the lean.'
+        'The tower was developed by the Abu Dhabi National Exhibitions Company and designed by the office RMJM. It has 35 storeys and is about 160 metres high.',
+        'It leans 18 degrees to the west, about four times as much as the Leaning Tower of Pisa. The floors are stacked straight up to the 12th storey and then step outwards to create the lean.',
+        'The outside was finished in January 2010. In June of that year Guinness World Records named it the farthest manmade leaning building, and the whole tower was completed in 2011.'
       ],
       religious: null,
       highlights: ['18-degree lean', 'Steel "splash" canopy sweeping down one side'],
@@ -542,7 +571,8 @@ TG.registerCountry('uae', 'en', {
         'The Blue Flag beach at its western end is about 2 km long, with lifeguards and calm, shallow water.'
       ],
       history: [
-        'The seafront was extended with reclaimed land in the early 2000s, giving the modern city its public front garden.'
+        'In the 1950s this was a simple shoreline. During the 1970s and 1980s new roads and buildings changed the area. Land won from the sea moved the shore outwards, and work in 1983 made space for larger gardens.',
+        'The largest extension came between 2002 and 2004, when more land was reclaimed. Some well-known sights, among them the volcano fountain and the clock tower, were demolished at that time.'
       ],
       religious: null,
       highlights: ['Blue Flag beach', 'Cycle path', 'Skyline views at sunset'],
@@ -563,7 +593,9 @@ TG.registerCountry('uae', 'en', {
         'The dunes behind the beach are protected because critically endangered hawksbill turtles come ashore to nest, and dolphins are sometimes seen offshore.'
       ],
       history: [
-        'The beach stayed almost untouched until Saadiyat Island was developed from the late 2000s with museums, hotels and homes set back behind the dunes.'
+        'Before it was developed, Saadiyat was a white sandy island without water where only a few fishermen lived.',
+        'From 1969 to 1974 the University of Arizona ran large greenhouses here, paid for by Sheikh Zayed, to grow vegetables in the desert. Three young men from Abu Dhabi went to Arizona to study and came back to work in the project.',
+        'The beach stayed almost untouched until the island was developed from the late 2000s with museums, hotels and homes set back behind the dunes.'
       ],
       religious: null,
       highlights: ['Powder-white sand', 'Protected turtle dunes', 'Museums a few minutes away'],
@@ -584,7 +616,8 @@ TG.registerCountry('uae', 'en', {
         'Surf Abu Dhabi makes waves for every level, including a long barrelling wave designed with the champion Kelly Slater.'
       ],
       history: [
-        'The island opened to the public in stages from the late 2010s as a leisure district, linked to the city by its own bridge. Surf Abu Dhabi followed in 2024.'
+        'A large cable-stayed bridge to the island was completed in 2012, ahead of schedule. At that time there was almost nothing on the other side, and people called it the "bridge to nowhere".',
+        'A public beach came first. A leisure and entertainment district by the developer Modon opened in November 2020. Surf Abu Dhabi, a wave pool of 75,000 square metres with technology from the company of the surfer Kelly Slater, followed in October 2024.'
       ],
       religious: null,
       highlights: ['Surf Abu Dhabi wave pool', 'Lit cycling tracks', 'Hudayriyat beach', 'Circuit X ropes and skate park'],
@@ -607,7 +640,9 @@ TG.registerCountry('uae', 'en', {
         'A new development was confirmed in August 2026, with homes for up to 20,000 people and bridges to the Corniche and Mina Zayed.'
       ],
       history: [
-        'The island is man-made. It was built up in the 1990s as a breakwater to protect the Corniche, and several earlier plans to develop it were dropped.'
+        'The island is man-made and covers about 4.2 square kilometres. Work started in 1986 and was completed in 1992. It serves as a breakwater that protects the city\'s shore from high tides.',
+        'There were several plans for it. In 1981 the Brazilian architect Oscar Niemeyer proposed a leisure island, but it was too expensive. A new plan followed in 2010 and a road project in 2011.',
+        'For most of this time the island could be reached only by boat. In August 2026 a new development plan was confirmed.'
       ],
       religious: null,
       highlights: ['Skyline view from the water', 'Seen from the whole length of the Corniche'],
@@ -628,7 +663,8 @@ TG.registerCountry('uae', 'en', {
         'At high tide the trunks stand in clear water. At low tide you see the breathing roots and tidal pools. Kayak trips run by day and after dark.'
       ],
       history: [
-        'The park opened in early 2020 to teach visitors about mangroves, which protect the coast, shelter young fish and store carbon.'
+        'Two kinds of mangrove once grew in Abu Dhabi. One of them, Rhizophora mucronata, disappeared when people used too much of it, and the grey mangrove remained.',
+        'The park on Al Jubail Island opened to the public on 30 January 2020. The Danish office CEBRA designed it. Wooden walkways lead through the trees, and visitors learn how mangroves protect the coast and give shelter to wildlife.'
       ],
       religious: null,
       highlights: ['Boardwalk loops of different lengths', 'Kayaking, including night tours', 'Herons, flamingos and turtles'],
@@ -649,7 +685,8 @@ TG.registerCountry('uae', 'en', {
         'The usual way to see it is by kayak or slow boat from the Eastern Mangroves promenade, which has cafés and a small marina.'
       ],
       history: [
-        'The mangroves were extended by planting campaigns started by Sheikh Zayed and are now looked after by the Environment Agency – Abu Dhabi.'
+        'According to the Environment Agency – Abu Dhabi, the first mangrove planting programme of the emirate began here, in the Eastern Mangroves. Sheikh Zayed started it. The agency gives the year 1966, while other reports speak of the early 1970s.',
+        'Since then the agency has planted 40 million mangroves along the coast. They protect the shore and store carbon. In February 2022 the Abu Dhabi Mangrove Initiative was launched, and the UAE wants to plant 100 million mangroves by 2030.'
       ],
       religious: null,
       highlights: ['Guided kayak tours', 'Birdlife at low tide', 'Waterfront promenade'],
@@ -672,7 +709,9 @@ TG.registerCountry('uae', 'en', {
         'When open, two marked trails of 1.5 km and 3 km lead to a bird hide, and there is a small visitor centre.'
       ],
       history: [
-        'Sheikh Zayed set up the reserve in the 1990s after flamingos bred here. It was the first area in the emirate protected by law, became a Ramsar wetland in 2013, and joined the IUCN Green List in 2018.'
+        'This wetland was made by accident. Treated water was released into the desert, a lake formed, and water birds began to come.',
+        'In 1998 greater flamingos bred here for the first time. Sheikh Zayed then had the lake protected, and it became the first reserve of the emirate.',
+        'Flamingos have bred here regularly since 2011, and in one record season 448 chicks hatched. In April 2013 the reserve, which covers about 5 square kilometres, became Abu Dhabi\'s first Ramsar wetland, and in 2018 it joined the IUCN Green List.'
       ],
       religious: null,
       highlights: ['Greater flamingos', 'Bird hide and walking trails'],
@@ -695,7 +734,8 @@ TG.registerCountry('uae', 'en', {
         'They formed when groundwater minerals hardened old dunes into rock and the wind then stripped the loose sand away.'
       ],
       history: [
-        'The dunes themselves took shape during the ice ages, roughly 120,000 to 150,000 years ago. The protected area opened to visitors in 2022 with paths, lights and a visitor centre.'
+        'The dunes took shape in the ice ages, roughly 120,000 to 150,000 years ago. The wind piled up the sand, and lime and other salts from the ground water joined the grains together until they turned to rock.',
+        'The Environment Agency – Abu Dhabi made the place a protected area. It covers about 7 square kilometres with more than 1,700 dunes and opened to visitors on 5 February 2022 with paths, lights and a visitor centre.'
       ],
       religious: null,
       highlights: ['Wind-carved stone dunes', 'Lit walking trail when open'],
@@ -716,7 +756,8 @@ TG.registerCountry('uae', 'en', {
         'There are no facilities, no signs and no shade, which is part of the appeal.'
       ],
       history: [
-        'The lake became famous in 2021, when photographs of the salt crust spread on social media. It is a modern feature of the area rather than a historic site.'
+        'The lake is man-made and not a historic site. Water comes in from below the ground, and in the desert heat it evaporates and leaves the salt behind. Even local writers say that nobody fully understands how the salt "mushrooms" form.',
+        'It became famous in 2021, when photographs of the white salt spread on social media.'
       ],
       religious: null,
       highlights: ['Salt "mushrooms"', 'Colour contrast at sunset'],
@@ -737,7 +778,9 @@ TG.registerCountry('uae', 'en', {
         'The tall Shade House recreates cooler, wetter climates and gives a view over the treetops.'
       ],
       history: [
-        'It opened in 1982 as Mushrif Park, for women and children only. After a complete redesign it reopened for everyone under its present name.'
+        'The park was founded in 1982 as Mushrif Central Park and was for women and children only. It is one of the oldest and largest parks of the city.',
+        'In January 2013 it closed for about two years to be rebuilt. It reopened for everyone in March 2015 with a shade house, an animal barn, a botanic garden and a large lawn. About 200 of the old trees were kept and moved to new places.',
+        'In 2016 it received its present name, Umm Al Emarat Park.'
       ],
       religious: null,
       highlights: ['Shade House', 'Animal barn', 'Outdoor cinema and markets in winter'],
@@ -758,7 +801,8 @@ TG.registerCountry('uae', 'en', {
         'Most of the park is indoors, so it works all year.'
       ],
       history: [
-        'It opened in November 2010 as the first Ferrari theme park in the world and helped turn Yas Island into a leisure destination.'
+        'In May 2007 Yas Island was still sand with a bridge and four roads. Work on it had begun in 2006 under the developer Aldar, with a plan worth many billions of dollars.',
+        'Ferrari World opened in November 2010, one year after the first Grand Prix on the island. It was the first Ferrari theme park in the world and the first theme park on Yas Island, and it helped to turn the island into a leisure destination.'
       ],
       religious: null,
       highlights: ['Formula Rossa', 'Flying Aces', 'Turbo Track', 'Karting and simulators'],
@@ -779,7 +823,9 @@ TG.registerCountry('uae', 'en', {
         'It is the easiest of the Yas parks for younger children, with characters walking around all day.'
       ],
       history: [
-        'The park opened in July 2018, and a Harry Potter land has been announced as its next addition.'
+        'The developer Miral built the park at a cost of about 1 billion dollars, under a licence from Warner Bros. The rulers of Dubai and Abu Dhabi took part in the inauguration, and the public came in on 25 July 2018.',
+        'Everything is under one roof. In 2019 Guinness World Records named it the largest indoor theme park in the world, with an area of 1.65 million square feet.',
+        'In November 2022 Miral and Warner Bros. Discovery announced a Harry Potter land as the next addition.'
       ],
       religious: null,
       highlights: ['29 rides in six lands', 'Character meet-and-greets', 'Fully air-conditioned'],
@@ -800,7 +846,8 @@ TG.registerCountry('uae', 'en', {
         'More than a hundred animal encounters and talks run each day, along with rides and shows.'
       ],
       history: [
-        'It opened in May 2023 as the first SeaWorld outside the United States. A research and rescue centre for Gulf wildlife works next door.'
+        'The first part to open was the Yas SeaWorld Research & Rescue centre, announced on 8 February 2023. It covers about 8,600 square metres, and its scientists and vets work with the Environment Agency – Abu Dhabi. It has rescued more than 800 animals since then.',
+        'The park itself opened on 23 May 2023. It is owned by Miral, which has a licence from the American company. It is the first SeaWorld outside the United States and also the first one without killer whales.'
       ],
       religious: null,
       highlights: ['Endless Ocean aquarium', 'Abu Dhabi Ocean realm', 'Walruses, penguins and rays'],
@@ -821,7 +868,8 @@ TG.registerCountry('uae', 'en', {
         'A newer "Lost City" area continues the story with more slides.'
       ],
       history: [
-        'The park opened in January 2013 and has since been enlarged with the Lost City area.'
+        'The park opened in 2013 on 15 hectares. Its theme is the traditional culture and heritage of the Emirates.',
+        'In July 2025 a large extension opened. It covers about 16,900 square metres and is called the Lost City. It brought new slides, among them the highest in the country.'
       ],
       religious: null,
       highlights: ['Dawwama six-person tornado slide', 'Liwa Loop drop slide', 'Bubble\'s Barrel surf wave', 'Lost City area'],
@@ -842,7 +890,8 @@ TG.registerCountry('uae', 'en', {
         'Instructors look after first-timers, and all equipment is included.'
       ],
       history: [
-        'It opened in late 2019 as CLYMB Abu Dhabi and has since been renamed Yas SkyDive Arena.'
+        'The developer Miral opened the hall on 29 November 2019 under the name CLYMB. Newspapers then called its climbing wall, about 42 metres high, the tallest indoor wall in the world; today it is described as the tallest in the region.',
+        'Its flight chamber for indoor skydiving is presented as the largest in the world. On 15 December 2026 the place was officially renamed Yas SkyDive Arena.'
       ],
       religious: null,
       highlights: ['Wind-tunnel flights for beginners', 'Climbing walls for all levels'],
@@ -863,7 +912,9 @@ TG.registerCountry('uae', 'en', {
         'On selected evenings the track opens free of charge to walkers, runners and cyclists.'
       ],
       history: [
-        'The circuit held its first Grand Prix in November 2009, which was also the first Formula 1 race to start in daylight and finish under lights.'
+        'The circuit was designed by the office of the German engineer Hermann Tilke. Work began in May 2007 and was finished in October 2009, only weeks before the first race.',
+        'The first Abu Dhabi Grand Prix was held on 1 November 2009. It was the first Formula 1 race to start in daylight and finish under lights. In 2010 Sebastian Vettel won his first world title here in the last race of the season.',
+        'In 2021 the track was changed in three main places. It now has 16 turns instead of 21 and is 5.281 kilometres long.'
       ],
       religious: null,
       highlights: ['Track days and passenger rides', 'Yas Kartzone', 'Free evening training sessions'],
@@ -884,7 +935,8 @@ TG.registerCountry('uae', 'en', {
         'Certified divers can book shark dives, and beginners can take a trial dive.'
       ],
       history: [
-        'It opened in November 2021 as the centrepiece of Al Qana, a waterfront district of restaurants and cinemas.'
+        'The aquarium opened on 12 November 2021 as the first attraction of Al Qana, a new waterfront district. It covers about 9,000 square metres and was described as the largest aquarium in the Middle East.',
+        'About 46,000 animals of more than 300 kinds live in its ten zones. Behind the scenes it works with the Environment Agency – Abu Dhabi to rescue sick and injured sea animals. In the first months more than 100,000 people came to see it.'
       ],
       religious: null,
       highlights: ['Ten themed zones', 'Glass-bottom walkway and boat experiences', 'Shark dives'],
@@ -926,7 +978,9 @@ TG.registerCountry('uae', 'en', {
         'A small museum explains falconry, which UNESCO lists as living heritage.'
       ],
       history: [
-        'It opened on 3 October 1999 as the first public hospital for falcons in the country, and later added clinics for other animals.'
+        'Falcons have a high place in Emirati life, because Bedouin families once hunted for food with them. The Environment Agency – Abu Dhabi founded this hospital, and it opened on 3 October 1999 as the first public hospital for falcons in the country.',
+        'The vet Margit Muller has led it since 2001, when it was a small clinic with about 20 workers. Now it treats more than 11,000 birds a year. In 2008 she received the Abu Dhabi Award.',
+        'Falcons in the UAE can have passports of their own, so that they can travel with their owners to hunt abroad.'
       ],
       religious: null,
       highlights: ['Falcons at close range', 'Treatment room demonstration', 'Falconry museum'],
@@ -947,7 +1001,8 @@ TG.registerCountry('uae', 'en', {
         'It is connected to Ferrari World and holds KidZania, a mini city where children try out jobs.'
       ],
       history: [
-        'It opened in November 2014 as part of the growth of Yas Island.'
+        'Until the 2010s many people in Abu Dhabi drove to Dubai for a really large mall. The developer Aldar began to build this one in 2011, next to Ferrari World.',
+        'It was opened on 18 November 2014.'
       ],
       religious: null,
       highlights: ['International and Gulf brands', 'KidZania', '20-screen cinema'],
@@ -968,7 +1023,8 @@ TG.registerCountry('uae', 'en', {
         'A 21-screen cinema and a rooftop park make it easy to spend an evening here.'
       ],
       history: [
-        'It opened in 2013 as a small luxury mall and was greatly enlarged in 2019.'
+        'The Galleria opened in August 2013 as a luxury mall on what was then called Sowwah Square, the new business district of the capital.',
+        'A much larger mall was then built on the island under the name Al Maryah Central. In 2019 The Galleria was greatly enlarged.'
       ],
       religious: null,
       highlights: ['Designer boutiques', 'Waterfront terraces', 'Rooftop family area'],
@@ -1052,7 +1108,7 @@ TG.registerCountry('uae', 'en', {
         'The snow park is kept below freezing and has toboggan runs, a small train and a dozen rides for children.'
       ],
       history: [
-        'The mall opened in 2023, with Snow Abu Dhabi following in the same year.'
+        'Snow Abu Dhabi, the indoor snow park of the mall, opened in 2023. The mall itself had its official launch on 29 May 2024.'
       ],
       religious: null,
       highlights: ['Indoor snow play area', 'Large hypermarket and cinema'],
@@ -1073,7 +1129,9 @@ TG.registerCountry('uae', 'en', {
         'A footbridge links the souk to a modern mall with international brands.'
       ],
       history: [
-        'It stands on the site of Abu Dhabi\'s original Central Market, which had served the city since the 1970s and was demolished in 2005. The new souk was designed by Foster + Partners.'
+        'The souk stands on the site of Abu Dhabi\'s old Central Market, which served the city for nearly 30 years. Fire destroyed much of the market in 2003, and it was demolished in 2005.',
+        'The British office Foster + Partners designed the new centre for the developer Aldar. It took ideas from the old buildings of the Gulf: the souk has courtyards and alleys, and roofs and walls that slide open to let in air.',
+        'The first shops opened in 2010, and by 2011 the new souk was in use. The mall and the towers followed.'
       ],
       religious: null,
       highlights: ['Timber lattice interiors', 'Oud, spices and dates', 'Rooftop terraces'],
@@ -1115,7 +1173,9 @@ TG.registerCountry('uae', 'en', {
         'Wooden dhows still tie up at the harbour next door, and warehouses nearby have been turned into the 421 arts campus.'
       ],
       history: [
-        'The port opened in the early 1970s. The markets have been rebuilt in new halls in recent years as part of the renewal of the whole district.'
+        'Mina Zayed was opened in 1972 after about four years of construction. For more than 40 years it was the main port of Abu Dhabi, and markets for fish, vegetables, dates and carpets stood around it.',
+        'The renewal of the district began in November 2020, when the unused Mina Plaza towers with 144 floors were demolished.',
+        'A new fish market with 104 fresh fish stalls opened in July 2022 beside the old one. The plan also covers the fruit and vegetable, meat, carpet and date markets.'
       ],
       religious: null,
       highlights: ['Fish market with cooked-to-order seafood', 'Date sellers', 'Dhow harbour', '421 Arts Campus'],
@@ -1136,8 +1196,9 @@ TG.registerCountry('uae', 'en', {
         'The falaj, a system of underground and open channels, still brings water to family plots in turn. The Eco-Centre at the entrance explains how it works.'
       ],
       history: [
-        'People have farmed here for thousands of years using the falaj, one of the oldest irrigation methods in the region.',
-        'In 2011 the oasis became part of the UAE\'s first UNESCO World Heritage Site, the Cultural Sites of Al Ain.'
+        'People have farmed here for thousands of years. Water comes from the Hajar Mountains through a falaj, a net of underground tunnels and open channels. Two of these systems feed the oasis, Al Aini and Dawood.',
+        'In the time of Sheikh Zayed the sharing of the water became fairer. A farmer told The National that he bought the rights to the springs of Al Ain and gave the water back to the people.',
+        'The oasis has more than 147,000 date palms of over 100 kinds, and its gardens are still working farms. In 2011 it became part of the UAE\'s first UNESCO World Heritage Site, the Cultural Sites of Al Ain.'
       ],
       religious: null,
       highlights: ['Falaj channels in use', 'Eco-Centre', 'Walking, cycling and pony-cart lanes'],
@@ -1158,7 +1219,9 @@ TG.registerCountry('uae', 'en', {
         'An exhibition inside covers the British explorer Wilfred Thesiger, who crossed the Empty Quarter with Bedouin companions in the 1940s and was known here as Mubarak bin London.'
       ],
       history: [
-        'Sheikh Zayed bin Khalifa, known as Zayed the First, built it in the 1890s to protect the palm groves and as a cool summer home near fresh water. It was later used by the Trucial Oman Scouts and was restored in 2007–2008.'
+        'Sheikh Zayed bin Khalifa, called Zayed the First, ruled from 1855 to 1909 and built this fort to make his hold on the area firm. Most sources say that work began in 1891 and ended in 1898; others give 1890 or 1894.',
+        'By 1955 the buildings had fallen into disrepair, and Sheikh Shakhbut offered them to the Trucial Oman Levies. The soldiers repaired the fort and added barracks inside a new outer wall. Their successors, the Trucial Oman Scouts, stayed until 1971.',
+        'The fort was restored in the 1980s and again in 2007 and 2008, mostly with its own earth material. A permanent exhibition shows photographs by the explorer Wilfred Thesiger, known here as Mubarak bin London, who took pictures of the fort in 1948.'
       ],
       religious: null,
       highlights: ['Four-tier round tower', 'Thesiger photographs', 'Large courtyard used for concerts'],
@@ -1179,7 +1242,9 @@ TG.registerCountry('uae', 'en', {
         'A glass gallery in the courtyard tells the life of his son Sheikh Khalifa bin Zayed, born here in 1948 and later the second president of the UAE.'
       ],
       history: [
-        'It was built in the early 20th century. Sheikh Zayed moved in in 1946 as Ruler\'s Representative and held his open council here. After a long restoration it opened as a museum in 2015.'
+        'Sheikh Khalifa bin Zayed, the eldest son of Zayed the First, built this fort in the early 20th century. It protected the palm gardens of the Al Muwaiji oasis.',
+        'In 1946 Sheikh Zayed bin Sultan Al Nahyan became the Ruler\'s Representative in Al Ain and moved in. He lived here with his family and received people in his open council. His son Sheikh Khalifa, later president of the UAE, was born in the fort.',
+        'Repairs had been going on since the 1970s. A larger project to restore the fort and add a museum began in 2009, and the fort opened to the public in 2015.'
       ],
       religious: null,
       highlights: ['Restored mud-brick towers', 'Glass exhibition hall', 'Palm grove next door'],
@@ -1200,8 +1265,9 @@ TG.registerCountry('uae', 'en', {
         'The historic Sultan Fort stands beside the new galleries.'
       ],
       history: [
-        'Sheikh Zayed founded the museum in 1969, before the UAE was formed. Sultan Fort dates from the early 20th century.',
-        'After several years of rebuilding, the museum reopened on 24 October 2025 with more than 8,000 square metres of space.'
+        'Sheikh Sultan bin Zayed built Sultan Fort in 1910 in the heart of the old village of Al Ain.',
+        'In the 1960s archaeologists found very old graves near the town, and the finds needed a home. Sheikh Zayed founded the museum in 1969, before the UAE was formed, and it was officially opened beside the fort in 1971. It is the oldest museum in the country.',
+        'The museum was later closed for a large rebuilding. Workers then came upon ancient graves and old water channels under the site, and these can now be seen by visitors. It reopened on 24 October 2025 with more than 8,000 square metres of space.'
       ],
       religious: null,
       highlights: ['Tombs and a falaj preserved in place', 'Finds from Hili and Jebel Hafit', 'Sultan Fort'],
@@ -1224,7 +1290,8 @@ TG.registerCountry('uae', 'en', {
         'When open, visitors walk through the family\'s private rooms and see a tent and a Land Rover like those he used on desert journeys.'
       ],
       history: [
-        'The palace was built in 1937, and Sheikh Zayed lived here until 1966, when he became Ruler of Abu Dhabi. It opened as a museum in 2001.'
+        'The palace was built in 1937. Sheikh Zayed used it as his home until 1966, when he became Ruler of Abu Dhabi.',
+        'Restoration began in 1998, and the palace opened as a museum in 2001. In July 2024 it was closed for renovation, so ask before you go.'
       ],
       religious: null,
       highlights: ['Majlis rooms', 'Courtyard gardens'],
@@ -1245,7 +1312,9 @@ TG.registerCountry('uae', 'en', {
         'At nearby Hili 8, archaeologists found some of the earliest evidence of farming in the country.'
       ],
       history: [
-        'The settlement goes back to about 3000 BC. Most of what stands in the park belongs to the Umm an-Nar period, about 2500–2000 BC. It was excavated from the 1960s onwards and is part of the UNESCO site.'
+        'People settled at Hili around 3000 BC, at the beginning of the Bronze Age, and stayed until the end of the Iron Age, about 300 BC. One of the oldest falaj water channels known anywhere was found here.',
+        'Most of what stands in the park belongs to the Umm an-Nar period, about 2500–2000 BC. The best-known building is the round Hili Grand Tomb. It is more than 4,000 years old and 12 metres across, and it must once have been at least 4 metres high.',
+        'Danish archaeologists dug here in the 1960s, and the tomb was put together again in the 1970s. Hili has been part of the UNESCO World Heritage Site since 2011.'
       ],
       religious: null,
       highlights: ['Hili Grand Tomb with carved reliefs', 'Bronze Age tower foundations', 'Shaded gardens'],
@@ -1266,7 +1335,9 @@ TG.registerCountry('uae', 'en', {
         'Beside it are an Iron Age building and one of the oldest falaj systems known in the area.'
       ],
       history: [
-        'Caravans between Al Ain and the northern coast used the hill as a landmark. Digs have found pottery, stone vessels and bronze arrowheads. It joined the UNESCO World Heritage List in 2011.'
+        'The rock of Garn Bint Saud rises about 40 metres above the flat desert, some 25 kilometres north of Al Ain. Caravans between Al Ain and the northern coast used it as a landmark.',
+        'On its eastern side are beehive tombs of the Hafit period, roughly 3200–2600 BC. In the Iron Age there was also a farming village here, watered by two falaj channels. Next to one of them stood a large mud-brick house with a hall of 10 by 13 metres.',
+        'A Danish team worked at the site in the 1960s, and archaeologists from Al Ain went on in the 1970s. They found pottery, stone vessels, bronze arrowheads, daggers and beads. The site joined the UNESCO World Heritage List in 2011.'
       ],
       religious: null,
       highlights: ['Stone tombs on the ridge', 'Iron Age building', 'Wide desert views'],
@@ -1287,7 +1358,9 @@ TG.registerCountry('uae', 'en', {
         'The park also has campsites and fossil beds from the time when this was the sea floor.'
       ],
       history: [
-        'The tombs, dating from about 3200 to 2700 BC, gave their name to the Hafit period, the start of the Bronze Age in the region. A Danish team excavated them from 1959. They are part of the UNESCO site.'
+        'About 5,000 years ago people buried their dead here in round tombs of rough stone, shaped like beehives. The tombs date from about 3200 to 2700 BC and gave their name to the Hafit period, the start of the Bronze Age in the region.',
+        'Danish archaeologists led by Peter Glob and Geoffrey Bibby had started the first digs in Abu Dhabi in 1959, on the island of Umm an-Nar. Between 1961 and 1971 the Moesgaard Museum in Denmark excavated about fifty of the burial mounds at Jebel Hafit.',
+        'The finds were first studied in Denmark and came back when the museum in Al Ain opened in 1971. The tombs have been part of the UNESCO World Heritage Site since 2011.'
       ],
       religious: null,
       highlights: ['Restored beehive tombs', 'Mountain-bike and hiking trails', 'Tents and camping'],
@@ -1308,7 +1381,9 @@ TG.registerCountry('uae', 'en', {
         'At sunset you look down on the city lights on one side and the empty desert on the other.'
       ],
       history: [
-        'The mountain is a fold of limestone full of sea fossils. The caves and slopes shelter rare animals and plants, and its Bronze Age tombs are part of the UNESCO-listed Cultural Sites of Al Ain.'
+        'The rock was once the floor of a shallow sea. It is limestone and marl, full of corals and tiny sea creatures that turned to stone. Later the layers were pushed up and folded into a long ridge.',
+        'People buried their dead at its foot about 5,000 years ago, and these Bronze Age tombs are part of the UNESCO-listed Cultural Sites of Al Ain.',
+        'The road to the top was built in 1980. It climbs for more than 11 kilometres, rising about 1,200 metres.'
       ],
       religious: null,
       highlights: ['Mountain road of about 12 km', 'Sunset terrace', 'Fossils in the rock'],
@@ -1350,7 +1425,9 @@ TG.registerCountry('uae', 'en', {
         'The Arts Centre, in a restored fort, holds exhibitions and classes. In its basement you can see an archaeological dig that cuts through 3,000 years of soil layers.'
       ],
       history: [
-        'The souq was built in the mid-20th century and is one of the oldest surviving markets in the area. The arts centre opened in 2011.'
+        'Sheikh Shakhbut bin Sultan Al Nahyan founded the souq in the middle of the 20th century; some sources place it in the 1930s. It is one of the oldest surviving markets in the area.',
+        'After restoration it was opened again around 2012.',
+        'The arts centre is in an old fort-like house of the Darmaki family, Bait bin Ati Al Darmaki. It opened in 2011.'
       ],
       religious: null,
       highlights: ['Old souq arcade', 'Excavation in the arts centre', 'Quiet palm lanes'],
@@ -1373,7 +1450,8 @@ TG.registerCountry('uae', 'en', {
         'It is one of the quietest forts in the region and a good place for photographs in low light.'
       ],
       history: [
-        'The fort dates from the 19th century and guarded the southern approach to Al Ain. It later served as a police and border post, and was restored for visitors.'
+        'The fort probably dates from the 19th century. It guarded the southern approach to Al Ain, on the road to Oman, and gave shelter to families and troops.',
+        'In the 1950s the Trucial Oman Scouts used it as an outpost. It was restored later. One source says that the inside is now closed to visitors, so ask before you go.'
       ],
       religious: null,
       highlights: ['Corner towers', 'Mountain backdrop'],
@@ -1394,7 +1472,8 @@ TG.registerCountry('uae', 'en', {
         'The displays cover the early days of policing in the oasis, with uniforms, weapons and photographs.'
       ],
       history: [
-        'Sheikh Zayed had it built in 1948 to protect the town. It became a police headquarters and prison, and opened as the Police Museum in February 2019.'
+        'Sheikh Zayed had the fort built in 1948 to protect the town. At first it was only a square tower of several floors, and its name means "the square one". The outer wall was added by the late 1960s.',
+        'It became the police headquarters of the town and a prison, and it opened as the Police Museum in February 2019.'
       ],
       religious: null,
       highlights: ['Tower-house architecture', 'Early police uniforms and photographs'],
@@ -1415,7 +1494,9 @@ TG.registerCountry('uae', 'en', {
         'The Sheikh Zayed Desert Learning Centre on site explains the desert and how people live with it.'
       ],
       history: [
-        'Sheikh Zayed founded the zoo in 1968 to save the Arabian oryx, which was disappearing from the wild. It still breeds endangered desert animals.'
+        'In the 1960s the Arabian oryx was being hunted to death. In 1968 Sheikh Zayed ordered some of the last animals to be caught, and four of them were brought to Al Ain to breed in safety. In the same year he decided to found a zoo here.',
+        'The Austrian-born architect Otto Bulart, who had built the first zoo of Dubai, became its director in the early 1970s and stayed until he retired.',
+        'The herd has grown to more than 300 oryx, and the zoo still breeds endangered desert animals.'
       ],
       religious: null,
       highlights: ['Al Ain Safari', 'Giraffe feeding', 'Bird of prey show', 'Sheikh Zayed Desert Learning Centre'],
@@ -1436,7 +1517,8 @@ TG.registerCountry('uae', 'en', {
         'It sits right below Jebel Hafit, so the setting is as striking as the rapids.'
       ],
       history: [
-        'It opened in 2012 as Wadi Adventure, the first man-made white-water centre in the Middle East, and has since been renamed.'
+        'The park opened in 2012 under the name Wadi Adventure at the foot of Jebel Hafit. Gulf News called it the first man-made place in the Middle East for white-water rafting, kayaking and surfing.',
+        'Its water channels are about 1,100 metres long. Later the park was enlarged and renamed Al Ain Adventure Park.'
       ],
       religious: null,
       highlights: ['Three rafting and kayaking channels', 'Surf pool', 'Air park rope course'],
@@ -1457,7 +1539,8 @@ TG.registerCountry('uae', 'en', {
         'It is a real working market, not a show for tourists, which is why it is worth the trip.'
       ],
       history: [
-        'Camels carried people, water and goods across this region for centuries. The market has moved with the growing city, but the trade continues.'
+        'For centuries camels carried people, water and goods across this region, and they were sold in open markets like this one.',
+        'It is described as the last traditional camel market in the UAE. Traders still sell camels, goats and sheep here, on the road towards Mezyad behind Bawadi Mall. We found no reliable record of when it was founded.'
       ],
       religious: null,
       highlights: ['Camels of all ages', 'Watching deals being made'],
@@ -1541,7 +1624,8 @@ TG.registerCountry('uae', 'en', {
         'It is best for children under about twelve.'
       ],
       history: [
-        'It opened in 1985 as one of the first theme parks in the Gulf and was later renovated.'
+        'Work on the park took three years, and it opened in 1985. It is described as the first park of its kind in the Gulf.',
+        'It was renovated in 2009 and now has more than 30 attractions.'
       ],
       religious: null,
       highlights: ['Classic family rides', 'Green picnic areas'],
@@ -1562,7 +1646,9 @@ TG.registerCountry('uae', 'en', {
         'People come for the silence, the stars and the drives between the farms and the dunes.'
       ],
       history: [
-        'Liwa is the ancestral home of the Bani Yas, the tribal group that includes the ruling families of Abu Dhabi and Dubai. Families spent the summer here for the date harvest and the winter on the coast.'
+        'Liwa is the ancestral home of the Bani Yas, the tribal group that includes the ruling families of Abu Dhabi and Dubai. Families spent the summer here for the date harvest and the winter on the coast.',
+        'In the 18th century Sheikh Shakhbut bin Dhiyab moved the leadership from Liwa to Abu Dhabi island, but the palm gardens stayed important. Forts and towers were built to protect them.',
+        'Most of these forts had fallen into ruin by the middle of the 20th century. From the 1980s onwards they were rebuilt, and visitors can see several of them along the oasis road.'
       ],
       religious: null,
       highlights: ['Dune views from the paved road', 'Date farms', 'Night skies', 'Liwa Date Festival in summer'],
@@ -1583,7 +1669,9 @@ TG.registerCountry('uae', 'en', {
         'For the rest of the year it is quiet, and the drive from Liwa through salt flats and orange sand is as good as the dune itself.'
       ],
       history: [
-        'The name means "terrifying hill" in Arabic. Hill-climb races have made it the centre of the winter Liwa International Festival.'
+        'The name means "terrifying hill" in Arabic. The dune is about 300 metres high, and its steep side is reported to have a slope of 50 degrees.',
+        'For a long time only people who knew the desert well came here. In 2004 the government of Abu Dhabi built a paved road to the foot of the dune, and more drivers and visitors followed.',
+        'Every December and January cars race up the slope during the Liwa International Festival. One report counted more than 700,000 visitors to the festival area in 2026.'
       ],
       religious: null,
       highlights: ['Climb to the top for sunrise', 'Paved desert road from Liwa', 'Winter motorsport festival'],
@@ -1604,8 +1692,9 @@ TG.registerCountry('uae', 'en', {
         'Together they make an easy half-day drive.'
       ],
       history: [
-        'The Bani Yas and Manaseer tribes built them to protect wells, livestock and settlements. According to oral history Dhafeer Fort went up in 1915, and the first Al Meel Fort between 1816 and 1818.',
-        'Taraq Tower, thought to be late 19th century, is still an intact original building.'
+        'The Bani Yas and Manaseer tribes built the forts to protect wells, livestock and settlements. The first Al Meel Fort is thought to go back to the reign of Sheikh Mohammed bin Shakhbut, between 1816 and 1818.',
+        'According to oral history Dhafeer Fort went up in 1915. Others think that it is older, from the 19th century, and was the strong house of one family. It fell into ruin in the 1950s and was rebuilt with mud brick in 1996.',
+        'Qutuf Tower was built in the 1920s and rebuilt in the early 1990s. So most of what you see is careful rebuilding. Taraq Tower, thought to be late 19th century, is still an intact original building.'
       ],
       religious: null,
       highlights: ['Dhafeer Fort', 'Mezaira\'a Fort', 'Taraq Tower, still original'],
@@ -1628,7 +1717,9 @@ TG.registerCountry('uae', 'en', {
         'The remains of the much older Hosn Al Sirra lie close by.'
       ],
       history: [
-        'The fort was built in 2017. Excavations at nearby Hosn Al Sirra show that people stayed there seasonally in the 14th–15th and again in the 18th–19th centuries.'
+        'The fort is new. It was built in 2017 in the style of Abu Dhabi\'s old forts, and it houses a museum about the region.',
+        'Close to it lies a real old fortress, Hosn Al Sirra, in the sands east of Madinat Zayed. It has been identified with the Hosn Al Dhafra of the 17th century, which the Omani historian Sirhan bin Said wrote about.',
+        'Digs show that people stayed there seasonally in the 14th–15th centuries and again in the 18th–19th centuries. Another study speaks of the 14th to 16th centuries.'
       ],
       religious: null,
       highlights: ['Exhibits on the Liwa forts', 'Site of Hosn Al Sirra nearby'],
@@ -1649,7 +1740,9 @@ TG.registerCountry('uae', 'en', {
         'The island also holds the remains of an early Christian monastery, together with beaches, mangroves and three resorts.'
       ],
       history: [
-        'Sheikh Zayed turned the island into a nature reserve from the 1970s, planting millions of trees. The monastery, dated to about the 7th–8th centuries, was found in the early 1990s and is the only one open to visitors in the UAE.'
+        'People have lived on the island since at least the Bronze Age. Sheikh Zayed used it as his private retreat and turned it into a nature reserve from the 1970s, planting millions of trees.',
+        'In 1991 he invited a group of naturalists to study the plants and animals, and one of them noticed old pottery on the ground. From 1992 archaeologists uncovered the buildings of a Christian monastery of the Church of the East, from about the 7th century. When Sheikh Zayed heard of it, he told them to go on with the work.',
+        'The monks lived here for about 150 years. The digs stopped in 1996, began again later, and the site was opened to visitors in 2010. In August 2025 it was announced that a Christian cross had been found there.'
       ],
       religious: null,
       highlights: ['Wildlife safari', 'Monastery of the Church of the East', 'Kayaking and snorkelling'],
@@ -1670,7 +1763,9 @@ TG.registerCountry('uae', 'en', {
         'It is a real island community with few tourists, quiet beaches and a slow pace.'
       ],
       history: [
-        'People lived here about 7,000 years ago, and date stones found on the island are among the oldest signs of dates being eaten anywhere. Pearl traders and divers made it rich in the 19th and early 20th centuries.'
+        'People lived here about 7,000 years ago, and date stones found on the island are among the oldest signs of dates being eaten anywhere. More than 20 old sites have been recorded.',
+        'Dalma had good wells and lay close to rich pearl beds. In the 1880s and 1890s markets lined its shore, and merchants came from far away. Its wells also gave water to Abu Dhabi until the 1950s.',
+        'The museum is in the house of the pearl merchant Mohammed bin Jasim Al Muraikhi, from around the turn of the 20th century. Three old mosques stand near it, Al Muraikhi, Al Dossari from 1931 and Al Muhannadi from 1946. The house was restored in 1993 and again before it was reopened in 2023.'
       ],
       religious: null,
       highlights: ['Bait Al Muraikhi museum', 'Traditional mosques', 'Fishing harbour'],
@@ -1691,7 +1786,9 @@ TG.registerCountry('uae', 'en', {
         'Look for seven Mercedes in the colours of the rainbow, one for each day of the week, classic American cars and an enormous truck.'
       ],
       history: [
-        'It is a private collection opened to the public, and was made famous by the BBC programme Top Gear.'
+        'The cars belong to Sheikh Hamad bin Hamdan Al Nahyan. He is known as the "Rainbow Sheikh" because he loves the colours of the rainbow and had cars painted in them.',
+        'He put about 200 of them in a pyramid-shaped building in the desert: American classics, trial models and giant vehicles that he had built himself. In 1990 he set a Guinness record with a caravan of five floors.',
+        'The BBC programme Top Gear made the collection famous. The largest part of his cars is now in a second museum in Al Madam in Sharjah.'
       ],
       religious: null,
       highlights: ['Rainbow Mercedes collection', 'Giant Dodge truck', 'Classic American cars'],
@@ -1712,7 +1809,9 @@ TG.registerCountry('uae', 'en', {
         'Camel walks, dune drives and stargazing are arranged from the hotel.'
       ],
       history: [
-        'The Rub\' al Khali, or Empty Quarter, was crossed only by Bedouin until explorers such as Bertram Thomas and Wilfred Thesiger travelled with them in the 1930s and 1940s.'
+        'The Rub\' al Khali, or Empty Quarter, is one of the largest sand deserts in the world. Bedouin tribes knew its wells and crossed it for centuries, but no traveller from Europe had managed it.',
+        'The Englishman Bertram Thomas was the first. He left Dhofar with Bedouin guides on 10 December 1930 and reached Doha 59 days later, in 1931.',
+        'Wilfred Thesiger crossed the sands twice with Bedouin companions, in 1946–1947 and in 1947–1948. On the first journey he came close to the Liwa Oasis, and on the second he went on through Liwa to Abu Dhabi. He told the story in his book Arabian Sands.'
       ],
       religious: null,
       highlights: ['Sunrise over the dunes', 'Camel trekking', 'Arabian oryx'],

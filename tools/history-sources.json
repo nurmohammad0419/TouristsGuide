@@ -7163,5 +7163,642 @@
    "Smarthistory",
    "Technical Annals 2023"
   ]
+ },
+ "sheikh-zayed-grand-mosque": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Sheikh Zayed Grand Mosque",
+   "Gulf News",
+   "Jumeirah: Sheikh Zayed Grand Mosque"
+  ]
+ },
+ "louvre-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Architectural Record",
+   "Wikipedia: Louvre Abu Dhabi",
+   "Euronews",
+   "The Art Newspaper"
+  ]
+ },
+ "guggenheim-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Abu Dhabi Media Office",
+   "Dezeen",
+   "Artforum",
+   "The Art Newspaper",
+   "Artnet"
+  ]
+ },
+ "zayed-national-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Dezeen",
+   "Wikipedia: Zayed National Museum",
+   "Euronews",
+   "Gulf News",
+   "ArchDaily"
+  ]
+ },
+ "natural-history-museum-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Abu Dhabi Media Office",
+   "National Geographic",
+   "The Art Newspaper",
+   "Khaleej Times",
+   "Blooloop"
+  ]
+ },
+ "teamlab-phenomena": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "teamLab press releases",
+   "The Art Newspaper",
+   "Designboom"
+  ]
+ },
+ "qasr-al-hosn": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Gulf News",
+   "Wikipedia: Qasr Al Hosn",
+   "NBS Source: Restoring a national monument"
+  ]
+ },
+ "cultural-foundation-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Gulf News",
+   "Domus",
+   "culturalfoundation.ae",
+   "Wikipedia: Abu Dhabi Cultural Foundation"
+  ]
+ },
+ "al-maqtaa-fort-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "The National",
+   "Abu Dhabi Media Office",
+   "Khaleej Times"
+  ]
+ },
+ "abu-dhabi-corniche": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Corniche (Abu Dhabi)",
+   "Gulf News",
+   "The National"
+  ]
+ },
+ "al-lulu-island": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Al Lulu Island",
+   "The National",
+   "abudhabi.com"
+  ]
+ },
+ "mina-zayed-markets": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Gulf News",
+   "Abu Dhabi Media Office",
+   "Wikipedia: Zayed Port",
+   "The Gazelle"
+  ]
+ },
+ "al-ain-oasis": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "UNESCO World Heritage Centre: Cultural Sites of Al Ain",
+   "Gulf News",
+   "The National",
+   "Etihad",
+   "Rough Guides"
+  ]
+ },
+ "al-jahili-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Wikipedia: Al Jahili Fort",
+   "Google Arts & Culture",
+   "The National",
+   "Visit Abu Dhabi"
+  ]
+ },
+ "qasr-al-watan": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Qasr Al Watan",
+   "UAE Ministry of Foreign Affairs",
+   "Gulf News",
+   "Khaleej Times"
+  ]
+ },
+ "baps-hindu-mandir-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "BAPS (baps.org)",
+   "Khaleej Times",
+   "Wikipedia: BAPS Hindu Mandir Abu Dhabi",
+   "Gulf Today"
+  ]
+ },
+ "heritage-village-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Etihad",
+   "Visit Abu Dhabi"
+  ]
+ },
+ "wahat-al-karama": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Victoria Miro",
+   "Architectural Record",
+   "The National",
+   "UAP",
+   "Visit Abu Dhabi"
+  ]
+ },
+ "founders-memorial-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The Founder's Memorial (thefoundersmemorial.ae)",
+   "The National",
+   "Atlas Obscura"
+  ]
+ },
+ "emirates-palace": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Wikipedia: Emirates Palace Mandarin Oriental",
+   "Gulf News",
+   "Hotel Management Network"
+  ]
+ },
+ "observation-deck-300-etihad-towers": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Etihad Towers",
+   "Gulf News",
+   "Visit Abu Dhabi"
+  ]
+ },
+ "capital-gate": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Guinness World Records",
+   "Wikipedia: Capital Gate",
+   "Khaleej Times",
+   "CNN",
+   "Building"
+  ]
+ },
+ "saadiyat-beach": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Journal of Political Ecology (N. Koch)",
+   "National Library and Archives (nla.ae)",
+   "Khaleej Times"
+  ]
+ },
+ "jubail-mangrove-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Etihad",
+   "Rethinking the Future",
+   "Gulf News"
+  ]
+ },
+ "al-wathba-wetland-reserve": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Environment Agency – Abu Dhabi",
+   "BirdLife International",
+   "Ramsar Sites Information Service",
+   "Gulf News",
+   "The National"
+  ]
+ },
+ "al-wathba-fossil-dunes": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Abu Dhabi Media Office",
+   "Gulf News",
+   "Khaleej Times",
+   "The National",
+   "National Geographic"
+  ]
+ },
+ "al-wathba-salt-lake": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Zayed University scholars repository (2025 study)",
+   "What's On",
+   "Bayut",
+   "Property Finder"
+  ]
+ },
+ "umm-al-emarat-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Umm Al Emarat Park (ummalemaratpark.ae)",
+   "WAM",
+   "Wikipedia: Umm Al Emarat Park"
+  ]
+ },
+ "world-trade-center-souk-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Khaleej Times",
+   "Dezeen",
+   "Lonely Planet",
+   "Foster + Partners"
+  ]
+ },
+ "hudayriyat-island": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "The National",
+   "Zawya",
+   "Gulf Business"
+  ]
+ },
+ "ferrari-world-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Miral",
+   "Wikipedia: Yas Island",
+   "World Construction Network"
+  ]
+ },
+ "warner-bros-world-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Warner Bros. World Abu Dhabi",
+   "Gulf News",
+   "Breaking Travel News",
+   "Blooloop"
+  ]
+ },
+ "yas-waterworld": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Oxford Business Group",
+   "The National",
+   "AGBI",
+   "Gulf News"
+  ]
+ },
+ "yas-skydive-arena": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "PR Newswire",
+   "Wikipedia: CLYMB Abu Dhabi",
+   "Khaleej Times",
+   "The National"
+  ]
+ },
+ "yas-marina-circuit": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Formula 1 (formula1.com)",
+   "Wikipedia: Yas Marina Circuit",
+   "Aston Martin F1"
+  ]
+ },
+ "national-aquarium-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Zawya",
+   "Abu Dhabi Media Office",
+   "Blooloop",
+   "Khaleej Times"
+  ]
+ },
+ "abu-dhabi-falcon-hospital": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Abu Dhabi Falcon Hospital",
+   "The National",
+   "Gulf News",
+   "World Radio (theworld.org)"
+  ]
+ },
+ "yas-mall": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Yas Mall",
+   "The National"
+  ]
+ },
+ "galleria-al-maryah-island": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Abu Dhabi malls",
+   "The National",
+   "Gulf Business"
+  ]
+ },
+ "reem-mall-snow-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National"
+  ]
+ },
+ "qasr-al-muwaiji": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Wikipedia: Qasr Al Muwaiji",
+   "Gulf News",
+   "The National"
+  ]
+ },
+ "al-ain-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Al Ain Museum",
+   "Khaleej Times",
+   "Abu Dhabi Media Office",
+   "Gulf News"
+  ]
+ },
+ "al-ain-palace-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Sheikh Zayed Palace Museum",
+   "Khaleej Times"
+  ]
+ },
+ "hili-archaeological-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "UNESCO World Heritage Centre: Cultural Sites of Al Ain",
+   "The National",
+   "Gulf News",
+   "Wikipedia: Archaeology of the United Arab Emirates"
+  ]
+ },
+ "bidaa-bint-saud": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Bidaa Bint Saud",
+   "The Megalithic Portal",
+   "Aletihad",
+   "Visit Al Ain"
+  ]
+ },
+ "jebel-hafit-desert-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "The National",
+   "MIT Press: The Early Bronze Age Tombs of Jebel Hafit",
+   "UNESCO World Heritage Centre: Cultural Sites of Al Ain"
+  ]
+ },
+ "al-qattara-oasis": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "The National",
+   "Visit Abu Dhabi",
+   "Visit Al Ain",
+   "Lonely Planet"
+  ]
+ },
+ "al-murabba-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "ancient-history-sites.com",
+   "Khaleej Times"
+  ]
+ },
+ "al-ain-zoo": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Al Ain Zoo (alainzoo.ae)",
+   "The National",
+   "Khaleej Times",
+   "Wikipedia: Al Ain Zoo"
+  ]
+ },
+ "seaworld-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: SeaWorld Abu Dhabi",
+   "Abu Dhabi Media Office",
+   "Blooloop",
+   "WAM",
+   "Theme Park Insider"
+  ]
+ },
+ "liwa-oasis": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Khaleej Times",
+   "Google Arts & Culture: Castles and Towers in Al Dhafra",
+   "castles.nl",
+   "VoiceMap: Discover Liwa"
+  ]
+ },
+ "liwa-forts": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Google Arts & Culture: Castles and Towers in Al Dhafra",
+   "castles.nl",
+   "Property Finder",
+   "VoiceMap: Discover Liwa",
+   "Khaleej Times"
+  ]
+ },
+ "tal-moreeb": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Moreeb Dune",
+   "Emirates 24/7",
+   "Lonely Planet",
+   "Visit Abu Dhabi"
+  ]
+ },
+ "sir-bani-yas-island": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Wikipedia: Church of the East monastery on Sir Bani Yas",
+   "Cambridge University Press (BSOAS)",
+   "Artnet",
+   "Medievalists.net"
+  ]
+ },
+ "dalma-island": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Gulf News",
+   "Visit Abu Dhabi",
+   "Abu Dhabi Media Office",
+   "Wikipedia: Dalma (island)"
+  ]
+ },
+ "jebel-hafit": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Wikipedia: Jebel Hafeet",
+   "Gulf News",
+   "Wikipedia: Geology of the United Arab Emirates"
+  ]
+ },
+ "mezyad-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "Wikipedia: Mezyad, Al-Ain",
+   "Atlas Obscura"
+  ]
+ },
+ "hili-fun-city": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Interpark",
+   "Heroes of Adventure",
+   "Coasterpedia"
+  ]
+ },
+ "al-ain-camel-market": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Visit Abu Dhabi",
+   "Gulf News",
+   "CNN",
+   "Lonely Planet",
+   "National Geographic"
+  ]
+ },
+ "eastern-mangroves-abu-dhabi": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Environment Agency – Abu Dhabi",
+   "The National",
+   "WAM",
+   "Gulf News"
+  ]
+ },
+ "emirates-national-auto-museum": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "The National",
+   "Atlas Obscura",
+   "Wikipedia: Emirates National Auto Museum",
+   "AAA"
+  ]
+ },
+ "qasr-al-sarab-desert": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Pitt Rivers Museum: Thesiger's Journeys in Arabia",
+   "Wikipedia: Bertram Thomas",
+   "Qatar Digital Library",
+   "The National"
+  ]
+ },
+ "al-ain-adventure-park": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Gulf News",
+   "The National",
+   "Visit Abu Dhabi",
+   "Heroes of Adventure"
+  ]
+ },
+ "al-dhafra-fort": {
+  "checked": "2026-12-29",
+  "method": "web search summaries",
+  "sources": [
+   "Visit Abu Dhabi",
+   "The National",
+   "Google Arts & Culture: Castles and Towers in Al Dhafra"
+  ]
  }
 }
