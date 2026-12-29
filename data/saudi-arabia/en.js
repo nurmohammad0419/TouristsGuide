@@ -5376,6 +5376,28 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['A good family outing combining a park walk with amusement rides.']
     },
     {
+      id: 'modon-lake', name: 'Modon Lake', nativeName: 'بحيرة مدن',
+      region: 'eastern', city: 'Dammam', categories: ['nature', 'modern'],
+      coords: [26.22455, 49.97588], wiki: 'https://en.wikipedia.org/wiki/Modon_Lake',
+      tagline: 'A big artificial lake with palm trees, lawns and a 4 km walk, in Dammam\'s Second Industrial City.',
+      overview: [
+        'Modon Lake is a free public park around an artificial lake in the Second Industrial City of Dammam, on the road between Dhahran and Al-Ahsa. The whole park covers about 400,000 square metres, and the lake takes up about 210,000 of them.',
+        'There are lawns, hundreds of palm trees, a small green island, a children\'s play area and walking paths about 4 km long. People come to walk, run, cycle and picnic by the water.'
+      ],
+      history: [
+        'The Second Industrial City was founded in 1978, on the road from Dhahran to Al-Ahsa. By 2018 it had 1,048 factories.',
+        'Water used to stand here in a swamp. The Saudi Authority for Industrial Cities and Technology Zones, called MODON, turned it into a clean lake that is filled with treated and recycled water. The lake is named after the authority.',
+        'Prince Saud bin Nayef, the governor of the Eastern Province, opened the lake in 2014. Saudi news reports have called it the largest artificial lake in the country.'
+      ],
+      religious: null,
+      highlights: ['Lake with a small green island', 'Walking paths about 4 km long', 'Palm trees and lawns by the water', 'Play area for children'],
+      hours: { summary: 'Listed as open 24 hours, every day', details: [], note: 'We found no official opening hours.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'King Fahd International (DMM)', road: 'In the Second Industrial City, off the Dhahran – Al-Ahsa road, south-west of Dammam.', transport: 'Car or taxi.' },
+      bestTime: 'November – March evenings', duration: '1–2 hours', dress: 'Casual.',
+      tips: ['The lake is inside a working industrial city, so expect trucks on the roads around it.']
+    },
+    {
       id: 'dammam-regional-museum', name: 'Dammam Regional Museum', nativeName: 'متحف المنطقة الشرقية',
       region: 'eastern', city: 'Dammam', categories: ['heritage', 'modern'],
       coords: [26.3996, 50.1109],

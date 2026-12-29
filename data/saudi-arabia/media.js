@@ -8196,5 +8196,14 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "Public domain",
    "page": "https://commons.wikimedia.org/?curid=12392542"
   }
+ ],
+ "modon-lake": [
+  {
+   "src": "assets/photos/modon-lake/1.webp",
+   "thumb": "assets/photos/modon-lake/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
  ]
 } });
