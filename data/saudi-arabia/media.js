@@ -1885,6 +1885,13 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "badr": [
   {
+   "src": "assets/photos/badr/1.webp",
+   "thumb": "assets/photos/badr/1-sm.webp",
+   "credit": "AndLikeThings",
+   "license": "CC BY-SA 2.0",
+   "page": "https://www.flickr.com/photos/192486546@N08/53428438556"
+  },
+  {
    "src": "assets/photos/badr/3.webp",
    "thumb": "assets/photos/badr/3-sm.webp",
    "credit": "Devu Anchal",

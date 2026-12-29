@@ -6286,5 +6286,15 @@
    "ZiyaraGo: Reef Al Bustan Garden",
    "Saudi Gates: zoos in Madinah (حديقة حيوان في المدينة المنورة)"
   ]
+ },
+ "jabal-al-malaika": {
+  "checked": "2026-12-29",
+  "sources": [
+   "Mohammed Mufrih Al-Radini: Jabal Al-Malaika, landmarks of Badr (جبل الملائكة، معالم من بدر), 2020, quoting Al-Waqidi and Ibn Hisham",
+   "Wadana Go: Jabal Malaikah",
+   "Islamic Landmarks: Jabal Malaikah",
+   "SRTM elevation data (OpenTopoData)",
+   "OpenStreetMap: Kathib Al-Hannan"
+  ]
  }
 }

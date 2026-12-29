@@ -2323,6 +2323,32 @@ TG.registerCountry('saudi-arabia', 'en', {
       gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED)', road: 'About 2 hours from Madinah.', transport: 'Car or ziyarat tour.' },
       bestTime: 'October – March', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Visit in Ramadan to reflect on the anniversary.']
     },
+    {
+      id: 'jabal-al-malaika', name: 'Jabal Al-Malaika (Mount of Angels), Badr', nativeName: 'جبل الملائكة',
+      region: 'madinah', city: 'Badr', categories: ['religious', 'nature'], approx: true,
+      muslimSite: true, coords: [23.8075, 38.76633], wiki: 'https://en.wikipedia.org/wiki/Jabal_al-Malaika',
+      tagline: 'The great sand hill beside the plain of Badr, named after the angels of the battle.',
+      overview: [
+        'Jabal Al-Malaika is a hill of soft golden sand on the north-western side of Badr, about 4.5 km from the Martyrs of Badr cemetery. Many visitors on the road from Madinah stop here, and some climb the slope for the view over the plain.',
+        'The sand has piled up over a ridge about 5 km long. Many websites say the hill is 757 metres high, but elevation data puts its top at only about 330 metres above the sea, around 200 metres above the plain.'
+      ],
+      history: [
+        'The Battle of Badr was fought on the plain below on 17 Ramadan 2 AH, 13 March 624. About 313 Muslims faced a much larger army from Makkah, and won.',
+        'Early books keep the words of Abu Usayd al-Saidi, a companion who fought at Badr and later lost his sight. He said that if he could still see, he would show people the mountain pass from which the angels came out.',
+        'The name of the hill came later. A local researcher of Badr notes that no hadith names a Mount of Angels. The traveller Ibn Jubayr, who passed through in the 12th century, described one, but people of Badr have pointed to different hills nearby.',
+        'The large dune is also known as Kathib Al-Hannan, and Al-Udwah Al-Dunya, the side of the valley where the Muslims camped, lies beside it.'
+      ],
+      religious: [
+        'The Qur\'an says that Allah helped the Muslims at Badr with angels (Al-Anfal 8:9 and Aal Imran 3:123–125). That is certain, but it does not name this hill. The link with this hill is a local tradition.',
+        'A visit is not part of Hajj or Umrah, and there is no special prayer or reward linked to climbing the hill. Please do not take sand from it.'
+      ],
+      highlights: ['Golden sand slope', 'View over the plain of Badr', 'Close to the battlefield and the martyrs\' cemetery'],
+      hours: { summary: 'Open at all times', details: [], note: 'Go in daylight. We found no official opening hours.' },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED)', road: 'About 150 km south-west of Madinah, on the north-western edge of Badr.', transport: 'Car or ziyarat tour.' },
+      bestTime: 'October – March', duration: '30–60 minutes', dress: 'Modest clothes.',
+      tips: ['The sand is very hot at midday. Come early or before sunset, and bring water.', 'The map pin marks the top of the large dune. Visitors usually stop at the foot of the sand beside the road.']
+    },
 
     /* ======================= MADINAH PROVINCE: YANBU & ALULA ADDITIONS ======================= */
     {
