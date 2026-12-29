@@ -13765,22 +13765,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       id: 'alshebah-resort-wildlife-reserve', name: 'Alshebah Resort & Wildlife Reserve', nativeName: 'محمية الشعبة',
       region: 'riyadh', city: 'Al Islamiah, Hotat Bani Tamim', categories: ['nature', 'heritage'],
       coords: [23.4818, 46.8606], wiki: '',
-      tagline: 'An eco-tourism resort and wildlife reserve beside a traditional mosque.',
+      tagline: 'A green resort under red cliffs, with deer and family seating.',
       overview: [
-        'Alshebah Resort & Wildlife Reserve, in the Al Islamiah area of Hotat Bani Tamim, combines an eco-tourism destination rich in local wildlife with a traditional heritage mosque on the same grounds.',
+        'Alshebah Resort & Wildlife Reserve lies under the red cliffs of the Tuwaiq mountains in Hotat Bani Tamim. Deer walk freely among the trees, and visitors also report ostriches, a small lake and waterfalls. The owner has kept many wild trees of the area.',
+        'There are free sitting places for families, and you may bring your own food. The place also has a café, a small restaurant, a grocery, toilets and a mosque for men and women. Tents and chalets are rented for an extra price.'
       ],
       history: [
-        'Sites that pair a historic mosque with a managed natural area reflect a growing trend in rural Saudi governorates to combine heritage preservation with nature-based tourism.',
-        'Hotat Bani Tamim lies about 180 km south of Riyadh. We found no published opening date for the reserve or building date for the mosque.'
+        'This is a private project, not one of the large state reserves. We found no published opening date.',
+        'Hotat Bani Tamim lies about 180 km south of Riyadh. West of the town is the Ibex Reserve, where wild Nubian ibex live in the same mountains.'
       ],
       religious: null,
-      highlights: ['Local wildlife and natural scenery', 'A traditional heritage mosque on site', 'Eco-tourism facilities'],
-      hours: { summary: 'Daily, daylight hours; check locally for resort facility hours', details: [], note: '' },
-      tickets: { required: 'partial', price: 'Varies', how: ['General reserve access is usually free; resort facilities may charge.', 'Check locally for current rates and hours.'], links: [] },
+      highlights: ['Friendly deer among the trees', 'Red cliffs of the Tuwaiq mountains', 'Free family seating', 'Your own food is allowed'],
+      hours: { summary: 'Listed as daily 6:00 AM – 3:00 AM', details: [], note: 'From a travel listing, not an official source. Call +966 50 387 2652 before you drive.' },
+      tickets: { required: false, price: 'About SAR 30 for adults, SAR 10 for children', how: ['Pay at the gate. Prices come from visitor posts and may have changed.', 'Tents, chalets and rides cost extra.'], links: [] },
       gettingThere: { airport: 'King Khalid International (RUH)', road: 'About 180 km south of Riyadh to Hotat Bani Tamim, then local roads to Al Islamiah.', transport: 'A car is essential — there is no public transport to Al Islamiah.' },
-      bestTime: 'November – March', duration: '1–2 hours',
+      bestTime: 'November – March', duration: '2–3 hours',
       dress: 'Modest dress; remove shoes if entering the mosque.',
-      tips: ['Dress respectfully near the mosque, especially at prayer times.', 'Check ahead for which resort facilities are open and whether they charge.']
+      tips: ['Let children feed the deer only gently and with an adult beside them.', 'Combine with the Ibex Reserve and the mud palaces of Hotat Bani Tamim.']
     },
     {
       id: 'hotat-bani-tamim-heritage-sites', name: 'Heritage Villages, Towers & Caves of Hotat Bani Tamim', nativeName: 'قرى وأبراج وكهوف حوطة بني تميم التراثية',
