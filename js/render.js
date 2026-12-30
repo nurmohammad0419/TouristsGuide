@@ -332,55 +332,83 @@
     return { title: `${L.title} — GoSpotGuide`, description: L.intro || L.title, html };
   }
 
+  /* What the home page shows from the countries' data: { country: { n: spots, plan, top: [[id, name, city, photo]] } }.
+     tools/build.js makes it from the full data; the browser loads the result (data/home/<lang>.js). */
+  function homeData(c, data, store) {
+    const card = (s) => s && cover(store, c.id, s.id) && [s.id, s.name, s.city, cover(store, c.id, s.id)];
+    const picked = (c.top || []).map((id) => card(data.spots.find((s) => s.id === id)));
+    const top = (c.top ? picked : data.spots.filter((s) => s.featured).map(card)).filter(Boolean).slice(0, 4);
+    return { n: data.spots.length, plan: !!store.planner[c.id], top };
+  }
+
   function renderHome(ctx) {
-    const { CFG, t, esc, img, icon, url, cName, cTag } = ctx;
-    const live = CFG.countries.find((c) => c.status === 'live');
+    const { CFG, t, esc, img, icon, url, cName, cTag, fmt } = ctx;
+    const live = CFG.countries.filter((c) => c.status === 'live');
+    const soon = CFG.countries.filter((c) => c.status !== 'live');
+    const H = (ctx.store.home || {})[ctx.lang] || {};
+    const of = (c) => H[c.id] || { n: 0, plan: false, top: [] };
+    const total = live.reduce((a, c) => a + of(c).n, 0);
+    // One place from each country in turn, so no country comes first as a block.
+    const popular = [];
+    for (let i = 0; i < 4; i++) live.forEach((c) => { const s = of(c).top[i]; if (s) popular.push([c, s]); });
+    const planners = live.filter((c) => of(c).plan), umrah = live.filter((c) => c.umrah);
     const html = `
       <section class="hero hero--home">
-        <div class="hero__bg"><picture>${live.coverTall ? `<source media="(max-width: 640px) and (max-aspect-ratio: 13/20)" srcset="/${esc(live.coverTall)}">` : ''}${img(live.cover, '', 'hero__img', 'loading="eager" fetchpriority="high"')}</picture></div>
+        <div class="hero__bg hstrips">${live.slice(0, 3).map((c) => img(c.coverTall || c.cover, '', 'hstrips__img', 'loading="eager" fetchpriority="high"')).join('')}</div>
         <div class="hero__shade"></div>
-        <div class="hero__orbs"><i></i><i></i><i></i></div>
         <div class="container hero__content">
-          <span class="eyebrow reveal">${esc(t('home.eyebrow'))}</span>
           <h1 class="hero__title reveal">${esc(t('home.title')).replace(t('home.titleEm'), (m) => `<em>${m}</em>`)}</h1>
           <p class="hero__sub reveal">${esc(t('home.subtitle'))}</p>
-          <div class="hero__cta reveal">
-            <a class="btn btn--primary" href="${url.country(live.id)}">${live.flag} ${esc(t('home.cta', { country: cName(live) }))} ${icon.arrow}</a>
-            <button class="btn btn--glass" data-open-search>${t('common.searchPlaceholder')}</button>
-          </div>
+          <button class="hsearch reveal" data-open-search><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>${t('common.searchPlaceholder')}</span></button>
+          <div class="hcountries reveal">${live.map((c) => `<a class="btn btn--glass" href="${url.country(c.id)}">${c.flag} ${esc(cName(c))}</a>`).join('')}</div>
         </div>
-        <div class="scroll-hint" aria-hidden="true"><span></span></div>
       </section>
 
-      <section class="section">
+      <section class="section section--home">
         <div class="container">
-          <div class="section__head reveal"><h2>${t('home.countriesTitle')}</h2><p>${t('home.countriesSub')}</p></div>
-          <div class="country-grid country-grid--live">
-            ${CFG.countries.filter((c) => c.status === 'live').map((c, i) => `
-              <a class="country-card country-card--live reveal" style="--d:${i * 60}ms" href="${url.country(c.id)}">
-                ${img(c.cover, cName(c), 'country-card__img', `srcset="/${esc(c.cover.replace(/\.webp$/, '-sm.webp'))} 640w, /${esc(c.cover)} 1024w" sizes="(max-width: 700px) 86vw, 33vw"`, 1280)}
+          <div class="section__head reveal"><h2>${t('home.countriesTitle')}</h2>${total ? `<p>${esc(t('home.countriesSub', { n: fmt(total), c: live.length }))}</p>` : ''}</div>
+          <div class="hcards hcards--${live.length % 3 === 1 ? 'even' : 'three'}">
+            ${live.map((c, i) => `
+              <a class="country-card country-card--live reveal" style="--d:${(i % 6) * 60}ms" href="${url.country(c.id)}">
+                ${img(c.cover, cName(c), 'country-card__img', `srcset="/${esc(c.cover.replace(/\.webp$/, '-sm.webp'))} 640w, /${esc(c.cover)} 1024w" sizes="(max-width: 700px) 92vw, 33vw"`, 1280)}
                 <div class="country-card__body">
-                  <span class="chip chip--live">${t('common.live')}</span>
                   <h3>${c.flag} ${esc(cName(c))}</h3><p>${esc(cTag(c))}</p>
-                  <span class="link">${t('common.exploreCountry')} ${icon.arrow}</span>
+                  <span class="link">${of(c).n ? esc(t('country.nSpots', { n: fmt(of(c).n) })) : t('common.exploreCountry')} ${icon.arrow}</span>
                 </div>
               </a>`).join('')}
           </div>
-          <div class="country-grid country-grid--soon">
-            ${CFG.countries.filter((c) => c.status !== 'live').map((c, i) => `
-              <div class="country-card reveal" style="--d:${i * 60}ms">
-                <div class="country-card__flag">${c.flag}</div>
-                <div class="country-card__body"><span class="chip">${t('common.comingSoon')}</span><h3>${esc(cName(c))}</h3><p>${esc(cTag(c))}</p></div>
-              </div>`).join('')}
-          </div>
+          ${soon.length ? `<div class="hsoon reveal"><b>${t('home.soon')}</b>${soon.map((c) => `<span class="chip">${c.flag} ${esc(cName(c))}</span>`).join('')}</div>` : ''}
         </div>
       </section>
 
-      <section class="section section--alt">
+      ${popular.length ? `<section class="section section--home section--alt">
+        <div class="container">
+          <div class="section__head reveal"><h2>${t('home.popularTitle')}</h2><p>${t('home.popularSub')}</p></div>
+          <div class="hrow" tabindex="0" role="region" aria-label="${esc(t('home.popularTitle'))}">
+            ${popular.map(([c, [id, name, city, src]]) => `
+              <a class="hspot" href="${url.spot(c.id, id)}">
+                ${img(src, name, 'hspot__img', '', 960)}
+                <span class="hspot__body"><b>${esc(name)}</b><small>${c.flag} ${esc(city)}</small></span>
+              </a>`).join('')}
+          </div>
+        </div>
+      </section>` : ''}
+
+      ${planners.length || umrah.length ? `<section class="section section--home">
+        <div class="container">
+          <div class="section__head reveal"><h2>${t('home.planTitle')}</h2></div>
+          <div class="hplan">
+            ${planners.length ? `<div class="hplan__box reveal"><h3>🗓️ ${t('home.planTrip')}</h3><p>${t('home.planTripText')}</p><div class="btn-row">${planners.map((c) => `<a class="btn btn--ghost btn--sm" href="${url.plan(c.id)}">${c.flag} ${esc(cName(c))}</a>`).join('')}</div></div>` : ''}
+            ${umrah.length ? `<div class="hplan__box reveal"><h3>🕋 ${t('home.planUmrah')}</h3><p>${t('home.planUmrahText')}</p><div class="btn-row">${umrah.map((c) => `<a class="btn btn--ghost btn--sm" href="${url.umrah(c.id)}">${c.flag} ${esc(cName(c))}</a>`).join('')}</div></div>` : ''}
+          </div>
+        </div>
+      </section>` : ''}
+
+      <section class="section section--home section--alt">
         <div class="container">
           <div class="section__head reveal"><h2>${t('home.featureTitle')}</h2></div>
-          <div class="feature-grid">${t('home.features').map((f, i) => `
-            <div class="feature reveal" style="--d:${i * 70}ms"><span class="feature__icon">${f[0]}</span><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></div>`).join('')}
+          <div class="hfeatures reveal">${t('home.features').map((f) => `
+            <div class="hfeature"><span class="hfeature__icon" aria-hidden="true">${f[0]}</span><div><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></div></div>`).join('')}
           </div>
         </div>
       </section>`;
@@ -807,5 +835,5 @@
     return { title: `${t('common.notFound').replace(/\.$/, '')} — GoSpotGuide`, description: t('common.notFoundHelp'), html };
   }
 
-  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, makeUrl, pathLang, langUrl, cName, media, cover, makeCtx, socialLinks, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, renderNotFound, spotCard, byFeatured, COUNTRY_SPOT_PAGE, COUNTRY_SPOT_MORE };
+  return { esc, makeT, fmt, rlab, rlabLower, img, mapsUrl, haversine, nearbySpots, provinceDistricts, ticketLabel, ticketClass, icon, makeUrl, pathLang, langUrl, cName, media, cover, makeCtx, socialLinks, renderAbout, renderLegal, renderHome, renderCountry, renderProvince, renderSpot, renderPlanPage, renderNotFound, spotCard, byFeatured, COUNTRY_SPOT_PAGE, COUNTRY_SPOT_MORE, homeData };
 });

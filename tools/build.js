@@ -223,9 +223,17 @@ const lastmod = LASTMOD.open();
 function registerUrl(loc, content) { urls.push({ loc, lastmod: lastmod.date(loc, content) }); }
 
 const ORG_ID = abs('/#organization');
+const homeFiles = {}; // language -> data/home/<lang>.js, the home page's own small data file
 
-function buildHome(lang) {
-  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {} }, TG_I18N, lang);
+function buildHome(lang, live) {
+  const home = {};
+  live.forEach(({ id, store }) => {
+    const c = CFG.countries.find((x) => x.id === id);
+    const own = lang !== 'en' && langsOf(id).some((l) => l.code === lang);
+    home[id] = TG_RENDER.homeData(c, own ? countryIn(id, lang, store) : store.countries[id + ':en'], store);
+  });
+  homeFiles[lang] = `TG.registerHome(${JSON.stringify(lang)},${JSON.stringify(home)});\n`;
+  const ctx = TG_RENDER.makeCtx(CFG, { countries: {}, media: {}, planner: {}, home: { [lang]: home } }, TG_I18N, lang);
   const rel = ctx.url.home();
   const { title, description, html } = TG_RENDER.renderHome(ctx);
   const canonical = abs(rel);
@@ -489,9 +497,10 @@ function main() {
   fs.rmSync(DIST, { recursive: true, force: true });
   mkdirp(DIST);
 
-  ['en', ...EXTRA_LANGS.map((l) => l.code)].forEach((lang) => { buildHome(lang); buildAbout(lang); buildLegalPages(lang); });
+  ['en', ...EXTRA_LANGS.map((l) => l.code)].forEach((lang) => { buildAbout(lang); buildLegalPages(lang); });
 
   const live = CFG.countries.filter((c) => c.status === 'live').map((c) => ({ id: c.id, store: loadCountryData(c.id) }));
+  ['en', ...EXTRA_LANGS.map((l) => l.code)].forEach((lang) => buildHome(lang, live));
   live.forEach(({ id, store }) => {
     buildCountry(id, store, 'en');
     langsOf(id).forEach((l) => buildCountry(id, store, l.code));
@@ -502,6 +511,7 @@ function main() {
   buildRobots();
   copyStaticDirs();
   live.forEach(({ id, store }) => writeLiteCountryData(id, store));
+  Object.entries(homeFiles).forEach(([lang, js]) => writeFile(`data/home/${lang}.js`, js));
 
   console.log(`  sitemap: ${lastmod.save()} pages changed since the last recorded build`);
   console.log(`\nBuilt ${urls.length + partialPages} pages into dist/`);

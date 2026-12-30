@@ -25,7 +25,9 @@ window.TG_I18N.en = {
     eyebrow: 'Travel guides, spot by spot',
     title: 'Discover the world\'s most remarkable places', titleEm: 'remarkable',
     subtitle: 'Deep, reliable guides for every country: history, faith, photos, opening hours and exactly how to get tickets.',
-    cta: 'Start with {country}', countriesTitle: 'Choose a country', countriesSub: 'Live guides below; more countries on the way.',
+    countriesTitle: 'Choose a country', countriesSub: '{n} places in {c} countries, with more on the way.', soon: 'Coming soon',
+    popularTitle: 'Popular places', popularSub: 'A few well-known places from each country.',
+    planTitle: 'Plan your trip', planTrip: 'Trip Planner', planTripText: 'Build a day-by-day route for your trip.', planUmrah: 'Umrah Planner', planUmrahText: 'Steps, rituals and a plan for your Umrah.',
     featureTitle: 'Everything you need for each spot',
     features: [
       ['📜', 'History & story', 'How each place began and why it matters today.'],

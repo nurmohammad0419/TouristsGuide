@@ -38,6 +38,7 @@
   /* ---------------- Public registration API (used by data files) ---------------- */
   window.TG = {
     registerCountry(id, lang, data) { store.countries[id + ':' + lang] = data; },
+    registerHome(lang, data) { (store.home = store.home || {})[lang] = data; },
     registerMedia(id, data) { store.media[id] = data; },
     registerPlanner(id, data) { store.planner[id] = data; },
     registerPlanGuide(id, data) { store.planGuide[id] = data; },
@@ -49,7 +50,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612301000'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612301100'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -164,7 +165,8 @@
   function renderChrome(country) {
     if (country) document.body.dataset.country = country; else delete document.body.dataset.country;
     const links = [`<a href="${U.home()}" data-nav="home">${t('nav.home')}</a>`];
-    CFG.countries.filter((c) => c.status === 'live').forEach((c) => links.push(`<a href="${U.country(c.id)}" data-nav="${c.id}">${c.flag} ${esc(cName(c))}</a>`));
+    links.push(`<div class="nav__group" id="navCountries"><button class="nav__group-btn${country ? ' active' : ''}" aria-expanded="false" aria-controls="navCountryMenu">${t('nav.countries')} <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="nav__menu" id="navCountryMenu">${CFG.countries.filter((c) => c.status === 'live').map((c) => `<a href="${U.country(c.id)}" data-nav="${c.id}">${c.flag} ${esc(cName(c))}</a>`).join('')}</div></div>`);
     if (country) {
       links.push(`<a href="${U.country(country)}" data-jump="spots">${t('nav.spots')}</a>`);
       links.push(`<a href="${U.country(country)}" data-jump="map">${t('nav.map')}</a>`);
@@ -844,10 +846,16 @@
     const lb2 = e.target.closest('.lang__btn');
     if (lb2) { const open = $('#langSwitcher').classList.toggle('open'); lb2.setAttribute('aria-expanded', open); }
     else if (!e.target.closest('.lang')) $('#langSwitcher').classList.remove('open');
+    const grp = $('#navCountries'), gb = e.target.closest('.nav__group-btn');
+    if (grp) { const open = gb ? !grp.classList.contains('open') : false; grp.classList.toggle('open', open); $('.nav__group-btn', grp).setAttribute('aria-expanded', open); }
     if (e.target.closest('[data-share]')) {
       copyText(location.origin + location.pathname);
     }
     if (e.target.closest('#navLinks a')) document.body.classList.remove('menu-open');
+  });
+  document.addEventListener('keydown', (e) => {
+    const grp = e.key === 'Escape' && $('#navCountries.open');
+    if (grp) { grp.classList.remove('open'); const b = $('.nav__group-btn', grp); b.setAttribute('aria-expanded', 'false'); b.focus(); }
   });
   $('#searchBtn').addEventListener('click', openSearch);
   $('#burgerBtn').addEventListener('click', () => document.body.classList.toggle('menu-open'));
@@ -1020,6 +1028,9 @@
         }
       } else if (parts.length === 0) {
         renderChrome(null);
+        if (!(store.home || {})[state.lang]) await loadScript(`/data/home/${state.lang}.js`);
+        // Without that file, keep the page as it was served.
+        if (hydrating && !(store.home || {})[state.lang]) { observeReveal(); setNav(); return; }
         const { title, html } = TG_RENDER.renderHome(makeCtx());
         mount(app, title, html);
       } else {

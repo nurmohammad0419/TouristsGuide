@@ -15,6 +15,10 @@
  *   1. Create data/<country-id>/en.js (copy saudi-arabia/en.js as a template).
  *   2. Optionally create data/<country-id>/media.js for photos.
  *   3. Add an entry to TG_CONFIG.countries below with status: 'live'.
+ *      The home page picks it up by itself: a card with its number of spots, a
+ *      button, and its `top` spots under "Popular places" (without `top`: its
+ *      first featured spots that have a photo). coverTall is an upright photo
+ *      for the top of the home page, which shows the first three countries.
  */
 window.TG_CONFIG = {
   defaultLang: 'en',
@@ -76,7 +80,8 @@ window.TG_CONFIG = {
       ar: { name: 'السعودية', tagline: 'مدن مقدسة ومقابر نبطية وبحار مرجانية وكثبان بلا نهاية.' },
       umrah: true, // Umrah Planner at /saudi-arabia/umrah/ (data/saudi-arabia/umrah/)
       cover: 'assets/photos/hegra/1.webp',
-      coverTall: 'assets/photos/hegra/1-tall.webp' // the middle of the same photo, for the home page on phones
+      coverTall: 'assets/photos/hegra/1-tall.webp', // upright crop, for the top of the home page
+      top: ['masjid-al-haram', 'hegra', 'historic-jeddah', 'masjid-an-nabawi']
     },
     {
       id: 'turkey',
@@ -86,7 +91,9 @@ window.TG_CONFIG = {
       status: 'live',
       tagline: 'Two continents, ten thousand years of cities, and a coastline that never ends.',
       ar: { name: 'تركيا', tagline: 'قارتان وعشرة آلاف عام من المدن وساحل لا ينتهي.' },
-      cover: 'assets/photos/cappadocia-goreme/e1.webp'
+      cover: 'assets/photos/cappadocia-goreme/e1.webp',
+      coverTall: 'assets/photos/cappadocia-goreme/e2-tall.webp',
+      top: ['cappadocia-goreme', 'hagia-sophia', 'pamukkale', 'ephesus']
     },
     {
       id: 'uae',
@@ -96,7 +103,9 @@ window.TG_CONFIG = {
       status: 'live',
       tagline: 'Desert forts, oasis farms and the tallest towers on Earth.',
       ar: { name: 'الإمارات العربية المتحدة', tagline: 'حصون صحراوية وواحات وأعلى أبراج العالم.' },
-      cover: 'assets/photos/burj-al-arab/2.webp'
+      cover: 'assets/photos/burj-al-arab/2.webp',
+      coverTall: 'assets/photos/burj-al-arab/1-tall.webp',
+      top: ['sheikh-zayed-grand-mosque', 'burj-khalifa', 'museum-of-the-future', 'al-ain-oasis']
     },
     { id: 'egypt', name: 'Egypt', flag: '🇪🇬', region: 'Africa', status: 'soon', tagline: 'Pharaohs, the Nile and the Red Sea.', ar: { name: 'مصر', tagline: 'الفراعنة والنيل والبحر الأحمر.' } },
     { id: 'malaysia', name: 'Malaysia', flag: '🇲🇾', region: 'Southeast Asia', status: 'soon', tagline: 'Rainforests, islands and skylines.', ar: { name: 'ماليزيا', tagline: 'غابات مطيرة وجزر وأفق من الأبراج.' } },
