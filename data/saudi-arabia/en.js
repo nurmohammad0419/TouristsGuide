@@ -16878,21 +16878,22 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'duba-tiryam-stone-circles', name: 'Tiryam Archaeological Site (Stone Circles)', nativeName: 'موقع تريم الأثري (الدوائر الحجرية)',
       region: 'tabuk', city: 'Duba', categories: ['archaeology'],
-      approx: true, coords: [27.9269, 35.5105],
+      approx: true, coords: [27.90216, 35.39344],
       tagline: 'Prehistoric stone circles alongside Hajj-route remains in Duba\'s desert hinterland.',
       overview: [
-        'The Tiryam site preserves prehistoric stone circles together with features connected to the historic Hajj route through Duba\'s inland desert.'
+        'Tiryam is an old water stop in Wadi Tiryam, about 24 km north of Al-Muwaylih. It has two things to see: a large stone basin built for pilgrims, and stone circles that are much older.'
       ],
       history: [
-        'Undated prehistoric stone circles of a type found at several locations across north-west Arabia, here found alongside later Hajj-route infrastructure.',
+        'The stone circles lie south-west of the basin and are dated to prehistoric times. The largest is 46 metres across, built of granite stones about half a metre high, and two small circles of 4 metres are joined to it. Stone tools from the same age were found around them.',
+        'The basin, called Faskiyat Tiryam, gave water to pilgrims on the coastal Egyptian Hajj road through the Mamluk and Ottoman periods. It is a rectangle of about 19 by 18 metres, built of granite with plastered walls 1.5 metres thick. A channel brought the water, and a filter on the north side let sand and dirt settle first.',
         'Stone circles are found in several parts of Saudi Arabia, often along old trade roads. Saudipedia says they can be 50 to 60 metres across, with an outer edge that is usually no more than 80 cm high. Some have inner divisions, and some have a long tail of stones.',
         'Experts have no single explanation for them. They may have been homes, graves or places of worship, or signs that showed a road or a well.'
       ],
       religious: null,
-      highlights: ['Prehistoric stone circles', 'Associated Hajj-route remains'],
+      highlights: ['Prehistoric stone circles', 'Tiryam Basin (Faskiyat Tiryam), a granite pool for pilgrims'],
       hours: { summary: 'Open at all times — remote desert site', details: [], note: 'A 4x4 and local guide are recommended.' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Inland desert area near Duba.', transport: '4x4 with a local guide.' },
+      gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Wadi Tiryam, north of Al-Muwaylih in Duba Governorate. The map pin marks the Tiryam area, not the exact stones.', transport: '4x4 with a local guide.' },
       bestTime: 'October – April', duration: '1 hour',
       dress: 'Sturdy shoes, sun protection.',
       tips: ['Best suited to visitors with a strong interest in archaeology.']
