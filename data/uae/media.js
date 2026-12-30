@@ -4,7 +4,7 @@
  * Keyed by spot id, in the same form as data/turkey/media.js:
  *   'spot-id': [{ src, thumb, credit, license, page }]
  * Every photo needs a free licence that allows commercial use (public domain, CC0,
- * CC BY or CC BY-SA) and a link to its source page. NASA astronaut photos are public domain;
+ * CC BY or CC BY-SA; the Pexels License also allows it) and a link to its source page. NASA astronaut photos are public domain;
  * satellite views are made from free Copernicus Sentinel-2 data and must keep that credit.
  * Spots without a photo show a coloured placeholder.
  */
@@ -3466,6 +3466,29 @@ TG.registerMedia('uae', { spots: {
    "credit": "Free photo via needpix.com",
    "license": "CC0",
    "page": "https://www.needpix.com/photo/1001208/fort-uae-castle-attraction-fortification-emirate-fujairah-history-historical"
+  }
+ ],
+ "house-of-wisdom-sharjah": [
+  {
+   "src": "assets/photos/house-of-wisdom-sharjah/1.webp",
+   "thumb": "assets/photos/house-of-wisdom-sharjah/1-sm.webp",
+   "credit": "Miguel Cuenca / Pexels",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/13210829/"
+  },
+  {
+   "src": "assets/photos/house-of-wisdom-sharjah/2.webp",
+   "thumb": "assets/photos/house-of-wisdom-sharjah/2-sm.webp",
+   "credit": "Miguel Cuenca / Pexels",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/13210845/"
+  },
+  {
+   "src": "assets/photos/house-of-wisdom-sharjah/3.webp",
+   "thumb": "assets/photos/house-of-wisdom-sharjah/3-sm.webp",
+   "credit": "Mohammed Nasim / Pexels",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/12576747/"
   }
  ]
 } });
