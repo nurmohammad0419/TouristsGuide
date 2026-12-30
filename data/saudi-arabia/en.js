@@ -16833,7 +16833,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'duba-historic-area', name: 'Duba Historic Area (Old Town, Souq, Port & Mosque)', nativeName: 'البلدة القديمة بضباء وسوقها وميناؤها ومسجدها',
       region: 'tabuk', city: 'Duba', categories: ['heritage'],
-      coords: [27.35005, 35.697041],
+      coords: [27.349783, 35.696544],
       tagline: 'Duba\'s old quarter — limestone houses, a historic souq, a Red Sea jetty and a souq-side mosque.',
       overview: [
         'Duba\'s historic area (Al-Balad) combines several features of the old pilgrim port in one walkable quarter: traditional limestone houses and the old Al-Balad Souq; Al-Saqalah, the town\'s historic jetty and maritime trade centre from the Ottoman era; and Al-Jami Mosque (also called the Souq Mosque), an old mosque near the port and market, currently under restoration.',
