@@ -3490,5 +3490,28 @@ TG.registerMedia('uae', { spots: {
    "license": "Pexels License",
    "page": "https://www.pexels.com/photo/12576747/"
   }
+ ],
+ "zayed-national-museum": [
+  {
+   "src": "assets/photos/zayed-national-museum/1.webp",
+   "thumb": "assets/photos/zayed-national-museum/1-sm.webp",
+   "credit": "Blahajsdm2025 / Wikimedia Commons",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zayed_national_Museum_front_entrance_-_23_may_2026.jpg"
+  },
+  {
+   "src": "assets/photos/zayed-national-museum/2.webp",
+   "thumb": "assets/photos/zayed-national-museum/2-sm.webp",
+   "credit": "Clmorgan / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=182863121"
+  },
+  {
+   "src": "assets/photos/zayed-national-museum/3.webp",
+   "thumb": "assets/photos/zayed-national-museum/3-sm.webp",
+   "credit": "Artem.G / Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=201616492"
+  }
  ]
 } });

@@ -1040,7 +1040,7 @@
 "/ar/uae/abu-dhabi-corniche/": ["fdd173f03872","2026-12-29"],
 "/ar/uae/abu-dhabi-falcon-hospital/": ["ba9d750065e1","2026-12-29"],
 "/ar/uae/abu-dhabi-mall/": ["51c7ba361b66","2026-12-24"],
-"/ar/uae/abu-dhabi/": ["35c4a489a7bf","2026-12-25"],
+"/ar/uae/abu-dhabi/": ["2bf34121d4a5","2026-12-30"],
 "/ar/uae/ain-al-madhab-heritage-village/": ["135deaad8921","2026-12-27"],
 "/ar/uae/ain-dubai/": ["2e74bbf9f4a1","2026-12-29"],
 "/ar/uae/ajman-corniche-beach/": ["01d31c83e2d9","2026-12-24"],
@@ -1320,7 +1320,7 @@
 "/ar/uae/yas-skydive-arena/": ["ac0593759baf","2026-12-29"],
 "/ar/uae/yas-waterworld/": ["5938ef62ea42","2026-12-29"],
 "/ar/uae/zabeel-park/": ["dbf3cac6bc25","2026-12-29"],
-"/ar/uae/zayed-national-museum/": ["87768abbf6d3","2026-12-29"],
+"/ar/uae/zayed-national-museum/": ["f89af749971a","2026-12-30"],
 "/contact/": ["d541c2a23777","2026-12-23"],
 "/privacy/": ["4dc35273f1ce","2026-12-17"],
 "/saudi-arabia/": ["9cfd96182c99","2026-12-29"],
@@ -2363,7 +2363,7 @@
 "/uae/abu-dhabi-corniche/": ["8945dd936670","2026-12-29"],
 "/uae/abu-dhabi-falcon-hospital/": ["918d0233418b","2026-12-29"],
 "/uae/abu-dhabi-mall/": ["7ab35cb1aafb","2026-12-24"],
-"/uae/abu-dhabi/": ["79cde6dde44b","2026-12-25"],
+"/uae/abu-dhabi/": ["9a2df76a0f25","2026-12-30"],
 "/uae/ain-al-madhab-heritage-village/": ["bd8d14bf440b","2026-12-27"],
 "/uae/ain-dubai/": ["107559afb28a","2026-12-29"],
 "/uae/ajman-corniche-beach/": ["9372ebed9094","2026-12-24"],
@@ -2644,5 +2644,5 @@
 "/uae/yas-skydive-arena/": ["9d7426536dd9","2026-12-29"],
 "/uae/yas-waterworld/": ["155b836df0e0","2026-12-29"],
 "/uae/zabeel-park/": ["db36283a9101","2026-12-29"],
-"/uae/zayed-national-museum/": ["4f51d6f6d768","2026-12-29"]
+"/uae/zayed-national-museum/": ["1a451c0449d9","2026-12-30"]
 }
