@@ -8221,5 +8221,49 @@ TG.registerMedia('saudi-arabia', { spots: {
    "license": "CC BY 4.0",
    "page": "https://cloudless.eox.at"
   }
+ ],
+ "catalina-seaplane-wreck": [
+  {
+   "src": "assets/photos/catalina-seaplane-wreck/1.webp",
+   "thumb": "assets/photos/catalina-seaplane-wreck/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/catalina-seaplane-wreck/2.webp",
+   "thumb": "assets/photos/catalina-seaplane-wreck/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/catalina-seaplane-wreck/3.webp",
+   "thumb": "assets/photos/catalina-seaplane-wreck/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/catalina-seaplane-wreck/4.webp",
+   "thumb": "assets/photos/catalina-seaplane-wreck/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/catalina-seaplane-wreck/5.webp",
+   "thumb": "assets/photos/catalina-seaplane-wreck/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/catalina-seaplane-wreck/6.webp",
+   "thumb": "assets/photos/catalina-seaplane-wreck/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
  ]
 } });

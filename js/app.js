@@ -50,7 +50,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612311900'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612311200'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }

@@ -1343,6 +1343,28 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Do not climb on the walls or enter houses that are closed off.", "Morning or late-afternoon light is best for photographing the houses and palms.", "Combine with Abu Taqiqa Palace."]
     },
     {
+      id: "catalina-seaplane-wreck", name: "Catalina Seaplane Wreck, NEOM", nativeName: "حطام الطائرة كاتالينا",
+      region: "tabuk", city: "Al-Bad', NEOM", categories: ["heritage", "coast"],
+      coords: [28.09021, 34.60840],
+      tagline: "An American flying boat stranded on a Red Sea beach since 1960.",
+      overview: ["The wreck of an American Catalina seaplane lies on a quiet shore near Ras Alsheikh Hamid, where the Red Sea meets the Gulf of Aqaba. NEOM signs mark it as a historical location and recreation area.", "The long wing still rests on top of the broken body, right beside the water. The tail has broken off and lies apart on rocky ground. The last characters of the plane's registration, N5593V, can still be read on it."],
+      history: [
+        "The plane is a Consolidated PBY-5A Catalina, a type of flying boat used by the US Navy. The sign at the site says it was built in San Diego, California. The American businessman Thomas W. Kendall bought it from the Navy and turned it into a comfortable flying home.",
+        "Kendall was on a journey around the world with his wife and children. On 22 March 1960 they came from Egypt and landed on the water near Ras Alsheikh Hamid, without the permits they needed.",
+        "The next afternoon, armed men on the shore opened fire. Several accounts say they took the family for Israeli commandos, and that about 300 bullets hit the plane. The sign at the site says only that the Saudi guard stopped the plane because it had no permits.",
+        "The sign says the family was unhurt, although one account says Kendall and his wife were wounded. They were taken to Jeddah, questioned and set free with the help of the American ambassador. The plane never flew again and has stayed here since."
+      ],
+      religious: null,
+      highlights: ["Wing and body of a 1960 seaplane wreck beside the sea", "Separate tail with part of its registration number", "Turquoise water with mountains behind"],
+      hours: {"summary": "Open area; visit in daylight", "details": [], "note": "We found no published visiting hours. The place is inside the NEOM area, where access can change."},
+      tickets: {"required": false, "price": "Free", "how": ["No ticket required."], "links": []},
+      gettingThere: {"airport": "NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)", "road": "On the shore south of Ras Alsheikh Hamid, in the NEOM area of Tabuk Province. The map pin was taken at the site.", "transport": "Car only; no public transport."},
+      bestTime: "October – April",
+      duration: "1 hour",
+      dress: "Sturdy shoes, sun protection.",
+      tips: ["Do not touch or climb on the wreck: the metal is sharp, and the sign says violators will be prosecuted.", "Site rules on the sign: no vehicles, no fires, keep noise down and take your litter with you.", "The sign says cameras are installed throughout the area.", "Combine with the beaches of Ras Alsheikh Hamid, about 5 km to the north."]
+    },
+    {
       id: 'sindalah-island', name: 'Sindalah Island, NEOM', nativeName: 'جزيرة سندالة – نيوم',
       region: 'tabuk', city: 'NEOM', categories: ['coast', 'modern'],
       status: 'check',
@@ -16324,7 +16346,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       history: [
         'The old aeroplane on this beach belonged to Thomas Kendall, a rich businessman from Los Angeles. In 1959 he set off to fly around the world with his wife, their four children and some friends, in Catalina flying boats that he had turned into flying hotels.',
         'On 22 March 1960 the family flew out of Luxor in Egypt, saw this beautiful empty beach and came down for the night. They had no permit to land. It was a tense time in the region, and the next afternoon men on the shore, fearing an attack from the air, opened fire. The shooting went on for about 30 minutes and around 300 bullets hit the plane.',
-        'Nobody was hurt. The family was taken to Jeddah and later went home to America, but the plane never flew again. It still lies on the sand, now with a fence around it.',
+        'Nobody was hurt. The family was taken to Jeddah and later went home to America, but the plane never flew again. It still lies on the shore about 5 km south of the headland and has its own page: Catalina Seaplane Wreck.',
         'The headland is planned as the western end of THE LINE in NEOM, and has been proposed as the Saudi landing point of a future Saudi–Egypt causeway across the Strait of Tiran.'
       ],
       religious: null,
