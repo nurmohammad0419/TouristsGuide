@@ -17,14 +17,15 @@ from urllib.parse import quote, unquote
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from pathlib import Path
-import numpy as np
+import cv2, numpy as np
 from PIL import Image, ImageCms, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (HERE, ROOT, PHOTOS, NAVY, NAVY2, ACCENT, WHITE, MUTED, FLAG, GREEN, AMBER, F, AR, ease, inout, text, wrap, chip, cover,
-                    subtitle as draw_sub, synth, layout, mix_audio, encode, write_srt, site_spots, site_media,
-                    COUNTRIES, theme, country_of, outline, safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD, FPS)
+                    synth, layout, mix_audio, write_srt, site_spots, site_media,
+                    COUNTRIES, theme, country_of, outline, safe_photos, is_owner, is_visitor, credit_line, is_sharealike, licence_url, SA_NOTICE, VOICES, K, px, P, canvas, SD)
 from sound import VOICE_NOTE
-import film, progress, publish
+import film, progress, publish, cinema
+from cinema import E, O, lin, write, FPS
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--spot', required=True)
@@ -205,7 +206,7 @@ def plan(sc, tag):
         seg = synth(OUT, f'{tag}_{key}' if key in ('short', 'cta') else key, [speakable(s) for s in sents], VOICE, A.speed)
         for row, shown in zip(seg, sents): row[2] = shown
         tts.append([key, seg])
-    return layout(tts, end_extra=1.5)
+    return layout(tts, gap=0.55, lead=0.7, tail=0.8, end_extra=2.0)
 WIDE_SC, SHORT_SC = split_script(script)
 progress.begin('voice', 'all', sum(len(s) for k_, sc in (('wide', WIDE_SC), ('short', SHORT_SC)) if A.format in (k_, 'both') for _, s in sc))
 PLANS = {}
@@ -233,7 +234,7 @@ def film_plan(name, P, texts):
     if TRAIN: cues.append((0.4, 'train'))
     for n, (key, s, e, m) in enumerate(scenes):
         tx = texts.get(key) or []
-        if n: k = film.transition_to(key, sacred); cues.append((s - film.XF[k] / 2, 'sweep' if k == 'dip' else k))
+        if n: cues.append((s - 0.3, 'sweep' if key in ('visit', 'end', 'cta') else 'soft'))
         if fly is None and S.get('coords'):
             i = next((i for i, x in enumerate(tx[:len(m)]) if x.startswith('It lies ')), None)
             if i is not None:
@@ -338,536 +339,336 @@ if A.media:
     own = [u[i] for i in range(max(map(len, ups), default=0)) for u in ups if i < len(u)]
     PH = [x for i in range(max(len(own), len(PH))) for x in own[i:i + 1] + PH[i:i + 1]]
 
-def slides(P, fly=None):
-    """Which picture is on screen when: [(start, end, index)], running across the scenes that show pictures.
-    Each photo stays 4.5-8 s and every picture gets its turn before any repeats. A new chapter opens on a new picture,
-    and no picture is spent under the map."""
-    end = next((sc[1] for sc in P[0] if sc[0] in ('visit', 'go', 'next', 'end', 'cta')), P[3])
-    stills = [m_ for m_ in PH if 'clip' not in m_]
-    hold = min(5.0 if len(stills) >= 5 else 8.0, max(4.5, (end - sum(m_.get('clip', 0) for m_ in PH)) / max(1, len(stills))))
-    stops = sorted([sc[1] for sc in P[0][1:] if not re.fullmatch(r'history\d+', sc[0]) and sc[1] < end] + ([fly[0]] if fly else []))
-    out, t, i = [], 0.0, 0
-    while PH and t < end - 0.01:
-        n = i % len(PH); e = min(end, t + PH[n].get('clip', hold))
+def load(i): return i, cinema.Shot(open_photo(PH[i]['path']))
+SHOTS = {}
+if not (A.pack and A.script_only) and any('clip' not in m_ for m_ in PH):
+    from multiprocessing import get_context
+    with get_context('fork').Pool(min(4, os.cpu_count() or 2)) as pool: SHOTS = dict(pool.imap(load, [i for i, m_ in enumerate(PH) if 'clip' not in m_]))
+    for i, s_ in SHOTS.items(): print('photo', i + 1, 'depth' if s_.deep else 'flat', (s_.why or [''])[-1])
+def title_picture():
+    """The picture the name stands in: open sky above a clean skyline if there is one, else the first photo."""
+    deep = [i for i, s_ in SHOTS.items() if s_.deep and s_.w > s_.h * 1.1]
+    return next((i for i in deep if SHOTS[i].room > .55), max(deep, key=lambda i: SHOTS[i].room) if deep and max(SHOTS[i].room for i in deep) > .3 else next(iter(SHOTS), 0))
+TITLE = title_picture() if PH else None
+
+def slides(P, f_):
+    """Which picture is on screen when: [(start, end, index)], up to the end card. It opens with a few quick shots, then the
+    name's picture; after that every picture gets its turn before any repeats, and the cut falls between two sentences."""
+    if not PH: return []
+    end = next((sc[1] for sc in P[0] if sc[0] in ('end', 'cta')), P[3]); fly, named = f_['fly'], f_['named']; intro = P[0][0][2]
+    used = {n: 0 for n in range(len(PH))}; out = []; last = [-1]
+    def pick(skip=None):
+        c = [n for n in used if n != skip and n != last[0]] or [n for n in used if n != skip] or list(used)
+        n = min(c, key=lambda n: (used[n], (n - last[0] - 1) % len(PH))); used[n] += 1; last[0] = n; return n
+    t = 0.0
+    if named and len(PH) > 1:
+        cut = named - 0.12; k = max(1, min(len(PH) - 1, round(cut / 2.1)))
+        for j in range(k): out.append((cut * j / k, cut * (j + 1) / k, pick(TITLE)))
+        t = cut
+    out.append((t, intro, TITLE)); used[TITLE] += 1; last[0] = TITLE; t = intro
+    stops = sorted([sc[1] for sc in P[0][1:] if not re.fullmatch(r'history\d+', sc[0]) and intro + .1 < sc[1] < end] + ([fly[0]] if fly else []))
+    talk = [a - 0.12 for a, _, _ in P[1]]; hold = min(6.5, max(3.8, (end - t) / max(1, len(PH))))
+    while t < end - 0.01:
+        if fly and abs(t - fly[0]) < 0.05: t = min(end, fly[1] - 0.5); continue
+        n = pick(); e = t + min(hold, PH[n].get('clip', 99)); near = [x for x in talk if t + 2.6 < x and abs(x - e) < 1.6 and x - t <= PH[n].get('clip', 99)]
+        if near: e = min(near, key=lambda x: abs(x - e))
         if end - e < 2: e = end
         nx = next((x for x in stops if x > t + 0.05), None)
-        if nx is not None and (e > nx or (e > nx - 2.5 and 'clip' not in PH[n])): e = nx     # a clip never freezes to fill time
-        out.append((t, e, n)); t = e; i += 1
-        if fly and abs(t - fly[0]) < 0.05: t = min(end, fly[1] - 0.7)
+        if nx is not None and e > nx - (2.2 if 'clip' not in PH[n] else 0): e = nx     # a clip never freezes to fill time
+        out.append((t, e, n)); t = e
     return out
-SLIDES = {k_: slides(v_, FILM[k_]['fly']) for k_, v_ in PLANS.items()}
+SLIDES = {k_: slides(v_, FILM[k_]) for k_, v_ in PLANS.items()}
+for k_, f_ in FILM.items(): f_['cues'] += [(a - 0.05, 'soft') for a, _, _ in SLIDES[k_][1:] if f_['named'] and a < f_['named'] - 0.3]
 USED = [PH[i] for i in sorted({n for sl in SLIDES.values() for _, _, n in sl})]
 print('pictures:', len(PH), 'shown:', {k_: len({n for _, _, n in sl}) for k_, sl in SLIDES.items()})
 FAITH = 'In Islamic tradition' if COUNTRY == 'saudi-arabia' else 'Faith and tradition'
 TEXT = dict(script); TEXT.update(SHORT_SC)
 SHORT = re.sub(r'\s*\([^)]*\)', '', S['name']).strip() or S['name']
-geo = outline(COUNTRY)
-LON0, LON1, LAT0, LAT1 = C['bounds']
+OTHERS = [x['coords'] for x in data['spots'] if x['id'] != A.spot and x.get('coords')]
+def place_line():
+    reg = REGIONS.get(S.get('region'), {}).get('name', ''); city = re.sub(r'\s*\([^)]*\)', '', S.get('city') or reg); city = city[:1].upper() + city[1:]
+    return city + (f', {reg}' if reg and reg not in city and not reg.startswith(city) else f", {C['name']}")
+PLACE_LINE = place_line()
+NATIVE = re.sub(r'\s*[(（][^)）]*[)）]?', '', S.get('nativeName') or '').strip(); NATIVE = NATIVE if NATIVE and cinema.width(NATIVE, 'text', 46) < 900 else ''
+NAME = SHORT.split(', ')[0] if ', ' in SHORT and SHORT.split(', ', 1)[1] in PLACE_LINE else SHORT      # 'Old Village, NEOM': the place line says NEOM
 logo = Image.open(ROOT / 'assets' / 'logo-white.png').convert('RGBA')
-def logo_h(h):
-    """logo at logical height h (the image is K times larger; use lw() for its logical width)"""
-    return logo.resize((int(logo.width * px(h) / logo.height), px(h)), Image.LANCZOS)
-def lw(im): return im.width / K
-
-NATURAL = bool(_cats & {'nature', 'coast'})      # landscapes keep their own colours: neutral shade, no coloured dust, no warm flash
-TINT = (12, 13, 14) if NATURAL else NAVY
-PANEL = 872        # tall video: a landscape picture fills the top 872 of 1280, the words go below it
-SUB_Y = 985        # tall video: centre of the subtitles, above the buttons of YouTube / TikTok / Facebook
-
-def crisp(im, scale):
-    """Site photos are about 1600 px wide or less, so a full-HD picture has to enlarge them; this brings the edges back (no new detail)."""
-    if scale <= 1.05: return im
-    k = min(1.0, (scale - 1) / 0.35)
-    return im.filter(ImageFilter.UnsharpMask(radius=0.75 * scale + 0.35, percent=int(60 + 65 * k), threshold=2))
-
-OTHER = re.compile('[\u0590-\u1fff]')       # names in Arabic and other scripts that Inter does not have
+def logo_at(img, h, x, y, a=1.0, anchor='l'):
+    m = _logos.get(h)
+    if m is None: m = _logos[h] = np.asarray(logo.resize((int(logo.width * h / logo.height), h), Image.LANCZOS)).astype(np.float32)
+    x = int(x - (m.shape[1] if anchor == 'r' else m.shape[1] / 2 if anchor == 'c' else 0)); y = int(y); k = m[..., 3:] / 255 * a; g = 16; q = _logos.get((h, 's'))
+    if q is None: q = _logos[h, 's'] = cv2.GaussianBlur(np.pad(m[..., 3] / 255, g), (0, 0), 7)[..., None] * .75
+    r = img[max(0, y - g):y + h + g, max(0, x - g):x + m.shape[1] + g]; r[:] = (r * (1 - q[:r.shape[0], :r.shape[1]] * a)).astype(np.uint8); r = img[y:y + h, x:x + m.shape[1]]
+    r[:] = (r * (1 - k) + m[..., :3] * k).astype(np.uint8)
+_logos = {}
+ROWS = {'today': ('Before you go', 'Opening hours' if not S.get('status') else 'The site today'), 'visit': ('Plan your visit', 'Tickets and tips'), 'go': ('Plan your visit', 'Getting there'), 'next': ('Before you go', 'Tips and nearby')}
+ROW = [('Opening hours', 'Opening hours'), ('Tickets', 'Tickets'), ('How to book', 'How to book'), ('How to visit', 'How to visit'), ('Access', 'Access'), ('Please note', 'Please note'), ('Best time to visit', 'Best time'),
+       ('Time needed', 'Time needed'), ('What to wear', 'What to wear'), ('By road', 'By road'), ('Nearest airport', 'Nearest airport'), ('Bus, train and taxi', 'Bus, train and taxi'), ('Useful tip', 'Tips'), ('Nearby', 'Nearby')]
+EDGE = 1250        # wide video, practical screens: words left of this, the picture right of it
 
 class Layout:
-    def __init__(self, W, H, sl=(), plan=None):
-        self.film = plan or {}; self.key = ''
-        self.W, self.H = W, H; self.vert = H > W; self.slides = list(sl); self.now = 0.0
-        self.LX = 60 if self.vert else 80
-        self.MAXW = W - 120 if self.vert else 640
-        self.TOP = PANEL - 36 if self.vert else 120   # where the text block starts
-        self.photos_ok = bool(PH)
-        if not PH and not self.vert: self.MAXW = 560
-        self.photos = {}; self.clips = {}
-        for n in sorted({n for _, _, n in self.slides}):
-            if 'clip' in PH[n]: self.clips[n] = self.clip_frames(PH[n], n)
-            else:
-                im = open_photo(PH[n]['path'])
-                if self.vert and im.width / im.height > 0.72: self.photos[n] = self.panel(n, im)
-                else: self.photos[n] = crisp(cover(im, px(W * 1.18), px(H * 1.18)), max(px(W) / im.width, px(H) / im.height) * 1.18)
-        self.blur = None
-        if self.slides:
-            n = self.slides[0][2]
-            first = self.photos[n] if n in self.photos else Image.open(self.clips[n][0]).convert('RGB')
-            self.blur = Image.blend(cover(first, px(W), px(H)).filter(ImageFilter.GaussianBlur(px(16))), canvas(W, H, TINT), 0.55)
-        g = Image.new('L', (W, H), 0); gp = g.load()
-        for y in range(H):
-            for x in range(0, W, 4):
-                if self.vert: a = inout((y - H * 0.56) / (H * 0.16)) * 160      # full-height pictures: only the lower part
-                else:
-                    a = max(0.0, 1 - x / (W * 0.62)) ** 1.3 * (195 if NATURAL else 225)
-                    a = max(a, max(0.0, (y - H * 0.78) / (H * 0.22)) * (140 if NATURAL else 190))
-                for k in range(4):
-                    if x + k < W: gp[x + k, y] = int(a)
-        self.grad = Image.composite(Image.new('RGB', (W, H), TINT), Image.new('RGB', (W, H), (0, 0, 0)), g)
-        self.grad = self.grad.resize((px(W), px(H)), Image.BILINEAR); g = g.resize((px(W), px(H)), Image.BILINEAR)
-        self.gmask = g
-        self.starts = set()
-        self.logo_s = logo_h(28); self.logo_b = logo_h(64 if self.vert else 70)
-        # mini map
-        mw = 200 if self.vert else 220
-        kx = mw / (LON1 - LON0); ky = kx * C['aspect']
-        mh = int((LAT1 - LAT0) * ky) + 12
-        self.mini = (mw + 12, mh, kx, ky)
+    """One video (wide or tall): what is on the screen at any moment."""
+    def __init__(self, size, sl, plan_, P):
+        self.W, self.H = size; self.tall = self.H > self.W; self.slides = list(sl); self.film = plan_; self.scenes, self.subs, audio, self.total = P
+        self.clips, self.upright, self.under, self._tmp = {}, set(), {}, []; seen = {}; self.again = []
+        for _, _, n in self.slides: self.again.append(seen.get(n, 0)); seen[n] = seen.get(n, 0) + 1
+        for n in sorted(seen):
+            if 'clip' in PH[n]: self.clips[n] = self.clip(n)
+            else: self.low(n, Image.fromarray(SHOTS[n].im))
+        W, H = size
+        if self.tall:
+            c = 1 - np.clip((np.arange(cinema.PANEL) / cinema.PANEL - 0.88) / 0.12, 0, 1) ** 1.5; self.edge = np.repeat((c * 255).astype(np.uint8)[:, None], W, 1)[..., None].astype(np.float32) / 255
+        elif self.slides:
+            n = self.slides[0][2]; im = Image.open(self.clips[n][0]).convert('RGB') if n in self.clips else Image.fromarray(SHOTS[n].im)
+            self.back = np.asarray(cover(im.resize((96, 54)), W, H).filter(ImageFilter.GaussianBlur(40))); self.back = (self.back * .26 + np.float32(cinema.DARK) * .7).astype(np.uint8)
+        said = dict((id_, x) for id_, x in zip(range(len(audio)), audio)); timed = []; k = 0
+        for key, s, e, m in self.scenes:
+            for i in range(len(m)):
+                t0, dur, shown = self.subs[k]; wav = audio[k][1]; k += 1
+                if key in ROWS or key in ('end', 'cta') or (key == 'see' and i): continue       # these screens show their words themselves
+                ws = cinema.word_times(OUT / wav, speakable(shown), shown); timed.append((t0, ws))
+        self.caps = cinema.Captions(timed, self.tall)
+        fly = plan_['fly']; self.joins = sorted([(sc[1], .9 if sc[0] in ('end', 'cta') else .45, sc[0] in ('end', 'cta')) for sc in self.scenes[1:]] + ([(x, .5, False) for x in fly if not any(abs(x - sc[1]) < .3 for sc in self.scenes)] if fly else []))
+        self.pages = {k_: self.paginate(k_) for k_ in ROWS if k_ in TEXT}; self.named = self.place_title()
 
-    def panel(self, n, im):
-        """Tall video, landscape picture: ready for a slow pan. Below it the same picture goes on, dark and out of focus."""
-        if not hasattr(self, 'under'):
-            self.under = {}; c = 1 - np.clip((np.arange(px(PANEL)) / px(PANEL) - 0.86) / 0.14, 0, 1) ** 1.5
-            self.edge = Image.fromarray(np.repeat((c * 255)[:, None], px(self.W), 1).astype('uint8'))
-        low = im.crop((0, im.height // 2, im.width, im.height))
-        self.under[n] = Image.blend(cover(low.resize((90, 160), Image.LANCZOS).filter(ImageFilter.GaussianBlur(9)), px(self.W), px(self.H)), canvas(self.W, self.H, (12, 13, 14)), 0.55)
-        if im.width / im.height > 2.6: w = int(im.height * 2.6); im = im.crop(((im.width - w) // 2, 0, (im.width + w) // 2, im.height))
-        return crisp(im.resize((round(im.width * px(PANEL) / im.height), px(PANEL)), Image.LANCZOS), px(PANEL) / im.height)
+    # ----- pictures -----
+    def low(self, n, im):
+        """Tall video: below a landscape picture the same picture goes on, dark and out of focus."""
+        if not self.tall: return
+        if im.width / im.height <= .72: self.upright.add(n); return
+        b = np.asarray(cover(im.crop((0, im.height // 2, im.width, im.height)).resize((90, 160), Image.LANCZOS).filter(ImageFilter.GaussianBlur(9)), self.W, self.H))
+        self.under[n] = (b * .42 + np.float32(cinema.DARK) * .55).astype(np.uint8)
+    def clip(self, n):
+        td = tempfile.TemporaryDirectory(); self._tmp.append(td); m = PH[n]; w, h = self.W, self.H
+        if self.tall:
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f"{m['from']:.3f}", '-i', str(m['path']), '-frames:v', '1', td.name + '/look.png'], capture_output=True)
+            if os.path.exists(td.name + '/look.png'):
+                self.low(n, Image.open(td.name + '/look.png').convert('RGB'))
+                if n in self.under: h = cinema.PANEL
+        return cinema.clip_frames(m, (w, h), m['hdr'], td.name)
+    def slide(self, now): return next((i for i, s in enumerate(self.slides) if now < s[1] - 1e-6), len(self.slides) - 1)
+    def place_view(self, i):
+        """Size of the picture's window, and the camera's way through it."""
+        s, e, n = self.slides[i]; w, h = self.W, self.H if not self.tall or n in self.upright else cinema.PANEL
+        if n == TITLE and self.is_title(i): return w, h, (.5, .47, 1.03), (.5, .51, 1.13), .11
+        return (w, h, *cinema.move(SHOTS[n], i, self.again[i], e - s, w, h))
+    def is_title(self, i): return self.film['named'] is not None and self.slides[i][0] <= self.film['named'] < self.slides[i][1]
+    def picture(self, t, now, W=None, behind=None):
+        """The picture that belongs to the moment `now`, as it looks at time t. W: a narrower window (practical screens)."""
+        i = self.slide(now); s, e, n = self.slides[i]; p = min(1.08, max(-.08, (t - s) / max(.5, e - s)))
+        if n in self.clips:
+            fr = self.clips[n]; im = cv2.cvtColor(cv2.imread(str(fr[min(len(fr) - 1, max(0, int((t - s) * FPS)))])), cv2.COLOR_BGR2RGB)
+            if behind: im = behind(im)
+            if W: x = (im.shape[1] - W) // 2; im = im[:, x:x + W].copy()
+        elif W: im = SHOTS[n].view(W, self.H, p, *cinema.move(SHOTS[n], i, self.again[i], e - s, W, self.H))
+        else: w, h, a, b, lean = self.place_view(i); im = SHOTS[n].view(w, h, p, a, b, lean, behind)
+        if self.tall and im.shape[0] < self.H: out = self.under[n].copy(); h = im.shape[0]; out[:h] = (out[:h] * (1 - self.edge) + im * self.edge).astype(np.uint8); return out
+        return im if W else cinema.vignette(im, .55 if self.tall else .30)
+    def ground(self, t, now, behind=None):
+        """Full screen: the picture, or the map for a place without a usable photo."""
+        if self.slides: return self.picture(t, now, behind=behind)
+        im = cinema.themap(self.W, self.H, COUNTRY, C, S['coords'], t, 1, ACCENT, SHORT, '', '', OTHERS, (.5, .30) if self.tall else (.72, .46), hold=True)
+        return behind(im) if behind else im
 
-    def clip_frames(self, m, n):
-        """Uploaded clip -> cropped frames on disk (its own sound is not used). Phone HDR is converted to normal colour."""
-        self._tmp = getattr(self, '_tmp', []); td = tempfile.TemporaryDirectory(); self._tmp.append(td)
-        w, h = px(self.W), px(self.H); one = td.name + '/one.png'
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f"{m['from']:.3f}", '-i', str(m['path']), '-frames:v', '1', one], capture_output=True)
-        if self.vert and os.path.exists(one):
-            im = Image.open(one).convert('RGB')
-            if im.width / im.height > 0.72: h = px(PANEL); self.panel(n, im)
-        vf = ('zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,' if m['hdr'] else '') + \
-             f'fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},scale=out_color_matrix=bt601:out_range=pc,format=yuvj420p'      # what a JPEG means by its colours
-        r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f"{m['from']:.3f}", '-i', str(m['path']), '-t', str(m['clip']), '-an', '-vf', vf, '-q:v', '2', td.name + '/%04d.jpg'],
-                           capture_output=True, text=True)
-        fr = sorted(Path(td.name).glob('*.jpg'))
-        if r.returncode or not fr: raise SystemExit(f"cannot read uploaded video {m['path'].name}: {r.stderr[-300:]}")
-        return fr
-
-    def map_bg(self):
-        """Background for spots without a usable photo: a large map with the spot's pin."""
-        W, H = self.W, self.H; Z = 1.12
-        bw, bh = int(W * Z), int(H * Z)
-        img = canvas(bw, bh, NAVY); d = SD(img)
-        if self.vert: x0, y0, mw = (bw - 600) / 2, 150 * Z, 600
-        else: x0, y0, mw = (W * (Z - 1) / 2) + 690, (H * (Z - 1) / 2) + 110, 540
-        kx = mw / (LON1 - LON0); ky = kx * C['aspect']
-        rings = [[(x0 + (lo - LON0) * kx, y0 + (LAT1 - la) * ky) for lo, la in r_] for r_ in geo]
-        for pts in rings: d.polygon(pts, fill=(255, 255, 255, 12))
-        others = [x['coords'] for x in data['spots'] if x['id'] != A.spot]
-        for la, lo in others:
-            x, y = x0 + (lo - LON0) * kx, y0 + (LAT1 - la) * ky
-            d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=ACCENT + (70,))
-        for pts in rings: d.line(pts + [pts[0]], fill=ACCENT + (255,), width=3)
-        la, lo = S['coords']; px, py = x0 + (lo - LON0) * kx, y0 + (LAT1 - la) * ky
-        for r, al in ((46, 30), (30, 60), (18, 110)): d.ellipse((px - r, py - r, px + r, py + r), fill=ACCENT + (al,))
-        d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=WHITE, outline=ACCENT, width=3)
+    # ----- the name -----
+    def place_title(self):
+        """Where the name goes: as large as fits, in the sky, a little of it hidden by the place; in front when there is no clean sky."""
+        W, H = self.W, self.H; tall = self.tall; mx = W * (.88 if tall else .84); top = 330 if tall else 214; big = 158 if tall else 196
+        if not self.slides: mx = 950 if not tall else mx
+        def fits(size):
+            f = lambda s: cinema.width(s, 'title', size, size * .03); w = NAME.split(); two = min(((max(f(' '.join(w[:k])), f(' '.join(w[k:]))), k) for k in range(1, len(w))), default=None)
+            return [x for x in ([NAME] if f(NAME) <= mx else None, [' '.join(w[:two[1]]), ' '.join(w[two[1]:])] if two and two[0] <= mx else None) if x]
+        i = next((i for i in range(len(self.slides)) if self.is_title(i)), None); n = self.slides[i][2] if i is not None else None
+        if n is not None and n in SHOTS and SHOTS[n].deep:
+            w, h, a, b, lean = self.place_view(i); A_ = [cv2.resize(SHOTS[n].cover(w, h, p, a, b, lean), (w // 4, h // 4), interpolation=cv2.INTER_AREA) / 255. for p in (.15, .95)]
+            for size in range(big, 71 if tall else 95, -8):
+                best = None
+                for ln in fits(size):
+                    for y, cx in ((y, cx) for y in range(top, int(h * .55), 16) for cx in ((.5, .36, .64) if not tall else (.5, .42, .58))):
+                        got = []; lw = max(cinema.width(PLACE_LINE, 'semi', 44), *(cinema.width(s_, 'title', size, size * .03) for s_ in ln)); x0, x1 = w * cx - lw / 2, w * cx + lw / 2
+                        if x0 < 60 or x1 > w - 60 or max(A1[(y - 130) // 4:y // 4, int(x0 / 4):int(x1 / 4)].mean() for A1 in A_) > .02: continue      # the small lines above the name stand in clear sky
+                        for A1 in A_:
+                            for j, s_ in enumerate(ln):
+                                ww = cinema.width(s_, 'title', size, size * .03); y0 = y + j * size * 1.05 + size * .28; box = A1[int(y0 / 4):int((y0 + size * .78) / 4), int((w * cx - ww / 2) / 4):int((w * cx + ww / 2) / 4)]
+                                got.append((box.mean(), max((c.mean() for c in np.array_split(box, max(3, len(s_)), 1)), default=1), box[:max(1, len(box) // 2)].mean()) if box.size else (1, 1, 1))
+                        if max(g[0] for g in got) <= .13 and max(g[1] for g in got) <= .42 and max(g[2] for g in got) <= .05:
+                            sc = max(g[0] for g in got) - y * 1e-5 - (len(ln) - 1) * .02 - (cx != .5) * .03
+                            if best is None or sc > best[0]: best = (sc, ln, y, cx)
+                if best:
+                    s_ = SHOTS[n].sky; lum = s_[int(s_.shape[0] * .1):int(s_.shape[0] * .4)].mean(); print('title:', 'tall' if tall else 'wide', 'behind the place, size', size, 'y', best[2], 'sky', round(lum))
+                    return dict(lines=best[1], size=size, y=best[2], behind=True, shadow=.35 if lum < 165 else .75, cx=W * best[3])
+        size = next((z for z in range(big - 20, 50, -6) if fits(z)), 56); ln = (fits(size) or [cinema.lines(NAME, 'title', size, mx)])[0]; print('title:', 'tall' if tall else 'wide', 'in front, size', size)
+        y = (H * .56 if not self.slides else cinema.PANEL * .62) if tall else H * .36 if not self.slides else H * .60 - size * len(ln) * .9
+        return dict(lines=ln, size=size, y=int(y), behind=False, shadow=1.0, cx=W / 2 if self.slides or tall else 560)
+    def title(self, img, t, t0):
+        q = self.named; z = q['size']; f = cinema.font(cinema.face(q['lines'][0], 'title'), z); n = 0
+        for j, s_ in enumerate(q['lines']):
+            x = q['cx'] - cinema.width(s_, 'title', z, z * .03) / 2
+            for i, c in enumerate(s_):
+                p = O((t - t0 - n * .035) / .7); n += 1
+                if c != ' ' and p > 0: write(img, c, x + f.getlength(s_[:i]) + i * z * .03, q['y'] + j * z * 1.05 + z * .36 * (1 - p) - 2.2 * (t - t0), 'title', z, min(1, p * 1.4), shadow=q['shadow'])
         return img
 
-    def slide(self):
-        return next((i for i, s in enumerate(self.slides) if self.now < s[1]), len(self.slides) - 1)
-
-    def kb(self, p):
-        """The picture for this moment, slowly moving; pictures fade into each other. Map if there are none."""
-        W, H = self.W, self.H
+    # ----- screens -----
+    def corner(self, img, now):
+        logo_at(img, 42 if not self.tall else 46, self.W - 48, 44 if not self.tall else 60, .9, 'r')
         if self.slides:
-            i = self.slide(); img = self.picture(i); s, e, _ = self.slides[i]
-            nxt = self.slides[i + 1][0] if i + 1 < len(self.slides) else None
-            if nxt is not None and nxt - e < 0.05 and self.now > e - 0.7 and not any(abs(e - x) < 0.05 for x in self.starts):
-                q = (self.now - e + 0.7) / 0.7; img = Image.blend(self.picture(i, 0.05 * q * q), self.picture(i + 1), inout(q))   # leans in, then gives way
-            if PLACE == 'desert' and not sacred and not NATURAL: film.dust(img, W, H, self.now)
-            return img
-        if not self.slides:
-            if not hasattr(self, '_map'): self._map = self.map_bg()
-            im = self._map; z = 1.0 + 0.06 * p
-            cw, ch = px(W) / z, px(H) / z; cx, cy = im.width / 2, im.height / 2
-            return im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
-
-    def picture(self, i, lean=0.0):
-        W, H = self.W, self.H; s, e, idx = self.slides[i]
-        if idx in self.clips:
-            fr = self.clips[idx]; im = Image.open(fr[min(len(fr) - 1, max(0, int((self.now - s) * FPS)))]).convert('RGB')
-            if self.vert and im.height < px(H) - 2: out = self.under[idx].copy(); out.paste(im, (0, 0), self.edge); return out
-            if self.vert: im.paste(self.grad, (0, 0), self.gmask)
-            return im
-        im = self.photos[idx]; p = min(1, max(0, (self.now - s + 0.6) / (e - s + 0.6)))
-        if self.vert and idx in getattr(self, 'under', {}):
-            z = 1.0 + 0.05 * p + lean; ch = im.height / z; cw = px(W) / z
-            room = max(0, min(im.width - cw, px(90) * (e - s + 0.6)))      # glides across the place, at a calm speed
-            cx = im.width / 2 + room * (p - 0.5) * (1 if i % 2 == 0 else -1); cy = im.height / 2
-            cw = min(cw, im.width); cx = min(im.width - cw / 2, max(cw / 2, cx))
-            out = self.under[idx].copy()
-            out.paste(im.resize((px(W), px(PANEL)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)), (0, 0), self.edge)
-            return out
-        # the second time round a photo comes back as a closer shot, so it feels like a new one
-        z, hy = (1.32 - 0.12 * p, (-0.08, 0.06)[i // len(PH) // 2 % 2]) if i // len(PH) % 2 else ((1.02 + 0.12 * p) if i % 4 < 2 else (1.14 - 0.10 * p), 0)
-        z += lean                                      # camera moves take turns: in, in, pull back, rise
-        cw, ch = im.width / 1.18 / z * 1.0, im.height / 1.18 / z
-        dx = (0, 0.05, -0.05, 0)[i % 4] * im.width * (p - .5); hy += (-0.02, 0, 0, 0.05)[i % 4] * (0.5 - p)
-        cx, cy = im.width / 2 + dx, im.height / 2 + hy * im.height
-        im = im.resize((px(W), px(H)), Image.BICUBIC, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
-        if self.vert: im.paste(self.grad, (0, 0), self.gmask)
-        return im
-
-    def shade_bottom(self, img):
-        if not hasattr(self, '_sb'):
-            c = np.clip((np.arange(px(self.H)) / px(self.H) - 0.50) / 0.14, 0, 1) * 235
-            self._sb = Image.fromarray(np.repeat(c[:, None], px(self.W), 1).astype('uint8'))
-        img.paste(NAVY, (0, 0) + img.size, self._sb)
-
-    def shade(self, img):
-        if self.vert: return                           # done picture by picture, see picture()
-        img.paste(self.grad, (0, 0), self.gmask)
-
-    def minimap(self, img, a, t):
-        if a <= 0 or not self.slides or self.vert: return      # the tall video keeps its picture free
-        mw, mh, kx, ky = self.mini
-        layer = canvas(mw, mh, (0, 0, 0, 0), 'RGBA'); d = SD(layer)
-        d.rounded_rectangle((0, 0, mw - 1, mh - 1), 14, fill=NAVY + (int(225 * a),))
-        for r_ in geo: d.polygon([(6 + (lo - LON0) * kx, 6 + (LAT1 - la) * ky) for lo, la in r_], fill=(255, 255, 255, int(20 * a)), outline=ACCENT + (int(230 * a),))
-        la, lo = S['coords']; px, py = 6 + (lo - LON0) * kx, 6 + (LAT1 - la) * ky
-        ph = (t * 0.8) % 1; r = 6 + 10 * ph
-        d.ellipse((px - r, py - r, px + r, py + r), outline=ACCENT + (int(255 * a * (1 - ph)),), width=2)
-        d.ellipse((px - 6, py - 6, px + 6, py + 6), fill=WHITE + (int(255 * a),), outline=ACCENT + (int(255 * a),), width=2)
-        if self.vert: xy = (self.W - mw - 30, 90)
-        else: xy = (self.W - mw - 36, self.H - mh - 130)
-        img.paste(layer, P(xy), layer)
-
-    def credit(self, d, a=0.8):
-        if not self.slides: return
-        s = credit_line(PH[self.slides[self.slide()][2]])
-        if not s: return
-        f = AR(13) if OTHER.search(s) else F('Inter-Medium', 14)
-        xy, an = ((self.W - 24, self.H - 18), 'rd') if self.vert else ((self.W - 36, 70), 'ra')
-        w = d.textlength(s, font=f); y = xy[1] - 18 if self.vert else xy[1]
-        d.rounded_rectangle((xy[0] - w - 8, y - 3, xy[0] + 8, y + 20), 6, fill=(0, 0, 0, 120))
-        text(d, xy, s, f, WHITE, 0.95, an)
-
-    def corner_logo(self, img, a=0.9):
-        l = self.logo_s.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * a)))
-        img.paste(l, P((self.W - lw(l) - (30 if self.vert else 36), 30 if not self.vert else 36)), l)
-
-def label(d, L, y, s, a):
-    text(d, (L.LX, y), s, F('Inter-Bold', 18 if not L.vert else 20), ACCENT, a)
-    if a > 0: d.rectangle((L.LX, y - 14, L.LX + 64 * a, y - 11), fill=ACCENT + (int(255 * a),))
-
-def block(d, L, y, s, font, fill, a, maxw=None, lh=None):
-    lh = lh or int(font.size * 1.28)
-    for ln in wrap(d, s, font, maxw or L.MAXW):
-        text(d, (L.LX, y), ln, font, fill, a); y += lh
-    return y
-
-def sc_intro(L, t, dur, m):
-    img = L.kb(t / max(dur, 1)); L.shade(img)
-    fl = t - ((m[-1] - 0.15) if len(m) > 1 else 99)
-    if 0 <= fl < 0.45 and not sacred and not NATURAL: img = Image.blend(img, Image.new('RGB', img.size, (255, 244, 222)), 0.20 * (1 - fl / 0.45) ** 2)   # the light lifts as the name lands
-    d = SD(img); a = ease((t - 0.3) / 0.8)
-    reg = REGIONS.get(S.get('region'), {}).get('name', '')
-    chip(d, L.LX, L.TOP + 20 * (1 - a), (S.get('city') or reg).upper()[:40] + ('  ·  ' + reg.upper() if S.get('city') and reg and S.get('city') not in reg else ''),
-         F('Inter-Bold', 16 if not L.vert else 18), a)
-    # the name lands with the "This is ..." line (last intro sentence); the tagline (spoken first) shows before it
-    tn = (m[-1] - 0.15) if len(m) > 1 else 0.6
-    b = ease((t - tn) / 0.7)
-    fs = 80 if not L.vert else 66
-    while fs > 40 and len(wrap(d, S['name'], F('InterDisplay-Black', fs), L.MAXW)) > 2: fs -= 6
-    y = block(d, L, L.TOP + 60 + int(24 * (1 - b)), S['name'], F('InterDisplay-Black', fs), WHITE, b)
-    c = ease((t - tn - 0.5) / 0.8)
-    if S.get('nativeName'): text(d, (L.LX, y + 6), S['nativeName'], AR(32), ACCENT, c); y += 56
-    # before the name: the tagline as a big hook line where the name will be, then it gives way to the name
-    hk = ease((t - 0.3) / 0.6) * (1 - ease((t - tn + 0.35) / 0.35)) if len(m) > 1 else 0
-    if hk > 0 and S.get('tagline'):
-        block(d, L, L.TOP + 60 - int(10 * (1 - hk)), S['tagline'], F('InterDisplay-Bold', 48 if not L.vert else 42), WHITE, hk, lh=60 if not L.vert else 54)
-    if L.vert: L.credit(d); L.corner_logo(img); return img      # the picture stays the main thing
-    y = block(d, L, y + 10, S.get('tagline', ''), F('Inter-Medium', 26 if not L.vert else 28), WHITE, ease((t - tn - 0.4) / 0.8) if len(m) > 1 else ease((t - 1.6) / 0.8))
-    x = L.LX
-    for cid in (S.get('categories') or [])[:3]:
-        lab = CATS.get(cid, {}).get('label', cid)
-        k = ease((t - tn - 1.0) / 0.6)
-        x += chip(d, x, y + 18, lab, F('Inter-SemiBold', 16), k, bg=(255, 255, 255), fg=NAVY) + 10
-    L.minimap(img, ease((t - tn - 0.6) / 0.8), t); L.credit(d); L.corner_logo(img)
-    return img
-
-def cards(d, L, y, items, t, start, step=0.5):
-    for i, it in enumerate(items):
-        k = ease((t - start - i * step) / 0.6)
-        if k <= 0: continue
-        f = F('Inter-SemiBold', 22 if not L.vert else 24)
-        lines = wrap(d, it, f, L.MAXW - 48)
-        h = 20 + len(lines) * 30
-        x = L.LX + 30 * (1 - k)
-        d.rounded_rectangle((x, y, x + L.MAXW, y + h), 14, fill=NAVY + (int(200 * k),))
-        d.rectangle((x, y + 12, x + 5, y + h - 12), fill=ACCENT + (int(255 * k),))
-        for j, ln in enumerate(lines): text(d, (x + 24, y + 10 + j * 30), ln, f, WHITE, k)
-        y += h + 12
-    return y
-
-def sc_history(L, t, dur, m, part=0, lab=None):
-    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
-    a = ease((t - 0.2) / 0.6)
-    label(d, L, L.TOP, lab or ('HISTORY' if S.get('history') else 'ABOUT'), a)
-    y = block(d, L, L.TOP + 32, SHORT, F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a)
-    allh = S.get('highlights') or []
-    hl = allh[(part * 4) % max(len(allh), 1):][:4] if allh else []
-    if 'see' in TEXT: hl = []      # the highlights have a scene of their own
-    if not L.film.get('dates', {}).get(L.key): cards(d, L, y + 18, hl, t, 1.2, step=max(0.6, (dur - 3) / max(len(hl), 1) * 0.5))
-    every = [x for v_ in L.film.get('dates', {}).values() for x in v_]; before = []
-    for k_, v_ in L.film.get('dates', {}).items():
-        if k_ == L.key: break
-        before += [x[3] for x in v_]
-    for a0, a1, lab_, val in L.film.get('dates', {}).get(L.key, []):
-        if t < a0: break
-        before.append(val)
-        if t < a1 + 0.35: film.draw_date(d, L, y + 14, lab_, ease((t - a0) / 0.55), max(0, (t - a1) / 0.35), before, [x[3] for x in every], val)
-    L.credit(d); L.corner_logo(img)
-    return img
-
-def sc_see(L, t, dur, m):
-    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
-    a = ease((t - 0.2) / 0.6)
-    label(d, L, L.TOP, SHORT.upper()[:44], a)
-    y = block(d, L, L.TOP + 32, "Don't miss", F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a) + 18
-    for i, s_ in enumerate(TEXT['see'][1:]): y = cards(d, L, y, [clause(s_)], t, m[min(i + 1, len(m) - 1)] - 0.1)
-    L.credit(d); L.corner_logo(img)
-    return img
-
-ROW = [('Opening hours', 'OPENING HOURS'), ('Tickets', 'TICKETS'), ('How to book', 'HOW TO BOOK'), ('How to visit', 'HOW TO VISIT'), ('Access', 'ACCESS'), ('Please note', 'PLEASE NOTE'), ('Best time to visit', 'BEST TIME'),
-       ('Time needed', 'TIME NEEDED'), ('What to wear', 'WHAT TO WEAR'), ('By road', 'BY ROAD'), ('Nearest airport', 'NEAREST AIRPORT'), ('Bus, train and taxi', 'BUS, TRAIN AND TAXI'), ('Useful tip', 'TIPS'), ('Nearby', 'NEARBY')]
-def rows(d, L, y0, key, t, m, skip=0):
-    """One card per spoken sentence, landing as it is said. When the screen is full, the page turns."""
-    f = F('Inter-SemiBold', 23 if not L.vert else 26); bottom = L.H - (156 if not L.vert else 190); pages, y = [[]], y0
-    for i, s_ in list(enumerate(TEXT.get(key) or []))[skip:]:
-        lab, val = next(((b, s_[len(a) + 2:]) for a, b in ROW if s_.startswith(a + ': ')), (None, s_))
-        lines = wrap(d, clause(val)[:1].upper() + clause(val)[1:], f, L.MAXW - 50)[:5]; h = (42 if lab else 20) + 30 * len(lines)
-        if y + h > bottom and pages[-1]: pages.append([]); y = y0
-        pages[-1].append((i, lab, lines, y, h)); y += h + 12
-    at = lambda i: (m[i] if i < len(m) else m[-1] + 1.5 * (i - len(m) + 1)) - 0.1
-    for n, pg in enumerate(pages):
-        if not pg: continue
-        off = ease((t - at(pages[n + 1][0][0]) + 0.35) / 0.35) if n + 1 < len(pages) else 0
-        for i, lab, lines, y, h in pg:
-            k = ease((t - at(i)) / 0.6) * (1 - off)
-            if k <= 0: continue
-            x = L.LX + 40 * (1 - ease((t - at(i)) / 0.6))
-            d.rounded_rectangle((x, y, x + L.MAXW, y + h), 14, fill=NAVY + (int(215 * k),)); d.rectangle((x, y + 12, x + 5, y + h - 12), fill=ACCENT + (int(255 * k),))
-            if lab: text(d, (x + 26, y + 11), lab, F('Inter-Bold', 15), ACCENT, k)
-            for j, ln in enumerate(lines): text(d, (x + 26, y + (33 if lab else 10) + j * 30), ln, f, WHITE, k)
-
-def sc_rows(key, small, big, still=True):
-    def f(L, t, dur, m):
-        if still: img = L.blur.copy() if L.blur else canvas(L.W, L.H, NAVY)
-        else: img = L.kb(t / max(dur, 1)); L.shade(img)
-        d = SD(img); a = ease((t - 0.1) / 0.6); top = int(L.H * 0.16) if L.vert else 74
-        text(d, (L.LX, top), small, F('Inter-Bold', 19), ACCENT, a); text(d, (L.LX, top + 26), big, F('InterDisplay-Black', 54), WHITE, a)
-        rows(d, L, top + 104, key, t, m, 1 if key == 'see' else 0)
-        if not still: L.credit(d)
-        L.corner_logo(img); return img
-    return f
-
-def sc_next(L, t, dur, m):
-    img = L.blur.copy() if L.blur else canvas(L.W, L.H, NAVY); d = SD(img)
-    a = ease((t - 0.1) / 0.6)
-    y = int(L.H * 0.16) if L.vert else 100
-    text(d, (L.LX, y), 'BEFORE YOU GO', F('Inter-Bold', 20), ACCENT, a)
-    y = block(d, L, y + 30, 'One more thing', F('InterDisplay-Black', 56 if L.vert else 60), WHITE, a) + 24
-    for i, s_ in enumerate(TEXT['next']): y = cards(d, L, y, [clause(re.sub(r'^A useful tip\. ', 'Tip: ', s_))], t, m[min(i, len(m) - 1)] - 0.1)
-    L.corner_logo(img)
-    return img
-
-def sc_short(L, t, dur, m):
-    """The spoken words are in the subtitles, so only a small heading is added and the place itself stays in view."""
-    tx = TEXT.get('short') or []
-    img = L.kb(t / max(dur, 1)); d = SD(img)
-    know = len(tx) > 1 and tx[0] == KNOW; sw = m[2] - 0.35 if know and len(m) > 2 else 0      # then the place's name takes over
-    if know: label(d, L, L.TOP + 20, 'ONE THING TO KNOW FIRST', ease((t - 0.2) / 0.6) * (1 - ease((t - sw) / 0.3) if sw else 1))
-    if not know or (sw and t > sw + 0.3): label(d, L, L.TOP + 20, SHORT.upper()[:44], ease((t - sw - 0.3) / 0.5))
-    L.credit(d); L.corner_logo(img)
-    return img
-
-def sc_cta(L, t, dur, m):
-    img = canvas(L.W, L.H, NAVY); d = SD(img)
-    k = ease((t - 0.1) / 0.7)
-    l = L.logo_b.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * k)))
-    cy = L.H // 2
-    img.paste(l, P((L.W / 2 - lw(l) / 2, cy - 210 + 20 * (1 - k))), l); d = SD(img)
-    b = ease((t - 0.5) / 0.6)
-    text(d, (L.W / 2, cy - 40), 'Watch the full story', F('InterDisplay-Bold', 54 if L.vert else 50), WHITE, b, 'mm')
-    text(d, (L.W / 2, cy + 22), 'on our channel', F('InterDisplay-Bold', 54 if L.vert else 50), ACCENT, b, 'mm')
-    c = ease((t - 1.1) / 0.6); f = F('Inter-Bold', 26); s_ = '@gospotguide  ·  YouTube  ·  Facebook  ·  TikTok'
-    w = d.textlength(s_, font=f) + 60
-    d.rounded_rectangle((L.W / 2 - w / 2, cy + 90, L.W / 2 + w / 2, cy + 148), 29, fill=FLAG + (int(255 * c),))
-    text(d, (L.W / 2, cy + 119), s_, f, WHITE, c, 'mm')
-    text(d, (L.W / 2, cy + 200), 'gospotguide.com', F('Inter-Medium', 26), MUTED, ease((t - 1.6) / 0.6), 'mm')
-    return img
-
-def sc_today(L, t, dur, m):
-    img = L.kb(t / max(dur, 1)); L.shade(img); d = SD(img)
-    a = ease((t - 0.2) / 0.6)
-    label(d, L, L.TOP, 'TODAY', a)
-    y = block(d, L, L.TOP + 32, 'The site today', F('InterDisplay-Black', 52 if not L.vert else 56), WHITE, a)
-    items = []
-    if S.get('status') == 'closed': items.append('Currently closed to visitors')
-    if S.get('status') == 'check': items.append('Access not confirmed: check before you go')
-    hrs = S.get('hours') or {}
-    if hrs.get('summary') and S.get('status') != 'closed': items.append('Hours: ' + hrs['summary'])
-    if hrs.get('note'): items.append(hrs['note'])
-    if S.get('approx'): items.append('Map location is approximate')
-    cards(d, L, y + 18, items[:3], t, 0.8, step=1.2)
-    L.minimap(img, ease((t - 0.6) / 0.8), t); L.credit(d); L.corner_logo(img)
-    return img
-
-def sc_visit(L, t, dur, m):
-    img = L.blur.copy() if L.blur else canvas(L.W, L.H, NAVY); d = SD(img)
-    a = ease((t - 0.1) / 0.6)
-    top = int(L.H * 0.16) if L.vert else 100
-    text(d, (L.LX, top), 'PLAN YOUR VISIT', F('Inter-Bold', 20), ACCENT, a)
-    text(d, (L.LX, top + 30), 'Visiting tips', F('InterDisplay-Black', 56 if L.vert else 60), WHITE, a)
-    tk = S.get('tickets') or {}; gt = S.get('gettingThere') or {}
-    rows = [('TICKETS', tk.get('price')), ('BEST TIME', S.get('bestTime') and S['bestTime'] + (f"  ·  plan {S['duration']}" if S.get('duration') else '')),
-            ('GETTING THERE', gt.get('road') and sentences(gt['road'])[0]), ('NEAREST AIRPORT', gt.get('airport')), ('DRESS', S.get('dress'))]
-    rows = [(k, v) for k, v in rows if v][:4 if not L.vert else 5]
-    y = top + 120; n = len(rows) or 1
-    for i, (lab, val) in enumerate(rows):
-        k = ease((t - (m[i] - 0.1 if i < len(m) else m[-1] + 1.5 * (i - len(m) + 1))) / 0.6)
-        f = F('Inter-SemiBold', 24 if not L.vert else 26)
-        lines = wrap(d, val, f, L.MAXW - 50)[:2]
-        h = 44 + 32 * len(lines)
-        if k > 0:
-            xo = 40 * (1 - k)
-            d.rounded_rectangle((L.LX + xo, y, L.LX + L.MAXW + xo, y + h), 16, fill=NAVY + (int(205 * k),))
-            d.rectangle((L.LX + xo, y + 14, L.LX + 6 + xo, y + h - 14), fill=ACCENT + (int(255 * k),))
-            text(d, (L.LX + 28 + xo, y + 12), lab, F('Inter-Bold', 15), ACCENT, k)
-            for j, ln in enumerate(lines): text(d, (L.LX + 28 + xo, y + 36 + j * 32), ln, f, WHITE, k)
-        y += h + 14
-    L.corner_logo(img)
-    return img
-
-def sc_end(L, t, dur, m):
-    img = canvas(L.W, L.H, NAVY); d = SD(img)
-    k = ease((t - 0.2) / 0.8)
-    top = int(L.H * 0.12) if L.vert else 70
-    l = L.logo_b.copy(); l.putalpha(l.getchannel('A').point(lambda v: int(v * k))); img.paste(l, P((L.LX, top + 20 * (1 - k))), l)
-    text(d, (L.LX, top + 100), 'gospotguide.com', F('InterDisplay-Bold', 54), ACCENT, k)
-    y = block(d, L, top + 172, f'/{COUNTRY}/{A.spot}/', F('Inter-Medium', 24), MUTED, k)
-    y = block(d, L, y + 14, '@gospotguide', F('Inter-Bold', 26), WHITE, k)
-    y = block(d, L, y, 'YouTube  ·  Facebook  ·  TikTok', F('Inter-Medium', 24), WHITE, k)
-    a = ease((t - 0.8) / 0.6)
-    y += 30
-    sx, mw = (L.LX, L.MAXW) if L.vert else (640, L.W - 640 - 60)   # wide: sources in a column on the right
-    if not L.vert: y = 76
-    text(d, (sx, y), 'SOURCES', F('Inter-Bold', 20), ACCENT, a); y += 36
-    src = ['GoSpotGuide: ' + S['name'] + ' page']
-    src += history_sources()[:6] or (['Wikipedia'] if S.get('wiki') else [])
-    for ln in ((S.get('tickets') or {}).get('links') or [])[:2]: src.append(ln.get('label', ''))
-    src += sorted({credit_line(p) for p in USED} - {''})[:5]
-    if any(is_sharealike(p) for p in USED): src.append('Includes CC BY-SA photos (cropped); this video is shared under CC BY-SA 4.0')
-    src.append('Map: Natural Earth (public domain)')
-    src.append('Voice: ' + VOICE_NOTE + '  ·  Music & sound: original, made by GoSpotGuide')
-    for i, s_ in enumerate(src[:12]):
-        kk = ease((t - 1.0 - i * 0.25) / 0.5)
-        f = AR(16) if OTHER.search(s_) else F('Inter-Regular', 18)
-        for ln in wrap(d, s_, f, mw): text(d, (sx, y), ln, f, WHITE if i == 0 else MUTED, kk); y += 24
-        y += 8
-    return img
-
-FN = {'intro': sc_intro, 'history': sc_history, 'today': sc_today, 'visit': sc_visit, 'see': sc_see, 'next': sc_next, 'end': sc_end, 'short': sc_short, 'cta': sc_cta}
-FN.update(see=sc_rows('see', SHORT.upper()[:44], "Don't miss", False), today=sc_rows('today', 'BEFORE YOU GO', 'Opening hours' if not S.get('status') else 'The site today', False),
-          visit=sc_rows('visit', 'PLAN YOUR VISIT', 'Tickets and tips'), go=sc_rows('go', 'PLAN YOUR VISIT', 'Getting there'), next=sc_rows('next', 'BEFORE YOU GO', 'Tips and nearby'),
-          faith=lambda L, t, dur, m: sc_history(L, t, dur, m, 0, FAITH.upper()))
-for _i in range(2, 60): FN[f'history{_i}'] = (lambda i: lambda L, t, dur, m: sc_history(L, t, dur, m, i - 1))(_i)
-
-OTHERS = [x['coords'] for x in data['spots'] if x['id'] != A.spot and x.get('coords')]
-def where_lines():
-    reg = REGIONS.get(S.get('region'), {}).get('name', ''); city = S.get('city') or reg
-    big = re.sub(r'\s*\([^)]*\)', '', city); big = big[:1].upper() + big[1:]
-    la, lo = S['coords']; small = 'Map location is approximate' if S.get('approx') else f'{abs(la):.2f}° N   {abs(lo):.2f}° E'
-    return ('WHERE IT LIES', big, f"{reg}, {C['name']}" if reg and reg not in big else C['name'], small)
-
-def bites(subs, most=72):
-    """Tall video: a long sentence is shown a few words at a time, so it never covers the picture."""
-    out = []
-    for s, e, tx in subs:
-        words = tx.split(); n = max(1, math.ceil(len(tx) / most)); goal = len(tx) / n; parts, cur = [], []
-        for w in words:
-            cur.append(w)
-            if len(parts) < n - 1 and len(' '.join(cur)) >= goal - 3: parts.append(cur); cur = []
-        if cur: parts.append(cur)
-        tot = sum(len(w) + 2 for w in words) or 1; at = s
-        for i, p in enumerate(parts):
-            to = at + (e - s) * sum(len(w) + 2 for w in p) / tot
-            out.append((at, to if i == len(parts) - 1 else to - 0.4, ' '.join(p))); at = to
-    return out
-
-def make_frame(L, P):
-    scenes, subs, _a, TOTAL = P; subs = bites(subs) if L.vert else subs; fly = L.film.get('fly')
-    L.starts = {sc[1] for sc in scenes[1:] if film.transition_to(sc[0], sacred) in ('sand', 'sweep', 'dip')}
-    def scene_at(t):
-        for i, sc in enumerate(scenes):
-            if sc[1] <= t < sc[2]: return i
-        return len(scenes) - 1
-    def draw(i, t, now):
-        """Scene i at its own time t; now = the moment of the film (which picture is up)."""
-        k, s, e, m = scenes[i]; L.now = now; L.key = k
+            s = credit_line(PH[self.slides[self.slide(now)][2]])
+            if s: write(img, s, self.W - 48, 100 if not self.tall else 120, 'text', 23 if not self.tall else 26, .95, anchor='r', shadow=1.0)
+    def chapter(self, img, s, t, sec=3.4):
+        a = O((t - .25) / .5) * (1 - lin(t, sec - .4, sec))
+        if a > 0: write(img, s, 96 - 24 * (1 - a), 84, 'title', 84, a, shadow=1.0)
+    def date(self, img, key, t):
+        L = self.film['dates']; every = sorted({x[3] for v in L.values() for x in v}); before = []
+        for k, v in L.items():
+            if k == key: break
+            before += [x[3] for x in v]
+        for a0, a1, lab, val in L.get(key, []):
+            if t < a0: break
+            before.append(val); a = O((t - a0) / .5) * (1 - lin(t, a1, a1 + .3))
+            if a <= 0: continue
+            x, y, z = (64, 1010, 128) if self.tall else (96, self.H - 420, 150)
+            while cinema.width(lab, 'title', z) > (930 if self.tall else 1100): z -= 6
+            write(img, lab, x, y + 26 * (1 - O((t - a0) / .5)), 'title', z, a, shadow=1.0); y += int(z * 1.32)
+            if len(every) < 2: continue
+            w = 640; X = lambda v: int(x + 8 + w * every.index(v) / (len(every) - 1)); ov = img.copy()
+            cv2.line(ov, (x + 8, y), (x + 8 + w, y), cinema.WHITE, 2, cv2.LINE_AA)
+            for v in every: cv2.circle(ov, (X(v), y), 7, ACCENT if v in before else (170, 174, 180), -1, cv2.LINE_AA)
+            cv2.circle(ov, (X(val), y), 12, cinema.WHITE, -1, cv2.LINE_AA); cv2.circle(ov, (X(val), y), 7, ACCENT, -1, cv2.LINE_AA); cv2.addWeighted(ov, a, img, 1 - a, 0, img)
+    def paginate(self, key):
+        """The sentences of a practical screen, laid out; when the screen is full, the page turns."""
+        pages, y = [[]], 262
+        for i, s_ in enumerate(TEXT.get(key) or []):
+            lab, val = next(((b, s_[len(a) + 2:]) for a, b in ROW if s_.startswith(a + ': ')), (None, s_)); val = clause(val); ln = cinema.lines(val[:1].upper() + val[1:], 'text', 44, EDGE - 96 - 60)
+            h = (46 if lab else 0) + 57 * len(ln) + 32
+            if y + h > self.H - 50 and pages[-1]: pages.append([]); y = 262
+            pages[-1].append((i, lab, ln, y)); y += h
+        return pages
+    def rows(self, img, key, t, m):
+        small, big = ROWS[key]; a = O((t - .1) / .5); write(img, small, 98, 84, 'semi', 32, a, ACCENT, shadow=0); write(img, big, 94, 122, 'title', 82, a, shadow=0)
+        at = lambda i: (m[i] if i < len(m) else m[-1] + 1.5 * (i - len(m) + 1)) - .1; pages = self.pages[key]
+        for n, pg in enumerate(pages):
+            if not pg: continue
+            off = lin(t, at(pages[n + 1][0][0]) - .35, at(pages[n + 1][0][0]) - .05) if n + 1 < len(pages) else 0
+            for i, lab, ln, y in pg:
+                k = O((t - at(i)) / .5) * (1 - off); y0 = y + 16 * (1 - O((t - at(i)) / .5))
+                if k <= 0: continue
+                now = 1 - .38 * E((t - at(i + 1)) / .5) if i + 1 < len(TEXT[key]) else 1
+                if lab: write(img, lab, 98, y0, 'bold', 30, k * now, ACCENT, shadow=0); y0 += 44
+                for l in ln: write(img, l, 98, y0, 'text', 44, k * now, shadow=0); y0 += 57
+    def see(self, img, t, m):
+        tx = TEXT['see']
+        if t < (m[1] if len(m) > 1 else 99): self.chapter(img, "Don't miss", t, min(3.4, m[1] - .1 if len(m) > 1 else 3.4))
+        i = max((j for j in range(1, len(m)) if t >= m[j] - .1), default=0)
+        if not i: return
+        a = O((t - m[i] + .1) / .45) * (1 - (lin(t, m[i + 1] - .35, m[i + 1] - .12) if i + 1 < len(m) else 0)); z = 72; ln = cinema.lines(clause(tx[i]), 'title', z, 1500)
+        while len(ln) > 3 and z > 46: z -= 6; ln = cinema.lines(clause(tx[i]), 'title', z, 1600)
+        y = self.H - 92 - int(z * 1.24) * len(ln)
+        for l in ln: write(img, l, 96, y + 18 * (1 - O((t - m[i] + .1) / .45)), 'title', z, a, shadow=1.0); y += int(z * 1.24)
+    def still(self, t, k):
+        """The name's picture once more, held back, under the end card."""
+        if not self.slides: return cinema.dim(self.ground(t, t), k)
+        n = TITLE
+        if n in self.clips: im = cv2.cvtColor(cv2.imread(str(self.clips[n][-1])), cv2.COLOR_BGR2RGB)
+        else: h = cinema.PANEL if self.tall and n not in self.upright else self.H; im = SHOTS[n].view(self.W, h, lin(t, 0, 16), (.5, .52, 1.14), (.5, .50, 1.03))
+        if im.shape[0] < self.H: out = self.under[n].copy(); h = im.shape[0]; out[:h] = (out[:h] * (1 - self.edge) + im * self.edge).astype(np.uint8); im = out
+        return cinema.dim(cinema.vignette(im), k)
+    def end(self, t):
+        img = self.still(t, .34); k = O((t - .2) / .7); x = 96; logo_at(img, 84, x, 96 + int(24 * (1 - k)), k); y = 250; z = 92
+        while len(cinema.lines(NAME, 'title', z, 780)) > 2: z -= 6
+        for l in cinema.lines(NAME, 'title', z, 780): write(img, l, x - 3, y, 'title', z, k); y += int(z * 1.12)
+        a = O((t - .7) / .6); y += 26; write(img, 'Map and full story:', x, y, 'text', 40, a); write(img, 'GoSpotGuide.com', x, y + 52, 'bold', 52, a, ACCENT)
+        write(img, 'Check official sources before you go.', x, y + 140, 'text', 32, a, cinema.SOFT); write(img, '@gospotguide on YouTube, Facebook and TikTok', x, y + 188, 'text', 32, a, cinema.SOFT)
+        src = ['GoSpotGuide: ' + S['name'] + ' page'] + (history_sources()[:6] or (['Wikipedia'] if S.get('wiki') else [])) + [l_.get('label', '') for l_ in ((S.get('tickets') or {}).get('links') or [])[:2]]
+        src += sorted({credit_line(p) for p in USED} - {''})[:5]
+        if any(is_sharealike(p) for p in USED): src.append('Includes CC BY-SA photos (cropped, colours adjusted); this video is shared under CC BY-SA 4.0')
+        elif any(credit_line(p) for p in USED): src.append('Photos cropped, colours adjusted')
+        src += ['Map: Natural Earth (public domain)', 'Voice: ' + VOICE_NOTE + '. Music and sound: original, made by GoSpotGuide']; x = 1010; y = 96
+        write(img, 'Sources', x, y, 'title', 48, a); y += 84; z = 26
+        while sum(len(cinema.lines(s_, 'text', z, 820)) * z * 1.32 + 12 for s_ in src) > self.H - y - 50 and z > 17: z -= 1
+        for i, s_ in enumerate(src):
+            for l in cinema.lines(s_, 'text', z, 820): write(img, l, x, y, 'text', z, O((t - 1.0 - i * .12) / .5), cinema.WHITE if i == 0 else cinema.SOFT); y += int(z * 1.32)
+            y += 12
+        return img
+    def cta(self, t):
+        img = self.still(t, .62); W = self.W; k = O((t - .1) / .6); logo_at(img, 104, W / 2, 330 + int(24 * (1 - k)), k, 'c'); y = 560; z = 104
+        while len(cinema.lines(NAME, 'title', z, 940)) > 2: z -= 6
+        for l in cinema.lines(NAME, 'title', z, 940): write(img, l, W / 2, y, 'title', z, k, anchor='c', shadow=1.0); y += int(z * 1.12)
+        a = O((t - .45) / .6); write(img, 'Watch the full story', W / 2, 1330, 'semi', 64, a, anchor='c'); write(img, 'on our channel', W / 2, 1410, 'semi', 64, a, anchor='c')
+        b = O((t - .9) / .6); write(img, '@gospotguide', W / 2, 1520, 'bold', 56, b, ACCENT, 'c'); write(img, 'YouTube, Facebook and TikTok', W / 2, 1600, 'text', 40, b, cinema.SOFT, 'c'); return img
+    def scene(self, now): return next((i for i, sc in enumerate(self.scenes) if sc[1] <= now < sc[2]), len(self.scenes) - 1)
+    def view(self, t, now):
+        """The screen that belongs to the moment `now`, as it looks at time t (they differ only while two screens melt together)."""
+        i = self.scene(now); key, s, e, m = self.scenes[i]; u = t - s; fly = self.film['fly']
         if fly and fly[0] <= now < fly[1]:
-            u = now - fly[0]; span = fly[1] - fly[0]
-            im = film.map_flight(L, u, min(2.8, span * 0.62), geo, C, S['coords'], OTHERS, where_lines())
-            L.corner_logo(im)
-            edge = min(1, (fly[1] - now) / 0.6) if fly[1] < e - 0.05 else 1        # in and out inside a scene: a dissolve
-            if fly[0] > s + 0.05: edge = min(edge, u / 0.5)
-            if edge >= 1: return im
-            return Image.blend(FN.get(k, sc_today)(L, t, e - s, m), im, inout(edge))
-        return FN.get(k, sc_today)(L, t, e - s, m)
-    def fr(t, subs_on=True):
-        i = scene_at(t); k, s, e, m = scenes[i]
-        img = draw(i, min(t - s, e - s), t)
-        if i + 1 < len(scenes):
-            nk, ns, ne, nm = scenes[i + 1]; how = film.transition_to(nk, sacred); xf = film.XF[how]
-            if t > e - xf: img = film.blend(how, img, draw(i + 1, 0, t if how == 'soft' and not (fly and abs(ns - fly[0]) < 0.05) else ns), (t - (e - xf)) / xf)
-        if t < 0.5: img = Image.blend(Image.new('RGB', img.size), img, t / 0.5)
-        if t > TOTAL - 1.0: img = Image.blend(img, Image.new('RGB', img.size), min(1, (t - (TOTAL - 1.0)) / 1.0))
-        if subs_on and k not in ('intro', 'cta'):   # these scenes already show their words on screen
-            if L.vert: draw_sub(img, t, subs, font_size=33, maxw=610, center_y=1096 if fly and fly[0] - 0.3 <= t < fly[1] else SUB_Y)
-            else: draw_sub(img, t, subs)
-        return img
-    return fr
+            span = fly[1] - fly[0]; img = cinema.themap(self.W, self.H, COUNTRY, C, S['coords'], t - fly[0], min(3.0, span * .62), ACCENT, NAME, PLACE_LINE, 'Map location is approximate' if S.get('approx') else '', OTHERS, (.50, .36) if self.tall else (.46, .44))
+            logo_at(img, 42 if not self.tall else 46, self.W - 48, 44 if not self.tall else 60, .9, 'r'); return cinema.vignette(img) if not self.tall else img
+        if key == 'end' and not self.tall: return self.end(u)
+        if key == 'cta' or key == 'end': return self.cta(u)
+        if key in ROWS and key in TEXT and not self.tall:
+            if self.slides: img = self.back.copy(); img[:, EDGE:] = self.picture(t, now, self.W - EDGE)
+            else: img = self.ground(t, now)
+            self.rows(img, key, u, m); self.corner(img, now); return img
+        if key == 'intro':
+            t0 = s + m[-1] - .15 if len(m) > 1 else s + .3; named = now >= t0 - .13
+            img = self.ground(t, now, (lambda b: self.title(b, t, t0)) if named and self.named['behind'] else None)
+            if named:
+                if not self.named['behind']: img = self.title(cinema.dim(img, 1 - .42 * E((t - t0 + .1) / .8)) if self.slides else img, t, t0)      # no clean sky: the picture steps back a little for the name
+                a = O((t - t0 - .55) / .5); y = self.named['y']; write(img, PLACE_LINE, self.named['cx'], y - (62 if self.tall else 58), 'semi', 44, a, anchor='c', shadow=1.0)
+                if NATIVE: write(img, NATIVE, self.named['cx'], y - (136 if self.tall else 124), 'text', 46, a, anchor='c', shadow=1.0)
+            self.corner(img, now); return img
+        img = self.ground(t, now)
+        if key == 'see': self.see(img, u, m)
+        elif key == 'short':
+            tx = TEXT.get('short') or []
+            if len(tx) > 1 and tx[0] == KNOW: write(img, 'One thing to know first', self.W / 2, 1336, 'semi', 42, O((u - .2) / .5) * (1 - lin(u, m[2] - .5, m[2] - .2) if len(m) > 2 else 1), ACCENT, 'c', 1.0)
+        else:
+            if key == 'history': self.chapter(img, 'History' if S.get('history') else 'About', u)
+            if key == 'faith': self.chapter(img, FAITH, u)
+            self.date(img, key, u)
+        self.corner(img, now); return img
+    def frame(self, t):
+        j = next((x for x in self.joins if abs(t - x[0]) < x[1] / 2), None)
+        if not j: img = self.view(t, t)
+        else:
+            b, d, dip = j; q = lin(t, b - d / 2, b + d / 2)
+            if dip: img = cinema.dim(self.view(t, b - .01), 1 - E(q * 2)) if q < .5 else cinema.dim(self.view(max(t, b), b + .01), E(q * 2 - 1))
+            else: img = cv2.addWeighted(self.view(t, b - .01), 1 - E(q), self.view(t, b + .01), E(q), 0)
+        img = np.ascontiguousarray(img); self.caps.draw(img, t); return cinema.dim(img, E(lin(t, 0, .35)) * (1 - E(lin(t, self.total - .9, self.total - .05))))
 
-FORMATS = [('wide', (1280, 720)), ('short', (720, 1280))]
+FORMATS = [('wide', (1920, 1080)), ('short', (1080, 1920))]
 FORMATS = [f for f in FORMATS if A.format in (f[0], 'both')]
 if A.still:
     for name, size in FORMATS:
-        fr = make_frame(Layout(*size, SLIDES[name], FILM[name]), PLANS[name])
-        for ts in A.still: fr(ts).save(OUT / f'still_{ts:05.1f}_{name}.jpg', quality=80)
+        L = Layout(size, SLIDES[name], FILM[name], PLANS[name])
+        for ts in A.still: Image.fromarray(L.frame(ts)).save(OUT / f'still_{ts:05.1f}_{name}.jpg', quality=88)
     sys.exit()
 
 wavs = {}
 for name, (sc_, subs_, audio_, total_) in PLANS.items():
     fp = FILM[name]
-    wavs[name] = mix_audio(OUT, audio_, total_, sc_, cues=fp['cues'], place=PLACE, quiet=[fp['named']] if fp['named'] else [], calm=fp['calm'], sacred=sacred, name=f'mix-{name}.wav',
+    wavs[name] = mix_audio(OUT, audio_, total_, sc_, cues=fp['cues'], place=PLACE, quiet=[fp['named']] if fp['named'] else [], calm=fp['calm'], sacred=sacred, name=f'mix-{name}.wav', polish=True,
                            seed=S['id'], categories=S.get('categories'))
     write_srt(subs_, OUT / ('subtitles.srt' if name == 'wide' else 'subtitles-short.srt'))
 CREDITS = list(dict.fromkeys(' '.join(x for x in (credit_line(p), p.get('page'), licence_url(p.get('license'))) if x) for p in USED if credit_line(p)))
 scenes = (PLANS.get('wide') or PLANS['short'])[0]
 LAB = {'intro': 'Intro', 'history': 'History', 'today': 'The site today' if S.get('status') else 'Opening hours', 'see': "Don't miss", 'visit': 'Tickets and tips', 'go': 'Getting there', 'faith': FAITH, 'next': 'Tips and nearby places', 'end': 'Sources'}
 reg = REGIONS.get(S.get('region'), {}).get('name', '')
-SRC = ['GoSpotGuide (' + URL + ')'] + (history_sources() or (['Wikipedia'] if S.get('wiki') else [])) + [l.get('label', '') for l in ((S.get('tickets') or {}).get('links') or [])[:2]] + CREDITS
+SRC = ['GoSpotGuide (' + URL + ')'] + (history_sources() or (['Wikipedia'] if S.get('wiki') else [])) + [l.get('label', '') for l in ((S.get('tickets') or {}).get('links') or [])[:2]] + CREDITS + (['Photos are cropped and their colours adjusted'] if any(not is_owner(p) and credit_line(p) for p in USED) else [])
 yt = publish.spot(OUT, S, REGIONS, COUNTRY, URL, [(sc[1], LAB[sc[0]]) for sc in scenes if sc[0] in LAB], (PLANS.get('wide') or PLANS['short'])[3], SRC,
                   SA_NOTICE if any(is_sharealike(p) for p in USED) else '')
 print('title:', yt['title'], '| tags', len(yt['tags']))
 def cover_pics(L):
-    """Photos for the covers: only ones that are in the video (so they are credited), wide ones first. The map if there are none."""
-    if not USED: m_ = L.map_bg(); return [m_, m_, m_ if L.vert else m_.crop((m_.width // 2, 0, m_.width, m_.height))]
+    """Pictures for the covers: only ones that are in the video (so they are credited), wide ones first. The map if there are none."""
+    if not USED:
+        m_ = Image.fromarray(L.ground(0, 1)); return [m_, m_, m_ if L.tall else m_.crop((m_.width // 2, 0, m_.width, m_.height))]
     out = []
-    for n in dict.fromkeys(n for _, _, n in L.slides): out.append(Image.open(L.clips[n][len(L.clips[n]) // 2]).convert('RGB') if n in L.clips else open_photo(PH[n]['path']))
+    for n in dict.fromkeys(n for _, _, n in L.slides): out.append(Image.open(L.clips[n][len(L.clips[n]) // 2]).convert('RGB') if n in L.clips else Image.fromarray(SHOTS[n].im))
     return sorted(out, key=lambda im: im.width / im.height < 1.2)
 for name, _ in FORMATS:
     if not A.pack: progress.begin('draw', name, PLANS[name][3] * FPS)
 for name, size in FORMATS:
-    PL = PLANS[name]; L = Layout(*size, SLIDES[name], FILM[name]); fr = make_frame(L, PL)
+    PL = PLANS[name]; L = Layout(size, SLIDES[name], FILM[name], PL)
     publish.covers(OUT, cover_pics(L), publish.cover_name(S), S.get('nativeName'), publish.cover_label(S, REGIONS, C['name']),
                    publish.spot_hook(S), logo, wide=name == 'wide', short=name == 'short', beside=sacred)
     if A.pack: continue
-    encode(fr, size, PL[3], wavs[name], OUT / f'{A.spot}-{name}.mp4', name)
+    cinema.encode(L.frame, size, PL[3], wavs[name], OUT / f'{A.spot}-{name}.mp4', name)

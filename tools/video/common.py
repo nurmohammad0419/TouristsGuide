@@ -166,7 +166,7 @@ def layout(tts, gap=0.7, lead=0.9, tail=1.0, end_extra=2.5):
         scenes.append((key, start, t, marks))
     return scenes, subs, audio, t
 
-def mix_audio(out_dir, audio, total, scenes=None, booms=(), hits=(), sacred=False, name='mix.wav', seed=None, categories=(), **film):
+def mix_audio(out_dir, audio, total, scenes=None, booms=(), hits=(), sacred=False, name='mix.wav', seed=None, categories=(), polish=False, **film):
     """Voice + original soundtrack (sound.py), music ducked under the voice. Writes mix.wav."""
     import soundfile as sf
     segs = []
@@ -174,6 +174,7 @@ def mix_audio(out_dir, audio, total, scenes=None, booms=(), hits=(), sacred=Fals
         x, sr = sf.read(str(out_dir / f), dtype='float32')
         if sr != sound.SR: raise SystemExit(f'unexpected sample rate in {f}')
         segs.append((st, x))
+    if polish: segs = sound.polish(segs, total)
     starts = [sc[1] for sc in scenes] if scenes else [0.0]
     bed = sound.soundtrack(total, starts, booms=booms, hits=hits, sacred=sacred, seed=seed, categories=categories, **film)
     return sound.mix(out_dir / name, segs, total, bed)
@@ -278,7 +279,7 @@ def licence_url(lic):
     m = re.fullmatch(r'cc (by|by-sa) (\d\.\d)(?: (\w\w))?', lic)
     return f'https://creativecommons.org/licenses/{m[1]}/{m[2]}/' + (m[3] + '/' if m[3] else '') if m else ''
 
-SA_NOTICE = 'This video includes CC BY-SA photos (cropped and animated), so the video is shared under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/'
+SA_NOTICE = 'This video includes CC BY-SA photos (cropped, colours adjusted, animated), so the video is shared under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/'
 
 def credit_line(m):
     if m.get('upload'): return ''

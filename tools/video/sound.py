@@ -215,6 +215,7 @@ def soundtrack(total, scene_starts, rhythm_from=None, rhythm_to=None, booms=(), 
     if cues is not None:
         hold = np.ones(N)
         for q in quiet: hold = np.minimum(hold, np.where(T < q, np.clip((q - 0.55 - T) / 0.9, 0.04, 1), 1))   # silence, then the moment itself
+        if seed: music += pads(N, M, total - 1.5) * np.clip(T / 2, 0, 1) * np.clip((total - T) / 2.5, 0, 1) * 0.03
         music = fx.reverb(music * hold, 2.2, 0.30)[:N]
         air = fx.ambience(N, place, int(hashlib.sha256((seed or '').encode()).hexdigest()[:6], 16))
         open_ = 0.45 + 0.55 * np.clip((first + 1 - T) / 2.5, 0, 1)        # clearly heard at the start, then under the story
@@ -225,6 +226,29 @@ def soundtrack(total, scene_starts, rhythm_from=None, rhythm_to=None, booms=(), 
     sfx += lowpass_noise(N, 180) * wg * 0.35
     for s in scene_starts[1:]: _put(sfx, whoosh(), s - 0.45, 0.22)
     return music * 0.55 + sfx * 0.6
+
+def pads(N, M, end):
+    """Soft held chords in the spot's own key and scale, changing every eight beats, under the tune."""
+    out = np.zeros(N); step = 8 * M['beat']; r, t, k = M['root'] / 2, 0.0, 0
+    while t < end:
+        deg = (0, 3, 5, 4)[k % 4]; f0 = r * M['scale'][deg]; f0 = f0 / 2 if f0 > r * 1.55 else f0
+        n = int((step + 2.4) * SR); T = np.arange(n) / SR; x = np.zeros(n)
+        for f, v in ((f0, 1), (r * M['scale'][(deg + 4) % 7], .55), (r * 2, .3)):
+            for d in (-.0025, 0, .003):
+                for h, q in ((1, 1), (2, .3), (3, .1)): x += v * q * np.sin(2 * np.pi * f * (1 + d) * h * T + f * h + d * 900)
+        _put(out, x * np.clip(T / 1.7, 0, 1) * np.clip((T[-1] - T) / 1.7, 0, 1), t - .8, 1); t += step; k += 1
+    return out
+
+def polish(segs, total):
+    """The voice as from a studio microphone: a little warmth and clearness, the loud and the quiet words closer together."""
+    import tempfile
+    x = np.zeros(int((total + 1) * SR), np.float32)
+    for st, a in segs: _put(x, a, st, 1.0)
+    with tempfile.TemporaryDirectory() as d:
+        sf.write(d + '/a.wav', x, SR, subtype='FLOAT')
+        r = subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', d + '/a.wav', '-af', 'highpass=f=70,equalizer=f=170:t=q:w=1:g=2,equalizer=f=420:t=q:w=1.2:g=-1.5,equalizer=f=4200:t=q:w=1:g=1.5,'
+                            'acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2', '-c:a', 'pcm_f32le', d + '/b.wav'], capture_output=True)
+        return segs if r.returncode else [(0.0, sf.read(d + '/b.wav', dtype='float32')[0])]
 
 LOUD = -14.0     # LUFS, the level YouTube plays videos at: louder is turned down there, quieter stays quiet
 def loudness(path):

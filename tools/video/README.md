@@ -52,9 +52,15 @@ Needs Python 3 with Pillow (with raqm, for Arabic) and numpy, ffmpeg, Node, and 
 - `render_spot.py`: a spot video, narration built from the spot's own fields (overview, history, hours,
   status notice, tickets, best time, duration, airport). Spots marked "check" say so. Spots with no usable photo
   get an animated map instead.
-- `film.py`: the documentary look of spot videos: the map flight on "It lies in ...", each date in the history as large type on a timeline
-  in true order (never for dates the text calls disputed), chapter transitions (blown sand, a light sweep for the practical part, a dip to dark before
-  the end, plain dissolves inside a chapter) and drifting dust.
+- `cinema.py`: the look of the spot videos (since 31 Dec 2026, approved by the owner from the Al-Khuraybah sample): a few quick shots, then the name standing
+  behind the houses and palms, moving pictures with depth, a dark relief map that flies down to the place, dates as large type on a timeline, captions
+  without a box in which each word arrives as it is said (`word_times()` matches the pauses in the voice), the practical part beside a picture, and the
+  end card with the sources. 30 fps; the frames are drawn on all processor cores. Uploaded clips are steadied (vidstab) and graded.
+- `look.py`: the mild colour grade, and `split()`: takes the sky apart from the place so the two can move separately. It checks its own work and returns
+  nothing for clouds, haze, sea or a smudged result; such photos get a plain camera move. Uses OpenCV (contrib, for the guided filter).
+- `fonts/`: the title font (`Title-Regular`, Marcellus with Latin and extended Latin joined) and Figtree, both SIL Open Font License (texts beside them).
+  Covers and history videos still use Inter. `map.json`: coastlines and the three borders from Natural Earth 10m (public domain).
+- `film.py`: `dates()` finds the dates in the history (never those the text calls disputed). Its older drawing functions are no longer used by spot videos.
 - `sfx.py`: sound effects laid on those moments (held breath and deep hit on the name, date knock, pin, card tick, sand, moving air, a far steam engine at
   Hejaz Railway stations) and the air of the place (desert wind, sea waves, city hum). Islamic places get only soft moving air.
 - The mix is stereo and brought to -14 LUFS, the level YouTube plays at.
@@ -69,7 +75,7 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
 
 ## Licences of what goes into the video
 
-- Picture: scenes are laid out on a 1280x720 grid and drawn 1.5x larger (`VIDEO_SCALE`), so videos are 1920x1080 and 1080x1920 (H.264 CRF 19, AAC 192k) — sharp on a TV.
+- Picture: 1920x1080 and 1080x1920 (H.264 CRF 23, at most 6 Mbit/s, AAC 192k) — sharp on a TV.
 - Voices: Kokoro TTS (Apache 2.0 model), male voices george (default), lewis, michael, adam, onyx, fenrir. Old names norman/john/joe/bryce map to george/lewis/michael/adam.
 - Music and sound effects: generated in code by `sound.py`, no third-party recordings. Islamic places (mosques, religious sites) get no musical instruments at all, only a soft ambient air bed.
 - Photos: the spot page's own photos: the owner's, public-domain/CC0, CC BY and CC BY-SA, credited on screen, in the end
@@ -79,8 +85,9 @@ Actions in the private `gospotguide-video-bot` repo and shows the results. See `
   sentences are shown a few words at a time, and nothing is drawn where YouTube / TikTok / Facebook put their buttons.
 - Accent colour: Saudi green (`ACCENT` for words and lines, `FLAG` #006C35 for filled chips), set in `common.py`.
   Türkiye has its flag's red, the UAE desert gold with its flag's green and red (`THEMES`).
-- Colours: pictures are never graded. Photos are converted to sRGB (iPhone photos are Display P3), videos are written and tagged as
-  BT.709. Nature and coast spots get a neutral shade behind the words, no coloured dust and no warm flash.
+- Colours: photos are converted to sRGB (iPhone photos are Display P3) and graded mildly: black and white point, a little local contrast, warmer light
+  (`look.grade()`); pictures that are strong in colour already, and black and white ones, keep theirs. The end card and the YouTube text say that colours were adjusted.
+  Videos are written and tagged as BT.709.
 - Wikimedia Commons photos are fetched in full size while rendering (`bigger()`), checked against the site's copy, which is the fallback. `--photos 0` = none of the page's photos.
 - Sharpness: photos smaller than the frame are enlarged and their edges sharpened (`crisp()`); original files uploaded in Studio (up to 2560 px) stay sharper.
 - Free photos picked in Studio (Wikimedia Commons, optional) are uploaded files with their credit in the JPEG comment (`gsg:{credit, license, page}`), see `free_credit()`.
