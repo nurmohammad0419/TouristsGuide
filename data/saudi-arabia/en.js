@@ -16989,24 +16989,26 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: 'jabal-al-awaysha', name: 'Jabal Al-Awaysha', nativeName: 'جبل العوايشة',
       region: 'tabuk', city: 'Al-Bad\'', categories: ['archaeology'],
-      approx: true, coords: [28.5000, 35.0200],
-      tagline: 'A scatter of Nabataean-to-early-Islamic pottery and glass near Madyan Shuaib.',
+      status: 'closed',
+      notice: 'This site is currently closed to visitors. We will update this page as soon as it reopens — please check the latest status locally before travelling.',
+      coords: [28.3945218, 34.7478602],
+      tagline: 'A scatter of Nabataean-to-early-Islamic pottery and glass near Maqna.',
       overview: [
         'Jabal Al-Awaysha preserves surface finds of pottery and glass spanning the Nabataean through early Islamic periods, adding to the picture of long settlement around Al-Bad\'.'
       ],
       history: [
-        'Finds here align chronologically with the nearby Madyan Shuaib tombs and the Al-Malha/Al-Malqata settlement ruins, together sketching a long span of occupation in this corner of Tabuk Province.',
+        'Finds here align chronologically with the Madyan Shuaib tombs, about 27 km away, and with the Al-Malha/Al-Malqata settlement ruins, together sketching a long span of occupation in this corner of Tabuk Province.',
         'Other places in Al-Bad\' tell the later part of the story. At Al-Malqatah, Ayat Al-Kursi and Surat Al-Ikhlas were found carved in Kufic letters on a slab of white marble. Al-Bad\' was then a stop on the Egyptian Hajj road.',
         'Since 2017 a Saudi and French team has worked in Al-Bad\', and its second season was at Al-Malha. We found no report of a dig on Jabal Al-Awaysha itself.'
       ],
       religious: null,
       highlights: ['Nabataean-to-early-Islamic pottery and glass finds'],
-      hours: { summary: 'Open at all times — remote desert site', details: [], note: 'A local guide is recommended.' },
-      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)', road: 'Near Madyan Shuaib, Al-Bad\' Governorate.', transport: 'Car or 4x4 with a local guide.' },
+      hours: { summary: 'Currently closed — reopening date not announced', details: [], note: 'Check the latest status locally before travelling.' },
+      tickets: { required: false, price: 'Closed at present', how: ['Not open to visitors at the moment.'], links: [] },
+      gettingThere: { airport: 'NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)', road: 'Near Maqna on the Gulf of Aqaba, Al-Bad\' Governorate, about 27 km south-west of Madyan Shuaib.', transport: 'Car or 4x4 with a local guide.' },
       bestTime: 'October – April', duration: '30–45 minutes',
       dress: 'Sturdy shoes, sun protection.',
-      tips: ['Combine with Madyan Shuaib and the Al-Malha/Al-Malqata ruins.']
+      tips: ['While it is closed, Madyan Shuaib is the main ancient site to see in the area.']
     },
 
     /* ======================= ROUND 4: HAIL / QASSIM / AL-JAWF ======================= */
