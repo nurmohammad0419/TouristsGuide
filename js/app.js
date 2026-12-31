@@ -50,7 +50,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612301600'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612311000'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -203,20 +203,42 @@
       </div>`;
   }
 
+  // Arabic names have many English spellings (Khuraybah, Khureibah, Khoraiba).
+  // When the exact text finds nothing, words are compared by their consonants.
+  const SPELL_SKIP = /^(al|el|ar|as|ash|ad|az|at|an|the|of|and|in|و|في)$/;
+  function spellWords(text) {
+    return String(text || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u0610-\u061a\u064b-\u065f\u0670\u0640'’‘ʿʾ`]/g, '')
+      .replace(/ı/g, 'i').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')
+      .split(/[^a-z0-9\u0620-\u064a]+/).filter((w) => w && !SPELL_SKIP.test(w))
+      .map((w) => /[a-z]/.test(w)
+        ? w[0].replace(/[aeiouy]/, 'a') + w.slice(1).replace(/q/g, 'k').replace(/h$/, '').replace(/[aeiouy]/g, '').replace(/(.)\1+/g, '$1')
+        : w.replace(/^ال(?=..)/, ''));
+  }
+  const spellCache = new WeakMap();
+  function spellMatch(spot, extra, words) {
+    let w = spellCache.get(spot);
+    if (!w) { w = spellWords([spot.name, spot.nativeName, spot.city].concat(extra).join(' ')); spellCache.set(spot, w); }
+    return words.every((q) => w.some((x) => (q.length < 3 ? x === q : x.startsWith(q))));
+  }
+  const spellQuery = (q) => { const w = spellWords(q); return q.length >= 3 && w.length ? w : null; };
+
   function filterSpots(data) {
     const f = state.filters;
     const q = f.q.trim().toLowerCase();
-    let list = data.spots.filter((s) => {
+    const pick = (near) => data.spots.filter((s) => {
       if (f.region !== 'all' && s.region !== f.region) return false;
       if (f.cat === 'unesco' && !s.unesco) return false;
       if (f.cat !== 'all' && f.cat !== 'unesco' && !s.categories.includes(f.cat)) return false;
       if (q) {
         const r = data.regions.find((x) => x.id === s.region) || {};
+        if (near) return spellMatch(s, [r.name, data.name], near);
         const hay = [s.name, s.nativeName, s.city, s.tagline, r.name, ...(s.highlights || [])].join(' ').toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
+    let list = pick(null);
+    if (!list.length && q && spellQuery(q)) list = pick(spellQuery(q));
     if (f.sort === 'az') list = list.slice().sort((a, b) => a.name.localeCompare(b.name, state.lang));
     else if (f.sort === 'region') list = list.slice().sort((a, b) => a.region.localeCompare(b.region) || a.name.localeCompare(b.name, state.lang));
     else list = TG_RENDER.byFeatured(list);
@@ -756,15 +778,17 @@
   function runSearch(q) {
     q = q.trim().toLowerCase();
     const out = [];
-    CFG.countries.filter((c) => c.status === 'live').forEach((c) => {
+    const collect = (near) => CFG.countries.filter((c) => c.status === 'live').forEach((c) => {
       const d = store.countries[c.id + ':' + dataLang(c.id)] || store.countries[c.id + ':en']; if (!d) return;
       d.spots.forEach((s) => {
         const r = d.regions.find((x) => x.id === s.region) || {};
         const hay = [s.name, s.nativeName, s.city, r.name, s.tagline, d.name].join(' ').toLowerCase();
-        if (!q || hay.includes(q)) out.push({ c, d, s, r });
+        if (near ? spellMatch(s, [r.name, d.name], near) : !q || hay.includes(q)) out.push({ c, d, s, r });
       });
-      d.regions.forEach((r) => { if (q && (r.name + ' ' + r.capital + (state.lang === 'en' ? '' : ' ' + r.nativeName)).toLowerCase().includes(q)) out.unshift({ c, d, region: r }); });
+      if (!near) d.regions.forEach((r) => { if (q && (r.name + ' ' + r.capital + (state.lang === 'en' ? '' : ' ' + r.nativeName)).toLowerCase().includes(q)) out.unshift({ c, d, region: r }); });
     });
+    collect(null);
+    if (!out.length && spellQuery(q)) collect(spellQuery(q));
     $('#searchResults').innerHTML = out.slice(0, 40).map((o, i) => o.region
       ? `<li><a href="${U.country(o.c.id)}" data-region-jump="${o.region.id}" class="${i === 0 ? 'hl' : ''}"><span class="sr__thumb">🗺️</span><span><b>${esc(o.region.name)}</b><small>${rlab(o.d)} · ${esc(o.d.name)}</small></span></a></li>`
       : `<li><a href="${U.spot(o.c.id, o.s.id)}" class="${i === 0 ? 'hl' : ''}"><span class="sr__thumb">${img(cover(o.c.id, o.s.id), '', '', '', 330)}</span><span><b>${esc(o.s.name)}</b><small>${esc(o.s.city)} · ${esc(o.r.name)} · ${o.c.flag}</small></span></a></li>`).join('')
