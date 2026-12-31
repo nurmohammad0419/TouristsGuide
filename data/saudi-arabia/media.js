@@ -3568,8 +3568,8 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "maghaer-shuaib": [
   {
-   "src": "assets/photos/maghaer-shuaib/1.webp",
-   "thumb": "assets/photos/maghaer-shuaib/1-sm.webp",
+   "src": "assets/photos/maghaer-shuaib/5.webp",
+   "thumb": "assets/photos/maghaer-shuaib/5-sm.webp",
    "credit": "Photo contributed by a TouristsGuide visitor",
    "license": "Used with permission",
    "page": ""
@@ -3591,13 +3591,6 @@ TG.registerMedia('saudi-arabia', { spots: {
   {
    "src": "assets/photos/maghaer-shuaib/4.webp",
    "thumb": "assets/photos/maghaer-shuaib/4-sm.webp",
-   "credit": "Photo contributed by a TouristsGuide visitor",
-   "license": "Used with permission",
-   "page": ""
-  },
-  {
-   "src": "assets/photos/maghaer-shuaib/5.webp",
-   "thumb": "assets/photos/maghaer-shuaib/5-sm.webp",
    "credit": "Photo contributed by a TouristsGuide visitor",
    "license": "Used with permission",
    "page": ""
