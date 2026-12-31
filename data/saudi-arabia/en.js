@@ -1305,7 +1305,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: "abu-taqiqa-palace", name: "Abu Taqiqa Palace, Sharma", nativeName: "قصر أبو طقيقة",
-      region: "tabuk", city: "Sharma", categories: ["heritage"],
+      region: "tabuk", city: "Sharma, NEOM", categories: ["heritage"],
       coords: [27.99412, 35.22164],
       tagline: "The ruined stone house of a Huwaitat sheikhly family in the desert near Sharma.",
       overview: ["Abu Taqiqa Palace (also spelled Abu Tuqaiqa) is an old stone building standing alone on open ground about 4 km inland from the coast at Sharma. Its walls, doorway and rows of windows survive, with some wooden roof beams still in place inside.", "The name is that of the Abu Tuqaiqa family, sheikhs of the Huwaitat tribe on this part of the Red Sea coast."],
@@ -1322,7 +1322,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: "al-khuraybah-old-village", name: "Al-Khuraybah Old Village, NEOM", nativeName: "قرية الخريبة القديمة",
-      region: "tabuk", city: "Al-Khuraybah", categories: ["heritage", "coast"],
+      region: "tabuk", city: "Al-Khuraybah, NEOM", categories: ["heritage", "coast"],
       coords: [28.05763, 35.16808],
       tagline: "Restored stone and mud-brick houses among doum palms on the NEOM coast.",
       overview: ["Al-Khuraybah is an old coastal village north of Sharma. Its low houses are built of rough stone and mud brick, with palm and timber beams sticking out of the walls, wooden shutters and small courtyards. Some houses have been rebuilt to roof height, while others are kept as low ruins.", "Large groups of doum palms, a palm with a forked trunk, grow between the houses. The shore is close by, with fishing boats and shaded seating beside the water."],
@@ -3250,7 +3250,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     },
     {
       id: 'joy-town-half-moon-beach', name: 'Joy Town, Half Moon Beach', nativeName: 'جوي تاون',
-      region: 'eastern', city: 'Dhahran', categories: ['modern', 'coast'],
+      region: 'eastern', city: 'Dhahran, Khobar', categories: ['modern', 'coast'],
       coords: [26.14116, 50.07643],
       tagline: 'A seasonal family fun town on the sand of Half Moon Beach.',
       overview: [

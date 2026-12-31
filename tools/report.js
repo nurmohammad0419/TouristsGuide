@@ -137,7 +137,7 @@ live.forEach((c) => {
   /* 3. Administrative relationships */
   const matchedBy = new Map(); // spot id -> region ids whose districts match its city
   data.regions.forEach((r) => {
-    R.provinceDistricts(data, r).forEach((d) => d.spots.forEach((s) => matchedBy.set(s.id, r.id)));
+    R.provinceDistricts(data, r).filter((d) => !d.isOther).forEach((d) => d.spots.forEach((s) => matchedBy.set(s.id, r.id)));
   });
   // Which region's district list would match each spot's city if it were placed there?
   const districtOwner = new Map(); // normalised district -> [region ids]

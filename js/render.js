@@ -168,7 +168,8 @@
   }
   // Translated data keeps the English names in r.en and s.cityEn: matching always
   // uses English, and only the name that is shown (and its note) is translated.
-  function provinceDistricts(data, r) {
+  // A place that matches no name goes into one last group, so none is left out.
+  function provinceDistricts(data, r, otherName) {
     const E = r.en || r;
     const label = {};
     [r.capital, ...r.governorates, ...(r.areas || [])].forEach((n, i) => { label[[E.capital, ...E.governorates, ...(E.areas || [])][i]] = n; });
@@ -182,13 +183,20 @@
       names.push(n);
     });
     const spots = data.spots.filter((s) => s.region === r.id);
-    const cities = spots.map((s) => ({ s, norms: String(s.cityEn || s.city || '').split(',').map((p) => normDistrict(p)).filter(Boolean) }));
-    return names.map((name) => {
+    const cities = spots.map((s) => ({ s, norms: String(s.cityEn || s.city || '').split(/[,/&]/).map((p) => normDistrict(p).trim()).filter(Boolean) }));
+    // An exact name wins ("Bur Dubai" is not "Dubai"); otherwise whole words count.
+    const fits = (n, key) => (seen.has(n) ? n === key : ` ${n}`.includes(` ${key}`) || ` ${key}`.includes(` ${n}`));
+    const placed = new Set();
+    const list = names.map((name) => {
       const key = normDistrict(name);
-      const matches = cities.filter((c) => c.norms.some((n) => n === key || n.includes(key) || key.includes(n)));
+      const matches = cities.filter((c) => c.norms.some((n) => fits(n, key)));
+      matches.forEach((m) => placed.add(m.s));
       const history = r.districtNotes && (r.districtNotes[name] || r.districtNotes[key]);
       return { name: label[name], isCapital: name === E.capital, isArea: areas.has(key), count: matches.length, spots: matches.map((m) => m.s), history };
     }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+    const rest = spots.filter((s) => !placed.has(s));
+    if (rest.length) list.push({ name: otherName || 'Other places', isOther: true, count: rest.length, spots: rest });
+    return list;
   }
   const ticketLabel = (r, t) => r === true ? t('common.required') : r === 'partial' ? t('common.partly') : t('common.notRequired');
   const ticketClass = (r) => r === true ? 'warn' : r === 'partial' ? 'info' : 'ok';
@@ -607,7 +615,7 @@
   function renderProvince(ctx, cid, data, r) {
     const { t, esc, fmt, rlab, url } = ctx;
     const spots = data.spots.filter((s) => s.region === r.id);
-    const districts = provinceDistricts(data, r);
+    const districts = provinceDistricts(data, r, t('province.otherPlaces', { name: r.name }));
     const html = `
       <section class="hero hero--country">
         <div class="hero__bg">${ctx.img(ctx.cover(cid, (spots[0] || {}).id), r.name, 'hero__img', 'loading="eager" fetchpriority="high"')}</div>

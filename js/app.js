@@ -50,7 +50,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202612311100'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202612311900'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -304,7 +304,7 @@
       // into the page — some mobile carriers' data-compression proxies have been
       // observed to mangle long attribute values, which silently emptied the
       // drawer for exactly the highest-count (longest-attribute) district card.
-      const districts = TG_RENDER.provinceDistricts(data, r);
+      const districts = TG_RENDER.provinceDistricts(data, r, t('province.otherPlaces', { name: r.name }));
       const byName = {};
       districts.forEach((d) => { byName[d.name] = d; });
       let openCard = null;

@@ -76,6 +76,7 @@ window.TG_I18N.ar = {
   province: {
     history: 'التاريخ', districts: 'المدن و{units}', districtsSub: 'المحافظات التي فيها موقع سياحي واحد على الأقل مميزة أدناه. اضغط عليها لعرض مواقعها.',
     districtSpots: 'المواقع: {n}', districtCapital: 'عاصمة المنطقة', spotsTitle: 'المواقع السياحية في {name}',
+    otherPlaces: 'أماكن أخرى في {name}',
     area: 'منطقة تطوير', areaNote: 'منطقة تطوير وليست محافظة رسمية'
   },
   plan: {

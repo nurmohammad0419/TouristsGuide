@@ -76,6 +76,7 @@ window.TG_I18N.en = {
   province: {
     history: 'History', districts: 'Districts & {units}', districtsSub: 'Districts with at least one tourist spot are highlighted below.',
     districtSpots: '{n} spots', districtCapital: 'Regional capital', spotsTitle: 'Tourist Spots By  {name}',
+    otherPlaces: 'Other places in {name}',
     area: 'Area', areaNote: 'A development area, not an official governorate'
   },
   plan: {
