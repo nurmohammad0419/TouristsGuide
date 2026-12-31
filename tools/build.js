@@ -412,6 +412,19 @@ function buildNotFound() {
   writeFile('404.html', page.replace(/\s*<link rel="canonical"[^>]*>/, '').replace(/\s*<meta property="og:url"[^>]*>/, ''));
 }
 
+// Spots merged into another page: the old address sends visitors to the new one. Not in the sitemap.
+function buildMoved() {
+  const moved = require('./moved.json');
+  Object.keys(moved).forEach((cid) => ['', ...langsOf(cid).filter((l) => l.code !== 'en').map((l) => '/' + l.code)].forEach((pre) => {
+    Object.entries(moved[cid]).forEach(([from, to]) => {
+      const rel = `${pre}/${cid}/${to}/`, old = `${pre.slice(1)}${pre ? '/' : ''}${cid}/${from}/index.html`;
+      if (!fs.existsSync(path.join(DIST, rel, 'index.html'))) throw new Error(`moved.json: ${rel} does not exist`);
+      if (fs.existsSync(path.join(DIST, old))) throw new Error(`moved.json: ${from} is still a page`);
+      writeFile(old, `<!DOCTYPE html>\n<html lang="${pre.slice(1) || 'en'}">\n<head>\n<meta charset="utf-8">\n<title>GoSpotGuide</title>\n<link rel="canonical" href="${abs(rel)}">\n<meta http-equiv="refresh" content="0; url=${rel}">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n</head>\n<body><p><a href="${rel}">${abs(rel)}</a></p></body>\n</html>\n`);
+    });
+  }));
+}
+
 function buildSitemap() {
   const body = urls.map((u) => `  <url>\n    <loc>${abs(u.loc)}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n  </url>`).join('\n');
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
@@ -507,6 +520,7 @@ function main() {
   });
 
   buildNotFound();
+  buildMoved();
   buildSitemap();
   buildRobots();
   copyStaticDirs();

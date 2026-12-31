@@ -3636,6 +3636,20 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Photo contributed by a TouristsGuide visitor",
    "license": "Used with permission",
    "page": ""
+  },
+  {
+   "src": "assets/photos/al-bad-settlement-ruins/2.webp",
+   "thumb": "assets/photos/al-bad-settlement-ruins/2-sm.webp",
+   "credit": "Alois Musil, The Northern Hegaz (1926), photographed 1910",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northerneztopogr00musi"
+  },
+  {
+   "src": "assets/photos/al-bad-settlement-ruins/3.webp",
+   "thumb": "assets/photos/al-bad-settlement-ruins/3-sm.webp",
+   "credit": "Alois Musil, The Northern Hegaz (1926), photographed 1910",
+   "license": "Public domain",
+   "page": "https://archive.org/details/northerneztopogr00musi"
   }
  ],
  "red-sea-global": [
@@ -6183,29 +6197,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
    "license": "Copernicus open licence",
    "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=27.522&lng=41.723&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-06-24T00%3A00%3A00.000Z&toTime=2026-06-24T23%3A59%3A59.999Z"
-  }
- ],
- "al-bad-settlement-ruins": [
-  {
-   "src": "assets/photos/al-bad-settlement-ruins/2.webp",
-   "thumb": "assets/photos/al-bad-settlement-ruins/2-sm.webp",
-   "credit": "Alois Musil, The Northern Hegaz (1926), photographed 1910",
-   "license": "Public domain",
-   "page": "https://archive.org/details/northerneztopogr00musi"
-  },
-  {
-   "src": "assets/photos/al-bad-settlement-ruins/3.webp",
-   "thumb": "assets/photos/al-bad-settlement-ruins/3-sm.webp",
-   "credit": "Alois Musil, The Northern Hegaz (1926), photographed 1910",
-   "license": "Public domain",
-   "page": "https://archive.org/details/northerneztopogr00musi"
-  },
-  {
-   "src": "assets/photos/al-bad-settlement-ruins/1.webp",
-   "thumb": "assets/photos/al-bad-settlement-ruins/1-sm.webp",
-   "credit": "Satellite view. Contains modified Copernicus Sentinel data 2026",
-   "license": "Copernicus open licence",
-   "page": "https://browser.dataspace.copernicus.eu/?zoom=13&lat=28.48&lng=35.01&datasetId=S2_L2A_CDAS&layerId=1_TRUE_COLOR&fromTime=2026-11-30T00%3A00%3A00.000Z&toTime=2026-11-30T23%3A59%3A59.999Z"
   }
  ],
  "bada-oasis-sites": [

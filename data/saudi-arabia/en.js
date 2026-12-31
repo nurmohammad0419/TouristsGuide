@@ -10037,6 +10037,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: [
         'Madyan Shuaib — also called Mughair Shu\'ayb ("the caves of Shu\'ayb") — is an ancient archaeological site in Al-Bad\' Governorate of Tabuk Province, about 225 km north-west of Tabuk city and close to the Gulf of Aqaba, inside the NEOM region.',
         'The site is famous for its monumental tombs and façades carved into sandstone cliffs, with stepped "crow-step" decorations very similar to those of Hegra (Mada\'in Salih) and Petra. Around them are the remains of ancient water wells and residential quarters.',
+        'On the east side is Al-Malha, the town where people lived in Nabataean times. Farther east, across the valley, is Al-Malqata, a stop on the Egyptian Hajj road in the early Islamic centuries.',
         'Stairs and walkways now lead visitors between the tomb groups, and a visitor area explains the history of the site.'
       ],
       history: [
@@ -10046,6 +10047,9 @@ TG.registerCountry('saudi-arabia', 'en', {
         'Al-Bad\' was then one of the three main Nabataean towns in north-west Arabia, with Hegra and Dumat al-Jandal, and it stayed a seat of government under the Romans. A study published in 2024 described 35 of its tombs, all of them made for whole groups, not single persons.',
         'In early Islamic times the town was called Madyan, and Arab geographers wrote about it as a stop on the Hajj road from Egypt. Most researchers today agree that this is the Madyan of the old texts.',
         'Archaeological surveys have documented tombs, wells, and the remains of settlements, showing that the oasis was an important stop for caravans for many centuries.',
+        'Al-Malha, just east of the tombs, was lived in when the tombs were being cut. Under its mounds are Nabataean pottery, foundations and well-made limestone walls.',
+        'Nearby is a well cut in the rock by the Nabataeans, Al-Sa\'idani, which Islamic writers call the Well of Moses. Most of it is now destroyed.',
+        'Al-Malqata, east of the valley, came later. Between the 7th and 11th centuries this was a stop on the Egyptian Hajj road, and a brick wall, a stone pool and Islamic pottery remain from that time.',
         'A Saudi-French team has explored the oasis since 2017.'
       ],
       religious: [
@@ -10053,7 +10057,7 @@ TG.registerCountry('saudi-arabia', 'en', {
         'The people of Madyan — also described as Ashab al-Aykah, "the Companions of the Thicket" — cheated in weights and measures and rejected his warnings. According to the Qur\'an they were destroyed by a punishment described as a severe earthquake and "the torment of the day of the black cloud" (Al-A\'raf 7:91, Ash-Shu\'ara 26:189).',
         'The Qur\'an also tells how Prophet Musa (Moses) fled from Egypt to Madyan, helped two women water their flocks at a well, and later married one of them, staying in Madyan for eight to ten years (Al-Qasas 28:22–28). For many Muslim visitors, the site is a place to reflect on honesty, justice and the fate of past nations.'
       ],
-      highlights: ['Nabataean rock-cut tomb façades', 'Crow-step decorations similar to Hegra', 'Ancient wells and settlement remains', 'Visitor stairways between tomb groups', 'Nearby Moses\' Wells (Maqna) and Tayeb Ism canyon'],
+      highlights: ['Nabataean rock-cut tomb façades', 'Crow-step decorations similar to Hegra', 'Ancient wells and settlement remains', 'Al-Malha — Nabataean residential town ruins', 'Al-Malqata — 7th–11th-century settlement and Hajj-route remains', 'Visitor stairways between tomb groups', 'Nearby Moses\' Wells (Maqna) and Tayeb Ism canyon'],
       hours: { summary: 'Typically open daily during daylight hours', details: ['Best visited in the morning or late afternoon for softer light'], note: 'The site is in the NEOM area; opening times and access rules may change — check locally before travelling.' },
       tickets: { required: false, price: 'Free (at the time of writing)', how: ['No advance booking is usually required.', 'Guided tours can be arranged through Tabuk or NEOM-area tour operators.'], links: [{ label: 'VisitSaudi', url: 'https://www.visitsaudi.com' }] },
       gettingThere: { airport: 'NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)', road: 'Drive to the town of Al-Bad\'; the site is on the edge of town. About 225 km (≈3 hours) north-west of Tabuk city.', transport: 'No public transport; a rental car or tour is needed.' },
@@ -16963,28 +16967,6 @@ TG.registerCountry('saudi-arabia', 'en', {
       bestTime: 'October – April', duration: '30–45 minutes each',
       dress: 'Casual.',
       tips: ['Combine with Souq Amira and the Umluj waterfront.']
-    },
-    {
-      id: 'al-bad-settlement-ruins', name: 'Nabataean & Early Islamic Settlement Ruins near Madyan Shuaib (Al-Malha & Al-Malqata)', nativeName: 'موقع المالحة وموقع الملقطة',
-      region: 'tabuk', city: 'Al-Bad\'', categories: ['archaeology'],
-      approx: true, coords: [28.4800, 35.0100],
-      tagline: 'Two settlement sites near Madyan Shuaib, spanning the Nabataean and early Islamic eras.',
-      overview: [
-        'Al-Malha, just east of Madyan Shuaib, preserves the ruins of a Nabataean-era residential town. Al-Malqata holds settlement and Hajj-route remains from the 7th–11th centuries CE, the early Islamic period.'
-      ],
-      history: [
-        'Al-Bad\' was an oasis in Wadi Ifal, known as the land of the Midianites, who are mentioned in the Qur\'an. Al-Malha was lived in when the tombs of Mughayir Shu\'ayb were being cut. Under its mounds are Nabataean pottery, foundations and well-made limestone walls.',
-        'Nearby is a well cut in the rock by the Nabataeans, Al-Sa\'idani, which Islamic writers call the Well of Moses. Most of it is now destroyed.',
-        'Al-Malqata, east of the valley, came later. Between the 7th and 11th centuries this was a stop on the Egyptian Hajj road, and a brick wall, a stone pool and Islamic pottery remain from that time.'
-      ],
-      religious: null,
-      highlights: ['Al-Malha — Nabataean residential town ruins', 'Al-Malqata — 7th–11th-century settlement and Hajj-route remains'],
-      hours: { summary: 'Open at all times — remote desert sites', details: [], note: 'A local guide is recommended.' },
-      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
-      gettingThere: { airport: 'NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)', road: 'Near Madyan Shuaib, Al-Bad\' Governorate.', transport: 'Car or 4x4 with a local guide.' },
-      bestTime: 'October – April', duration: '1 hour',
-      dress: 'Sturdy shoes, sun protection.',
-      tips: ['Combine with Madyan Shuaib (Mughair Shu\'ayb) nearby.']
     },
     {
       id: 'jabal-al-awaysha', name: 'Jabal Al-Awaysha', nativeName: 'جبل العوايشة',

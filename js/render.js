@@ -98,7 +98,7 @@
      search results show above the title anyway. The name is never cut. */
   const TITLE_MAX = 60;
   // Reviewed exceptions: the bracket holds the attraction's own site names, so it stays.
-  const KEEP_FULL_TITLE = new Set(['al-bad-settlement-ruins', 'al-wajh-pre-islamic-coastal-ruins', 'ancient-dams-of-khaybar']);
+  const KEEP_FULL_TITLE = new Set(['al-wajh-pre-islamic-coastal-ruins', 'ancient-dams-of-khaybar']);
   const COLLECTIVE = /\b(Villages|Forts|Palaces|Museums|Stations|Houses|Wells|Springs|Mosques|Dams|Mounds|Sites|Zones|Landmarks|Ruins|Inscriptions)\b/;
   function spotTitle(data, s) {
     if (s.seoTitle) return s.seoTitle; // written by hand for pages people already search for
