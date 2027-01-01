@@ -8321,6 +8321,13 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   },
   {
+   "src": "assets/photos/duba-rock-caves/14.webp",
+   "thumb": "assets/photos/duba-rock-caves/14-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
    "src": "assets/photos/duba-rock-caves/8.webp",
    "thumb": "assets/photos/duba-rock-caves/8-sm.webp",
    "credit": "Shared by site owner",
