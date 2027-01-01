@@ -511,6 +511,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'Construction began in December 2001. About 20,000 people worked on the building for three years, and most sources give the cost as around 3 billion dollars. The design came from the office WATG, where John Elliott was the chief architect.',
+        'The palace was meant to welcome kings and presidents and to show Arab building on a grand scale. It has 114 domes, and the one in the middle is more than 70 metres high. The colours of the walls follow the different sands of the country. Inside there are marble, crystal lights and gold leaf. There are 394 rooms, and special suites are kept for heads of state.',
         'The hotel opened in 2005; some sources say February and others November. It has hosted Gulf summits and state guests.',
         'Kempinski ran it first, and Mandarin Oriental has run it since 1 January 2020.'
       ],
@@ -578,6 +579,7 @@ TG.registerCountry('uae', 'en', {
         'The Blue Flag beach at its western end is about 2 km long, with lifeguards and calm, shallow water.'
       ],
       history: [
+        'For a long time Abu Dhabi was only the fort, a few coral houses and huts of palm leaves on a sandy shore. Pearl boats lay on the beach, and goods were carried to land through the shallow water. That changed after oil was first exported in the early 1960s and Sheikh Zayed became Ruler in 1966. Engineers then drew a modern city with straight streets and a road along the sea.',
         'In the 1950s this was a simple shoreline. During the 1970s and 1980s new roads and buildings changed the area. Land won from the sea moved the shore outwards, and work in 1983 made space for larger gardens.',
         'The largest extension came between 2002 and 2004, when more land was reclaimed. Some well-known sights, among them the volcano fountain and the clock tower, were demolished at that time.'
       ],
@@ -809,7 +811,8 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'In May 2007 Yas Island was still sand with a bridge and four roads. Work on it had begun in 2006 under the developer Aldar, with a plan worth many billions of dollars.',
-        'Ferrari World opened in November 2010, one year after the first Grand Prix on the island. It was the first Ferrari theme park in the world and the first theme park on Yas Island, and it helped to turn the island into a leisure destination.'
+        'Ferrari World opened in November 2010, one year after the first Grand Prix on the island. It was the first Ferrari theme park in the world and the first theme park on Yas Island, and it helped to turn the island into a leisure destination.',
+        'The British office Benoy designed the building. Its huge red roof follows the double curve along the side of a Ferrari. The rollercoaster Formula Rossa reaches 240 kilometres an hour in under five seconds. From 2010 it was the fastest in the world, until Falcon\'s Flight near Riyadh took the record.'
       ],
       religious: null,
       highlights: ['Formula Rossa', 'Flying Aces', 'Turbo Track', 'Karting and simulators'],
@@ -921,6 +924,7 @@ TG.registerCountry('uae', 'en', {
       history: [
         'The circuit was designed by the office of the German engineer Hermann Tilke. Work began in May 2007 and was finished in October 2009, only weeks before the first race.',
         'The first Abu Dhabi Grand Prix was held on 1 November 2009. It was the first Formula 1 race to start in daylight and finish under lights. In 2010 Sebastian Vettel won his first world title here in the last race of the season.',
+        'Few tracks are so closely tied to a place. The cars pass a harbour full of yachts and drive under a hotel whose glass shell changes colour at night. The race is usually the last of the year, so several world champions have been decided here.',
         'In 2021 the track was changed in three main places. It now has 16 turns instead of 21 and is 5.281 kilometres long.'
       ],
       religious: null,
@@ -2400,7 +2404,9 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The wheel was announced in February 2013 together with the new island of Bluewaters. Work on the wheel itself began in May 2015.',
-        'It opened in October 2021. At 250 metres it was the tallest observation wheel in the world. In March 2022 it stopped for long works, and on 25 December 2024 it began turning for visitors again.'
+        'Building so large a wheel was slow work. The legs, the hub and the parts of the rim were brought by sea and lifted by some of the largest cranes in the world. The opening had been planned for earlier, and the date was moved several times.',
+        'It opened in October 2021. At 250 metres it was the tallest observation wheel in the world. In March 2022 it stopped for long works, and on 25 December 2024 it began turning for visitors again.',
+        'In March 2026 it was reported closed again. We found no news of a reopening so far, so check before you go.'
       ],
       religious: null,
       highlights: ['View over the Marina and the Palm', 'Lit wheel at night'],
@@ -2470,7 +2476,9 @@ TG.registerCountry('uae', 'en', {
         'Hotel guests enter the water park free; everyone else can buy a day pass.'
       ],
       history: [
+        'The resort tells the old Greek story of Atlantis, the rich island that sank into the sea. It followed a hotel of the same name in the Bahamas. Kerzner International of South Africa\'s Sol Kerzner built it together with a Dubai company, at a cost of about 1.5 billion dollars. In 2012 the Dubai side bought the other half.',
         'The resort opened in September 2008 as the first hotel on Palm Jumeirah. In November a big party followed, with 100,000 fireworks, about seven times as many as at the opening of the Olympic Games in Beijing.',
+        'Behind the glass of its great tank fish swim around ruins made for the story. In the first years a young whale shark was kept there, which animal protectors criticised. It was later set free in the Gulf.',
         'The water park was greatly enlarged in 2021. The neighbour, Atlantis The Royal, opened in early 2023.'
       ],
       religious: null,
@@ -2492,8 +2500,10 @@ TG.registerCountry('uae', 'en', {
         'Dinner cruises, water taxis and the Dubai Ferry leave from here, and the beach at JBR is a short walk away.'
       ],
       history: [
+        'The idea was to bring the water to the houses. Sea water was led into the desert through two openings, and towers were built along both banks. In this way the city gained kilometres of new waterfront that nature had not given it.',
         'Until the late 1990s this was empty shore. On 17 October 2000 the company Emaar held the opening ceremony of the project, a new town around a man-made canal of about 3 kilometres.',
-        'The first towers were finished in 2003. The twisted Cayan Tower followed in 2013.'
+        'The first towers were finished in 2003. The twisted Cayan Tower followed in 2013.',
+        'Today more than a hundred towers stand close together here. The tall group at the southern end is among the highest clusters of homes in the world. A path for walkers follows the water, and a tram has linked the quarter since 2014.'
       ],
       religious: null,
       highlights: ['Marina Walk', 'Dhow and yacht cruises', 'XLine zip line over the water'],
@@ -2558,7 +2568,9 @@ TG.registerCountry('uae', 'en', {
         'Terra, the Sustainability Pavilion, takes you under a forest and into the ocean to look at how we use the planet.'
       ],
       history: [
+        'World fairs have been held since 1851, but never before in the Middle East. Dubai won the vote in November 2013. A large city with pavilions was then built on empty desert in the south. The pandemic came shortly before the opening, and the fair was moved by one year, for the first time ever. It kept its name, Expo 2020.',
         'Expo 2020 Dubai was held from 1 October 2021 to 31 March 2022, and more than 24 million visits were counted.',
+        'The heart of the site is Al Wasl Plaza, called by an old name of Dubai that means connection. Its great steel dome can be used as a screen on all sides at night.',
         'In June 2022 Sheikh Mohammed bin Rashid announced that the site would become a new city. About 80 percent of what had been built was kept. It reopened as Expo City on 1 October 2022, exactly one year after the Expo had begun.',
         'It hosted the COP28 climate conference in 2023.'
       ],
@@ -2582,6 +2594,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'Sheikh Mohammed bin Rashid announced the plan in March 2012. The architects of Atkins, led by Janus Rostock, gave the building the shape of a dhow, the old trading ship of the Gulf.',
+        'The wooden dhow was chosen because the Creek and its boats made Dubai. The building has a bow and a stern like a ship, with high glass sides that look towards the Burj Khalifa. For a long time large concerts had been held in hotels, and this was the first house in the city built for opera, ballet and theatre.',
         'It opened on 31 August 2016 with a performance by Plácido Domingo. The first season also brought Bizet\'s opera The Pearl Fishers. The hall has about 2,000 seats, and it can be changed into a flat floor for other events.'
       ],
       religious: null,
@@ -3421,6 +3434,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The mall was built by Emaar as part of the new town around the Burj Khalifa. It was first planned for 2006 and opened on 4 November 2008. About 600 shops were ready on the first day.',
+        'It was one of the largest shopping centres in the world from the start, and its doors opened in the weeks of the world financial crisis. Many people doubted it. Within a few years it became one of the most visited places on earth, with tens of millions of guests each year. The fountain, the aquarium and the way up to the Burj Khalifa are all reached from here.',
         'The Fashion Avenue wing was doubled in 2018. Today there are about 1,200 shops, and in June 2024 Emaar announced another expansion for 1.5 billion dirhams.'
       ],
       religious: null,
@@ -4419,6 +4433,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The mosque stands on Khalid Lagoon and opened in 2005. It follows the Ottoman style, with the Blue Mosque in Istanbul as its model, and has 34 domes.',
+        'It was built under the patronage of Sheikha Jawaher, the wife of the Ruler, Sheikh Sultan bin Muhammad Al Qasimi. The domes rise step by step to a large one in the middle, as in the great mosques of Istanbul. Two slim minarets stand beside it. In the evening the white building is lit and is mirrored in the lagoon, which makes it one of the most photographed places in Sharjah.',
         'It was the first mosque in Sharjah to offer regular visits for non-Muslims. The free tours are led by the Sharjah Centre for Cultural Communication.'
       ],
       religious: ['An active mosque with room for about 1,800 worshippers.'],
@@ -4670,7 +4685,8 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'Sheikh Sultan bin Muhammad Al Qasimi wanted a new market in the traditional Islamic style. The British architects Michael Lyle & Partners drew the plans, and it was completed in 1978.',
-        'The two long buildings are joined by bridges and hold more than 600 shops. The blue tiles on the walls gave the market its name. It appears on the five-dirham note.'
+        'The two long buildings are joined by bridges and hold more than 600 shops. The blue tiles on the walls gave the market its name. It appears on the five-dirham note.',
+        'Twenty wind towers rise above the vaulted roofs. They recall the time before electricity, when such towers caught the breeze and sent it down into the houses. Gold and jewellery are sold on the ground floor, and carpets, old silver and crafts upstairs. The market opened only a few years after the founding of the UAE and became a sign of the new Sharjah.'
       ],
       religious: null,
       highlights: ['Persian and Afghan carpets', 'Gold jewellery', 'Blue-tiled façade'],
@@ -5057,7 +5073,9 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The fort dates from the late 18th century. British ships destroyed it, and it was built up again in the 1820s. In 1920 the headman of the neighbouring village of Al Heera seized it.',
-        'It was the Ruler\'s residence until 1970 and then the police headquarters, until about 1978. After that it was restored for three years. Most sources say the museum opened in 1981; others give 1991.'
+        'The ruler Humaid bin Abdulaziz won the fort back. Soon afterwards he quarrelled with the British over a paper that had set a slave free, and he refused to pay a fine. Their ships fired at the fort until one tower fell and a second was badly damaged, and then he paid.',
+        'It was the Ruler\'s residence until 1970 and then the police headquarters, until about 1978. After that it was restored for three years. Most sources say the museum opened in 1981; others give 1991.',
+        'The walls are of coral stone and gypsum, and a wind tower cools the rooms. One hall shows graves from Al Muwaihat. Workers found that Bronze Age tomb by chance in 1986 while digging a trench for pipes.'
       ],
       religious: null,
       highlights: ['Wind tower', 'Finds from Al Muwaihat', 'Recreated old souq'],
@@ -5445,7 +5463,10 @@ TG.registerCountry('uae', 'en', {
         'After a long closure in 2026 the mountain partly reopened on 8 December. You must book and show your confirmation at the checkpoint.'
       ],
       history: [
-        'The peak, at 1,934 metres, lies on the border with Oman. The road was built in the 2000s and 2010s, and the zip line opened in 2018.'
+        'These mountains were once the floor of a warm shallow sea. The grey limestone was later pushed up when the plates of Arabia and Asia moved against each other. In the rock one can still find shells and other sea creatures.',
+        'Mountain tribes have lived here for centuries. They built stone houses on small terraces, collected rain water and grew wheat and barley. In the hot and dry months many families went down to the coast for the date harvest and for fishing.',
+        'The peak, at 1,934 metres, lies on the border with Oman. The road was built in the 2000s and 2010s, and the zip line opened in 2018.',
+        'On cold winter nights the temperature can fall below zero, and now and then a little snow or ice has been seen on the top.'
       ],
       religious: null,
       highlights: ['Jais Viewing Deck Park', 'Bear Grylls Explorers Camp', 'Mountain road'],
