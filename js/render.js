@@ -362,7 +362,7 @@
     const planners = live.filter((c) => of(c).plan), umrah = live.filter((c) => c.umrah);
     const html = `
       <section class="hero hero--home">
-        <div class="hero__bg hstrips">${live.slice(0, 3).map((c) => img(c.coverTall || c.cover, '', 'hstrips__img', 'loading="eager" fetchpriority="high"')).join('')}</div>
+        <div class="hero__bg hstrips">${live.slice(0, 4).map((c) => img(c.coverTall || c.cover, '', 'hstrips__img', 'loading="eager" fetchpriority="high"')).join('')}</div>
         <div class="hero__shade"></div>
         <div class="container hero__content">
           <h1 class="hero__title reveal">${esc(t('home.title')).replace(t('home.titleEm'), (m) => `<em>${m}</em>`)}</h1>

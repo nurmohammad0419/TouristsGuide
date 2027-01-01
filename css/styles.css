@@ -556,7 +556,7 @@ kbd { font: inherit; font-size: .72rem; padding: 3px 7px; border-radius: 6px; bo
 @media (max-width: 600px) {
   .hero--home { padding-bottom: 32px; }
   .hero--home .hero__shade { background: linear-gradient(180deg, rgba(11, 18, 32, .6) 0, transparent 18%), linear-gradient(180deg, transparent 14%, rgba(11, 18, 32, .82) 46%, #0b1220 66%); }
-  .hstrips { bottom: 34%; }
+  .hstrips { bottom: 34%; gap: 3px; }
   .hero--home .hero__title { font-size: 2.15rem; margin-bottom: 14px; }
   .hero--home .hero__sub { font-size: 1rem; line-height: 1.5; margin-bottom: 0; }
   .hsearch { height: 52px; margin-top: 18px; }

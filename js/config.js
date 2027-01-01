@@ -18,7 +18,7 @@
  *      The home page picks it up by itself: a card with its number of spots, a
  *      button, and its `top` spots under "Popular places" (without `top`: its
  *      first featured spots that have a photo). coverTall is an upright photo
- *      for the top of the home page, which shows the first three countries.
+ *      for the top of the home page, which shows the first four countries.
  */
 window.TG_CONFIG = {
   defaultLang: 'en',
@@ -92,7 +92,7 @@ window.TG_CONFIG = {
       tagline: 'Two continents, ten thousand years of cities, and a coastline that never ends.',
       ar: { name: 'تركيا', tagline: 'قارتان وعشرة آلاف عام من المدن وساحل لا ينتهي.' },
       cover: 'assets/photos/cappadocia-goreme/e1.webp',
-      coverTall: 'assets/photos/cappadocia-goreme/e2-tall.webp',
+      coverTall: 'assets/photos/galata-tower/e2-tall.webp',
       top: ['cappadocia-goreme', 'hagia-sophia', 'pamukkale', 'ephesus']
     },
     {
