@@ -16886,23 +16886,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       id: 'duba-sultanic-wells', name: 'Sultanic Wells of Duba Valley (Al-Abar Al-Sultaniyah)', nativeName: 'الآبار السلطانية بوادي ضباء',
       region: 'tabuk', city: 'Duba', categories: ['heritage'],
       coords: [27.355993, 35.704641],
-      tagline: 'Four 17th-century limestone-lined wells built for the Egyptian Hajj caravan road.',
+      tagline: 'Four old limestone-lined wells on the Egyptian Hajj caravan road.',
       overview: [
-        'Four limestone-lined wells in Duba\'s valley, built in the 17th century to supply Egyptian Hajj caravans travelling the coastal pilgrim route.'
+        'Four wells lined with neatly laid limestone stand in the valley of Duba, near the coastal road of the Egyptian pilgrims. Three of them were dug in the 17th century (11th century AH) and one in the last century. Each well has a low round wall of stone above the ground. A small concrete basin stands beside one of them.'
       ],
       history: [
         'Every year pilgrims from Egypt came along this coast with their camels, and everything depended on water. At the beginning of the 11th century the valley of Duba had seven sweet wells.',
-        'In the Ottoman period four remained in use. Three of them, built of limestone, go back to the 17th century and served the pilgrim caravan. A family of Duba dug the fourth later.',
+        'In the Ottoman period four remained in use. Three of them, built of limestone, go back to the 17th century and served the pilgrim caravan. The fourth was dug by a family of Duba. The Heritage Commission\'s sign at the site dates it to the last century.',
         'When more and more pilgrims travelled by steamship in the late 19th century, the great caravan along the coast came to an end.'
       ],
       religious: ['Built specifically to water Hajj pilgrims on the Egyptian coastal route.'],
-      highlights: ['Four 17th-century limestone-lined wells'],
-      hours: { summary: 'Open at all times', details: [], note: 'Remote site — confirm access locally.' },
+      highlights: ['Four limestone-lined wells, three of them from the 17th century'],
+      hours: { summary: 'No set hours; fenced, seen from outside', details: [], note: 'A wire fence with barbed wire stands around the wells. You can see them through the fence. Ask locally if you want to go inside.' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Duba Valley.', transport: 'Car or 4x4.' },
       bestTime: 'October – April', duration: '30 minutes',
       dress: 'Sturdy shoes, sun protection.',
-      tips: ['Combine with the Duba Historic Area.']
+      tips: ['Combine with the Duba Historic Area.', 'The best light is near sunset, when the stones turn golden.', 'The site is protected by the antiquities law. Do not climb on the walls of the wells.']
     },
     {
       id: 'duba-tiryam-stone-circles', name: 'Tiryam Archaeological Site (Stone Circles)', nativeName: 'موقع تريم الأثري (الدوائر الحجرية)',

@@ -8254,6 +8254,29 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   }
  ],
+ "duba-sultanic-wells": [
+  {
+   "src": "assets/photos/duba-sultanic-wells/1.webp",
+   "thumb": "assets/photos/duba-sultanic-wells/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-sultanic-wells/2.webp",
+   "thumb": "assets/photos/duba-sultanic-wells/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-sultanic-wells/3.webp",
+   "thumb": "assets/photos/duba-sultanic-wells/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
  "duba-corniche": [
   {
    "src": "assets/photos/duba-corniche/1.webp",
