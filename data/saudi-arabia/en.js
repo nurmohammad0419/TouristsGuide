@@ -1262,7 +1262,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       religious: null,
       highlights: ['Hilltop views over Duba', 'Old town and market below', '1933 limestone fort, former emirate headquarters', 'Courtyard with a mosque, old cannon barrels and a wooden boat'],
       hours: { summary: 'Daytime; announced in 2022: Sat to Thu 9:00 to 17:00, Fri 15:30 to 20:00', details: [], note: 'These hours are from a Heritage Commission announcement in May 2022. A recent visitor found no opening times posted at the castle, so go during the day and ask locally.' },
-      tickets: { required: false, price: 'Free (likely)', how: ['No booking.'], links: [] },
+      tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Duba old town.', transport: 'Taxi.' },
       bestTime: 'October – April', duration: '30 minutes', dress: 'Casual.', tips: ['Combine with Al-Muwaylih Castle nearby.', "The fort is protected by the antiquities law: do not write on, damage or remove anything."]
     },

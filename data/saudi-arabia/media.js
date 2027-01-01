@@ -5183,13 +5183,6 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   },
   {
-   "src": "assets/photos/al-muwaylih-castle/1.webp",
-   "thumb": "assets/photos/al-muwaylih-castle/1-sm.webp",
-   "credit": "اسماعيل مولوي",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%8A%D9%84%D8%AD.jpg"
-  },
-  {
    "src": "assets/photos/al-muwaylih-castle/2.webp",
    "thumb": "assets/photos/al-muwaylih-castle/2-sm.webp",
    "credit": "Heritage Commission",
