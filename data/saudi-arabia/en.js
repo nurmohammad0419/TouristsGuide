@@ -1254,14 +1254,14 @@ TG.registerCountry('saudi-arabia', 'en', {
       overview: ['King Abdulaziz Castle stands at the highest point of Duba\'s old town, overlooking the town\'s market and the Red Sea coast. A roughly 1,000 m² limestone fort, it served as the regional emirate\'s headquarters.', "Inside, rooms stand on all four sides of a courtyard, and a large mosque takes up most of the north side. Old objects are shown there, among them cannon barrels, a wooden carriage and a long wooden boat with a fish trap."],
       history: [
         'Duba was a stop on the coastal road of the Egyptian pilgrims long before the castle, and its harbour sheltered trading and fishing boats. Old wells for the caravans once stood in the valley.',
-        'Built in 1352H (1933 CE), partly with stone carried from the older Al-Muwaylih Castle nearby.',
+        'The castle was built in 1352H (1933 CE) at the highest point of the old town. The first stones came by sailing boat from the older Al-Muwaylih Castle and from Burqan Island. Later the builders used limestone from quarries near Duba.',
         "The Heritage Commission's sign says that it was built as the seat of government for the town. Builders from Yanbu, Al-Wajh and Duba worked on it together, in limestone and in the style of the older forts of the region.",
-        'It was built soon after the unification of the Kingdom, so it is one of the youngest forts in Saudi Arabia. A plaque over the eastern gate says that it was built in the reign of King Abdulaziz. It has four watchtowers.',
-        'For years it was the seat of the government of the area. It has been restored, and in 2022 the Heritage Commission put it on the national register of architectural heritage.'
+        'It was built soon after the unification of the Kingdom, so it is one of the youngest forts in Saudi Arabia. The plan is simple: a wide rectangular courtyard with rooms around it and a round tower at each of the four corners. The main gate is on the east side, and a second one is on the west. A plaque over the main gate says that it was built in the reign of King Abdulaziz in 1352H.',
+        'For years it was the seat of the government of the area. Later the national tourism and heritage authority restored it and prepared it as a museum of antiquities for Duba. In May 2022 the Heritage Commission named it among the heritage sites open to all visitors, and in the same year it was put on the national register of architectural heritage.'
       ],
       religious: null,
       highlights: ['Hilltop views over Duba', 'Old town and market below', '1933 limestone fort, former emirate headquarters', 'Courtyard with a mosque, old cannon barrels and a wooden boat'],
-      hours: { summary: 'Unconfirmed — check locally', details: [], note: '' },
+      hours: { summary: 'Daytime; announced in 2022: Sat to Thu 9:00 to 17:00, Fri 15:30 to 20:00', details: [], note: 'These hours are from a Heritage Commission announcement in May 2022. A recent visitor found no opening times posted at the castle, so go during the day and ask locally.' },
       tickets: { required: false, price: 'Free (likely)', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Duba old town.', transport: 'Taxi.' },
       bestTime: 'October – April', duration: '30 minutes', dress: 'Casual.', tips: ['Combine with Al-Muwaylih Castle nearby.', "The fort is protected by the antiquities law: do not write on, damage or remove anything."]
