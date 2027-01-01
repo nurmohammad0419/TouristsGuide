@@ -8210,6 +8210,50 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   }
  ],
+ "duba-historic-area": [
+  {
+   "src": "assets/photos/duba-historic-area/1.webp",
+   "thumb": "assets/photos/duba-historic-area/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-historic-area/2.webp",
+   "thumb": "assets/photos/duba-historic-area/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-historic-area/3.webp",
+   "thumb": "assets/photos/duba-historic-area/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-historic-area/4.webp",
+   "thumb": "assets/photos/duba-historic-area/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-historic-area/5.webp",
+   "thumb": "assets/photos/duba-historic-area/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-historic-area/6.webp",
+   "thumb": "assets/photos/duba-historic-area/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
  "duba-corniche": [
   {
    "src": "assets/photos/duba-corniche/1.webp",

@@ -16865,7 +16865,8 @@ TG.registerCountry('saudi-arabia', 'en', {
       tagline: 'Duba\'s old quarter — limestone houses, a historic souq, a Red Sea jetty and a souq-side mosque.',
       overview: [
         'Duba\'s historic area (Al-Balad) combines several features of the old pilgrim port in one walkable quarter: traditional limestone houses and the old Al-Balad Souq; Al-Saqalah, the town\'s historic jetty and maritime trade centre from the Ottoman era; and Al-Jami Mosque (also called the Souq Mosque), an old mosque near the port and market, currently under restoration.',
-        'Together these sit below King Abdulaziz Castle, which overlooks the whole quarter from Duba\'s highest point.'
+        'Together these sit below King Abdulaziz Castle, which overlooks the whole quarter from Duba\'s highest point.',
+        'The walls of the old houses are made of rough stones with wooden beams laid between them, and many still have their old wooden doors and shutters. Some houses are repaired, others are empty or half fallen.'
       ],
       history: [
         'Duba was a stop on the Egyptian pilgrim road along the coast, between the forts of Al-Muwaylih in the north and Al-Azlam in the south. The fresh wells of its valley made the place important.',
@@ -16879,7 +16880,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Duba old town, below King Abdulaziz Castle.', transport: 'Taxi.' },
       bestTime: 'October – April', duration: '1–2 hours',
       dress: 'Modest clothes.',
-      tips: ['Walk up to King Abdulaziz Castle afterwards for views over the whole quarter.']
+      tips: ['Walk up to King Abdulaziz Castle afterwards for views over the whole quarter.', 'Look at the empty houses from outside only, because their walls may be weak.']
     },
     {
       id: 'duba-sultanic-wells', name: 'Sultanic Wells of Duba Valley (Al-Abar Al-Sultaniyah)', nativeName: 'الآبار السلطانية بوادي ضباء',
