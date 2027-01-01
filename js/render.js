@@ -547,8 +547,8 @@
                 <p>${esc(r.description)}</p>
                 <dl class="region__stats">
                   <div><dt>${t('common.capital')}</dt><dd>${esc(r.capital)}</dd></div>
-                  <div><dt>${t('common.area')}</dt><dd>${fmt(r.area)} ${t('common.km2')}</dd></div>
-                  <div><dt>${t('common.population')}</dt><dd>≈ ${fmt(r.population, r.population < 1 ? 2 : 1)} ${t('common.million')}</dd></div>
+                  ${r.area ? `<div><dt>${t('common.area')}</dt><dd>${fmt(r.area)} ${t('common.km2')}</dd></div>` : ''}
+                  ${r.population ? `<div><dt>${t('common.population')}</dt><dd>≈ ${fmt(r.population, r.population < 1 ? 2 : 1)} ${t('common.million')}</dd></div>` : ''}
                   <div><dt>${esc(units)}</dt><dd>${r.governorates.length}${rd.size ? ` <small>(${t('country.nDisputed', { n: rd.size })})</small>` : ''}</dd></div>
                 </dl>
                 <details class="region__govs"><summary>${t('country.seeGovernorates', { units: esc(units.toLowerCase()) })} (${r.governorates.length})</summary>
@@ -627,8 +627,8 @@
           <p class="hero__sub reveal">${esc(r.description)}</p>
         </div>
         <div class="stats container">
-          <div class="stat reveal"><b>${fmt(r.population, r.population < 1 ? 2 : 1)}</b><span>${t('common.populationM')}</span></div>
-          <div class="stat reveal"><b>${fmt(r.area)}</b><span>${t('common.area')}</span></div>
+          ${r.population ? `<div class="stat reveal"><b>${fmt(r.population, r.population < 1 ? 2 : 1)}</b><span>${t('common.populationM')}</span></div>` : ''}
+          ${r.area ? `<div class="stat reveal"><b>${fmt(r.area)}</b><span>${t('common.area')}</span></div>` : ''}
           <div class="stat reveal"><b>${r.governorates.length}</b><span>${esc(ulab(data, true))}${disputedMap(data, r.id).size ? ` (${t('country.nDisputed', { n: disputedMap(data, r.id).size })})` : ''}</span></div>
           <div class="stat reveal"><b>${spots.length}</b><span>${t('nav.spots')}</span></div>
         </div>

@@ -1,0 +1,2741 @@
+/*
+ * Egypt — English content
+ * ---------------------------------------------------------------
+ * Edit freely. Each spot is one object inside `spots`; the fields are the same
+ * as in data/turkey/en.js. Photos live in media.js (keyed by spot id).
+ *
+ * PRICES AND HOURS: checked in December 2026 and January 2027 for foreign adults.
+ * Egypt changes ticket prices often, so every figure is indicative and the
+ * ticket office always wins.
+ * NOT LIVE YET: js/config.js still lists Egypt with status 'soon'.
+ */
+TG.registerCountry('egypt', 'en', {
+  meta: { lastReviewed: 'January 2027' },
+
+  name: 'Egypt',
+
+  officialName: 'Arab Republic of Egypt',
+
+  nativeName: 'مصر',
+
+  nativeLang: 'ar',
+
+  regionLabel: 'Region',
+
+  regionLabelPlural: 'Regions',
+
+  subdivisionLabel: 'City or area',
+
+  subdivisionLabelPlural: 'Cities and areas',
+
+  flag: '🇪🇬',
+
+  heroImage: 'assets/photos/giza-pyramids/3.webp',
+
+  tagline: 'Pharaohs, the Nile and the Red Sea.',
+
+  intro: [
+    'Egypt is a narrow green valley between two deserts. Almost everyone lives close to the Nile, and so did their ancestors, who built pyramids, temples and painted tombs along its banks for more than 3,000 years.',
+    'There is far more here than ancient stone. Cairo has one of the richest collections of Islamic buildings in the world, monks still pray in some of the oldest monasteries on Earth, Alexandria looks out on the Mediterranean, and the Red Sea has coral reefs a few steps from the beach. Out west, desert oases sit among white rocks and giant dunes.',
+    'Before you book, read your own government\'s travel advice. Most visitor areas are open and busy, but several border and desert areas are not, and the rules can change quickly.'
+  ],
+
+  stats: [
+    { value: 7, label: 'UNESCO sites' },
+    { value: 1002000, label: 'Area (km²)', format: 'compact' },
+    { value: 2450, label: 'Coastline (km, about)' },
+    { value: 5000, label: 'Years of recorded history (about)', format: 'compact' }
+  ],
+
+  facts: [
+    { icon: '🏛️', label: 'Capital', value: 'Cairo' },
+    { icon: '⚠️', label: 'Travel advice', value: 'Check your government\'s latest advice before booking; some desert and border areas are off limits' },
+    { icon: '🗣️', label: 'Official language', value: 'Arabic (English is common in tourist areas)' },
+    { icon: '🕌', label: 'Religion', value: 'Islam is the state religion; about one in ten Egyptians is Christian, mostly Coptic Orthodox' },
+    { icon: '💰', label: 'Currency', value: 'Egyptian pound (EGP)' },
+    { icon: '🕒', label: 'Time zone', value: 'UTC+2, and UTC+3 in summer' },
+    { icon: '📞', label: 'Calling code', value: '+20' },
+    { icon: '🚨', label: 'Emergency', value: 'Police 122 · Ambulance 123 · Tourist police 126 · Fire 180' },
+    { icon: '🔌', label: 'Electricity', value: '220 V, 50 Hz — Type C and F plugs (two round pins)' },
+    { icon: '🚗', label: 'Driving side', value: 'Right' },
+    { icon: '🏔️', label: 'Highest point', value: 'Mount Catherine, South Sinai, about 2,640 m' },
+    { icon: '🌊', label: 'Seas', value: 'Mediterranean Sea and Red Sea' },
+    { icon: '🎉', label: 'National Day', value: '23 July' },
+    { icon: '🏛️', label: 'Government', value: 'Republic with 27 governorates' },
+    { icon: '🛂', label: 'Tourist visa', value: 'On arrival or online for many nationalities; others apply before travel' },
+    { icon: '📅', label: 'Weekend', value: 'Friday and Saturday' },
+    { icon: '🌐', label: 'Internet domain', value: '.eg' }
+  ],
+
+  overview: [
+    { title: 'Safety and travel advice', icon: '⚠️', text: 'Cairo, the Nile Valley, Alexandria and the southern Sinai and Red Sea resorts are the main visitor areas. In January 2027 the UK government advised against all travel to North Sinai and close to the Libyan border, and against all but essential travel to parts of the Western Desert, the northern part of South Sinai and the Hala\'ib Triangle. Read your own government\'s advice before booking and again before flying, and check that your insurance covers you.' },
+    { title: 'Geography', icon: '🗺️', text: 'The Nile runs the length of the country and spreads into a wide delta north of Cairo. West of the river is the Western Desert, a huge plain of sand and rock with a handful of oases. East of it, dry mountains drop to the Red Sea. The Sinai Peninsula, beyond the Suez Canal, holds the highest peaks.' },
+    { title: 'History', icon: '📜', text: 'Egypt was united under one king around 3100 BC. The Old Kingdom built the great pyramids, the New Kingdom cut the royal tombs of Luxor, and Alexander the Great founded Alexandria in 331 BC. After Cleopatra\'s death in 30 BC Egypt became Roman, and later an early centre of Christianity. Arab armies brought Islam in 641, and the Fatimids founded Cairo in 969. Mamluk and Ottoman rulers followed, then the family of Muhammad Ali. British control began in 1882, and the republic was declared in 1953.' },
+    { title: 'Faith & culture', icon: '🕌', text: 'Most Egyptians are Muslim, and a large Christian community, mainly Coptic Orthodox, is one of the oldest in the world. Mosques, churches and monasteries often stand close together. Hospitality, humour, tea and long evenings in cafés are part of daily life, and Egyptian films and songs are known across the Arab world.' },
+    { title: 'Shopping', icon: '🛍️', text: 'Khan el-Khalili in Cairo is the best-known market, and Luxor and Aswan have lively souks of their own. Good buys are spices, cotton, hand-blown glass, copper, inlaid boxes and cartouches. Bargaining is normal. Never buy anything offered as a real antiquity: taking antiquities out of the country is a serious crime.' },
+    { title: 'Food', icon: '🍲', text: 'Try koshari (rice, lentils, pasta and tomato sauce), ful and ta\'ameya for breakfast, molokhia, stuffed pigeon, grilled fish in Alexandria and feteer, a flaky layered pastry. Drink tea, sugar cane juice or hibiscus karkadeh. Use bottled or filtered water.' },
+    { title: 'Climate', icon: '☀️', text: 'October to April is the best time for most of the country: warm days and cool nights. Luxor and Aswan pass 40 °C in summer, when visits are best at opening time. Alexandria is milder and can be wet in winter. Spring sometimes brings the khamsin, a hot, dusty wind. Desert and Sinai nights in winter are cold.' },
+    { title: 'Laws and manners', icon: '🤝', text: 'Dress modestly in towns, and cover shoulders and knees in mosques, churches and monasteries. Ask before photographing people, and never photograph soldiers, police, bridges, checkpoints or the Suez Canal. Drones are banned without official permission. Alcohol is for licensed places only. Carry your passport or a copy. In Ramadan, do not eat or drink in the street in daylight.' }
+  ],
+
+  unesco: [
+    { name: 'Memphis and its Necropolis — the Pyramid Fields from Giza to Dahshur', year: 1979, spot: 'giza-pyramids' },
+    { name: 'Ancient Thebes with its Necropolis', year: 1979, spot: 'karnak-temple' },
+    { name: 'Nubian Monuments from Abu Simbel to Philae', year: 1979, spot: 'abu-simbel' },
+    { name: 'Historic Cairo', year: 1979, spot: 'al-muizz-street' },
+    { name: 'Abu Mena', year: 1979, spot: 'abu-mena' },
+    { name: 'Saint Catherine Area', year: 2002, spot: 'saint-catherine-monastery' },
+    { name: 'Wadi Al-Hitan (Whale Valley)', year: 2005, spot: 'wadi-al-hitan' }
+  ],
+
+  categories: {
+    ancient: { label: 'Ancient Egypt', icon: '🏺' },
+    religious: { label: 'Mosques & churches', icon: '🕌' },
+    heritage: { label: 'Heritage & old towns', icon: '🏛️' },
+    museums: { label: 'Museums', icon: '🖼️' },
+    nature: { label: 'Nature & desert', icon: '🏜️' },
+    coast: { label: 'Coast & diving', icon: '🌊' },
+    modern: { label: 'Modern', icon: '🏙️' },
+    shopping: { label: 'Shopping', icon: '🛍️' },
+    entertainment: { label: 'Family & fun', icon: '🎢' }
+  },
+
+  regions: [
+    { id: 'cairo', name: 'Cairo', nativeName: 'القاهرة', capital: 'Cairo', description: 'The capital holds the old city of a thousand minarets, the Coptic quarter, the citadel and two of the country\'s great museums.', history: ['The Arab commander Amr ibn al-As founded Fustat beside a Roman fortress in 641. The Fatimids built a new walled city, al-Qahira, just north of it in 969, and that name became Cairo.', 'Under the Mamluk sultans, from 1250 to 1517, Cairo was one of the largest and richest cities in the world. Many of the mosques and schools you see today date from that time.'], governorates: ['Cairo'] },
+    { id: 'giza', name: 'Giza & Saqqara', nativeName: 'الجيزة وسقارة', capital: 'Giza', description: 'On the west bank of the Nile, the desert edge is lined with pyramids, from the famous three at Giza to the first step pyramid at Saqqara and the early experiments at Dahshur.', history: ['This was the burial ground of Memphis, the capital of the Old Kingdom. Kings built pyramids along the desert edge from about 2670 BC.', 'The pyramid fields from Giza to Dahshur were listed by UNESCO in 1979. The Grand Egyptian Museum opened beside them in November 2025.'], governorates: ['Saqqara', 'Dahshur', 'Mit Rahina'] },
+    { id: 'alexandria', name: 'Alexandria & North Coast', nativeName: 'الإسكندرية والساحل الشمالي', capital: 'Alexandria', description: 'Egypt\'s second city faces the Mediterranean with a long seafront, Greek and Roman remains and a modern library. Beaches and the battlefield of El Alamein lie to the west.', history: ['Alexander the Great founded the city in 331 BC. Under the Ptolemies its lighthouse and library were famous across the ancient world.', 'In the 19th and early 20th centuries it grew again as a busy port with large Greek, Italian and other communities.'], governorates: ['Borg El Arab', 'El Alamein', 'Marsa Matruh'] },
+    { id: 'delta-canal', name: 'Nile Delta & Suez Canal', nativeName: 'الدلتا وقناة السويس', capital: 'Tanta', description: 'Few tourists stop in the green delta, which hides ruined capitals, desert monasteries and the brick houses of Rosetta. The canal cities stand along one of the busiest waterways in the world.', history: ['Several ancient capitals stood in the delta, among them Tanis and Bubastis. Much of their stone was carried off in later times.', 'The Suez Canal opened in 1869. Egypt nationalised it in 1956, and a wider section opened in 2015.'], governorates: ['Rosetta', 'Wadi El Natrun', 'San el-Hagar', 'Ismailia', 'Port Said'] },
+    { id: 'middle-egypt', name: 'Fayoum & Middle Egypt', nativeName: 'الفيوم ومصر الوسطى', capital: 'Minya', description: 'Lakes, waterfalls and fossil whales lie within reach of Cairo in the Fayoum. Further south are painted rock tombs, Akhenaten\'s lost capital and some of the oldest monasteries.', history: ['Kings of the Middle Kingdom turned the Fayoum into rich farmland about 1900 BC.', 'Around 1346 BC Akhenaten built a new capital at Amarna for his one god, the Aten. It was abandoned soon after his death.'], governorates: ['Fayoum', 'Meidum', 'Al-Qusiya', 'Sohag'] },
+    { id: 'luxor', name: 'Luxor & Upper Egypt', nativeName: 'الأقصر وصعيد مصر', capital: 'Luxor', description: 'Ancient Thebes has the greatest group of monuments in the country: Karnak and Luxor Temple on the east bank, royal tombs and temples on the west. Abydos and Dendera lie to the north.', history: ['Thebes was the religious heart of the New Kingdom, about 1550 to 1070 BC, when kings were buried in the hills across the river.', 'In November 1922 Howard Carter\'s team found the tomb of Tutankhamun here, almost complete.'], governorates: ['Qena', 'Abydos', 'Esna'] },
+    { id: 'aswan', name: 'Aswan & Nubia', nativeName: 'أسوان والنوبة', capital: 'Aswan', description: 'The Nile is at its most beautiful here, with granite islands, sailing boats and Nubian villages. Temples saved from the rising water stand at Philae, Kalabsha and Abu Simbel.', history: ['Aswan was the frontier town of ancient Egypt and the source of its red granite.', 'When the High Dam was built in the 1960s, a UNESCO campaign moved whole temples to higher ground. Many Nubian villages were lost under Lake Nasser, and their people were resettled.'], governorates: ['Abu Simbel', 'Kom Ombo', 'Edfu'] },
+    { id: 'red-sea', name: 'Red Sea Coast', nativeName: 'ساحل البحر الأحمر', capital: 'Hurghada', description: 'Coral reefs, islands and resorts run from El Gouna to Marsa Alam, with two of the oldest Christian monasteries in the mountains behind.', history: ['Ancient expeditions sailed from ports on this coast to the land of Punt.', 'Hurghada began as a fishing village in the early 20th century and became a resort from the 1980s.'], governorates: ['El Gouna', 'Zafarana', 'El Quseir', 'Marsa Alam', 'Safaga'] },
+    { id: 'south-sinai', name: 'South Sinai', nativeName: 'جنوب سيناء', capital: 'El Tor', description: 'High red mountains meet some of the best diving water in the world. Mount Sinai and Saint Catherine\'s Monastery stand inland from Sharm El Sheikh, Dahab and Nuweiba.', history: ['Pilgrims have come to the foot of Mount Sinai since at least the 4th century.', 'Israel occupied Sinai in 1967. It returned to Egypt in stages, ending in 1982, with Taba following in 1989.'], governorates: ['Saint Catherine', 'Sharm El Sheikh', 'Dahab', 'Nuweiba', 'Taba'] },
+    { id: 'western-desert', name: 'Western Desert & Oases', nativeName: 'الصحراء الغربية والواحات', capital: 'Kharga', description: 'Springs, palms and mud-brick towns break up a desert larger than many countries. Siwa keeps its own language, and the White Desert looks like a field of snow.', history: ['Caravans crossed this desert from oasis to oasis for thousands of years.', 'Alexander the Great travelled to the oracle at Siwa in 331 BC.'], governorates: ['Siwa', 'Farafra', 'Bahariya', 'Dakhla'] }
+  ],
+
+  travel: [
+    { icon: '⚠️', title: 'Travel advice first', text: 'Read your own government\'s page on Egypt before you book and again before you fly. North Sinai, the Libyan border and parts of the Western Desert are closed or advised against, and some desert trips need a permit and an official guide.' },
+    { icon: '🛂', title: 'Visa', text: 'Citizens of many countries can buy a 30-day tourist visa at the airport for 30 US dollars in cash (2026 price). Cairo Airport has also sold digital visas by card since August 2026, for 36 dollars. The online e-Visa is open to about 75 nationalities. Visitors who fly to Sharm El Sheikh and stay only in the south Sinai resorts for up to 15 days can often enter on a free stamp. Passports must be valid for at least 6 months. A government levy went up by 3 dollars on 1 January 2027, so expect to pay a little more.', link: { label: 'Official e-Visa portal', url: 'https://visa2egypt.gov.eg' } },
+    { icon: '✈️', title: 'Getting in', text: 'Cairo (CAI) is the main gateway. Sphinx International (SPX) is closer to the pyramids. Hurghada (HRG), Sharm El Sheikh (SSH) and Marsa Alam (RMF) serve the Red Sea, Luxor (LXR) and Aswan (ASW) serve the south, and Alexandria uses Borg El Arab (HBE).' },
+    { icon: '🚆', title: 'Getting around', text: 'Trains run from Alexandria through Cairo to Luxor and Aswan, with day trains and a sleeper. Domestic flights save time on long trips, and comfortable coaches reach the Red Sea and Sinai. Cairo has a cheap metro with three lines, and a monorail to the new capital opened in 2026. Ride-hailing apps show the price before you get in. A Nile cruise between Luxor and Aswan usually takes three or four nights.', link: { label: 'Egyptian National Railways', url: 'https://enr.gov.eg' } },
+    { icon: '🎟️', title: 'Tickets and passes', text: 'Most big sites take bank cards only, so carry one that works abroad, plus a spare. Prices here are for foreign adults in Egyptian pounds and were checked in December 2026. Students with a valid card usually pay half. The Grand Egyptian Museum is sold online only, with a time slot. Ask about the five-day Cairo and Luxor passes if you plan many sites.', link: { label: 'Ministry of Tourism and Antiquities sites', url: 'https://egymonuments.gov.eg' } },
+    { icon: '💳', title: 'Money and tips', text: 'Cards work in hotels, large shops and the main ticket offices. Keep small notes for taxis, cafés, toilets and tips, called baksheesh, which are expected for small services. Agree the price of a boat, carriage or camel ride before you start.' },
+    { icon: '🕌', title: 'Mosques, churches & Ramadan', text: 'Muslims can pray in any mosque. Other visitors are welcome in the historic mosques outside prayer times. Monasteries may close during fasts and feasts. Many sites shorten their hours in Ramadan, so check before you go.' },
+    { icon: '⛑️', title: 'Heat, sea & roads', text: 'Carry water and a hat, and start early in the south. Dive only with a well-reviewed operator, and do not touch coral or feed fish. Avoid long road journeys at night. Ask about safety and insurance before you book a balloon, quad bike or boat trip.' }
+  ],
+
+  spots: [
+    {
+      id: 'egyptian-museum-cairo', name: 'Egyptian Museum, Tahrir', nativeName: 'المتحف المصري بالتحرير',
+      region: 'cairo', city: 'Cairo', categories: ['museums', 'ancient'], featured: true,
+      coords: [30.0478, 31.2336], wiki: 'https://en.wikipedia.org/wiki/Egyptian_Museum',
+      tagline: 'The pink museum that taught the world about ancient Egypt.',
+      overview: [
+        'The old museum on Tahrir Square is packed with statues, coffins, jewellery and papyri from every period of ancient Egypt. Tutankhamun\'s treasures have moved to the Grand Egyptian Museum, but the halls are still full of first-rate pieces.',
+        'Look for the Narmer Palette, the statue of King Khafre with a falcon behind his head, and the gold of the royal tombs of Tanis.'
+      ],
+      history: [
+        'Egypt\'s antiquities were shown in several places in Cairo before this building was made for them. The French architect Marcel Dourgnon designed it, and it opened in November 1902.',
+        'In April 2021, 22 royal mummies were carried through the city in a televised parade to their new home in Fustat. The last of Tutankhamun\'s objects left in October 2025 for the new museum at Giza.'
+      ],
+      religious: null,
+      highlights: ['Narmer Palette', 'Diorite statue of King Khafre', 'Treasures of Tanis', 'Amarna room'],
+      hours: { summary: 'Daily 9:00 – 17:00; ticket office closes at 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 550 for adults, EGP 275 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'On the north side of Tahrir Square in central Cairo', transport: 'Sadat station on Metro lines 1 and 2, at Tahrir Square' },
+      bestTime: 'At opening time, before the tour groups', duration: '2–3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Labels are short, so a guide or audio guide helps a lot.', 'The Grand Egyptian Museum needs a separate day and ticket.', 'The royal mummies are now in the National Museum of Egyptian Civilization, not here.']
+    },
+    {
+      id: 'national-museum-egyptian-civilization', name: 'National Museum of Egyptian Civilization', nativeName: 'المتحف القومي للحضارة المصرية',
+      region: 'cairo', city: 'Cairo', categories: ['museums', 'ancient'], featured: true,
+      coords: [30.0084, 31.2482], wiki: 'https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization',
+      tagline: 'Meet the pharaohs themselves, face to face.',
+      overview: [
+        'This modern museum in Fustat tells the story of Egypt from prehistory to today in one large hall. Most people come for the floor below, where 20 royal mummies lie in dark, quiet rooms designed like the Valley of the Kings.',
+        'Among them are Ramses II, Seti I and Queen Hatshepsut. The building looks over a small lake near the oldest part of Cairo.'
+      ],
+      history: [
+        'The idea goes back to a UNESCO campaign of the 1980s. The museum opened in part in 2017.',
+        'It opened fully in April 2021, when the Pharaohs\' Golden Parade brought 22 mummies, 18 kings and 4 queens, from Tahrir Square. Twenty of them are on show.'
+      ],
+      religious: null,
+      highlights: ['Royal Mummies Hall', 'Main hall from prehistory to modern times', 'Textile museum', 'View over the lake of Ain El Sira'],
+      hours: { summary: 'Daily from 9:00; closing time differs between sources (16:00 or 17:00), with an evening opening on Friday', note: 'Confirm the hours on the museum website.' },
+      tickets: { required: true, price: 'EGP 550 for adults, EGP 300 for students', how: ['One ticket covers the main hall and the mummies.', 'An increase to EGP 700 was announced for 1 April 2027.'], links: [{ label: 'Official website', url: 'https://nmec.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Fustat, south of the old city', transport: 'Taxi or ride-hailing app; Mar Girgis metro station is about 2 km away' },
+      bestTime: 'Any time of year; weekday mornings are quietest', duration: '2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Photography is not allowed in the Royal Mummies Hall.', 'Combine it with Coptic Cairo, a short taxi ride away.']
+    },
+    {
+      id: 'cairo-citadel', name: 'Citadel of Saladin', nativeName: 'قلعة صلاح الدين',
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'religious', 'museums'], featured: true,
+      coords: [30.0293, 31.2621], wiki: 'https://en.wikipedia.org/wiki/Cairo_Citadel',
+      tagline: 'Seven centuries of power on a hill above the city.',
+      overview: [
+        'The citadel was the seat of Egypt\'s rulers for almost 700 years. Inside its walls are mosques, palaces and museums, and a terrace with a view over Cairo that reaches the pyramids on a clear day.',
+        'The Mosque of Muhammad Ali, with its tall thin minarets and lamp-lit dome, is the landmark of the skyline. The older Mosque of al-Nasir Muhammad next to it is quieter and just as fine.'
+      ],
+      history: [
+        'Saladin began the fortress in 1176 to defend Cairo against the Crusaders. Later sultans enlarged it, and al-Nasir Muhammad built his mosque here in the early 14th century.',
+        'In 1811 Muhammad Ali invited the Mamluk leaders to a ceremony here and had them killed on the way out, which ended their power. He built the great Ottoman-style mosque between 1830 and 1848 and is buried in it. Rulers lived in the citadel until Abdeen Palace replaced it in 1874.'
+      ],
+      religious: ['The mosques inside the walls are open to visitors of every faith. Muslims can pray there.'],
+      highlights: ['Mosque of Muhammad Ali', 'Mosque of al-Nasir Muhammad', 'Terrace view over Cairo', 'Military and police museums'],
+      hours: { summary: 'Daily from 8:00 (9:00 in summer) to 16:00 or 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 550 for adults, EGP 275 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Salah Salem Street, on the edge of the Mokattam hills', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Late afternoon on a clear day', duration: '2–3 hours',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['Shoes come off in the mosques, so socks are useful.', 'Sultan Hassan and al-Rifa\'i mosques are a short walk downhill.']
+    },
+    {
+      id: 'khan-el-khalili', name: 'Khan el-Khalili', nativeName: 'خان الخليلي',
+      region: 'cairo', city: 'Cairo', categories: ['shopping', 'heritage'], featured: true,
+      coords: [30.0477, 31.2623], wiki: 'https://en.wikipedia.org/wiki/Khan_el-Khalili',
+      tagline: 'A market that has hardly stopped talking since 1382.',
+      overview: [
+        'Cairo\'s most famous market is a maze of lanes filled with lamps, silver, spices, perfume bottles and plenty of souvenirs. The further you go from the main square, the more you find craftsmen at work.',
+        'Stop for mint tea at El Fishawy, a café that says it has been open day and night for more than two hundred years.'
+      ],
+      history: [
+        'The Mamluk emir Jaharkas al-Khalili built a large inn for merchants here in 1382, on the site of the burial ground of the Fatimid caliphs. The market took his name.',
+        'Sultan al-Ghuri rebuilt much of it in the early 16th century, and some of his gateways still stand. The novelist Naguib Mahfouz, who won the Nobel Prize in 1988, grew up nearby and set several books in these lanes.'
+      ],
+      religious: null,
+      highlights: ['Old gateways of Sultan al-Ghuri', 'El Fishawy café', 'Lamps, copper and silver', 'Al-Hussein Square'],
+      hours: { summary: 'Shops about 10:00 – 23:00; quieter on Friday morning, and some shops close on Sunday', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Next to al-Hussein Square in Islamic Cairo; streets are narrow, so get out at the square', transport: 'Bab El Shaaria or Attaba metro station, then a 15–20 minute walk, or a taxi' },
+      bestTime: 'Late afternoon and evening', duration: '1–3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Bargain with a smile; the first price is rarely the last.', 'Keep your bag closed in the crowd.', 'Anything sold as a real antiquity is either fake or illegal.']
+    },
+    {
+      id: 'al-azhar-mosque', name: 'Al-Azhar Mosque', nativeName: 'الجامع الأزهر',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true, featured: true,
+      coords: [30.0457, 31.2626], wiki: 'https://en.wikipedia.org/wiki/Al-Azhar_Mosque',
+      tagline: 'The first mosque of Cairo and a thousand years of learning.',
+      overview: [
+        'Al-Azhar is the heart of religious study in Egypt and one of the most respected centres of Sunni learning in the world. Its white marble courtyard is calm, bright and often full of students reading.',
+        'Five minarets from different centuries rise over the walls, so the building is a short history of Cairo\'s architecture.'
+      ],
+      history: [
+        'The Fatimid general Jawhar al-Siqilli began the mosque in 970, soon after he founded Cairo, and the first prayers were held in 972. Teaching began within a few years.',
+        'Saladin ended its Shia teaching in the 12th century, and the Mamluks revived it as a Sunni school. In 1961 it became a modern university with many faculties, while the mosque kept its study circles.'
+      ],
+      religious: ['A working mosque for the five daily prayers and the Friday prayer, with study circles open to worshippers.'],
+      highlights: ['White marble courtyard', 'Double minaret of Sultan al-Ghuri', 'Old prayer hall with its forest of columns'],
+      hours: { summary: 'Open daily; visitors should avoid the prayer times', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Al-Azhar Street, opposite al-Hussein Square', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Morning, between prayers', duration: '45 minutes',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['Women are lent a robe at the door if they need one.', 'Khan el-Khalili is just across the road.']
+    },
+    {
+      id: 'al-muizz-street', name: 'Al-Muizz Street', nativeName: 'شارع المعز لدين الله الفاطمي',
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'religious'], featured: true,
+      coords: [30.0508, 31.2613], wiki: 'https://en.wikipedia.org/wiki/Muizz_Street',
+      tagline: 'One kilometre with more medieval monuments than most cities.',
+      overview: [
+        'This was the main street of Fatimid and Mamluk Cairo. Mosques, schools, fountains and merchants\' houses stand shoulder to shoulder between two old city gates, Bab al-Futuh in the north and Bab Zuwayla in the south.',
+        'The northern half is paved and mostly free of cars. At night the stone fronts are lit, and families come out to walk.'
+      ],
+      history: [
+        'The street was laid out when Cairo was founded in 969 and is named after the Fatimid caliph al-Mu\'izz. Two palaces once faced each other here, and the open space between them gave the area its name, Bayn al-Qasrayn.',
+        'Historic Cairo became a UNESCO World Heritage Site in 1979. A long restoration turned the northern part into an open-air museum about 2010.'
+      ],
+      religious: null,
+      highlights: ['Bab al-Futuh and Bab al-Nasr gates', 'Al-Aqmar Mosque with its carved front', 'Sabil-Kuttab of Katkhuda', 'Evening lights'],
+      hours: { summary: 'The street is always open; monuments about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free to walk; EGP 220 for the monuments ticket', how: ['One ticket covers several monuments on the street. Buy it at the ticket office near the Qalawun complex.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Between al-Azhar Street and Bab al-Futuh; enter on foot', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Late afternoon into the evening', duration: '2–3 hours',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['Start at Bab al-Futuh and walk south, which ends at Khan el-Khalili.', 'Some monuments close without notice for repairs.']
+    },
+    {
+      id: 'qalawun-complex', name: 'Qalawun Complex', nativeName: 'مجموعة السلطان قلاوون',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true,
+      coords: [30.0496, 31.261], wiki: 'https://en.wikipedia.org/wiki/Qalawun_complex',
+      tagline: 'A hospital, a school and one of the most beautiful tombs in Islam.',
+      overview: ['Three buildings in one stand on al-Muizz Street: a school, a tomb and what is left of a great hospital. The tomb chamber is the reason to come, with its coloured marble, carved stucco, gilded ceiling and soft light through stained glass.'],
+      history: [
+        'Sultan al-Mansur Qalawun had the whole complex built in only about thirteen months in 1284 and 1285. He was a former slave soldier who rose to rule Egypt and Syria.',
+        'The hospital treated rich and poor without charge, and medical care went on at this place for centuries. An eye hospital still works on the site.'
+      ],
+      religious: null,
+      highlights: ['Tomb chamber of Sultan Qalawun', 'Marble and mother-of-pearl walls', 'Minaret decorated with stucco lace'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'Included in the al-Muizz Street ticket, EGP 220', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Al-Muizz Street, a few minutes\' walk north of Khan el-Khalili', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Morning, when light comes through the windows', duration: '45 minutes',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['Ask whether the tomb chamber is open before you pay.']
+    },
+    {
+      id: 'al-hakim-mosque', name: 'Mosque of al-Hakim', nativeName: 'جامع الحاكم بأمر الله',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true,
+      coords: [30.0545, 31.2637], wiki: 'https://en.wikipedia.org/wiki/Al-Hakim_Mosque',
+      tagline: 'A huge, bright courtyard beside the northern gates.',
+      overview: ['The second largest Fatimid mosque in Cairo has a wide courtyard of polished marble and two strange, tower-like minarets. It is peaceful, and children often play on the cool floor in the evening.'],
+      history: [
+        'Caliph al-Aziz began the mosque in 990, and his son al-Hakim finished it in 1013. An earthquake in 1303 damaged the minarets, and they were strengthened with the heavy bases you see today.',
+        'Over the centuries the building served as a prison, a stable, a French fort and a store. The Dawoodi Bohra community, who trace their faith to the Fatimids, rebuilt it about 1980. After more restoration it reopened in February 2023.'
+      ],
+      religious: ['A working mosque, important to the Bohra community.'],
+      highlights: ['Marble courtyard', 'Monumental entrance', 'Minarets inside stone towers'],
+      hours: { summary: 'Open daily; visit between prayers', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Beside Bab al-Futuh at the north end of al-Muizz Street', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Late afternoon', duration: '30 minutes',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['Walk through Bab al-Futuh next door to see the old city wall.']
+    },
+    {
+      id: 'bayt-al-suhaymi', name: 'Bayt al-Suhaymi', nativeName: 'بيت السحيمي',
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'museums'],
+      coords: [30.0522, 31.2624], wiki: 'https://en.wikipedia.org/wiki/Bayt_al-Suhaymi',
+      tagline: 'How a rich Cairo family lived, courtyard and all.',
+      overview: ['This merchant\'s house is the best place to see domestic life in Ottoman Cairo. Rooms open onto a garden courtyard, and wooden mashrabiya screens let the breeze in while keeping the family out of sight.'],
+      history: [
+        'The oldest part was built in 1648 by Abd al-Wahhab al-Tablawi, and a second part was added in 1796. It is named after Sheikh al-Suhaymi, a scholar of al-Azhar who was its last private owner.',
+        'The house was restored in the 1990s with help from the Arab Fund for Economic and Social Development.'
+      ],
+      religious: null,
+      highlights: ['Garden courtyard', 'Mashrabiya windows', 'Painted ceilings and tiled rooms'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 (al-Muizz Street ticket)', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Al-Darb al-Asfar, a lane off the northern part of al-Muizz Street', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Morning', duration: '45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Folk music and puppet shows are sometimes held here in the evening; ask at the door.']
+    },
+    {
+      id: 'al-hussein-mosque', name: 'Al-Hussein Mosque', nativeName: 'مسجد الإمام الحسين',
+      region: 'cairo', city: 'Cairo', categories: ['religious'], muslimSite: true,
+      coords: [30.0478, 31.2631], wiki: 'https://en.wikipedia.org/wiki/Al-Hussein_Mosque,_Cairo',
+      tagline: 'The mosque Cairo loves most.',
+      overview: ['Named after Husayn ibn Ali, the grandson of the Prophet Muhammad (peace be upon him), this mosque is one of the most visited in Egypt. The square in front fills with families every evening, above all in Ramadan.'],
+      history: [
+        'Many Muslims in Egypt believe that the head of Husayn was brought here from Ascalon in 1153, in the Fatimid period. Other places also claim it.',
+        'The present building, with its Gothic touches, dates mostly from 1874 under Khedive Ismail. It was restored and enlarged again in 2022.'
+      ],
+      religious: ['A working mosque with separate entrances for men and women. Visitors who are not Muslim usually see it from the square.'],
+      highlights: ['Shrine of Husayn', 'Busy square with cafés', 'Large folding sunshades'],
+      hours: { summary: 'Open daily for prayer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Al-Hussein Square, next to Khan el-Khalili', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Evening, especially in Ramadan', duration: '30 minutes',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['On the Prophet\'s birthday and Husayn\'s own festival the area is extremely crowded.']
+    },
+    {
+      id: 'al-ghuri-complex', name: 'Al-Ghuri Complex', nativeName: 'مجموعة السلطان الغوري',
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'religious'],
+      coords: [30.0458, 31.2597], wiki: 'https://en.wikipedia.org/wiki/Sultan_Al-Ghuri_Complex',
+      tagline: 'The last great work of the Mamluks.',
+      overview: ['Two striped buildings face each other across al-Muizz Street: a mosque with a school on one side, and a tomb with a fountain on the other. Around the corner is the merchants\' inn, the Wikala, where artists now work.'],
+      history: [
+        'Sultan Qansuh al-Ghuri built the complex between 1503 and 1505. He was killed in battle against the Ottomans near Aleppo in 1516, and his body was never found, so he does not lie in his own tomb.',
+        'Within a year Egypt was an Ottoman province.'
+      ],
+      religious: null,
+      highlights: ['Striped stone fronts', 'Red chequered minaret', 'Wikala al-Ghuri with its tall courtyard'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 150 for the dome; EGP 100 for the Wikala', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Al-Azhar Street at al-Muizz Street, on the south side of the footbridge', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Afternoon', duration: '1 hour',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['The Wikala has long hosted a popular Sufi dance show on some evenings. Ask there for the current days.']
+    },
+    {
+      id: 'bab-zuwayla', name: 'Bab Zuwayla', nativeName: 'باب زويلة',
+      region: 'cairo', city: 'Cairo', categories: ['heritage'],
+      coords: [30.0428, 31.2578], wiki: 'https://en.wikipedia.org/wiki/Bab_Zuweila',
+      tagline: 'Climb a gate for the best view of old Cairo.',
+      overview: ['The southern gate of the Fatimid city has two round towers that carry the minarets of the mosque next door. You can walk along the top and then climb a minaret for a view over hundreds of domes.'],
+      history: [
+        'The gate was built in 1092 under the vizier Badr al-Jamali. It is named after the Zuwayla, a Berber tribe whose soldiers lived nearby.',
+        'It was also a place of public punishment. Tuman Bay, the last Mamluk sultan, was hanged here in 1517. Sultan al-Mu\'ayyad used the towers as the base for his two minarets in the early 15th century.'
+      ],
+      religious: null,
+      highlights: ['Rooftop walk', 'Minarets of al-Mu\'ayyad', 'Tentmakers\' Market across the street'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 100 for adults, EGP 50 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'South end of al-Muizz Street, 10 minutes\' walk from al-Azhar Street', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Mid-afternoon, for warm light on the domes', duration: '45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The minaret stairs are dark, steep and narrow.', 'Visit the covered Tentmakers\' Market, al-Khayamiya, for hand-sewn cloth.']
+    },
+    {
+      id: 'sultan-hassan-mosque', name: 'Mosque-Madrasa of Sultan Hassan', nativeName: 'مسجد ومدرسة السلطان حسن',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true, featured: true,
+      coords: [30.0321, 31.2564], wiki: 'https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan',
+      tagline: 'Mamluk Cairo at its most powerful.',
+      overview: [
+        'The walls rise like a cliff, and the doorway alone is almost 38 metres high. Inside, a dark passage leads to an open courtyard with four great arched halls, where chains for hundreds of lamps hang in the silence.',
+        'Many visitors find it the most impressive building in Islamic Cairo.'
+      ],
+      history: [
+        'Sultan al-Nasir Hassan began it in 1356, a few years after the Black Death. It was a mosque and a school for the four Sunni schools of law, with rooms for the students.',
+        'A minaret fell in 1361 and killed many people. The sultan was murdered soon after, and his body was never recovered. The building is so strong that rebels later used it to fire on the citadel opposite.'
+      ],
+      religious: null,
+      highlights: ['Giant entrance portal', 'Courtyard with four vaulted halls', 'Marble prayer niche', 'Tomb chamber under the dome'],
+      hours: { summary: 'Daily about 9:00 – 16:00; closed to visitors around Friday prayers', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students', how: ['The ticket also covers the al-Rifa\'i Mosque next door.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Salah al-Din Square, below the citadel', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Morning, when sun reaches the courtyard', duration: '1 hour',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['Stand in the centre and listen: the echo is part of the building.']
+    },
+    {
+      id: 'al-rifai-mosque', name: 'Al-Rifa\'i Mosque', nativeName: 'مسجد الرفاعي',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true,
+      coords: [30.0328, 31.2571], wiki: 'https://en.wikipedia.org/wiki/Al-Rifa\'i_Mosque',
+      tagline: 'Kings of Egypt and the last Shah of Iran rest here.',
+      overview: ['Built to match its huge neighbour, Sultan Hassan, this mosque looks medieval but is only about a century old. Marble from several countries, gilded ceilings and carved wood make it one of the richest interiors in Cairo.'],
+      history: [
+        'Khushyar Hanim, mother of Khedive Ismail, ordered it in 1869 on the site of an older shrine linked to the Rifa\'i Sufi order. Work stopped for years and ended in 1912.',
+        'It is the burial place of Khedive Ismail, King Fuad I and King Farouk. Mohammad Reza Pahlavi, the last Shah of Iran, who died in Cairo in 1980, is also buried here.'
+      ],
+      religious: null,
+      highlights: ['Royal tombs', 'Tomb of the last Shah of Iran', 'Gilded ceilings and coloured marble'],
+      hours: { summary: 'Daily about 9:00 – 16:00; closed to visitors around Friday prayers', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'Included in the Sultan Hassan ticket, EGP 220', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Salah al-Din Square, opposite Sultan Hassan', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Morning', duration: '30–45 minutes',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['See Sultan Hassan first, then compare the two.']
+    },
+    {
+      id: 'ibn-tulun-mosque', name: 'Mosque of Ibn Tulun', nativeName: 'مسجد أحمد بن طولون',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true, featured: true,
+      coords: [30.0288, 31.2495], wiki: 'https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun',
+      tagline: 'The oldest mosque in Cairo that still keeps its first form.',
+      overview: ['A vast, quiet courtyard is ringed by pointed arches with delicate carved stucco. The spiral minaret, with a staircase on the outside, is like no other in the city.'],
+      history: [
+        'Ahmad ibn Tulun was sent from Iraq to govern Egypt and made himself almost independent. He built the mosque between 876 and 879 as the centre of his new city, al-Qata\'i, in the brick style of Samarra.',
+        'The rest of his city was destroyed in 905. The Mamluk sultan Lajin, who had once hidden in the empty mosque, restored it in 1296.'
+      ],
+      religious: null,
+      highlights: ['Spiral minaret', 'Carved stucco arches', 'Quranic text on sycamore wood around the halls'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free, or a small ticket; sources differ', how: ['One 2026 guide lists EGP 200–300. Ask at the door.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Al-Saliba Street, between the citadel and Sayyida Zeinab', transport: 'Sayyida Zeinab metro station, then a 15–20 minute walk' },
+      bestTime: 'Early morning or late afternoon', duration: '45 minutes',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['The Gayer-Anderson Museum is attached to the outer wall.', 'Attendants who lend shoe covers expect a small tip.']
+    },
+    {
+      id: 'gayer-anderson-museum', name: 'Gayer-Anderson Museum', nativeName: 'متحف جاير أندرسون',
+      region: 'cairo', city: 'Cairo', categories: ['museums', 'heritage'],
+      coords: [30.0285, 31.2505], wiki: 'https://en.wikipedia.org/wiki/Gayer-Anderson_Museum',
+      tagline: 'Two old houses, one collector and a James Bond scene.',
+      overview: ['Two houses joined by a bridge are filled with carpets, furniture and curiosities gathered by a British army doctor. Secret viewing corners, a marble fountain room and a roof terrace make it one of Cairo\'s most charming museums.'],
+      history: [
+        'The houses date from 1540 and 1631. Locals called them Bayt al-Kritliyya, the house of the Cretan woman.',
+        'Major Robert Gayer-Anderson restored them and lived here from 1935 to 1942. He gave his collection to Egypt when he left. Scenes of the film The Spy Who Loved Me were shot here in the 1970s.'
+      ],
+      religious: null,
+      highlights: ['Reception hall with a fountain', 'Roof terrace with carved screens', 'Persian and Chinese rooms'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 100 for adults, EGP 50 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Beside the Mosque of Ibn Tulun', transport: 'Sayyida Zeinab metro station, then a 15–20 minute walk' },
+      bestTime: 'Morning, together with Ibn Tulun', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Ask the staff to show you the hidden women\'s gallery behind a cupboard.']
+    },
+    {
+      id: 'sayyida-zainab-mosque', name: 'Sayyida Zainab Mosque', nativeName: 'مسجد السيدة زينب',
+      region: 'cairo', city: 'Cairo', categories: ['religious'], muslimSite: true,
+      coords: [30.0317, 31.2421], wiki: 'https://en.wikipedia.org/wiki/Al-Sayeda_Zainab_Mosque,_Cairo',
+      tagline: 'A beloved shrine in the middle of a living neighbourhood.',
+      overview: ['The mosque honours Zainab, granddaughter of the Prophet Muhammad (peace be upon him). Its blue and gold shrine draws visitors from all over Egypt, and the streets around it are known for traditional food.'],
+      history: [
+        'Many Egyptians believe that Sayyida Zainab came to Egypt and was buried here in the 7th century. Others hold that her grave is near Damascus.',
+        'The mosque was rebuilt several times. The present building dates mainly from 1885, with later additions, and it reopened after restoration in May 2024.'
+      ],
+      religious: ['A working mosque, with separate areas for men and women at the shrine.'],
+      highlights: ['Shrine of Sayyida Zainab', 'Old food streets of the quarter'],
+      hours: { summary: 'Open daily for prayer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Sayyida Zeinab Square', transport: 'Sayyida Zeinab metro station (line 1), then a 10-minute walk' },
+      bestTime: 'Evening', duration: '30 minutes',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['The yearly festival in the Islamic month of Rajab brings huge crowds.']
+    },
+    {
+      id: 'amr-ibn-al-as-mosque', name: 'Mosque of Amr ibn al-As', nativeName: 'جامع عمرو بن العاص',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true,
+      coords: [30.0102, 31.233], wiki: 'https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As',
+      tagline: 'Where the first mosque in Egypt, and in Africa, was built.',
+      overview: ['This large, airy mosque stands on the site of the first mosque of Egypt. Little is left of the early building, but the long rows of columns and the open courtyard still give a strong sense of space.'],
+      history: [
+        'Amr ibn al-As, the commander who brought Islam to Egypt, founded the mosque in 641 or 642 beside his camp, which grew into the city of Fustat. Tradition says that a dove nesting on his tent decided the place.',
+        'The first mosque was a small hall with palm trunks for columns. It was enlarged many times, burned with Fustat in 1168, and was restored by Saladin. Most of what you see is from later rebuilding.'
+      ],
+      religious: ['A working mosque for the daily and Friday prayers, very full on Ramadan nights.'],
+      highlights: ['Rows of reused ancient columns', 'Open courtyard with a fountain', 'Calm close to the Coptic churches'],
+      hours: { summary: 'Open daily; visit between prayers', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Sidi Hassan al-Anwar Street, Old Cairo', transport: 'Mar Girgis metro station (line 1), then a 10-minute walk' },
+      bestTime: 'Morning, with a visit to Coptic Cairo', duration: '30 minutes',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['Robes are lent to visitors at the entrance.']
+    },
+    {
+      id: 'hanging-church', name: 'Hanging Church', nativeName: 'الكنيسة المعلقة',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], featured: true,
+      coords: [30.0053, 31.2302], wiki: 'https://en.wikipedia.org/wiki/Hanging_Church',
+      tagline: 'A church that hangs over a Roman gate.',
+      overview: [
+        'Dedicated to the Virgin Mary, this is the best-known church in Coptic Cairo. It was built over the gatehouse of a Roman fortress, so the floor really does hang above a passage. Glass panels let you look down.',
+        'Inside are a wooden ceiling shaped like an upturned boat, a marble pulpit on slender columns and screens inlaid with ebony and ivory.'
+      ],
+      history: [
+        'The fortress of Babylon below is Roman. A church may have stood here from the 3rd or 4th century, but most of the present building dates from the 7th century and later.',
+        'From the 11th century it was for a long time the seat of the Coptic Pope. A major restoration ended in 2014.'
+      ],
+      religious: ['A working Coptic Orthodox church.'],
+      highlights: ['Boat-shaped timber roof', 'Marble pulpit', '110 icons', 'Glass view down into the Roman gate'],
+      hours: { summary: 'Daily about 9:00 – 16:00; services on Friday and Sunday mornings', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Mar Girgis Street, Old Cairo', transport: 'Mar Girgis metro station (line 1), directly opposite' },
+      bestTime: 'Weekday morning', duration: '45 minutes',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Most sights of Coptic Cairo are within five minutes\' walk.']
+    },
+    {
+      id: 'coptic-museum', name: 'Coptic Museum', nativeName: 'المتحف القبطي',
+      region: 'cairo', city: 'Cairo', categories: ['museums', 'religious'],
+      coords: [30.0058, 31.2308], wiki: 'https://en.wikipedia.org/wiki/Coptic_Museum',
+      tagline: 'The largest collection of Coptic Christian art in the world.',
+      overview: ['Carved stone, woven cloth, icons and early books show how ancient Egyptian art slowly became Christian art. The building itself is a pleasure, with painted wooden ceilings and quiet courtyards.'],
+      history: [
+        'Marcus Simaika, a Coptic notable, founded the museum in 1908 to save objects from old churches. It became a state museum in 1931.',
+        'It holds some of the Nag Hammadi books, early Christian texts that a farmer found in a jar in Upper Egypt in 1945.'
+      ],
+      religious: null,
+      highlights: ['Nag Hammadi manuscripts', 'Coptic textiles', 'Carved capitals from Saqqara monastery', 'Wooden ceilings'],
+      hours: { summary: 'Daily from 9:00 to 16:00 or 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 280 for adults, EGP 140 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Mar Girgis Street, beside the Hanging Church', transport: 'Mar Girgis metro station (line 1)' },
+      bestTime: 'Any time of year', duration: '1–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Walk between the Roman towers at the entrance before you go in.']
+    },
+    {
+      id: 'abu-serga-church', name: 'Church of Saint Sergius (Abu Serga)', nativeName: 'كنيسة أبي سرجة',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'],
+      coords: [30.0061, 31.2311], wiki: 'https://en.wikipedia.org/wiki/Saints_Sergius_and_Bacchus_Church',
+      tagline: 'The cave where the Holy Family is said to have rested.',
+      overview: ['You go down from a sunken lane to one of the oldest churches in Cairo. Under the altar is a small crypt where, by tradition, Mary, Joseph and the child Jesus stayed during their flight into Egypt.'],
+      history: [
+        'The church is dedicated to Sergius and Bacchus, two soldier saints killed in Syria in the early 4th century. It was founded in the 4th or 5th century and rebuilt many times.',
+        'Several patriarchs were elected here. The crypt used to flood when the Nile was high, until modern works dried it.'
+      ],
+      religious: ['A working Coptic Orthodox church and a stop on the Holy Family trail.'],
+      highlights: ['Crypt of the Holy Family', 'Ancient marble columns', 'Sunken medieval lane'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Inside the old walled quarter of Coptic Cairo', transport: 'Mar Girgis metro station (line 1)' },
+      bestTime: 'Weekday morning', duration: '30 minutes',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Find the lane by the low stairway on Mar Girgis Street.']
+    },
+    {
+      id: 'ben-ezra-synagogue', name: 'Ben Ezra Synagogue', nativeName: 'معبد بن عزرا',
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'],
+      coords: [30.0058, 31.2312], wiki: 'https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue',
+      tagline: 'A store room here changed what we know of the Middle Ages.',
+      overview: ['This small, beautifully decorated synagogue no longer holds regular services, but it is open to visitors. Geometric patterns in marble, wood and mother-of-pearl cover the hall.'],
+      history: [
+        'By tradition it began as a church that the Jewish community bought in 882. It was rebuilt several times, and the present building dates mainly from the 1890s.',
+        'In the 19th century hundreds of thousands of old pages were found in its store room. This Cairo Geniza, now mostly in Cambridge, records the daily life, trade and letters of medieval people around the Mediterranean. The restored synagogue reopened in 2023.'
+      ],
+      religious: null,
+      highlights: ['Marble and inlaid wood', 'Story of the Cairo Geniza'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Coptic Cairo, at the end of the sunken lane', transport: 'Mar Girgis metro station (line 1)' },
+      bestTime: 'Weekday morning', duration: '20–30 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Photography inside is often not allowed.']
+    },
+    {
+      id: 'cave-church-mokattam', name: 'Cave Church of Saint Simon', nativeName: 'دير القديس سمعان الخراز',
+      region: 'cairo', city: 'Cairo', categories: ['religious'],
+      coords: [30.0313, 31.2762], wiki: 'https://en.wikipedia.org/wiki/Monastery_of_Saint_Simon,_Cairo',
+      tagline: 'An enormous church cut into a cliff.',
+      overview: [
+        'High in the Mokattam cliffs, rows of stone seats lead down to a stage in a huge natural cave. It is one of the largest churches in the Middle East, with room for many thousands of people, and carved Bible scenes cover the rock around it.',
+        'The way there passes through the quarter of the Zabbaleen, the families who collect and recycle much of Cairo\'s rubbish.'
+      ],
+      history: [
+        'The Zabbaleen, many of them Christian farmers from Upper Egypt, were moved to the foot of the hill about 1970. They began to build churches in the caves in the following years.',
+        'The church is named after Simon the Tanner, a 10th-century craftsman. In Coptic tradition his prayer moved the Mokattam mountain.'
+      ],
+      religious: ['A working Coptic Orthodox monastery.'],
+      highlights: ['Open-air cave hall', 'Rock carvings by the Polish artist Mario', 'View over Cairo'],
+      hours: { summary: 'Daily in daylight; services on Thursday evening and Sunday', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free; donations welcome', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Manshiyat Nasser, on the Mokattam hill. Use a taxi driver who knows the way.', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Morning', duration: '1 hour',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Ask before you photograph people in the quarter.']
+    },
+    {
+      id: 'al-azhar-park', name: 'Al-Azhar Park', nativeName: 'حديقة الأزهر',
+      region: 'cairo', city: 'Cairo', categories: ['nature', 'modern'],
+      coords: [30.0405, 31.2647], wiki: 'https://en.wikipedia.org/wiki/Al-Azhar_Park',
+      tagline: 'Green hills where a mountain of rubbish used to be.',
+      overview: ['Lawns, water channels and palm avenues climb a hill between the old city and the citadel. At sunset the call to prayer rises from every side, and the view over the minarets is unforgettable.'],
+      history: [
+        'For about 500 years this was Cairo\'s rubbish dump. The Aga Khan offered a park to the city in 1984, and it opened in 2005.',
+        'While the hill was being shaped, workers uncovered a long stretch of Saladin\'s 12th-century city wall, which was then restored together with the nearby Darb al-Ahmar quarter.'
+      ],
+      religious: null,
+      highlights: ['Sunset over the old city', 'Restored Ayyubid wall', 'Lakeside café'],
+      hours: { summary: 'Daily from about 9:00 until late evening', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'A small entry fee, which changes by day', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Salah Salem Street; taxis stop at the main gate', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'An hour before sunset', duration: '2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Weekends and public holidays are very busy with families.']
+    },
+    {
+      id: 'museum-of-islamic-art-cairo', name: 'Museum of Islamic Art', nativeName: 'متحف الفن الإسلامي',
+      region: 'cairo', city: 'Cairo', categories: ['museums', 'heritage'],
+      coords: [30.0444, 31.2524], wiki: 'https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Cairo',
+      tagline: 'One of the world\'s great collections of Islamic art.',
+      overview: ['Lamps, carved wood, pottery, metalwork, carpets and manuscripts from across the Muslim world fill 25 galleries. The museum is calm and well arranged, and it helps you understand the mosques outside.'],
+      history: [
+        'The collection began in the 1880s in the ruined Mosque of al-Hakim, and the present building opened in 1903.',
+        'A car bomb aimed at the police headquarters opposite badly damaged the museum in January 2014. After a long international repair effort it reopened in January 2017.'
+      ],
+      religious: null,
+      highlights: ['Mamluk glass lamps', 'Fatimid carved wood from the palaces', 'Inlaid metal and scientific instruments'],
+      hours: { summary: 'Daily from 9:00 to 16:00 or 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 340 for adults, EGP 170 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Port Said Street, Bab al-Khalq', transport: 'Mohamed Naguib metro station (line 2), then a 10–15 minute walk' },
+      bestTime: 'Any time of year', duration: '1–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Visit before you walk al-Muizz Street; the buildings will make more sense.']
+    },
+    {
+      id: 'abdeen-palace', name: 'Abdeen Palace Museums', nativeName: 'متاحف قصر عابدين',
+      region: 'cairo', city: 'Cairo', categories: ['museums', 'heritage'],
+      coords: [30.0427, 31.2478], wiki: 'https://en.wikipedia.org/wiki/Abdeen_Palace',
+      tagline: 'Royal silver, medals and very unusual guns.',
+      overview: ['Part of this working presidential palace holds museums of arms, medals, silver and gifts to heads of state. The halls of the palace itself are not open, but the collections show how Egypt\'s last kings lived.'],
+      history: [
+        'Khedive Ismail ordered the palace when he wanted Cairo to look like Paris. It was finished in 1874, and the ruler moved here from the citadel.',
+        'In February 1942 British tanks surrounded it to force King Farouk to change his government. The king lost his throne ten years later.'
+      ],
+      religious: null,
+      highlights: ['Arms museum with decorated pistols and daggers', 'Royal silver and glass', 'Presidential gifts'],
+      hours: { summary: 'Daily about 9:00 – 17:00', note: 'Hours are not confirmed for 2027; check before you go.' },
+      tickets: { required: true, price: 'A small entry fee', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'The visitors\' entrance is at the back of the palace, in Abdeen', transport: 'Mohamed Naguib metro station (line 2), then a 5–10 minute walk' },
+      bestTime: 'Morning', duration: '1–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Do not photograph the guards or the front of the palace.']
+    },
+    {
+      id: 'cairo-tower', name: 'Cairo Tower', nativeName: 'برج القاهرة',
+      region: 'cairo', city: 'Cairo', categories: ['modern'],
+      coords: [30.0459, 31.2243], wiki: 'https://en.wikipedia.org/wiki/Cairo_Tower',
+      tagline: 'A concrete lotus with the whole city at its feet.',
+      overview: ['The 187-metre tower stands among the gardens and clubs of Gezira island. A lift takes you to a round platform with telescopes, and on a clear day the pyramids stand out on the horizon.'],
+      history: [
+        'The Egyptian architect Naoum Shebib designed it with a lattice shell inspired by the lotus plant. It was built between 1956 and 1961.',
+        'A popular story says that President Nasser paid for it with money the United States had sent to win his favour.'
+      ],
+      religious: null,
+      highlights: ['360-degree platform', 'Revolving restaurant', 'City lights at night'],
+      hours: { summary: 'Daily from about 9:00 until midnight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'About EGP 220–320 for foreign visitors, depending on the time', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Gezira island, Zamalek', transport: 'Opera station on Metro line 2, then a 10–15 minute walk' },
+      bestTime: 'Just before sunset on a clear day', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Queues for the lift are longest at sunset and on weekends.']
+    },
+    {
+      id: 'baron-empain-palace', name: 'Baron Empain Palace', nativeName: 'قصر البارون إمبان',
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'museums'],
+      coords: [30.0867, 31.3303], wiki: 'https://en.wikipedia.org/wiki/Baron_Empain_Palace',
+      tagline: 'A Hindu temple dream on the road to the airport.',
+      overview: ['Elephants, dancers and snakes cover this strange palace, built of concrete in the style of Asian temples. After years of ghost stories and neglect it is now open, with an exhibition about the district of Heliopolis.'],
+      history: [
+        'The Belgian businessman Édouard Empain founded Heliopolis as a new town in the desert in 1905. The French architect Alexandre Marcel designed the palace for him, and it was finished about 1911.',
+        'The family sold it in the 1950s, and it stood empty for decades. It reopened after restoration in June 2020.'
+      ],
+      religious: null,
+      highlights: ['Carved elephants and dancers', 'Spiral tower', 'Roof terrace', 'Old Heliopolis tram car'],
+      hours: { summary: 'Daily about 9:00 – 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students; the roof costs EGP 120 more', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'El-Orouba Street, Heliopolis, about 15 minutes from Cairo Airport', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Late afternoon, when the stone turns gold', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['It is an easy stop on the way to or from the airport.']
+    },
+    {
+      id: 'manial-palace', name: 'Prince Mohammed Ali Palace, Manial', nativeName: 'قصر الأمير محمد علي بالمنيل',
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'museums'],
+      coords: [30.0277, 31.2291], wiki: 'https://en.wikipedia.org/wiki/Manial_Palace_and_Museum',
+      tagline: 'A prince\'s private tribute to Islamic art.',
+      overview: ['Every room of this palace on Roda island is a different style: Ottoman tiles, Moroccan wood, Persian patterns and Syrian ceilings. The garden has old banyan trees and rare plants from several continents.'],
+      history: [
+        'Prince Mohammed Ali Tewfik, uncle of King Farouk and for years the heir to the throne, built it between 1901 and 1929. He planned much of it himself.',
+        'He collected art to honour crafts that he feared would be lost, and he left the palace to the Egyptian people.'
+      ],
+      religious: null,
+      highlights: ['Throne hall', 'Small mosque covered in blue tiles', 'Garden with giant banyan trees', 'Hunting museum'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Roda island, near the Manial bridge', transport: 'Sayyida Zeinab metro station, then about 15 minutes on foot, or a taxi' },
+      bestTime: 'Morning', duration: '1–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['It is one of the quietest sights in central Cairo.']
+    },
+    {
+      id: 'nilometer-roda', name: 'Nilometer, Roda Island', nativeName: 'مقياس النيل بالروضة',
+      region: 'cairo', city: 'Cairo', categories: ['heritage'],
+      coords: [30.007, 31.2249], wiki: 'https://en.wikipedia.org/wiki/Nilometer',
+      tagline: 'The column that set Egypt\'s taxes for a thousand years.',
+      overview: ['A carved marble column stands in a deep stone pit under a painted cone-shaped roof. Officials used it to measure the yearly Nile flood, because its height told them how good the harvest would be.'],
+      history: [
+        'The Abbasid caliph al-Mutawakkil had it built in 861, which makes it one of the oldest Islamic structures in Egypt that keeps its original form.',
+        'Too little water meant famine, and too much meant disaster. Taxes were fixed by the mark. The Aswan dams ended the floods, and the tunnels to the river are now blocked.'
+      ],
+      religious: null,
+      highlights: ['Marked marble column', 'Stairs down into the pit', 'Painted wooden dome', 'Small palace and the Umm Kulthum Museum next door'],
+      hours: { summary: 'Daily about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 120 for adults, EGP 60 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Southern tip of Roda island', transport: 'Mar Girgis metro station, then a taxi or a 15-minute walk over the footbridge' },
+      bestTime: 'Any time of year', duration: '30 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The stairs have no railing, so watch children.']
+    },
+    {
+      id: 'giza-pyramids', name: 'Pyramids of Giza', nativeName: 'أهرامات الجيزة',
+      region: 'giza', city: 'Giza', categories: ['ancient'], featured: true,
+      coords: [29.9773, 31.1325], wiki: 'https://en.wikipedia.org/wiki/Giza_pyramid_complex',
+      tagline: 'The last wonder of the ancient world still standing.',
+      overview: [
+        'Three royal pyramids stand on a desert plateau at the edge of Cairo. The largest, built for King Khufu, was about 146 metres high and remained the tallest building on Earth for some 3,800 years.',
+        'Around the big three are smaller pyramids of queens, rows of nobles\' tombs and the causeway down to the Sphinx. Free electric buses now link the viewpoints, and private cars stay outside.'
+      ],
+      history: [
+        'Khufu\'s pyramid dates from about 2560 BC. His son Khafre built the second, which keeps some smooth casing stone at the top, and Menkaure the third. The blocks were moved by organised teams of Egyptian workers, not slaves, whose bakeries and tombs were found near the plateau.',
+        'Papyri discovered at Wadi al-Jarf on the Red Sea in 2013 include the logbook of Merer, an official who carried limestone for the Great Pyramid by boat.'
+      ],
+      religious: null,
+      highlights: ['Great Pyramid of Khufu', 'Pyramid of Khafre with its casing', 'Panorama viewpoint', 'Tomb of Queen Meresankh III'],
+      hours: { summary: 'Daily from 7:00; last entry about 16:00', note: 'Ramadan hours are shorter.' },
+      tickets: { required: true, price: 'EGP 700 for the plateau; about EGP 1,500 more to enter the Great Pyramid', how: ['Sources in December 2026 differ on the inside of the Great Pyramid: most say EGP 1,500, some EGP 1,000.', 'The inside of Khafre\'s pyramid costs EGP 280, rising to EGP 500 from 1 April 2027.', 'Students pay half. Bring a bank card.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI) or Sphinx International Airport (SPX)', road: 'The main visitor entrance is on the Cairo–Fayoum road. The Sphinx gate in Nazlet el-Samman is also in use.', transport: 'Giza metro station, then a taxi or ride-hailing app (about 20 minutes)' },
+      bestTime: 'At opening time, October – April', duration: '3–4 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The passages inside are steep, low and hot. Skip them if you have trouble with small spaces.', 'Agree a full price before any camel or horse ride, and refuse if the animals look unwell.', 'Guides or drivers who say the site is closed are usually trying to sell something.']
+    },
+    {
+      id: 'great-sphinx', name: 'Great Sphinx of Giza', nativeName: 'أبو الهول',
+      region: 'giza', city: 'Giza', categories: ['ancient'], featured: true,
+      coords: [29.9753, 31.1376], wiki: 'https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza',
+      tagline: 'A lion with a king\'s face, cut from the living rock.',
+      overview: ['The Sphinx is 73 metres long and 20 metres high, carved from a single ridge of limestone below the pyramids. You see it from a terrace beside Khafre\'s Valley Temple, a dramatic hall of plain red granite.'],
+      history: [
+        'Most scholars think that King Khafre had it made about 2500 BC and that the face is his. Desert sand covered it up to the neck for long periods.',
+        'A stone between its paws tells how Prince Thutmose fell asleep in its shade around 1400 BC and was promised the throne if he cleared the sand. The nose was broken off long before Napoleon, perhaps in the 14th century.'
+      ],
+      religious: null,
+      highlights: ['Viewing terrace', 'Granite Valley Temple of Khafre', 'Dream Stela between the paws'],
+      hours: { summary: 'Daily from 7:00; last entry about 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'Included in the Giza plateau ticket, EGP 700', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI) or Sphinx International Airport (SPX)', road: 'East side of the plateau, near the Sphinx gate in Nazlet el-Samman', transport: 'Free electric buses run here from the main visitor centre' },
+      bestTime: 'Morning, when the sun lights the face', duration: '45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Finish your visit here and leave by the Sphinx gate.']
+    },
+    {
+      id: 'grand-egyptian-museum', name: 'Grand Egyptian Museum', nativeName: 'المتحف المصري الكبير',
+      region: 'giza', city: 'Giza', categories: ['museums', 'ancient', 'modern'], featured: true,
+      coords: [29.9939, 31.1194], wiki: 'https://en.wikipedia.org/wiki/Grand_Egyptian_Museum',
+      tagline: 'Tutankhamun\'s whole treasure, together at last.',
+      overview: [
+        'The largest museum in the world devoted to one civilisation stands between Cairo and the pyramids. Ramses II greets you in the entrance hall, and a grand staircase lined with statues rises to windows that frame the pyramids.',
+        'For the first time, more than 5,000 objects from Tutankhamun\'s tomb are shown together, from the gold mask to his chariots and sandals.'
+      ],
+      history: [
+        'Heneghan Peng Architects of Dublin won the design competition in 2003. Building took about two decades, with long delays.',
+        'The main galleries opened for a trial in October 2024. The museum was officially inaugurated on 1 November 2025 and opened to the public, with the Tutankhamun galleries, on 4 November.'
+      ],
+      religious: null,
+      highlights: ['Gold mask and coffins of Tutankhamun', 'Colossus of Ramses II', 'Grand Staircase', 'Khufu\'s solar boats', 'Pyramid view'],
+      hours: { summary: 'Galleries daily 9:00 – 18:00, until 21:00 on Wednesday and Saturday', note: 'Winter hours and last entry can differ; your ticket shows the time slot.' },
+      tickets: { required: true, price: 'EGP 1,830 for adults; EGP 920 for students and children; under 6 free', how: ['Tickets are sold online only, for a fixed time slot. None are sold at the door.'], links: [{ label: 'Official tickets', url: 'https://visit-gem.com' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI) or Sphinx International Airport (SPX)', road: 'Cairo–Alexandria Desert Road, about 2 km from the pyramids', transport: 'Taxi or ride-hailing app. Metro line 4, with a station here, is expected from October 2027.' },
+      bestTime: 'Start of a morning slot, or Wednesday and Saturday evening', duration: '3–5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Book days ahead in the high season, from October to April.', 'Go to the Tutankhamun galleries first, then walk back through the main halls.']
+    },
+    {
+      id: 'saqqara', name: 'Saqqara & the Step Pyramid', nativeName: 'سقارة وهرم زوسر المدرج',
+      region: 'giza', city: 'Saqqara', categories: ['ancient'], featured: true,
+      coords: [29.8713, 31.2165], wiki: 'https://en.wikipedia.org/wiki/Saqqara',
+      tagline: 'Where building in stone began.',
+      overview: [
+        'The Step Pyramid of King Djoser is the oldest large stone building in the world. Around it stretches a burial ground that was used for more than 3,000 years and still produces new finds.',
+        'The painted tombs are the surprise. In the mastabas of Ti, Mereruka and Kagemni you see fishermen, dancers, bakers and hippos in lively detail.'
+      ],
+      history: [
+        'The architect Imhotep built the Step Pyramid about 2670 BC by stacking six flat tombs on top of each other. He was later worshipped as a god of healing.',
+        'The Serapeum, a tunnel with giant granite boxes for the sacred Apis bulls, was found by Auguste Mariette in 1851. Djoser\'s pyramid reopened in 2020 after a 14-year restoration, and hundreds of sealed coffins have been found here since then.'
+      ],
+      religious: null,
+      highlights: ['Step Pyramid of Djoser', 'Serapeum of the bulls', 'Mastaba of Mereruka', 'Pyramid of Unas with the first Pyramid Texts', 'Imhotep Museum'],
+      hours: { summary: 'Daily 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 600; the all-inclusive ticket with the main tombs is EGP 1,400', how: ['Single extras: Step Pyramid interior EGP 280, Serapeum EGP 340, New Tombs EGP 400, Mereruka EGP 200.', 'Students pay half.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI) or Sphinx International Airport (SPX)', road: 'About 30 km south of central Cairo', transport: 'Hire a car with driver; there is no easy public transport' },
+      bestTime: 'Morning, October – April', duration: '3–4 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Combine it with Dahshur and Memphis in one day.', 'Bring a small torch for the tombs.']
+    },
+    {
+      id: 'dahshur', name: 'Dahshur — Bent & Red Pyramids', nativeName: 'دهشور — الهرم المنحني والهرم الأحمر',
+      region: 'giza', city: 'Dahshur', categories: ['ancient'], featured: true,
+      coords: [29.8086, 31.2062], wiki: 'https://en.wikipedia.org/wiki/Dahshur',
+      tagline: 'Two giant pyramids and almost nobody else.',
+      overview: ['South of Saqqara, two huge pyramids stand alone in the desert. You can climb down inside the Red Pyramid, which is included in the ticket, and walk around the Bent Pyramid, whose sides suddenly change angle half-way up.'],
+      history: [
+        'King Sneferu, the father of Khufu, built both about 2600 BC. The Bent Pyramid was probably started too steep and had to be corrected when cracks appeared.',
+        'The Red Pyramid, his next try, was the first successful smooth-sided pyramid and the model for Giza. The Bent Pyramid opened to visitors in 2019.'
+      ],
+      religious: null,
+      highlights: ['Inside of the Red Pyramid', 'Bent Pyramid with its outer casing', 'Black Pyramid of Amenemhat III in the distance'],
+      hours: { summary: 'Daily 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI) or Sphinx International Airport (SPX)', road: 'About 40 km south of central Cairo, 15–20 minutes beyond Saqqara', transport: 'Car with driver or tour' },
+      bestTime: 'Morning, October – April', duration: '1.5–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The passage into the Red Pyramid is long, steep and low. It smells of ammonia, and your legs will feel it the next day.']
+    },
+    {
+      id: 'memphis-mit-rahina', name: 'Memphis Open-Air Museum', nativeName: 'متحف ميت رهينة',
+      region: 'giza', city: 'Mit Rahina', categories: ['ancient', 'museums'],
+      coords: [29.8493, 31.255], wiki: 'https://en.wikipedia.org/wiki/Memphis,_Egypt',
+      tagline: 'What is left of Egypt\'s first capital.',
+      overview: ['A giant statue of Ramses II lies on its back in a small hall, so you can look at the carving of the face from above. Outside, among palm trees, are a large alabaster sphinx and other pieces of the lost city.'],
+      history: [
+        'Memphis was founded, by tradition, by King Menes when Egypt was united around 3100 BC. It remained one of the country\'s main cities for most of ancient history.',
+        'It declined after Alexandria was founded, and its stones were later reused to build Cairo. The colossus was found in 1820.'
+      ],
+      religious: null,
+      highlights: ['Colossus of Ramses II', 'Alabaster sphinx', 'Remains of the temple of Ptah'],
+      hours: { summary: 'Daily 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI) or Sphinx International Airport (SPX)', road: 'Mit Rahina village, about 25 km south of Cairo', transport: 'Car with driver, together with Saqqara' },
+      bestTime: 'Morning', duration: '45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['It is a short stop; give Saqqara most of your time.']
+    },
+    {
+      id: 'qaitbay-citadel', name: 'Citadel of Qaitbay', nativeName: 'قلعة قايتباي',
+      region: 'alexandria', city: 'Alexandria', categories: ['heritage', 'coast'], featured: true,
+      coords: [31.214, 29.8856], wiki: 'https://en.wikipedia.org/wiki/Citadel_of_Qaitbay',
+      tagline: 'A sea fort on the site of the ancient lighthouse.',
+      overview: ['The pale stone fort guards the eastern harbour of Alexandria at the end of a long curved seafront. Walk the walls for the sea wind and the view, then watch the fishing boats and the anglers below.'],
+      history: [
+        'The Lighthouse of Alexandria, one of the seven wonders of the ancient world, stood here from the 3rd century BC. Earthquakes ruined it, the last of them in the 14th century.',
+        'The Mamluk sultan Qaitbay built the fort in 1477 against the Ottomans and used some of the fallen stone. British ships damaged it in 1882, and it was repaired in the 20th century. Divers have found large blocks and statues on the seabed nearby.'
+      ],
+      religious: null,
+      highlights: ['Sea walls and towers', 'Small mosque inside the keep', 'View over the eastern harbour'],
+      hours: { summary: 'Daily from 9:00 to 17:00 or 18:00, later in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Western end of the Corniche', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Late afternoon; spring and autumn', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Winter storms can send waves over the road.', 'Try the fish restaurants of the Anfushi quarter nearby.']
+    },
+    {
+      id: 'bibliotheca-alexandrina', name: 'Bibliotheca Alexandrina', nativeName: 'مكتبة الإسكندرية',
+      region: 'alexandria', city: 'Alexandria', categories: ['modern', 'museums'], featured: true,
+      coords: [31.2089, 29.9092], wiki: 'https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina',
+      tagline: 'The ancient library, reborn as a tilted sun.',
+      overview: [
+        'A huge glass disc leans towards the sea, and its granite wall is carved with letters from about 120 writing systems. Under it, one of the largest reading rooms in the world steps down through eleven levels.',
+        'The building also holds museums of antiquities and manuscripts, art galleries and a planetarium.'
+      ],
+      history: [
+        'The ancient library was founded under the first Ptolemies, about 300 BC, and became the greatest centre of learning of its age. It faded over centuries; no single fire explains its end.',
+        'The Norwegian firm Snøhetta won the design competition in 1989, and the new library opened in October 2002 with the support of UNESCO.'
+      ],
+      religious: null,
+      highlights: ['Main reading room', 'Carved granite wall', 'Antiquities Museum', 'Planetarium'],
+      hours: { summary: 'Usually from 9:00 or 10:00 on weekdays, shorter on Saturday and closed on Friday', note: 'Hours change by season and during university exams; check the library website.' },
+      tickets: { required: true, price: 'A small entry fee; museums and the planetarium cost extra', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Official website', url: 'https://www.bibalex.org' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'On the Corniche at Shatby', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Weekday morning', duration: '2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Ask for the free short tour in English.', 'Large bags must be left at the entrance.']
+    },
+    {
+      id: 'catacombs-kom-el-shoqafa', name: 'Catacombs of Kom el-Shoqafa', nativeName: 'مقابر كوم الشقافة',
+      region: 'alexandria', city: 'Alexandria', categories: ['ancient'],
+      coords: [31.1786, 29.893], wiki: 'https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa',
+      tagline: 'Egyptian gods in Roman armour, deep underground.',
+      overview: ['A spiral staircase goes down to a strange underground cemetery, where Egyptian, Greek and Roman styles mix in one place. Anubis wears the uniform of a Roman soldier, and a dining room waits for families who came to eat with their dead.'],
+      history: [
+        'The tombs were cut in the 2nd century AD, probably for one rich family, and later held more than 300 bodies.',
+        'They were forgotten until September 1900, when, as the story goes, a donkey fell through the ground.'
+      ],
+      religious: null,
+      highlights: ['Spiral staircase', 'Main tomb with carved snakes and Anubis', 'Banquet hall', 'Hall of Caracalla'],
+      hours: { summary: 'Daily 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Karmouz district, about 10 minutes\' walk from Pompey\'s Pillar', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Morning', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The ground can be wet; wear shoes that grip.']
+    },
+    {
+      id: 'pompeys-pillar', name: 'Pompey\'s Pillar & the Serapeum', nativeName: 'عمود السواري والسرابيوم',
+      region: 'alexandria', city: 'Alexandria', categories: ['ancient'],
+      coords: [31.1826, 29.8963], wiki: 'https://en.wikipedia.org/wiki/Pompey%27s_Pillar',
+      tagline: 'A giant red column, all that stands of a great temple.',
+      overview: ['A single polished column of Aswan granite, almost 27 metres high with its base, rises above a field of ruins with two sphinxes. Under it run tunnels of the Serapeum, where part of the ancient library was kept.'],
+      history: [
+        'The Serapeum was the temple of Serapis, a god whom the Ptolemies created to unite Greeks and Egyptians. Christians destroyed it in 391.',
+        'Despite its name, the column has nothing to do with Pompey. It was raised about 298 in honour of the Roman emperor Diocletian.'
+      ],
+      religious: null,
+      highlights: ['Granite column', 'Sphinxes', 'Underground galleries'],
+      hours: { summary: 'Daily 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Karmouz district, south-west of the centre', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Morning', duration: '45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Visit together with the nearby catacombs.']
+    },
+    {
+      id: 'graeco-roman-museum', name: 'Graeco-Roman Museum', nativeName: 'المتحف اليوناني الروماني',
+      region: 'alexandria', city: 'Alexandria', categories: ['museums', 'ancient'],
+      coords: [31.1988, 29.9066], wiki: 'https://en.wikipedia.org/wiki/Graeco-Roman_Museum',
+      tagline: 'Where Egypt, Greece and Rome meet in marble.',
+      overview: ['After 18 years behind closed doors, the city\'s main museum is open again with thousands of objects: marble heads, painted tomb figures, mosaics, coins and a large stone bull.'],
+      history: [
+        'The Italian scholar Giuseppe Botti started the museum in 1892, and the building opened in 1895.',
+        'It closed in 2005 for repairs that lasted far longer than planned, and reopened in October 2023.'
+      ],
+      religious: null,
+      highlights: ['Tanagra figurines', 'Apis bull from the Serapeum', 'Mosaic portrait thought to be Queen Berenice II'],
+      hours: { summary: 'Daily 9:00 – 15:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 400 for adults, EGP 200 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Museum Street, near Fouad Street in the centre', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Any time of year', duration: '1.5–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The Roman theatre of Kom el-Dikka is about 10 minutes\' walk away.']
+    },
+    {
+      id: 'kom-el-dikka', name: 'Roman Theatre, Kom el-Dikka', nativeName: 'المسرح الروماني بكوم الدكة',
+      region: 'alexandria', city: 'Alexandria', categories: ['ancient'],
+      coords: [31.1947, 29.904], wiki: 'https://en.wikipedia.org/wiki/Kom_El_Deka',
+      tagline: 'Marble seats in the middle of the modern city.',
+      overview: ['Thirteen rows of white marble seats curve around a small stage, a few steps from the railway station. Around it are Roman baths, lecture halls and a villa with fine bird mosaics.'],
+      history: [
+        'The area was a hill of rubble under a Napoleonic fort. Workers who came to clear it for building in 1960 found the theatre, and Polish and Egyptian teams have worked here since.',
+        'The small lecture halls date from the 5th to the 7th century, so the place may have been part of a late Roman university.'
+      ],
+      religious: null,
+      highlights: ['Small marble theatre', 'Villa of the Birds mosaics', 'Roman baths and lecture halls'],
+      hours: { summary: 'Daily 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Near Misr railway station', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Morning', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Stand on the marked stone of the stage and speak: the sound carries clearly.']
+    },
+    {
+      id: 'alexandria-national-museum', name: 'Alexandria National Museum', nativeName: 'متحف الإسكندرية القومي',
+      region: 'alexandria', city: 'Alexandria', categories: ['museums'],
+      coords: [31.2008, 29.9133], wiki: 'https://en.wikipedia.org/wiki/Alexandria_National_Museum',
+      tagline: 'The story of the city on three floors.',
+      overview: ['An Italian-style mansion gives a clear, short history of Egypt: pharaohs in the basement, Greeks and Romans on the ground floor, Christians and Muslims above. Some pieces were raised from the harbour.'],
+      history: ['The house was built in the 1920s for a rich timber merchant and was later used by the United States consulate. It opened as a museum at the end of 2003.'],
+      religious: null,
+      highlights: ['Finds from the sunken harbour', 'Copy of a tomb chamber in the basement', 'Islamic coins, glass and weapons'],
+      hours: { summary: 'Daily 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Fouad Street', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Any time of year', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['A good first stop if you have only one day in the city.']
+    },
+    {
+      id: 'royal-jewelry-museum', name: 'Royal Jewelry Museum', nativeName: 'متحف المجوهرات الملكية',
+      region: 'alexandria', city: 'Alexandria', categories: ['museums', 'heritage'],
+      coords: [31.2405, 29.9633], wiki: 'https://en.wikipedia.org/wiki/Royal_Jewelry_Museum',
+      tagline: 'A palace full of crowns, diamonds and royal toys.',
+      overview: ['The jewels of Egypt\'s last royal family are shown in a small palace that is a work of art itself, with painted glass, oak floors and bathrooms covered in tiles. There are tiaras, watches and even a gold chess set.'],
+      history: [
+        'The palace belonged to Princess Fatma al-Zahra and was completed about 1923. The jewels were taken by the state after the revolution of 1952 and kept in a bank for years.',
+        'The museum opened in 1986 and reopened after restoration in 2010.'
+      ],
+      religious: null,
+      highlights: ['Crown of Queen Farida', 'Painted glass windows', 'Chess set with diamonds'],
+      hours: { summary: 'Daily 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Zizinia, near the Gleem seafront', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Any time of year', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Look up at the ceilings as much as into the glass cases.']
+    },
+    {
+      id: 'montaza-gardens', name: 'Montaza Palace Gardens', nativeName: 'حدائق قصر المنتزه',
+      region: 'alexandria', city: 'Alexandria', categories: ['nature', 'coast', 'heritage'],
+      coords: [31.2876, 30.0178], wiki: 'https://en.wikipedia.org/wiki/Montaza_Palace',
+      tagline: 'Royal gardens, pine trees and quiet bays.',
+      overview: ['At the eastern end of the city, a large park with palms, pines and lawns surrounds two royal summer palaces. Small beaches and a bridge to a little island make it a favourite place for a family afternoon.'],
+      history: [
+        'Khedive Abbas Hilmi II built the smaller palace, the Salamlek, in 1892. King Fuad I added the larger one, the Haramlek, with its Florentine tower, in the 1920s and 1930s.',
+        'King Farouk was in Alexandria when the revolution forced him to leave Egypt in July 1952; he sailed from the city\'s Ras el-Tin Palace.'
+      ],
+      religious: null,
+      highlights: ['Haramlek Palace from outside', 'Bridge and small lighthouse', 'Beaches and pine woods'],
+      hours: { summary: 'Daily in daylight and evening', note: 'The gardens have been under renovation, so some parts may be closed.' },
+      tickets: { required: true, price: 'A small entry fee', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Eastern end of the Corniche, about 15 km from the centre', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Spring and autumn', duration: '2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The palaces are not open to the public.']
+    },
+    {
+      id: 'stanley-bridge-corniche', name: 'Stanley Bridge & the Corniche', nativeName: 'كوبري ستانلي وكورنيش الإسكندرية',
+      region: 'alexandria', city: 'Alexandria', categories: ['coast', 'modern'],
+      coords: [31.2352, 29.9488], wiki: 'https://en.wikipedia.org/wiki/Stanley_Bridge_(Alexandria)',
+      tagline: 'An evening walk with the whole city.',
+      overview: ['The seafront road follows the Mediterranean for many kilometres, past old hotels, cafés and beaches. The bridge over Stanley bay, with its four towers, is the favourite spot for sunset photos.'],
+      history: ['The Corniche was built in stages in the early 20th century. The bridge was completed in 2001 to ease traffic at the narrow bay, and its towers copy the style of the royal palace at Montaza.'],
+      religious: null,
+      highlights: ['Sunset from the bridge', 'Beach cabins of Stanley bay', 'Seafront cafés'],
+      hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Stanley, about 6 km east of the centre along the Corniche', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Sunset, spring to autumn', duration: '1–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Cross the seafront road only by the underpasses; traffic is fast.']
+    },
+    {
+      id: 'abu-al-abbas-al-mursi-mosque', name: 'Abu al-Abbas al-Mursi Mosque', nativeName: 'مسجد أبي العباس المرسي',
+      region: 'alexandria', city: 'Alexandria', categories: ['religious'], muslimSite: true,
+      coords: [31.2056, 29.8822], wiki: 'https://en.wikipedia.org/wiki/Abu_al-Abbas_al-Mursi_Mosque',
+      tagline: 'Alexandria\'s great white mosque beside the harbour.',
+      overview: ['Cream-coloured walls with rich carving, four domes and a tall minaret make this the finest mosque in the city. The square in front fills with families and children\'s rides in the evening.'],
+      history: [
+        'It stands over the tomb of Abu al-Abbas al-Mursi, a Sufi teacher from Murcia in Spain who settled in Alexandria and died in 1287.',
+        'The Italian architect Mario Rossi designed the present building, which was finished in the 1940s.'
+      ],
+      religious: ['A working mosque with a much-visited shrine.'],
+      highlights: ['Carved stone front', 'Eight-sided prayer hall', 'Square with two smaller mosques'],
+      hours: { summary: 'Open daily; visit between prayers', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'Anfushi, close to the Corniche and 15 minutes\' walk from Qaitbay', transport: 'Trains from Cairo take about 2.5–3 hours; then a taxi or ride-hailing app' },
+      bestTime: 'Late afternoon', duration: '30 minutes',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['Combine it with Qaitbay Citadel and a fish lunch.']
+    },
+    {
+      id: 'abu-mena', name: 'Abu Mena', nativeName: 'أبو مينا',
+      region: 'alexandria', city: 'Borg El Arab', categories: ['religious', 'ancient'],
+      coords: [30.8411, 29.6634], wiki: 'https://en.wikipedia.org/wiki/Abu_Mena',
+      tagline: 'A lost pilgrim city in the desert.',
+      overview: ['In late Roman times this was one of the most visited Christian shrines in the world. Today you see low walls of churches, baths and houses on the sand, beside a large modern monastery of Saint Mina.'],
+      history: [
+        'Menas was an Egyptian soldier who was killed for his faith about 296. Pilgrims came to his tomb and took home holy oil or water in small clay bottles, which have been found across Europe and Asia.',
+        'UNESCO listed the site in 1979. Rising groundwater put it on the danger list in 2001, and it was taken off that list in July 2025 after the water was lowered.'
+      ],
+      religious: null,
+      highlights: ['Foundations of the great basilica', 'Pilgrims\' baths', 'Modern Monastery of Saint Mina'],
+      hours: { summary: 'Daily in daylight', note: 'Ask the monastery about access to the ruins before you travel.' },
+      tickets: { required: false, price: 'Free; confirm at the gate', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'About 45 km south-west of Alexandria, near Borg El Arab', transport: 'Car with driver from Alexandria' },
+      bestTime: 'October – April', duration: '2 hours',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['There is little shade and few signs; a guide helps.']
+    },
+    {
+      id: 'el-alamein', name: 'El Alamein War Museum & Cemeteries', nativeName: 'متحف العلمين العسكري ومقابرها',
+      region: 'alexandria', city: 'El Alamein', categories: ['museums', 'heritage'],
+      coords: [30.8415, 28.943], wiki: 'https://en.wikipedia.org/wiki/El_Alamein',
+      tagline: 'Where the desert war turned.',
+      overview: ['Tanks, guns and uniforms in the military museum tell the story of the battles of 1942. Nearby, thousands of white Commonwealth headstones stand in straight lines in the sand, and Germany and Italy have their own memorials by the sea.'],
+      history: [
+        'The British Eighth Army stopped Rommel\'s German and Italian forces here in July 1942. The second battle, from 23 October to early November, forced them to retreat across North Africa.',
+        'More than 7,000 Commonwealth soldiers are buried in the cemetery, and the memorial names almost 12,000 who have no known grave.'
+      ],
+      religious: null,
+      highlights: ['Military museum with tanks', 'Commonwealth cemetery', 'Italian memorial tower', 'German memorial'],
+      hours: { summary: 'Museum about 9:00 – 15:00 or 16:00; cemetery in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'A small fee for the museum; the cemeteries are free', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Borg El Arab International Airport (HBE), Alexandria', road: 'About 110 km west of Alexandria on the coast road', transport: 'Car or tour from Alexandria or Cairo' },
+      bestTime: 'Spring and autumn', duration: '2–3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Never leave the roads and marked paths: old mines remain in the desert.']
+    },
+    {
+      id: 'marsa-matruh', name: 'Marsa Matruh & Agiba Beach', nativeName: 'مرسى مطروح وشاطئ عجيبة',
+      region: 'alexandria', city: 'Marsa Matruh', categories: ['coast', 'nature'],
+      coords: [31.4145, 27.0066], wiki: 'https://en.wikipedia.org/wiki/Mersa_Matruh',
+      tagline: 'Water so clear that Egyptians call it a miracle.',
+      overview: ['White sand and bright turquoise water make this the best-loved beach town of Egypt\'s north coast. Agiba, which means wonder, is a small cove below high pale cliffs, with caves that the sea has cut.'],
+      history: [
+        'The Greeks called the town Paraetonium. Local stories say that Cleopatra bathed in a rock pool on the western side of the bay.',
+        'During the Second World War Rommel used a cave here as a headquarters, and it is now a small museum.'
+      ],
+      religious: null,
+      highlights: ['Agiba cove', 'Cleopatra\'s rock pool', 'Rommel\'s cave'],
+      hours: { summary: 'Beaches in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Small fees at some beaches', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Marsa Matruh Airport (MUH), mainly in summer, or Borg El Arab (HBE)', road: 'About 290 km west of Alexandria; Agiba is 28 km further west', transport: 'Coaches from Cairo and Alexandria; summer trains' },
+      bestTime: 'May, June and September', duration: '1–2 days',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['July and August are very crowded.', 'Currents can be strong; swim where others swim.', 'The road to Siwa starts here.']
+    },
+    {
+      id: 'rosetta-rashid', name: 'Rosetta (Rashid)', nativeName: 'رشيد',
+      region: 'delta-canal', city: 'Rosetta', categories: ['heritage'],
+      coords: [31.4045, 30.4198], wiki: 'https://en.wikipedia.org/wiki/Rosetta',
+      tagline: 'Brick merchants\' houses and a stone that unlocked the past.',
+      overview: ['Tall Ottoman houses in red and black brick stand along the lanes of this old Nile port. Several are open, with carved ceilings, secret cupboards and wooden window screens. The river meets the sea a few kilometres away.'],
+      history: [
+        'Rosetta was the busiest port of Egypt in the 17th and 18th centuries, until Alexandria recovered.',
+        'French soldiers found the Rosetta Stone in a fort here in July 1799. Its three scripts allowed Jean-François Champollion to read hieroglyphs in 1822. The stone has been in the British Museum since 1802. In 1807 the townspeople beat off a British force.'
+      ],
+      religious: null,
+      highlights: ['House of al-Amasyali', 'Abu Shahin mill', 'Rosetta National Museum', 'Fort Julien, where the stone was found'],
+      hours: { summary: 'Monuments daily about 8:30 – 15:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 120 for the monuments, EGP 60 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 65 km east of Alexandria', transport: 'Minibus or car from Alexandria, about 1–1.5 hours' },
+      bestTime: 'October – April', duration: 'Half a day',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Buy the ticket at the museum and ask which houses are open.']
+    },
+    {
+      id: 'wadi-el-natrun-monasteries', name: 'Monasteries of Wadi El Natrun', nativeName: 'أديرة وادي النطرون',
+      region: 'delta-canal', city: 'Wadi El Natrun', categories: ['religious', 'heritage'],
+      coords: [30.319, 30.3601], wiki: 'https://en.wikipedia.org/wiki/Wadi_El_Natrun',
+      tagline: 'Where desert monks have prayed for 1,600 years.',
+      overview: [
+        'Four Coptic monasteries with high mud-coloured walls stand in a dry valley between Cairo and Alexandria. Monks in black robes show visitors around the old churches, wall paintings, mills and towers.',
+        'Saint Bishoy and the Monastery of the Syrians stand close together; Saint Macarius and the Baramus lie further out.'
+      ],
+      history: [
+        'Christian hermits came here in the 4th century, led by Saint Macarius the Great, and there were once dozens of monasteries. High walls were built after raids by desert tribes.',
+        'The Syrian monastery had a famous library, and restorers keep finding early paintings under its plaster. Pope Shenouda III was buried at Saint Bishoy in 2012.'
+      ],
+      religious: ['Working Coptic Orthodox monasteries.'],
+      highlights: ['Monastery of Saint Bishoy', 'Wall paintings of the Syrian Monastery', 'Defence towers with drawbridges'],
+      hours: { summary: 'Usually daily in daylight; closed or limited during fasts', note: 'Each monastery sets its own days. Call or check before you go, above all in Lent and before Christmas.' },
+      tickets: { required: false, price: 'Free; donations welcome', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 100 km north-west of Cairo, off the Alexandria Desert Road', transport: 'Car with driver' },
+      bestTime: 'October – April', duration: '3–4 hours',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Stay with your monk guide and ask before taking photos.']
+    },
+    {
+      id: 'tanis-san-el-hagar', name: 'Tanis (San el-Hagar)', nativeName: 'تانيس — صان الحجر',
+      region: 'delta-canal', city: 'San el-Hagar', categories: ['ancient'],
+      coords: [30.9769, 31.88], wiki: 'https://en.wikipedia.org/wiki/Tanis',
+      tagline: 'Broken giants and silver kings in the delta.',
+      overview: ['Fallen obelisks, huge statues and temple blocks lie across a wide mound far from the tourist trail. It is the greatest ancient site of the delta, and you may have it to yourself.'],
+      history: [
+        'Tanis was the royal city of the 21st and 22nd dynasties, from about 1070 BC. Its builders brought statues and obelisks of Ramses II from an older city.',
+        'In 1939 and 1940 Pierre Montet found royal tombs here that robbers had missed, with a silver coffin and gold masks. The world was at war, so few people noticed. The treasure is in the Egyptian Museum in Tahrir.'
+      ],
+      religious: null,
+      highlights: ['Temple of Amun', 'Obelisks of Ramses II', 'Royal tombs'],
+      hours: { summary: 'Daily 9:00 – 16:00, until 17:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 120 for adults, EGP 60 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 150 km north-east of Cairo in Sharqia governorate', transport: 'Car with driver, about 3 hours each way' },
+      bestTime: 'October – April', duration: '2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Bring water and food; there are few services.']
+    },
+    {
+      id: 'sayyid-al-badawi-mosque', name: 'Mosque of Sayyid al-Badawi', nativeName: 'مسجد السيد البدوي',
+      region: 'delta-canal', city: 'Tanta', categories: ['religious'], muslimSite: true,
+      coords: [30.7837, 30.9984], wiki: 'https://en.wikipedia.org/wiki/Ahmad_al-Badawi',
+      tagline: 'The great shrine of the delta.',
+      overview: ['This large mosque in the heart of Tanta holds the tomb of one of Egypt\'s most loved Sufi saints. Sweet shops all around sell the sugared chickpeas and nut sweets that the city is famous for.'],
+      history: [
+        'Ahmad al-Badawi was born in Fez, lived in Mecca and came to Tanta in the 13th century, where he died in 1276.',
+        'His festival in October, after the harvest, is one of the biggest religious gatherings in Egypt. The present mosque dates mostly from the 19th century and was enlarged later.'
+      ],
+      religious: ['A working mosque and an important Sufi shrine.'],
+      highlights: ['Shrine of al-Badawi', 'Old sweet shops', 'October festival'],
+      hours: { summary: 'Open daily for prayer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Central Tanta, about 95 km north of Cairo', transport: 'Trains between Cairo and Alexandria stop in Tanta, about 1–1.5 hours from Cairo' },
+      bestTime: 'October – April', duration: '1 hour',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['During the festival the city is packed; keep children close.']
+    },
+    {
+      id: 'ismailia-suez-canal-museum', name: 'Ismailia & the Suez Canal Museum', nativeName: 'الإسماعيلية ومتحف قناة السويس',
+      region: 'delta-canal', city: 'Ismailia', categories: ['museums', 'heritage'],
+      coords: [30.5907, 32.2736], wiki: 'https://en.wikipedia.org/wiki/Ismailia',
+      tagline: 'Garden streets and the story of the canal.',
+      overview: ['Ismailia is a green town of old villas halfway along the canal. The museum, in the former offices of the canal company, tells how the waterway was dug, run and fought over.'],
+      history: [
+        'The town was founded in 1863 as the base for the canal works led by Ferdinand de Lesseps, and is named after Khedive Ismail.',
+        'The canal opened on 17 November 1869 after ten years of work in which many thousands of labourers died. Nasser nationalised it in July 1956. The museum opened its doors to visitors in 2025, in the restored headquarters of the canal company.'
+      ],
+      religious: null,
+      highlights: ['Canal company headquarters', 'Lake Timsah', 'Tree-lined French quarter'],
+      hours: { summary: 'Daily 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 400 for adults, EGP 200 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 125 km east of Cairo', transport: 'Coach or car, about 2 hours from Cairo' },
+      bestTime: 'October – April', duration: 'Half a day',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Do not photograph the canal, ships or bridges without permission.', 'Stay on the west side: the UK advises against travel in the part of the governorate east of the canal.']
+    },
+    {
+      id: 'port-said', name: 'Port Said', nativeName: 'بورسعيد',
+      region: 'delta-canal', city: 'Port Said', categories: ['heritage', 'coast'],
+      coords: [31.2653, 32.3019], wiki: 'https://en.wikipedia.org/wiki/Port_Said',
+      tagline: 'Ships glide past at the end of the street.',
+      overview: ['At the northern mouth of the Suez Canal, tankers and container ships pass close to the promenade. Wooden balconies from the 19th century still hang over the main streets, and a free ferry crosses to Port Fouad on the other side.'],
+      history: [
+        'The town was founded in 1859 when work on the canal began. A huge statue of de Lesseps stood at the entrance until 1956.',
+        'In that year British, French and Israeli forces attacked Egypt after the canal was nationalised. Port Said was badly damaged, and its resistance is remembered every 23 December.'
+      ],
+      religious: null,
+      highlights: ['Canal promenade', 'Old green-domed canal building from outside', 'Free ferry to Port Fouad', 'Military museum'],
+      hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 200 km north-east of Cairo', transport: 'Coach from Cairo, about 3 hours' },
+      bestTime: 'Spring and autumn', duration: 'Half a day',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Ask before photographing anything near the canal or the port.']
+    },
+    {
+      id: 'wadi-al-hitan', name: 'Wadi Al-Hitan (Whale Valley)', nativeName: 'وادي الحيتان',
+      region: 'middle-egypt', city: 'Fayoum', categories: ['nature'], featured: true,
+      coords: [29.264, 30.0217], wiki: 'https://en.wikipedia.org/wiki/Wadi_al_Hitan',
+      tagline: 'Whales with legs, lying in the desert.',
+      overview: ['Forty million years ago this was a warm sea. Today the skeletons of early whales lie on the sand along a marked trail, among rocks that the wind has carved into mushrooms and domes. A small museum shows a skeleton about 18 metres long.'],
+      history: [
+        'The first skeletons were found in the winter of 1902 to 1903. Later work showed that these whales still had small hind legs, which proves that whales came from land animals.',
+        'UNESCO listed the valley in 2005, the only natural World Heritage Site in Egypt. The museum opened in 2016.'
+      ],
+      religious: null,
+      highlights: ['Open-air fossil trail', 'Fossil and Climate Change Museum', 'Wind-carved rocks', 'Very dark night sky'],
+      hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'A protected-area fee per person and car, paid at the gate', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 150 km south-west of Cairo; the last part is a desert road beyond Wadi El Rayan', transport: 'Car with an experienced driver or a tour from Cairo or Tunis village' },
+      bestTime: 'October – April', duration: '3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Stay on the path and never pick up fossils.', 'Bring all your water; there is no shop you can count on.']
+    },
+    {
+      id: 'wadi-el-rayan', name: 'Wadi El Rayan Waterfalls', nativeName: 'شلالات وادي الريان',
+      region: 'middle-egypt', city: 'Fayoum', categories: ['nature'],
+      coords: [29.2048, 30.417], wiki: 'https://en.wikipedia.org/wiki/Wadi_El_Rayan',
+      tagline: 'Two desert lakes and the only waterfalls in Egypt.',
+      overview: ['Two blue lakes lie in the sand, joined by low, wide waterfalls where families paddle and take photos. Around them are dunes for sandboarding and a viewpoint on the hill of Al-Mudawara.'],
+      history: [
+        'The lakes are not old. In the 1970s extra water from the Fayoum farms was sent here through a tunnel and canals, and it filled the empty valley.',
+        'The area became a protected reserve in 1989. The upper lakes attract many migrating birds in winter.'
+      ],
+      religious: null,
+      highlights: ['Waterfalls between the lakes', 'Al-Mudawara hill at sunset', 'Sandboarding', 'Winter birds'],
+      hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'A protected-area fee, paid at the gate', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 120 km south-west of Cairo', transport: 'Car with driver or day tour' },
+      bestTime: 'October – April', duration: '2–3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Weekends are crowded and noisy; come on a weekday.', 'Combine it with Whale Valley.']
+    },
+    {
+      id: 'tunis-village-lake-qarun', name: 'Tunis Village & Lake Qarun', nativeName: 'قرية تونس وبحيرة قارون',
+      region: 'middle-egypt', city: 'Fayoum', categories: ['heritage', 'nature'],
+      coords: [29.4, 30.4894], wiki: 'https://en.wikipedia.org/wiki/Lake_Qarun',
+      tagline: 'Potters, palm trees and a very old lake.',
+      overview: ['Tunis is a small village of mud-brick houses and pottery workshops above the lake. You can watch potters at work, try the wheel yourself and stay the night in a simple guesthouse.'],
+      history: [
+        'Lake Qarun is what remains of Lake Moeris, a much larger lake that the Greek writer Herodotus described.',
+        'The Swiss potter Evelyne Porret moved here in the 1960s and later opened a school that taught village children the craft. She died in 2021, and her students now run their own workshops. A pottery festival takes place most years in late autumn.'
+      ],
+      religious: null,
+      highlights: ['Pottery workshops', 'Sunset over Lake Qarun', 'Birdwatching in winter'],
+      hours: { summary: 'Always open; workshops about 10:00 – 18:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 110 km south-west of Cairo, on the south-west side of the lake', transport: 'Car with driver' },
+      bestTime: 'October – April', duration: 'Half a day, or one night',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['It makes a good base for Wadi El Rayan and Whale Valley.']
+    },
+    {
+      id: 'meidum-pyramid', name: 'Meidum Pyramid', nativeName: 'هرم ميدوم',
+      region: 'middle-egypt', city: 'Meidum', categories: ['ancient'],
+      coords: [29.3883, 31.157], wiki: 'https://en.wikipedia.org/wiki/Meidum',
+      tagline: 'The pyramid that lost its skin.',
+      overview: ['It looks more like a tower than a pyramid: three steep steps rise from a hill of rubble in the green edge of the valley. You can climb down a long passage to the burial chamber with its stepped roof.'],
+      history: [
+        'It was begun as a step pyramid about 2600 BC, perhaps for King Huni, and King Sneferu later tried to turn it into one with smooth sides. The outer layers slipped or were taken away.',
+        'The famous painting of the Meidum geese, now in Cairo, came from a tomb nearby.'
+      ],
+      religious: null,
+      highlights: ['Tower-like core', 'Entry to the burial chamber', 'Very few visitors'],
+      hours: { summary: 'Daily 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 150 for adults, EGP 75 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 100 km south of Cairo, between Beni Suef and the Fayoum', transport: 'Car with driver' },
+      bestTime: 'October – April', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Combine it with the Fayoum or Dahshur.']
+    },
+    {
+      id: 'beni-hasan', name: 'Tombs of Beni Hasan', nativeName: 'مقابر بني حسن',
+      region: 'middle-egypt', city: 'Minya', categories: ['ancient'],
+      coords: [27.9313, 30.8753], wiki: 'https://en.wikipedia.org/wiki/Beni_Hasan',
+      tagline: 'Wrestlers, dancers and weavers painted in the cliff.',
+      overview: ['Cut high in the cliffs above the Nile, these tombs of local governors are full of everyday life. One wall alone shows more than two hundred pairs of wrestlers in different holds.'],
+      history: [
+        'Most of the 39 tombs date from the Middle Kingdom, about 2000 to 1800 BC, when provincial rulers were rich and powerful.',
+        'A famous scene in the tomb of Khnumhotep II shows a group of Asian traders in bright patterned clothes coming to Egypt about 1890 BC.'
+      ],
+      religious: null,
+      highlights: ['Wrestling scenes in the tomb of Baqet III', 'Traders in the tomb of Khnumhotep II', 'View over the Nile valley'],
+      hours: { summary: 'Daily 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 20 km south of Minya, on the east bank', transport: 'Trains from Cairo reach Minya in about 3–4 hours; then a taxi' },
+      bestTime: 'October – April', duration: '1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['There are many steps up to the tombs.', 'Police may travel with visitors in this area.']
+    },
+    {
+      id: 'tell-el-amarna', name: 'Tell el-Amarna', nativeName: 'تل العمارنة',
+      region: 'middle-egypt', city: 'Minya', categories: ['ancient'],
+      coords: [27.6451, 30.8983], wiki: 'https://en.wikipedia.org/wiki/Amarna',
+      tagline: 'The short-lived city of the sun god.',
+      overview: ['Little stands above the ground, but the setting is powerful: a wide desert plain between cliffs, where Akhenaten and Nefertiti built a new capital. The rock tombs of his officials show the royal family under the rays of the sun.'],
+      history: [
+        'Akhenaten moved here about 1346 BC and raised the Aten above all other gods. Soon after his death the court returned to Thebes, and the city was left empty after about 20 years.',
+        'Clay letters from foreign kings, the Amarna Letters, were found here in 1887, and the painted bust of Nefertiti, now in Berlin, in 1912.'
+      ],
+      religious: null,
+      highlights: ['Tombs of Huya and Meryre', 'Royal Tomb of Akhenaten', 'Small Temple of the Aten', 'Boundary stelae'],
+      hours: { summary: 'Daily 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200; the Royal Tomb is EGP 120 more', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 60 km south of Minya, on the east bank', transport: 'Car with driver from Minya' },
+      bestTime: 'October – April', duration: '3–4 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The sights are far apart, so you need a car on the site.', 'Combine it with Tuna el-Gebel.']
+    },
+    {
+      id: 'tuna-el-gebel', name: 'Tuna el-Gebel & Hermopolis', nativeName: 'تونة الجبل والأشمونين',
+      region: 'middle-egypt', city: 'Minya', categories: ['ancient'],
+      coords: [27.7365, 30.7042], wiki: 'https://en.wikipedia.org/wiki/Tuna_el-Gebel',
+      tagline: 'Tunnels of sacred ibis mummies.',
+      overview: ['Long underground galleries held millions of mummified ibises and baboons, the animals of the god Thoth. Above ground is the temple-like tomb of the priest Petosiris, where Egyptians are painted in Greek clothes.'],
+      history: [
+        'This was the cemetery of Hermopolis, the city of Thoth, god of writing and wisdom. The galleries were used from about the 7th century BC into Roman times.',
+        'The tomb of Isadora, a young woman who drowned in the Nile in the 2nd century, keeps her mummy and a Greek poem by her father.'
+      ],
+      religious: null,
+      highlights: ['Ibis and baboon galleries', 'Tomb of Petosiris', 'Mummy of Isadora', 'Columns of Hermopolis nearby'],
+      hours: { summary: 'Daily 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 60 km south-west of Minya', transport: 'Car with driver from Minya' },
+      bestTime: 'October – April', duration: '1.5–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Bring a torch for the galleries.']
+    },
+    {
+      id: 'deir-al-muharraq', name: 'Monastery of al-Muharraq', nativeName: 'دير المحرق',
+      region: 'middle-egypt', city: 'Al-Qusiya', categories: ['religious', 'heritage'],
+      coords: [27.3806, 30.775], wiki: 'https://en.wikipedia.org/wiki/Monastery_of_Saint_Mary_(El-Muharraq)',
+      tagline: 'The longest stop of the Holy Family.',
+      overview: ['Coptic tradition says that the Holy Family lived here for a little over six months. The old Church of the Virgin has an altar stone that believers link to that stay.'],
+      history: [
+        'The monastery is thought to go back to the 4th century, when Saint Pachomius founded monasteries across Upper Egypt.',
+        'Each June tens of thousands of pilgrims come for the feast of the Virgin.'
+      ],
+      religious: ['A working Coptic Orthodox monastery.'],
+      highlights: ['Ancient Church of the Virgin', 'Stone altar', 'Fortified tower'],
+      hours: { summary: 'Usually daily in daylight; limited during fasts', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free; donations welcome', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Assiut International Airport (ATZ)', road: 'About 65 km north-west of Asyut, near Al-Qusiya', transport: 'Train to Asyut, then a taxi' },
+      bestTime: 'October – April', duration: '1–2 hours',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Check opening days with the monastery before a long drive.']
+    },
+    {
+      id: 'red-white-monasteries-sohag', name: 'Red & White Monasteries', nativeName: 'الديران الأحمر والأبيض',
+      region: 'middle-egypt', city: 'Sohag', categories: ['religious', 'heritage'],
+      coords: [26.5344, 31.6458], wiki: 'https://en.wikipedia.org/wiki/Red_Monastery',
+      tagline: 'The brightest early Christian paintings in Egypt.',
+      overview: ['The Red Monastery church hides a surprise: an early Christian sanctuary painted from floor to dome in red, green and gold. The White Monastery, a few kilometres away, looks like a pharaoh\'s temple from outside.'],
+      history: [
+        'Both date from around the 5th century. The White Monastery was led by Saint Shenoute, one of the most important Coptic writers, and had thousands of monks and nuns.',
+        'American and Italian specialists cleaned the soot from the Red Monastery paintings from 2003 on, over more than ten years.'
+      ],
+      religious: ['Working Coptic Orthodox monasteries.'],
+      highlights: ['Painted sanctuary of the Red Monastery', 'High white limestone walls', 'Columns and niches with carved shells'],
+      hours: { summary: 'Daily in daylight; avoid service times', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free or a small fee; sources differ', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Sohag International Airport (HMB)', road: 'About 10 km west of Sohag', transport: 'Train to Sohag, then a taxi' },
+      bestTime: 'October – April', duration: '2 hours',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Combine it with Abydos on the way to Luxor.']
+    },
+    {
+      id: 'karnak-temple', name: 'Karnak Temple', nativeName: 'معبد الكرنك',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      coords: [25.7188, 32.6573], wiki: 'https://en.wikipedia.org/wiki/Karnak',
+      tagline: 'A forest of stone columns built over 2,000 years.',
+      overview: [
+        'Karnak is a whole city of temples, chapels, obelisks and sacred lakes. In the great hypostyle hall, 134 columns stand so close and so high that you feel small, and traces of colour remain near the top.',
+        'An avenue of ram-headed sphinxes leads to the entrance, and another avenue runs all the way to Luxor Temple.'
+      ],
+      history: [
+        'Work began about 2000 BC, and some thirty rulers added to it, each trying to do more than the last. It was the main home of the god Amun.',
+        'The great hall was built mostly under Seti I and Ramses II in the 13th century BC. Hatshepsut\'s obelisk, almost 30 metres high, is the tallest ancient obelisk still standing in Egypt.'
+      ],
+      religious: null,
+      highlights: ['Great Hypostyle Hall', 'Obelisk of Hatshepsut', 'Sacred Lake', 'Avenue of ram-headed sphinxes'],
+      hours: { summary: 'Daily 6:00 – 16:00, later in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 600 for adults, EGP 300 for students; the Temple of Mut is EGP 200 more', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'About 3 km north of Luxor Temple, on the east bank', transport: 'Taxi, bicycle or horse carriage on the east bank' },
+      bestTime: 'At 6:00, before the tour buses; October – April', duration: '2–3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Walk to the far end first and come back towards the entrance.', 'The evening sound and light show has a separate ticket.']
+    },
+    {
+      id: 'luxor-temple', name: 'Luxor Temple', nativeName: 'معبد الأقصر',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      coords: [25.6995, 32.6391], wiki: 'https://en.wikipedia.org/wiki/Luxor_Temple',
+      tagline: 'A temple, a church and a mosque on one spot.',
+      overview: [
+        'Luxor Temple stands in the middle of town, close to the Nile. It is at its best after sunset, when lights bring out the carvings and the giant statues of Ramses II.',
+        'A mosque, still in use, sits high on the old walls of the temple court.'
+      ],
+      history: [
+        'Amenhotep III began the temple about 1380 BC, and Ramses II added the front court and two obelisks. One of them has stood in Paris, on the Place de la Concorde, since 1836.',
+        'Romans used the temple as a fort and painted over the gods, Christians built churches inside, and the Mosque of Abu al-Haggag rose on top of the buried court in the 13th century.'
+      ],
+      religious: null,
+      highlights: ['Colossal statues of Ramses II', 'Colonnade of Amenhotep III', 'Mosque of Abu al-Haggag', 'Night lighting'],
+      hours: { summary: 'Daily 6:00 – 19:00; last entry may be earlier or later by season', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 500 for adults, EGP 250 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'On the Corniche in the centre of Luxor', transport: 'Walk from most central hotels' },
+      bestTime: 'Late afternoon into the evening', duration: '1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Come an hour before sunset to see it in daylight and lit up.']
+    },
+    {
+      id: 'avenue-of-sphinxes', name: 'Avenue of Sphinxes', nativeName: 'طريق الكباش',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      coords: [25.7075, 32.6455], wiki: 'https://en.wikipedia.org/wiki/Avenue_of_Sphinxes',
+      tagline: 'A 2.7-kilometre royal road through the modern town.',
+      overview: ['Hundreds of stone sphinxes once lined this processional road between Karnak and Luxor temples. You can look down on it from several streets, and parts are open to walk.'],
+      history: [
+        'During the yearly Opet festival priests carried the statues of the gods along this way. Many of the sphinxes you see date from King Nectanebo I in the 4th century BC.',
+        'The road lay under houses and streets for centuries. It was dug out over several decades and opened with a grand night parade on 25 November 2021.'
+      ],
+      religious: null,
+      highlights: ['Human-headed and ram-headed sphinxes', 'Evening lights', 'Link between the two great temples'],
+      hours: { summary: 'Same hours as the temples', note: 'The full length is not always open to walkers; ask at the ticket office.' },
+      tickets: { required: true, price: 'Seen with the Luxor Temple or Karnak ticket', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'Between Luxor Temple and Karnak', transport: 'Taxi, bicycle or horse carriage on the east bank' },
+      bestTime: 'Late afternoon, October – April', duration: '45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['There is no shade, so carry water if you walk it.']
+    },
+    {
+      id: 'luxor-museum', name: 'Luxor Museum', nativeName: 'متحف الأقصر',
+      region: 'luxor', city: 'Luxor', categories: ['museums', 'ancient'],
+      coords: [25.7075, 32.6447], wiki: 'https://en.wikipedia.org/wiki/Luxor_Museum',
+      tagline: 'Fewer pieces, each one a masterpiece.',
+      overview: ['This calm, well-lit museum shows a small number of superb works, so you can really look at each. Statues found buried under Luxor Temple have a hall of their own, and two royal mummies lie in quiet rooms.'],
+      history: [
+        'The museum opened in 1975 and was extended in 2004.',
+        'In 1989 workers at Luxor Temple found a pit with 26 statues in almost perfect condition, hidden by priests in ancient times. One of the mummies here is thought to be Ramses I and came back to Egypt from the United States in 2003.'
+      ],
+      religious: null,
+      highlights: ['Statue hall of the Luxor Temple find', 'Mummies of Ahmose I and, probably, Ramses I', 'Wall of Akhenaten from Karnak'],
+      hours: { summary: 'Daily 9:00 – 13:00 and 17:00 – 20:00; 17:00 – 19:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 400 for adults, EGP 200 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'On the Corniche between Luxor Temple and Karnak', transport: 'Taxi, bicycle or horse carriage on the east bank' },
+      bestTime: 'Evening, or during the midday heat just before it closes', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['It closes for several hours in the afternoon, so plan around that.']
+    },
+    {
+      id: 'mummification-museum', name: 'Mummification Museum', nativeName: 'متحف التحنيط',
+      region: 'luxor', city: 'Luxor', categories: ['museums', 'ancient'],
+      coords: [25.7023, 32.64], wiki: 'https://en.wikipedia.org/wiki/Mummification_Museum',
+      tagline: 'How it was actually done, tools and all.',
+      overview: ['A small museum beside the river explains how the ancient Egyptians prepared bodies for the next life. You see the hooks, spoons and salts, a well-kept mummy of a priest, and mummified animals.'],
+      history: ['The museum opened in 1997. Its best-known mummy is Masaharta, a high priest of Amun of the 21st dynasty, about 1050 BC.'],
+      religious: null,
+      highlights: ['Embalming tools', 'Mummy of Masaharta', 'Mummified cat, ram and crocodile'],
+      hours: { summary: 'Daily 9:00 – 13:00 and 17:00 – 19:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'On the Corniche, below street level, just north of Luxor Temple', transport: 'Walk from Luxor Temple' },
+      bestTime: 'Evening, together with Luxor Temple', duration: '30–45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Good for older children who are curious about mummies.']
+    },
+    {
+      id: 'valley-of-the-kings', name: 'Valley of the Kings', nativeName: 'وادي الملوك',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      coords: [25.7402, 32.6014], wiki: 'https://en.wikipedia.org/wiki/Valley_of_the_Kings',
+      tagline: 'Painted corridors to the afterlife, hidden in bare hills.',
+      overview: [
+        'For almost 500 years pharaohs were buried here in tombs cut deep into the rock. Outside there is only dust and stone; inside, walls glow with gods, stars and snakes in colours that look fresh.',
+        'A normal ticket lets you choose three tombs from those open that day. The tombs of Tutankhamun and Seti I have their own tickets.'
+      ],
+      history: [
+        'Kings chose this hidden valley from about 1500 BC because pyramids were too easy to rob. Most tombs were robbed in ancient times all the same, and priests moved the royal mummies to secret places.',
+        'Sixty-five tombs and chambers are known. Howard Carter\'s team found Tutankhamun\'s, number 62, in November 1922.'
+      ],
+      religious: null,
+      highlights: ['Tomb of Seti I (extra ticket)', 'Tomb of Ramses V and VI (extra ticket)', 'Tomb of Ramses IV', 'Tomb of Merenptah'],
+      hours: { summary: 'Daily 6:00 – 16:00, until 17:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 750 for three tombs; EGP 375 for students', how: ['Extra tickets: Tutankhamun EGP 700, Seti I EGP 2,000, Ramses V and VI EGP 220.', 'Open tombs change, so ask at the gate which are open.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'West bank, about 30–40 minutes from central Luxor by road', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'At opening time; October – April', duration: '2–3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The tombs are hot and damp inside; carry water.', 'Ramses V and VI is well worth its extra ticket.', 'A small electric cart runs from the gate.']
+    },
+    {
+      id: 'tutankhamun-tomb', name: 'Tomb of Tutankhamun', nativeName: 'مقبرة توت عنخ آمون',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      coords: [25.7403, 32.6015], wiki: 'https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun',
+      tagline: 'The boy king still lies here.',
+      overview: ['It is one of the smallest royal tombs in the valley, and its treasure is now in the Grand Egyptian Museum. What remains is moving: bright yellow burial-chamber walls, the stone sarcophagus and the mummy of the young king himself.'],
+      history: [
+        'Tutankhamun died about 1323 BC, aged around 19, and was buried in a tomb probably made for someone else. Rubble from a later tomb hid the door.',
+        'Howard Carter, paid by Lord Carnarvon, found the steps on 4 November 1922. Clearing more than 5,000 objects took ten years. The Getty Conservation Institute finished a long project to protect the tomb in 2019.'
+      ],
+      religious: null,
+      highlights: ['Painted burial chamber', 'Mummy of Tutankhamun', 'Stone sarcophagus'],
+      hours: { summary: 'Daily 6:00 – 16:00, until 17:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 700, on top of the Valley of the Kings ticket; EGP 350 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'In the Valley of the Kings, tomb KV62', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'At opening time; October – April', duration: '20–30 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['If you have little time, the painted tombs on the normal ticket are larger and richer.', 'Carter\'s own house nearby has a replica of the tomb.']
+    },
+    {
+      id: 'hatshepsut-temple', name: 'Temple of Hatshepsut', nativeName: 'معبد حتشبسوت',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      coords: [25.7379, 32.6066], wiki: 'https://en.wikipedia.org/wiki/Mortuary_Temple_of_Hatshepsut',
+      tagline: 'Three clean terraces against a wall of rock.',
+      overview: ['Long ramps lead up to columned terraces below cliffs 300 metres high. It looks almost modern. On the walls, a royal trading trip brings back incense trees, animals and the famous heavy queen of Punt.'],
+      history: [
+        'Hatshepsut ruled Egypt as a king from about 1479 to 1458 BC. Her official Senenmut is thought to have directed the work. After her death Thutmose III had many of her images cut away.',
+        'A Polish and Egyptian team has restored the temple since 1961. In November 1997 terrorists killed 62 people here; security has been strict ever since.'
+      ],
+      religious: null,
+      highlights: ['Punt reliefs', 'Chapel of Hathor', 'Statues of Hatshepsut as Osiris', 'View over the valley'],
+      hours: { summary: 'Daily 6:00 – 16:00, until 17:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 440 for adults, EGP 220 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'Deir el-Bahari on the west bank', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'At opening time; October – April', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['There is no shade, and the cliffs throw back the heat.']
+    },
+    {
+      id: 'valley-of-the-queens', name: 'Valley of the Queens', nativeName: 'وادي الملكات',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      coords: [25.7281, 32.5927], wiki: 'https://en.wikipedia.org/wiki/Valley_of_the_Queens',
+      tagline: 'Painted tombs of queens and princes.',
+      overview: [
+        'Queens, princes and princesses of the 19th and 20th dynasties were buried in this quiet valley. The tombs of Prince Amun-her-khepeshef and Queen Titi have fine colours.',
+        'The most beautiful of all, the tomb of Nefertari, is closed, and no reopening date has been announced.'
+      ],
+      history: [
+        'More than 90 tombs were cut here. The Italian Ernesto Schiaparelli found Nefertari\'s, number 66, in 1904. She was the favourite wife of Ramses II.',
+        'Her tomb was closed again in March 2024 because moisture was damaging the paintings. In autumn 2026 it was still being studied.'
+      ],
+      religious: null,
+      highlights: ['Tomb of Amun-her-khepeshef', 'Tomb of Khaemwaset', 'Tomb of Queen Titi'],
+      hours: { summary: 'Daily 6:00 – 16:00, until 17:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'South-west corner of the west bank sites', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'At opening time; October – April', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Be careful with tours that promise Nefertari\'s tomb; check that it has reopened.']
+    },
+    {
+      id: 'medinet-habu', name: 'Medinet Habu', nativeName: 'مدينة هابو',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      coords: [25.7197, 32.6008], wiki: 'https://en.wikipedia.org/wiki/Medinet_Habu',
+      tagline: 'The best-kept colours on the west bank.',
+      overview: ['The huge temple of Ramses III is as grand as Karnak but far quieter. Carvings are cut so deep that birds nest in them, and ceilings still hold strong blues and reds. The entrance looks like a Syrian fortress.'],
+      history: [
+        'Ramses III built it in the 12th century BC as his temple for eternity. Its walls show his battles against the Sea Peoples, one of the main sources about these invaders.',
+        'Records also speak of the first known workers\' strike in history, when the tomb builders stopped work because their grain had not come. A Coptic town later filled the courts.'
+      ],
+      religious: null,
+      highlights: ['Sea Peoples battle scenes', 'Painted columns and ceilings', 'Fortress gate'],
+      hours: { summary: 'Daily 6:00 – 16:00, until 17:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students; EGP 300 announced from 1 April 2027', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'West bank, about 1 km from the ticket office', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'Late afternoon, when the stone turns gold', duration: '1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['If you see only one temple on the west bank besides Hatshepsut\'s, choose this one.']
+    },
+    {
+      id: 'ramesseum', name: 'Ramesseum', nativeName: 'الرامسيوم',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      coords: [25.7281, 32.6105], wiki: 'https://en.wikipedia.org/wiki/Ramesseum',
+      tagline: 'A fallen giant that inspired a famous poem.',
+      overview: ['The memorial temple of Ramses II is a romantic ruin among fields. In the court lies the broken top of a statue that once weighed about 1,000 tonnes, beside columns shaped like papyrus flowers.'],
+      history: [
+        'Ramses II, who ruled for 66 years in the 13th century BC, built it to keep his name alive. Its mud-brick storerooms, some with their arches still standing, could feed thousands.',
+        'Reports of another great head from this temple, now in the British Museum, moved the poet Shelley to write Ozymandias in 1817.'
+      ],
+      religious: null,
+      highlights: ['Fallen colossus', 'Battle of Kadesh scenes', 'Astronomical ceiling', 'Mud-brick vaults'],
+      hours: { summary: 'Daily 6:00 – 16:00, until 17:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'West bank, between the Colossi and Hatshepsut\'s temple', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'Early morning or late afternoon', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['It is rarely crowded, even in high season.']
+    },
+    {
+      id: 'colossi-of-memnon', name: 'Colossi of Memnon', nativeName: 'تمثالا ممنون',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      coords: [25.7206, 32.6104], wiki: 'https://en.wikipedia.org/wiki/Colossi_of_Memnon',
+      tagline: 'Two tired giants beside the road.',
+      overview: ['Two seated statues, about 18 metres high, have looked towards the Nile for 3,400 years. They guarded a temple that was once the largest in Thebes and has almost vanished.'],
+      history: [
+        'They show Amenhotep III and were set up about 1350 BC. After an earthquake in 27 BC the northern statue began to make a sound at dawn, and Greek and Roman tourists came to hear it and scratched their names on the legs. Repairs about 199 silenced it.',
+        'Archaeologists have been digging out and raising more statues of the temple behind since 1998.'
+      ],
+      religious: null,
+      highlights: ['Seated statues of Amenhotep III', 'Ancient visitors\' writing', 'Hot-air balloons overhead at sunrise'],
+      hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'West bank, on the main road to the temples', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'Sunrise', duration: '15–20 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Every west bank tour stops here, so it needs no special trip.']
+    },
+    {
+      id: 'deir-el-medina', name: 'Deir el-Medina', nativeName: 'دير المدينة',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      coords: [25.7286, 32.6014], wiki: 'https://en.wikipedia.org/wiki/Deir_el-Medina',
+      tagline: 'The village of the men who made the royal tombs.',
+      overview: ['You can walk between the low walls of a real ancient village, where the builders and painters of the Valley of the Kings lived with their families. Their own small tombs are some of the brightest in Egypt.'],
+      history: [
+        'The village was lived in for about 400 years, from around 1500 BC. Thousands of notes on pottery and stone chips tell us about wages, quarrels, love songs and sick days.',
+        'The tomb of Sennedjem was found untouched in 1886. Ptolemaic kings later built a small temple at the end of the village.'
+      ],
+      religious: null,
+      highlights: ['Tomb of Sennedjem', 'Tomb of Inherkhau', 'Village streets', 'Ptolemaic temple of Hathor'],
+      hours: { summary: 'Daily 6:00 – 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220; the tomb of Pashedu is EGP 120 more', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'West bank, between the Valley of the Queens and the Ramesseum', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'At opening time; October – April', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The stairs are steep and the rooms tiny; few people fit at a time.']
+    },
+    {
+      id: 'tombs-of-the-nobles-luxor', name: 'Tombs of the Nobles', nativeName: 'مقابر النبلاء بالأقصر',
+      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      coords: [25.7313, 32.6073], wiki: 'https://en.wikipedia.org/wiki/Tombs_of_the_Nobles_(Luxor)',
+      tagline: 'Harvests, parties and hunting trips on the walls.',
+      overview: ['Officials, scribes and priests filled their tombs with scenes from their own lives: grapes being picked, musicians at a banquet, tribute from Africa and Crete. They feel far more personal than the royal tombs.'],
+      history: [
+        'Hundreds of private tombs were cut in the hill of Qurna, mostly between 1550 and 1070 BC. Families later built houses on top of them.',
+        'The village was moved in the years after 2006 to protect the tombs, and the colourful houses were pulled down.'
+      ],
+      religious: null,
+      highlights: ['Tomb of Nakht', 'Tomb of Menna', 'Tomb of Ramose', 'Tomb of Sennefer with painted grapes'],
+      hours: { summary: 'Daily 6:00 – 16:00, until 17:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'Sold in groups, about EGP 120–200 each; half price for students', how: ['Buy tickets at the main west bank ticket office before you go to the tombs.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'Sheikh Abd el-Qurna hill, west bank', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'At opening time; October – April', duration: '1.5–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Nakht and Menna make the best first choice.']
+    },
+    {
+      id: 'howard-carter-house', name: 'Howard Carter House', nativeName: 'منزل هوارد كارتر',
+      region: 'luxor', city: 'Luxor', categories: ['museums', 'heritage'],
+      coords: [25.7389, 32.6282], wiki: 'https://en.wikipedia.org/wiki/Carter_House,_Luxor',
+      tagline: 'The home of the man who found Tutankhamun.',
+      overview: ['A simple domed house on a bare hill keeps Carter\'s desk, darkroom, kitchen and hat stand as if he had just gone out. In the garden is an exact copy of Tutankhamun\'s burial chamber.'],
+      history: [
+        'Carter lived here from about 1910, through the years of search and the discovery in 1922.',
+        'The house became a museum in 2009 and reopened after restoration in November 2022, for the 100th anniversary of the find. The replica of the tomb opened in 2014.'
+      ],
+      religious: null,
+      highlights: ['Carter\'s study and darkroom', 'Replica of the tomb of Tutankhamun'],
+      hours: { summary: 'Daily 6:00 – 16:00, until 17:00 in summer', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'At the turning to the Valley of the Kings, west bank', transport: 'Cross by ferry or the bridge, then take a taxi or bicycle on the west bank' },
+      bestTime: 'After the Valley of the Kings', duration: '45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['In the copy you can take your time and study the paintings closely.']
+    },
+    {
+      id: 'luxor-hot-air-balloon', name: 'Luxor Hot-Air Balloons', nativeName: 'رحلات المنطاد في الأقصر',
+      region: 'luxor', city: 'Luxor', categories: ['entertainment', 'nature'],
+      coords: [25.7318, 32.6201],
+      tagline: 'Sunrise over the Nile, the fields and the tombs.',
+      overview: ['Before dawn, dozens of balloons rise from the fields of the west bank. For about 45 minutes you drift over temples, villages and sugar cane while the sun comes up behind the Nile.'],
+      history: [
+        'Balloon flights have been offered here since the late 1980s.',
+        'There have been serious accidents, the worst in February 2013, when 19 people died. Rules were tightened afterwards. The UK government advises travellers to ask their tour company about safety before booking.'
+      ],
+      religious: null,
+      highlights: ['Sunrise over the Nile', 'Temples from above'],
+      hours: { summary: 'Daily around sunrise, when the wind allows', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'Set by each operator; compare several', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'Take-off fields on the west bank; operators collect you from your hotel', transport: 'Transfer by the operator, often with a boat across the Nile' },
+      bestTime: 'October – April', duration: '3 hours with transfers',
+      dress: 'Layers for the cold early morning and flat shoes.',
+      tips: ['Check that your travel insurance covers ballooning.', 'Choose the operator by its safety record, not its price.', 'Flights are often cancelled for wind, so book early in your stay.']
+    },
+    {
+      id: 'dendera-temple', name: 'Dendera Temple', nativeName: 'معبد دندرة',
+      region: 'luxor', city: 'Qena', categories: ['ancient'], featured: true,
+      coords: [26.142, 32.6703], wiki: 'https://en.wikipedia.org/wiki/Dendera_Temple_complex',
+      tagline: 'The blue ceiling of Hathor.',
+      overview: ['Cleaned of centuries of soot, the ceiling of this temple shines in blue, white and gold with stars, gods and signs of the zodiac. Narrow stairs lead to the roof, and crypts with strange carvings hide below.'],
+      history: [
+        'The present temple was built from the last Ptolemies to the early Roman emperors, in the 1st centuries BC and AD, on a much older holy place. A large carving at the back shows Cleopatra VII with her son Caesarion.',
+        'The famous round zodiac was cut out and taken to Paris in 1821; a copy is in its place. In April 2026 the Islamic world\'s heritage body ICESCO added Dendera to its list.'
+      ],
+      religious: null,
+      highlights: ['Painted astronomical ceiling', 'Roof chapels', 'Crypts', 'Cleopatra relief'],
+      hours: { summary: 'Daily 7:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 300 for adults, EGP 150 for students; roof and crypts EGP 100 each', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'Near Qena, about 75 km north of Luxor', transport: 'Taxi, tour or day boat from Luxor; the drive takes about 1.5 hours' },
+      bestTime: 'At opening time; October – April', duration: '1.5–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Buy the roof ticket together with the entry ticket.', 'Many people combine Dendera with Abydos in one long day.']
+    },
+    {
+      id: 'abydos-temple', name: 'Temple of Seti I, Abydos', nativeName: 'معبد سيتي الأول بأبيدوس',
+      region: 'luxor', city: 'Abydos', categories: ['ancient'], featured: true,
+      coords: [26.1848, 31.919], wiki: 'https://en.wikipedia.org/wiki/Abydos,_Egypt',
+      tagline: 'The finest carving of the New Kingdom.',
+      overview: ['The raised reliefs in the seven chapels of this temple are so fine that faces seem alive, and much of their colour is left. On one wall is the famous list of 76 earlier kings.'],
+      history: [
+        'Abydos was the holy city of Osiris, and every Egyptian hoped to come here once. The first kings were buried in the desert behind, around 3000 BC.',
+        'Seti I built the temple about 1280 BC, and his son Ramses II finished it. Behind it is the Osireion, a strange hall of huge blocks standing in water.'
+      ],
+      religious: null,
+      highlights: ['Abydos King List', 'Chapels of the gods', 'Osireion'],
+      hours: { summary: 'Daily 7:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 260 for adults, EGP 130 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'Near El-Balyana in Sohag governorate, about 160 km north of Luxor', transport: 'Taxi or tour from Luxor, about 2.5–3 hours each way' },
+      bestTime: 'At opening time; October – April', duration: '2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Start early from Luxor and see Dendera on the way back.']
+    },
+    {
+      id: 'esna-temple', name: 'Temple of Khnum, Esna', nativeName: 'معبد خنوم بإسنا',
+      region: 'luxor', city: 'Esna', categories: ['ancient'],
+      coords: [25.2935, 32.5562], wiki: 'https://en.wikipedia.org/wiki/Temple_of_Esna',
+      tagline: 'A hall that got its colours back.',
+      overview: ['You look down into this temple from the streets of a market town, because only its front hall has been dug out. Cleaning has brought back bright ceilings with stars, birds and zodiac signs on 24 columns.'],
+      history: [
+        'It was dedicated to Khnum, the ram-headed god who made people on a potter\'s wheel. The hall that stands today is Roman, mostly from the 1st to 3rd centuries AD.',
+        'An Egyptian and German team has cleaned it since 2018. Nearby, the old caravan inn Wakalat al-Geddawi has been restored.'
+      ],
+      religious: null,
+      highlights: ['Painted zodiac ceiling', '24 columns, each with a different top', 'Old market and caravan inn'],
+      hours: { summary: 'Daily 7:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Luxor International Airport (LXR)', road: 'About 55 km south of Luxor, on the west bank', transport: 'Taxi or Nile cruise; about 1 hour from Luxor' },
+      bestTime: 'At opening time; October – April', duration: '45 minutes – 1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['It fits well between Luxor and Edfu.']
+    },
+    {
+      id: 'abu-simbel', name: 'Abu Simbel Temples', nativeName: 'معبدا أبو سمبل',
+      region: 'aswan', city: 'Abu Simbel', categories: ['ancient'], featured: true,
+      coords: [22.3369, 31.6256], wiki: 'https://en.wikipedia.org/wiki/Abu_Simbel',
+      tagline: 'Four giant kings at the edge of Nubia.',
+      overview: ['Four statues of Ramses II, each about 20 metres high, sit in front of a temple cut into a cliff beside Lake Nasser. Deep inside, the king sits next to three gods. A smaller temple next door honours his wife Nefertari, shown as tall as her husband.'],
+      history: [
+        'Ramses II had the temples cut about 1264 BC to show his power in the south. Sand covered them until the traveller Burckhardt saw them in 1813.',
+        'When the High Dam was built, the temples would have disappeared under the lake. Between 1964 and 1968 an international team cut them into huge blocks and rebuilt them about 65 metres higher.',
+        'Twice a year, around 22 February and 22 October, the rising sun shines all the way in and lights three of the four seated figures.'
+      ],
+      religious: null,
+      highlights: ['Four colossi of Ramses II', 'Inner sanctuary', 'Temple of Nefertari', 'Sun festival on 22 February and 22 October'],
+      hours: { summary: 'Daily 6:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 822 for adults, EGP 445.50 for students; EGP 1,272 on 22 February and 22 October', how: ['A higher local fee for foreign visitors was approved in late 2026, so the total may rise by about EGP 70.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Abu Simbel Airport (ABS) or Aswan International Airport (ASW)', road: 'About 280 km south-west of Aswan by desert road', transport: 'Tour buses and cars from Aswan take 3–3.5 hours each way; short flights are also sold' },
+      bestTime: 'Early morning; October – April', duration: '2 hours on site, a full day from Aswan',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Staying one night lets you see the temples without the day crowds.', 'Carry your passport for the checkpoints.']
+    },
+    {
+      id: 'philae-temple', name: 'Philae Temple', nativeName: 'معبد فيلة',
+      region: 'aswan', city: 'Aswan', categories: ['ancient'], featured: true,
+      coords: [24.0251, 32.8844], wiki: 'https://en.wikipedia.org/wiki/Philae',
+      tagline: 'The island of Isis, reached by boat.',
+      overview: ['A motorboat takes you to a small island where the temple of the goddess Isis rises straight from the water. Palm trees, granite boulders and the blue lake make it one of the loveliest sights in Egypt.'],
+      history: [
+        'Most of the temple was built by the Ptolemies and Romans from the 3rd century BC. Worship of Isis went on here until about 550 AD, long after the rest of Egypt had become Christian. The last dated hieroglyphs were carved here in 394.',
+        'After the first Aswan dam the temple stood in water for much of the year. In the 1970s it was taken apart and rebuilt on the higher island of Agilkia, and it reopened in 1980.'
+      ],
+      religious: null,
+      highlights: ['Temple of Isis', 'Kiosk of Trajan', 'Boat trip', 'Evening sound and light show'],
+      hours: { summary: 'Daily 7:00 – 15:00 or 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 550 for adults, EGP 275 for students; the boat is paid separately', how: ['Agree the boat price for the whole group, with waiting time, before you get in.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'Shellal boat landing, about 8 km south of Aswan', transport: 'Taxi to the landing, then a motorboat' },
+      bestTime: 'Early morning or the last hour', duration: '2 hours with the boat',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Pay the boatman only at the end of the return trip.']
+    },
+    {
+      id: 'kom-ombo-temple', name: 'Temple of Kom Ombo', nativeName: 'معبد كوم أمبو',
+      region: 'aswan', city: 'Kom Ombo', categories: ['ancient'], featured: true,
+      coords: [24.4521, 32.9284], wiki: 'https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo',
+      tagline: 'One temple, two gods and many crocodiles.',
+      overview: ['This temple on a bend of the Nile is split down the middle: one half for the crocodile god Sobek, the other for the falcon Horus the Elder. Next to it a small museum shows mummified crocodiles.'],
+      history: [
+        'It was built under the Ptolemies from the 2nd century BC, with Roman additions. Earthquakes, the river and builders in search of stone have taken part of it.',
+        'A famous carving on the back wall seems to show surgical tools.'
+      ],
+      religious: null,
+      highlights: ['Double entrance and sanctuary', 'Crocodile Museum', 'Carving of medical tools', 'Old well used to measure the Nile'],
+      hours: { summary: 'Daily from 7:00 until about 20:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 450 for adults, EGP 225 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'About 45 km north of Aswan', transport: 'Nile cruise, taxi or train from Aswan' },
+      bestTime: 'Around sunset', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Cruise ships arrive together in the evening; a late afternoon visit by road is calmer.']
+    },
+    {
+      id: 'edfu-temple', name: 'Temple of Horus, Edfu', nativeName: 'معبد حورس بإدفو',
+      region: 'aswan', city: 'Edfu', categories: ['ancient'], featured: true,
+      coords: [24.9779, 32.8734], wiki: 'https://en.wikipedia.org/wiki/Temple_of_Edfu',
+      tagline: 'The most complete ancient temple in Egypt.',
+      overview: ['Walls 36 metres high, dark halls, side rooms and even the stone shrine of the god are all here, so you can see how an Egyptian temple really worked. Two granite falcons guard the doors.'],
+      history: [
+        'Ptolemy III began it in 237 BC, and it was finished in 57 BC under the father of Cleopatra. The walls tell the story of how the god Horus defeated Seth.',
+        'Sand and village houses covered it almost to the roof until Auguste Mariette cleared it in the 1860s.'
+      ],
+      religious: null,
+      highlights: ['Huge entrance towers', 'Granite statue of Horus', 'Inner shrine', 'Story of Horus and Seth'],
+      hours: { summary: 'Daily 7:00 – 16:00, from 6:00 on some days', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 550 for adults, EGP 275 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'West bank, about 110 km north of Aswan and the same from Luxor', transport: 'Nile cruise, or taxi from Aswan or Luxor; about 2 hours' },
+      bestTime: 'At opening time; October – April', duration: '1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Cruise visitors are often taken by horse carriage. You can ask for a taxi or tuk-tuk if the horses look unwell.']
+    },
+    {
+      id: 'aswan-high-dam', name: 'Aswan High Dam', nativeName: 'السد العالي',
+      region: 'aswan', city: 'Aswan', categories: ['modern'],
+      coords: [23.9706, 32.878], wiki: 'https://en.wikipedia.org/wiki/Aswan_Dam',
+      tagline: 'The wall that tamed the Nile.',
+      overview: ['A road runs along the top of this huge dam, with Lake Nasser on one side and the river on the other. It is more about the scale and the story than the view, and a tall lotus-shaped tower marks the friendship with the Soviet Union.'],
+      history: [
+        'Work began in January 1960 and was finished in 1970, with Soviet money and engineers after the United States and Britain withdrew their offer.',
+        'The dam ended the yearly flood and brought electricity and steady water. It also drowned Lower Nubia: well over 100,000 Nubians in Egypt and Sudan had to leave their homes.'
+      ],
+      religious: null,
+      highlights: ['View over Lake Nasser', 'Soviet–Egyptian friendship monument', 'Power station from above'],
+      hours: { summary: 'Daily about 8:00 – 16:00', note: 'Price and hours are not confirmed by an official source.' },
+      tickets: { required: true, price: 'About EGP 200–250 for foreign visitors', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'About 13 km south of Aswan', transport: 'Taxi, often together with Philae' },
+      bestTime: 'Morning', duration: '30 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Long lenses and video may not be allowed; ask the guards.']
+    },
+    {
+      id: 'unfinished-obelisk', name: 'Unfinished Obelisk', nativeName: 'المسلة الناقصة',
+      region: 'aswan', city: 'Aswan', categories: ['ancient'],
+      coords: [24.0769, 32.8955], wiki: 'https://en.wikipedia.org/wiki/Unfinished_obelisk',
+      tagline: 'The biggest obelisk never made.',
+      overview: ['In an old granite quarry lies an obelisk about 42 metres long, still joined to the rock. You can see the tool marks of the workers and understand how they cut hard stone with balls of even harder rock.'],
+      history: ['It was probably ordered by Hatshepsut in the 15th century BC. Finished, it would have weighed nearly 1,200 tonnes, more than any other. Cracks appeared, and the workers walked away.'],
+      religious: null,
+      highlights: ['Obelisk still in the rock', 'Ancient tool marks', 'Path around the quarry'],
+      hours: { summary: 'Daily 7:00 – 15:00 or 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 220 for adults, EGP 110 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'South side of Aswan', transport: 'Taxi or a 25-minute walk from the centre' },
+      bestTime: 'Early morning', duration: '30–45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['There is no shade; go first thing in the morning.']
+    },
+    {
+      id: 'nubian-museum', name: 'Nubian Museum', nativeName: 'متحف النوبة',
+      region: 'aswan', city: 'Aswan', categories: ['museums', 'heritage'],
+      coords: [24.0794, 32.888], wiki: 'https://en.wikipedia.org/wiki/Nubian_Museum',
+      tagline: 'The story of a land under the lake.',
+      overview: ['The best museum in Aswan follows Nubia from prehistory to the villages of the last century, with statues, jewellery and full-size scenes of daily life. The garden has rock art, a cave and a small stream.'],
+      history: ['It opened in November 1997 as part of the great UNESCO campaign for Nubia. The Egyptian architect Mahmoud el-Hakim designed it, and it won an Aga Khan Award for Architecture in 2001.'],
+      religious: null,
+      highlights: ['Statue of Ramses II', 'Silver horse armour from Ballana', 'Scenes of Nubian village life', 'Garden'],
+      hours: { summary: 'Daily 9:00 – 16:00; evening hours in some seasons', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 400 for adults, EGP 200 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'South end of the Corniche, near the Old Cataract Hotel', transport: 'Taxi, or a 20-minute walk from the centre' },
+      bestTime: 'Midday, when it is too hot outside', duration: '1.5–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Visit before Abu Simbel and Philae; it explains how they were moved.']
+    },
+    {
+      id: 'elephantine-island', name: 'Elephantine Island', nativeName: 'جزيرة الفنتين',
+      region: 'aswan', city: 'Aswan', categories: ['ancient', 'heritage'],
+      coords: [24.085, 32.8864], wiki: 'https://en.wikipedia.org/wiki/Elephantine',
+      tagline: 'Nubian lanes and the oldest town of Aswan.',
+      overview: ['Right across from the city, this island has two quiet Nubian villages with painted houses and gardens. At its southern end are the ruins of a town that was lived in for thousands of years, with temples and two Nile measuring stairs.'],
+      history: [
+        'This was the frontier of ancient Egypt and the home of Khnum, god of the cataract. A Jewish community with its own temple lived here in the 5th century BC, and their papyrus letters have survived.',
+        'German and Swiss archaeologists have worked on the island since 1969.'
+      ],
+      religious: null,
+      highlights: ['Ruins of ancient Abu', 'Nilometer', 'Nubian villages of Siou and Koti'],
+      hours: { summary: 'Villages always open; ruins daily 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free to walk; EGP 200 for the ruins and museum', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'In the Nile opposite central Aswan', transport: 'Local ferry from the Corniche' },
+      bestTime: 'Morning or late afternoon', duration: '2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The public ferry is cheap; ignore offers of a private boat unless you want one.', 'Ask before you photograph people or homes.']
+    },
+    {
+      id: 'aswan-botanical-garden', name: 'Aswan Botanical Garden', nativeName: 'الحديقة النباتية بأسوان',
+      region: 'aswan', city: 'Aswan', categories: ['nature'],
+      coords: [24.094, 32.886], wiki: 'https://en.wikipedia.org/wiki/El_Nabatat_Island',
+      tagline: 'A whole island of palms and flowers.',
+      overview: ['Paths lined with royal palms cross a small oval island full of trees from Africa, Asia and South America. Birds are everywhere, and feluccas pass on both sides.'],
+      history: [
+        'The island was given to Lord Kitchener when he commanded the Egyptian army in the 1890s. He loved plants and had them sent from around the world.',
+        'It later passed to the Egyptian government and is still used for plant research.'
+      ],
+      religious: null,
+      highlights: ['Avenue of royal palms', 'Tropical trees', 'Felucca ride around the island'],
+      hours: { summary: 'Daily about 8:00 – 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'A small entry fee', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'In the Nile, west of Elephantine', transport: 'Felucca or motorboat from the Corniche' },
+      bestTime: 'Late afternoon; October – April', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Combine it with a sunset sail; agree the price and time first.']
+    },
+    {
+      id: 'tombs-of-nobles-aswan', name: 'Tombs of the Nobles, Aswan', nativeName: 'مقابر النبلاء بأسوان (قبة الهوا)',
+      region: 'aswan', city: 'Aswan', categories: ['ancient'],
+      coords: [24.1025, 32.8885], wiki: 'https://en.wikipedia.org/wiki/Qubbet_el-Hawa',
+      tagline: 'Explorers\' tombs high above the Nile.',
+      overview: ['Steep stone ramps climb the sandy hill on the west bank to the tombs of ancient governors and explorers. The view over the river and the islands is as good as the tombs, and the hill is lit at night.'],
+      history: [
+        'The tombs date mostly from the late Old Kingdom and the Middle Kingdom, about 2300 to 1800 BC.',
+        'On the front of his tomb the official Harkhuf tells of four journeys into Africa and copies a letter from the child king Pepi II, who was excited about a dancing pygmy Harkhuf was bringing home.'
+      ],
+      religious: null,
+      highlights: ['Tomb of Harkhuf', 'Tomb of Sarenput II', 'Domed shrine on the hilltop'],
+      hours: { summary: 'Daily 7:00 – 15:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'West bank, opposite the north end of the city', transport: 'Ferry from the Corniche, then a climb on foot' },
+      bestTime: 'Early morning', duration: '1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The climb is steep and sandy.', 'You can walk on to the Monastery of Saint Simeon in about 40 minutes.']
+    },
+    {
+      id: 'monastery-saint-simeon', name: 'Monastery of Saint Simeon', nativeName: 'دير الأنبا سمعان',
+      region: 'aswan', city: 'Aswan', categories: ['religious', 'heritage'],
+      coords: [24.0947, 32.876], wiki: 'https://en.wikipedia.org/wiki/Monastery_of_Saint_Simeon',
+      tagline: 'A fortress of monks in the sand.',
+      overview: ['High walls of stone and mud brick rise from empty dunes. Inside you can trace the church, the bakery, the stables and the cells where hundreds of monks slept on stone benches.'],
+      history: [
+        'The monastery was founded around the 7th century and rebuilt in the 10th. It was first dedicated to Anba Hadra, a local bishop.',
+        'It was abandoned around the 13th century, when water was short and attacks were common. It is one of the largest old monasteries left in Egypt.'
+      ],
+      religious: null,
+      highlights: ['Remains of painted walls', 'Monks\' cells', 'Desert view'],
+      hours: { summary: 'Daily 7:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 100 for adults, EGP 50 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'West bank, in the desert opposite Elephantine', transport: 'Boat, then a 20–30 minute walk or a camel ride' },
+      bestTime: 'Early morning or late afternoon', duration: '1.5 hours',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Take water and agree the camel price for both ways.']
+    },
+    {
+      id: 'kalabsha-temple', name: 'Kalabsha Temple', nativeName: 'معبد كلابشة',
+      region: 'aswan', city: 'Aswan', categories: ['ancient'],
+      coords: [23.9608, 32.8675], wiki: 'https://en.wikipedia.org/wiki/Temple_of_Kalabsha',
+      tagline: 'A rescued temple with an island to itself.',
+      overview: ['One of the largest temples of Nubia stands by the lake just south of the High Dam, and few people come. Around it are smaller rescued monuments, among them the elegant Kiosk of Qertassi and the rock temple of Beit el-Wali.'],
+      history: [
+        'The temple was built under the Roman emperor Augustus for the Nubian god Mandulis. It first stood about 50 km further south.',
+        'German engineers moved it in about 13,000 blocks between 1961 and 1963. Egypt thanked them with one of its gates, which is now in Berlin.'
+      ],
+      religious: null,
+      highlights: ['Temple of Mandulis', 'Kiosk of Qertassi', 'Beit el-Wali with scenes of Ramses II'],
+      hours: { summary: 'Daily 7:00 – 15:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'Near the western end of the High Dam', transport: 'Taxi to the boat landing, then a motorboat' },
+      bestTime: 'Morning', duration: '1.5–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Agree the boat price, with waiting time, before you leave the shore.']
+    },
+    {
+      id: 'nubian-village-gharb-soheil', name: 'Nubian Village of Gharb Soheil', nativeName: 'قرية غرب سهيل النوبية',
+      region: 'aswan', city: 'Aswan', categories: ['heritage'],
+      coords: [24.0616, 32.8643],
+      tagline: 'Blue houses, hibiscus tea and a slow river.',
+      overview: ['Houses painted in blue, orange and white line the west bank above the old dam. Families serve tea and bread, sell spices and crafts, and run small guesthouses with Nile views.'],
+      history: [
+        'Nubian families have lived here for more than a century, and some arrived when the first Aswan dam flooded their villages.',
+        'The village turned to tourism in the last decades and is now one of the best-known places to meet Nubian culture, with its own language and music.'
+      ],
+      religious: null,
+      highlights: ['Painted houses', 'Boat ride past the islands', 'Spice and craft stalls', 'Nubian food'],
+      hours: { summary: 'Always open; liveliest from afternoon to evening', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'West bank, about 15 km from central Aswan by road', transport: 'Motorboat from the Corniche, or taxi' },
+      bestTime: 'Late afternoon; October – April', duration: '2–3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Some houses keep crocodiles in tanks for tourists. You can say no to that part.', 'Buying directly from the women who make the crafts helps them most.']
+    },
+    {
+      id: 'sharia-el-souk-aswan', name: 'Aswan Souk', nativeName: 'سوق أسوان',
+      region: 'aswan', city: 'Aswan', categories: ['shopping'],
+      coords: [24.093, 32.9],
+      tagline: 'Hibiscus, peanuts and Nubian baskets.',
+      overview: ['The long market street behind the Corniche is calmer and friendlier than most. It smells of spice and roasted peanuts, and the dried hibiscus flowers for karkadeh tea are the best in the country.'],
+      history: ['Aswan has been a trading town since ancient times, when ivory, gold and incense arrived from the south. Camel caravans from Sudan once ended their journey here.'],
+      religious: null,
+      highlights: ['Hibiscus and spices', 'Nubian caps and baskets', 'Evening atmosphere'],
+      hours: { summary: 'Daily from about 9:00 until late evening', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'One or two streets behind the Corniche, running south from the railway station', transport: 'Walk from the centre' },
+      bestTime: 'Evening', duration: '1–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Compare prices at several spice stalls before you buy.']
+    },
+    {
+      id: 'el-kab', name: 'El-Kab', nativeName: 'الكاب',
+      region: 'aswan', city: 'Edfu', categories: ['ancient'],
+      coords: [25.1186, 32.798], wiki: 'https://en.wikipedia.org/wiki/Elkab',
+      tagline: 'Ancient walls 11 metres thick.',
+      overview: ['Massive mud-brick walls enclose the remains of one of the oldest towns in Egypt. In the cliff behind, painted tombs tell of soldiers and officials, and there is hardly ever another visitor.'],
+      history: [
+        'This was Nekheb, home of the vulture goddess Nekhbet, who protected Upper Egypt.',
+        'In the tomb of Ahmose, son of Ebana, a naval officer describes how he fought to drive the Hyksos out of Egypt about 1550 BC.'
+      ],
+      religious: null,
+      highlights: ['Huge town walls', 'Tomb of Paheri', 'Tomb of Ahmose, son of Ebana'],
+      hours: { summary: 'Daily 7:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'East bank, about 20 km north of Edfu', transport: 'Taxi between Luxor and Edfu, or some small dahabiya boats' },
+      bestTime: 'Morning', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Ask for the guardian to open the tombs.']
+    },
+    {
+      id: 'gebel-el-silsila', name: 'Gebel el-Silsila', nativeName: 'جبل السلسلة',
+      region: 'aswan', city: 'Kom Ombo', categories: ['ancient'],
+      coords: [24.6458, 32.9293], wiki: 'https://en.wikipedia.org/wiki/Gebel_el-Silsila',
+      tagline: 'The quarry that built the temples.',
+      overview: ['The Nile is at its narrowest here, squeezed between sandstone cliffs. Cathedral-like quarries, chapels and carved stelae line the banks, and small sailing boats stop where big cruise ships pass by.'],
+      history: [
+        'Much of the sandstone of Karnak, Luxor and Edfu was cut here over about 1,500 years. Rulers such as Horemheb and Ramses II left shrines to the river.',
+        'A Swedish team has found new tombs and workshops here since 2012.'
+      ],
+      religious: null,
+      highlights: ['Rock temple of Horemheb', 'Ancient quarries', 'Nile shrines'],
+      hours: { summary: 'Daily 7:00 – 15:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 100 for adults, EGP 50 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Aswan International Airport (ASW)', road: 'About 65 km north of Aswan, on the west bank', transport: 'Best reached by dahabiya or felucca' },
+      bestTime: 'October – April', duration: '1–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Ask your boat captain for a stop here before you book.']
+    },
+    {
+      id: 'giftun-islands', name: 'Giftun Islands', nativeName: 'جزر الجفتون',
+      region: 'red-sea', city: 'Hurghada', categories: ['coast', 'nature'], featured: true,
+      coords: [27.221, 33.93], wiki: 'https://en.wikipedia.org/wiki/Giftun_Islands',
+      tagline: 'White sand and clear water, an hour from the hotel.',
+      overview: ['Two desert islands off Hurghada have pale beaches and shallow turquoise water. Day boats stop at reefs around them for snorkelling and then at a beach such as Orange Bay or Mahmya.'],
+      history: ['The islands are part of a protected area, so there is no hotel on them. Visitor numbers and beach areas are limited to protect the reefs and the seabirds that nest here.'],
+      religious: null,
+      highlights: ['Snorkelling over coral gardens', 'Long sandy beaches', 'Chance of seeing dolphins'],
+      hours: { summary: 'Day trips, about 8:30 – 16:30', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Set by each boat operator, with the island fee', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Hurghada International Airport (HRG)', road: 'Boats leave from Hurghada marinas', transport: 'Hotel transfer by the boat operator' },
+      bestTime: 'April – June and September – November', duration: 'A full day',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['Choose a boat with life jackets and a proper safety talk.', 'Do not stand on coral or feed the fish.']
+    },
+    {
+      id: 'hurghada-old-town-marina', name: 'Hurghada Old Town & Marina', nativeName: 'الدهار ومارينا الغردقة',
+      region: 'red-sea', city: 'Hurghada', categories: ['heritage', 'shopping', 'coast'],
+      coords: [27.227, 33.843], wiki: 'https://en.wikipedia.org/wiki/Hurghada',
+      tagline: 'Fish market, mosque and seaside cafés.',
+      overview: ['Away from the resorts, the old quarter of El Dahar has a real market, and the harbour has boat builders and a busy fish market. The marina next to it is lined with cafés, with the white El Mina Mosque beside the water.'],
+      history: [
+        'Hurghada was founded as a fishing village in the early 20th century, and oil was found nearby soon afterwards.',
+        'Hotels followed from the 1980s, and it is now the largest resort town on the Red Sea.'
+      ],
+      religious: null,
+      highlights: ['El Mina Mosque', 'Marina promenade', 'Fish market', 'El Dahar souk'],
+      hours: { summary: 'Always open; liveliest in the evening', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Hurghada International Airport (HRG)', road: 'Sakkala and El Dahar, in the centre of Hurghada', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Evening', duration: '2–3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Agree taxi prices first or use a ride-hailing app.', 'Fish cooked to order near the market is fresh and good value.']
+    },
+    {
+      id: 'hurghada-museum', name: 'Hurghada Museum', nativeName: 'متحف الغردقة',
+      region: 'red-sea', city: 'Hurghada', categories: ['museums', 'ancient'],
+      coords: [27.1606, 33.8217],
+      tagline: 'A cool evening with the pharaohs by the sea.',
+      overview: ['If you cannot travel to Luxor, this modern museum gives a good taste of ancient Egypt, with statues, jewellery, coffins and royal objects, arranged around the idea of beauty.'],
+      history: ['It opened in February 2020 as the first antiquities museum on the Red Sea coast and was built together with a private partner.'],
+      religious: null,
+      highlights: ['Statue of Queen Meritamun', 'Ancient cosmetics and jewellery', 'Royal carriages and dress'],
+      hours: { summary: 'Daily from 10:00 to 12:00 or 13:00, and from 17:00 to about 22:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 300 for adults, EGP 150 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Hurghada International Airport (HRG)', road: 'El Ahyaa to Magawish road, near the airport', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Evening', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Check the hours first; they have changed several times.']
+    },
+    {
+      id: 'hurghada-grand-aquarium', name: 'Hurghada Grand Aquarium', nativeName: 'جراند أكواريوم الغردقة',
+      region: 'red-sea', city: 'Hurghada', categories: ['entertainment'],
+      coords: [27.1341, 33.8218],
+      tagline: 'Sharks overhead without getting wet.',
+      overview: ['A glass tunnel leads under sharks, rays and turtles, and other tanks show the fish of the Red Sea reefs. Outside is a small zoo and a garden.'],
+      history: ['The aquarium opened in January 2015 and is among the larger ones in Egypt.'],
+      religious: null,
+      highlights: ['Underwater tunnel', 'Reef tanks', 'Rainforest area'],
+      hours: { summary: 'Daily about 9:00 – 19:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Set by the aquarium; paid in cash or by card at the entrance', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Hurghada International Airport (HRG)', road: 'Villages Road, Magawish, near the airport', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Midday, when the beach is too hot', duration: '2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Good for small children who do not snorkel yet.']
+    },
+    {
+      id: 'el-gouna', name: 'El Gouna', nativeName: 'الجونة',
+      region: 'red-sea', city: 'El Gouna', categories: ['coast', 'modern'],
+      coords: [27.4079, 33.676], wiki: 'https://en.wikipedia.org/wiki/El_Gouna',
+      tagline: 'Lagoons, bridges and kites on the wind.',
+      overview: ['A planned resort town is spread over islands and lagoons north of Hurghada, with low coloured houses, marinas and bike paths. Its steady wind and shallow water make it a top place for kitesurfing.'],
+      history: ['The businessman Samih Sawiris began building El Gouna in 1989. The El Gouna Film Festival has brought Arab and foreign stars here since 2017.'],
+      religious: null,
+      highlights: ['Abu Tig Marina', 'Kitesurf beaches', 'Lagoon boat rides'],
+      hours: { summary: 'Always open; visitors may need to pass a gate', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free to enter on most days; beaches charge a fee', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Hurghada International Airport (HRG)', road: 'About 25 km north of Hurghada', transport: 'Taxi or bus from Hurghada, 30–40 minutes' },
+      bestTime: 'April – November', duration: 'Half a day or a stay',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['Ask your hotel about gate rules for day visitors.']
+    },
+    {
+      id: 'monastery-saint-anthony', name: 'Monastery of Saint Anthony', nativeName: 'دير الأنبا أنطونيوس',
+      region: 'red-sea', city: 'Zafarana', categories: ['religious', 'heritage'],
+      coords: [28.9238, 32.3503], wiki: 'https://en.wikipedia.org/wiki/Monastery_of_Saint_Anthony',
+      tagline: 'Perhaps the oldest Christian monastery in the world.',
+      overview: [
+        'Behind high walls at the foot of bare mountains lie gardens, old churches and a spring. Wall paintings of warrior saints in the ancient church were cleaned in the 1990s and shine again.',
+        'More than 1,100 steps climb to the cave where Saint Anthony lived alone.'
+      ],
+      history: [
+        'Anthony, an Egyptian farmer\'s son, withdrew into this desert in the late 3rd century and is called the father of monks. His followers built the monastery after his death in 356.',
+        'It was attacked and rebuilt several times. The paintings date mostly from 1232 and 1233.'
+      ],
+      religious: ['A working Coptic Orthodox monastery.'],
+      highlights: ['Church of Saint Anthony with wall paintings', 'Cave of Saint Anthony', 'Old walls and gardens'],
+      hours: { summary: 'Usually daily in daylight; closed during some fasts', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free; donations welcome', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 45 km inland from Zafarana, 3–3.5 hours from Cairo', transport: 'Car with driver' },
+      bestTime: 'October – April', duration: '2–3 hours, more with the cave',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Check opening days before you go, above all in Lent.', 'Climb to the cave early, with plenty of water.']
+    },
+    {
+      id: 'monastery-saint-paul', name: 'Monastery of Saint Paul', nativeName: 'دير الأنبا بولا',
+      region: 'red-sea', city: 'Zafarana', categories: ['religious', 'heritage'],
+      coords: [28.8469, 32.5503], wiki: 'https://en.wikipedia.org/wiki/Monastery_of_Saint_Paul_the_Anchorite',
+      tagline: 'A cave church in a red valley.',
+      overview: ['Smaller and quieter than Saint Anthony\'s, this monastery hides in a narrow valley near the sea. Its cave church holds the tomb of Saint Paul and simple, lively wall paintings.'],
+      history: [
+        'Tradition says that Paul of Thebes lived here alone for about 80 years, fed by a raven, and that Anthony visited him before he died in the 4th century.',
+        'A monk repainted parts of the church in 1713, which explains the childlike style of some figures.'
+      ],
+      religious: ['A working Coptic Orthodox monastery.'],
+      highlights: ['Cave Church of Saint Paul', 'Old tower', 'Mill and spring'],
+      hours: { summary: 'Usually daily in daylight; closed during some fasts', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free; donations welcome', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 12 km off the coast road, south of Zafarana', transport: 'Car with driver' },
+      bestTime: 'October – April', duration: '1–1.5 hours',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Combine it with Saint Anthony\'s in one day.']
+    },
+    {
+      id: 'el-quseir', name: 'El Quseir Old Town & Fort', nativeName: 'مدينة القصير القديمة وقلعتها',
+      region: 'red-sea', city: 'El Quseir', categories: ['heritage', 'coast'],
+      coords: [26.1052, 34.283], wiki: 'https://en.wikipedia.org/wiki/El_Qoseir',
+      tagline: 'A sleepy port that once fed Mecca.',
+      overview: ['Most visitors pass by this small town between Hurghada and Marsa Alam, which has kept its old lanes, wooden balconies and seafront. The Ottoman fort tells the story of the port and its desert road.'],
+      history: [
+        'For centuries pilgrims and grain left from here for Arabia, and coffee and spices came back. Ancient ships to the land of Punt and Roman ships to India used harbours nearby.',
+        'The fort was built by the Ottomans in the 16th century. French and British soldiers fought over it in 1799 and 1801. When the Suez Canal opened in 1869, the town lost its trade.'
+      ],
+      religious: null,
+      highlights: ['Ottoman fort', 'Old police station on the seafront', 'Coral reefs just off the beach'],
+      hours: { summary: 'Town always open; fort about 9:00 – 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free to walk; a small fee for the fort', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Marsa Alam International Airport (RMF) or Hurghada (HRG)', road: 'About 140 km south of Hurghada and 140 km north of Marsa Alam town', transport: 'Bus or taxi along the coast road' },
+      bestTime: 'October – May', duration: '2–3 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Fort hours are not reliable; ask in town.']
+    },
+    {
+      id: 'abu-dabbab', name: 'Abu Dabbab Bay', nativeName: 'خليج أبو دباب',
+      region: 'red-sea', city: 'Marsa Alam', categories: ['coast', 'nature'], featured: true,
+      coords: [25.338, 34.739], wiki: 'https://en.wikipedia.org/wiki/Abu_Dabbab',
+      tagline: 'Swim beside giant green turtles.',
+      overview: ['Sea grass grows in this wide sandy bay, and large green turtles come to graze on it a short swim from the beach. With great luck you may also see a dugong, the shy sea cow.'],
+      history: ['Only a small number of dugongs are left along the Egyptian coast. Rangers and researchers ask swimmers to keep their distance, because noise and crowds drive the animals away.'],
+      religious: null,
+      highlights: ['Green sea turtles', 'Sea grass meadow', 'Reefs on both sides of the bay'],
+      hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'An entry fee paid at the beach', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Marsa Alam International Airport (RMF)', road: 'About 35 km north of Marsa Alam town', transport: 'Taxi or hotel transfer' },
+      bestTime: 'April – November, early in the morning', duration: 'Half a day',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['Stay at least a few metres from turtles and never touch them.', 'Shark attacks are rare but have happened on this coast; follow local advice.']
+    },
+    {
+      id: 'samadai-dolphin-house', name: 'Samadai Reef (Dolphin House)', nativeName: 'محمية صمداي — بيت الدلافين',
+      region: 'red-sea', city: 'Marsa Alam', categories: ['nature', 'coast'],
+      coords: [24.9858, 34.9966], wiki: 'https://en.wikipedia.org/wiki/Samadai_Reef',
+      tagline: 'A reef where wild dolphins come to sleep.',
+      overview: ['A horseshoe-shaped reef forms a calm lagoon where spinner dolphins rest during the day. Boats stay outside, and swimmers may enter only the marked part.'],
+      history: ['After uncontrolled tourism disturbed the animals, the authorities closed the reef and reopened it in January 2004 with zones, limited visitor numbers and a fee. It became a model for other places.'],
+      religious: null,
+      highlights: ['Wild spinner dolphins', 'Coral towers', 'Clear shallow lagoon'],
+      hours: { summary: 'Day boats, usually 9:00 – 15:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Set by the boat operator, with a reserve fee', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Marsa Alam International Airport (RMF)', road: 'Boats leave from Marsa Alam harbour', transport: 'Hotel transfer by the operator' },
+      bestTime: 'April – November', duration: 'A full day',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['Never chase or touch dolphins; let them come and go.', 'Choose an operator that keeps to the zones.']
+    },
+    {
+      id: 'wadi-el-gemal', name: 'Wadi El Gemal National Park', nativeName: 'محمية وادي الجمال',
+      region: 'red-sea', city: 'Marsa Alam', categories: ['nature', 'coast', 'ancient'],
+      coords: [24.67, 35.09], wiki: 'https://en.wikipedia.org/wiki/Wadi_el_Gamal_National_Park',
+      tagline: 'Emerald mines, gazelles and empty beaches.',
+      overview: ['A wide desert valley runs down to mangroves and some of the quietest beaches in Egypt. Inland are gazelles, acacia trees and the ruins of Roman emerald mines.'],
+      history: [
+        'The Romans knew this area as Mons Smaragdus, the emerald mountain, and mined green stones at Sikait and nearby places.',
+        'The park was created in 2003. The Ababda, who have lived here for generations, work as guides and share their coffee tradition.'
+      ],
+      religious: null,
+      highlights: ['Mangroves and seabirds', 'Temple and mines of Sikait', 'Ras Hankorab beach', 'Ababda culture'],
+      hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'A protected-area fee, paid at the entrance', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Marsa Alam International Airport (RMF)', road: 'About 45 km south of Marsa Alam town', transport: 'Four-wheel drive with a local guide' },
+      bestTime: 'October – May', duration: 'Half a day to a full day',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['You need a guide for the inland valleys.', 'Ask about permits for Sikait before you go.']
+    },
+    {
+      id: 'safaga', name: 'Safaga', nativeName: 'سفاجا',
+      region: 'red-sea', city: 'Safaga', categories: ['coast'],
+      coords: [26.7458, 33.947], wiki: 'https://en.wikipedia.org/wiki/Safaga',
+      tagline: 'Wind, dunes of black sand and deep reefs.',
+      overview: ['This working port town has steady wind for windsurfers and good diving beyond the bay. Many Egyptians also come for its black sand and salty water, which they believe help skin and joint problems.'],
+      history: ['Ferries to Duba in Saudi Arabia leave from here, and ships once carried phosphate from the mines behind. In ancient times the port of Mersa Gawasis, a little to the south, sent expeditions to Punt.'],
+      religious: null,
+      highlights: ['Windsurfing', 'Reefs of Abu Kafan and Panorama', 'Quiet beaches'],
+      hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Hurghada International Airport (HRG)', road: 'About 60 km south of Hurghada', transport: 'Bus or taxi from Hurghada, about 1 hour' },
+      bestTime: 'April – November', duration: 'Half a day or a stay',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['See a doctor first if you hope to treat a medical problem.']
+    },
+    {
+      id: 'saint-catherine-monastery', name: 'Saint Catherine\'s Monastery', nativeName: 'دير سانت كاترين',
+      region: 'south-sinai', city: 'Saint Catherine', categories: ['religious', 'heritage'], featured: true,
+      coords: [28.5559, 33.976], wiki: 'https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery',
+      tagline: 'Seventeen centuries of prayer at the foot of Mount Sinai.',
+      overview: ['Granite walls enclose the oldest Christian monastery that has never stopped working. Visitors see the basilica, the bush that monks connect with the burning bush of Moses, and a small museum with some of the oldest icons in the world.'],
+      history: [
+        'A chapel was built here in the 4th century. Emperor Justinian ordered the walls and the church between 548 and 565, and the timber roof still has beams from that time.',
+        'A document kept here is said to record a promise of protection from the Prophet Muhammad (peace be upon him), and a small mosque was built inside the walls in Fatimid times. The library is second in importance only to the Vatican\'s. The Codex Sinaiticus, a 4th-century Bible, came from here.',
+        'UNESCO listed the area in 2002. An Egyptian court ruling about the monastery\'s land caused wide debate in May 2025; the monastery has stayed open to visitors.'
+      ],
+      religious: ['A working Greek Orthodox monastery. The mountain and the site are holy to Jews, Christians and Muslims.'],
+      highlights: ['Basilica with the mosaic of the Transfiguration', 'Burning bush', 'Icons and manuscripts in the Sacred Sacristy'],
+      hours: { summary: 'Usually 9:00 – 11:30 from Monday to Thursday and on Saturday', note: 'Closed on Friday, Sunday and Greek Orthodox feast days by the monastery\'s own rule; the Ministry lists 8:45 – 12:45 and a short visit on Friday. Confirm before you travel.' },
+      tickets: { required: false, price: 'Free; a fee for the museum', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'About 3 hours from Sharm El Sheikh and 2 hours from Dahab', transport: 'Tour or car with driver; expect checkpoints' },
+      bestTime: 'October – April', duration: '1.5–2 hours',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Bring your passport. You need a full visa if your Sinai stamp does not cover the area.', 'Winter nights fall below freezing.']
+    },
+    {
+      id: 'mount-sinai', name: 'Mount Sinai (Jebel Musa)', nativeName: 'جبل موسى',
+      region: 'south-sinai', city: 'Saint Catherine', categories: ['religious', 'nature'], featured: true,
+      coords: [28.5394, 33.9753], wiki: 'https://en.wikipedia.org/wiki/Mount_Sinai',
+      tagline: 'A night climb to a sunrise you will never forget.',
+      overview: [
+        'Pilgrims and travellers climb the 2,285-metre mountain, many of them in the dark, to watch the sun rise over endless red peaks. On top are a small chapel and a small mosque.',
+        'There are two ways: a long camel path, and 3,750 stone steps laid by monks.'
+      ],
+      history: [
+        'By a tradition going back to at least the 4th century, this is where Moses received the Ten Commandments. Scholars have suggested other mountains as well.',
+        'The Qur\'an also speaks of Mount Sinai, and the place is honoured by Jews, Christians and Muslims.'
+      ],
+      religious: ['A place of prayer for three faiths; please be quiet on the summit.'],
+      highlights: ['Sunrise from the summit', 'Steps of Repentance', 'Elijah\'s Basin with old cypress trees'],
+      hours: { summary: 'Climb at any time with a local guide; most start between 1:00 and 2:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'A guide fee, set locally; camels cost extra', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'Starts at Saint Catherine\'s Monastery', transport: 'Tour from Dahab or Sharm El Sheikh, or stay the night in Saint Catherine' },
+      bestTime: 'March – May and September – November', duration: '5–7 hours up and down',
+      dress: 'Warm layers, a windproof jacket and good shoes, even in summer.',
+      tips: ['Guides are required at night.', 'Take a head torch, water and cash for tea huts on the way.', 'Going down by the steps is hard on the knees.']
+    },
+    {
+      id: 'ras-mohammed', name: 'Ras Mohammed National Park', nativeName: 'محمية رأس محمد',
+      region: 'south-sinai', city: 'Sharm El Sheikh', categories: ['nature', 'coast'], featured: true,
+      coords: [27.733, 34.253], wiki: 'https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park',
+      tagline: 'Where two gulfs meet over a wall of coral.',
+      overview: ['At the southern tip of Sinai, coral walls drop hundreds of metres into deep blue water full of fish. On land there are mangroves, a salt lake and a narrow crack in the ground made by earthquakes.'],
+      history: ['This was Egypt\'s first national park, created in 1983. Clean currents from the Gulf of Aqaba and the Gulf of Suez meet here, so the reefs are among the richest in the northern Red Sea.'],
+      religious: null,
+      highlights: ['Shark and Yolanda reefs', 'Mangrove channel', 'Magic Lake', 'Snorkelling from the shore'],
+      hours: { summary: 'Daily about 8:00 – 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'A park fee, about US$5 per person in recent reports, plus the car', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'About 25 km south-west of Sharm El Sheikh', transport: 'Boat or jeep trip, or taxi' },
+      bestTime: 'April – June and September – November', duration: 'Half a day to a full day',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['Visitors on a free Sinai stamp may not be allowed on some dives or trips; ask your operator.', 'Currents at the tip are strong. Stay with your guide.']
+    },
+    {
+      id: 'naama-bay', name: 'Naama Bay', nativeName: 'خليج نعمة',
+      region: 'south-sinai', city: 'Sharm El Sheikh', categories: ['coast', 'entertainment', 'shopping'],
+      coords: [27.913, 34.329], wiki: 'https://en.wikipedia.org/wiki/Naama_Bay',
+      tagline: 'The lively heart of Sharm.',
+      overview: ['A crescent of sand is backed by a car-free promenade with cafés, shops, dive centres and night life. Glass-bottom boats and day trips leave from the jetties.'],
+      history: ['Sharm El Sheikh was a small fishing and military place until the 1970s. Naama Bay was the first part to be built for tourists and made the town famous among divers.'],
+      religious: null,
+      highlights: ['Evening promenade', 'Dive centres', 'Glass-bottom boats'],
+      hours: { summary: 'Always open; busiest from sunset to midnight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free; hotels charge for their beaches', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'About 15 minutes from Sharm El Sheikh Airport', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Evening; spring and autumn', duration: '2–3 hours',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['Shopkeepers call out a lot; a friendly no is enough.']
+    },
+    {
+      id: 'al-sahaba-mosque-sharm', name: 'Al Sahaba Mosque & Old Market', nativeName: 'مسجد الصحابة والسوق القديم',
+      region: 'south-sinai', city: 'Sharm El Sheikh', categories: ['religious', 'shopping'], muslimSite: true,
+      coords: [27.8668, 34.2949], wiki: 'https://en.wikipedia.org/wiki/Al_Sahaba_Mosque',
+      tagline: 'A fairy-tale mosque above the old market.',
+      overview: ['Fatimid, Mamluk and Ottoman shapes mix in this striking mosque with its two tall minarets and crowd of domes. Around it, the Old Market sells spices, lamps and fresh fish, and a cliff with a waterfall is lit in the evening.'],
+      history: ['The mosque was designed by the Egyptian architect Fouad Tawfik and opened in 2017. It can hold about 3,000 people.'],
+      religious: ['A working mosque. Robes are usually lent to visitors.'],
+      highlights: ['Mosque at night', 'Old Market', 'Artificial waterfall'],
+      hours: { summary: 'Mosque open daily outside prayer times; market until late evening', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'Sharm El Maya, the old part of Sharm El Sheikh', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'After sunset', duration: '2 hours',
+      dress: 'Modest: shoulders, arms and knees covered. Women also cover their hair. Shoes come off inside.',
+      tips: ['Eat at a fish restaurant in the market; check the price by weight first.']
+    },
+    {
+      id: 'sharm-el-sheikh-museum', name: 'Sharm El Sheikh Museum', nativeName: 'متحف شرم الشيخ',
+      region: 'south-sinai', city: 'Sharm El Sheikh', categories: ['museums', 'ancient'],
+      coords: [27.938, 34.348],
+      tagline: 'Ancient Egypt between two beach days.',
+      overview: ['Statues, coffins, mummified animals and everyday objects are shown in bright halls, with a focus on how Egyptians lived with nature and with other peoples.'],
+      history: ['Building began in 2003, stopped for years after 2011, and the museum opened at the end of October 2020. Some of the thousands of pieces came from stores in Cairo and Luxor.'],
+      religious: null,
+      highlights: ['Inner coffin of Isetemheb', 'Mummified animals', 'Bedouin heritage'],
+      hours: { summary: 'Daily from 10:00 to 12:00 or 13:00, and from 17:00 to about 22:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 200 for adults, EGP 100 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'El Salam Road, near the airport and the Peace Park', transport: 'Taxi or ride-hailing app' },
+      bestTime: 'Evening', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Confirm the hours; museums by the sea change them with the season.']
+    },
+    {
+      id: 'tiran-island-reefs', name: 'Tiran Reefs', nativeName: 'شعاب جزيرة تيران',
+      region: 'south-sinai', city: 'Sharm El Sheikh', categories: ['coast', 'nature'],
+      coords: [28.01, 34.47], wiki: 'https://en.wikipedia.org/wiki/Straits_of_Tiran',
+      tagline: 'Four famous reefs in a busy strait.',
+      overview: ['Jackson, Woodhouse, Thomas and Gordon reefs stand in a row in the narrow strait, with coral walls, turtles and sometimes sharks. Most boat trips from Sharm stop here to dive or snorkel.'],
+      history: [
+        'Gordon and Jackson reefs carry the wrecks of cargo ships. The reefs are named after British map makers of the 19th century.',
+        'The strait is the only way to the Gulf of Aqaba, and closing it was one of the causes of the war of 1967. Egypt handed Tiran Island to Saudi Arabia under an agreement approved in 2017.'
+      ],
+      religious: null,
+      highlights: ['Jackson Reef', 'Rusty shipwreck on Gordon Reef', 'Drift snorkelling'],
+      hours: { summary: 'Day boats, about 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Set by the boat operator', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'Boats leave from Sharm El Sheikh harbours', transport: 'Hotel transfer by the operator' },
+      bestTime: 'April – November', duration: 'A full day',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['The sea can be rough in winter wind.', 'Currents are strong; beginners should stay close to the guide.']
+    },
+    {
+      id: 'dahab', name: 'Dahab', nativeName: 'دهب',
+      region: 'south-sinai', city: 'Dahab', categories: ['coast', 'heritage'], featured: true,
+      coords: [28.501, 34.517], wiki: 'https://en.wikipedia.org/wiki/Dahab',
+      tagline: 'Barefoot, slow and very blue.',
+      overview: ['Once a Bedouin village, Dahab has a long seafront of cushions, cafés and small dive shops. You can snorkel straight from the shore, learn to freedive or kitesurf, and watch the mountains of Saudi Arabia turn pink across the gulf.'],
+      history: [
+        'Bedouin of the Muzeina tribe have lived here for a long time, and the Nabataeans had a port nearby about 2,000 years ago. Backpackers began to come in the 1970s and 1980s.',
+        'A bomb attack on the promenade killed 23 people in April 2006. The town recovered and is a favourite of independent travellers.'
+      ],
+      religious: null,
+      highlights: ['Seafront promenade of Masbat', 'Lagoon for wind sports', 'Lighthouse Reef', 'Nabataean ruins'],
+      hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'About 90 km north of Sharm El Sheikh, 1–1.5 hours', transport: 'Coach or taxi from Sharm El Sheikh' },
+      bestTime: 'March – May and September – November', duration: '2–4 days',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['Wear water shoes: the shore is rocky.', 'Take a licensed guide for desert trips.']
+    },
+    {
+      id: 'blue-hole-dahab', name: 'Blue Hole, Dahab', nativeName: 'الثقب الأزرق بدهب',
+      region: 'south-sinai', city: 'Dahab', categories: ['coast', 'nature'], featured: true,
+      coords: [28.5722, 34.5372], wiki: 'https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)',
+      tagline: 'A deep blue circle beside the shore.',
+      overview: ['A sinkhole about 100 metres deep opens in the reef a few steps from the beach. For snorkellers it is easy and beautiful, with a coral wall full of fish around the rim.'],
+      history: [
+        'The hole is famous among divers for the Arch, a tunnel at about 55 metres that leads to the open sea. Many divers have died trying to reach it, and plaques on the cliff remember some of them.',
+        'Bedouin families run the simple cafés on the shore.'
+      ],
+      religious: null,
+      highlights: ['Snorkelling around the rim', 'Coral wall called the Bells', 'Seaside cafés'],
+      hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'A small access fee', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'About 8 km north of Dahab, on a rough road', transport: 'Jeep or pick-up from Dahab, or by camel along the shore' },
+      bestTime: 'Early morning', duration: 'Half a day',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['The Arch is only for trained technical divers. Never follow others below your limit.', 'Jeep groups arrive at about 10:00, so come earlier.']
+    },
+    {
+      id: 'ras-abu-galum-blue-lagoon', name: 'Ras Abu Galum & the Blue Lagoon', nativeName: 'محمية رأس أبو جالوم والبحيرة الزرقاء',
+      region: 'south-sinai', city: 'Dahab', categories: ['nature', 'coast'],
+      coords: [28.6162, 34.5607], wiki: 'https://en.wikipedia.org/wiki/Ras_Abu_Galum',
+      tagline: 'Huts, stars and a lagoon beyond the last road.',
+      overview: ['North of the Blue Hole, mountains drop straight into the sea. A small Bedouin settlement has simple beach huts, and beyond it a shallow lagoon glows in every shade of blue.'],
+      history: [
+        'The area has been protected since 1992 for its reefs, rare desert plants and animals such as the ibex.',
+        'Local Bedouin run the boats, camels and camps, so most of your money stays with them.'
+      ],
+      religious: null,
+      highlights: ['Coastal walk from the Blue Hole', 'Blue Lagoon', 'Night sky without lights'],
+      hours: { summary: 'Daily in daylight; stay overnight in a camp', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'A small reserve fee; boats and camels are extra', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'North of the Blue Hole; no normal road', transport: 'Boat, camel or a walk of about 2 hours from the Blue Hole' },
+      bestTime: 'March – May and September – November', duration: 'A full day or one night',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['Bring cash, water and a power bank.', 'Take all your rubbish back with you.']
+    },
+    {
+      id: 'colored-canyon', name: 'Coloured Canyon', nativeName: 'الوادي الملون',
+      region: 'south-sinai', city: 'Nuweiba', categories: ['nature'],
+      coords: [29.1461, 34.5949], wiki: 'https://en.wikipedia.org/wiki/Coloured_Canyon',
+      tagline: 'Striped rock walls, narrow enough to touch both sides.',
+      overview: ['Water and wind have cut a winding canyon through sandstone with bands of red, yellow, purple and white. In places it is so narrow that you turn sideways, and there are a few easy scrambles.'],
+      history: ['The layers of sand were laid down hundreds of millions of years ago, and metals in the rock gave them their colours. Flash floods still shape the canyon.'],
+      religious: null,
+      highlights: ['Natural colour patterns', 'Narrow passages', 'Jeep ride through Wadi Watir'],
+      hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Set by the jeep or tour operator', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'In the mountains north-west of Nuweiba, about 30 minutes or more by four-wheel drive', transport: 'Four-wheel drive with a local guide' },
+      bestTime: 'October – April', duration: 'Half a day, with 1–2 hours of walking',
+      dress: 'Closed shoes, a hat and light layers.',
+      tips: ['Check travel advice: governments may warn against inland areas of northern South Sinai.', 'Never enter if rain is forecast.']
+    },
+    {
+      id: 'pharaohs-island-taba', name: 'Pharaoh\'s Island, Taba', nativeName: 'جزيرة فرعون بطابا',
+      region: 'south-sinai', city: 'Taba', categories: ['heritage', 'coast'],
+      coords: [29.4625, 34.8594], wiki: 'https://en.wikipedia.org/wiki/Pharaoh%27s_Island_(Gulf_of_Aqaba)',
+      tagline: 'A castle on a coral island.',
+      overview: ['A small fortress with round towers sits on a rocky island close to the shore, with the coasts of four countries around it. The reef below is good for snorkelling.'],
+      history: [
+        'Crusaders built a fort here in the 12th century to control the road between Cairo and Damascus and to tax pilgrims and traders.',
+        'Saladin took the island about 1170 and made it stronger. The fort was restored in the 1980s. It is often called Saladin\'s Citadel.'
+      ],
+      religious: null,
+      highlights: ['Restored towers and walls', 'View of Egypt, Israel, Jordan and Saudi Arabia', 'Coral reef'],
+      hours: { summary: 'Daily about 9:00 – 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'An entry fee, plus the boat', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH) or Taba International Airport (TCP)', road: 'About 8 km south of Taba', transport: 'Short boat ride from the jetty opposite' },
+      bestTime: 'October – April', duration: '1.5–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Boats do not run in strong wind.', 'Check your government\'s travel advice for the Taba area.']
+    },
+    {
+      id: 'nuweiba', name: 'Nuweiba', nativeName: 'نويبع',
+      region: 'south-sinai', city: 'Nuweiba', categories: ['coast', 'nature'],
+      coords: [29.03, 34.664], wiki: 'https://en.wikipedia.org/wiki/Nuweiba',
+      tagline: 'Empty beaches and palm-leaf huts.',
+      overview: ['The coast north and south of this small port is the quietest in Sinai, with simple beach camps between the mountains and the sea. It is a place to read, swim and do very little.'],
+      history: [
+        'A Turkish fort was built here in 1893. The Tarabin and Muzeina Bedouin live on either side of the town.',
+        'Ferries to Aqaba in Jordan have sailed from here since the 1980s.'
+      ],
+      religious: null,
+      highlights: ['Beach camps of Ras Shitan', 'Tarabin fort', 'Ferry to Jordan'],
+      hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Sharm El Sheikh International Airport (SSH)', road: 'About 70 km north of Dahab', transport: 'Coach or taxi from Dahab or Sharm El Sheikh' },
+      bestTime: 'March – May and September – November', duration: '1–3 days',
+      dress: 'Swimwear on the beach and boats; cover up in town.',
+      tips: ['Many camps have limited electricity; bring cash and a torch.']
+    },
+    {
+      id: 'shali-fortress-siwa', name: 'Shali Fortress, Siwa', nativeName: 'قلعة شالي بسيوة',
+      region: 'western-desert', city: 'Siwa', categories: ['heritage'], featured: true,
+      coords: [29.2013, 25.519], wiki: 'https://en.wikipedia.org/wiki/Siwa_Oasis',
+      tagline: 'A town of salt and mud that melted in the rain.',
+      overview: ['The ruined old town of Siwa rises above the market like a giant sandcastle. Its walls are made of kershef, blocks of salt, rock and mud. Paths climb to the top for a view over palms, lakes and dunes.'],
+      history: [
+        'The people of Siwa built Shali around 1203 to protect themselves from raiders, and for centuries everyone lived inside the walls.',
+        'Three days of heavy rain in 1926 melted so many houses that families moved out. Parts were restored with European Union support, and the fort reopened in November 2020.'
+      ],
+      religious: null,
+      highlights: ['Walk to the top at sunset', 'Old mosque with a chimney-like minaret', 'House of Siwa Museum nearby'],
+      hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Marsa Matruh Airport (MUH), mainly in summer, or Cairo (CAI)', road: 'Siwa is about 300 km south of Marsa Matruh and 10–12 hours from Cairo by road', transport: 'Coach from Cairo or Alexandria through Marsa Matruh; then bicycle, tuk-tuk or taxi in town' },
+      bestTime: 'October – April', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Siwans speak their own Amazigh language as well as Arabic.', 'Dress modestly in town, and never photograph local women.']
+    },
+    {
+      id: 'temple-of-the-oracle-siwa', name: 'Temple of the Oracle, Aghurmi', nativeName: 'معبد الوحي بأغورمي',
+      region: 'western-desert', city: 'Siwa', categories: ['ancient'], featured: true,
+      coords: [29.2049, 25.544], wiki: 'https://en.wikipedia.org/wiki/Oracle_of_Siwa',
+      tagline: 'Where Alexander asked his secret question.',
+      overview: ['On a rock above the palm groves stand the remains of the temple of Amun, whose oracle was famous across the ancient world. An old mosque and the ruined village of Aghurmi surround it.'],
+      history: [
+        'The temple dates from the 26th dynasty, in the 6th century BC. Herodotus tells that the Persian king Cambyses sent an army to destroy the oracle and that it vanished in a sandstorm.',
+        'Alexander the Great crossed the desert to come here in 331 BC. The priests greeted him as the son of the god, but he never said what he had asked.'
+      ],
+      religious: null,
+      highlights: ['Chamber of the oracle', 'View over the palm groves', 'Old minaret of Aghurmi'],
+      hours: { summary: 'Daily 9:00 – 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 120 for adults, EGP 60 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Marsa Matruh Airport (MUH), mainly in summer, or Cairo (CAI)', road: 'About 4 km east of Siwa town', transport: 'Coach from Cairo or Alexandria through Marsa Matruh; then bicycle, tuk-tuk or taxi in town' },
+      bestTime: 'Late afternoon; October – April', duration: '45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['The ruined temple of Umm Ubayd is a few minutes away.']
+    },
+    {
+      id: 'gebel-al-mawta', name: 'Gebel al-Mawta (Mountain of the Dead)', nativeName: 'جبل الموتى',
+      region: 'western-desert', city: 'Siwa', categories: ['ancient'],
+      coords: [29.2114, 25.525], wiki: 'https://en.wikipedia.org/wiki/Gebel_al-Mawta',
+      tagline: 'A hill full of tombs.',
+      overview: ['Hundreds of tombs are cut into this cone-shaped hill at the edge of town, like holes in a honeycomb. In the best of them, the tomb of Si-Amun, a bearded man is painted among Egyptian gods.'],
+      history: [
+        'The tombs were used from about the 6th century BC to Roman times.',
+        'In the Second World War families hid here from air raids and found several painted tombs while making space.'
+      ],
+      religious: null,
+      highlights: ['Tomb of Si-Amun', 'Tomb of the Crocodile', 'View over Siwa'],
+      hours: { summary: 'Daily 9:00 – 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'EGP 120 for adults, EGP 60 for students', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Marsa Matruh Airport (MUH), mainly in summer, or Cairo (CAI)', road: 'About 1.5 km north of the town centre', transport: 'Coach from Cairo or Alexandria through Marsa Matruh; then bicycle, tuk-tuk or taxi in town' },
+      bestTime: 'Morning or sunset; October – April', duration: '45 minutes',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Ask the guardian to unlock the painted tombs.']
+    },
+    {
+      id: 'cleopatra-spring-siwa', name: 'Cleopatra\'s Spring', nativeName: 'عين كليوباترا',
+      region: 'western-desert', city: 'Siwa', categories: ['nature'],
+      coords: [29.197, 25.5501],
+      tagline: 'A round stone pool among the palms.',
+      overview: ['Clear water bubbles up into a deep round pool in the middle of the date groves. Young Siwans dive in, and cafés under the trees serve fresh juice and dates.'],
+      history: ['The spring is also called Ain Juba. Despite its name, there is no proof that Cleopatra ever came. Herodotus wrote about a spring in Siwa that felt cold at noon and warm at midnight, and it may be this one.'],
+      religious: null,
+      highlights: ['Swimming in the spring', 'Shady cafés', 'Bike ride through the palms'],
+      hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Marsa Matruh Airport (MUH), mainly in summer, or Cairo (CAI)', road: 'About 5 km east of Siwa town', transport: 'Coach from Cairo or Alexandria through Marsa Matruh; then bicycle, tuk-tuk or taxi in town' },
+      bestTime: 'Early morning; October – April', duration: '1 hour',
+      dress: 'Cover up when you swim; women usually wear a T-shirt and trousers over swimwear.',
+      tips: ['Combine it with the Oracle temple by bicycle.']
+    },
+    {
+      id: 'siwa-salt-lakes', name: 'Siwa Salt Lakes', nativeName: 'بحيرات الملح في سيوة',
+      region: 'western-desert', city: 'Siwa', categories: ['nature'], featured: true,
+      coords: [29.204, 25.6147],
+      tagline: 'Float like a cork in turquoise pools.',
+      overview: ['Long rectangular pools, left by salt mining, are filled with water so clear and blue that it does not look real. The water is so salty that you cannot sink.'],
+      history: ['Salt has been taken from Siwa\'s lakes for centuries, and lamps and bowls made of it are sold in town. The pools became famous through travellers\' photos in the last ten years.'],
+      religious: null,
+      highlights: ['Floating in the pools', 'White salt banks', 'Salt crafts'],
+      hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free, or a small local fee', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Marsa Matruh Airport (MUH), mainly in summer, or Cairo (CAI)', road: 'East of Siwa town, 20–40 minutes by road depending on the pool', transport: 'Tuk-tuk, taxi or tour from Siwa' },
+      bestTime: 'Midday, when the colour is strongest; October – April', duration: '1–2 hours',
+      dress: 'Modest swimwear and water shoes.',
+      tips: ['Keep the water out of your eyes, and do not go in with cuts.', 'Rinse at a fresh spring afterwards.']
+    },
+    {
+      id: 'fatnas-island-siwa', name: 'Fatnas Island', nativeName: 'جزيرة فطناس',
+      region: 'western-desert', city: 'Siwa', categories: ['nature'],
+      coords: [29.1911, 25.481],
+      tagline: 'Tea and sunset beside a salt lake.',
+      overview: ['A causeway leads to a small palm grove at the edge of Lake Siwa. People gather in the late afternoon for mint tea and one of the best sunsets in the desert.'],
+      history: ['The palm gardens here belong to local families. The level of the lake rises and falls with the water that drains from Siwa\'s fields, so the island is not always an island.'],
+      religious: null,
+      highlights: ['Sunset over the lake', 'Palm garden café'],
+      hours: { summary: 'Daily until after sunset', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free; order a drink at the café', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Marsa Matruh Airport (MUH), mainly in summer, or Cairo (CAI)', road: 'About 6 km west of Siwa town', transport: 'Coach from Cairo or Alexandria through Marsa Matruh; then bicycle, tuk-tuk or taxi in town' },
+      bestTime: 'An hour before sunset', duration: '1–1.5 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Mosquitoes come out at dusk.']
+    },
+    {
+      id: 'great-sand-sea-siwa', name: 'Great Sand Sea', nativeName: 'بحر الرمال الأعظم',
+      region: 'western-desert', city: 'Siwa', categories: ['nature', 'entertainment'],
+      coords: [29.13, 25.4], wiki: 'https://en.wikipedia.org/wiki/Great_Sand_Sea',
+      tagline: 'Dunes to the horizon, with a hot spring in the middle.',
+      overview: ['The third largest area of dunes on Earth begins at the edge of Siwa. Jeep drivers race up and down the slopes, stop for sandboarding and swim with you in Bir Wahed, a hot pool among the dunes.'],
+      history: ['The dunes cover about 72,000 square kilometres of Egypt and Libya. The German explorer Gerhard Rohlfs gave the sea of sand its name during his journey of 1874.'],
+      religious: null,
+      highlights: ['Jeep ride over the dunes', 'Bir Wahed hot spring', 'Fossil shells', 'Sunset and camp fire'],
+      hours: { summary: 'Trips by arrangement, usually from about 14:00 until after sunset', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Set by local jeep operators, plus a permit', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Marsa Matruh Airport (MUH), mainly in summer, or Cairo (CAI)', road: 'Starts a few kilometres south-west of Siwa', transport: 'Four-wheel drive with a licensed local driver' },
+      bestTime: 'October – April', duration: 'Half a day, or overnight',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Foreigners need a permit. Your operator arranges it, so give your passport a day or two ahead.', 'Never drive in alone: the Libyan border area is closed.']
+    },
+    {
+      id: 'white-desert', name: 'White Desert National Park', nativeName: 'محمية الصحراء البيضاء',
+      region: 'western-desert', city: 'Farafra', categories: ['nature'], featured: true,
+      coords: [27.37, 28.17], wiki: 'https://en.wikipedia.org/wiki/White_Desert_National_Park',
+      tagline: 'Chalk mushrooms under a sky full of stars.',
+      overview: ['Wind has carved white chalk into mushrooms, domes and animals that glow pink at sunset and look like snow under the moon. Most people camp for one night, and desert foxes often visit the fire.'],
+      history: ['This was a seabed about 80 million years ago, and the chalk is made of tiny sea creatures. The area became a protected reserve in 2002.'],
+      religious: null,
+      highlights: ['Mushroom and Chicken rocks', 'Camping under the stars', 'Desert foxes', 'Agabat valley'],
+      hours: { summary: 'Trips by arrangement', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'A park fee, paid through your tour', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'Between Bahariya and Farafra, about 5–6 hours from Cairo', transport: 'Coach to Bahariya, then a four-wheel drive with a licensed guide' },
+      bestTime: 'October – April', duration: 'One or two nights',
+      dress: 'Warm clothes for the night; it can come close to freezing in winter.',
+      tips: ['The UK government says visitors must get a permit in advance and use an official guide. Book early so that there is time.', 'Take your rubbish with you and do not climb on the rocks.']
+    },
+    {
+      id: 'black-desert-crystal-mountain', name: 'Black Desert & Crystal Mountain', nativeName: 'الصحراء السوداء وجبل الكريستال',
+      region: 'western-desert', city: 'Bahariya', categories: ['nature'],
+      coords: [27.6617, 28.4301], wiki: 'https://en.wikipedia.org/wiki/Black_Desert_(Egypt)',
+      tagline: 'Small black volcanoes and a ridge that sparkles.',
+      overview: ['South of Bahariya, cone-shaped hills are covered with black stones over orange sand. Further on, a low ridge beside the road is full of glittering crystals, with a natural arch.'],
+      history: ['The black stones are remains of old volcanic activity. The crystals of the so-called Crystal Mountain are mostly calcite and barite.'],
+      religious: null,
+      highlights: ['Climb a black hill for the view', 'Crystal Mountain arch', 'Stop on the way to the White Desert'],
+      hours: { summary: 'Daily in daylight, usually as part of a desert trip', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free; seen with a guided desert trip', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'On the road between Bahariya and Farafra', transport: 'Four-wheel drive with a licensed guide' },
+      bestTime: 'October – April', duration: '1–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Do not take crystals home; it is illegal and ruins the place.', 'A permit and an official guide are needed in this area.']
+    },
+    {
+      id: 'bahariya-oasis', name: 'Bahariya Oasis', nativeName: 'الواحات البحرية',
+      region: 'western-desert', city: 'Bahariya', categories: ['nature', 'ancient'],
+      coords: [28.3481, 28.863], wiki: 'https://en.wikipedia.org/wiki/Bahariya_Oasis',
+      tagline: 'Hot springs, palm gardens and golden mummies.',
+      overview: ['The nearest big oasis to Cairo is the starting point for desert trips. In its main town, Bawiti, you can bathe in hot springs, see tombs painted in strong colours and look at a few of the famous golden mummies.'],
+      history: [
+        'Bahariya was known for its wine in ancient times. The painted tombs belonged to rich traders of the 26th dynasty.',
+        'In 1996 a donkey\'s leg broke through the roof of a tomb, by the usual story, and a cemetery of Greek and Roman times came to light. Many of its mummies wear gilded masks.'
+      ],
+      religious: null,
+      highlights: ['Golden mummies display', 'Tombs of Zed-Amun-ef-ankh and Bannentiu', 'Hot springs', 'English Mountain'],
+      hours: { summary: 'Antiquities sites about 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'EGP 400 for adults and EGP 200 for students since October 2026; ask in Bawiti which sites it covers', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 370 km south-west of Cairo', transport: 'Coach from Cairo, about 5 hours' },
+      bestTime: 'October – April', duration: '1 day, or 2–3 with the deserts',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Foreign visitors need a permit for the area; your hotel or guide can arrange it.', 'The road from here to Siwa is closed.']
+    },
+    {
+      id: 'al-qasr-dakhla', name: 'Al-Qasr, Dakhla Oasis', nativeName: 'قرية القصر بالداخلة',
+      region: 'western-desert', city: 'Dakhla', categories: ['heritage', 'religious'],
+      coords: [25.696, 28.883], wiki: 'https://en.wikipedia.org/wiki/Dakhla_Oasis',
+      tagline: 'A medieval mud-brick town, still standing.',
+      overview: ['Narrow covered lanes lead between tall mud-brick houses with carved wooden beams over the doors. A mosque, a school, a mill and a potters\' quarter show how a whole desert town worked.'],
+      history: [
+        'The town was founded in the 12th century under the Ayyubids on top of a Roman fort. Its minaret, 21 metres high, is from that time, and the oldest door beams carry dates of the 16th century.',
+        'A Dutch project restored many houses in the 2000s.'
+      ],
+      religious: null,
+      highlights: ['Covered lanes', 'Ayyubid minaret', 'Carved acacia door beams', 'Ethnographic museum'],
+      hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: false, price: 'Free or a small fee; tips for the guide', how: ['No ticket is needed.'], links: [] },
+      gettingThere: { airport: 'Cairo International Airport (CAI)', road: 'About 30 km north-west of Mut, the main town of Dakhla', transport: 'Coach from Cairo to Mut, about 12 hours, then a taxi' },
+      bestTime: 'October – April', duration: '1.5–2 hours',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['Roman tombs at Muzawwaqa and the temple of Deir el-Haggar are close by.']
+    },
+    {
+      id: 'hibis-temple-kharga', name: 'Temple of Hibis, Kharga', nativeName: 'معبد هيبس بالخارجة',
+      region: 'western-desert', city: 'Kharga', categories: ['ancient'],
+      coords: [25.4766, 30.5558], wiki: 'https://en.wikipedia.org/wiki/Temple_of_Hibis',
+      tagline: 'The best-kept Persian-period temple in Egypt.',
+      overview: ['This temple of Amun stands among palms, with an avenue of sphinxes and walls full of unusual gods. On one of them a winged Seth fights a giant snake in bright blue and yellow.'],
+      history: [
+        'It was begun in the 26th dynasty and largely decorated under the Persian king Darius I, about 500 BC.',
+        'Rising water threatened the temple, and a plan to move it was given up. It was strengthened where it stands and reopened in the 2010s.'
+      ],
+      religious: null,
+      highlights: ['Painted relief of Seth and the serpent', 'List of hundreds of gods in the sanctuary', 'Sphinx avenue'],
+      hours: { summary: 'Daily about 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'About EGP 180 for adults, EGP 90 for students; not confirmed for 2027', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Assiut International Airport (ATZ); Kharga has very few flights', road: '2 km north of Kharga city', transport: 'Coach from Cairo or Asyut, then a taxi' },
+      bestTime: 'October – April', duration: '1 hour',
+      dress: 'Modest, comfortable clothes and a hat.',
+      tips: ['See it together with Bagawat, 1 km away.']
+    },
+    {
+      id: 'bagawat-necropolis', name: 'Bagawat Cemetery, Kharga', nativeName: 'جبانة البجوات',
+      region: 'western-desert', city: 'Kharga', categories: ['religious', 'ancient'],
+      coords: [25.485, 30.555], wiki: 'https://en.wikipedia.org/wiki/El_Bagawat',
+      tagline: 'A ghost town of early Christian chapels.',
+      overview: ['More than 250 small mud-brick chapels with domes line streets on a desert hill, like a town without people. In two of them the ceilings are painted with Noah\'s ark, Moses, Daniel and Adam and Eve.'],
+      history: [
+        'It is one of the oldest and best-kept Christian cemeteries in the world, used mainly from the 3rd to the 7th century.',
+        'The Chapel of the Exodus and the Chapel of Peace have some of the earliest large Bible scenes in Egypt.'
+      ],
+      religious: null,
+      highlights: ['Chapel of the Exodus', 'Chapel of Peace', 'View over the oasis'],
+      hours: { summary: 'Daily about 8:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
+      tickets: { required: true, price: 'About EGP 100–150; not confirmed for 2027', how: ['Buy the ticket at the entrance. Bring a bank card, because many sites no longer take cash.'], links: [{ label: 'Ministry of Tourism and Antiquities', url: 'https://egymonuments.gov.eg' }] },
+      gettingThere: { airport: 'Assiut International Airport (ATZ); Kharga has very few flights', road: '3 km north of Kharga city', transport: 'Coach from Cairo or Asyut, then a taxi' },
+      bestTime: 'October – April', duration: '1 hour',
+      dress: 'Modest: shoulders and knees covered.',
+      tips: ['Ask the guardian to open the painted chapels.']
+    }
+  ]
+});
