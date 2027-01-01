@@ -270,7 +270,7 @@ function buildLegalPages(lang) {
   });
 }
 
-const ISO_COUNTRY = { 'saudi-arabia': 'SA', turkey: 'TR', uae: 'AE' };
+const ISO_COUNTRY = { 'saudi-arabia': 'SA', turkey: 'TR', uae: 'AE', egypt: 'EG' };
 // Countries whose regions are administrative units (Saudi provinces, Emirates). Türkiye's
 // seven regions are geographical, not administrative, so they stay a plain Place.
 const ADMIN_AREAS = new Set(['saudi-arabia', 'uae']);

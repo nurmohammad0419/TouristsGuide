@@ -7,7 +7,6 @@
  * PRICES AND HOURS: checked in December 2026 and January 2027 for foreign adults.
  * Egypt changes ticket prices often, so every figure is indicative and the
  * ticket office always wins.
- * NOT LIVE YET: js/config.js still lists Egypt with status 'soon'.
  */
 TG.registerCountry('egypt', 'en', {
   meta: { lastReviewed: 'January 2027' },
@@ -171,7 +170,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'cairo-citadel', name: 'Citadel of Saladin', nativeName: 'قلعة صلاح الدين',
-      region: 'cairo', city: 'Cairo', categories: ['heritage', 'religious', 'museums'], featured: true,
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'religious', 'museums'], unesco: true, featured: true,
       coords: [30.0293, 31.2621], wiki: 'https://en.wikipedia.org/wiki/Cairo_Citadel',
       tagline: 'Seven centuries of power on a hill above the city.',
       overview: [
@@ -193,7 +192,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'khan-el-khalili', name: 'Khan el-Khalili', nativeName: 'خان الخليلي',
-      region: 'cairo', city: 'Cairo', categories: ['shopping', 'heritage'], featured: true,
+      region: 'cairo', city: 'Cairo', categories: ['shopping', 'heritage'], unesco: true, featured: true,
       coords: [30.0477, 31.2623], wiki: 'https://en.wikipedia.org/wiki/Khan_el-Khalili',
       tagline: 'A market that has hardly stopped talking since 1382.',
       overview: [
@@ -215,7 +214,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'al-azhar-mosque', name: 'Al-Azhar Mosque', nativeName: 'الجامع الأزهر',
-      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true, featured: true,
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], unesco: true, muslimSite: true, featured: true,
       coords: [30.0457, 31.2626], wiki: 'https://en.wikipedia.org/wiki/Al-Azhar_Mosque',
       tagline: 'The first mosque of Cairo and a thousand years of learning.',
       overview: [
@@ -237,7 +236,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'al-muizz-street', name: 'Al-Muizz Street', nativeName: 'شارع المعز لدين الله الفاطمي',
-      region: 'cairo', city: 'Cairo', categories: ['heritage', 'religious'], featured: true,
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'religious'], unesco: true, featured: true,
       coords: [30.0508, 31.2613], wiki: 'https://en.wikipedia.org/wiki/Muizz_Street',
       tagline: 'One kilometre with more medieval monuments than most cities.',
       overview: [
@@ -259,7 +258,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'qalawun-complex', name: 'Qalawun Complex', nativeName: 'مجموعة السلطان قلاوون',
-      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true,
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], unesco: true, muslimSite: true,
       coords: [30.0496, 31.261], wiki: 'https://en.wikipedia.org/wiki/Qalawun_complex',
       tagline: 'A hospital, a school and one of the most beautiful tombs in Islam.',
       overview: ['Three buildings in one stand on al-Muizz Street: a school, a tomb and what is left of a great hospital. The tomb chamber is the reason to come, with its coloured marble, carved stucco, gilded ceiling and soft light through stained glass.'],
@@ -278,7 +277,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'al-hakim-mosque', name: 'Mosque of al-Hakim', nativeName: 'جامع الحاكم بأمر الله',
-      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true,
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], unesco: true, muslimSite: true,
       coords: [30.0545, 31.2637], wiki: 'https://en.wikipedia.org/wiki/Al-Hakim_Mosque',
       tagline: 'A huge, bright courtyard beside the northern gates.',
       overview: ['The second largest Fatimid mosque in Cairo has a wide courtyard of polished marble and two strange, tower-like minarets. It is peaceful, and children often play on the cool floor in the evening.'],
@@ -297,7 +296,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'bayt-al-suhaymi', name: 'Bayt al-Suhaymi', nativeName: 'بيت السحيمي',
-      region: 'cairo', city: 'Cairo', categories: ['heritage', 'museums'],
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'museums'], unesco: true,
       coords: [30.0522, 31.2624], wiki: 'https://en.wikipedia.org/wiki/Bayt_al-Suhaymi',
       tagline: 'How a rich Cairo family lived, courtyard and all.',
       overview: ['This merchant\'s house is the best place to see domestic life in Ottoman Cairo. Rooms open onto a garden courtyard, and wooden mashrabiya screens let the breeze in while keeping the family out of sight.'],
@@ -316,7 +315,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'al-hussein-mosque', name: 'Al-Hussein Mosque', nativeName: 'مسجد الإمام الحسين',
-      region: 'cairo', city: 'Cairo', categories: ['religious'], muslimSite: true,
+      region: 'cairo', city: 'Cairo', categories: ['religious'], unesco: true, muslimSite: true,
       coords: [30.0478, 31.2631], wiki: 'https://en.wikipedia.org/wiki/Al-Hussein_Mosque,_Cairo',
       tagline: 'The mosque Cairo loves most.',
       overview: ['Named after Husayn ibn Ali, the grandson of the Prophet Muhammad (peace be upon him), this mosque is one of the most visited in Egypt. The square in front fills with families every evening, above all in Ramadan.'],
@@ -335,7 +334,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'al-ghuri-complex', name: 'Al-Ghuri Complex', nativeName: 'مجموعة السلطان الغوري',
-      region: 'cairo', city: 'Cairo', categories: ['heritage', 'religious'],
+      region: 'cairo', city: 'Cairo', categories: ['heritage', 'religious'], unesco: true,
       coords: [30.0458, 31.2597], wiki: 'https://en.wikipedia.org/wiki/Sultan_Al-Ghuri_Complex',
       tagline: 'The last great work of the Mamluks.',
       overview: ['Two striped buildings face each other across al-Muizz Street: a mosque with a school on one side, and a tomb with a fountain on the other. Around the corner is the merchants\' inn, the Wikala, where artists now work.'],
@@ -354,7 +353,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'bab-zuwayla', name: 'Bab Zuwayla', nativeName: 'باب زويلة',
-      region: 'cairo', city: 'Cairo', categories: ['heritage'],
+      region: 'cairo', city: 'Cairo', categories: ['heritage'], unesco: true,
       coords: [30.0428, 31.2578], wiki: 'https://en.wikipedia.org/wiki/Bab_Zuweila',
       tagline: 'Climb a gate for the best view of old Cairo.',
       overview: ['The southern gate of the Fatimid city has two round towers that carry the minarets of the mosque next door. You can walk along the top and then climb a minaret for a view over hundreds of domes.'],
@@ -373,7 +372,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'sultan-hassan-mosque', name: 'Mosque-Madrasa of Sultan Hassan', nativeName: 'مسجد ومدرسة السلطان حسن',
-      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true, featured: true,
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], unesco: true, muslimSite: true, featured: true,
       coords: [30.0321, 31.2564], wiki: 'https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan',
       tagline: 'Mamluk Cairo at its most powerful.',
       overview: [
@@ -414,7 +413,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'ibn-tulun-mosque', name: 'Mosque of Ibn Tulun', nativeName: 'مسجد أحمد بن طولون',
-      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true, featured: true,
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], unesco: true, muslimSite: true, featured: true,
       coords: [30.0288, 31.2495], wiki: 'https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun',
       tagline: 'The oldest mosque in Cairo that still keeps its first form.',
       overview: ['A vast, quiet courtyard is ringed by pointed arches with delicate carved stucco. The spiral minaret, with a staircase on the outside, is like no other in the city.'],
@@ -471,7 +470,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'amr-ibn-al-as-mosque', name: 'Mosque of Amr ibn al-As', nativeName: 'جامع عمرو بن العاص',
-      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], muslimSite: true,
+      region: 'cairo', city: 'Cairo', categories: ['religious', 'heritage'], unesco: true, muslimSite: true,
       coords: [30.0102, 31.233], wiki: 'https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As',
       tagline: 'Where the first mosque in Egypt, and in Africa, was built.',
       overview: ['This large, airy mosque stands on the site of the first mosque of Egypt. Little is left of the early building, but the long rows of columns and the open courtyard still give a strong sense of space.'],
@@ -724,7 +723,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'giza-pyramids', name: 'Pyramids of Giza', nativeName: 'أهرامات الجيزة',
-      region: 'giza', city: 'Giza', categories: ['ancient'], featured: true,
+      region: 'giza', city: 'Giza', categories: ['ancient'], unesco: true, featured: true,
       coords: [29.9773, 31.1325], wiki: 'https://en.wikipedia.org/wiki/Giza_pyramid_complex',
       tagline: 'The last wonder of the ancient world still standing.',
       overview: [
@@ -746,7 +745,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'great-sphinx', name: 'Great Sphinx of Giza', nativeName: 'أبو الهول',
-      region: 'giza', city: 'Giza', categories: ['ancient'], featured: true,
+      region: 'giza', city: 'Giza', categories: ['ancient'], unesco: true, featured: true,
       coords: [29.9753, 31.1376], wiki: 'https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza',
       tagline: 'A lion with a king\'s face, cut from the living rock.',
       overview: ['The Sphinx is 73 metres long and 20 metres high, carved from a single ridge of limestone below the pyramids. You see it from a terrace beside Khafre\'s Valley Temple, a dramatic hall of plain red granite.'],
@@ -787,7 +786,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'saqqara', name: 'Saqqara & the Step Pyramid', nativeName: 'سقارة وهرم زوسر المدرج',
-      region: 'giza', city: 'Saqqara', categories: ['ancient'], featured: true,
+      region: 'giza', city: 'Saqqara', categories: ['ancient'], unesco: true, featured: true,
       coords: [29.8713, 31.2165], wiki: 'https://en.wikipedia.org/wiki/Saqqara',
       tagline: 'Where building in stone began.',
       overview: [
@@ -809,7 +808,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'dahshur', name: 'Dahshur — Bent & Red Pyramids', nativeName: 'دهشور — الهرم المنحني والهرم الأحمر',
-      region: 'giza', city: 'Dahshur', categories: ['ancient'], featured: true,
+      region: 'giza', city: 'Dahshur', categories: ['ancient'], unesco: true, featured: true,
       coords: [29.8086, 31.2062], wiki: 'https://en.wikipedia.org/wiki/Dahshur',
       tagline: 'Two giant pyramids and almost nobody else.',
       overview: ['South of Saqqara, two huge pyramids stand alone in the desert. You can climb down inside the Red Pyramid, which is included in the ticket, and walk around the Bent Pyramid, whose sides suddenly change angle half-way up.'],
@@ -828,7 +827,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'memphis-mit-rahina', name: 'Memphis Open-Air Museum', nativeName: 'متحف ميت رهينة',
-      region: 'giza', city: 'Mit Rahina', categories: ['ancient', 'museums'],
+      region: 'giza', city: 'Mit Rahina', categories: ['ancient', 'museums'], unesco: true,
       coords: [29.8493, 31.255], wiki: 'https://en.wikipedia.org/wiki/Memphis,_Egypt',
       tagline: 'What is left of Egypt\'s first capital.',
       overview: ['A giant statue of Ramses II lies on its back in a small hall, so you can look at the carving of the face from above. Outside, among palm trees, are a large alabaster sphinx and other pieces of the lost city.'],
@@ -1053,7 +1052,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'abu-mena', name: 'Abu Mena', nativeName: 'أبو مينا',
-      region: 'alexandria', city: 'Borg El Arab', categories: ['religious', 'ancient'],
+      region: 'alexandria', city: 'Borg El Arab', categories: ['religious', 'ancient'], unesco: true,
       coords: [30.8411, 29.6634], wiki: 'https://en.wikipedia.org/wiki/Abu_Mena',
       tagline: 'A lost pilgrim city in the desert.',
       overview: ['In late Roman times this was one of the most visited Christian shrines in the world. Today you see low walls of churches, baths and houses on the sand, beside a large modern monastery of Saint Mina.'],
@@ -1227,7 +1226,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'wadi-al-hitan', name: 'Wadi Al-Hitan (Whale Valley)', nativeName: 'وادي الحيتان',
-      region: 'middle-egypt', city: 'Fayoum', categories: ['nature'], featured: true,
+      region: 'middle-egypt', city: 'Fayoum', categories: ['nature'], unesco: true, featured: true,
       coords: [29.264, 30.0217], wiki: 'https://en.wikipedia.org/wiki/Wadi_al_Hitan',
       tagline: 'Whales with legs, lying in the desert.',
       overview: ['Forty million years ago this was a warm sea. Today the skeletons of early whales lie on the sand along a marked trail, among rocks that the wind has carved into mushrooms and domes. A small museum shows a skeleton about 18 metres long.'],
@@ -1398,7 +1397,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'karnak-temple', name: 'Karnak Temple', nativeName: 'معبد الكرنك',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true, featured: true,
       coords: [25.7188, 32.6573], wiki: 'https://en.wikipedia.org/wiki/Karnak',
       tagline: 'A forest of stone columns built over 2,000 years.',
       overview: [
@@ -1420,7 +1419,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'luxor-temple', name: 'Luxor Temple', nativeName: 'معبد الأقصر',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true, featured: true,
       coords: [25.6995, 32.6391], wiki: 'https://en.wikipedia.org/wiki/Luxor_Temple',
       tagline: 'A temple, a church and a mosque on one spot.',
       overview: [
@@ -1496,7 +1495,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'valley-of-the-kings', name: 'Valley of the Kings', nativeName: 'وادي الملوك',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true, featured: true,
       coords: [25.7402, 32.6014], wiki: 'https://en.wikipedia.org/wiki/Valley_of_the_Kings',
       tagline: 'Painted corridors to the afterlife, hidden in bare hills.',
       overview: [
@@ -1518,7 +1517,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'tutankhamun-tomb', name: 'Tomb of Tutankhamun', nativeName: 'مقبرة توت عنخ آمون',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true,
       coords: [25.7403, 32.6015], wiki: 'https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun',
       tagline: 'The boy king still lies here.',
       overview: ['It is one of the smallest royal tombs in the valley, and its treasure is now in the Grand Egyptian Museum. What remains is moving: bright yellow burial-chamber walls, the stone sarcophagus and the mummy of the young king himself.'],
@@ -1537,7 +1536,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'hatshepsut-temple', name: 'Temple of Hatshepsut', nativeName: 'معبد حتشبسوت',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true, featured: true,
       coords: [25.7379, 32.6066], wiki: 'https://en.wikipedia.org/wiki/Mortuary_Temple_of_Hatshepsut',
       tagline: 'Three clean terraces against a wall of rock.',
       overview: ['Long ramps lead up to columned terraces below cliffs 300 metres high. It looks almost modern. On the walls, a royal trading trip brings back incense trees, animals and the famous heavy queen of Punt.'],
@@ -1556,7 +1555,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'valley-of-the-queens', name: 'Valley of the Queens', nativeName: 'وادي الملكات',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true,
       coords: [25.7281, 32.5927], wiki: 'https://en.wikipedia.org/wiki/Valley_of_the_Queens',
       tagline: 'Painted tombs of queens and princes.',
       overview: [
@@ -1578,7 +1577,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'medinet-habu', name: 'Medinet Habu', nativeName: 'مدينة هابو',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'], featured: true,
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true, featured: true,
       coords: [25.7197, 32.6008], wiki: 'https://en.wikipedia.org/wiki/Medinet_Habu',
       tagline: 'The best-kept colours on the west bank.',
       overview: ['The huge temple of Ramses III is as grand as Karnak but far quieter. Carvings are cut so deep that birds nest in them, and ceilings still hold strong blues and reds. The entrance looks like a Syrian fortress.'],
@@ -1597,7 +1596,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'ramesseum', name: 'Ramesseum', nativeName: 'الرامسيوم',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true,
       coords: [25.7281, 32.6105], wiki: 'https://en.wikipedia.org/wiki/Ramesseum',
       tagline: 'A fallen giant that inspired a famous poem.',
       overview: ['The memorial temple of Ramses II is a romantic ruin among fields. In the court lies the broken top of a statue that once weighed about 1,000 tonnes, beside columns shaped like papyrus flowers.'],
@@ -1616,7 +1615,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'colossi-of-memnon', name: 'Colossi of Memnon', nativeName: 'تمثالا ممنون',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true,
       coords: [25.7206, 32.6104], wiki: 'https://en.wikipedia.org/wiki/Colossi_of_Memnon',
       tagline: 'Two tired giants beside the road.',
       overview: ['Two seated statues, about 18 metres high, have looked towards the Nile for 3,400 years. They guarded a temple that was once the largest in Thebes and has almost vanished.'],
@@ -1635,7 +1634,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'deir-el-medina', name: 'Deir el-Medina', nativeName: 'دير المدينة',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true,
       coords: [25.7286, 32.6014], wiki: 'https://en.wikipedia.org/wiki/Deir_el-Medina',
       tagline: 'The village of the men who made the royal tombs.',
       overview: ['You can walk between the low walls of a real ancient village, where the builders and painters of the Valley of the Kings lived with their families. Their own small tombs are some of the brightest in Egypt.'],
@@ -1654,7 +1653,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'tombs-of-the-nobles-luxor', name: 'Tombs of the Nobles', nativeName: 'مقابر النبلاء بالأقصر',
-      region: 'luxor', city: 'Luxor', categories: ['ancient'],
+      region: 'luxor', city: 'Luxor', categories: ['ancient'], unesco: true,
       coords: [25.7313, 32.6073], wiki: 'https://en.wikipedia.org/wiki/Tombs_of_the_Nobles_(Luxor)',
       tagline: 'Harvests, parties and hunting trips on the walls.',
       overview: ['Officials, scribes and priests filled their tombs with scenes from their own lives: grapes being picked, musicians at a banquet, tribute from Africa and Crete. They feel far more personal than the royal tombs.'],
@@ -1768,7 +1767,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'abu-simbel', name: 'Abu Simbel Temples', nativeName: 'معبدا أبو سمبل',
-      region: 'aswan', city: 'Abu Simbel', categories: ['ancient'], featured: true,
+      region: 'aswan', city: 'Abu Simbel', categories: ['ancient'], unesco: true, featured: true,
       coords: [22.3369, 31.6256], wiki: 'https://en.wikipedia.org/wiki/Abu_Simbel',
       tagline: 'Four giant kings at the edge of Nubia.',
       overview: ['Four statues of Ramses II, each about 20 metres high, sit in front of a temple cut into a cliff beside Lake Nasser. Deep inside, the king sits next to three gods. A smaller temple next door honours his wife Nefertari, shown as tall as her husband.'],
@@ -1788,7 +1787,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'philae-temple', name: 'Philae Temple', nativeName: 'معبد فيلة',
-      region: 'aswan', city: 'Aswan', categories: ['ancient'], featured: true,
+      region: 'aswan', city: 'Aswan', categories: ['ancient'], unesco: true, featured: true,
       coords: [24.0251, 32.8844], wiki: 'https://en.wikipedia.org/wiki/Philae',
       tagline: 'The island of Isis, reached by boat.',
       overview: ['A motorboat takes you to a small island where the temple of the goddess Isis rises straight from the water. Palm trees, granite boulders and the blue lake make it one of the loveliest sights in Egypt.'],
@@ -1864,7 +1863,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'unfinished-obelisk', name: 'Unfinished Obelisk', nativeName: 'المسلة الناقصة',
-      region: 'aswan', city: 'Aswan', categories: ['ancient'],
+      region: 'aswan', city: 'Aswan', categories: ['ancient'], unesco: true,
       coords: [24.0769, 32.8955], wiki: 'https://en.wikipedia.org/wiki/Unfinished_obelisk',
       tagline: 'The biggest obelisk never made.',
       overview: ['In an old granite quarry lies an obelisk about 42 metres long, still joined to the rock. You can see the tool marks of the workers and understand how they cut hard stone with balls of even harder rock.'],
@@ -1896,7 +1895,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'elephantine-island', name: 'Elephantine Island', nativeName: 'جزيرة الفنتين',
-      region: 'aswan', city: 'Aswan', categories: ['ancient', 'heritage'],
+      region: 'aswan', city: 'Aswan', categories: ['ancient', 'heritage'], unesco: true,
       coords: [24.085, 32.8864], wiki: 'https://en.wikipedia.org/wiki/Elephantine',
       tagline: 'Nubian lanes and the oldest town of Aswan.',
       overview: ['Right across from the city, this island has two quiet Nubian villages with painted houses and gardens. At its southern end are the ruins of a town that was lived in for thousands of years, with temples and two Nile measuring stairs.'],
@@ -1934,7 +1933,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'tombs-of-nobles-aswan', name: 'Tombs of the Nobles, Aswan', nativeName: 'مقابر النبلاء بأسوان (قبة الهوا)',
-      region: 'aswan', city: 'Aswan', categories: ['ancient'],
+      region: 'aswan', city: 'Aswan', categories: ['ancient'], unesco: true,
       coords: [24.1025, 32.8885], wiki: 'https://en.wikipedia.org/wiki/Qubbet_el-Hawa',
       tagline: 'Explorers\' tombs high above the Nile.',
       overview: ['Steep stone ramps climb the sandy hill on the west bank to the tombs of ancient governors and explorers. The view over the river and the islands is as good as the tombs, and the hill is lit at night.'],
@@ -1953,7 +1952,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'monastery-saint-simeon', name: 'Monastery of Saint Simeon', nativeName: 'دير الأنبا سمعان',
-      region: 'aswan', city: 'Aswan', categories: ['religious', 'heritage'],
+      region: 'aswan', city: 'Aswan', categories: ['religious', 'heritage'], unesco: true,
       coords: [24.0947, 32.876], wiki: 'https://en.wikipedia.org/wiki/Monastery_of_Saint_Simeon',
       tagline: 'A fortress of monks in the sand.',
       overview: ['High walls of stone and mud brick rise from empty dunes. Inside you can trace the church, the bakery, the stables and the cells where hundreds of monks slept on stone benches.'],
@@ -1972,7 +1971,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'kalabsha-temple', name: 'Kalabsha Temple', nativeName: 'معبد كلابشة',
-      region: 'aswan', city: 'Aswan', categories: ['ancient'],
+      region: 'aswan', city: 'Aswan', categories: ['ancient'], unesco: true,
       coords: [23.9608, 32.8675], wiki: 'https://en.wikipedia.org/wiki/Temple_of_Kalabsha',
       tagline: 'A rescued temple with an island to itself.',
       overview: ['One of the largest temples of Nubia stands by the lake just south of the High Dam, and few people come. Around it are smaller rescued monuments, among them the elegant Kiosk of Qertassi and the rock temple of Beit el-Wali.'],
@@ -2274,7 +2273,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'saint-catherine-monastery', name: 'Saint Catherine\'s Monastery', nativeName: 'دير سانت كاترين',
-      region: 'south-sinai', city: 'Saint Catherine', categories: ['religious', 'heritage'], featured: true,
+      region: 'south-sinai', city: 'Saint Catherine', categories: ['religious', 'heritage'], unesco: true, featured: true,
       coords: [28.5559, 33.976], wiki: 'https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery',
       tagline: 'Seventeen centuries of prayer at the foot of Mount Sinai.',
       overview: ['Granite walls enclose the oldest Christian monastery that has never stopped working. Visitors see the basilica, the bush that monks connect with the burning bush of Moses, and a small museum with some of the oldest icons in the world.'],
@@ -2294,7 +2293,7 @@ TG.registerCountry('egypt', 'en', {
     },
     {
       id: 'mount-sinai', name: 'Mount Sinai (Jebel Musa)', nativeName: 'جبل موسى',
-      region: 'south-sinai', city: 'Saint Catherine', categories: ['religious', 'nature'], featured: true,
+      region: 'south-sinai', city: 'Saint Catherine', categories: ['religious', 'nature'], unesco: true, featured: true,
       coords: [28.5394, 33.9753], wiki: 'https://en.wikipedia.org/wiki/Mount_Sinai',
       tagline: 'A night climb to a sunrise you will never forget.',
       overview: [

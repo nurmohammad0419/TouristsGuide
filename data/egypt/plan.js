@@ -156,7 +156,7 @@ TG.registerPlanner('egypt', {
 
   // Links between regions (both directions); the rest are estimated by distance
   corridors: [
-    { between: ['cairo', 'giza'], modes: [{ type: 'drive', hours: 1 }] },
+    { between: ['cairo', 'giza'], modes: [{ type: 'train', label: 'Cairo Metro line 2, or Uber or Careem (about 30–60 minutes)' }, { type: 'drive', hours: 1 }] },
     { between: ['cairo', 'alexandria'], modes: [{ type: 'train', label: 'Egyptian National Railways train Cairo – Alexandria (about 2.5–3 hours)', url: 'https://enr.gov.eg' }, { type: 'drive', hours: 3 }] },
     { between: ['giza', 'alexandria'], modes: [{ type: 'train', label: 'Egyptian National Railways train from Cairo to Alexandria (about 2.5–3 hours)', url: 'https://enr.gov.eg' }, { type: 'drive', hours: 2.75 }] },
     { between: ['cairo', 'luxor'], modes: [{ type: 'train', label: 'Egyptian National Railways train Cairo – Luxor (about 10 hours by day, or the sleeper)', url: 'https://enr.gov.eg' }, { type: 'flight', hours: 1 }] },

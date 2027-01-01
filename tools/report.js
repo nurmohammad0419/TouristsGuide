@@ -33,7 +33,8 @@ const SITE = 'https://gospotguide.com';
 const BBOX = {
   'saudi-arabia': [16.0, 32.3, 34.4, 55.8],
   turkey: [35.8, 42.2, 25.6, 44.9],
-  uae: [22.6, 26.2, 51.4, 56.5]
+  uae: [22.6, 26.2, 51.4, 56.5],
+  egypt: [21.9, 31.8, 24.6, 37.0]
 };
 const RESERVED_IN_COUNTRY = ['plan']; // /<country>/plan/ is the Tour Plan page
 const RESERVED_TOP = ['about', 'privacy', 'terms', 'affiliate-disclosure', 'contact', 'assets', 'css', 'js', 'data', 'i18n', 'sitemap.xml', 'robots.txt', 'index.html', 'CNAME'];

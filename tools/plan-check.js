@@ -67,6 +67,19 @@ check('AE: Bangladeshi needs a visa first', 'uae',
 check('AE: resident plan inside the country', 'uae',
   'o=inside&cp=dubai&dp=fujairah,sharjah&from=2027-02-01&to=2027-02-06&g=friends&st=balanced&car=yes&bl=eco', { 'has result': has(/planResult/), 'Fujairah in plan': has(/Fujairah Fort/) });
 
+check('EG: e-Visa nationality, EGP, no religion step', 'egypt',
+  'o=outside&n=GB&from=2027-02-10&to=2027-02-20&g=couple&st=balanced&tr=train&a=CAI&x=luxor&bl=comfort', {
+  'has result': has(/planResult/), 'EGP budget': has(/EGP [\d,]+/), 'e-Visa verdict': has(/Apply online for the e-Visa/),
+  'no Nusuk': no(/Nusuk/i), 'no religion step': no(/name="religion"/), 'pyramids in plan': has(/giza-pyramids/),
+  'Luxor in plan': has(/karnak-temple|valley-of-the-kings/), 'no SAR': no(/SAR [\d,]/),
+});
+check('EG: Bangladeshi needs a visa first', 'egypt',
+  'o=outside&n=BD&from=2027-02-10&to=2027-02-16&g=family&st=relaxed&tr=taxi&a=CAI&bl=eco', { 'visa first': has(/Visa required before you travel/), 'has result': has(/planResult/) });
+check('EG: GCC citizen', 'egypt',
+  'o=outside&n=SA&from=2027-02-10&to=2027-02-16&g=family&st=balanced&tr=taxi&a=SSH&bl=comfort', { 'GCC verdict': has(/GCC citizen/), 'has result': has(/planResult/) });
+check('EG: resident plan inside the country', 'egypt',
+  'o=inside&cp=cairo&dp=luxor,aswan&from=2027-02-01&to=2027-02-08&g=friends&st=balanced&car=yes&bl=eco', { 'has result': has(/planResult/), 'Aswan in plan': has(/philae-temple|abu-simbel/) });
+
 check('SA: muslim keeps Umrah/Nusuk/ihram', 'saudi-arabia',
   'o=outside&n=BD&f=muslim&from=2027-02-01&to=2027-02-12&g=couple&st=balanced&tr=taxi&a=MED&x=jeddah&bl=comfort', {
   'Nusuk present': has(/Nusuk/), 'Umrah permit': has(/Umrah permit/), 'ihram note': has(/ihram/i),

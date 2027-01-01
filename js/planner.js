@@ -1042,7 +1042,7 @@
         extra = notes + fri + pr;
       }
       const bgRaw = first ? thumbOf(first.id) : '';
-      const bg = bgRaw ? new URL(bgRaw, location.href.split('#')[0]).href : '';
+      const bg = bgRaw ? new URL(bgRaw, location.origin + '/').href : '';
       return `
       <article class="pday reveal">
         <header class="pday__hero ${bg ? 'has-img' : ''}" ${bg ? `style="--bg:url('${esc(bg)}')"` : ''}>
