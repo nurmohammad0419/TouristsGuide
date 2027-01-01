@@ -14,10 +14,12 @@ ACCENT = (56, 196, 112)      # the same green, lighter: words, lines and pins on
 GREEN = (0, 145, 72); RED = (214, 88, 64); AMBER = (232, 140, 40)
 SOFT = (190, 240, 208)       # small words on a FLAG coloured panel
 # The names above are Saudi Arabia's colours (and the default). The others, from their flags:
-# Türkiye red and white; the UAE desert gold with its flag's green (the map) and red (highlights), so no two countries look alike.
+# Türkiye red and white; the UAE desert gold with its flag's green (the map) and red (highlights); Egypt the blue of the Nile with
+# gold highlights (its flag has Türkiye's red), so no two countries look alike.
 THEMES = {
     'turkey': dict(FLAG=(200, 16, 30), ACCENT=(255, 98, 98), GREEN=(196, 24, 38), RED=(232, 140, 40), AMBER=(232, 140, 40), SOFT=(255, 214, 214)),
     'uae': dict(FLAG=(140, 92, 14), ACCENT=(240, 190, 92), GREEN=(0, 132, 61), RED=(214, 52, 56), AMBER=(214, 52, 56), SOFT=(255, 232, 190)),
+    'egypt': dict(FLAG=(16, 82, 148), ACCENT=(92, 190, 255), GREEN=(22, 104, 176), RED=(226, 166, 54), AMBER=(226, 166, 54), SOFT=(200, 228, 250)),
 }
 def theme(country, *modules):
     """Puts the country's colours in this module and in the given modules' variables. Saudi Arabia: nothing changes."""
@@ -233,6 +235,14 @@ COUNTRIES = {
         cities=[('Abu Dhabi', 24.45, 54.38), ('Dubai', 25.20, 55.27), ('Al Ain', 24.21, 55.75), ('Fujairah', 25.13, 56.33), ('Ras Al Khaimah', 25.79, 55.94), ('Sharjah', 25.35, 55.41),
                 ('Umm Al Quwain', 25.56, 55.55), ('Hatta', 24.80, 56.12), ('Liwa', 23.13, 53.77), ('Khor Fakkan', 25.34, 56.35), ('Al Dhafra', 23.65, 53.70)],
         sea=('ArabianGulf', ['Arabian Gulf UAE', 'beaches in UAE']), seas={'fujairah': ('GulfOfOman', ['Fujairah beaches', 'beaches in UAE'])}),
+    'egypt': dict(name='Egypt', the='Egypt', search='Egypt', own=r'egypt', ar='مصر', geo='egy.geo.json', bounds=(24.6, 37.0, 21.8, 31.8), aspect=1.12, grid=2,
+        hash='#Egypt', visit='#VisitEgypt', visit_tag='Visit Egypt', heritage='EgyptianHeritage', travel='EgyptTravel',
+        main=('Cairo', 'Alexandria', 'Luxor', 'Aswan', 'Hurghada', 'Siwa'),
+        cities=[('Cairo', 30.04, 31.24), ('Alexandria', 31.20, 29.92), ('Luxor', 25.69, 32.64), ('Aswan', 24.09, 32.90), ('Hurghada', 27.26, 33.81), ('Siwa', 29.20, 25.52),
+                ('Sharm El Sheikh', 27.91, 34.33), ('Port Said', 31.26, 32.30), ('Suez', 29.97, 32.53), ('Fayoum', 29.31, 30.84), ('Minya', 28.10, 30.75), ('Asyut', 27.18, 31.18),
+                ('Sohag', 26.56, 31.69), ('Marsa Alam', 25.07, 34.90), ('Abu Simbel', 22.35, 31.62), ('Marsa Matruh', 31.35, 27.24), ('Bahariya', 28.35, 28.87), ('Farafra', 27.06, 27.97),
+                ('Dakhla', 25.49, 28.98), ('Kharga', 25.44, 30.55)],
+        sea=('RedSea', ['Red Sea Egypt', 'beaches in Egypt']), seas={'alexandria': ('Mediterranean', ['Mediterranean Egypt', 'beaches in Egypt']), 'delta-canal': ('SuezCanal', ['Suez Canal Egypt'])}),
 }
 
 def country_of(spot):

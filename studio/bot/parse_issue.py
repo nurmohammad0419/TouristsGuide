@@ -1,6 +1,6 @@
 """Reads the GitHub issue (and the newest comment) that Studio wrote and turns it into job settings.
 
-Issue body lines (any order):   job: history | spot      country: saudi-arabia | turkey | uae  (history only)      spot: <spot-id>      format: wide | short | both
+Issue body lines (any order):   job: history | spot      country: saudi-arabia | turkey | uae | egypt  (history only)      spot: <spot-id>      format: wide | short | both
                                 voice: george | lewis | michael | adam | onyx | fenrir   (old: norman | john | joe | bryce)          speed: 1.2         photos: 1,3
                                 media: none | upload-...  (release in this repo with uploaded photos and clips)
 An edited narration can come in a fenced block:   ```script  [ ["intro", ["..."]], ... ]  ```
@@ -31,7 +31,7 @@ if comment:
 job = out.get('job', 'spot' if out.get('spot') else 'history').lower()
 ok = {'job': job in ('history', 'spot'),
       'spot': job != 'spot' or bool(re.fullmatch(r'[a-z0-9-]{2,80}', out.get('spot', ''))),
-      'country': out.get('country', 'saudi-arabia') in ('saudi-arabia', 'turkey', 'uae'),
+      'country': out.get('country', 'saudi-arabia') in ('saudi-arabia', 'turkey', 'uae', 'egypt'),
       'format': out.get('format', 'both') in ('wide', 'short', 'both'),
       'voice': out.get('voice', 'george') in ('george', 'lewis', 'michael', 'adam', 'onyx', 'fenrir', 'norman', 'john', 'joe', 'bryce'),
       'speed': bool(re.fullmatch(r'(0\.[89]|1(\.\d)?|2(\.0)?)', out.get('speed', '1.2'))),

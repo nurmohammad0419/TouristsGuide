@@ -16,7 +16,7 @@ import * as poster from "./poster.js";
 const REPO_DEFAULT = "nurmohammad0419/gospotguide-video-bot";
 const PAGE_URL = "https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/studio/studio.html";
 const DATA_URL = (country) => `https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/data/${country}/en.js`;
-const COUNTRIES = { "saudi-arabia": "Saudi Arabia", turkey: "Türkiye", uae: "United Arab Emirates" };
+const COUNTRIES = { "saudi-arabia": "Saudi Arabia", turkey: "Türkiye", uae: "United Arab Emirates", egypt: "Egypt" };
 const DAY = 86400;
 
 function json(data, status = 200, extra = {}) {
@@ -174,7 +174,7 @@ async function job(env, n) {
 // ---------- spots list (read from the site's own data, cached for an hour) ----------
 async function spots() {
   const cache = caches.default;
-  const key = new Request("https://gospotguide.com/studio/cache/spots-v2");
+  const key = new Request("https://gospotguide.com/studio/cache/spots-v3");
   const hit = await cache.match(key);
   if (hit) return hit.json();
   const files = await Promise.all(Object.keys(COUNTRIES).map(async (country) => {

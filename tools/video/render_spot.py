@@ -115,7 +115,7 @@ def build_script():
     if city.lower().startswith('near '): where = f'near {city[5:]}' + (f', {region}' if region else '')
     if COUNTRY != 'saudi-arabia':
         spot_in = 'near ' + city[5:] if city.lower().startswith('near ') else 'in ' + city if city else ''
-        area = f'the {region} of ' if region.endswith('Region') else '' if not region or region in city else f'the emirate of {region}, in '
+        area = f'the {region} of ' if region.endswith('Region') else '' if not region or region in city or COUNTRY != 'uae' else f'the emirate of {region}, in '
         where = ', '.join(x for x in (spot_in, f"in {area}{C['the']}") if x)
     short = re.sub(r'\s*\([^)]*\)', '', name).strip() or name
     # opening: the page's tagline as the hook, then the name as a beat of its own; the place follows
@@ -184,7 +184,7 @@ def speakable(t):
     r = t.replace('\ufdfa', ', peace be upon him,').replace('—', ', ').replace('–', ' to ').replace('~', 'about ').replace('approx.', 'about').replace('Approx.', 'About')
     r = re.sub(r'\bSAR\s?([\d,]+)', r'\1 Saudi riyals', r)
     r = re.sub(r'([\d,]+)\s?SAR\b', r'\1 Saudi riyals', r)
-    for a_, b_ in ((r'\bAED', 'dirhams'), ('€', 'euros')):
+    for a_, b_ in ((r'\bAED', 'dirhams'), (r'\bEGP', 'Egyptian pounds'), ('€', 'euros')):
         n_ = r'\d[\d,.]*\d|\d'
         r = re.sub(rf'{a_}\s?({n_})(\s?(?:to|-)\s?)({n_})', rf'\1\2\3 {b_}', r); r = re.sub(rf'{a_}\s?({n_})', rf'\1 {b_}', r); r = re.sub(rf'({n_})\s?{a_}(?!\w)', rf'\1 {b_}', r)
     r = re.sub(r'([\d,]+)\s?TL\b', r'\1 lira', r)
@@ -218,7 +218,7 @@ for k, v in PLANS.items(): print(k, 'total', round(v[3], 1))
 # a soft ambient bed. Ruins, forts, old wells and pilgrim-road stations that the site also files under "religious" get music.
 MUSIC_OK = {'maghaer-shuaib', 'al-ukhdood', 'tabuk-castle', 'kilwa-archaeological-site', 'marid-castle', 'darb-zubaydah', 'fayd',
             'al-thulaimah-pool', 'al-shahuf-station', 'dariyah-archaeological-complex', 'baqaa-darb-zubaydah', 'sumairah-darb-zubaydah',
-            'bir-al-saidani-al-bad', 'maqna', 'tayeb-ism', 'afif-heritage-landmarks', 'madinah-dates-market'}
+            'bir-al-saidani-al-bad', 'maqna', 'tayeb-ism', 'bagawat-necropolis', 'abu-mena', 'monastery-saint-simeon', 'coptic-museum', 'afif-heritage-landmarks', 'madinah-dates-market'}
 sacred = S['id'] not in MUSIC_OK and ('religious' in (S.get('categories') or []) or bool(re.search(r'mosque|masjid|jami', S['id'] + ' ' + S['name'], re.I)))
 
 # ---------- the film plan: map flight, dates, chapter changes and their sounds ----------

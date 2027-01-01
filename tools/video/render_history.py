@@ -27,7 +27,7 @@ ap.add_argument('--speed', default=os.environ.get('SPEED') or '1.2')
 ap.add_argument('--script', help='narration; default saudi-history-full.json (saudi-history.json for the classic styles)')
 ap.add_argument('--out', default=str(HERE / 'out' / 'history'))
 ap.add_argument('--still', nargs='*', type=float)
-ap.add_argument('--country', default='saudi-arabia', choices=['saudi-arabia', 'turkey', 'uae'], help='turkey and uae are made by history_country.py')
+ap.add_argument('--country', default='saudi-arabia', choices=['saudi-arabia', 'turkey', 'uae', 'egypt'], help='turkey, uae and egypt are made by history_country.py')
 ap.add_argument('--pack', action='store_true', help='covers and YouTube text only, no video')
 ap.add_argument('--short-style', default=os.environ.get('SHORT_STYLE') or 'new', choices=['new', 'classic'],
                 help='new: the Short has its own phone design (history_short.py); classic: the old re-arranged 16:9 scenes')

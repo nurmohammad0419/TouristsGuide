@@ -50,7 +50,7 @@ def place(s, regions):
 TOPIC = {'heritage': ['{} heritage', 'historical places in {}'], 'archaeology': ['archaeology {}'], 'nature': ['nature in {}'], 'modern': ['modern {}'],
          'museums': ['museums in {}'], 'shopping': ['shopping in {}'], 'entertainment': ['things to do with kids in {}', 'theme parks in {}']}
 HASH = {'religious', 'heritage', 'archaeology', 'nature', 'modern', 'museums', 'shopping', 'entertainment'}
-ISLAMIC = re.compile(r'mosque|masjid|jami\b|cami|islam|quran|mevlana|shrine|tomb of', re.I)
+ISLAMIC = re.compile(r'mosque|masjid|jami\b|cami|islam|quran|mevlana|shrine|tomb of|madrasa|qalawun|ghuri|muizz|saladin', re.I)
 
 def tag_length(tags): return sum(len(t) + (2 if ' ' in t else 0) for t in tags) + max(0, len(tags) - 1)   # as YouTube counts
 def fit_tags(tags, most=480):
@@ -107,7 +107,7 @@ def spot(out_dir, s, regions, country, url, chapters, total, sources, notice='')
     # ---- description: the first two lines show in search results
     alt = [x for x in names(s)[1:] if x.lower() not in name.lower() and name.lower().replace('-', ' ') != x.lower()][:3]
     native = s.get('nativeName') or ''
-    lies = ', '.join(dict.fromkeys(x for x in (city, reg, land) if x))
+    lies = ', '.join(dict.fromkeys(x for x in (city, '' if city and reg.startswith(city + ' &') else reg, land) if x))
     lead = f"{name}{' (' + native + ')' if native and native.lower() not in s['name'].lower() else ''}: {sentence(tag)}" if tag else f"{name}{' (' + native + ')' if native else ''}."
     facts = [f'📍 Where: {lies}'] + ([f'Also known as: {", ".join(alt)}'] if alt else [])
     if s.get('muslimsOnly'): facts.append('🕌 Entry: Muslims only')
@@ -241,5 +241,5 @@ def spot_hook(s):
     if s.get('muslimsOnly'): return 'KNOW BEFORE YOU GO'
     if s.get('unesco'): return 'UNESCO WORLD HERITAGE'
     p = (s.get('tickets') or {}).get('price') or ''
-    if re.match(r'free\b', p, re.I) and known(p) and not re.search(r'likely|some|extra|paid|SAR|AED|€|TL\b', p): return 'FREE TO VISIT'
+    if re.match(r'free\b', p, re.I) and known(p) and not re.search(r'likely|some|extra|paid|SAR|AED|EGP|€|TL\b', p): return 'FREE TO VISIT'
     return 'KNOW BEFORE YOU GO'

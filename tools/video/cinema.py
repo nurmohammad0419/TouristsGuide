@@ -191,7 +191,7 @@ def clip_frames(m, sizes, hdr, td):
 # ---------- the map (Natural Earth, public domain) ----------
 @lru_cache(None)
 def _map():
-    j = json.load(open(HERE / 'map.json')); return {k: [np.array(r) for r in j[k]] for k in ('land', 'water')} | {'border': {c: [np.array(r) for r in v] for c, v in j['border'].items()}}
+    j = json.load(open(HERE / 'map.json')); return {k: [np.array(r) for r in j[k]] for k in ('land', 'water')} | {k: {c: [np.array(r) for r in v] for c, v in j[k].items()} for k in ('border', 'river')}
 
 def themap(W, H, country, C, spot, u, fly, accent, name, place, note, others, at=(.5, .46), hold=False):
     """u = seconds since the map came up; the camera goes down from the whole country to the place in `fly` seconds."""
@@ -210,6 +210,8 @@ def themap(W, H, country, C, spot, u, fly, accent, name, place, note, others, at
         if seen(r): cv2.fillPoly(land, ip(r), 255, cv2.LINE_AA, 4)
     for r in M['water']:
         if seen(r): cv2.fillPoly(land, ip(r), 0, cv2.LINE_AA, 4)
+    for r in M['river'].get(country, []):                 # the Nile, where Egypt lives
+        if seen(r): cv2.polylines(land, ip(r), False, 0, 4, cv2.LINE_AA, 4)
     line = np.zeros((H, W), np.uint8)
     for r in M['border'][country]:
         if seen(r): cv2.fillPoly(own, ip(r), 255, cv2.LINE_AA, 4); cv2.polylines(line, ip(r), True, 255, 3, cv2.LINE_AA, 4)

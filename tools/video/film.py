@@ -43,9 +43,9 @@ def blend(kind, a, b, p):
     return Image.blend(a, b, inout(p))
 
 # ---------- dates ----------
-_UNIT = r'(?:m|km|kg|metres?|meters?|kilomet\w+|square|people|visitors|pilgrims|hectares|sq|palms?|tonnes?|years?|seats?|rooms?|SAR|AED|TL|riyals?|dirhams?|euros?|lira|species|shops?|houses|men)\b'
+_UNIT = r'(?:m|km|kg|metres?|meters?|kilomet\w+|square|people|visitors|pilgrims|hectares|sq|palms?|tonnes?|years?|seats?|rooms?|SAR|AED|EGP|TL|riyals?|dirhams?|euros?|lira|species|shops?|houses|men)\b'
 _DATE = re.compile(r'(?P<cent>(?:\d{1,2}(?:st|nd|rd|th)\s?(?:[–-]|to|and)\s?)?\d{1,2}(?:st|nd|rd|th)[- ]century(?:\s(?:BCE|CE|BC|AD|AH))?)'
-                   r'|(?<![\d,.])(?P<era>\d{1,4}(?:\s?[–-]\s?\d{1,4})?(?:\s?(?:BCE|CE|AH|H)|\s(?:BC|AD)))\b'
+                   r'|(?<![\d,.])(?P<era>\d{1,4}(?:(?:\s?[–-]\s?|\sto\s|\sand\s)\d{1,4})?(?:\s?(?:BCE|CE|AH|H)|\s(?:BC|AD)))\b'
                    r'|(?<![\d,.\-–/])(?P<year>(?:1[0-9]{3}|20[0-2][0-9])(?:s|\s?–\s?\d{2,4}s?)?)(?![\d,]\d|\d|\w|\s?%|[\s-]' + _UNIT + ')')
 
 def dates(s):

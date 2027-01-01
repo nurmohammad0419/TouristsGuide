@@ -1,4 +1,4 @@
-"""What the country-history videos of Türkiye and the UAE show (history_country.py draws it).
+"""What the country-history videos of Türkiye, the UAE and Egypt show (history_country.py draws it).
 
 The spoken words are in <country>-history-full.json (wide) and <country>-history-short.json (Short), one list per scene, same keys as here.
 Every date was checked before it went in; where sources differ the narration says "around" or "is said to". The videos are called
@@ -98,4 +98,47 @@ UAE = dict(
             desc_ar='قصة دولة الإمارات العربية المتحدة: أوائل السكان في جبل الفاية، والمدافن القديمة وقنوات الأفلاج، وميناء جلفار، والغوص على اللؤلؤ، والإمارات المتصالحة، واكتشاف النفط، وقيام الاتحاد عام 1971، والبلاد التي يمكنك زيارتها اليوم.',
             comment='Which part of UAE history should we cover next? Tell us 👇', pics=['burj-khalifa/1', 'jebel-hafit-desert-park/2', 'dubai-creek-abra/4'], hook='FROM PEARLS TO SKYSCRAPERS', label='Seven emirates', native='تاريخ الإمارات'))
 
-COUNTRY = {'turkey': TURKEY, 'uae': UAE}
+EGYPT = dict(
+    file='egypt-history', title=['EGYPT'], story='The Story of the Land of the Nile', native='مصر', places='Egypt', cover='History of Egypt',
+    TL=[-3100, -2670, -2560, -1479, -1346, -1279, -332, -30, 641, 969, 1176, 1517, 1822, 1869, 1922, 1953, 1970, 1982, 2025], start='3100 BCE',
+    scenes=dict(
+        nile=dict(y='5000s BCE', h='The first farmers', sub='Wheat and barley by the lake of the Fayoum', pins=[('tunis-village-lake-qarun', 'Fayoum', .5, 'l', None)], chips=[('The Nile flooded every summer', 1, .3)]),
+        narmer=dict(y='3100 BCE', h='Two lands, one king', sub='Memphis, the first capital', tl=(-3100, -3100), pins=[('memphis-mit-rahina', 'Memphis', .5, 'l', None)], photo=[('memphis-mit-rahina/1', 'The sphinx of Memphis, from a later time', 1, .2)]),
+        djoser=dict(y='2670 BCE', h='The first pyramid', sub='King Djoser and his architect, Imhotep', tl=(-3100, -2670), pins=[('saqqara', 'Saqqara', .5, 'l', None)], photo=[('saqqara/1', 'The Step Pyramid, Saqqara', 1, 0)]),
+        giza=dict(y='2560 BCE', h='The Great Pyramid', sub='Built for King Khufu, at Giza', tl=(-2670, -2560), pins=[('giza-pyramids', 'Giza', .5, 'l', None)], photo=[('giza-pyramids/1', 'The pyramids of Giza', 0, 3.0), ('giza-pyramids/3', 'The Great Sphinx, Giza', 2, 0)], chips=[('About 146 metres high', 1, .3)]),
+        thebes=dict(y='1550 BCE', h='The age of Thebes', sub='The New Kingdom begins', pins=[('karnak-temple', 'Thebes, today Luxor', .5, 'l', None)], photo=[('karnak-temple/1', 'The columns of Karnak, Luxor', 1, 1.0), ('valley-of-the-kings/1', 'The Valley of the Kings, Luxor', 2, 0)], tl=(-2560, -1550)),
+        hatshepsut=dict(y='1479 BCE', h='A woman on the throne', sub='Hatshepsut rules as a king', tl=(-1550, -1479), pins=[('hatshepsut-temple', 'Temple of Hatshepsut', .5, 'l', None)], photo=[('hatshepsut-temple/2', 'Carving at the Temple of Hatshepsut, Luxor', 1, 0)]),
+        amarna=dict(y='1346 BCE', h='One god, and a new city', sub='Akhenaten and Nefertiti at Amarna', yc=AMBER, tl=(-1479, -1346), pins=[('tell-el-amarna', 'Amarna', .5, 'l', AMBER)], chips=[('About 1323 BCE · Tutankhamun dies', 2, .3)]),
+        ramses=dict(y='1279 BCE', h='Ramses the Great', sub='Sixty-six years on the throne', tl=(-1346, -1279), pins=[('abu-simbel', 'Abu Simbel', .5, 'l', None)], photo=[('abu-simbel/1', 'The great temple of Abu Simbel', 1, 0)], chips=[('1259 BCE · Peace with the Hittites', 2, .2)]),
+        alexander=dict(y='332 BCE', h='Alexander arrives', sub='A new city by the sea', tl=(-1279, -332), pins=[('qaitbay-citadel', 'Alexandria', .5, 'l', None)], chips=[('The Lighthouse, a wonder of the world', 1, .3)]),
+        cleopatra=dict(y='30 BCE', h='The last queen', sub='Cleopatra, and the coming of Rome', yc=RED, tl=(-332, -30), pins=[('dendera-temple', 'Dendera', (1, .2), 'l', None), ('qaitbay-citadel', 'Alexandria', .5, 'l', RED)], photo=[('dendera-temple/2', 'The Temple of Dendera', 1, .6)]),
+        monks=dict(y='3rd–4th c.', h='The first monks', sub='Saint Anthony in the desert', tl=(-30, 356), pins=[('monastery-saint-anthony', 'Saint Anthony', .5, 'l', None)], photo=[('monastery-saint-anthony/1', 'The Monastery of Saint Anthony', 1, 0)]),
+        islam=dict(y='641', h='Islam comes to Egypt', sub='Amr ibn al-As founds Fustat', tl=(356, 641), pins=[('amr-ibn-al-as-mosque', 'Fustat', .5, 'l', None)], photo=[('amr-ibn-al-as-mosque/1', 'The Mosque of Amr ibn al-As, Cairo', 1, 0)]),
+        cairo=dict(y='969', h='A city called Cairo', sub='The Fatimids build a new capital', tl=(641, 969), pins=[('al-azhar-mosque', 'Cairo', .5, 'l', None)], photo=[('al-azhar-mosque/2', 'Al-Azhar Mosque, Cairo', 1, 0)]),
+        saladin=dict(y='1176', h='Saladin’s fortress', sub='The Citadel above Cairo', tl=(969, 1260), pins=[('cairo-citadel', 'The Citadel', .5, 'l', None)], chips=[('1250 · The Mamluks take power', 1, .2)], photo=[('al-muizz-street/1', 'Al-Muizz Street, Cairo', 2, 0)]),
+        ottoman=dict(y='1517', h='Ottomans, and Napoleon', sub=None, tl=(1260, 1822), pins=[('cairo-citadel', None, .3, 'l', None), ('rosetta-rashid', 'Rosetta', (2, .2), 'l', AMBER)],
+                     cards=[('1517', 'Part of the Ottoman Empire', 0, .8), ('1798', 'Napoleon lands', 1, .2), ('1799', 'The Rosetta Stone is found', 2, .2), ('1822', 'Hieroglyphs can be read', 3, .2)]),
+        canal=dict(y='1869', h='The Suez Canal', sub='From the Mediterranean to the Red Sea', tl=(1822, 1869), pins=[('port-said', 'Port Said', .5, 'l', None), ((29.94, 32.56), 'Suez', (1, .2), 'l', None)], photo=[('cairo-citadel/3', 'The Mosque of Muhammad Ali, Cairo', 0, .8, 1)]),
+        tut=dict(y='1922', h='The tomb of Tutankhamun', sub='Found by Howard Carter’s team', yc=AMBER, tl=(1869, 1922), pins=[('tutankhamun-tomb', 'Valley of the Kings', .5, 'l', AMBER)], photo=[('tutankhamun-tomb/1', 'The tomb of Tutankhamun, Luxor', 1, 0)]),
+        republic=dict(y='1953', h='The Republic', sub='After the revolution of July 1952', fill=True, tl=(1922, 1956), pins=[('egyptian-museum-cairo', 'Cairo', .4, 'l', None)], chips=[('1956 · The Suez Canal is nationalised', 1, .3)]),
+        dam=dict(y='1970', h='Saving the temples', sub='The Aswan High Dam', fill=True, tl=(1956, 1970), pins=[('aswan-high-dam', 'High Dam', .5, 'l', None), ('abu-simbel', 'Abu Simbel', (1, .2), 'l', AMBER)], photo=[('aswan-high-dam/1', 'The Aswan High Dam', 0, 2.6, 1), ('philae-temple/2', 'The Temple of Philae, on its new island', 2, 0)]),
+        sinai=dict(y='1982', h='Sinai returns', sub='After war, a peace treaty in 1979', fill=True, tl=(1970, 1982), pins=[((29.3, 33.8), 'Sinai', .5, 'l', None)], photo=[('naama-bay/1', 'Naama Bay, Sharm El Sheikh', 1, .2)]),
+        gem=dict(y='2025', h='A new home for the past', sub='The Grand Egyptian Museum', fill=True, tl=(1982, 2025), pins=[('grand-egyptian-museum', 'Giza', .4, 'l', None)], photo=[('grand-egyptian-museum/1', 'The Grand Egyptian Museum, Giza', 0, 2.4)]),
+        unesco=dict(kind='unesco', tl=(2025, 2025)),
+        today=dict(kind='today', y='Today', h='Five thousand years, one river', stats=[(27, 'Governorates'), ('unesco', 'UNESCO sites'), (1953, 'Year of the Republic'), ('places', 'places on GoSpotGuide')]),
+    ),
+    labels=dict(nile='The first farmers', narmer='3100 BCE: One kingdom', djoser='2670 BCE: The Step Pyramid', giza='2560 BCE: The Great Pyramid', thebes='1550 BCE: The New Kingdom', hatshepsut='Hatshepsut', amarna='Akhenaten and Tutankhamun', ramses='Ramses the Great',
+                alexander='332 BCE: Alexander', cleopatra='30 BCE: Cleopatra and Rome', monks='The first monks', islam='641: Islam', cairo='969: Cairo', saladin='Saladin and the Mamluks', ottoman='Ottomans, Napoleon and the Rosetta Stone', canal='1869: The Suez Canal',
+                tut='1922: Tutankhamun', republic='1953: The Republic', dam='The High Dam and the temples', sinai='1982: Sinai', gem='2025: The Grand Egyptian Museum', unesco='UNESCO World Heritage Sites', today='Egypt today', end='Sources'),
+    sources=['UNESCO World Heritage Centre', 'Wikipedia', 'Egyptian Museum in Cairo', 'Egypt Today'],
+    yt=dict(title='History of Egypt: From the First Pharaohs to Today',
+            titles=['History of Egypt: From the First Pharaohs to Today', 'Five Thousand Years of Egypt: Pyramids, Cleopatra, Cairo and the Suez Canal', 'The Story of Egypt in One Video: Khufu, Ramses, Saladin and Tutankhamun'],
+            sum='The story of Egypt: the first farmers by the Nile, the pyramids of Saqqara and Giza, Hatshepsut, Akhenaten and Ramses the Great, Alexander and Cleopatra, the first monks, the founding of Cairo, the Suez Canal, the tomb of Tutankhamun and the country you can visit today.',
+            tags=['History of Egypt', 'Egypt history', 'Ancient Egypt', 'تاريخ مصر', 'تاريخ مصر القديمة', 'Pyramids of Giza', 'Great Pyramid', 'Ramses II', 'Cleopatra', 'Tutankhamun', 'Hatshepsut', 'Akhenaten', 'Saladin', 'Cairo history', 'Suez Canal',
+                  'Rosetta Stone', 'Abu Simbel', 'Grand Egyptian Museum', 'UNESCO Egypt', 'Egypt documentary', 'Egypt travel', 'GoSpotGuide'],
+            hashes='#Egypt #EgyptHistory #AncientEgypt #Cairo #Pyramids', shorts='Egypt: 5,000 Years in One Minute #Shorts', shash='#Egypt #AncientEgypt #Shorts',
+            title_ar='قصة مصر: من أوائل الفراعنة إلى اليوم',
+            desc_ar='قصة مصر: أوائل المزارعين على ضفاف النيل، وأهرامات سقارة والجيزة، وحتشبسوت وأخناتون ورمسيس الثاني، والإسكندر وكليوباترا، وأوائل الرهبان، وتأسيس القاهرة، وقناة السويس، ومقبرة توت عنخ آمون، والبلاد التي يمكنك زيارتها اليوم.',
+            comment='Which part of Egypt’s history should we cover next? Tell us 👇', pics=['giza-pyramids/3', 'abu-simbel/1', 'karnak-temple/1'], hook='FROM PHARAOHS TO TODAY', label='5,000 years', native='تاريخ مصر'))
+
+COUNTRY = {'turkey': TURKEY, 'uae': UAE, 'egypt': EGYPT}

@@ -18,7 +18,7 @@ speed: 1.2
 photos: all
 media: none
 ```
-`job: history` দিলে ইতিহাসের ভিডিও (`country: turkey` বা `country: uae` দিলে ওই দেশের, না দিলে সৌদি আরবের)। আবার চালাতে কমেন্টে লিখুন `আবার`।
+`job: history` দিলে ইতিহাসের ভিডিও (`country: turkey`, `country: uae` বা `country: egypt` দিলে ওই দেশের, না দিলে সৌদি আরবের)। আবার চালাতে কমেন্টে লিখুন `আবার`।
 
 `photos: 1,3` = স্পটের পেজের ১ ও ৩ নম্বর ছবি। `media:` Studio নিজে লেখে, আপলোড করা ছবি-ভিডিওর জন্য।
 

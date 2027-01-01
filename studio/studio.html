@@ -147,15 +147,17 @@ const FORMATS = [["both", "দুটোই", "একবারে দুই ম�
 const SPEEDS = [["1.0", "দ্রুত"], ["1.2", "স্বাভাবিক"], ["1.4", "ধীর"]];
 const REG = { riyadh: "রিয়াদ", makkah: "মক্কা", madinah: "মদিনা", eastern: "পূর্বাঞ্চল", asir: "আসির", qassim: "কাসিম", tabuk: "তাবুক", hail: "হাইল", jazan: "জাজান", najran: "নাজরান", bahah: "বাহা", "northern-borders": "উত্তর সীমান্ত", jawf: "জাওফ",
   marmara: "মারমারা", aegean: "এজিয়ান", mediterranean: "ভূমধ্যসাগর", "central-anatolia": "মধ্য আনাতোলিয়া", "black-sea": "কৃষ্ণসাগর", "eastern-anatolia": "পূর্ব আনাতোলিয়া", "southeastern-anatolia": "দক্ষিণ-পূর্ব আনাতোলিয়া",
-  dubai: "দুবাই", "abu-dhabi": "আবুধাবি", sharjah: "শারজাহ", ajman: "আজমান", "umm-al-quwain": "উম্ম আল কুয়াইন", "ras-al-khaimah": "রাস আল খাইমাহ", fujairah: "ফুজাইরাহ" };
+  dubai: "দুবাই", "abu-dhabi": "আবুধাবি", sharjah: "শারজাহ", ajman: "আজমান", "umm-al-quwain": "উম্ম আল কুয়াইন", "ras-al-khaimah": "রাস আল খাইমাহ", fujairah: "ফুজাইরাহ",
+  cairo: "কায়রো", giza: "গিজা ও সাক্কারা", alexandria: "আলেকজান্দ্রিয়া ও উত্তর উপকূল", "delta-canal": "নীল ব-দ্বীপ ও সুয়েজ খাল", "middle-egypt": "ফাইয়ুম ও মধ্য মিশর", luxor: "লুক্সর ও উচ্চ মিশর", aswan: "আসওয়ান ও নুবিয়া", "red-sea": "লোহিত সাগর উপকূল", "south-sinai": "দক্ষিণ সিনাই", "western-desert": "পশ্চিম মরুভূমি ও মরূদ্যান" };
 // name, history title, line under it, the word for a region
-const LAND = { "saudi-arabia": { n: "সৌদি আরব", h: "সৌদি আরবের ইতিহাস", s: "১৭২৭ থেকে আজ", r: "সব প্রভিন্স" }, turkey: { n: "তুরস্ক", h: "তুরস্কের ইতিহাস", s: "গোবেকলি টেপে থেকে আজ", r: "সব অঞ্চল" }, uae: { n: "আরব আমিরাত", h: "আরব আমিরাতের ইতিহাস", s: "প্রথম মানুষ থেকে আজ", r: "সব আমিরাত" } };
+const LAND = { "saudi-arabia": { n: "সৌদি আরব", h: "সৌদি আরবের ইতিহাস", s: "১৭২৭ থেকে আজ", r: "সব প্রভিন্স" }, turkey: { n: "তুরস্ক", h: "তুরস্কের ইতিহাস", s: "গোবেকলি টেপে থেকে আজ", r: "সব অঞ্চল" }, uae: { n: "আরব আমিরাত", h: "আরব আমিরাতের ইতিহাস", s: "প্রথম মানুষ থেকে আজ", r: "সব আমিরাত" }, egypt: { n: "মিশর", h: "মিশরের ইতিহাস", s: "ফারাও থেকে আজ", r: "সব অঞ্চল" } };
 const landOf = (s) => (s && LAND[s.country] ? s.country : "saudi-arabia");
-const landOfTitle = (t) => /^Türkiye/.test(t) ? "turkey" : /^United Arab/.test(t) ? "uae" : "saudi-arabia";      // of a history job in the list
+const landOfTitle = (t) => /^Türkiye/.test(t) ? "turkey" : /^United Arab/.test(t) ? "uae" : /^Egypt: history/.test(t) ? "egypt" : "saudi-arabia";      // of a history job in the list
 const SCENE_BN = { intro: "শুরু", see: "যা মিস করবেন না", next: "টিপস ও কাছের জায়গা", history: "ইতিহাস", today: "বর্তমান অবস্থা", visit: "কীভাবে যাবেন", end: "শেষ ও সূত্র", history2: "ইতিহাস ২", history3: "ইতিহাস ৩", history4: "ইতিহাস ৪", history5: "ইতিহাস ৫", short: "Short ভিডিওর তথ্য", cta: "Short-এর শেষ", title: "শুরু", ancient: "প্রাচীন যুগ",
   y1727: "১৭২৭", y1818: "১৮১৮", y1902: "১৯০২", unify: "একীকরণ", y1932: "১৯৩২", y1938: "১৯৩৮", unesco: "UNESCO", modern: "NEOM ও ই-ভিসা", today2: "আজ",
   gobekli: "গোবেকলি টেপে", catal: "চাতালহইয়ুক", hittite: "হিট্টাইট", troy: "ট্রয়", lydia: "ফ্রিজিয়া ও লিডিয়া", rome: "গ্রিক ও রোমান", nemrut: "নেমরুত পাহাড়", byzantium: "কনস্টান্টিনোপল", cappadocia: "কাপাডোকিয়া", seljuk: "সেলজুক", osman: "প্রথম উসমানীয়", conquest: "১৪৫৩, ইস্তাম্বুল জয়", suleyman: "সুলতান সুলেমান", palace: "দোলমাবাহচে", gallipoli: "গ্যালিপলি", independence: "স্বাধীনতা যুদ্ধ", republic: "প্রজাতন্ত্র", reforms: "সংস্কার", bridge: "বসফরাস সেতু", name: "নতুন নাম",
-  faya: "জাবাল ফায়া", marawah: "মারাওয়াহ দ্বীপ", hafit: "হাফিত সমাধি", nar: "উম্ম আন-নার", falaj: "ফালাজ", mleiha: "ম্লেইহা", islam: "ইসলামের আগমন", julfar: "জুলফার বন্দর", portugal: "পর্তুগিজ", tribes: "বনি ইয়াস ও কাওয়াসিম", truce: "চুক্তির যুগ", dubai: "দুবাই", pearls: "মুক্তা", oil: "তেল", zayed: "শেখ জায়েদ", union: "১৯৭১, ঐক্য", growth: "শহরের উত্থান", space: "মঙ্গল ও Expo", culture: "জাদুঘর" };
+  faya: "জাবাল ফায়া", marawah: "মারাওয়াহ দ্বীপ", hafit: "হাফিত সমাধি", nar: "উম্ম আন-নার", falaj: "ফালাজ", mleiha: "ম্লেইহা", islam: "ইসলামের আগমন", julfar: "জুলফার বন্দর", portugal: "পর্তুগিজ", tribes: "বনি ইয়াস ও কাওয়াসিম", truce: "চুক্তির যুগ", dubai: "দুবাই", pearls: "মুক্তা", oil: "তেল", zayed: "শেখ জায়েদ", union: "১৯৭১, ঐক্য", growth: "শহরের উত্থান", space: "মঙ্গল ও Expo", culture: "জাদুঘর",
+  nile: "নীল নদ", narmer: "এক রাজ্য", djoser: "প্রথম পিরামিড", giza: "গিজার পিরামিড", thebes: "থিবস", hatshepsut: "হাতশেপসুত", amarna: "আমারনা", ramses: "রামসেস", alexander: "আলেকজান্ডার", cleopatra: "ক্লিওপেট্রা", monks: "প্রথম সন্ন্যাসী", cairo: "কায়রো", saladin: "সালাহউদ্দিন", ottoman: "উসমানীয় ও নেপোলিয়ন", canal: "সুয়েজ খাল", tut: "তুতানখামুন", dam: "আসওয়ান বাঁধ", sinai: "সিনাই", gem: "গ্র্যান্ড জাদুঘর" };
 const VOICE_URL = "https://raw.githubusercontent.com/nurmohammad0419/TouristsGuide/claude/tourism-spots-website-hjr84o/studio/voices/";
 let timer = null, tick = null, SPOTS = null, MEDIA = {}, JOBS = null;
 
@@ -250,8 +252,8 @@ const SPIN = `<div class="empty"><span class="spin"></span></div>`;
 
 async function showHome() {
   frame({ tab: "home", refresh: true });
-  app.innerHTML = `<div class="quick"><a class="a" href="#new/1">${I("pin")}<span>একটা স্পটের ভিডিও<small>সৌদি আরব, তুরস্ক, আরব আমিরাত</small></span></a>
-    <a class="b" href="#new/history">${I("book")}<span>দেশের ইতিহাস<small>তিন দেশ থেকে বাছুন</small></span></a></div><div class="upp card" style="margin:14px 0 0"></div><div id="hb">${SPIN}</div>`; paintUp();
+  app.innerHTML = `<div class="quick"><a class="a" href="#new/1">${I("pin")}<span>একটা স্পটের ভিডিও<small>সৌদি, তুরস্ক, আমিরাত, মিশর</small></span></a>
+    <a class="b" href="#new/history">${I("book")}<span>দেশের ইতিহাস<small>চার দেশ থেকে বাছুন</small></span></a></div><div class="upp card" style="margin:14px 0 0"></div><div id="hb">${SPIN}</div>`; paintUp();
   let last = "";
   const load = async () => {
     try { await Promise.all([loadJobs(), loadSpots(), mediaReady]); } catch (e) { if (!quiet(e) && !last) { $("#hb").innerHTML = `<div class="err">লোড হয়নি: ${esc(e.message)}</div><button class="btn" id="rt">আবার চেষ্টা করুন</button>`; $("#rt").onclick = route; } return; }

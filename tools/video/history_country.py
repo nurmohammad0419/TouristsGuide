@@ -1,4 +1,4 @@
-"""GoSpotGuide: the history video of Türkiye or the UAE, in the design of the Saudi history video (history_full.py).
+"""GoSpotGuide: the history video of Türkiye, the UAE or Egypt, in the design of the Saudi history video (history_full.py).
 
   python3 tools/video/render_history.py --country turkey                     # wide + Short, covers, YouTube text
   python3 tools/video/history_country.py --country uae --layout short --still 3 20   # preview frames of one layout
@@ -122,7 +122,7 @@ def chip(d, x, y, s, a, bg=None):
 
 # ---------- map ----------
 LON0, LON1, LAT0, LAT1 = C['bounds']; asp = C['aspect']
-KX = min(BOX[2] / (LON1 - LON0), BOX[3] / ((LAT1 - LAT0) * asp)); KY = KX * asp
+KX = min(BOX[2] / (LON1 - LON0), (BOX[3] - 60) / ((LAT1 - LAT0) * asp)); KY = KX * asp   # a tall country stays behind the photos
 MX0 = BOX[0] + (BOX[2] - KX * (LON1 - LON0)) / 2; MY0 = BOX[1] + (BOX[3] - KY * (LAT1 - LAT0)) / 2
 def LL(p):
     if isinstance(p, str): la, lo = BY[p]['coords']
@@ -139,8 +139,10 @@ def base():
     ys = [p[1] for r in RINGS for p in r]; ImageDraw.Draw(g).ellipse((BOX[0] - 50, min(ys) - 80, BOX[0] + BOX[2] + 50, max(ys) + 80), fill=40)
     img.paste(NAVY2, (0, 0), g.filter(ImageFilter.GaussianBlur(120))); return img
 BASE = base()
+RIVERS = [[LL((la, lo)) for lo, la in r if la >= 21.99] for r in load(HERE / 'map.json')['river'].get(A.country, [])]
 def border(img, a=1.0):
     d = ImageDraw.Draw(img, 'RGBA')
+    for r in RIVERS: d.line(r, fill=rgba(ACCENT, a * .6), width=3, joint='curve')
     for r in RINGS: d.line(r + [r[0]], fill=rgba(ACCENT, a), width=4 if r is MAIN else 3, joint='curve')
 def with_map(shade, alpha, a=1.0):
     img = BASE.copy(); img.paste(shade, (0, 0), MASK.point(lambda v: int(v * alpha))); border(img, a); return img
@@ -271,7 +273,9 @@ def sc_title(t, dur):
 
 UN = sorted(DATA['unesco'], key=lambda u: u['year']); NUN = len(UN)
 SHORT_UN = {'Historic Areas of Istanbul': 'Istanbul', 'Göreme National Park and the Rock Sites of Cappadocia': 'Cappadocia', 'Great Mosque and Hospital of Divriği': 'Divriği', 'Hattusha: the Hittite Capital': 'Hattusa', 'Nemrut Dağ': 'Mount Nemrut',
-            'Archaeological Site of Troy': 'Troy', 'Sardis and the Lydian Tumuli of Bin Tepe': 'Sardis', 'Hierapolis-Pamukkale': 'Pamukkale', 'Cultural Sites of Al Ain (Hafit, Hili, Bidaa Bint Saud and Oases Areas)': 'Al Ain'}
+            'Archaeological Site of Troy': 'Troy', 'Sardis and the Lydian Tumuli of Bin Tepe': 'Sardis', 'Hierapolis-Pamukkale': 'Pamukkale', 'Cultural Sites of Al Ain (Hafit, Hili, Bidaa Bint Saud and Oases Areas)': 'Al Ain',
+            'Memphis and its Necropolis — the Pyramid Fields from Giza to Dahshur': 'Pyramid Fields', 'Ancient Thebes with its Necropolis': 'Ancient Thebes', 'Nubian Monuments from Abu Simbel to Philae': 'Nubian temples',
+            'Saint Catherine Area': 'Saint Catherine', 'Wadi Al-Hitan (Whale Valley)': 'Whale Valley'}
 LIST = [u for u in UN if u['name'] in SHORT_UN or NUN < 9 or u['name'] in ('Ephesus',)]
 def sc_unesco(t, dur):
     img = FULL.copy(); timeline(img, H_['scenes']['unesco']['tl'], t); brand(img); d = ImageDraw.Draw(img, 'RGBA')

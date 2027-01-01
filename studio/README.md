@@ -1,7 +1,7 @@
 # GoSpotGuide Studio
 
 A private, password-protected page at **gospotguide.com/studio** for making videos from the site's data
-(history of Saudi Arabia, Türkiye or the UAE; any spot of the three countries; YouTube 16:9 and Shorts 9:16; subtitles and YouTube text). Not part of the website build.
+(history of Saudi Arabia, Türkiye, the UAE or Egypt; any spot of the four countries; YouTube 16:9 and Shorts 9:16; subtitles and YouTube text). Not part of the website build.
 
 How it works: Studio (a small Cloudflare Worker, `worker.js` + `studio.html`) opens a GitHub issue in the private
 repo `gospotguide-video-bot` → that repo's GitHub Actions workflow renders with `tools/video/` from this repo →

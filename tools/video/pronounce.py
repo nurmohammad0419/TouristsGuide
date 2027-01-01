@@ -76,6 +76,17 @@ Hili=hˈiːli; Nar=nˈɑː; Marawah=mˈaɹəwə; Julfar=dʒʊlfˈɑː; Khor=kˈ�
 Wurayah=wʊɹˈeɪə; Majid=mˈadʒɪd; falaj=fˈaladʒ; Falaj=fˈaladʒ; aflaj=aflˈɑːdʒ; Louvre=lˈuːvɹə; abra=ˈabɹə; Trucial=tɹˈuːʃəl; Das=dˈɑːs; Dur=dˈʊə; Ed=ɛd
 """)
 
+# Egypt
+_add("""
+BC=bˌiːsˈiː; EGP=ˌiːdʒˌiːpˈiː; Hatshepsut=hatʃˈɛpsuːt; Akhenaten=ˌakənˈɑːtən; Nefertiti=nˌɛfətˈiːti; Nefertari=nˌɛfətˈɑːɹi; Tutankhamun=tˌuːtənkɑːmˈuːn; Djoser=dʒˈəʊsə; Imhotep=ɪmhˈəʊtɛp; Khufu=kˈuːfuː; Khafre=kˈafɹeɪ; Menkaure=mɛnkˈaʊɹeɪ; Sneferu=snˈɛfəɹuː
+Aten=ˈɑːtən; Amun=ˈɑːmʊn; Ahmose=ˈɑːməʊs; Thutmose=tʌtmˈəʊs; Amenhotep=ˌɑːmənhˈəʊtɛp; Amenemhat=ˌɑːmənˈɛmhat; Merenptah=mˈɛɹənptɑː; Menes=mˈiːniːz; Narmer=nˈɑːmə; Ramses=ɹˈamsiːz; Ramesseum=ɹˌaməsˈiːəm; Senenmut=sˈɛnənmuːt; Horemheb=hˈɔːɹəmhɛb; Khnum=kənˈuːm; Ptah=pətˈɑː; Punt=pˈʊnt
+Philae=fˈaɪliː; Abydos=əbˈaɪdɒs; Dendera=dˈɛndəɹə; Amarna=əmˈɑːnə; Edfu=ˈɛdfuː; Simbel=sˈɪmbəl; Saqqara=səkˈɑːɹə; Sakkala=səkˈɑːlə; Dahshur=dˌɑːʃˈʊə; Meidum=maɪdˈuːm; Serapeum=sˌɛɹəpˈiːəm; Mastaba=mˈastəbə; Medinet=mədˈiːnət; Deir=dˈeɪə; Bahari=bˈɑːhɑːɹi; Aswan=aswˈɑːn
+Champollion=ʃɒmpˈɒljɒn; Ptolemies=tˈɒləmiz; Ptolemy=tˈɒləmi; Ptolemaic=tˌɒləmˈeɪɪk; Mariette=mˌaɹiˈɛt; Lesseps=lˈɛsəps; Empain=ɒmpˈan; Khedive=kədˈiːv; Nilometer=naɪlˈɒmɪtə; Bibliotheca=bˌɪbliəθˈeɪkə; Shenoute=ʃənˈuːti; Bagawat=bˈaɡəwɑːt
+Fayoum=faɪjˈuːm; Faiyum=faɪjˈuːm; Fustat=fʊstˈɑːt; Fatimid=fˈatɪmɪd; Fatimids=fˈatɪmɪdz; Saladin=sˈalədɪn; Farouk=fəɹˈuːk; Qaitbay=kaɪtbˈeɪ; Qalawun=kˌaləwˈuːn; Naguib=nəɡˈiːb; Mahfouz=mɑːfˈuːz; Khalili=kalˈiːli; Hurghada=hɜːɡˈɑːdə; Siwa=sˈiːwə; Shali=ʃˈɑːli
+Asyut=asjˈuːt; Assiut=asjˈuːt; Minya=mˈɪnjə; Sohag=səʊhˈɑːɡ; Qena=kˈɛnə; Bahariya=bˌɑːhəɹˈiːə; Farafra=fəɹˈɑːfɹə; Dakhla=dˈɑːklə; Kharga=kˈɑːɡə; Zamalek=zəmˈɑːlɛk; Tahrir=taxɹˈiːɹ; Mokattam=mʊkˈatəm; Khayamiya=kˌaɪəmˈiːə; Muizz=mʊˈɪz; Mu'izz=mʊˈɪz; Tulun=tuːlˈuːn
+Wakalat=wɪkˈɑːlət; Wikala=wɪkˈɑːlə; felucca=fəlˈʌkə; feluccas=fəlˈʌkəz; koshari=kˈɒʃəɹi; Gezira=ɡəzˈɪəɹə; Gebel=ɡˈɛbəl; Gouna=ɡˈuːnə; Quseir=kʊsˈeɪə; Nuweiba=nʊwˈeɪbə; Naama=nˈɑːmə; Galum=ɡəlˈuːm; Gemal=ɡɛmˈɑːl; Giftun=ɡɪftˈuːn; Rahina=ɹahˈiːnə; Natrun=natɹˈuːn; Matruh=matɹˈuː; Hitan=hiːtˈɑːn; Gayer=ɡˈeɪə
+""")
+
 # ---------- Arabic names from their English spelling ----------
 _CONS = [('kh', 'k'), ('gh', 'ɡ'), ('sh', 'ʃ'), ('th', 'θ'), ('dh', 'ð'), ('ch', 'tʃ'), ('q', 'k'), ('j', 'dʒ'), ('g', 'ɡ'), ('r', 'ɹ'), ('c', 'k'), ('x', 'ks'), ('y', 'j')]
 _VOW = r'aa|ee|oo|ou|ai(?!y)|ay(?![aeiouy])|au|aw(?![aeiouw])|ei|ey(?![aeiou])|[aeiou]'
@@ -218,7 +229,7 @@ if __name__ == '__main__':
         t = ' '.join(v for s in site_spots()['spots'] for v in re.findall(r'"((?:[^"\\]|\\.)*)"', __import__('json').dumps(s, ensure_ascii=False)) if not v.startswith('http'))
         ws = {re.sub("['’]s$", '', re.sub('[’ʿʾ]', "'", w)) for w in re.findall(_W, t)}
         ws = {w for w in ws if w[0].isupper() and len(w) > 2 and w[1:].islower() and w not in english and w.lower() not in english and w not in skip and w not in LEX and re.fullmatch("[A-Za-z']+", w)}
-        ws |= NAMES                       # names added by hand (UAE) stay
+        ws |= NAMES                       # names added by hand (UAE, Egypt) stay
         _f.write_text('\n'.join(sorted(ws)) + '\n', encoding='utf-8'); print(len(ws), 'names')
     else:
         from kokoro_onnx.tokenizer import Tokenizer
