@@ -923,8 +923,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A sea fort on the site of the ancient lighthouse.',
       overview: ['The pale stone fort guards the eastern harbour of Alexandria at the end of a long curved seafront. Walk the walls for the sea wind and the view, then watch the fishing boats and the anglers below.'],
       history: [
-        'The Lighthouse of Alexandria, one of the seven wonders of the ancient world, stood here from the 3rd century BC. Earthquakes ruined it, the last of them in the 14th century.',
-        'The Mamluk sultan Qaitbay built the fort in 1477 against the Ottomans and used some of the fallen stone. British ships damaged it in 1882, and it was repaired in the 20th century. Divers have found large blocks and statues on the seabed nearby.'
+        'The Lighthouse of Alexandria, one of the seven wonders of the ancient world, stood here on the old island of Pharos. It was finished about 280 BC and was more than 100 metres high. Its fire guided ships into the harbour for well over a thousand years, and the word for lighthouse in French, Spanish and Italian still comes from Pharos.',
+        'Earthquakes ruined it step by step, the worst of them in 1303. When the traveller Ibn Battuta came in 1349, he could no longer get in through the door.',
+        'The Mamluk sultan Qaitbay feared an attack by the Ottomans and built the fort on the ruins between 1477 and 1479, using some of the fallen stone. Inside the tower is one of the oldest mosques in the city. British ships shelled the fort in July 1882, before Britain occupied Egypt, and it was repaired in the 20th century.',
+        'In 1994 divers led by the French archaeologist Jean-Yves Empereur began to study thousands of blocks, columns and statues on the seabed beside the fort. Some surely belonged to the lighthouse. In July 2025 a team lifted 22 huge blocks of its doorway to record them in three dimensions.'
       ],
       religious: null,
       highlights: ['Sea walls and towers', 'Small mosque inside the keep', 'View over the eastern harbour'],
@@ -945,8 +947,10 @@ TG.registerCountry('egypt', 'en', {
         'The building also holds museums of antiquities and manuscripts, art galleries and a planetarium.'
       ],
       history: [
-        'The ancient library was founded under the first Ptolemies, about 300 BC, and became the greatest centre of learning of its age. It faded over centuries; no single fire explains its end.',
-        'The Norwegian firm Snøhetta won the design competition in 1989, and the new library opened in October 2002 with the support of UNESCO.'
+        'Alexander the Great founded the city in 331 BC. Under the first Ptolemies, about 300 BC, a great library was started beside the royal palace. Ships in the harbour were searched for books, which were copied. Scholars worked here with a salary from the king. Eratosthenes, head of the library, worked out the size of the earth with surprising accuracy.',
+        'Nobody knows how many scrolls there were; some ancient writers speak of hundreds of thousands. Julius Caesar\'s fire in 48 BC burned part of the collection or its stores. The library faded over centuries, as money and peace were lost; no single fire explains its end.',
+        'In the 1970s scholars at the university of Alexandria proposed a new library. The young Norwegian firm Snøhetta won the design competition in 1989. Its sloping disc looks like a sun rising from the sea, and the granite wall behind carries signs from many of the world\'s writing systems.',
+        'With the support of UNESCO and many countries it opened in October 2002. During the protests of 2011 students and staff joined hands round the building to protect it.'
       ],
       religious: null,
       highlights: ['Main reading room', 'Carved granite wall', 'Antiquities Museum', 'Planetarium'],
@@ -964,8 +968,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Egyptian gods in Roman armour, deep underground.',
       overview: ['A spiral staircase goes down to a strange underground cemetery, where Egyptian, Greek and Roman styles mix in one place. Anubis wears the uniform of a Roman soldier, and a dining room waits for families who came to eat with their dead.'],
       history: [
-        'The tombs were cut in the 2nd century AD, probably for one rich family, and later held more than 300 bodies.',
-        'They were forgotten until September 1900, when, as the story goes, a donkey fell through the ground.'
+        'The name means mound of shards. People who visited the graves ate and drank there and broke the dishes afterwards, because they did not want to take them home. Over the years the broken pottery made a hill.',
+        'The tombs were cut into the rock on three levels in the 2nd century AD, probably for one rich family. Later they were opened to others and held more than 300 bodies. Coffins were lowered by rope down a round shaft, and mourners walked down the spiral stair around it. They dined on stone couches in a hall below.',
+        'Three cultures meet in the main tomb. The god Anubis makes a mummy in the old Egyptian way, but he also stands guard dressed as a Roman soldier. Greek snakes and the head of Medusa protect the door.',
+        'The place was forgotten until September 1900, when, as the story goes, a donkey fell through the ground. For a long time the lowest level was under water. A project finished in 2019 brought the groundwater down.'
       ],
       religious: null,
       highlights: ['Spiral staircase', 'Main tomb with carved snakes and Anubis', 'Banquet hall', 'Hall of Caracalla'],
@@ -983,8 +989,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A giant red column, all that stands of a great temple.',
       overview: ['A single polished column of Aswan granite, almost 27 metres high with its base, rises above a field of ruins with two sphinxes. Under it run tunnels of the Serapeum, where part of the ancient library was kept.'],
       history: [
-        'The Serapeum was the temple of Serapis, a god whom the Ptolemies created to unite Greeks and Egyptians. Christians destroyed it in 391.',
-        'Despite its name, the column has nothing to do with Pompey. It was raised about 298 in honour of the Roman emperor Diocletian.'
+        'The Ptolemies ruled two peoples, Greeks and Egyptians. To unite them they created a new god, Serapis, who had the beard of a Greek god and the powers of Osiris. His temple on this hill, the Serapeum, was founded in the 3rd century BC and became one of the most famous in the world. A branch of the great library was kept here.',
+        'In 391, when the Roman empire had become Christian, a crowd destroyed the temple after fighting between Christians and pagans. Underground passages, where books or sacred animals may have been kept, can still be visited.',
+        'Despite its name, the column has nothing to do with Pompey. European travellers in the Middle Ages invented that story. It was raised about 298 in honour of the emperor Diocletian. He had taken the rebellious city after a long siege, and then gave its hungry people grain. It is a single piece of red Aswan granite more than 20 metres long, one of the largest ever put up outside Rome.',
+        'The Arabs call it Amud al-Sawari, which is often translated as the column of the horsemen.'
       ],
       religious: null,
       highlights: ['Granite column', 'Sphinxes', 'Underground galleries'],
@@ -1002,8 +1010,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Where Egypt, Greece and Rome meet in marble.',
       overview: ['After 18 years behind closed doors, the city\'s main museum is open again with thousands of objects: marble heads, painted tomb figures, mosaics, coins and a large stone bull.'],
       history: [
-        'The Italian scholar Giuseppe Botti started the museum in 1892, and the building opened in 1895.',
-        'It closed in 2005 for repairs that lasted far longer than planned, and reopened in October 2023.'
+        'At the end of the 19th century Alexandria was growing fast, and builders broke through ancient tombs and walls every week. People who loved the city\'s past feared that everything would be lost or taken to Cairo and Europe.',
+        'The Italian scholar Giuseppe Botti started the museum in 1892 in a few rented rooms. The building with its Greek front, which bears the word for museum in Greek letters, was opened by Khedive Abbas Hilmi II in 1895. The next directors, Evaristo Breccia and Achille Adriani, filled it with finds from their own digs.',
+        'The collection shows life here from Alexander to the coming of Islam. There are portraits of the Ptolemies and of Roman emperors, painted figures of elegant ladies from Tanagra style workshops, mosaics, coins and the head of a sacred bull raised by the emperor Hadrian.',
+        'The museum closed in 2005 for repairs that lasted far longer than planned. It reopened in October 2023, much larger than before, with about 6,000 objects on show.'
       ],
       religious: null,
       highlights: ['Tanagra figurines', 'Apis bull from the Serapeum', 'Mosaic portrait thought to be Queen Berenice II'],
@@ -1021,8 +1031,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Marble seats in the middle of the modern city.',
       overview: ['Thirteen rows of white marble seats curve around a small stage, a few steps from the railway station. Around it are Roman baths, lecture halls and a villa with fine bird mosaics.'],
       history: [
-        'The area was a hill of rubble under a Napoleonic fort. Workers who came to clear it for building in 1960 found the theatre, and Polish and Egyptian teams have worked here since.',
-        'The small lecture halls date from the 5th to the 7th century, so the place may have been part of a late Roman university.'
+        'The area was a hill of rubble under a Napoleonic fort in the middle of the city. In 1960 workers came to clear it for new buildings and hit solid walls. Polish and Egyptian teams have worked here since, and the building plans were dropped.',
+        'They found a theatre built in the 4th century, with marble seats in the shape of a horseshoe. It was first used for music and performances. Later it got a dome and may have served as a hall for meetings or lectures. Supporters of the chariot teams scratched the names of their favourites on the seats.',
+        'Beside it lay large public baths and streets of houses. The biggest surprise was a row of more than 20 small lecture halls from the 5th to the 7th century, each with benches round the walls and a raised seat for the teacher. The place may have been part of a late Roman university, the only one of its kind ever found.',
+        'One rich house, the Villa of the Birds, kept its mosaic floors with a peacock, a parrot and other birds. They were cleaned and opened to visitors in the late 1990s.'
       ],
       religious: null,
       highlights: ['Small marble theatre', 'Villa of the Birds mosaics', 'Roman baths and lecture halls'],
@@ -1039,7 +1051,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [31.2008, 29.9133], wiki: 'https://en.wikipedia.org/wiki/Alexandria_National_Museum',
       tagline: 'The story of the city on three floors.',
       overview: ['An Italian-style mansion gives a clear, short history of Egypt: pharaohs in the basement, Greeks and Romans on the ground floor, Christians and Muslims above. Some pieces were raised from the harbour.'],
-      history: ['The house was built in the 1920s for a rich timber merchant and was later used by the United States consulate. It opened as a museum at the end of 2003.'],
+      history: [
+        'In the 1920s Alexandria was a rich port where Egyptians, Greeks, Italians, Syrians, Jews and Armenians did business side by side. Asaad Basili Pasha had made his money with timber. He built this white house in the Italian style about 1926, and the best families of the city came to his parties.',
+        'After the revolution of 1952 that world came to an end and many of these families left Egypt. The house was used by the United States consulate for years. The Egyptian state bought it in the 1990s and restored it.',
+        'It opened as a museum on 31 December 2003. About 1,800 objects tell the story of the city and the country in order of time, with pharaohs in the cool basement, Greeks and Romans above, and the Coptic, Islamic and modern periods on the top floor. Statues lifted from the sea near the old harbour are among the highlights.'
+      ],
       religious: null,
       highlights: ['Finds from the sunken harbour', 'Copy of a tomb chamber in the basement', 'Islamic coins, glass and weapons'],
       hours: { summary: 'Daily 9:00 – 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -1056,8 +1072,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A palace full of crowns, diamonds and royal toys.',
       overview: ['The jewels of Egypt\'s last royal family are shown in a small palace that is a work of art itself, with painted glass, oak floors and bathrooms covered in tiles. There are tiaras, watches and even a gold chess set.'],
       history: [
-        'The palace belonged to Princess Fatma al-Zahra and was completed about 1923. The jewels were taken by the state after the revolution of 1952 and kept in a bank for years.',
-        'The museum opened in 1986 and reopened after restoration in 2010.'
+        'The palace was begun in 1919 by Zeinab Hanem Fahmy and completed about 1923 by her daughter, Princess Fatma al-Zahra, a member of the family of Muhammad Ali. It has two wings joined by a gallery. Painted glass windows tell love stories in the clothes of old Europe, and even the bathrooms are decorated with tile pictures.',
+        'After the revolution of 1952 the property of the royal family was taken by the state. The princess was allowed to live in her palace for some years. She later moved to Cairo and died in 1983.',
+        'The crowns, watches, medals and jewels of the royal family were packed in boxes and kept in a bank for many years. In 1986 a presidential decree made the palace their home, and it opened as a museum. It was closed again for a long restoration and reopened in 2010.',
+        'Among the treasures are a chess set with diamonds that belonged to Muhammad Ali, and the platinum crown of Queen Farida, the first wife of King Farouk.'
       ],
       religious: null,
       highlights: ['Crown of Queen Farida', 'Painted glass windows', 'Chess set with diamonds'],
@@ -1075,8 +1093,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Royal gardens, pine trees and quiet bays.',
       overview: ['At the eastern end of the city, a large park with palms, pines and lawns surrounds two royal summer palaces. Small beaches and a bridge to a little island make it a favourite place for a family afternoon.'],
       history: [
-        'Khedive Abbas Hilmi II built the smaller palace, the Salamlek, in 1892. King Fuad I added the larger one, the Haramlek, with its Florentine tower, in the 1920s and 1930s.',
-        'King Farouk was in Alexandria when the revolution forced him to leave Egypt in July 1952; he sailed from the city\'s Ras el-Tin Palace.'
+        'Khedive Abbas Hilmi II is said to have found this quiet bay on an evening ride, with a band playing beside him. In 1892 he built the smaller palace, the Salamlek, in an Austrian style, and had thousands of trees planted on the bare dunes.',
+        'During the First World War the grounds were used as a hospital for British soldiers. The novelist E. M. Forster, who worked in Alexandria for the Red Cross, came here and later wrote a well-known guide to the city.',
+        'King Fuad I added the larger palace, the Haramlek, with its Florentine tower, in the 1920s and 1930s. Every summer the royal family and the government moved to Alexandria to escape the heat of Cairo.',
+        'King Farouk was in the city when the army took power in July 1952. He was forced to give up the throne and sailed from the harbour of Ras el-Tin Palace on 26 July. The gardens were then opened to the public. The palaces themselves are not open for visits.'
       ],
       religious: null,
       highlights: ['Haramlek Palace from outside', 'Bridge and small lighthouse', 'Beaches and pine woods'],
@@ -1093,7 +1113,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [31.2352, 29.9488], wiki: 'https://en.wikipedia.org/wiki/Stanley_Bridge_(Alexandria)',
       tagline: 'An evening walk with the whole city.',
       overview: ['The seafront road follows the Mediterranean for many kilometres, past old hotels, cafés and beaches. The bridge over Stanley bay, with its four towers, is the favourite spot for sunset photos.'],
-      history: ['The Corniche was built in stages in the early 20th century. The bridge was completed in 2001 to ease traffic at the narrow bay, and its towers copy the style of the royal palace at Montaza.'],
+      history: [
+        'Until the late 19th century most of this coast was empty sand. Then a railway and a tram line brought new suburbs with European names such as Stanley, Glim and San Stefano. Families rented wooden cabins by the sea for the summer.',
+        'The Corniche, the long road along the sea, was built in stages in the early 20th century, and by the 1930s it reached Montaza. Novels and films made it famous in the whole Arab world.',
+        'By the 1990s the road was full of traffic, and at Stanley Bay there was no room to make it wider. So a bridge about 400 metres long was built across the water in front of the beach. It was completed in 2001. Its towers copy the style of the royal palace at Montaza, and couples and families come every evening to take pictures.'
+      ],
       religious: null,
       highlights: ['Sunset from the bridge', 'Beach cabins of Stanley bay', 'Seafront cafés'],
       hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -1110,8 +1134,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Alexandria\'s great white mosque beside the harbour.',
       overview: ['Cream-coloured walls with rich carving, four domes and a tall minaret make this the finest mosque in the city. The square in front fills with families and children\'s rides in the evening.'],
       history: [
-        'It stands over the tomb of Abu al-Abbas al-Mursi, a Sufi teacher from Murcia in Spain who settled in Alexandria and died in 1287.',
-        'The Italian architect Mario Rossi designed the present building, which was finished in the 1940s.'
+        'Abu al-Abbas al-Mursi was born in 1219 in Murcia, in Muslim Spain. His family left as the Christian armies moved south. He settled in Alexandria, became the best-known student of the Sufi master Abu al-Hasan al-Shadhili, and taught here for over forty years. He died in 1287.',
+        'A merchant built the first mosque over his grave in 1307. It was repaired and enlarged many times, for example in the 18th century by people from his part of the Arab west. Sailors and fishermen still come to remember him.',
+        'In the late 1920s work began on the present building. The Italian architect Mario Rossi, who worked for the ministry of religious endowments, designed it with eight sides and granite columns from Italy. He later became a Muslim. The mosque was finished in the 1940s and influenced many mosques built in Egypt afterwards.',
+        'It stands on a large square laid out under King Fuad, with other mosques around it. One of them belongs to al-Busiri, who wrote the Burda, a famous poem in praise of the Prophet Muhammad (peace be upon him).'
       ],
       religious: ['A working mosque with a much-visited shrine.'],
       highlights: ['Carved stone front', 'Eight-sided prayer hall', 'Square with two smaller mosques'],
@@ -1129,8 +1155,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A lost pilgrim city in the desert.',
       overview: ['In late Roman times this was one of the most visited Christian shrines in the world. Today you see low walls of churches, baths and houses on the sand, beside a large modern monastery of Saint Mina.'],
       history: [
-        'Menas was an Egyptian soldier who was killed for his faith about 296. Pilgrims came to his tomb and took home holy oil or water in small clay bottles, which have been found across Europe and Asia.',
-        'UNESCO listed the site in 1979. Rising groundwater put it on the danger list in 2001, and it was taken off that list in July 2025 after the water was lowered.'
+        'Menas was an Egyptian soldier in the Roman army who was killed for his faith about 296. The story says that the camel carrying his body stopped here and would not go on, so he was buried in this place. Later a spring came out of the ground near the grave, and people said they were healed.',
+        'By the 5th and 6th centuries this was the greatest place of pilgrimage in Egypt. The emperor Arcadius enlarged the church, and around it grew a city with baths, hostels, shops and presses for wine. Pilgrims took home holy oil or water in small clay bottles, which have been found across Europe and Asia.',
+        'The city lost its importance after the 7th century and was later buried in sand. The German priest Carl Maria Kaufmann found it in 1905. In 1959 Pope Kyrillos VI founded a large new monastery next to the ruins, and he is buried there.',
+        'UNESCO listed the site in 1979. Water from new farms made the ground soft, and it was put on the danger list in 2001. After pumps had lowered the water it was taken off that list in July 2025.'
       ],
       religious: null,
       highlights: ['Foundations of the great basilica', 'Pilgrims\' baths', 'Modern Monastery of Saint Mina'],
@@ -1148,8 +1176,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Where the desert war turned.',
       overview: ['Tanks, guns and uniforms in the military museum tell the story of the battles of 1942. Nearby, thousands of white Commonwealth headstones stand in straight lines in the sand, and Germany and Italy have their own memorials by the sea.'],
       history: [
-        'The British Eighth Army stopped Rommel\'s German and Italian forces here in July 1942. The second battle, from 23 October to early November, forced them to retreat across North Africa.',
-        'More than 7,000 Commonwealth soldiers are buried in the cemetery, and the memorial names almost 12,000 who have no known grave.'
+        'In 1942 a small railway station in the desert became one of the most important places in the world. The German general Rommel was racing towards Alexandria and the Suez Canal. Here the open land between the sea and the soft sand of the Qattara Depression is only about 65 kilometres wide, so his tanks could not drive round the defenders.',
+        'The British Eighth Army stopped the German and Italian forces in July. The second battle began on 23 October, with about a thousand guns firing at night. General Montgomery\'s army, with Australians, New Zealanders, South Africans, Indians, Greeks and Free French, broke through by early November.',
+        'Rommel had to retreat across North Africa. Winston Churchill called the battle the end of the beginning.',
+        'More than 7,000 Commonwealth soldiers are buried in the cemetery, and the memorial names almost 12,000 who have no known grave. The German and Italian dead have memorials of their own along the coast. Millions of mines were left in the sand. They hurt and killed Bedouin for decades, so never leave the roads and marked paths.'
       ],
       religious: null,
       highlights: ['Military museum with tanks', 'Commonwealth cemetery', 'Italian memorial tower', 'German memorial'],
@@ -1167,8 +1197,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Water so clear that Egyptians call it a miracle.',
       overview: ['White sand and bright turquoise water make this the best-loved beach town of Egypt\'s north coast. Agiba, which means wonder, is a small cove below high pale cliffs, with caves that the sea has cut.'],
       history: [
-        'The Greeks called the town Paraetonium. Local stories say that Cleopatra bathed in a rock pool on the western side of the bay.',
-        'During the Second World War Rommel used a cave here as a headquarters, and it is now a small museum.'
+        'The natural harbour has been used for thousands of years. The Greeks called the town Paraetonium. Alexander the Great passed through in 331 BC on his way to the oracle in Siwa. Three hundred years later Mark Antony came here after he and Cleopatra had lost the sea battle of Actium.',
+        'Local stories say that Cleopatra bathed in a rock pool on the western side of the bay. There is no proof, but the place is called Cleopatra\'s Bath to this day.',
+        'During the Second World War the town changed hands more than once. Rommel used a cave here as a headquarters in 1942, and it is now a small museum. The bay with its white sand and clear shallow water stayed a fishing place and a market for the Bedouin of Awlad Ali. From the middle of the 20th century Egyptian families made it one of their favourite summer towns.'
       ],
       religious: null,
       highlights: ['Agiba cove', 'Cleopatra\'s rock pool', 'Rommel\'s cave'],
@@ -1186,8 +1217,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Brick merchants\' houses and a stone that unlocked the past.',
       overview: ['Tall Ottoman houses in red and black brick stand along the lanes of this old Nile port. Several are open, with carved ceilings, secret cupboards and wooden window screens. The river meets the sea a few kilometres away.'],
       history: [
-        'Rosetta was the busiest port of Egypt in the 17th and 18th centuries, until Alexandria recovered.',
-        'French soldiers found the Rosetta Stone in a fort here in July 1799. Its three scripts allowed Jean-François Champollion to read hieroglyphs in 1822. The stone has been in the British Museum since 1802. In 1807 the townspeople beat off a British force.'
+        'Rosetta lies where the western branch of the Nile meets the sea. In Ottoman times, in the 17th and 18th centuries, it was the busiest port of Egypt, and coffee, rice and cloth passed through it. Its merchants built the tall brick houses with black and red patterns that still give the town its look.',
+        'In July 1799 French soldiers under the officer Pierre-François Bouchard were repairing an old fort near the town and noticed a black stone with writing. It carries one decree of 196 BC in hieroglyphs, in everyday Egyptian script and in Greek. Scholars could read the Greek, and this allowed Jean-François Champollion to read hieroglyphs in 1822. The stone was handed to the British after the French defeat and has been in the British Museum since 1802.',
+        'In 1807 British troops marched into the town and thought it was empty. The people waited in their houses, then attacked from windows and roofs, and the British had to withdraw. The day is still a local holiday.',
+        'When Muhammad Ali had a canal dug to Alexandria in 1820, trade moved there and Rosetta became quiet. That is why so many old houses are left.'
       ],
       religious: null,
       highlights: ['House of al-Amasyali', 'Abu Shahin mill', 'Rosetta National Museum', 'Fort Julien, where the stone was found'],
@@ -1208,8 +1241,10 @@ TG.registerCountry('egypt', 'en', {
         'Saint Bishoy and the Monastery of the Syrians stand close together; Saint Macarius and the Baramus lie further out.'
       ],
       history: [
-        'Christian hermits came here in the 4th century, led by Saint Macarius the Great, and there were once dozens of monasteries. High walls were built after raids by desert tribes.',
-        'The Syrian monastery had a famous library, and restorers keep finding early paintings under its plaster. Pope Shenouda III was buried at Saint Bishoy in 2012.'
+        'The ancient Egyptians came to the salt lakes of this valley for natron, which they needed for mummies and for glass. About 330 the hermit Macarius the Great settled here to pray alone. Others followed him, and soon thousands of monks lived in caves and small huts. This valley, called Scetis, helped to shape Christian monastic life everywhere.',
+        'Desert tribes raided the valley several times in the 5th century and later. High walls and towers with drawbridges were built for protection. Of the dozens of monasteries four are left: those of Saint Macarius, Saint Bishoy, the Syrians and the Romans, known as Baramus.',
+        'The Syrian monastery collected a famous library, and in the 19th century many of its books went to the British Museum and the Vatican. Restorers keep finding early paintings under its plaster.',
+        'In the 20th century the almost empty monasteries came back to life, and many young people with university degrees became monks. Many popes of the Coptic Church were chosen from here. Pope Shenouda III was buried at Saint Bishoy in 2012.'
       ],
       religious: ['Working Coptic Orthodox monasteries.'],
       highlights: ['Monastery of Saint Bishoy', 'Wall paintings of the Syrian Monastery', 'Defence towers with drawbridges'],
@@ -1227,8 +1262,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Broken giants and silver kings in the delta.',
       overview: ['Fallen obelisks, huge statues and temple blocks lie across a wide mound far from the tourist trail. It is the greatest ancient site of the delta, and you may have it to yourself.'],
       history: [
-        'Tanis was the royal city of the 21st and 22nd dynasties, from about 1070 BC. Its builders brought statues and obelisks of Ramses II from an older city.',
-        'In 1939 and 1940 Pierre Montet found royal tombs here that robbers had missed, with a silver coffin and gold masks. The world was at war, so few people noticed. The treasure is in the Egyptian Museum in Tahrir.'
+        'Tanis became the royal city about 1070 BC. The old capital of Ramses II, Pi-Ramesses, lay some 20 kilometres away and was dying, because its branch of the Nile had filled with mud. The new kings carried its statues, columns and obelisks here. So early archaeologists first thought that this was the city of Ramses himself.',
+        'Kings of the 21st and 22nd dynasties built a large temple for Amun and called their city the northern Thebes. They no longer trusted hidden valleys. They had their tombs made inside the temple walls, where priests were always near.',
+        'It worked. In 1939 and 1940 the French archaeologist Pierre Montet found royal tombs that robbers had missed. King Psusennes I lay in a coffin of solid silver with a gold mask on his face. The treasure can almost be compared with Tutankhamun\'s, but the world was at war, so few people noticed.',
+        'The silver and gold are in the Egyptian Museum in Tahrir. Many people know the name of the town only from the first Indiana Jones film. In recent years Egypt has set fallen statues and obelisks upright again.'
       ],
       religious: null,
       highlights: ['Temple of Amun', 'Obelisks of Ramses II', 'Royal tombs'],
@@ -1246,8 +1283,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The great shrine of the delta.',
       overview: ['This large mosque in the heart of Tanta holds the tomb of one of Egypt\'s most loved Sufi saints. Sweet shops all around sell the sugared chickpeas and nut sweets that the city is famous for.'],
       history: [
-        'Ahmad al-Badawi was born in Fez, lived in Mecca and came to Tanta in the 13th century, where he died in 1276.',
-        'His festival in October, after the harvest, is one of the biggest religious gatherings in Egypt. The present mosque dates mostly from the 19th century and was enlarged later.'
+        'Ahmad al-Badawi was born in Fez in Morocco about 1200 and grew up in Mecca. As a young man he travelled to Iraq and then came to Tanta. People say that he lived for years on the roof of a house and wore a veil over his face in the manner of the Bedouin. He had many followers when he died in 1276.',
+        'His student Abd al-Al built a small lodge beside the grave, and the brotherhood that grew from it, the Badawiyya, became one of the largest Sufi orders in Egypt. Sultan Qaitbay enlarged the shrine in the 15th century. In the 18th century the ruler Ali Bey al-Kabir gave it new buildings and rich lands.',
+        'The present mosque dates mostly from the 19th century and was enlarged later. The town itself grew around it, and its school once came second in Egypt only to al-Azhar.',
+        'His festival in October, after the harvest, is one of the biggest religious gatherings in the country. Families come from hundreds of villages, and the town is famous for the chickpeas and sweets sold in those days.'
       ],
       religious: ['A working mosque and an important Sufi shrine.'],
       highlights: ['Shrine of al-Badawi', 'Old sweet shops', 'October festival'],
@@ -1265,8 +1304,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Garden streets and the story of the canal.',
       overview: ['Ismailia is a green town of old villas halfway along the canal. The museum, in the former offices of the canal company, tells how the waterway was dug, run and fought over.'],
       history: [
-        'The town was founded in 1863 as the base for the canal works led by Ferdinand de Lesseps, and is named after Khedive Ismail.',
-        'The canal opened on 17 November 1869 after ten years of work in which many thousands of labourers died. Nasser nationalised it in July 1956. The museum opened its doors to visitors in 2025, in the restored headquarters of the canal company.'
+        'Pharaohs and Persian kings had already linked the Nile with the Red Sea. The French diplomat Ferdinand de Lesseps got permission for a canal straight from sea to sea. Digging began in 1859. Ismailia was founded in 1863 as the base for the works, halfway along the line, and is named after the ruler Ismail.',
+        'In the first years Egyptian farmers were forced to dig, and many thousands died of work and disease. The canal opened on 17 November 1869 with kings and the French empress as guests. Egypt was left with heavy debts, and Britain bought its shares in 1875.',
+        'On 25 January 1952 Egyptian policemen in Ismailia refused to give up their post to British troops, and about 50 were killed. The day is now a national holiday. Nasser nationalised the canal in July 1956. After the war of 1967 it stayed closed for eight years and was the front line, and it opened again in June 1975.',
+        'The museum opened its doors to visitors in 2025, in the restored headquarters of the canal company from the 1860s.'
       ],
       religious: null,
       highlights: ['Canal company headquarters', 'Lake Timsah', 'Tree-lined French quarter'],
@@ -1284,8 +1325,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Ships glide past at the end of the street.',
       overview: ['At the northern mouth of the Suez Canal, tankers and container ships pass close to the promenade. Wooden balconies from the 19th century still hang over the main streets, and a free ferry crosses to Port Fouad on the other side.'],
       history: [
-        'The town was founded in 1859 when work on the canal began. A huge statue of de Lesseps stood at the entrance until 1956.',
-        'In that year British, French and Israeli forces attacked Egypt after the canal was nationalised. Port Said was badly damaged, and its resistance is remembered every 23 December.'
+        'On 25 April 1859 Ferdinand de Lesseps struck the first blow for the Suez Canal on a narrow strip of sand between the sea and Lake Manzala. The town that grew here was named after Said, the ruler who had allowed the work. There was no stone and no fresh water, and both had to be brought from far away.',
+        'After 1869 every ship between Europe and Asia stopped here for coal. Merchants of many nations built the wooden houses with tall balconies. The lighthouse of 1869 was one of the first large buildings in the world made of reinforced concrete.',
+        'In the autumn of 1956, after the canal was nationalised, British, French and Israeli forces attacked Egypt. Port Said was bombed and occupied, and its people fought back. Pressure from the United States and the Soviet Union ended the war. The last foreign troops left on 23 December, which is the city\'s day of victory. The huge statue of de Lesseps at the entrance was blown up the next day.',
+        'Most families had to leave again in the war years after 1967. They came back in the 1970s, and the city became a free trade zone in 1976.'
       ],
       religious: null,
       highlights: ['Canal promenade', 'Old green-domed canal building from outside', 'Free ferry to Port Fouad', 'Military museum'],
@@ -1303,8 +1346,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Whales with legs, lying in the desert.',
       overview: ['Forty million years ago this was a warm sea. Today the skeletons of early whales lie on the sand along a marked trail, among rocks that the wind has carved into mushrooms and domes. A small museum shows a skeleton about 18 metres long.'],
       history: [
-        'The first skeletons were found in the winter of 1902 to 1903. Later work showed that these whales still had small hind legs, which proves that whales came from land animals.',
-        'UNESCO listed the valley in 2005, the only natural World Heritage Site in Egypt. The museum opened in 2016.'
+        'About 40 million years ago a warm sea called the Tethys covered this desert. Whales, sharks, sea cows and turtles lived in it. When they died they sank into the soft mud, and the mud became stone. Wind and sand have slowly uncovered them again.',
+        'The geologist Hugh Beadnell found the first skeletons in the winter of 1902 to 1903. Some of the animals were so long that earlier scientists had taken their bones for those of a giant reptile. For this reason one of them is called Basilosaurus, the king lizard, although it was a whale up to 18 metres long.',
+        'In the 1980s the American Philip Gingerich and Egyptian colleagues returned with jeeps and mapped hundreds of skeletons. They found tiny hind legs with feet and toes, far too small for walking. These show that whales came from animals that once lived on land.',
+        'UNESCO listed the valley in 2005, the only natural World Heritage Site in Egypt. The sand-coloured museum opened in 2016.'
       ],
       religious: null,
       highlights: ['Open-air fossil trail', 'Fossil and Climate Change Museum', 'Wind-carved rocks', 'Very dark night sky'],
@@ -1322,8 +1367,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Two desert lakes and the only waterfalls in Egypt.',
       overview: ['Two blue lakes lie in the sand, joined by low, wide waterfalls where families paddle and take photos. Around them are dunes for sandboarding and a viewpoint on the hill of Al-Mudawara.'],
       history: [
-        'The lakes are not old. In the 1970s extra water from the Fayoum farms was sent here through a tunnel and canals, and it filled the empty valley.',
-        'The area became a protected reserve in 1989. The upper lakes attract many migrating birds in winter.'
+        'The valley was a dry hollow in the desert, more than 40 metres below the level of the sea. In the 19th century engineers even thought of leading the flood of the Nile into it, but that plan was never carried out. For centuries only hermits and smugglers knew its small springs.',
+        'The lakes are not old. In the 1970s the farms of the Fayoum had too much drainage water, and Lake Qarun was rising. The extra water was sent here through a tunnel and canals, and it filled the empty valley. Where the upper lake runs over into the lower one, the only well-known waterfalls of Egypt were born. They are only a few metres high.',
+        'Fish, reeds and birds came by themselves. The area became a protected reserve in 1989. Many migrating birds spend the winter on the upper lake, and the rare slender-horned gazelle has been recorded in the dunes. The lower lake has been shrinking, because more of the water is now used for farming before it arrives.'
       ],
       religious: null,
       highlights: ['Waterfalls between the lakes', 'Al-Mudawara hill at sunset', 'Sandboarding', 'Winter birds'],
@@ -1341,8 +1387,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Potters, palm trees and a very old lake.',
       overview: ['Tunis is a small village of mud-brick houses and pottery workshops above the lake. You can watch potters at work, try the wheel yourself and stay the night in a simple guesthouse.'],
       history: [
-        'Lake Qarun is what remains of Lake Moeris, a much larger lake that the Greek writer Herodotus described.',
-        'The Swiss potter Evelyne Porret moved here in the 1960s and later opened a school that taught village children the craft. She died in 2021, and her students now run their own workshops. A pottery festival takes place most years in late autumn.'
+        'Lake Qarun is what remains of Lake Moeris, a much larger freshwater lake. Hunters and the first farmers of Egypt lived on its shores more than 7,000 years ago. Around 1850 BC the kings of the 12th dynasty turned the marshes of the Fayoum into rich fields. The Greek writer Herodotus was amazed by the lake.',
+        'As less Nile water came in, the lake shrank and became salty. In the last decades its fish have suffered badly from drainage water, and the state has been trying to clean it.',
+        'Tunis was a small farming village. The Swiss potter Evelyne Porret moved here in the 1960s with the poet Sayyid Higab. She built a house of mud bricks with domes, without electricity at first. When she saw the children shaping animals from clay, she opened a pottery school for them with her second husband Michel Pastore.',
+        'Evelyne Porret died in 2021. Her students now run their own workshops, and their plates with fish, birds and palm trees are sold all over Egypt. A pottery festival takes place most years in late autumn.'
       ],
       religious: null,
       highlights: ['Pottery workshops', 'Sunset over Lake Qarun', 'Birdwatching in winter'],
@@ -1360,8 +1408,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The pyramid that lost its skin.',
       overview: ['It looks more like a tower than a pyramid: three steep steps rise from a hill of rubble in the green edge of the valley. You can climb down a long passage to the burial chamber with its stepped roof.'],
       history: [
-        'It was begun as a step pyramid about 2600 BC, perhaps for King Huni, and King Sneferu later tried to turn it into one with smooth sides. The outer layers slipped or were taken away.',
-        'The famous painting of the Meidum geese, now in Cairo, came from a tomb nearby.'
+        'Here you can see how the Egyptians learned to build pyramids. Work began about 2600 BC, perhaps for King Huni. The first plan was a step pyramid, like Djoser\'s at Saqqara. Then it was made larger, and finally King Sneferu, the father of Khufu, had the steps filled in to make the first pyramid with smooth sides.',
+        'The new outer layer stood partly on sand and was not joined well to the core. At some time it slipped or was taken away for building. What is left looks like a tower on a hill of rubble, and local people call it the false pyramid. Experts still argue about when it happened.',
+        'Sneferu then moved north and built two more pyramids at Dahshur. The small temple beside this one was never used for a burial. Visitors of the New Kingdom, more than a thousand years later, left words of praise for him on its walls.',
+        'In 1871 Auguste Mariette\'s men found two treasures in the tombs of Sneferu\'s family nearby: the lifelike statues of Prince Rahotep and his wife Nofret, and the painting of the Meidum geese. Both are now in Cairo.'
       ],
       religious: null,
       highlights: ['Tower-like core', 'Entry to the burial chamber', 'Very few visitors'],
@@ -1379,8 +1429,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Wrestlers, dancers and weavers painted in the cliff.',
       overview: ['Cut high in the cliffs above the Nile, these tombs of local governors are full of everyday life. One wall alone shows more than two hundred pairs of wrestlers in different holds.'],
       history: [
-        'Most of the 39 tombs date from the Middle Kingdom, about 2000 to 1800 BC, when provincial rulers were rich and powerful.',
-        'A famous scene in the tomb of Khnumhotep II shows a group of Asian traders in bright patterned clothes coming to Egypt about 1890 BC.'
+        'Around 2000 BC Egypt had just been united again after a time of civil war. The governors of this province, the Oryx, were still rich and powerful and had small armies of their own. They had 39 tombs cut in a row high in the cliff. Twelve of them are decorated.',
+        'The painters showed what people really did. There are hunters, weavers, barbers, dancers and men attacking a fortress. In the tomb of Baqet III more than 200 pairs of wrestlers show every hold, like the pages of a sports book.',
+        'A famous scene in the tomb of Khnumhotep II shows a group of Asian people in bright patterned clothes, with donkeys, children and a musician. They are bringing eye paint to Egypt about 1890 BC. It is one of the earliest pictures of such visitors.',
+        'Later kings took the power of such families away, and no more great tombs were made here. Christians lived in some of the rooms. About three kilometres south Queen Hatshepsut cut a small rock temple for the lion goddess Pakhet, known as Speos Artemidos.'
       ],
       religious: null,
       highlights: ['Wrestling scenes in the tomb of Baqet III', 'Traders in the tomb of Khnumhotep II', 'View over the Nile valley'],
@@ -1398,8 +1450,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The short-lived city of the sun god.',
       overview: ['Little stands above the ground, but the setting is powerful: a wide desert plain between cliffs, where Akhenaten and Nefertiti built a new capital. The rock tombs of his officials show the royal family under the rays of the sun.'],
       history: [
-        'Akhenaten moved here about 1346 BC and raised the Aten above all other gods. Soon after his death the court returned to Thebes, and the city was left empty after about 20 years.',
-        'Clay letters from foreign kings, the Amarna Letters, were found here in 1887, and the painted bust of Nefertiti, now in Berlin, in 1912.'
+        'Akhenaten wanted the sun disc, the Aten, to stand above all other gods. He left Thebes, the city of Amun, and about 1346 BC founded a new capital on empty land. He called it Akhetaten, the horizon of the Aten. Stones cut in the cliffs still mark its borders.',
+        'Tens of thousands of people moved here within a few years. Houses, palaces and temples open to the sky were built fast. The art became softer and more natural, and showed the king and Nefertiti playing with their daughters. The graves of ordinary workers tell a harder story of heavy loads, poor food and early death.',
+        'Akhenaten died after 17 years as king. Under Tutankhamun the court went back to the old gods and the old cities, and this one was left empty after about 20 years. Later rulers took its stones and tried to wipe out his name.',
+        'In 1887 a village woman found clay tablets, letters from the kings of Babylon, Cyprus and other lands. In 1912 a German team under Ludwig Borchardt found the painted bust of Nefertiti in the workshop of the sculptor Thutmose. It is now in Berlin, and many Egyptians want it back.'
       ],
       religious: null,
       highlights: ['Tombs of Huya and Meryre', 'Royal Tomb of Akhenaten', 'Small Temple of the Aten', 'Boundary stelae'],
@@ -1417,8 +1471,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Tunnels of sacred ibis mummies.',
       overview: ['Long underground galleries held millions of mummified ibises and baboons, the animals of the god Thoth. Above ground is the temple-like tomb of the priest Petosiris, where Egyptians are painted in Greek clothes.'],
       history: [
-        'This was the cemetery of Hermopolis, the city of Thoth, god of writing and wisdom. The galleries were used from about the 7th century BC into Roman times.',
-        'The tomb of Isadora, a young woman who drowned in the Nile in the 2nd century, keeps her mummy and a Greek poem by her father.'
+        'Hermopolis, across the fields from here, was the city of Thoth, god of writing and wisdom. His animals were the ibis and the baboon. Pilgrims paid to have them made into mummies and given to the god. From about the 7th century BC into Roman times millions of birds were laid in clay pots in the long galleries under the sand.',
+        'Petosiris was high priest of Thoth around 300 BC, when Alexander\'s conquest had brought many Greeks to Egypt. His tomb looks like a small temple. Its farm scenes show Egyptian subjects with people in Greek clothes. It was found in 1919.',
+        'Around it grew a whole town of the dead, with streets and houses for tombs. Isadora, a young woman of the 2nd century, is said to have drowned in the Nile. Her mummy is still in her tomb, with a Greek poem by her father. The writer Taha Hussein had a house near here and was fond of her story.',
+        'The Egyptian archaeologist Sami Gabra dug here from 1931. Since 2017 Egyptian teams have found dozens of coffins and the graves of high priests.'
       ],
       religious: null,
       highlights: ['Ibis and baboon galleries', 'Tomb of Petosiris', 'Mummy of Isadora', 'Columns of Hermopolis nearby'],
@@ -1436,8 +1492,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The longest stop of the Holy Family.',
       overview: ['Coptic tradition says that the Holy Family lived here for a little over six months. The old Church of the Virgin has an altar stone that believers link to that stay.'],
       history: [
-        'The monastery is thought to go back to the 4th century, when Saint Pachomius founded monasteries across Upper Egypt.',
-        'Each June tens of thousands of pilgrims come for the feast of the Virgin.'
+        'The Coptic Church believes that Mary, Joseph and the child Jesus fled from King Herod to Egypt and that this was the southern end of their journey. By tradition they stayed here for six months and ten days in a cave or an empty house. The old church of the Virgin stands on that place, and its altar stone is very ancient.',
+        'The monastery is thought to go back to the 4th century, when Saint Pachomius founded monasteries across Upper Egypt. The name means the burnt one. It may come from a fire, or from the burning of wild plants to clear the land.',
+        'A keep with a drawbridge protected the monks from raids. For many centuries Ethiopian monks lived here too. In the 19th and 20th centuries the monastery grew rich in land and built new churches and a school for clergy.',
+        'Each June tens of thousands of pilgrims come for the feast of the Virgin. In 2022 UNESCO put the festivals of the Holy Family\'s journey on its list of living heritage.'
       ],
       religious: ['A working Coptic Orthodox monastery.'],
       highlights: ['Ancient Church of the Virgin', 'Stone altar', 'Fortified tower'],
@@ -1455,8 +1513,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The brightest early Christian paintings in Egypt.',
       overview: ['The Red Monastery church hides a surprise: an early Christian sanctuary painted from floor to dome in red, green and gold. The White Monastery, a few kilometres away, looks like a pharaoh\'s temple from outside.'],
       history: [
-        'Both date from around the 5th century. The White Monastery was led by Saint Shenoute, one of the most important Coptic writers, and had thousands of monks and nuns.',
-        'American and Italian specialists cleaned the soot from the Red Monastery paintings from 2003 on, over more than ten years.'
+        'Both monasteries grew up in the 4th and 5th centuries on the edge of the desert. The White Monastery was led for many decades by Saint Shenoute, who died in the 460s. He was a strict abbot, a fierce fighter against the old religion and one of the most important Coptic writers. Thousands of monks and nuns followed his rules. In times of hunger and war he fed refugees.',
+        'The great church of white limestone was built about the middle of the 5th century. From outside it looks like an Egyptian temple, and many of its blocks come from temples. The smaller Red Monastery, named after its bricks, is linked with Saint Bishoy, known here as Pshoi.',
+        'The library of the White Monastery was once the largest in Christian Egypt. Its pages were sold and scattered in the 18th and 19th centuries and are now in museums from Paris to New York.',
+        'From 2003 on, American and Italian specialists cleaned the soot from the Red Monastery church for more than ten years. Under it were bright paintings on almost every wall and column, among the best left from the late Roman world.'
       ],
       religious: ['Working Coptic Orthodox monasteries.'],
       highlights: ['Painted sanctuary of the Red Monastery', 'High white limestone walls', 'Columns and niches with carved shells'],
@@ -1883,9 +1943,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Four giant kings at the edge of Nubia.',
       overview: ['Four statues of Ramses II, each about 20 metres high, sit in front of a temple cut into a cliff beside Lake Nasser. Deep inside, the king sits next to three gods. A smaller temple next door honours his wife Nefertari, shown as tall as her husband.'],
       history: [
-        'Ramses II had the temples cut about 1264 BC to show his power in the south. Sand covered them until the traveller Burckhardt saw them in 1813.',
-        'When the High Dam was built, the temples would have disappeared under the lake. Between 1964 and 1968 an international team cut them into huge blocks and rebuilt them about 65 metres higher.',
-        'Twice a year, around 22 February and 22 October, the rising sun shines all the way in and lights three of the four seated figures.'
+        'Ramses II had the two temples cut into the rock around 1264 BC, in the land of Nubia, which Egypt ruled for its gold. Four seated figures of the king, about 20 metres high, looked down on every boat that came from the south. The smaller temple is for his wife Nefertari and the goddess Hathor. Her statues are as tall as his, which was very rare.',
+        'An earthquake broke one of the giants in the king\'s own lifetime. Later the sand of the desert covered the temples. The Swiss traveller Johann Ludwig Burckhardt saw the top of the figures in 1813, and Giovanni Belzoni opened the door in 1817.',
+        'When the High Dam was built, the temples would have disappeared under the lake. Between 1964 and 1968 an international team led by UNESCO cut them into more than 1,000 blocks and rebuilt them about 65 metres higher, inside artificial hills. The campaign for Nubia led to the idea of the World Heritage List.',
+        'Twice a year, around 22 February and 22 October, the rising sun shines all the way in and lights three of the four seated figures. The fourth, Ptah, a god linked with darkness, stays in the shade.'
       ],
       religious: null,
       highlights: ['Four colossi of Ramses II', 'Inner sanctuary', 'Temple of Nefertari', 'Sun festival on 22 February and 22 October'],
@@ -1903,8 +1964,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The island of Isis, reached by boat.',
       overview: ['A motorboat takes you to a small island where the temple of the goddess Isis rises straight from the water. Palm trees, granite boulders and the blue lake make it one of the loveliest sights in Egypt.'],
       history: [
-        'Most of the temple was built by the Ptolemies and Romans from the 3rd century BC. Worship of Isis went on here until about 550 AD, long after the rest of Egypt had become Christian. The last dated hieroglyphs were carved here in 394.',
-        'After the first Aswan dam the temple stood in water for much of the year. In the 1970s it was taken apart and rebuilt on the higher island of Agilkia, and it reopened in 1980.'
+        'Philae was the holy island of Isis. Close by, on the island of Biga, people believed that her husband Osiris was buried. Most of the temple was built by the Ptolemies from the 3rd century BC, and Roman emperors added more. The unfinished kiosk by the water bears the name of Trajan.',
+        'Nubians from the south loved the goddess too, and they were allowed to carry her statue home for a time each year. For this reason worship went on here until about 550, long after the rest of Egypt had become Christian. The last dated hieroglyphs were carved here in 394. Then the emperor Justinian closed the temple, and the hall became a church.',
+        'Nineteenth-century travellers called it the pearl of Egypt, because its colours were so fresh. After the first Aswan dam of 1902 the temple stood in water for much of the year, and the paint was washed away. People rowed between the columns.',
+        'In the 1970s a dam of steel was built round the island and the water pumped out. The temple was taken apart in some 40,000 pieces and rebuilt on the higher island of Agilkia, which was shaped to look like Philae. It reopened in 1980.'
       ],
       religious: null,
       highlights: ['Temple of Isis', 'Kiosk of Trajan', 'Boat trip', 'Evening sound and light show'],
@@ -1922,8 +1985,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'One temple, two gods and many crocodiles.',
       overview: ['This temple on a bend of the Nile is split down the middle: one half for the crocodile god Sobek, the other for the falcon Horus the Elder. Next to it a small museum shows mummified crocodiles.'],
       history: [
-        'It was built under the Ptolemies from the 2nd century BC, with Roman additions. Earthquakes, the river and builders in search of stone have taken part of it.',
-        'A famous carving on the back wall seems to show surgical tools.'
+        'The temple was built under the Ptolemies from the 2nd century BC, in a place where an older temple had stood. It is double in everything. The southern half is for Sobek, the crocodile god, and the northern half for Horus the Elder, the falcon. There are two doors, two halls and two shrines side by side.',
+        'The bend of the river here was full of crocodiles. By worshipping Sobek people hoped to be safe from them and to have rich floods. Sacred crocodiles were mummified with care, and some of them are shown in the museum next door, which opened in 2012.',
+        'The Romans added courts and carvings. A famous scene on the back wall seems to show surgical tools such as knives, hooks and scales. In one corner is a deep well, which also worked as a Nilometer to measure the river.',
+        'The Nile carried away the front gate, an earthquake shook the halls, and builders took stone. Christians used part of it as a church. The French engineer Jacques de Morgan cleared and repaired the temple in 1893.'
       ],
       religious: null,
       highlights: ['Double entrance and sanctuary', 'Crocodile Museum', 'Carving of medical tools', 'Old well used to measure the Nile'],
@@ -1941,8 +2006,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The most complete ancient temple in Egypt.',
       overview: ['Walls 36 metres high, dark halls, side rooms and even the stone shrine of the god are all here, so you can see how an Egyptian temple really worked. Two granite falcons guard the doors.'],
       history: [
-        'Ptolemy III began it in 237 BC, and it was finished in 57 BC under the father of Cleopatra. The walls tell the story of how the god Horus defeated Seth.',
-        'Sand and village houses covered it almost to the roof until Auguste Mariette cleared it in the 1860s.'
+        'Ptolemy III laid the first stone in 237 BC, and the last work was finished in 57 BC under Ptolemy XII, the father of Cleopatra. The Ptolemies were Greeks. By building in the old Egyptian way they won the support of the priests and the people.',
+        'The walls are almost a library. They name the building dates, recipes for perfume and the daily service for the god. They also tell how the falcon god Horus defeated Seth, who had killed his father and turned himself into a hippopotamus. This battle was played every year as a kind of drama.',
+        'Each summer the statue of Hathor came by boat from Dendera to spend about two weeks with her husband Horus here. It was a holiday for the whole country.',
+        'After the temples were closed in 391, sand and rubbish filled the halls, and village houses stood on the roof. The black ceilings may come from fires lit in those times. Auguste Mariette began to clear it in 1860. Because it had been buried for so long, it is the best preserved large temple in Egypt.'
       ],
       religious: null,
       highlights: ['Huge entrance towers', 'Granite statue of Horus', 'Inner shrine', 'Story of Horus and Seth'],
@@ -1960,8 +2027,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The wall that tamed the Nile.',
       overview: ['A road runs along the top of this huge dam, with Lake Nasser on one side and the river on the other. It is more about the scale and the story than the view, and a tall lotus-shaped tower marks the friendship with the Soviet Union.'],
       history: [
-        'Work began in January 1960 and was finished in 1970, with Soviet money and engineers after the United States and Britain withdrew their offer.',
-        'The dam ended the yearly flood and brought electricity and steady water. It also drowned Lower Nubia: well over 100,000 Nubians in Egypt and Sudan had to leave their homes.'
+        'Egypt has always lived from the yearly flood of the Nile, but the flood was sometimes too high and sometimes too low. The British finished a first dam at Aswan in 1902 and raised it twice. After the revolution of 1952 Gamal Abdel Nasser wanted a much larger one that could store water for years.',
+        'The United States and Britain first offered money but withdrew it in July 1956. A week later Nasser nationalised the Suez Canal to pay for the dam, and this led to the Suez war. The Soviet Union then gave loans and engineers. Work began in January 1960 and was finished in July 1970.',
+        'The dam ended the flood and brought electricity to villages all over Egypt. It also stored enough water to help the country through the dry years of the 1980s. But the rich mud no longer reaches the fields, so farmers need more fertiliser, and the coast of the Delta is being washed away.',
+        'Lake Nasser, about 500 kilometres long, drowned Lower Nubia. Well over 100,000 Nubians in Egypt and Sudan had to leave their homes. More than 20 temples and monuments were moved before the water came.'
       ],
       religious: null,
       highlights: ['View over Lake Nasser', 'Soviet–Egyptian friendship monument', 'Power station from above'],
@@ -1978,7 +2047,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [24.0769, 32.8955], wiki: 'https://en.wikipedia.org/wiki/Unfinished_obelisk',
       tagline: 'The biggest obelisk never made.',
       overview: ['In an old granite quarry lies an obelisk about 42 metres long, still joined to the rock. You can see the tool marks of the workers and understand how they cut hard stone with balls of even harder rock.'],
-      history: ['It was probably ordered by Hatshepsut in the 15th century BC. Finished, it would have weighed nearly 1,200 tonnes, more than any other. Cracks appeared, and the workers walked away.'],
+      history: [
+        'The granite of Aswan was used for statues, coffins and obelisks all over Egypt, and later in Rome. This block was probably ordered by Hatshepsut in the 15th century BC. It is about 42 metres long. Finished, it would have weighed nearly 1,200 tonnes, more than any other obelisk.',
+        'The workers had no iron tools. They pounded the granite with balls of dolerite, a harder stone, and crushed it to powder little by little. Lines of red paint still show how far each man had to go in a day. Then cracks appeared. They tried to cut a smaller obelisk from the block, and in the end they walked away.',
+        'Their bad luck is our good luck, because the quarry shows step by step how obelisks were made. The English engineer Reginald Engelbach cleared it in 1922 and tried the old method himself. Later digs found drawings of ostriches and dolphins left by the workers and traces of a canal that may have led to the Nile.'
+      ],
       religious: null,
       highlights: ['Obelisk still in the rock', 'Ancient tool marks', 'Path around the quarry'],
       hours: { summary: 'Daily 7:00 – 15:00 or 16:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -1994,7 +2067,12 @@ TG.registerCountry('egypt', 'en', {
       coords: [24.0794, 32.888], wiki: 'https://en.wikipedia.org/wiki/Nubian_Museum',
       tagline: 'The story of a land under the lake.',
       overview: ['The best museum in Aswan follows Nubia from prehistory to the villages of the last century, with statues, jewellery and full-size scenes of daily life. The garden has rock art, a cave and a small stream.'],
-      history: ['It opened in November 1997 as part of the great UNESCO campaign for Nubia. The Egyptian architect Mahmoud el-Hakim designed it, and it won an Aga Khan Award for Architecture in 2001.'],
+      history: [
+        'Nubia is the land along the Nile south of Aswan. It had its own great kingdoms, and in the 8th century BC its kings ruled all of Egypt as the 25th dynasty. In the 1960s the High Dam put most of Lower Nubia under water.',
+        'From 1960 UNESCO led the largest rescue of monuments the world had seen. Teams from dozens of countries dug and moved temples before the lake filled. Thousands of objects from those digs needed a home, and the Nubian people wanted a place that told their story.',
+        'The Egyptian architect Mahmoud el-Hakim, who also designed the Luxor Museum, drew a building of local stone that seems to grow out of the hill. It opened in November 1997 and won an Aga Khan Award for Architecture in 2001.',
+        'Inside, the story runs from rock drawings through the Kushite kings and Christian Nubia to the villages that were lost. Scenes of daily life show a wedding, a school and the mud houses many older visitors still remember.'
+      ],
       religious: null,
       highlights: ['Statue of Ramses II', 'Silver horse armour from Ballana', 'Scenes of Nubian village life', 'Garden'],
       hours: { summary: 'Daily 9:00 – 16:00; evening hours in some seasons', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2011,8 +2089,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Nubian lanes and the oldest town of Aswan.',
       overview: ['Right across from the city, this island has two quiet Nubian villages with painted houses and gardens. At its southern end are the ruins of a town that was lived in for thousands of years, with temples and two Nile measuring stairs.'],
       history: [
-        'This was the frontier of ancient Egypt and the home of Khnum, god of the cataract. A Jewish community with its own temple lived here in the 5th century BC, and their papyrus letters have survived.',
-        'German and Swiss archaeologists have worked on the island since 1969.'
+        'This was the southern frontier of ancient Egypt, called Abu, a word that means both elephant and ivory. Goods from Africa passed through its market. People have lived here for more than 5,000 years.',
+        'The Egyptians thought that the flood of the Nile began in caves near the island. Its lord was Khnum, the ram-headed god of the cataract, and the goddess Satet stood beside him. The stairs of the Nilometer were used to read the height of the river, and the yearly tax depended on it.',
+        'In the 5th century BC, when Persia ruled Egypt, a community of Jewish soldiers lived here with their families and had their own temple. Their letters and contracts on papyrus have survived. They tell of marriages, houses and a quarrel in which the temple was destroyed in 410 BC.',
+        'Muhammad Ali\'s builders broke up temples here in 1822 for their stone. German and Swiss archaeologists have worked on the island since 1969 and have rebuilt some of the shrines. Two Nubian villages lie between the ruins and the gardens.'
       ],
       religious: null,
       highlights: ['Ruins of ancient Abu', 'Nilometer', 'Nubian villages of Siou and Koti'],
@@ -2030,8 +2110,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A whole island of palms and flowers.',
       overview: ['Paths lined with royal palms cross a small oval island full of trees from Africa, Asia and South America. Birds are everywhere, and feluccas pass on both sides.'],
       history: [
-        'The island was given to Lord Kitchener when he commanded the Egyptian army in the 1890s. He loved plants and had them sent from around the world.',
-        'It later passed to the Egyptian government and is still used for plant research.'
+        'The island was once farmed by Nubian families. In the 1890s it was given to Horatio Kitchener, the British officer who commanded the Egyptian army in the war in Sudan. Many people still call it Kitchener\'s Island.',
+        'Kitchener loved flowers and had plants sent from India, the Far East and other parts of Africa. He had paths laid out in straight lines and palms planted along them. He died at sea in 1916, when his ship hit a mine in the First World War.',
+        'The garden later passed to the Egyptian government, which made it a research station. Scientists tested here which trees from hot countries would grow in Egypt, both for wood and for fruit. It is still used for plant research and is open to visitors every day.'
       ],
       religious: null,
       highlights: ['Avenue of royal palms', 'Tropical trees', 'Felucca ride around the island'],
@@ -2049,8 +2130,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Explorers\' tombs high above the Nile.',
       overview: ['Steep stone ramps climb the sandy hill on the west bank to the tombs of ancient governors and explorers. The view over the river and the islands is as good as the tombs, and the hill is lit at night.'],
       history: [
-        'The tombs date mostly from the late Old Kingdom and the Middle Kingdom, about 2300 to 1800 BC.',
-        'On the front of his tomb the official Harkhuf tells of four journeys into Africa and copies a letter from the child king Pepi II, who was excited about a dancing pygmy Harkhuf was bringing home.'
+        'The governors of Aswan guarded Egypt\'s southern gate and led trade journeys into Africa. They were buried high in this cliff, facing their island across the water, mostly from about 2300 to 1800 BC. Long ramps were cut so that the coffins could be pulled up from the river.',
+        'On the front of his tomb the official Harkhuf tells of four journeys to a land called Yam. He came back with 300 donkeys carrying incense, ebony, leopard skins and ivory. He also copied a letter from the child king Pepi II, who was excited about a dancing pygmy Harkhuf was bringing home and told him to guard him day and night.',
+        'Sarenput II, a governor about 1900 BC, has one of the most beautiful tombs, with fresh colours and statues in niches along the corridor. Later monks built a monastery on the slope. The dome on the hilltop, Qubbet el-Hawa, belongs to the tomb of a Muslim holy man and gives the hill its name.',
+        'The tombs became known to scholars after clearing began in 1885 and 1886. Spanish, German and Egyptian teams still find new burials here.'
       ],
       religious: null,
       highlights: ['Tomb of Harkhuf', 'Tomb of Sarenput II', 'Domed shrine on the hilltop'],
@@ -2068,8 +2151,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A fortress of monks in the sand.',
       overview: ['High walls of stone and mud brick rise from empty dunes. Inside you can trace the church, the bakery, the stables and the cells where hundreds of monks slept on stone benches.'],
       history: [
-        'The monastery was founded around the 7th century and rebuilt in the 10th. It was first dedicated to Anba Hadra, a local bishop.',
-        'It was abandoned around the 13th century, when water was short and attacks were common. It is one of the largest old monasteries left in Egypt.'
+        'The monastery was founded around the 7th century and rebuilt in the 10th. Its real name is that of Anba Hadra, a bishop of Aswan in the 4th century. The story says that on the day after his wedding he met a funeral, thought about how short life is, and went into the desert to live as a monk. The name Simeon was given to the place much later.',
+        'It was built like a fortress, with walls about 10 metres high and towers, because raiders came from the desert. On the lower level stood the church, with paintings that can still be seen in part. Above were the cells, the dining hall, ovens, and presses for wine and oil. Hundreds of monks and pilgrims could stay here.',
+        'Muslims on their way to Mecca later rested here too, and some left writings on the walls. The monastery is said to have been damaged in 1173, when troops of Saladin fought Christian Nubians in the area. By the end of the 13th century, short of water and often attacked, it was empty. It is one of the largest old monasteries left in Egypt.'
       ],
       religious: null,
       highlights: ['Remains of painted walls', 'Monks\' cells', 'Desert view'],
@@ -2087,8 +2171,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A rescued temple with an island to itself.',
       overview: ['One of the largest temples of Nubia stands by the lake just south of the High Dam, and few people come. Around it are smaller rescued monuments, among them the elegant Kiosk of Qertassi and the rock temple of Beit el-Wali.'],
       history: [
-        'The temple was built under the Roman emperor Augustus for the Nubian god Mandulis. It first stood about 50 km further south.',
-        'German engineers moved it in about 13,000 blocks between 1961 and 1963. Egypt thanked them with one of its gates, which is now in Berlin.'
+        'The temple was built mainly under the Roman emperor Augustus, around 30 BC, for Mandulis, a sun god of the Nubians. By honouring a local god the Romans hoped to keep peace on their southern border. It was never quite finished, and some walls still have only outlines.',
+        'In the 5th century the Nubian king Silko had an inscription in Greek cut here. He boasts that he defeated his enemies, the Blemmyes, and made them swear by their gods. Later the temple became a church.',
+        'It first stood about 50 kilometres further south. When the High Dam was planned, German engineers took it apart in about 13,000 blocks between 1961 and 1963 and rebuilt it on this island. Inside the walls they found blocks of an older gate. Egypt gave that gate to Germany as thanks, and it is now in Berlin.',
+        'Other rescued buildings stand near it. The small temple of Beit el-Wali was cut in the rock for Ramses II and shows his wars in Nubia and Syria. The graceful kiosk of Qertassi has columns with the face of Hathor.'
       ],
       religious: null,
       highlights: ['Temple of Mandulis', 'Kiosk of Qertassi', 'Beit el-Wali with scenes of Ramses II'],
@@ -2106,8 +2192,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Blue houses, hibiscus tea and a slow river.',
       overview: ['Houses painted in blue, orange and white line the west bank above the old dam. Families serve tea and bread, sell spices and crafts, and run small guesthouses with Nile views.'],
       history: [
-        'Nubian families have lived here for more than a century, and some arrived when the first Aswan dam flooded their villages.',
-        'The village turned to tourism in the last decades and is now one of the best-known places to meet Nubian culture, with its own language and music.'
+        'Nubians have lived along the Nile between Aswan and Sudan for thousands of years, with languages of their own. The first Aswan dam of 1902 began to flood their fields, and each time it was raised, in 1912 and 1933, more villages went under. Some families moved north and settled near Aswan, on this bank too.',
+        'The High Dam brought the greatest loss. In 1963 and 1964 about 50,000 Egyptian Nubians were moved to new villages near Kom Ombo, far from the river. Gharb Soheil lies north of the High Dam and was not flooded by the new lake, so people here could stay beside the water.',
+        'The old Nubian house was made of mud with a vaulted roof and a large courtyard, and the women decorated its walls. Visitors began to come for the houses, the food and the music. From the 1990s and 2000s tourism became the main work of the village, and many homes are now guesthouses, cafés and shops.'
       ],
       religious: null,
       highlights: ['Painted houses', 'Boat ride past the islands', 'Spice and craft stalls', 'Nubian food'],
@@ -2124,7 +2211,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [24.093, 32.9],
       tagline: 'Hibiscus, peanuts and Nubian baskets.',
       overview: ['The long market street behind the Corniche is calmer and friendlier than most. It smells of spice and roasted peanuts, and the dried hibiscus flowers for karkadeh tea are the best in the country.'],
-      history: ['Aswan has been a trading town since ancient times, when ivory, gold and incense arrived from the south. Camel caravans from Sudan once ended their journey here.'],
+      history: [
+        'Aswan has been a trading town since ancient times. Its old Egyptian name, Swenett, is often explained as market or trade. Ivory, gold, ebony, incense and animal skins arrived from the south and were loaded on to boats below the cataract, where the river becomes easy to sail.',
+        'In the Islamic centuries the town was a stop for pilgrims on the way to the Red Sea port of Aydhab and on to Mecca. Camel caravans from Sudan ended their journey in this area as well. Camels still come north today, but they are sold at Daraw, near Kom Ombo.',
+        'The railway reached Aswan in 1898, and the first grand hotels brought winter guests from Europe. The market street near the station grew with them. It still serves the people of the town as much as its visitors, with spices, hibiscus flowers for karkadeh tea, peanuts and Nubian baskets.'
+      ],
       religious: null,
       highlights: ['Hibiscus and spices', 'Nubian caps and baskets', 'Evening atmosphere'],
       hours: { summary: 'Daily from about 9:00 until late evening', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2141,8 +2232,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Ancient walls 11 metres thick.',
       overview: ['Massive mud-brick walls enclose the remains of one of the oldest towns in Egypt. In the cliff behind, painted tombs tell of soldiers and officials, and there is hardly ever another visitor.'],
       history: [
-        'This was Nekheb, home of the vulture goddess Nekhbet, who protected Upper Egypt.',
-        'In the tomb of Ahmose, son of Ebana, a naval officer describes how he fought to drive the Hyksos out of Egypt about 1550 BC.'
+        'This was Nekheb, one of the oldest towns in Egypt and home of the vulture goddess Nekhbet, who protected Upper Egypt. With the cobra of the north she was worn on the front of the royal crown. Across the river lay Nekhen, the city of the earliest kings.',
+        'The huge mud-brick wall, in places more than 11 metres thick, was probably built in the 4th century BC, when Egypt feared an attack by the Persians. Inside it stood the temples of Nekhbet and of Thoth.',
+        'In the hillside are the tombs of local leaders. Ahmose, son of Ebana, was a naval officer who tells how he fought to drive the Hyksos out of Egypt about 1550 BC and was given gold for his courage. His is one of the few eyewitness reports of that war. The tomb of Paheri has charming scenes of farm work and a feast.',
+        'Belgian archaeologists have worked at El-Kab since 1937. In the desert valley behind the town they study rock drawings and early writing from the time when hieroglyphs were just beginning.'
       ],
       religious: null,
       highlights: ['Huge town walls', 'Tomb of Paheri', 'Tomb of Ahmose, son of Ebana'],
@@ -2160,8 +2253,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The quarry that built the temples.',
       overview: ['The Nile is at its narrowest here, squeezed between sandstone cliffs. Cathedral-like quarries, chapels and carved stelae line the banks, and small sailing boats stop where big cruise ships pass by.'],
       history: [
-        'Much of the sandstone of Karnak, Luxor and Edfu was cut here over about 1,500 years. Rulers such as Horemheb and Ramses II left shrines to the river.',
-        'A Swedish team has found new tombs and workshops here since 2012.'
+        'Here the cliffs come close to the river, and the sandstone is fine and even. For about 1,500 years, from the 18th dynasty to the Romans, blocks were cut here and loaded straight on to boats. Much of Karnak, Luxor Temple and Edfu came from these walls. One text speaks of 3,000 men sent here by Ramses III.',
+        'The narrow river was also holy. People believed that the flood gathered its strength here, and kings left hymns and offerings to Hapi, the god of the Nile. Horemheb cut a rock temple, the Speos, in the 14th century BC. High officials had small shrines made close to the water.',
+        'A Swedish team from Lund University led by Maria Nilsson and John Ward has worked here since 2012. They found the remains of a lost temple, many tombs and the burials of children. So this was not only a place of work. Families lived here beside the quarries about 3,400 years ago.'
       ],
       religious: null,
       highlights: ['Rock temple of Horemheb', 'Ancient quarries', 'Nile shrines'],
