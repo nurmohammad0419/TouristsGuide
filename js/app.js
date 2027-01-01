@@ -50,7 +50,7 @@
   function loadScript(src) {
     return new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = src + '?v=202701011900'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
+      s.src = src + '?v=202701012000'; s.onload = () => resolve(true); s.onerror = () => resolve(false);
       document.head.appendChild(s);
     });
   }
@@ -347,6 +347,14 @@
         const c = cards.find((x) => x.dataset.district === restore.district);
         if (c) c._open(true);
       }
+      // Arriving from a governorate name on the country page: open its spots.
+      const wanted = pendingDistrict || (!restore && location.hash.slice(1));
+      const target = wanted && cards.find((x) => x.id === wanted);
+      if (target) {
+        target._open(true);
+        target.parentElement.classList.add('in');
+        target.scrollIntoView({ behavior: 'instant', block: 'start' });
+      }
     }
     // Large provinces render only the first page of spots server-side (see
     // PROVINCE_SPOT_PAGE in render.js) to keep the initial HTML small enough
@@ -370,6 +378,7 @@
       });
       if (restore && restore.more) moreBtn.click();
     }
+    pendingDistrict = null;
   }
 
   /* ---------------- SPOT ---------------- */
@@ -846,6 +855,7 @@
     route();
   }
   let pendingJump = null;
+  let pendingDistrict = null; // anchor of the governorate to open on the next province page
   document.addEventListener('click', (e) => {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const bm = e.target.closest('[data-bookmark]');
@@ -871,6 +881,7 @@
       }
       if (a && a.target !== '_blank' && !a.hasAttribute('download') && a.origin === location.origin && !/^#/.test(a.getAttribute('href'))) {
         e.preventDefault();
+        pendingDistrict = a.hash.startsWith('#d-') ? a.hash.slice(1) : null;
         navigateTo(a.pathname + a.search, !!a.closest('.crumbs'));
         document.body.classList.remove('menu-open');
       }
@@ -978,7 +989,7 @@
     if (!s._lite) return;
     try {
       const lang = store.countries[cid + ':' + dataLang(cid)] ? dataLang(cid) : 'en';
-      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202701011900`);
+      const res = await fetch(`/data/${cid}/${lang}/spots/${encodeURIComponent(s.id)}.json?v=202701012000`);
       if (!res.ok) throw new Error(res.status);
       Object.assign(s, await res.json());
     } catch (_) {

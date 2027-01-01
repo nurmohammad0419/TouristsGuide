@@ -166,6 +166,8 @@
       .replace(/\b(al|ad|adh|az|as|ar)[-\s]/g, '')
       .replace(/[ً-ٟ'’]/g, '');
   }
+  // Anchor of a district card on its province page (always from the English name).
+  const districtAnchor = (en) => 'd-' + String(en).replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   // Translated data keeps the English names in r.en and s.cityEn: matching always
   // uses English, and only the name that is shown (and its note) is translated.
   // A place that matches no name goes into one last group, so none is left out.
@@ -192,7 +194,7 @@
       const matches = cities.filter((c) => c.norms.some((n) => fits(n, key)));
       matches.forEach((m) => placed.add(m.s));
       const history = r.districtNotes && (r.districtNotes[name] || r.districtNotes[key]);
-      return { name: label[name], isCapital: name === E.capital, isArea: areas.has(key), count: matches.length, spots: matches.map((m) => m.s), history };
+      return { name: label[name], anchor: districtAnchor(name), isCapital: name === E.capital, isArea: areas.has(key), count: matches.length, spots: matches.map((m) => m.s), history };
     }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
     const rest = spots.filter((s) => !placed.has(s));
     if (rest.length) list.push({ name: otherName || 'Other places', isOther: true, count: rest.length, spots: rest });
@@ -538,7 +540,17 @@
             <div><b>${data.spots.length}</b><span>${t('nav.spots')}</span></div>
           </div>
           <div class="region-grid">
-            ${data.regions.map((r, i) => { const rd = disputedMap(data, r.id); return `
+            ${data.regions.map((r, i) => {
+              const rd = disputedMap(data, r.id);
+              // A name with spots opens its list on the province page; the rest stay plain text.
+              const byAnchor = new Map(provinceDistricts(data, r).map((d) => [d.anchor, d]));
+              const E = r.en || r;
+              const chip = (en, cls, title, body) => {
+                const d = byAnchor.get(districtAnchor(en));
+                const at = `class="chip${cls}"${title ? ` title="${title}"` : ''}`;
+                return d && d.count ? `<a ${at} href="${url.province(cid, r.id)}#${d.anchor}">${body} <small>${d.count}</small></a>` : `<span ${at}>${body}</span>`;
+              };
+              return `
               <article class="region reveal" style="--d:${(i % 6) * 50}ms">
                 <header>
                   <span class="region__num">${String(i + 1).padStart(2, '0')}</span>
@@ -552,9 +564,9 @@
                   <div><dt>${esc(units)}</dt><dd>${r.governorates.length}${rd.size ? ` <small>(${t('country.nDisputed', { n: rd.size })})</small>` : ''}</dd></div>
                 </dl>
                 <details class="region__govs"><summary>${t('country.seeGovernorates', { units: esc(units.toLowerCase()) })} (${r.governorates.length})</summary>
-                  <div class="chips"><span class="chip chip--capital" title="${t('country.regionalCapital')}">★ ${esc(r.capital)}</span>${r.governorates.map((g) => (rd.has(g)
-                    ? `<span class="chip chip--disputed" title="${esc(t('common.disputed') + ': ' + rd.get(g))}">${esc(g)} <em>${t('common.disputed')}</em></span>`
-                    : `<span class="chip">${esc(g)}</span>`)).join('')}</div>
+                  <div class="chips">${chip(E.capital, ' chip--capital', t('country.regionalCapital'), `★ ${esc(r.capital)}`)}${r.governorates.map((g, k) => (rd.has(g)
+                    ? chip(E.governorates[k], ' chip--disputed', esc(t('common.disputed') + ': ' + rd.get(g)), `${esc(g)} <em>${t('common.disputed')}</em>`)
+                    : chip(E.governorates[k], '', '', esc(g)))).join('')}</div>
                 </details>
                 <a class="region__spots" href="${url.province(cid, r.id)}">${t('country.inThisProvince', { n: countBy(r.id), region: rlabLower(data) })} ${icon.arrow}</a>
               </article>`; }).join('')}
@@ -646,7 +658,7 @@
             <p class="section__sub">${t('province.districtsSub')}</p>
           </div>
           <div class="district-grid reveal">
-            ${districts.map((d) => `<div class="district-card${d.count ? ' district-card--active district-card--clickable' : ''}"${d.count ? ` role="button" tabindex="0" data-district="${esc(d.name)}"` : ''}>
+            ${districts.map((d) => `<div class="district-card${d.count ? ' district-card--active district-card--clickable' : ''}"${d.count ? ` role="button" tabindex="0" data-district="${esc(d.name)}"` : ''}${d.anchor ? ` id="${d.anchor}"` : ''}>
               <div class="district-card__head">
                 <b>${esc(d.name)}</b>
                 ${d.isCapital ? `<span class="chip chip--capital" title="${t('province.districtCapital')}">★</span>` : ''}

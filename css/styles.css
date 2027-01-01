@@ -280,6 +280,12 @@ svg { flex-shrink: 0; }
 .region__stats div { padding: 10px 12px; border-radius: 10px; background: var(--bg-2); }
 .region__stats dt { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 .region__stats dd { margin: 0; font-weight: 600; font-size: .92rem; }
+.region__govs a.chip { padding: 8px 14px; text-decoration: none; }
+.region__govs a.chip:not(.chip--capital):not(.chip--disputed) { border-color: var(--accent); color: var(--text); }
+.region__govs a.chip:hover, .region__govs a.chip:focus-visible { text-decoration: underline; }
+.region__govs a.chip small { opacity: .75; }
+.region__govs span.chip { padding: 8px 14px; }
+.district-card[id] { scroll-margin-top: 90px; }
 .region__govs summary { cursor: pointer; font-weight: 600; font-size: .9rem; color: var(--accent); list-style: none; }
 .region__govs summary::-webkit-details-marker { display: none; }
 .region__govs summary::before { content: '＋ '; }
