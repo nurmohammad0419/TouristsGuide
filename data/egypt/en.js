@@ -134,8 +134,10 @@ TG.registerCountry('egypt', 'en', {
         'Look for the Narmer Palette, the statue of King Khafre with a falcon behind his head, and the gold of the royal tombs of Tanis.'
       ],
       history: [
-        'Egypt\'s antiquities were shown in several places in Cairo before this building was made for them. The French architect Marcel Dourgnon designed it, and it opened in November 1902.',
-        'In April 2021, 22 royal mummies were carried through the city in a televised parade to their new home in Fustat. The last of Tutankhamun\'s objects left in October 2025 for the new museum at Giza.'
+        'In the early 19th century many of Egypt\'s antiquities were sold or taken abroad. The French scholar Auguste Mariette wanted to keep them in the country. With the support of the rulers of Egypt he started a museum at Boulaq, beside the Nile, and it opened in 1863.',
+        'A Nile flood damaged the Boulaq museum in 1878, and some pieces were lost. The collection moved to a palace in Giza in 1891, but a safe and permanent building was still needed.',
+        'The French architect Marcel Dourgnon designed the pink building on what is now Tahrir Square. The first stone was laid in 1897, and the museum opened in November 1902. Mariette did not live to see it, but he is buried in a stone tomb in the garden.',
+        'For most of the 20th century the museum was famous above all for the treasures of Tutankhamun. In April 2021, 22 royal mummies were carried through the city in a televised parade to their new home in Fustat. The last of Tutankhamun\'s objects left in October 2025 for the new museum at Giza. The old halls are now being arranged again around their many other masterpieces.'
       ],
       religious: null,
       highlights: ['Narmer Palette', 'Diorite statue of King Khafre', 'Treasures of Tanis', 'Amarna room'],
@@ -156,8 +158,10 @@ TG.registerCountry('egypt', 'en', {
         'Among them are Ramses II, Seti I and Queen Hatshepsut. The building looks over a small lake near the oldest part of Cairo.'
       ],
       history: [
-        'The idea goes back to a UNESCO campaign of the 1980s. The museum opened in part in 2017.',
-        'It opened fully in April 2021, when the Pharaohs\' Golden Parade brought 22 mummies, 18 kings and 4 queens, from Tahrir Square. Twenty of them are on show.'
+        'The idea for a museum about all of Egyptian history goes back to a UNESCO campaign that began in 1982. The same campaign led to the Nubian Museum in Aswan. The Egyptian architect El-Ghazzali Kosseiba won the competition to design the building in 1984.',
+        'It took many years to find the right place. In the end the site chosen was in Fustat, the first Muslim capital of Egypt, founded in 641. Archaeologists dug there first, and the foundation stone was laid in 2002. The museum opened in part in 2017.',
+        'The royal mummies have a long story of their own. Around 3,000 years ago priests in Thebes moved the bodies of famous kings out of their robbed tombs and hid them together. One hiding place, near Deir el-Bahari, became known to scholars in 1881. Another was found in the Valley of the Kings in 1898.',
+        'On 3 April 2021 the Pharaohs\' Golden Parade brought 22 mummies, 18 kings and 4 queens, from Tahrir Square to Fustat in specially made vehicles. The museum then opened fully. Twenty of the mummies are on show, and visitors are asked to be silent and not to take photos there.'
       ],
       religious: null,
       highlights: ['Royal Mummies Hall', 'Main hall from prehistory to modern times', 'Textile museum', 'View over the lake of Ain El Sira'],
@@ -178,8 +182,10 @@ TG.registerCountry('egypt', 'en', {
         'The Mosque of Muhammad Ali, with its tall thin minarets and lamp-lit dome, is the landmark of the skyline. The older Mosque of al-Nasir Muhammad next to it is quieter and just as fine.'
       ],
       history: [
-        'Saladin began the fortress in 1176 to defend Cairo against the Crusaders. Later sultans enlarged it, and al-Nasir Muhammad built his mosque here in the early 14th century.',
-        'In 1811 Muhammad Ali invited the Mamluk leaders to a ceremony here and had them killed on the way out, which ended their power. He built the great Ottoman-style mosque between 1830 and 1848 and is buried in it. Rulers lived in the citadel until Abdeen Palace replaced it in 1874.'
+        'Saladin began the fortress in 1176 to defend Cairo against the Crusaders. He chose a rocky hill below the Mokattam cliffs. Water came from a spiral well about 85 metres deep, cut through solid rock. Saladin spent most of his reign at war and hardly lived here. His nephew al-Kamil was the first ruler to make it his home.',
+        'The Mamluk sultans filled the hill with palaces. Al-Nasir Muhammad built his mosque here in 1318 and rebuilt it in 1335. After the Ottomans took Egypt in 1517, their governors and soldiers lived inside the walls. The small mosque of Suleiman Pasha, from 1528, was the first in Egypt in the Ottoman style.',
+        'In 1811 Muhammad Ali invited the Mamluk leaders to a ceremony here and had them killed on the way out, which ended their power. He pulled down many old palaces and built the great mosque with the tall minarets between 1830 and 1848. He is buried in it. The clock in its courtyard was a gift from France.',
+        'Rulers lived in the citadel until Abdeen Palace replaced it in 1874. British troops used it from 1882 to 1946, and then the Egyptian army. Most of it has been open to visitors since the 1980s.'
       ],
       religious: ['The mosques inside the walls are open to visitors of every faith. Muslims can pray there.'],
       highlights: ['Mosque of Muhammad Ali', 'Mosque of al-Nasir Muhammad', 'Terrace view over Cairo', 'Military and police museums'],
@@ -200,8 +206,10 @@ TG.registerCountry('egypt', 'en', {
         'Stop for mint tea at El Fishawy, a café that says it has been open day and night for more than two hundred years.'
       ],
       history: [
-        'The Mamluk emir Jaharkas al-Khalili built a large inn for merchants here in 1382, on the site of the burial ground of the Fatimid caliphs. The market took his name.',
-        'Sultan al-Ghuri rebuilt much of it in the early 16th century, and some of his gateways still stand. The novelist Naguib Mahfouz, who won the Nobel Prize in 1988, grew up nearby and set several books in these lanes.'
+        'The caliphs of Fatimid Cairo were buried here, beside their great palace. In 1382 the Mamluk emir Jaharkas al-Khalili cleared the burial ground and built a large inn for merchants. Traders slept upstairs, and their goods and animals stayed around the courtyard below. The market took his name.',
+        'Cairo was then one of the great trading cities of the world. Spices, silk, precious stones and carpets passed through on the way between Asia and Europe. Sultan al-Ghuri rebuilt much of the market in the early 16th century, and some of his tall gateways still stand.',
+        'Under Ottoman rule many Turkish merchants had shops here, and each craft kept to its own lane. That order has faded, but gold, copper and spices still have their own streets. European travellers of the 19th century wrote about the market and painted it, and it became a sight that every visitor wanted to see.',
+        'The novelist Naguib Mahfouz, who won the Nobel Prize in 1988, was born nearby and set several books in these lanes. He was often seen at El Fishawy café.'
       ],
       religious: null,
       highlights: ['Old gateways of Sultan al-Ghuri', 'El Fishawy café', 'Lamps, copper and silver', 'Al-Hussein Square'],
@@ -222,8 +230,10 @@ TG.registerCountry('egypt', 'en', {
         'Five minarets from different centuries rise over the walls, so the building is a short history of Cairo\'s architecture.'
       ],
       history: [
-        'The Fatimid general Jawhar al-Siqilli began the mosque in 970, soon after he founded Cairo, and the first prayers were held in 972. Teaching began within a few years.',
-        'Saladin ended its Shia teaching in the 12th century, and the Mamluks revived it as a Sunni school. In 1961 it became a modern university with many faculties, while the mosque kept its study circles.'
+        'The Fatimid general Jawhar al-Siqilli began the mosque in 970, soon after he founded Cairo. The first prayers were held in 972. The name is usually linked to Fatima al-Zahra, daughter of the Prophet Muhammad (peace be upon him), from whom the Fatimids said they came.',
+        'Teaching began within a few years, so al-Azhar is one of the oldest places of higher learning in the world that is still active. Saladin ended its Shia teaching in the 12th century, and for a time Friday prayers were not held here. The Mamluk sultans revived it as a Sunni school in the 13th century, and students came from many countries.',
+        'Rulers added to the building for centuries. Two of its minarets are from sultans Qaitbay and al-Ghuri, and the emir Abd al-Rahman Katkhuda enlarged it greatly in the 18th century. In October 1798 the people of Cairo rose against the French army, and Napoleon\'s guns fired on the mosque from the citadel.',
+        'In 1961 al-Azhar became a modern university with faculties such as medicine and engineering, and women were admitted. The mosque kept its study circles. A large restoration, paid for by Saudi Arabia, was finished in 2018.'
       ],
       religious: ['A working mosque for the five daily prayers and the Friday prayer, with study circles open to worshippers.'],
       highlights: ['White marble courtyard', 'Double minaret of Sultan al-Ghuri', 'Old prayer hall with its forest of columns'],
@@ -244,8 +254,10 @@ TG.registerCountry('egypt', 'en', {
         'The northern half is paved and mostly free of cars. At night the stone fronts are lit, and families come out to walk.'
       ],
       history: [
-        'The street was laid out when Cairo was founded in 969 and is named after the Fatimid caliph al-Mu\'izz. Two palaces once faced each other here, and the open space between them gave the area its name, Bayn al-Qasrayn.',
-        'Historic Cairo became a UNESCO World Heritage Site in 1979. A long restoration turned the northern part into an open-air museum about 2010.'
+        'The street was laid out when the Fatimids founded Cairo in 969. It is named after their caliph al-Mu\'izz, who came from Tunisia to live in the new city. At first ordinary people could not live inside the walls, which held the palaces, the army and the court.',
+        'Two palaces once faced each other here, and the open space between them gave the area its name, Bayn al-Qasrayn, which means between the two palaces. The small al-Aqmar Mosque of 1125 is one of the few buildings left from that time. Its carved stone front was something new in Cairo.',
+        'After Saladin opened the city to everyone, the street became its main market. The Mamluk sultans wanted to be seen here, so Qalawun, al-Nasir Muhammad and Barquq built their schools and tombs side by side on the land of the old palaces. Ottoman rulers and rich merchants added fountains where anyone could drink, with schoolrooms above them.',
+        'Historic Cairo became a UNESCO World Heritage Site in 1979. A long restoration turned the northern part of the street into an open-air museum about 2010.'
       ],
       religious: null,
       highlights: ['Bab al-Futuh and Bab al-Nasr gates', 'Al-Aqmar Mosque with its carved front', 'Sabil-Kuttab of Katkhuda', 'Evening lights'],
@@ -263,8 +275,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A hospital, a school and one of the most beautiful tombs in Islam.',
       overview: ['Three buildings in one stand on al-Muizz Street: a school, a tomb and what is left of a great hospital. The tomb chamber is the reason to come, with its coloured marble, carved stucco, gilded ceiling and soft light through stained glass.'],
       history: [
-        'Sultan al-Mansur Qalawun had the whole complex built in only about thirteen months in 1284 and 1285. He was a former slave soldier who rose to rule Egypt and Syria.',
-        'The hospital treated rich and poor without charge, and medical care went on at this place for centuries. An eye hospital still works on the site.'
+        'Al-Mansur Qalawun was brought to Egypt as a slave soldier and rose to rule Egypt and Syria. Before he was sultan he fell ill in Damascus and was treated in its famous hospital. The historian al-Maqrizi says that he promised to build one like it if God gave him the throne.',
+        'He kept the promise in 1284 and 1285. The whole complex, on the site of a Fatimid palace, took only about thirteen months. Al-Maqrizi also tells of its dark side: builders, passers-by and Mongol prisoners were forced to work on it.',
+        'The hospital treated rich and poor, men and women, without charge. Medical care went on at this place for centuries, and an eye hospital still works on the site. Qalawun died in 1290 and was buried in the tomb chamber, where his son al-Nasir Muhammad was later laid beside him.',
+        'An earthquake in 1302 damaged the minaret, and al-Nasir Muhammad repaired it. His own school next door has an unusual doorway. It is a Gothic church portal, brought from Acre after the Mamluks took that city from the Crusaders in 1291.'
       ],
       religious: null,
       highlights: ['Tomb chamber of Sultan Qalawun', 'Marble and mother-of-pearl walls', 'Minaret decorated with stucco lace'],
@@ -282,8 +296,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A huge, bright courtyard beside the northern gates.',
       overview: ['The second largest Fatimid mosque in Cairo has a wide courtyard of polished marble and two strange, tower-like minarets. It is peaceful, and children often play on the cool floor in the evening.'],
       history: [
-        'Caliph al-Aziz began the mosque in 990, and his son al-Hakim finished it in 1013. An earthquake in 1303 damaged the minarets, and they were strengthened with the heavy bases you see today.',
-        'Over the centuries the building served as a prison, a stable, a French fort and a store. The Dawoodi Bohra community, who trace their faith to the Fatimids, rebuilt it about 1980. After more restoration it reopened in February 2023.'
+        'Caliph al-Aziz began the mosque in 990, and his son al-Hakim finished it in 1013. It stood outside the first city wall. When the vizier Badr al-Jamali built the stronger wall that you see today, in 1087, the mosque was taken inside it, next to the gate Bab al-Futuh.',
+        'Al-Hakim is one of the most debated figures in Egyptian history. He came to the throne at the age of 11 and was known for sudden and harsh orders. One night in 1021 he rode out to the Mokattam hills and was never seen again.',
+        'An earthquake in 1303 broke the tops of the minarets, and they were given new ones soon after. The heavy stone bases around them are older and hide the first towers inside.',
+        'Over the centuries the building served as a prison, a stable, a French fort and a store, and for a time it held the first museum of Islamic art in Cairo. By the 20th century much of it was in ruins. The Dawoodi Bohra community, who trace their faith to the Fatimids, rebuilt it about 1980. After more restoration it reopened in February 2023.'
       ],
       religious: ['A working mosque, important to the Bohra community.'],
       highlights: ['Marble courtyard', 'Monumental entrance', 'Minarets inside stone towers'],
@@ -301,8 +317,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'How a rich Cairo family lived, courtyard and all.',
       overview: ['This merchant\'s house is the best place to see domestic life in Ottoman Cairo. Rooms open onto a garden courtyard, and wooden mashrabiya screens let the breeze in while keeping the family out of sight.'],
       history: [
-        'The oldest part was built in 1648 by Abd al-Wahhab al-Tablawi, and a second part was added in 1796. It is named after Sheikh al-Suhaymi, a scholar of al-Azhar who was its last private owner.',
-        'The house was restored in the 1990s with help from the Arab Fund for Economic and Social Development.'
+        'The oldest part was built in 1648 by Sheikh Abd al-Wahhab al-Tablawi. A second part was added in 1796 by Ismail Shalabi, who joined the two into one large house. That was only two years before Napoleon\'s army arrived in Cairo.',
+        'It is named after Sheikh Muhammad Amin al-Suhaymi, a scholar of al-Azhar, who was among its last private owners. The family sold it to the state in the early 1930s.',
+        'The plan shows how rich families lived. Male guests were received on the ground floor, in cool halls with marble and painted wood. The family had its own rooms upstairs, called the haramlik, where women could look out through the screens without being seen. Tall wind catchers on the roof brought the north breeze inside.',
+        'The earthquake of October 1992 damaged many old houses in this quarter. Bayt al-Suhaymi was then carefully restored with help from the Arab Fund for Economic and Social Development, together with the lane in front of it, Darb al-Asfar. The work ended about 2000.'
       ],
       religious: null,
       highlights: ['Garden courtyard', 'Mashrabiya windows', 'Painted ceilings and tiled rooms'],
@@ -320,8 +338,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The mosque Cairo loves most.',
       overview: ['Named after Husayn ibn Ali, the grandson of the Prophet Muhammad (peace be upon him), this mosque is one of the most visited in Egypt. The square in front fills with families every evening, above all in Ramadan.'],
       history: [
-        'Many Muslims in Egypt believe that the head of Husayn was brought here from Ascalon in 1153, in the Fatimid period. Other places also claim it.',
-        'The present building, with its Gothic touches, dates mostly from 1874 under Khedive Ismail. It was restored and enlarged again in 2022.'
+        'Husayn ibn Ali was killed at Karbala in Iraq in 680. Many Muslims in Egypt believe that his head was later kept in Ascalon and brought to Cairo in 1153, when the Crusaders were taking that town. The Fatimid rulers built a shrine for it beside their palace. Other places, such as Karbala and Damascus, also claim it.',
+        'The shrine stayed important after the Fatimids fell in 1171. Later rulers repaired and enlarged it many times. The oldest part still standing is a gateway with a minaret base from the 13th century, on the southern side.',
+        'Most of the present building was completed in the 1870s under Khedive Ismail. He had seen much of Europe, and the pointed windows look almost Gothic, while the thin minarets are in the Ottoman style.',
+        'The mosque was enlarged in the 20th century and again in 2022, when it reopened with a new silver screen around the tomb. Its yearly festival, the mawlid of Husayn, brings very large crowds from all over Egypt.'
       ],
       religious: ['A working mosque with separate entrances for men and women. Visitors who are not Muslim usually see it from the square.'],
       highlights: ['Shrine of Husayn', 'Busy square with cafés', 'Large folding sunshades'],
@@ -339,8 +359,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The last great work of the Mamluks.',
       overview: ['Two striped buildings face each other across al-Muizz Street: a mosque with a school on one side, and a tomb with a fountain on the other. Around the corner is the merchants\' inn, the Wikala, where artists now work.'],
       history: [
-        'Sultan Qansuh al-Ghuri built the complex between 1503 and 1505. He was killed in battle against the Ottomans near Aleppo in 1516, and his body was never found, so he does not lie in his own tomb.',
-        'Within a year Egypt was an Ottoman province.'
+        'Qansuh al-Ghuri became sultan in 1501, when he was already about 60. Egypt was in trouble. Portuguese ships had found the way around Africa to India, and the rich spice trade that paid for Cairo\'s great buildings was leaving the city.',
+        'Even so, he built this complex between 1503 and 1505. He paid for part of it with heavy taxes and with marble taken from other buildings, and people in Cairo joked about it. The space between the two sides once had a wooden roof, and silk merchants sold their cloth in its shade.',
+        'In 1516 the old sultan led his army to Syria against the Ottomans. He died in the battle of Marj Dabiq, north of Aleppo, and his body was never found, so he does not lie in his own tomb. Within a year Egypt was an Ottoman province.',
+        'The merchants\' inn around the corner, the Wikala of al-Ghuri, is from 1504. It is one of the best kept of the hundreds of inns that Cairo once had. Goods were stored on the lower floors, and traders rented the rooms above.'
       ],
       religious: null,
       highlights: ['Striped stone fronts', 'Red chequered minaret', 'Wikala al-Ghuri with its tall courtyard'],
@@ -358,8 +380,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Climb a gate for the best view of old Cairo.',
       overview: ['The southern gate of the Fatimid city has two round towers that carry the minarets of the mosque next door. You can walk along the top and then climb a minaret for a view over hundreds of domes.'],
       history: [
-        'The gate was built in 1092 under the vizier Badr al-Jamali. It is named after the Zuwayla, a Berber tribe whose soldiers lived nearby.',
-        'It was also a place of public punishment. Tuman Bay, the last Mamluk sultan, was hanged here in 1517. Sultan al-Mu\'ayyad used the towers as the base for his two minarets in the early 15th century.'
+        'The first walls of Cairo were made of mud brick. In the 1080s the vizier Badr al-Jamali, a general of Armenian origin, replaced them with strong stone walls. This southern gate was finished in 1092. It is named after the Zuwayla, a Berber tribe whose soldiers lived nearby.',
+        'The gate was also a stage. Sultans watched the yearly caravan leave for Makkah from here. It was a place of public punishment too, and Tuman Bay, the last Mamluk sultan, was hanged here in 1517 after the Ottomans had taken the city.',
+        'Sultan al-Mu\'ayyad Shaykh was once held in a terrible prison beside the gate. He promised that if he came to power, he would turn it into a holy place. He kept his word, built his mosque on the spot between 1415 and 1421, and used the two towers as the base for his minarets.',
+        'People also call the gate Bab al-Mitwalli. For a long time many believed that a holy man\'s spirit lived behind the door, and they hung small pieces of cloth on it to ask for help. The gate was restored about 2003.'
       ],
       religious: null,
       highlights: ['Rooftop walk', 'Minarets of al-Mu\'ayyad', 'Tentmakers\' Market across the street'],
@@ -380,8 +404,10 @@ TG.registerCountry('egypt', 'en', {
         'Many visitors find it the most impressive building in Islamic Cairo.'
       ],
       history: [
-        'Sultan al-Nasir Hassan began it in 1356, a few years after the Black Death. It was a mosque and a school for the four Sunni schools of law, with rooms for the students.',
-        'A minaret fell in 1361 and killed many people. The sultan was murdered soon after, and his body was never recovered. The building is so strong that rebels later used it to fire on the citadel opposite.'
+        'Sultan al-Nasir Hassan, a grandson of Qalawun, first came to the throne as a boy of about 12. Soon afterwards the Black Death reached Cairo and killed a great part of its people. The property of families who died without heirs went to the state, and some of that wealth probably paid for this building.',
+        'Work began in 1356. It was both a mosque and a school for the four Sunni schools of law, with rooms for the students on several floors. An emir named Muhammad ibn Biylik al-Muhsini directed the work, and it was among the most expensive buildings of medieval Cairo.',
+        'Four minarets were planned. One fell in 1361 and killed many people, among them children of the school. About a month later the sultan was murdered by his own commander. His body was never found, and the great tomb that he had prepared stayed without him. Some of the decoration was never finished.',
+        'The building stands close to the citadel and is as strong as a fortress. In times of revolt, rebels fired on the citadel from its roof, and cannon were fired back. One of the minarets collapsed in 1659, and both it and the dome were rebuilt in the years after.'
       ],
       religious: null,
       highlights: ['Giant entrance portal', 'Courtyard with four vaulted halls', 'Marble prayer niche', 'Tomb chamber under the dome'],
@@ -399,8 +425,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Kings of Egypt and the last Shah of Iran rest here.',
       overview: ['Built to match its huge neighbour, Sultan Hassan, this mosque looks medieval but is only about a century old. Marble from several countries, gilded ceilings and carved wood make it one of the richest interiors in Cairo.'],
       history: [
-        'Khushyar Hanim, mother of Khedive Ismail, ordered it in 1869 on the site of an older shrine linked to the Rifa\'i Sufi order. Work stopped for years and ended in 1912.',
-        'It is the burial place of Khedive Ismail, King Fuad I and King Farouk. Mohammad Reza Pahlavi, the last Shah of Iran, who died in Cairo in 1980, is also buried here.'
+        'A small shrine linked to the Rifa\'i Sufi order stood here for a long time. In 1869 Khushyar Hanim, mother of Khedive Ismail, ordered a great new mosque in its place, with tombs for her family. It was the year the Suez Canal opened, when Ismail wanted Cairo to look like a modern capital.',
+        'The first architect was Hussein Fahmy. Money ran out as Egypt fell into debt, and work stopped about 1880. The mosque stood unfinished for some 25 years. Then the Hungarian architect Max Herz, who cared for Cairo\'s old monuments, completed it. It was finished in 1912.',
+        'It is the burial place of Khushyar Hanim, Khedive Ismail, Sultan Hussein Kamel and King Fuad I. King Farouk, the last adult king of Egypt, lost his throne in 1952 and died in Rome in 1965. His body was brought to this mosque some years later.',
+        'Mohammad Reza Pahlavi, the last Shah of Iran, is also buried here. He left his country in 1979 and died in Cairo in 1980. His first wife was Princess Fawzia, a sister of King Farouk.'
       ],
       religious: null,
       highlights: ['Royal tombs', 'Tomb of the last Shah of Iran', 'Gilded ceilings and coloured marble'],
@@ -418,8 +446,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The oldest mosque in Cairo that still keeps its first form.',
       overview: ['A vast, quiet courtyard is ringed by pointed arches with delicate carved stucco. The spiral minaret, with a staircase on the outside, is like no other in the city.'],
       history: [
-        'Ahmad ibn Tulun was sent from Iraq to govern Egypt and made himself almost independent. He built the mosque between 876 and 879 as the centre of his new city, al-Qata\'i, in the brick style of Samarra.',
-        'The rest of his city was destroyed in 905. The Mamluk sultan Lajin, who had once hidden in the empty mosque, restored it in 1296.'
+        'Ahmad ibn Tulun was the son of a Turkish soldier and grew up in Iraq. In 868 the Abbasid caliph\'s court sent him to govern Egypt, and he soon ruled it almost as an independent king. He built a new capital called al-Qata\'i, with a palace, a hospital and a field for horse games.',
+        'The mosque was the centre of that city. It was begun in 876 and finished in 879. Ibn Tulun remembered the great mosques of Samarra in Iraq, so it was made of brick covered with plaster, not of stone columns like other mosques in Egypt.',
+        'In 905 an Abbasid army took Egypt back and destroyed al-Qata\'i. Only the mosque was spared. Later it was neglected and even served as a shelter for pilgrims and their camels on the way to Makkah.',
+        'The emir Lajin hid in the empty building after he had taken part in the killing of a sultan. He promised to repair it if he survived. He became sultan himself in 1296 and kept his promise. The fountain in the courtyard is from his time, and most scholars think that the spiral minaret is too.'
       ],
       religious: null,
       highlights: ['Spiral minaret', 'Carved stucco arches', 'Quranic text on sycamore wood around the halls'],
@@ -437,8 +467,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Two old houses, one collector and a James Bond scene.',
       overview: ['Two houses joined by a bridge are filled with carpets, furniture and curiosities gathered by a British army doctor. Secret viewing corners, a marble fountain room and a roof terrace make it one of Cairo\'s most charming museums.'],
       history: [
-        'The houses date from 1540 and 1631. Locals called them Bayt al-Kritliyya, the house of the Cretan woman.',
-        'Major Robert Gayer-Anderson restored them and lived here from 1935 to 1942. He gave his collection to Egypt when he left. Scenes of the film The Spy Who Loved Me were shot here in the 1970s.'
+        'The two houses stand against the wall of the Mosque of Ibn Tulun. The older one was built in 1540 and the other in 1631, both for well-off families. Later they were joined by a bridge. Local people called them Bayt al-Kritliyya, the house of the Cretan woman, after a family from Crete that lived here in the 19th century.',
+        'Many old houses around the mosque were pulled down in the early 20th century. The committee that looked after Cairo\'s monuments saved these two and repaired them.',
+        'Robert Gayer-Anderson was a British army doctor who had worked in Egypt for many years and loved collecting. In 1935 the committee let him live here on one condition. The furniture and art that he brought would belong to the Egyptian people afterwards.',
+        'He filled the rooms with carpets, glass and furniture from Egypt, Syria, Persia and even China. Illness made him leave in 1942, and the house became a museum. He also wrote down the stories that an old sheikh told him about the place. Scenes of the James Bond film The Spy Who Loved Me were shot here in the 1970s.'
       ],
       religious: null,
       highlights: ['Reception hall with a fountain', 'Roof terrace with carved screens', 'Persian and Chinese rooms'],
@@ -456,8 +488,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A beloved shrine in the middle of a living neighbourhood.',
       overview: ['The mosque honours Zainab, granddaughter of the Prophet Muhammad (peace be upon him). Its blue and gold shrine draws visitors from all over Egypt, and the streets around it are known for traditional food.'],
       history: [
-        'Many Egyptians believe that Sayyida Zainab came to Egypt and was buried here in the 7th century. Others hold that her grave is near Damascus.',
-        'The mosque was rebuilt several times. The present building dates mainly from 1885, with later additions, and it reopened after restoration in May 2024.'
+        'Sayyida Zainab was a granddaughter of the Prophet Muhammad (peace be upon him) and a sister of Husayn. After Husayn was killed at Karbala in 680, she spoke out bravely before the rulers who had defeated him. She is loved for her courage and patience.',
+        'Many Egyptians believe that she then came to Egypt, died here about 682 and was buried in the house that the governor had given her. Others hold that her grave is near Damascus. Historians cannot prove either story.',
+        'A shrine stood here for centuries, and Ottoman governors and emirs rebuilt it several times. The present building dates mainly from 1885, under Khedive Tawfiq, and was made in the Mamluk style of older Cairo. It was enlarged in the 20th century, and in 1969 its area was doubled.',
+        'The whole district around it took her name. After two years of restoration the mosque was officially reopened in May 2024. Her yearly festival is one of the largest in Cairo.'
       ],
       religious: ['A working mosque, with separate areas for men and women at the shrine.'],
       highlights: ['Shrine of Sayyida Zainab', 'Old food streets of the quarter'],
@@ -475,8 +509,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Where the first mosque in Egypt, and in Africa, was built.',
       overview: ['This large, airy mosque stands on the site of the first mosque of Egypt. Little is left of the early building, but the long rows of columns and the open courtyard still give a strong sense of space.'],
       history: [
-        'Amr ibn al-As, the commander who brought Islam to Egypt, founded the mosque in 641 or 642 beside his camp, which grew into the city of Fustat. Tradition says that a dove nesting on his tent decided the place.',
-        'The first mosque was a small hall with palm trunks for columns. It was enlarged many times, burned with Fustat in 1168, and was restored by Saladin. Most of what you see is from later rebuilding.'
+        'Amr ibn al-As led the Muslim army that took Egypt from the Byzantines. He founded this mosque in 641 or 642 beside his camp, and it was the first in Egypt and in all of Africa. Tradition says that a dove had made a nest on his tent. He left the tent standing so as not to disturb her, and the city of Fustat, whose name is often linked to the word for tent, grew around it.',
+        'The first building was a small, low hall. It had walls of mud brick, columns of palm trunks and a roof of palm leaves, and there was no decoration. It was soon too small. Governors enlarged it again and again, and by 827 it had reached about its present size.',
+        'The mosque was also a court and a school, with lessons long before al-Azhar was founded. In 1168 the vizier Shawar had Fustat set on fire so that the Crusaders could not use it, and the mosque was badly damaged. Saladin repaired it in 1179.',
+        'As people moved to Cairo, the old mosque fell into ruin again. The emir Murad Bey rebuilt it in the 1790s, and more work followed in the 20th century. So the place is almost 1,400 years old, but most of what you see is much younger.'
       ],
       religious: ['A working mosque for the daily and Friday prayers, very full on Ramadan nights.'],
       highlights: ['Rows of reused ancient columns', 'Open courtyard with a fountain', 'Calm close to the Coptic churches'],
@@ -497,8 +533,10 @@ TG.registerCountry('egypt', 'en', {
         'Inside are a wooden ceiling shaped like an upturned boat, a marble pulpit on slender columns and screens inlaid with ebony and ivory.'
       ],
       history: [
-        'The fortress of Babylon below is Roman. A church may have stood here from the 3rd or 4th century, but most of the present building dates from the 7th century and later.',
-        'From the 11th century it was for a long time the seat of the Coptic Pope. A major restoration ended in 2014.'
+        'The church rests on the southern gatehouse of Babylon, a Roman fortress that guarded the Nile. Palm trunks and stone were laid across the old towers, and the nave was built on top. That is why it seems to hang. The ground has risen by several metres since then, so the height is less striking today.',
+        'A church may have stood here from the 3rd or 4th century, but the first clear record is from the time of Patriarch Isaac, about 690. It was damaged and rebuilt many times, with large repairs in the 10th century under Patriarch Abraham.',
+        'In the 11th century Patriarch Christodoulos moved the seat of the Coptic Church from Alexandria to Cairo, close to the new rulers. The Hanging Church was the home of the popes until the 14th century. Many of them were elected and buried here.',
+        'The carved and inlaid wooden screens are mostly medieval, and many of the icons were painted in the 18th century. Rising ground water and the 1992 earthquake harmed the building. A long restoration ended in 2014.'
       ],
       religious: ['A working Coptic Orthodox church.'],
       highlights: ['Boat-shaped timber roof', 'Marble pulpit', '110 icons', 'Glass view down into the Roman gate'],
@@ -516,8 +554,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The largest collection of Coptic Christian art in the world.',
       overview: ['Carved stone, woven cloth, icons and early books show how ancient Egyptian art slowly became Christian art. The building itself is a pleasure, with painted wooden ceilings and quiet courtyards.'],
       history: [
-        'Marcus Simaika, a Coptic notable, founded the museum in 1908 to save objects from old churches. It became a state museum in 1931.',
-        'It holds some of the Nag Hammadi books, early Christian texts that a farmer found in a jar in Upper Egypt in 1945.'
+        'Around 1900 old churches in Egypt were being repaired, and worn carvings and broken silver were often thrown away or melted. Marcus Simaika, a Coptic notable, saw a priest about to melt old silver Bible covers. He bought them to save them, and this gave him the idea for a museum.',
+        'He opened it in 1908 inside the walls of the Roman fortress of Babylon, on land of the Church. Families and monasteries gave old doors, ceilings and windows, and many of these were built into the rooms. The museum became a state museum in 1931, and a new wing was added in 1947.',
+        'Its pieces show how Egyptian, Greek and Roman art slowly became Christian art. The old sign of life, the ankh, turned into a form of the cross. Painted walls came from ruined monasteries at Saqqara and Bawit.',
+        'Its most famous texts are the Nag Hammadi books. A farmer found them in a jar in Upper Egypt in 1945. They are early Christian writings from about the 4th century that had been lost for some 1,600 years. The museum reopened in 2006 after a full restoration.'
       ],
       religious: null,
       highlights: ['Nag Hammadi manuscripts', 'Coptic textiles', 'Carved capitals from Saqqara monastery', 'Wooden ceilings'],
@@ -535,8 +575,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The cave where the Holy Family is said to have rested.',
       overview: ['You go down from a sunken lane to one of the oldest churches in Cairo. Under the altar is a small crypt where, by tradition, Mary, Joseph and the child Jesus stayed during their flight into Egypt.'],
       history: [
-        'The church is dedicated to Sergius and Bacchus, two soldier saints killed in Syria in the early 4th century. It was founded in the 4th or 5th century and rebuilt many times.',
-        'Several patriarchs were elected here. The crypt used to flood when the Nile was high, until modern works dried it.'
+        'The church is dedicated to Sergius and Bacchus, two soldiers of the Roman army who were killed in Syria in the early 4th century because they would not give up their Christian faith. It was founded in the 4th or 5th century inside the fortress of Babylon and is among the oldest in Egypt.',
+        'Coptic tradition says that the Holy Family rested in a cave here when they fled to Egypt. The crypt below the altar marks that place. Pilgrims have come to see it for many centuries.',
+        'The church was burned in the fighting of the 8th century, when the last Umayyad caliph fled to Egypt, and was rebuilt several times, above all in the 10th to 12th centuries. Several patriarchs were elected here, and new ones used to celebrate Mass in this church before the custom moved to the Hanging Church.',
+        'Twelve columns carry the nave. One is red granite and has no cross, and people say that it stands for Judas. The crypt used to flood when the Nile was high, until modern works dried it.'
       ],
       religious: ['A working Coptic Orthodox church and a stop on the Holy Family trail.'],
       highlights: ['Crypt of the Holy Family', 'Ancient marble columns', 'Sunken medieval lane'],
@@ -554,8 +596,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A store room here changed what we know of the Middle Ages.',
       overview: ['This small, beautifully decorated synagogue no longer holds regular services, but it is open to visitors. Geometric patterns in marble, wood and mother-of-pearl cover the hall.'],
       history: [
-        'By tradition it began as a church that the Jewish community bought in 882. It was rebuilt several times, and the present building dates mainly from the 1890s.',
-        'In the 19th century hundreds of thousands of old pages were found in its store room. This Cairo Geniza, now mostly in Cambridge, records the daily life, trade and letters of medieval people around the Mediterranean. The restored synagogue reopened in 2023.'
+        'Jews lived in this part of Egypt long before the Arab conquest. By tradition the building began as a church that the Jewish community bought in 882, when the Coptic Church needed money for a heavy tax. Local stories also say that the baby Moses was found in the reeds near here.',
+        'The synagogue was pulled down in the early 11th century under Caliph al-Hakim and rebuilt some years later. The great thinker and doctor Maimonides, who served Saladin\'s court, lived in Fustat in the 12th century. The present building dates mainly from the 1890s.',
+        'By Jewish custom, papers with the name of God are not thrown away. For about a thousand years they were put into a closed store room here, called a geniza, together with letters, lists and contracts. In 1896 the Scottish twin sisters Agnes Lewis and Margaret Gibson brought some pages to Cambridge, and the scholar Solomon Schechter saw how important they were.',
+        'He took about 193,000 pieces to Cambridge. They tell us what people around the Mediterranean ate, bought, wrote and worried about in the Middle Ages. The restored synagogue reopened to visitors in 2023.'
       ],
       religious: null,
       highlights: ['Marble and inlaid wood', 'Story of the Cairo Geniza'],
@@ -576,8 +620,10 @@ TG.registerCountry('egypt', 'en', {
         'The way there passes through the quarter of the Zabbaleen, the families who collect and recycle much of Cairo\'s rubbish.'
       ],
       history: [
-        'The Zabbaleen, many of them Christian farmers from Upper Egypt, were moved to the foot of the hill about 1970. They began to build churches in the caves in the following years.',
-        'The church is named after Simon the Tanner, a 10th-century craftsman. In Coptic tradition his prayer moved the Mokattam mountain.'
+        'The church is named after Simon the Tanner, a 10th-century craftsman. In Coptic tradition the caliph asked Patriarch Abraham to prove his faith by moving a mountain. The prayers of the Christians, led by the humble Simon, lifted Mokattam, and the people saw light beneath it.',
+        'The quarter below is the home of the Zabbaleen, who collect and sort Cairo\'s rubbish by hand and recycle most of it. Many are Christian families from villages in Upper Egypt. The city moved them to this empty place at the foot of the hill about 1970.',
+        'They had no church, so a small one of tin was put up in the 1970s. Then a large cave full of fallen rock was found in the cliff above. Over many years people carried the stones out and shaped the cave into a hall with rows of seats like a theatre.',
+        'It now seats many thousands and is one of the largest churches in the Middle East. Several smaller churches were made in caves nearby. A Polish artist known as Mario carved Bible scenes into the cliffs in later years.'
       ],
       religious: ['A working Coptic Orthodox monastery.'],
       highlights: ['Open-air cave hall', 'Rock carvings by the Polish artist Mario', 'View over Cairo'],
@@ -595,8 +641,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Green hills where a mountain of rubbish used to be.',
       overview: ['Lawns, water channels and palm avenues climb a hill between the old city and the citadel. At sunset the call to prayer rises from every side, and the view over the minarets is unforgettable.'],
       history: [
-        'For about 500 years this was Cairo\'s rubbish dump. The Aga Khan offered a park to the city in 1984, and it opened in 2005.',
-        'While the hill was being shaped, workers uncovered a long stretch of Saladin\'s 12th-century city wall, which was then restored together with the nearby Darb al-Ahmar quarter.'
+        'For about 500 years this was Cairo\'s rubbish dump. The city threw its broken pots, stones and dust over the eastern wall, until the heap had become a hill. It slowly buried the wall itself.',
+        'The Aga Khan, leader of the Ismaili Muslims, came to Cairo for a conference about the growing city in 1984. His ancestors, the Fatimid caliphs, had founded Cairo, and he offered a park as a gift. The only large open place in the old centre was this hill.',
+        'The work was hard. Three large tanks for Cairo\'s drinking water had to be built into the hill first, and the salty soil had to be mixed with good earth. A huge number of truckloads were taken away. The park cost about 30 million dollars and opened in 2005.',
+        'While the hill was being shaped, workers uncovered about 1.5 kilometres of Saladin\'s 12th-century city wall with its towers. It was restored together with mosques and houses in the poor quarter next to it, Darb al-Ahmar. Many young people there learned crafts and found jobs through the project.'
       ],
       religious: null,
       highlights: ['Sunset over the old city', 'Restored Ayyubid wall', 'Lakeside café'],
@@ -614,8 +662,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'One of the world\'s great collections of Islamic art.',
       overview: ['Lamps, carved wood, pottery, metalwork, carpets and manuscripts from across the Muslim world fill 25 galleries. The museum is calm and well arranged, and it helps you understand the mosques outside.'],
       history: [
-        'The collection began in the 1880s in the ruined Mosque of al-Hakim, and the present building opened in 1903.',
-        'A car bomb aimed at the police headquarters opposite badly damaged the museum in January 2014. After a long international repair effort it reopened in January 2017.'
+        'In the 1880s many of Cairo\'s old mosques were in poor condition, and lamps, doors and carved wood were being sold or stolen. The architect Julius Franz, known as Franz Pasha, began to gather such pieces in the ruined Mosque of al-Hakim. At first there were only about a hundred.',
+        'The collection soon needed a proper home. The present building at Bab al-Khalq, in a style that copies Mamluk mosques, opened in December 1903 as the House of Arab Antiquities. It shared the building with the national library. The name was changed to Museum of Islamic Art in the early 1950s, because much of the work comes from Persia, Turkey and other lands.',
+        'Gifts, purchases and the digs at Fustat made it one of the greatest collections of its kind, with around 100,000 objects. The museum closed in 2003 for a full renovation and reopened in 2010.',
+        'A car bomb aimed at the police headquarters opposite badly damaged it in January 2014. The front was torn open and many glass lamps were broken. Experts from several countries helped to put the pieces together again, and the museum reopened in January 2017.'
       ],
       religious: null,
       highlights: ['Mamluk glass lamps', 'Fatimid carved wood from the palaces', 'Inlaid metal and scientific instruments'],
@@ -633,8 +683,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Royal silver, medals and very unusual guns.',
       overview: ['Part of this working presidential palace holds museums of arms, medals, silver and gifts to heads of state. The halls of the palace itself are not open, but the collections show how Egypt\'s last kings lived.'],
       history: [
-        'Khedive Ismail ordered the palace when he wanted Cairo to look like Paris. It was finished in 1874, and the ruler moved here from the citadel.',
-        'In February 1942 British tanks surrounded it to force King Farouk to change his government. The king lost his throne ten years later.'
+        'The palace takes its name from Abdeen Bey, an officer of Muhammad Ali who had a house here. Khedive Ismail came to power in 1863 and wanted Cairo to look like Paris. He bought the house and the land around it and ordered a modern palace.',
+        'The French architect Léon Rousseau designed it with about 500 rooms, and artists from Egypt, Italy, France and Turkey decorated them. It was finished in 1874. The ruler moved down from the citadel, where the kings and governors of Egypt had lived for almost 700 years.',
+        'The square in front saw great moments. In September 1881 Colonel Ahmed Urabi brought his soldiers here and demanded reforms from Khedive Tawfiq. In February 1942 British tanks surrounded the palace to force King Farouk to change his government. Many Egyptians never forgot that day.',
+        'The king lost his throne in 1952, and the palace passed to the state. The president still uses part of it for guests. The lower floors were turned into museums with weapons, medals, silver and royal gifts.'
       ],
       religious: null,
       highlights: ['Arms museum with decorated pistols and daggers', 'Royal silver and glass', 'Presidential gifts'],
@@ -652,8 +704,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A concrete lotus with the whole city at its feet.',
       overview: ['The 187-metre tower stands among the gardens and clubs of Gezira island. A lift takes you to a round platform with telescopes, and on a clear day the pyramids stand out on the horizon.'],
       history: [
-        'The Egyptian architect Naoum Shebib designed it with a lattice shell inspired by the lotus plant. It was built between 1956 and 1961.',
-        'A popular story says that President Nasser paid for it with money the United States had sent to win his favour.'
+        'The Egyptian architect Naoum Shebib designed the tower, and it was built between 1956 and 1961. Those were years of change. Egypt had become a republic in 1953 and had taken control of the Suez Canal in 1956, and the country wanted modern signs of its independence.',
+        'At 187 metres the tower is higher than the Great Pyramid. The lattice around it is inspired by the lotus plant, and it opens at the top like a flower. The base is made of pink granite from Aswan, the same stone that the ancient Egyptians used.',
+        'A popular story says that the United States had sent President Nasser secret money to win his favour. He did not want to keep it for himself, so he spent it on a tower that everyone could see. An American agent told this story in a book, but details such as the amount differ.',
+        'For many years the tower was the tallest building in Africa. It was renovated between 2006 and 2009, when the lights on the outside were added.'
       ],
       religious: null,
       highlights: ['360-degree platform', 'Revolving restaurant', 'City lights at night'],
@@ -671,8 +725,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A Hindu temple dream on the road to the airport.',
       overview: ['Elephants, dancers and snakes cover this strange palace, built of concrete in the style of Asian temples. After years of ghost stories and neglect it is now open, with an exhibition about the district of Heliopolis.'],
       history: [
-        'The Belgian businessman Édouard Empain founded Heliopolis as a new town in the desert in 1905. The French architect Alexandre Marcel designed the palace for him, and it was finished about 1911.',
-        'The family sold it in the 1950s, and it stood empty for decades. It reopened after restoration in June 2020.'
+        'The Belgian businessman Édouard Empain made his fortune with railways and trams, and his company built part of the Paris Metro. In 1905 he bought a large piece of desert north-east of Cairo and founded a new town there, called Heliopolis. A tram line joined it to the city.',
+        'For his own house he wanted something nobody else had. The French architect Alexandre Marcel took ideas from the temples of Angkor Wat in Cambodia and from Hindu temples in India. The palace was built in reinforced concrete, which was then a new material, and was finished about 1911.',
+        'The baron died in 1929 and is buried in the basilica that he had built in Heliopolis. His family sold the palace in the 1950s, and then it stood empty for decades. Windows broke, statues were damaged, and people told ghost stories about it.',
+        'The state took it over in 2005. A restoration of about three years cleaned the front and repaired the roof and the rooms. The palace opened to the public in June 2020 with an exhibition about the history of Heliopolis.'
       ],
       religious: null,
       highlights: ['Carved elephants and dancers', 'Spiral tower', 'Roof terrace', 'Old Heliopolis tram car'],
@@ -690,8 +746,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A prince\'s private tribute to Islamic art.',
       overview: ['Every room of this palace on Roda island is a different style: Ottoman tiles, Moroccan wood, Persian patterns and Syrian ceilings. The garden has old banyan trees and rare plants from several continents.'],
       history: [
-        'Prince Mohammed Ali Tewfik, uncle of King Farouk and for years the heir to the throne, built it between 1901 and 1929. He planned much of it himself.',
-        'He collected art to honour crafts that he feared would be lost, and he left the palace to the Egyptian people.'
+        'Prince Mohammed Ali Tewfik was a son of Khedive Tawfiq. His elder brother Abbas Hilmi II ruled Egypt until the British removed him in 1914. The prince was heir to the throne more than once, for the last time until King Farouk\'s son was born in January 1952, but he never became king.',
+        'He bought this land on Roda Island for its very old trees and built the palace between 1901 and 1929. He planned much of it himself. Each building shows a different style, from Ottoman and Moorish to Persian and Syrian, and the best craftsmen of the time made the tiles, ceilings and doors.',
+        'The prince collected carpets, old copies of the Quran, glass and clocks. He feared that Islamic arts would be forgotten, and an inscription at the entrance says that he built the palace to honour them. He also brought rare plants from around the world for the garden.',
+        'He left Egypt after the revolution of 1952 and died in Lausanne in 1955. The palace became a museum, as he had wished. It was closed for a long repair and opened again in 2015.'
       ],
       religious: null,
       highlights: ['Throne hall', 'Small mosque covered in blue tiles', 'Garden with giant banyan trees', 'Hunting museum'],
@@ -709,8 +767,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The column that set Egypt\'s taxes for a thousand years.',
       overview: ['A carved marble column stands in a deep stone pit under a painted cone-shaped roof. Officials used it to measure the yearly Nile flood, because its height told them how good the harvest would be.'],
       history: [
-        'The Abbasid caliph al-Mutawakkil had it built in 861, which makes it one of the oldest Islamic structures in Egypt that keeps its original form.',
-        'Too little water meant famine, and too much meant disaster. Taxes were fixed by the mark. The Aswan dams ended the floods, and the tunnels to the river are now blocked.'
+        'Egypt\'s life depended on the yearly flood of the Nile. Ancient Egyptians already measured the water at their temples. The first Muslim nilometer on Roda Island was built about 715, but floods damaged it.',
+        'The Abbasid caliph al-Mutawakkil had this one built in 861. The astronomer al-Farghani, known in Europe as Alfraganus, is linked with the work. It is one of the oldest Islamic structures in Egypt that keeps its original form. The pointed arches in the shaft were made some 300 years before such arches became common in the churches of Europe.',
+        'In the middle stands a marble column marked in cubits, each about half a metre. A level of about 16 cubits meant a good harvest. Too little water meant famine, and too much meant disaster. Taxes for the year were fixed by the mark, and a good flood was celebrated with a great feast on the river.',
+        'The wooden cone on top was rebuilt in modern times after an older roof was destroyed during the French occupation. The Aswan dams ended the floods, so the nilometer is no longer needed, and the tunnels to the river are now blocked.'
       ],
       religious: null,
       highlights: ['Marked marble column', 'Stairs down into the pit', 'Painted wooden dome', 'Small palace and the Umm Kulthum Museum next door'],
@@ -731,8 +791,10 @@ TG.registerCountry('egypt', 'en', {
         'Around the big three are smaller pyramids of queens, rows of nobles\' tombs and the causeway down to the Sphinx. Free electric buses now link the viewpoints, and private cars stay outside.'
       ],
       history: [
-        'Khufu\'s pyramid dates from about 2560 BC. His son Khafre built the second, which keeps some smooth casing stone at the top, and Menkaure the third. The blocks were moved by organised teams of Egyptian workers, not slaves, whose bakeries and tombs were found near the plateau.',
-        'Papyri discovered at Wadi al-Jarf on the Red Sea in 2013 include the logbook of Merer, an official who carried limestone for the Great Pyramid by boat.'
+        'The largest pyramid was built for King Khufu about 2560 BC. His relative Hemiunu probably directed the work. His son Khafre built the second pyramid, which still has some smooth casing stone at the top, and Menkaure built the third and smallest.',
+        'The blocks were moved by organised teams of Egyptian workers, not slaves. Their bakeries, houses and tombs have been found near the plateau. Papyri discovered at Wadi al-Jarf on the Red Sea in 2013 include the logbook of Merer, an official who brought white limestone by boat from the quarries of Tura for the Great Pyramid.',
+        'The tombs were robbed in ancient times. In the Middle Ages most of the smooth outer stone was taken away and used for buildings in Cairo. European travellers began to explore the inside later. Giovanni Belzoni found the way into Khafre\'s pyramid in 1818, but the burial chamber had been emptied long before.',
+        'In 1954 a complete cedar boat was found in pieces in a pit beside Khufu\'s pyramid. It was put together again and was moved to the Grand Egyptian Museum in 2021. The pyramids became a UNESCO World Heritage Site in 1979, and they are the only one of the Seven Wonders of the Ancient World still standing.'
       ],
       religious: null,
       highlights: ['Great Pyramid of Khufu', 'Pyramid of Khafre with its casing', 'Panorama viewpoint', 'Tomb of Queen Meresankh III'],
@@ -750,8 +812,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A lion with a king\'s face, cut from the living rock.',
       overview: ['The Sphinx is 73 metres long and 20 metres high, carved from a single ridge of limestone below the pyramids. You see it from a terrace beside Khafre\'s Valley Temple, a dramatic hall of plain red granite.'],
       history: [
-        'Most scholars think that King Khafre had it made about 2500 BC and that the face is his. Desert sand covered it up to the neck for long periods.',
-        'A stone between its paws tells how Prince Thutmose fell asleep in its shade around 1400 BC and was promised the throne if he cleared the sand. The nose was broken off long before Napoleon, perhaps in the 14th century.'
+        'Most scholars think that King Khafre had the Sphinx made about 2500 BC and that the face is his. It was not built from blocks. Workers cut away the rock around it and used some of that stone for the temple in front.',
+        'Desert sand covered it up to the neck for long periods. A stone between its paws tells how Prince Thutmose fell asleep in its shade and was promised the throne if he cleared the sand. He became King Thutmose IV, and the stone was set up about 1401 BC. By then people prayed to the Sphinx as a form of the sun god.',
+        'A popular story says that Napoleon\'s soldiers shot off the nose. It is not true. The Danish traveller Frederic Norden drew the face without a nose in 1737, long before Napoleon came. The historian al-Maqrizi wrote that a man named Sa\'im al-Dahr damaged the face in the 14th century. Tool marks show that the nose was broken off on purpose, but the date is not certain.',
+        'Giovanni Battista Caviglia dug down to the chest in the years after 1816. The French engineer Émile Baraize cleared much more between 1925 and 1936, and the Egyptian archaeologist Selim Hassan finished the work soon after. The soft stone wears away easily, so the body has been repaired many times since ancient days.'
       ],
       religious: null,
       highlights: ['Viewing terrace', 'Granite Valley Temple of Khafre', 'Dream Stela between the paws'],
@@ -772,8 +836,10 @@ TG.registerCountry('egypt', 'en', {
         'For the first time, more than 5,000 objects from Tutankhamun\'s tomb are shown together, from the gold mask to his chariots and sandals.'
       ],
       history: [
-        'Heneghan Peng Architects of Dublin won the design competition in 2003. Building took about two decades, with long delays.',
-        'The main galleries opened for a trial in October 2024. The museum was officially inaugurated on 1 November 2025 and opened to the public, with the Tutankhamun galleries, on 4 November.'
+        'The old museum on Tahrir Square had become too full, and plans for a new one near the pyramids were announced in 1992. The foundation stone was laid in 2002. Heneghan Peng Architects of Dublin won the design competition in 2003.',
+        'Work on the site began in 2005 but was slow. Money problems, the events of 2011 and then the pandemic in 2020 all caused delays. The cost grew to about one billion dollars, and Japan helped with large loans.',
+        'The statue of Ramses II in the entrance hall has travelled far. It was found at Memphis, and from the 1950s it stood in the square in front of Cairo\'s main railway station. In 2006 it was moved near the pyramids to protect it from traffic fumes, and in 2018 it took its place in the new hall. It is 11 metres high and weighs 83 tonnes.',
+        'The main galleries opened for a trial in October 2024. The museum was officially inaugurated on 1 November 2025 and opened to the public, with the Tutankhamun galleries, on 4 November. That is the date on which a step to Tutankhamun\'s tomb was found in 1922.'
       ],
       religious: null,
       highlights: ['Gold mask and coffins of Tutankhamun', 'Colossus of Ramses II', 'Grand Staircase', 'Khufu\'s solar boats', 'Pyramid view'],
@@ -794,8 +860,10 @@ TG.registerCountry('egypt', 'en', {
         'The painted tombs are the surprise. In the mastabas of Ti, Mereruka and Kagemni you see fishermen, dancers, bakers and hippos in lively detail.'
       ],
       history: [
-        'The architect Imhotep built the Step Pyramid about 2670 BC by stacking six flat tombs on top of each other. He was later worshipped as a god of healing.',
-        'The Serapeum, a tunnel with giant granite boxes for the sacred Apis bulls, was found by Auguste Mariette in 1851. Djoser\'s pyramid reopened in 2020 after a 14-year restoration, and hundreds of sealed coffins have been found here since then.'
+        'People were buried at Saqqara from the time of Egypt\'s first kings, around 3000 BC. About 2670 BC the architect Imhotep built a tomb here for King Djoser. He placed six stone platforms on top of each other, each smaller than the one below, and so made the first pyramid. Imhotep was later worshipped as a god of healing.',
+        'Later kings also chose this desert. The small pyramid of King Unas, from about 2350 BC, was the first with religious texts carved on the walls inside. These Pyramid Texts are among the oldest religious writings in the world. Officials built their own painted tombs close to the kings.',
+        'In later centuries Saqqara was a centre for animal cults. The sacred Apis bulls were buried in giant granite boxes in a tunnel called the Serapeum, which Auguste Mariette found in 1851. The French architect Jean-Philippe Lauer then spent most of his long life rebuilding the walls around Djoser\'s pyramid from fallen stones.',
+        'Djoser\'s pyramid reopened in 2020 after a 14-year restoration. In the same year archaeologists began to find hundreds of sealed wooden coffins in deep shafts nearby, and new tombs are still being discovered.'
       ],
       religious: null,
       highlights: ['Step Pyramid of Djoser', 'Serapeum of the bulls', 'Mastaba of Mereruka', 'Pyramid of Unas with the first Pyramid Texts', 'Imhotep Museum'],
@@ -813,8 +881,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Two giant pyramids and almost nobody else.',
       overview: ['South of Saqqara, two huge pyramids stand alone in the desert. You can climb down inside the Red Pyramid, which is included in the ticket, and walk around the Bent Pyramid, whose sides suddenly change angle half-way up.'],
       history: [
-        'King Sneferu, the father of Khufu, built both about 2600 BC. The Bent Pyramid was probably started too steep and had to be corrected when cracks appeared.',
-        'The Red Pyramid, his next try, was the first successful smooth-sided pyramid and the model for Giza. The Bent Pyramid opened to visitors in 2019.'
+        'King Sneferu, the father of Khufu, built both large pyramids here about 2600 BC. He had already worked on a pyramid at Meidum. The sides of the Bent Pyramid start at about 54 degrees and change to about 43 degrees half-way up. Cracks had probably appeared, so the builders made the top less steep.',
+        'For his next pyramid Sneferu used the gentle slope from the start. The Red Pyramid was the first successful smooth-sided pyramid and the model for Giza. Its name comes from the reddish stone that showed when the white outer layer was taken away.',
+        'Kings of the Middle Kingdom came back to Dahshur about 700 years later. They built with mud brick, and the dark ruin of the Black Pyramid of Amenemhat III can be seen from the other two. In 1894 Jacques de Morgan found the gold jewellery of royal princesses in tombs here. It is some of the finest ever made in ancient Egypt.',
+        'For much of the 20th century Dahshur was inside a military area and closed to tourists. The Red Pyramid opened first, and the inside of the Bent Pyramid opened to visitors in 2019.'
       ],
       religious: null,
       highlights: ['Inside of the Red Pyramid', 'Bent Pyramid with its outer casing', 'Black Pyramid of Amenemhat III in the distance'],
@@ -832,8 +902,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'What is left of Egypt\'s first capital.',
       overview: ['A giant statue of Ramses II lies on its back in a small hall, so you can look at the carving of the face from above. Outside, among palm trees, are a large alabaster sphinx and other pieces of the lost city.'],
       history: [
-        'Memphis was founded, by tradition, by King Menes when Egypt was united around 3100 BC. It remained one of the country\'s main cities for most of ancient history.',
-        'It declined after Alexandria was founded, and its stones were later reused to build Cairo. The colossus was found in 1820.'
+        'By tradition King Menes founded Memphis when Egypt was united around 3100 BC. It stood where the Nile valley opens into the Delta, so its rulers could control both halves of the country. It was the capital during the time of the great pyramids.',
+        'The main god of the city was Ptah, protector of craftsmen. His temple was called Hut-ka-Ptah, and many scholars think that the Greek word Aigyptos, and so the name Egypt, comes from it. Even when Thebes became more powerful, Memphis stayed a great city with a busy river port.',
+        'Alexander the Great came here in 332 BC, but the new city of Alexandria soon took over its trade. Temples closed in the Christian period. After the Arab conquest in 641 a new capital grew at Fustat, and the stones of Memphis were carried away to build it and later Cairo. Farm fields slowly covered the rest.',
+        'Giovanni Caviglia found the giant limestone statue of Ramses II in 1820. It was too heavy to take to Europe, so a hall was built around it. The alabaster sphinx came to light in 1912. Memphis and its burial grounds have been on the UNESCO list since 1979.'
       ],
       religious: null,
       highlights: ['Colossus of Ramses II', 'Alabaster sphinx', 'Remains of the temple of Ptah'],
@@ -1405,8 +1477,10 @@ TG.registerCountry('egypt', 'en', {
         'An avenue of ram-headed sphinxes leads to the entrance, and another avenue runs all the way to Luxor Temple.'
       ],
       history: [
-        'Work began about 2000 BC, and some thirty rulers added to it, each trying to do more than the last. It was the main home of the god Amun.',
-        'The great hall was built mostly under Seti I and Ramses II in the 13th century BC. Hatshepsut\'s obelisk, almost 30 metres high, is the tallest ancient obelisk still standing in Egypt.'
+        'Work began about 2000 BC, when Thebes was still a small town. As its kings grew strong, their local god Amun became the greatest god of Egypt, and Karnak was his main home. Some thirty rulers added to it over almost 2,000 years, each trying to do more than the last.',
+        'The great hall with its 134 columns was built mostly under Seti I and Ramses II in the 13th century BC. Hatshepsut\'s obelisk, almost 30 metres high, is the tallest ancient obelisk still standing in Egypt. Its tips were once covered with shining metal.',
+        'Karnak was also a centre of power and money. Its priests owned fields, ships and workshops, and thousands of people worked for them. King Akhenaten turned against Amun and built temples for the sun here around 1350 BC. After his death they were pulled down, and the small blocks were used to fill later walls.',
+        'The temple closed when Egypt became Christian, and sand and village houses covered much of it. In October 1899 eleven columns of the great hall fell. The French architect Georges Legrain rebuilt them, and in 1903 he found a pit with nearly 800 stone statues and about 17,000 bronzes buried by the priests. Teams are still working here.'
       ],
       religious: null,
       highlights: ['Great Hypostyle Hall', 'Obelisk of Hatshepsut', 'Sacred Lake', 'Avenue of ram-headed sphinxes'],
@@ -1427,8 +1501,10 @@ TG.registerCountry('egypt', 'en', {
         'A mosque, still in use, sits high on the old walls of the temple court.'
       ],
       history: [
-        'Amenhotep III began the temple about 1380 BC, and Ramses II added the front court and two obelisks. One of them has stood in Paris, on the Place de la Concorde, since 1836.',
-        'Romans used the temple as a fort and painted over the gods, Christians built churches inside, and the Mosque of Abu al-Haggag rose on top of the buried court in the 13th century.'
+        'Amenhotep III began the temple about 1380 BC. It was not for a dead king. Here, once a year, the god Amun came from Karnak on a sacred boat during the Opet festival, and the king\'s right to rule was made new.',
+        'Tutankhamun had scenes of this festival carved on the walls of the long colonnade. Ramses II added the front court, large statues and two obelisks. One of them was given to France and has stood in Paris, on the Place de la Concorde, since 1836.',
+        'Alexander the Great rebuilt the inner shrine, and its walls show him dressed as a pharaoh. Around 300 the Romans made the temple into a fort and painted over the gods in one room. Christians later built churches inside.',
+        'By the Middle Ages the courts were buried almost to the top of the columns, and a village stood on them. The Mosque of Abu al-Haggag was built there in the 13th century. When the temple was dug out after 1884, the mosque stayed in place, so its old door now opens high above the ground. People have prayed on this spot, in one faith or another, for some 3,400 years.'
       ],
       religious: null,
       highlights: ['Colossal statues of Ramses II', 'Colonnade of Amenhotep III', 'Mosque of Abu al-Haggag', 'Night lighting'],
@@ -1446,8 +1522,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A 2.7-kilometre royal road through the modern town.',
       overview: ['Hundreds of stone sphinxes once lined this processional road between Karnak and Luxor temples. You can look down on it from several streets, and parts are open to walk.'],
       history: [
-        'During the yearly Opet festival priests carried the statues of the gods along this way. Many of the sphinxes you see date from King Nectanebo I in the 4th century BC.',
-        'The road lay under houses and streets for centuries. It was dug out over several decades and opened with a grand night parade on 25 November 2021.'
+        'The road joined the temples of Karnak and Luxor, about 2.7 kilometres apart. During the yearly Opet festival priests carried the statues of the gods along this way, with music, dancers and crowds on both sides.',
+        'Hatshepsut already built small chapels along it in the 15th century BC. Many of the sphinxes you see with human heads date from King Nectanebo I in the 4th century BC. He was one of the last Egyptian-born pharaohs. Near Karnak the older figures have the heads of rams, the animal of Amun.',
+        'After the old religion ended the road was forgotten. Houses, a mosque, a church and streets of modern Luxor stood on it. The Egyptian archaeologist Zakaria Ghoneim found the first sphinxes in front of Luxor Temple in 1949.',
+        'The rest was dug out step by step over some seventy years, and many families had to move. The avenue opened with a grand night parade on 25 November 2021.'
       ],
       religious: null,
       highlights: ['Human-headed and ram-headed sphinxes', 'Evening lights', 'Link between the two great temples'],
@@ -1465,8 +1543,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Fewer pieces, each one a masterpiece.',
       overview: ['This calm, well-lit museum shows a small number of superb works, so you can really look at each. Statues found buried under Luxor Temple have a hall of their own, and two royal mummies lie in quiet rooms.'],
       history: [
-        'The museum opened in 1975 and was extended in 2004.',
-        'In 1989 workers at Luxor Temple found a pit with 26 statues in almost perfect condition, hidden by priests in ancient times. One of the mummies here is thought to be Ramses I and came back to Egypt from the United States in 2003.'
+        'For a long time the best finds from Luxor were sent to Cairo. In the 1960s it was decided that the city should have its own museum. The Egyptian architect Mahmoud al-Hakim designed it, and it opened in December 1975. Instead of filling the rooms, the curators chose only a few hundred pieces and gave each one space and light.',
+        'In January 1989 workers were testing the soil in the court of Amenhotep III at Luxor Temple when they hit stone. They had found a pit with 26 statues, many in almost perfect condition. Priests had probably buried them in Roman times. The finest now have a hall of their own here.',
+        'A new wing was added in 2004 to tell the story of Thebes at the height of its military power. It holds two royal mummies. One is King Ahmose, who drove out the foreign Hyksos rulers about 1550 BC.',
+        'The other has had a strange journey. It was sold abroad in the 19th century and lay for more than a hundred years in a small museum at Niagara Falls. A museum in Atlanta bought it, had it tested, and gave it back to Egypt in 2003. It is thought to be Ramses I.'
       ],
       religious: null,
       highlights: ['Statue hall of the Luxor Temple find', 'Mummies of Ahmose I and, probably, Ramses I', 'Wall of Akhenaten from Karnak'],
@@ -1483,7 +1563,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [25.7023, 32.64], wiki: 'https://en.wikipedia.org/wiki/Mummification_Museum',
       tagline: 'How it was actually done, tools and all.',
       overview: ['A small museum beside the river explains how the ancient Egyptians prepared bodies for the next life. You see the hooks, spoons and salts, a well-kept mummy of a priest, and mummified animals.'],
-      history: ['The museum opened in 1997. Its best-known mummy is Masaharta, a high priest of Amun of the 21st dynasty, about 1050 BC.'],
+      history: [
+        'The museum opened in 1997 in a former visitor centre beside the Nile. It was made to explain one subject only: how the ancient Egyptians prepared the dead for the next life.',
+        'At first bodies dried naturally in the hot sand. When people began to use coffins and tombs, the bodies decayed, so a new method was needed. By about 2600 BC the inner organs were being taken out. At its best, in the New Kingdom and after, the work took 70 days. The body lay under a natural salt called natron for about 40 of them, and then it was oiled and wrapped in linen.',
+        'The museum\'s best-known mummy is Masaharta, a high priest of Amun of the 21st dynasty, about 1050 BC. He came from a family that ruled the south almost like kings. His body was found in 1881 in the hiding place near Deir el-Bahari, together with those of Ramses II and other pharaohs.'
+      ],
       religious: null,
       highlights: ['Embalming tools', 'Mummy of Masaharta', 'Mummified cat, ram and crocodile'],
       hours: { summary: 'Daily 9:00 – 13:00 and 17:00 – 19:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -1503,8 +1587,10 @@ TG.registerCountry('egypt', 'en', {
         'A normal ticket lets you choose three tombs from those open that day. The tombs of Tutankhamun and Seti I have their own tickets.'
       ],
       history: [
-        'Kings chose this hidden valley from about 1500 BC because pyramids were too easy to rob. Most tombs were robbed in ancient times all the same, and priests moved the royal mummies to secret places.',
-        'Sixty-five tombs and chambers are known. Howard Carter\'s team found Tutankhamun\'s, number 62, in November 1922.'
+        'Kings chose this hidden valley from about 1500 BC, because pyramids were too easy to rob. The mountain above it has the shape of a natural pyramid. For almost 500 years nearly every ruler of the New Kingdom was buried here, in tunnels cut deep into the rock.',
+        'Workers from the nearby village of Deir el-Medina cut and painted the tombs. The pictures on the walls are guides for the dead king. They show the sun\'s journey through the twelve hours of the night and how he would rise with it again.',
+        'Most tombs were robbed in ancient times all the same. Papyri even record the trials of thieves. Around 1000 BC priests collected the royal mummies and hid them in secret places, where they were found in 1881 and 1898. Greek and Roman tourists also came and scratched their names on the walls.',
+        'Sixty-five tombs and chambers are known. Giovanni Belzoni found the beautiful tomb of Seti I in 1817. Howard Carter\'s team found Tutankhamun\'s, number 62, in November 1922. In February 2025 Egypt announced the tomb of Thutmose II in the hills to the west, the first tomb of a pharaoh of this age to be found since then.'
       ],
       religious: null,
       highlights: ['Tomb of Seti I (extra ticket)', 'Tomb of Ramses V and VI (extra ticket)', 'Tomb of Ramses IV', 'Tomb of Merenptah'],
@@ -1522,8 +1608,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The boy king still lies here.',
       overview: ['It is one of the smallest royal tombs in the valley, and its treasure is now in the Grand Egyptian Museum. What remains is moving: bright yellow burial-chamber walls, the stone sarcophagus and the mummy of the young king himself.'],
       history: [
-        'Tutankhamun died about 1323 BC, aged around 19, and was buried in a tomb probably made for someone else. Rubble from a later tomb hid the door.',
-        'Howard Carter, paid by Lord Carnarvon, found the steps on 4 November 1922. Clearing more than 5,000 objects took ten years. The Getty Conservation Institute finished a long project to protect the tomb in 2019.'
+        'Tutankhamun became king at about nine years old, after the religious changes of Akhenaten, who was probably his father. In his name the old gods were brought back. He died about 1323 BC, aged around 19. Nobody knows exactly why, but tests point to malaria and a broken leg.',
+        'He was buried in a small tomb probably made for someone else. Robbers broke in twice soon after, but they were stopped and the door was sealed again. Then rubble from the tomb of Ramses VI and workers\' huts covered the entrance, and it was forgotten.',
+        'Howard Carter searched for years with money from Lord Carnarvon. On 4 November 1922 the first step was found, and on 26 November he looked in by candlelight and saw, as he said, wonderful things. Clearing more than 5,000 objects took ten years. Lord Carnarvon died of an infected mosquito bite a few months after the opening, and newspapers made this into the story of a curse.',
+        'The mummy still rests in the tomb. The Getty Conservation Institute and Egyptian experts finished a long project to protect the paintings in 2019. The treasures are now in the Grand Egyptian Museum.'
       ],
       religious: null,
       highlights: ['Painted burial chamber', 'Mummy of Tutankhamun', 'Stone sarcophagus'],
@@ -1541,8 +1629,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Three clean terraces against a wall of rock.',
       overview: ['Long ramps lead up to columned terraces below cliffs 300 metres high. It looks almost modern. On the walls, a royal trading trip brings back incense trees, animals and the famous heavy queen of Punt.'],
       history: [
-        'Hatshepsut ruled Egypt as a king from about 1479 to 1458 BC. Her official Senenmut is thought to have directed the work. After her death Thutmose III had many of her images cut away.',
-        'A Polish and Egyptian team has restored the temple since 1961. In November 1997 terrorists killed 62 people here; security has been strict ever since.'
+        'Hatshepsut was the wife of King Thutmose II. When he died, the heir, Thutmose III, was a small child, and she first ruled for him. Then she took the full titles of a king and ruled Egypt from about 1479 to 1458 BC. Her statues often show her with the false beard of a pharaoh.',
+        'Her official Senenmut is thought to have directed the work on this temple. It was made for her own eternal life and for the god Amun. The reliefs show a trading journey to the land of Punt, probably near the Horn of Africa. Ships came home with gold, incense and living myrrh trees, which were planted here.',
+        'Many years after her death Thutmose III had many of her images and names cut away, and later lists of kings left her out. A Christian monastery later stood in the ruins. Its Arabic name, Deir el-Bahari, means the northern monastery.',
+        'Scholars only understood who she was in the 19th century. A Polish and Egyptian team has restored the temple since 1961. In November 1997 terrorists killed 62 people here; security has been strict ever since.'
       ],
       religious: null,
       highlights: ['Punt reliefs', 'Chapel of Hathor', 'Statues of Hatshepsut as Osiris', 'View over the valley'],
@@ -1563,8 +1653,10 @@ TG.registerCountry('egypt', 'en', {
         'The most beautiful of all, the tomb of Nefertari, is closed, and no reopening date has been announced.'
       ],
       history: [
-        'More than 90 tombs were cut here. The Italian Ernesto Schiaparelli found Nefertari\'s, number 66, in 1904. She was the favourite wife of Ramses II.',
-        'Her tomb was closed again in March 2024 because moisture was damaging the paintings. In autumn 2026 it was still being studied.'
+        'The ancient Egyptians called this valley Ta-Set-Neferu, often translated as the place of beauty. Royal children and high officials were buried here first, from about 1500 BC. From the time of Ramses I the wives of kings had their tombs here too. More than 90 tombs were cut in all.',
+        'Nefertari was the favourite wife of Ramses II. She died about 1255 BC, and he gave her the finest tomb in the valley. The rock here is poor, so the walls were covered with plaster and painted in bright colours. They show the queen in a white dress, playing a board game and meeting the gods.',
+        'Robbers emptied the tombs long ago, and later monks lived in some of them. The Italian Ernesto Schiaparelli found Nefertari\'s, number 66, in 1904. Only small things were left, such as a pair of sandals, now in Turin.',
+        'Salt in the walls was pushing the paint off. Experts from the Getty Conservation Institute and Egypt saved it between 1986 and 1992. The tomb was closed again in March 2024 because moisture was damaging the paintings. In autumn 2026 it was still being studied.'
       ],
       religious: null,
       highlights: ['Tomb of Amun-her-khepeshef', 'Tomb of Khaemwaset', 'Tomb of Queen Titi'],
@@ -1582,8 +1674,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The best-kept colours on the west bank.',
       overview: ['The huge temple of Ramses III is as grand as Karnak but far quieter. Carvings are cut so deep that birds nest in them, and ceilings still hold strong blues and reds. The entrance looks like a Syrian fortress.'],
       history: [
-        'Ramses III built it in the 12th century BC as his temple for eternity. Its walls show his battles against the Sea Peoples, one of the main sources about these invaders.',
-        'Records also speak of the first known workers\' strike in history, when the tomb builders stopped work because their grain had not come. A Coptic town later filled the courts.'
+        'Ramses III built this temple in the 12th century BC for his eternal life. He is often called the last great warrior pharaoh. In his time many lands around the eastern Mediterranean fell into ruin, and groups known as the Sea Peoples moved south by land and ship.',
+        'The walls show how the king stopped them about 1175 BC, with a sea battle full of sinking boats. They are one of the main sources about these invaders. Other scenes show soldiers counting the hands of dead enemies.',
+        'The end of his rule was difficult. Records speak of the first known workers\' strike in history, when the builders of the royal tombs stopped work because their grain had not come. There was also a plot in the palace to kill the king. A scan of his mummy showed in 2012 that his throat had been cut.',
+        'The high walls later protected the officials of western Thebes. Then a Christian town called Djeme grew inside them, with houses and churches in the courts, and people lived there until the 9th century. Because it was covered for so long, much of the paint has survived.'
       ],
       religious: null,
       highlights: ['Sea Peoples battle scenes', 'Painted columns and ceilings', 'Fortress gate'],
@@ -1601,8 +1695,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A fallen giant that inspired a famous poem.',
       overview: ['The memorial temple of Ramses II is a romantic ruin among fields. In the court lies the broken top of a statue that once weighed about 1,000 tonnes, beside columns shaped like papyrus flowers.'],
       history: [
-        'Ramses II, who ruled for 66 years in the 13th century BC, built it to keep his name alive. Its mud-brick storerooms, some with their arches still standing, could feed thousands.',
-        'Reports of another great head from this temple, now in the British Museum, moved the poet Shelley to write Ozymandias in 1817.'
+        'Ramses II ruled for 66 years in the 13th century BC and built more than any other pharaoh. This temple was made to keep his name alive for ever, and priests brought offerings for him here every day. The walls tell of his battle against the Hittites at Kadesh, which he called a great victory, though it was closer to a draw.',
+        'The temple was also a large business. Its mud-brick storerooms, some with their arches still standing after 3,200 years, could feed thousands. There were kitchens, offices and a school for scribes.',
+        'It was built close to the flooded fields, and the ground was weak. An earthquake probably brought down much of it, and later people carried stones away. The giant statue in the first court weighed about 1,000 tonnes and now lies in pieces.',
+        'In 1816 Giovanni Belzoni moved another great head from here to the river, and it went to the British Museum. Reports of it moved the poet Shelley to write Ozymandias in 1817, a poem about a mighty king whose works have turned to dust. Jean-François Champollion, who first read the hieroglyphs, later gave the temple its modern name.'
       ],
       religious: null,
       highlights: ['Fallen colossus', 'Battle of Kadesh scenes', 'Astronomical ceiling', 'Mud-brick vaults'],
@@ -1620,8 +1716,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Two tired giants beside the road.',
       overview: ['Two seated statues, about 18 metres high, have looked towards the Nile for 3,400 years. They guarded a temple that was once the largest in Thebes and has almost vanished.'],
       history: [
-        'They show Amenhotep III and were set up about 1350 BC. After an earthquake in 27 BC the northern statue began to make a sound at dawn, and Greek and Roman tourists came to hear it and scratched their names on the legs. Repairs about 199 silenced it.',
-        'Archaeologists have been digging out and raising more statues of the temple behind since 1998.'
+        'They show King Amenhotep III and were set up about 1350 BC. Each was cut from one block of stone and is about 18 metres high. The stone probably came from quarries near Cairo, some 675 kilometres away. Behind them stood the largest royal temple ever built on this side of the river.',
+        'The temple stood on low land that the Nile flooded, and an earthquake about 1200 BC threw much of it down. Later kings used the stones for their own buildings. Only the two giants at the gate stayed in place.',
+        'After another earthquake in 27 BC the northern statue began to make a sound at dawn, perhaps when the damp stone warmed up. The Greeks said it was Memnon, a hero of the Trojan War, greeting his mother, the dawn. Tourists came to hear it, among them the emperor Hadrian in 130, and scratched poems and names on the legs. Repairs about 199 silenced it.',
+        'A team led by Hourig Sourouzian has been digging out and raising more statues since 1998. In December 2025 two more colossal statues of the king, made of alabaster, were shown standing again at the third gate of the lost temple.'
       ],
       religious: null,
       highlights: ['Seated statues of Amenhotep III', 'Ancient visitors\' writing', 'Hot-air balloons overhead at sunrise'],
@@ -1639,8 +1737,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The village of the men who made the royal tombs.',
       overview: ['You can walk between the low walls of a real ancient village, where the builders and painters of the Valley of the Kings lived with their families. Their own small tombs are some of the brightest in Egypt.'],
       history: [
-        'The village was lived in for about 400 years, from around 1500 BC. Thousands of notes on pottery and stone chips tell us about wages, quarrels, love songs and sick days.',
-        'The tomb of Sennedjem was found untouched in 1886. Ptolemaic kings later built a small temple at the end of the village.'
+        'This village was lived in for about 400 years, from around 1500 BC. It was home to the men who cut and painted the tombs in the Valley of the Kings, and to their families. They honoured King Amenhotep I and his mother as founders of the village.',
+        'The work week had ten days. The men slept in huts above the valley and came home to rest at the end. The state paid them in grain, fish, vegetables and beer. Water had to be carried up, because there was no well.',
+        'Many of them could write. Thousands of notes on pottery and stone chips tell us about wages, quarrels, love songs and sick days. One man stayed at home because of a scorpion sting, another because he was brewing beer. No other place tells us so much about ordinary life in ancient Egypt.',
+        'The villagers built fine tombs for themselves in their free time. That of Sennedjem was found untouched in 1886. Ptolemaic kings later built a small temple at the end of the village, and Christian monks used it. The French archaeologist Bernard Bruyère dug out the whole place between 1922 and 1951.'
       ],
       religious: null,
       highlights: ['Tomb of Sennedjem', 'Tomb of Inherkhau', 'Village streets', 'Ptolemaic temple of Hathor'],
@@ -1658,8 +1758,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Harvests, parties and hunting trips on the walls.',
       overview: ['Officials, scribes and priests filled their tombs with scenes from their own lives: grapes being picked, musicians at a banquet, tribute from Africa and Crete. They feel far more personal than the royal tombs.'],
       history: [
-        'Hundreds of private tombs were cut in the hill of Qurna, mostly between 1550 and 1070 BC. Families later built houses on top of them.',
-        'The village was moved in the years after 2006 to protect the tombs, and the colourful houses were pulled down.'
+        'While kings were buried in a hidden valley, their officials wanted to be seen. Hundreds of private tombs were cut in the hill of Qurna, mostly between 1550 and 1070 BC. Each had an open chapel where the family could come, eat and remember the dead.',
+        'The owners were ministers, mayors, priests and managers of the royal fields. Rekhmire, minister under Thutmose III, shows foreign peoples bringing gifts from Crete, Syria and Nubia. Ramose served both Amenhotep III and Akhenaten, and in his tomb you can see the art change from the old style to the new.',
+        'For at least two centuries families lived above and even inside the tombs, in brightly painted mud houses. Some of them sold antiquities. In the 1940s the state asked the architect Hassan Fathy to build New Gourna for them, but most people did not want to leave.',
+        'The village was finally moved in the years after 2006 to protect the tombs, and the colourful houses were pulled down. Archaeologists still find new tombs on the hill almost every year.'
       ],
       religious: null,
       highlights: ['Tomb of Nakht', 'Tomb of Menna', 'Tomb of Ramose', 'Tomb of Sennefer with painted grapes'],
@@ -1677,8 +1779,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The home of the man who found Tutankhamun.',
       overview: ['A simple domed house on a bare hill keeps Carter\'s desk, darkroom, kitchen and hat stand as if he had just gone out. In the garden is an exact copy of Tutankhamun\'s burial chamber.'],
       history: [
-        'Carter lived here from about 1910, through the years of search and the discovery in 1922.',
-        'The house became a museum in 2009 and reopened after restoration in November 2022, for the 100th anniversary of the find. The replica of the tomb opened in 2014.'
+        'Howard Carter was born in London in 1874 and first came to Egypt at 17 to copy tomb paintings. He had no university degree, but he had a fine hand and endless patience. He became an inspector of antiquities and later worked for the rich collector Lord Carnarvon.',
+        'The mud-brick house was built about 1910, with money from Carnarvon, on a hill near the road to the Valley of the Kings. Its dome and thick walls keep it cool. Carter lived here through the long years of search and the discovery of Tutankhamun\'s tomb in November 1922.',
+        'The finds made him famous, and the house was full of letters, drawings and visitors. Clearing the tomb took until 1932. Carter died in London in 1939. After that, inspectors of the antiquities service used the house as a rest house.',
+        'It became a museum in 2009. The American Research Center in Egypt restored it, and it reopened on 4 November 2022, exactly 100 years after the first step was found. The replica of the tomb beside it opened in 2014.'
       ],
       religious: null,
       highlights: ['Carter\'s study and darkroom', 'Replica of the tomb of Tutankhamun'],
@@ -1696,8 +1800,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Sunrise over the Nile, the fields and the tombs.',
       overview: ['Before dawn, dozens of balloons rise from the fields of the west bank. For about 45 minutes you drift over temples, villages and sugar cane while the sun comes up behind the Nile.'],
       history: [
-        'Balloon flights have been offered here since the late 1980s.',
-        'There have been serious accidents, the worst in February 2013, when 19 people died. Rules were tightened afterwards. The UK government advises travellers to ask their tour company about safety before booking.'
+        'Balloon flights have been offered here since the late 1980s. The place suits them well. Mornings are mostly calm and clear, and the wind often carries the balloons gently over the fields and temples of the west bank.',
+        'From the air you understand how the ancient city was planned. The east bank, where the sun rises, was for the living and for the great temples. The west bank, where it sets, was for the dead. The line between green field and desert is as sharp today as it was 3,500 years ago.',
+        'There have been serious accidents, the worst in February 2013, when 19 people died. Flights were stopped for a time, and rules were tightened afterwards. The UK government advises travellers to ask their tour company about safety before booking.'
       ],
       religious: null,
       highlights: ['Sunrise over the Nile', 'Temples from above'],
@@ -1715,8 +1820,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The blue ceiling of Hathor.',
       overview: ['Cleaned of centuries of soot, the ceiling of this temple shines in blue, white and gold with stars, gods and signs of the zodiac. Narrow stairs lead to the roof, and crypts with strange carvings hide below.'],
       history: [
-        'The present temple was built from the last Ptolemies to the early Roman emperors, in the 1st centuries BC and AD, on a much older holy place. A large carving at the back shows Cleopatra VII with her son Caesarion.',
-        'The famous round zodiac was cut out and taken to Paris in 1821; a copy is in its place. In April 2026 the Islamic world\'s heritage body ICESCO added Dendera to its list.'
+        'This was a holy place of Hathor, goddess of love, music and joy, from very early times. Kings had built here since at least the days of the pyramids. The present temple was made from the last Ptolemies to the early Roman emperors, in the 1st centuries BC and AD.',
+        'A large carving at the back shows Cleopatra VII with her son Caesarion, whose father was Julius Caesar. It is one of the few pictures of her made in her own time and country, though it is drawn in the old Egyptian way and not as a portrait.',
+        'At New Year priests carried the statue of Hathor up the stairs to the roof, so that the first sunlight could touch her. Each summer she travelled by boat to visit her husband Horus at Edfu, about 160 kilometres up the river. Christians later damaged many faces and built a church beside the temple.',
+        'The famous round zodiac was cut out and taken to Paris in 1821; a copy is in its place. Since 2005 Egyptian teams have cleaned the black soot from the ceilings, and the bright blue has come back. In April 2026 the Islamic world\'s heritage body ICESCO added Dendera to its list.'
       ],
       religious: null,
       highlights: ['Painted astronomical ceiling', 'Roof chapels', 'Crypts', 'Cleopatra relief'],
@@ -1734,8 +1841,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The finest carving of the New Kingdom.',
       overview: ['The raised reliefs in the seven chapels of this temple are so fine that faces seem alive, and much of their colour is left. On one wall is the famous list of 76 earlier kings.'],
       history: [
-        'Abydos was the holy city of Osiris, and every Egyptian hoped to come here once. The first kings were buried in the desert behind, around 3000 BC.',
-        'Seti I built the temple about 1280 BC, and his son Ramses II finished it. Behind it is the Osireion, a strange hall of huge blocks standing in water.'
+        'Abydos was the holy city of Osiris, god of the dead, and every Egyptian hoped to come here once. The first kings were buried in the desert behind, around 3000 BC. Later people believed that one of those old tombs was the grave of Osiris himself, and they left huge heaps of offering pots there.',
+        'Each year a great festival acted out the death and return to life of the god. Families who could not be buried here set up small stones along the road, so that they could take part for ever.',
+        'Seti I built this temple about 1280 BC, when Egypt was recovering from the time of Akhenaten. He wanted to show respect for the old gods, and his artists made some of the finest reliefs in Egypt. His son Ramses II finished it. A wall with the names of 76 kings, from Menes to Seti, has helped scholars to put Egypt\'s history in order.',
+        'Behind it is the Osireion, a strange hall of huge blocks standing in water. Seti made it as a copy of the god\'s tomb. Auguste Mariette cleared the temple of sand around 1860. The Englishwoman Dorothy Eady, known as Omm Sety, who believed that she had lived here in an earlier life, worked at the temple for many years until her death in 1981.'
       ],
       religious: null,
       highlights: ['Abydos King List', 'Chapels of the gods', 'Osireion'],
@@ -1753,8 +1862,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A hall that got its colours back.',
       overview: ['You look down into this temple from the streets of a market town, because only its front hall has been dug out. Cleaning has brought back bright ceilings with stars, birds and zodiac signs on 24 columns.'],
       history: [
-        'It was dedicated to Khnum, the ram-headed god who made people on a potter\'s wheel. The hall that stands today is Roman, mostly from the 1st to 3rd centuries AD.',
-        'An Egyptian and German team has cleaned it since 2018. Nearby, the old caravan inn Wakalat al-Geddawi has been restored.'
+        'The temple was dedicated to Khnum, the ram-headed god who made people on a potter\'s wheel. Kings had built here since the 15th century BC, and the Ptolemies put up a new temple. Only its front hall remains, and that is Roman, built and decorated mostly from the 1st to 3rd centuries AD.',
+        'Roman emperors are shown on the walls in the dress of pharaohs. The name of Decius, who ruled around 250, is among the last royal names ever written in hieroglyphs in a temple. The columns carry hymns and a calendar of the feasts of the town.',
+        'The town grew over the ruins until the hall was buried up to the tops of its columns. In the 19th century it was used to store cotton. It now stands in a pit about 9 metres below the street. Nearby, the old caravan inn Wakalat al-Geddawi, built for traders who came down from Sudan, has been restored.',
+        'An Egyptian and German team has cleaned the hall since 2018. Under almost 2,000 years of soot and bird dirt the old colours were still there. In 2023 the team showed a ceiling with all twelve signs of the zodiac.'
       ],
       religious: null,
       highlights: ['Painted zodiac ceiling', '24 columns, each with a different top', 'Old market and caravan inn'],
