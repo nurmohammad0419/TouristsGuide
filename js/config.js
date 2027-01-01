@@ -65,7 +65,7 @@ window.TG_CONFIG = {
 
   languages: [
     { code: 'en', label: 'English', short: 'EN', dir: 'ltr' },
-    { code: 'ar', label: 'العربية', short: 'ع', dir: 'rtl', countries: ['saudi-arabia', 'uae', 'turkey'] }
+    { code: 'ar', label: 'العربية', short: 'ع', dir: 'rtl', countries: ['saudi-arabia', 'uae', 'turkey', 'egypt'] }
     // { code: 'bn', label: 'বাংলা', short: 'BN', dir: 'ltr', countries: [] },
   ],
 
@@ -107,7 +107,18 @@ window.TG_CONFIG = {
       coverTall: 'assets/photos/burj-al-arab/1-tall.webp',
       top: ['sheikh-zayed-grand-mosque', 'burj-khalifa', 'museum-of-the-future', 'al-ain-oasis']
     },
-    { id: 'egypt', name: 'Egypt', flag: '🇪🇬', region: 'Africa', status: 'soon', tagline: 'Pharaohs, the Nile and the Red Sea.', ar: { name: 'مصر', tagline: 'الفراعنة والنيل والبحر الأحمر.' } },
+    {
+      id: 'egypt',
+      name: 'Egypt',
+      flag: '🇪🇬',
+      region: 'Africa',
+      status: 'live',
+      tagline: 'Pharaohs, the Nile and the Red Sea.',
+      ar: { name: 'مصر', tagline: 'الفراعنة والنيل والبحر الأحمر.' },
+      cover: 'assets/photos/giza-pyramids/3.webp',
+      coverTall: 'assets/photos/giza-pyramids/3-tall.webp',
+      top: ['giza-pyramids', 'karnak-temple', 'abu-simbel', 'grand-egyptian-museum']
+    },
     { id: 'malaysia', name: 'Malaysia', flag: '🇲🇾', region: 'Southeast Asia', status: 'soon', tagline: 'Rainforests, islands and skylines.', ar: { name: 'ماليزيا', tagline: 'غابات مطيرة وجزر وأفق من الأبراج.' } },
     { id: 'bangladesh', name: 'Bangladesh', flag: '🇧🇩', region: 'South Asia', status: 'soon', tagline: 'Rivers, mangroves and the longest beach.', ar: { name: 'بنغلاديش', tagline: 'أنهار وغابات مانغروف وأطول شاطئ.' } }
   ],
