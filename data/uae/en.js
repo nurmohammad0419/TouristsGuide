@@ -163,6 +163,7 @@ TG.registerCountry('uae', 'en', {
       history: [
         'The mosque was the vision of Sheikh Zayed bin Sultan Al Nahyan, the founding father of the UAE. Planning began in the late 1980s, and construction began on 5 November 1996.',
         'The Syrian architect Yusef Abdelki designed it. He took ideas from Mughal and Persian buildings, with some Moorish forms. The great carpet of the main hall was made by Iran\'s Carpet Company from a design by the artist Ali Khaliqi, and the seven chandeliers came from the Faustig company in Munich.',
+        'More than 3,000 workers and 38 companies took part in the building. White marble covers the mosque outside, and there are 82 domes and more than 1,000 columns. The columns of the arcades are inlaid with flowers of semi-precious stone. About 1,200 women in Iran knotted the carpet. It was made in pieces and joined together here. Calligraphers from the UAE, Syria and Jordan wrote the verses on the walls.',
         'Sheikh Zayed died in 2004, before the mosque was finished, and is buried in the grounds, where the Qur\'an is recited beside his tomb. The mosque opened for worship at Eid al-Adha in 2007. Sources give different figures for its capacity, from about 41,000 to 50,000 people.'
       ],
       religious: ['A working mosque for the five daily prayers and the Friday prayer. The main prayer hall is closed to sightseers around Friday prayers.'],
@@ -186,7 +187,9 @@ TG.registerCountry('uae', 'en', {
       history: [
         'On 6 March 2007 the UAE and France signed an agreement between the two governments for a new museum on Saadiyat Island. Abu Dhabi agreed to pay for the right to use the Louvre name for 30 years. Euronews put this part at 525 million dollars.',
         'The French architect Jean Nouvel had been chosen in 2006. He put a wide dome over the museum, about 180 metres across. It is built of eight layers of star shapes from Arab patterns, 7,850 stars in all.',
-        'The museum opened to the public on 11 November 2017 as the first in the Saadiyat Cultural District.'
+        'The museum opened to the public on 11 November 2017 as the first in the Saadiyat Cultural District.',
+        'Under the dome stand 55 white buildings, like the houses of an old Arab town, with sea water running between them. The light falls through the stars of the dome in small moving spots. Nouvel called it a rain of light and was thinking of sun passing through palm leaves.',
+        'The museum buys works for its own collection, and for its first years French museums agreed to lend many more. Leonardo da Vinci\'s portrait La Belle Ferronnière was among the first loans. Works from different cultures are shown side by side and in order of time, which was new for a museum that carries the name of the Louvre.'
       ],
       religious: null,
       highlights: ['The "rain of light" dome', 'Permanent galleries arranged by theme and era', 'Children\'s Museum', 'Kayaking around the building'],
@@ -232,7 +235,9 @@ TG.registerCountry('uae', 'en', {
       history: [
         'The museum honours Sheikh Zayed bin Sultan Al Nahyan, the founding father of the UAE. The British office Foster + Partners won the design competition in 2007.',
         'Five tall towers rise from the building. They look like the wings of a falcon, a sign of Sheikh Zayed\'s love of falconry.',
-        'It opened to the public on 3 December 2025, the day after National Day. About 1,500 objects in seven galleries cover some 300,000 years of history, and a Magan boat is on display as well.'
+        'The towers do real work as well. Warm air rises inside them and leaves at the top, which helps to cool the building. A large part of the galleries lies inside a man-made hill, so that visitors walk through a garden before they enter.',
+        'It opened to the public on 3 December 2025, the day after National Day. About 1,500 objects in seven galleries cover some 300,000 years of history, and a Magan boat is on display as well.',
+        'One of the smallest objects is among the most important. The Abu Dhabi Pearl was found on Marawah Island in a layer about 8,000 years old and is the oldest known natural pearl. The Magan boat was built by hand from reeds, goat hair and wood, following words on clay tablets from about 2100 BC. It was tested at sea in 2024 before it came to the museum.'
       ],
       religious: null,
       highlights: ['An 8,000-year-old natural pearl', 'The five wing towers', 'Galleries on Sheikh Zayed\'s life', 'Garden with a falaj water channel'],
@@ -369,7 +374,9 @@ TG.registerCountry('uae', 'en', {
         'Each keeps its own direction and character. A visitor centre explains the idea behind the site, and each house of worship is used by its own community.'
       ],
       history: [
-        'The project followed the Document on Human Fraternity, signed in Abu Dhabi in February 2019 by Pope Francis and the Grand Imam of Al-Azhar. Designed by David Adjaye, it opened in early 2023.'
+        'In February 2019 Pope Francis came to Abu Dhabi. It was the first visit of a pope to the Arabian Peninsula. With Ahmed Al-Tayeb, the Grand Imam of Al-Azhar, he signed the Document on Human Fraternity, which calls for peace between people of different faiths. This house was planned as a lasting sign of that day.',
+        'The architect David Adjaye won the design competition. He placed a mosque, a church and a synagogue on one raised garden. All three are cubes of the same height, so that none is greater than the others, but each has its own pattern and turns in its own direction. The mosque faces Mecca, the altar of the church faces east, and the synagogue looks towards Jerusalem.',
+        'They are named after Imam Al-Tayeb, Saint Francis and Moses ben Maimon, the Jewish scholar known as Maimonides, who lived in Egypt in the 12th century. The house was inaugurated in February 2023 and opened to the public on 1 March. The synagogue was the first one in the UAE to be built for that purpose.'
       ],
       religious: ['The mosque holds the daily and Friday prayers. The church and synagogue hold their own services. Visitors join tours outside worship times.'],
       highlights: ['Three contrasting interiors', 'Raised garden', 'Free visitor centre'],
@@ -1197,6 +1204,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'People have farmed here for thousands of years. Water comes from the Hajar Mountains through a falaj, a net of underground tunnels and open channels. Two of these systems feed the oasis, Al Aini and Dawood.',
+        'For centuries this was a place of rest on the caravan roads between Oman and the coast. Until the middle of the 20th century there was no road to Abu Dhabi, and the journey by camel took about a week. In the 1950s a dispute over the Buraimi villages, of which Al Ain was one, brought Saudi, Omani, Abu Dhabi and British forces here.',
         'In the time of Sheikh Zayed the sharing of the water became fairer. A farmer told The National that he bought the rights to the springs of Al Ain and gave the water back to the people.',
         'The oasis has more than 147,000 date palms of over 100 kinds, and its gardens are still working farms. In 2011 it became part of the UAE\'s first UNESCO World Heritage Site, the Cultural Sites of Al Ain.'
       ],
@@ -1220,6 +1228,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'Sheikh Zayed bin Khalifa, called Zayed the First, ruled from 1855 to 1909 and built this fort to make his hold on the area firm. Most sources say that work began in 1891 and ended in 1898; others give 1890 or 1894.',
+        'The round tower of three rings, one smaller than the other, is the best-known part. It stands a little away from the square fort and may be older than it. Inside the thick mud walls the rooms stay cool, and palm trunks carry the roofs.',
         'By 1955 the buildings had fallen into disrepair, and Sheikh Shakhbut offered them to the Trucial Oman Levies. The soldiers repaired the fort and added barracks inside a new outer wall. Their successors, the Trucial Oman Scouts, stayed until 1971.',
         'The fort was restored in the 1980s and again in 2007 and 2008, mostly with its own earth material. A permanent exhibition shows photographs by the explorer Wilfred Thesiger, known here as Mubarak bin London, who took pictures of the fort in 1948.'
       ],
@@ -1244,6 +1253,7 @@ TG.registerCountry('uae', 'en', {
       history: [
         'Sheikh Khalifa bin Zayed, the eldest son of Zayed the First, built this fort in the early 20th century. It protected the palm gardens of the Al Muwaiji oasis.',
         'In 1946 Sheikh Zayed bin Sultan Al Nahyan became the Ruler\'s Representative in Al Ain and moved in. He lived here with his family and received people in his open council. His son Sheikh Khalifa, later president of the UAE, was born in the fort.',
+        'The British explorer Wilfred Thesiger came here in 1948 after crossing the Empty Quarter. He found Sheikh Zayed sitting on the ground under a thorn tree in front of the fort, listening to the complaints of Bedouin. In his book Arabian Sands he described a strong man with a quiet voice whom people respected because he knew their life.',
         'Repairs had been going on since the 1970s. A larger project to restore the fort and add a museum began in 2009, and the fort opened to the public in 2015.'
       ],
       religious: null,
@@ -1291,6 +1301,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The palace was built in 1937. Sheikh Zayed used it as his home until 1966, when he became Ruler of Abu Dhabi.',
+        'The Ruler\'s Representative lived simply. Low buildings of earth stand around several courtyards with trees, and there are separate parts for the family, for guests and for the public council. In the council Sheikh Zayed listened to farmers and Bedouin and settled quarrels about land and water. Cars of that time and family rooms with their old furniture recall the years before oil.',
         'Restoration began in 1998, and the palace opened as a museum in 2001. In July 2024 it was closed for renovation, so ask before you go.'
       ],
       religious: null,
@@ -1426,6 +1437,7 @@ TG.registerCountry('uae', 'en', {
         'The Arts Centre, in a restored fort, holds exhibitions and classes. In its basement you can see an archaeological dig that cuts through 3,000 years of soil layers.'
       ],
       history: [
+        'Qattara is one of the old palm oases of Al Ain. Archaeologists found a long stone tomb here from about 2000 to 1600 BC, in which many people had been buried over the years. Under the arts centre they also uncovered layers of older settlement, and some of the finds can be seen there.',
         'Sheikh Shakhbut bin Sultan Al Nahyan founded the souq in the middle of the 20th century; some sources place it in the 1930s. It is one of the oldest surviving markets in the area.',
         'After restoration it was opened again around 2012.',
         'The arts centre is in an old fort-like house of the Darmaki family, Bait bin Ati Al Darmaki. It opened in 2011.'
@@ -1649,6 +1661,7 @@ TG.registerCountry('uae', 'en', {
       history: [
         'Liwa is the ancestral home of the Bani Yas, the tribal group that includes the ruling families of Abu Dhabi and Dubai. Families spent the summer here for the date harvest and the winter on the coast.',
         'In the 18th century Sheikh Shakhbut bin Dhiyab moved the leadership from Liwa to Abu Dhabi island, but the palm gardens stayed important. Forts and towers were built to protect them.',
+        'To the outside world Liwa was almost unknown. Wilfred Thesiger, who crossed the Empty Quarter with Bedouin companions, was among the first Europeans to see it in the late 1940s. Life changed after oil was found in the desert to the north around 1960. Many families moved to new houses in the towns, and modern farms joined the old palm gardens.',
         'Most of these forts had fallen into ruin by the middle of the 20th century. From the 1980s onwards they were rebuilt, and visitors can see several of them along the oasis road.'
       ],
       religious: null,
@@ -1834,7 +1847,8 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The fort was built around 1787 to defend the town, and it is the oldest building in Dubai that still stands. It served as the Ruler\'s home, a garrison and a prison.',
-        'In 1971, the year the United Arab Emirates was founded, it opened as Dubai Museum.',
+        'The thick walls were made of coral stone and mud mortar, with a tower at the corners and a large courtyard inside. The ruling family lived here until 1896, when it moved to Shindagha at the mouth of the Creek. At that time the town outside was small, with huts of palm leaves and a wall around the old quarter.',
+        'In 1971, the year the United Arab Emirates was founded, Sheikh Rashid had it opened as Dubai Museum. In the 1990s large galleries were added under the ground, with life-size scenes of the market, the pearl divers and the desert. Millions of people learned the story of the city there.',
         'It closed in 2021 for restoration. After redevelopment it reopened on 26 November 2026 under its original name, with six main galleries and more than 700 objects.'
       ],
       religious: null,
@@ -1923,8 +1937,11 @@ TG.registerCountry('uae', 'en', {
         'The Perfume House, with its smelling stations, and the Creek film are the favourites.'
       ],
       history: [
+        'In 1833 about 800 people of the Al Bu Falasah, a branch of the Bani Yas, left Abu Dhabi and settled by the Creek. Their leaders were Obaid bin Said and Maktoum bin Butti. Since 1836 the Al Maktoum family has ruled Dubai.',
         'Shindagha was where Dubai\'s rulers lived, watching over the entrance to the Creek. The family home of the Al Maktoum was here from 1896 to 1958.',
-        'The old houses of the quarter were later restored and joined into one large museum. It opened in stages from 2019 and is described as the largest heritage museum in the country.'
+        'As the city grew, families moved to new quarters, and by the end of the 20th century many of the coral houses were empty or had fallen down. The municipality rebuilt and restored them, with their courtyards and wind towers.',
+        'The old houses of the quarter were later restored and joined into one large museum. It opened in stages from 2019 and is described as the largest heritage museum in the country.',
+        'The pavilions tell about the Creek, perfume, traditional medicine, jewellery, poetry and life in the desert and at sea. Many of the objects and stories were given by local families.'
       ],
       religious: null,
       highlights: ['Perfume House', 'Dubai Creek: Birth of a City', 'Waterfront walk'],
@@ -1949,6 +1966,8 @@ TG.registerCountry('uae', 'en', {
       history: [
         'It was built in 1896 by Sheikh Maktoum bin Hasher so that he could watch ships entering the Creek.',
         'Sheikh Saeed, who ruled from 1912 to 1958, lived here with his family. When he died in 1958 the time of the house as the ruler\'s home came to an end.',
+        'These were hard and important years. The pearl trade failed in the 1930s, and the town became poor. In 1937 Sheikh Saeed signed the first agreement to search for oil in Dubai. From this house he also dealt with the British officials who were responsible for the Gulf. Oil was found only in 1966, in the time of his son Sheikh Rashid.',
+        'The house is built of coral stone with lime and gypsum plaster. Four wind towers catch the sea breeze and lead it down into the rooms. From the upper floor the family could see every boat in the Creek.',
         'It was restored in 1986 with its traditional features. Today it is a museum with objects and pictures of old Dubai and belongs to Al Shindagha Museum.'
       ],
       religious: null,
@@ -1974,6 +1993,7 @@ TG.registerCountry('uae', 'en', {
       history: [
         'Sheikh Mohammed bin Rashid noticed unusual patterns in the dunes from a helicopter in 2002, and digging has continued since. The place lies deep in the southern desert of Dubai.',
         'People came there from about 2600 to 550 BC. In the Iron Age it was a large centre for melting and working metal. The finds number in the thousands, among them jewellery of gold and of electrum, a mix of gold and silver.',
+        'Nobody knows for certain why so much metal was worked in a place with so little water and no ore nearby. There are many bronze snakes among the finds, so people may also have come here to worship. A small gold ring from the site gave the Expo 2020 in Dubai the idea for its logo.',
         'The museum opened in 2016 in a house that Sheikh Juma bin Maktoum built in Shindagha in 1928.'
       ],
       religious: null,
@@ -2017,9 +2037,11 @@ TG.registerCountry('uae', 'en', {
         'Outside stands Union House, the round glass building where the agreement was signed, restored to look as it did that day.'
       ],
       history: [
+        'In January 1968 Britain said that it would leave the Gulf by the end of 1971. A few weeks later Sheikh Zayed of Abu Dhabi and Sheikh Rashid of Dubai met in the desert between their lands and agreed to form a union. They invited the other rulers to join. Bahrain and Qatar took part in the talks at first and then became states of their own.',
         'On 2 December 1971 the rulers met here in Union House, sat at a round table and signed the agreement. They raised the new flag and formed the United Arab Emirates.',
+        'Sheikh Zayed became the first President and Sheikh Rashid the Vice President. Six emirates signed on that day, and Ras Al Khaimah joined in February 1972.',
         'In the same days British forces left the region, and the new state signed a treaty of friendship with Britain.',
-        'Union House was later restored and a museum was built beside it. The museum opened to visitors on 7 January 2017.'
+        'Union House had been a guest house of the Ruler. It was later restored to look as it did in 1971. The museum beside it, by the Canadian office Moriyama & Teshima, has the shape of an open manuscript, and its columns recall the pens of the signing. It opened to visitors on 7 January 2017.'
       ],
       religious: null,
       highlights: ['Union House', 'Giant flagpole', 'Rulers\' personal belongings and passports'],
@@ -2043,6 +2065,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'Heritage House was built in 1890. The school next to it was founded in 1912 by the pearl merchant Sheikh Ahmed bin Dalmouk and is named after him. He died before it was finished, and his son Mohammed completed it.',
+        'At first boys sat on mats and learned to read, write and recite the Qur\'an. Arithmetic, history and other lessons came later, with teachers from other Arab countries. Sheikh Rashid bin Saeed, the later ruler, was one of the pupils. Rich families paid, and the merchants looked after the poor ones.',
         'It is considered the oldest regular school in Dubai. Sources disagree about when lessons ended: some name 1962 or 1963.',
         'The building was restored in the 1990s and turned into a museum of education in 2000.'
       ],
@@ -2112,9 +2135,10 @@ TG.registerCountry('uae', 'en', {
         'From the water you see dhows loaded with goods for Iran and East Africa, wind towers on one side and the souks on the other.'
       ],
       history: [
-        'The Creek is the reason Dubai exists. It sheltered pearl boats and traders.',
+        'The Creek is the reason Dubai exists. It sheltered pearl boats and traders. Around the turn of the 20th century the ruler Sheikh Maktoum bin Hasher did away with customs duties, and many merchants from the Persian coast moved here. Steamers from India began to call, and the market of Deira became the largest on the coast.',
         'Sheikh Rashid asked the British firm William Halcrow and Partners for a study and had the Creek dredged between about 1959 and 1961. Much of the money was a loan from Kuwait. Bigger ships could come in, and the city\'s growth took off.',
-        'On 23 May 1963 Al Maktoum Bridge opened as the first permanent crossing. The small abra boats still carry people from one bank to the other.'
+        'On 23 May 1963 Al Maktoum Bridge opened as the first permanent crossing. The small abra boats still carry people from one bank to the other.',
+        'Wooden dhows are still loaded along the quays for Iran and East Africa. In November 2016 a canal joined the end of the Creek with the sea at Jumeirah, so that the old town of Bur Dubai now lies on an island.'
       ],
       religious: null,
       highlights: ['AED 1 abra crossing', 'Dhow wharf in Deira', 'Sunset from the water'],
@@ -2158,6 +2182,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The settlement was busy around the 9th to 11th centuries, in the Abbasid period.',
+        'The town lay on a trade road between Iraq and Oman. Ships and caravans brought goods from as far away as China. The houses were built of beach stone and coral with fine plaster decoration, and there was a market with a row of small shops. One large house may have belonged to the governor.',
         'It was first excavated in 1969 by a team from the American University of Beirut. A mosque, an inn for caravans, houses and glazed pottery came to light. The work has gone on since then, and about 12 buildings are known.'
       ],
       religious: null,
@@ -2205,7 +2230,8 @@ TG.registerCountry('uae', 'en', {
       history: [
         'Sheikh Rashid bin Saeed Al Maktoum gave the mosque to the city. Work began in the mid-1970s, and it opened in 1979.',
         'The building follows the Fatimid style of Egypt, with a large dome between two tall minarets. It is pictured on the 500-dirham banknote.',
-        'It was the first in Dubai to welcome visitors of other faiths. The tours are run by the Sheikh Mohammed Centre for Cultural Understanding under the motto "Open doors, open minds".'
+        'When it was built, Jumeirah was still a quiet place of fishermen outside the town. The walls are decorated with fine patterns cut in stone, and the minarets recall the mosques of medieval Cairo.',
+        'It was the first in Dubai to welcome visitors of other faiths. The tours are run by the Sheikh Mohammed Centre for Cultural Understanding under the motto "Open doors, open minds". Guests may ask any question about Islam and about daily life in the Emirates.'
       ],
       religious: ['An active mosque. Muslims may enter to pray at any prayer time; other visitors join the guided visit.'],
       highlights: ['Guided cultural visit', 'Fatimid-style stone carving', 'Beautifully lit at night'],
@@ -2270,7 +2296,8 @@ TG.registerCountry('uae', 'en', {
         'At ground level the tower rises from a lake where the Dubai Fountain dances in the evening.'
       ],
       history: [
-        'Construction began in 2004 under the name Burj Dubai. The architect was Adrian Smith, and the three-winged plan was inspired by a desert flower.',
+        'Dubai had little oil and wanted visitors and business. In 2003 the developer Emaar decided to put the tallest tower in the world in the middle of a new city quarter, on empty ground. Construction began in 2004 under the name Burj Dubai. The architect was Adrian Smith of the American office SOM, and the three-winged plan was inspired by a desert flower.',
+        'The engineer Bill Baker found the way to build so high: three wings hold a strong core between them, so that the wind cannot twist the tower. Every few floors the shape changes, which confuses the wind. Concrete was pumped up to 606 metres, a record. In the hot months it was mixed with ice and poured at night.',
         'More than 12,000 workers were on the site, and the work took about 22 million hours. The outside was finished in 2009.',
         'The tower opened on 4 January 2010. It was named after Sheikh Khalifa bin Zayed, the President of the UAE at that time. Reports link the new name to financial help during the crisis. At about 828 metres it is the tallest building in the world.'
       ],
@@ -2294,6 +2321,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The fountain was designed by the Californian company WET Design, which also made the Bellagio fountains in Las Vegas. It cost about 218 million US dollars, and the first show was on 8 May 2009.',
+        'The fountain lies in an artificial lake of about 12 hectares at the foot of Burj Khalifa. It is some 275 metres long and can throw water up to about 150 metres, as high as a building of 50 floors. The name was chosen in a public competition.',
         'On 19 April 2025 it closed for renovation, with new tiles, lights and sound. It returned on 1 October 2025, and new water sculptures were being added during 2026.'
       ],
       religious: null,
@@ -2317,7 +2345,9 @@ TG.registerCountry('uae', 'en', {
         'Inside, visitors used to travel to an imagined 2071. New exhibitions are being built.'
       ],
       history: [
-        'The building was designed by the architect Shaun Killa. It is a ring of stainless steel, 77 metres high, and covered with Arabic writing that also serves as its windows.',
+        'The idea began with small exhibitions about the future that Dubai showed at the World Government Summit from 2014 on. Each year visitors could walk through a picture of coming life, and this grew into the plan for a museum of its own.',
+        'The building was designed by the architect Shaun Killa. It is a ring of stainless steel, 77 metres high, and covered with Arabic writing that also serves as its windows. The artist Mattar bin Lahej wrote the lines, which are words of Sheikh Mohammed bin Rashid about the future. The green hill stands for the earth, the ring for people, and the empty space for what we do not know yet.',
+        'There are no columns inside. A net of steel tubes, calculated by computer, carries the whole ring. Each of the 1,024 outer plates has its own shape and was made by robots.',
         'The opening was put off several times, also because of the pandemic. In the end it was held on 22 February 2022, a date chosen because it reads the same from both sides. Within a year more than one million people from 163 countries came.'
       ],
       religious: null,
@@ -2341,9 +2371,12 @@ TG.registerCountry('uae', 'en', {
         'While it is closed for restoration, enjoy it from the public beach at Umm Suqeim or from Souk Madinat Jumeirah.'
       ],
       history: [
+        'Sheikh Mohammed bin Rashid wanted a building that would stand for Dubai as the Opera House stands for Sydney. On the shore was the Chicago Beach Hotel, named after an American company that had built oil tanks there. It was later pulled down.',
         'Construction began in 1994. The design was led by the architect Tom Wright of the firm Atkins, who gave the hotel the shape of a sail.',
         'First an island had to be made in the sea, about 280 metres from the shore. For the hotel 230 concrete piles, each 40 metres long, were driven into the sand.',
-        'It opened in December 1999 and quickly became the symbol of modern Dubai. At 321 metres it was then the tallest hotel in the world.'
+        'The design kept the hotel in the sea so that its shadow would not fall on the beach. A great white cloth of glass fibre closes the side towards the land, and the designer Khuan Chew filled the inside with strong colours and gold leaf.',
+        'It opened in December 1999 and quickly became the symbol of modern Dubai. At 321 metres it was then the tallest hotel in the world.',
+        'In 2005 Roger Federer and Andre Agassi played tennis on its helicopter landing place, 210 metres above the sea, and the pictures went around the world.'
       ],
       religious: null,
       highlights: ['View from Sunset Beach', 'Night lighting'],
@@ -2389,6 +2422,7 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The design by Fernando Donis won a 2009 competition in which 926 ideas were sent in.',
+        'The two towers are 150 metres high, and a bridge with a glass floor joins them at the top. The place was chosen with care: on one side lie Deira and the old town on the Creek, on the other the towers of Sheikh Zayed Road. So the frame shows two times of the same city. Its golden outside follows the ring pattern of the Expo 2020 logo.',
         'The architect later went to court against the municipality, because he said he had received neither a contract nor payment. The city answered that the finished building was very different from his plan.',
         'The Frame opened to visitors in January 2018.'
       ],
@@ -2411,7 +2445,9 @@ TG.registerCountry('uae', 'en', {
         'From the ground it looks like an ordinary smart district. The View, on level 52 of the Palm Tower, is where the shape appears.'
       ],
       history: [
+        'Dubai had only about 70 kilometres of natural coast. A palm with many leaves gives far more beach than a round island, and that is how the shape came about.',
         'Work began in June 2001. The developer Nakheel had sand taken from the bottom of the Gulf and rock brought from the mountains, and out of them an island in the shape of a palm tree was built.',
+        'Ships sprayed the sand into place, guided by satellites. About 94 million cubic metres of sand and 7 million tons of rock were used. A curved breakwater some 11 kilometres long protects the houses from the waves. When the water inside moved too little, two openings were cut into it.',
         'The first residents moved in in 2006–2007, and about 500 families lived here by October 2007. Atlantis, the first hotel, opened in 2008, and the monorail came a year later.',
         'The View, high up in The Palm Tower, opened in 2021.'
       ],
@@ -2720,8 +2756,10 @@ TG.registerCountry('uae', 'en', {
         'You can also stay the night, have afternoon tea or see a show in the ship\'s theatre.'
       ],
       history: [
+        'The ship was built at the John Brown yard in Clydebank in Scotland, where the Queen Mary and the first Queen Elizabeth had been built too. People were starting to cross the ocean by plane, so the Cunard company planned a ship that could sail as a liner in summer and as a cruise ship in winter.',
         'Queen Elizabeth II launched and named the ship on 20 September 1967. The first voyage, from Southampton to New York, began on 2 May 1969.',
         'In May 1982 the ship was used in the Falklands War and carried 3,000 soldiers. In all it sailed more than five million miles.',
+        'In 1986 and 1987 the old steam engines were taken out and diesel engines were put in. For many years it was one of the fastest passenger ships in the world.',
         'It arrived in Dubai on 26 November 2008 to become a hotel, but the financial crisis delayed the plan for almost ten years. The hotel opened on 18 April 2018.'
       ],
       religious: null,
@@ -3337,6 +3375,7 @@ TG.registerCountry('uae', 'en', {
         'Two round towers on the hills above can be reached on foot and give a fine view of the palm gardens.'
       ],
       history: [
+        'Hatta lies in the Hajar Mountains, more than 100 kilometres from the city. In old times it was called Hajarain. It once belonged to the lands of the Sultan of Muscat and came to the rulers of Dubai in the 19th century. Water from the wadis and the cooler air made it a place for dates and a summer refuge.',
         'The village is thought to go back several centuries. The Juma Mosque, from 1780, is the oldest building in Hatta, and the fort was built in 1896.',
         'Two round towers stand above the village. They were built in the 1880s, when Sheikh Hasher bin Maktoum ruled.',
         'About 30 houses of mud, stone, reeds and palm wood were restored, and the place opened as a heritage village in 2001.'
@@ -3721,7 +3760,9 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'Little was written down about the early years of the market. Traders from India and Iran set up shops here in the early 20th century, when their ships stopped at the Creek on the way between the Gulf and India.',
-        'In the 1930s the pearl trade broke down because of cultured pearls from Japan, and gold took on a bigger role. By the 1940s people spoke of the Gold Souk, and free trade then brought more and more dealers.'
+        'In the 1930s the pearl trade broke down because of cultured pearls from Japan, and gold took on a bigger role. By the 1940s people spoke of the Gold Souk, and free trade then brought more and more dealers.',
+        'In the 1960s Dubai was one of the biggest buyers of gold in London. Much of it went on by fast dhow to India, where gold imports were strictly controlled at that time. In Dubai itself the trade was legal, and it made the merchants of Deira rich.',
+        'Today there are more than 300 shops under the wooden roofs, and the city checks the purity of what is sold. One window shows a huge gold ring of about 64 kilograms, the Star of Taiba, which Guinness World Records has listed as the largest in the world.'
       ],
       religious: null,
       highlights: ['Najmat Taiba, the giant ring', 'Bridal jewellery', 'Nearby Perfume and Spice souks'],
@@ -3784,7 +3825,8 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'This side of the Creek was the centre of the Indian merchant community from the 19th century. Gulf News describes the Souq Baniyan here as about 200 years old. Its name comes from the word for the Indian traders.',
-        'The market linked buyers in the Gulf with the cloth makers of South Asia.'
+        'The market linked buyers in the Gulf with the cloth makers of South Asia.',
+        'The shops stand in old houses of coral and plaster with wooden balconies, built by merchants close to the boats. Many families of traders from Sindh and Gujarat have been here for several generations. Their language, temples and food gave this bank of the Creek its own character. The roofed lane was restored with wood in the 1990s.'
       ],
       religious: null,
       highlights: ['Fabrics and pashminas', 'Tailors', 'Abra station at the end of the street'],
