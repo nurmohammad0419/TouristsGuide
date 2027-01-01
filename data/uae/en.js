@@ -2171,6 +2171,8 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'Built in 1955 as the summer retreat of Sheikh Rashid bin Saeed Al Maktoum, it stood among date palms and the houses of fishermen. It is said to take its name from a pearl bank called Umm Al Sheif.',
+        'A majlis is the place where a host receives his guests, and where anyone could bring a request or a complaint to the Ruler. In those years Jumeirah was far outside the town. In the hot evenings people sat on the open upper floor, where the breeze from the sea came in.',
+        'The walls are of coral stone and gypsum. The roof beams are mangrove poles brought by ship from East Africa, with mats of palm leaves above them. Water from a well runs through small channels to the palm trees in the garden.',
         'Here he received visitors and talked over public affairs and plans for the city. Today Dubai Culture looks after the building.'
       ],
       religious: null,
@@ -3805,7 +3807,8 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The market grew up beside the wharves where dhows brought spices from India, Iran and East Africa. One newspaper account puts its beginnings in the 1850s.',
-        'It long stayed small. A trader who came in 1967 remembers only six shops for herbs and spices. In the 1970s the number of shops grew. Most of the traders came from Iran, drawn by low customs duties.'
+        'It long stayed small. A trader who came in 1967 remembers only six shops for herbs and spices. In the 1970s the number of shops grew. Most of the traders came from Iran, drawn by low customs duties.',
+        'Sacks of dried lemons, rose buds, saffron and frankincense stand in front of the shops. Saffron is the most precious of them: more than half a million fine threads are needed for one kilo, and every one is picked by hand.'
       ],
       religious: null,
       highlights: ['Saffron and dried rosebuds', 'Frankincense and burners'],
@@ -4136,8 +4139,9 @@ TG.registerCountry('uae', 'en', {
         'The museum is one of the main venues of the Sharjah Biennial.'
       ],
       history: [
+        'Sheikh Sultan bin Muhammad Al Qasimi, the Ruler of Sharjah, writes books on history and plays for the theatre, and he collects old pictures of the East. He wanted art to have a house in his city. The Sharjah Biennial had already begun in 1993.',
         'It opened in April 1997 beside the old quarter, during the third Sharjah Biennial, a large art show that takes place every two years.',
-        'After a closure it reopened in December 2026, and the foundation gave it 28 works.'
+        'It reopened after a closure in December 2026 with 28 works given by the Barjeel Art Foundation. Another exhibition shows 140 pictures from the Ruler\'s own collection: Orientalist works that picture life in the East. The museum turns 30 in 2027, and its management calls it the first and largest art museum of its kind in the Gulf.'
       ],
       religious: null,
       highlights: ['Modern Arab masters', 'Art library'],
@@ -5774,7 +5778,10 @@ TG.registerCountry('uae', 'en', {
         'Warm mineral water of about 40 °C feeds separate bathing pools for men and women. A hotel and spa stand on the hill above.'
       ],
       history: [
-        'The springs have watered palm gardens here for thousands of years, and many ancient tombs are nearby. Khatt shows more than 5,000 years of settlement and is called the longest inhabited place in the emirate.'
+        'Rain that falls on the limestone mountains sinks deep into cracks, is warmed inside the earth and comes out again at the foot of the rocks. Three springs rise here. In a dry land such water meant life, and people stayed.',
+        'The springs have watered palm gardens here for thousands of years, and many ancient tombs are nearby. Khatt shows more than 5,000 years of settlement and is called the longest inhabited place in the emirate.',
+        'Archaeologists have counted more than 150 stone burial mounds in the mountains around Khatt and in other valleys of the north. The oldest are more than 5,000 years old. An early settlement at Khatt was found in 1968. A British report of 1908 speaks of 100 houses and 20,000 palm trees.',
+        'People have long bathed here to ease their pains. Until 1979 this was done in the simple old way, and then the place was developed into a bathing resort.'
       ],
       religious: null,
       highlights: ['Hot mineral pools', 'Palm gardens'],
