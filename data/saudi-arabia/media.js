@@ -5199,6 +5199,69 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "king-abdulaziz-castle-duba": [
   {
+   "src": "assets/photos/king-abdulaziz-castle-duba/2.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-abdulaziz-castle-duba/3.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-abdulaziz-castle-duba/4.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-abdulaziz-castle-duba/5.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-abdulaziz-castle-duba/6.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-abdulaziz-castle-duba/7.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/7-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-abdulaziz-castle-duba/8.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/8-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-abdulaziz-castle-duba/9.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/9-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/king-abdulaziz-castle-duba/10.webp",
+   "thumb": "assets/photos/king-abdulaziz-castle-duba/10-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
    "src": "assets/photos/king-abdulaziz-castle-duba/1.webp",
    "thumb": "assets/photos/king-abdulaziz-castle-duba/1-sm.webp",
    "credit": "Heritage Commission",
