@@ -8270,6 +8270,99 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   }
  ],
+ "duba-rock-caves": [
+  {
+   "src": "assets/photos/duba-rock-caves/2.webp",
+   "thumb": "assets/photos/duba-rock-caves/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/1.webp",
+   "thumb": "assets/photos/duba-rock-caves/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/3.webp",
+   "thumb": "assets/photos/duba-rock-caves/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/4.webp",
+   "thumb": "assets/photos/duba-rock-caves/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/5.webp",
+   "thumb": "assets/photos/duba-rock-caves/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/6.webp",
+   "thumb": "assets/photos/duba-rock-caves/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/7.webp",
+   "thumb": "assets/photos/duba-rock-caves/7-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/8.webp",
+   "thumb": "assets/photos/duba-rock-caves/8-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/9.webp",
+   "thumb": "assets/photos/duba-rock-caves/9-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/10.webp",
+   "thumb": "assets/photos/duba-rock-caves/10-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/11.webp",
+   "thumb": "assets/photos/duba-rock-caves/11-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/12.webp",
+   "thumb": "assets/photos/duba-rock-caves/12-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-rock-caves/13.webp",
+   "thumb": "assets/photos/duba-rock-caves/13-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
  "duba-corniche": [
   {
    "src": "assets/photos/duba-corniche/1.webp",
