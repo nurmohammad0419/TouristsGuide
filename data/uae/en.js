@@ -420,6 +420,7 @@ TG.registerCountry('uae', 'en', {
         'Craftsmen make pottery, glass and woven goods in the workshops, and the beach side looks straight across to the Corniche towers.'
       ],
       history: [
+        'Before oil, life in Abu Dhabi changed with the seasons. In summer the men went out on the pearl boats, and families moved to the date gardens of Liwa and Al Ain. In winter they herded camels or fished. From the 1960s the city grew so fast that within one generation children no longer knew a tent, a well or a palm house.',
         'The village was set up in 1993 on the instructions of Sheikh Zayed bin Sultan Al Nahyan and belongs to the Emirates Heritage Club. It is meant to help young people know the old ways of life. It is a reconstruction, not an original settlement.',
         'There is a traditional souk, a mosque and a camp. In the workshops people blow glass, form pots and spin yarn, and a small museum shows old objects.'
       ],
@@ -1489,8 +1490,10 @@ TG.registerCountry('uae', 'en', {
         'The displays cover the early days of policing in the oasis, with uniforms, weapons and photographs.'
       ],
       history: [
+        'In 1946 Sheikh Zayed became the Ruler\'s Representative in Al Ain. He settled quarrels between the tribes, cleaned out the old water channels and wanted the roads and the market to be safe. This tower belongs to those years.',
         'Sheikh Zayed had the fort built in 1948 to protect the town. At first it was only a square tower of several floors, and its name means "the square one". The outer wall was added by the late 1960s.',
-        'It became the police headquarters of the town and a prison, and it opened as the Police Museum in February 2019.'
+        'It became the police headquarters of the town and a prison, and it opened as the Police Museum in February 2019.',
+        'The museum is in the old police station beside the fort. The tower is younger than the other forts of the city, but it shows how the oasis changed from tribal guards to a modern police force.'
       ],
       religious: null,
       highlights: ['Tower-house architecture', 'Early police uniforms and photographs'],
@@ -1919,8 +1922,9 @@ TG.registerCountry('uae', 'en', {
         'It is a short visit, best combined with the fort.'
       ],
       history: [
+        'The first Islamic coins still followed older models. In the 7th century Arab rulers used silver dirhams with the picture of a Persian king, and only added words in Arabic. Later came coins with writing alone. Such early pieces are shown here beside gold dinars and silver dirhams of the Abbasid caliphs.',
         'The collection shows how far traders reached, from early Islamic mints to the money used in the Emirates before the dirham was introduced in 1973.',
-        'There are more than 470 rare coins, and the oldest are from the 7th century. We found no reliable record of when the museum opened.'
+        'There are more than 470 rare coins, and the oldest are from the 7th century. They come from many lands, among them Egypt, Türkiye and Morocco. The museum has eight small rooms in an old house of Al Fahidi. It is said to have been founded in 2004.'
       ],
       religious: null,
       highlights: ['Early Islamic coins', 'Money used in the Gulf before the dirham'],
@@ -2093,8 +2097,10 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'The house was known as Bait Al Banat, the house of the girls, after unmarried women who once lived here. It is reported that they were three sisters in the 1950s.',
+        'Ghubash grew up in this part of Deira. Books about the past of the Gulf spoke mostly of men, of sheikhs, captains and traders. But when the men were away for months on the pearl boats, women ran the homes, sold goods and looked after property. The museum was made to tell this side of the story.',
         'Professor Rafia Ghubash, a psychiatrist from the Emirates, planned the museum and paid for it herself. It opened at the end of 2012.',
-        'Its best-known part is about Ousha bint Khalifa, one of the most famous Arabic poets of the last century.'
+        'Its best-known part is about Ousha bint Khalifa, one of the most famous Arabic poets of the last century.',
+        'On the second floor a small centre does research on the history of women in the Emirates.'
       ],
       religious: null,
       highlights: ['Poet Ousha bint Khalifa room', 'Historic documents signed by women'],
@@ -2116,6 +2122,7 @@ TG.registerCountry('uae', 'en', {
         'Inside Naif police station, a small museum shows uniforms, weapons and photographs from the early days of Dubai Police.'
       ],
       history: [
+        'In the 1930s Deira was the larger half of the town, with a busy market. Dubai had no police force yet.',
         'The fort was built in 1939 on the orders of Sheikh Rashid bin Saeed Al Maktoum, on the edge of the old town. Its tower was used as a prison.',
         'The Dubai Police force was founded in the fort on 1 June 1956 with 29 members.',
         'In 1997 the new Naif police station was opened and part of the fort became a museum. The police still work next door.'
@@ -2256,6 +2263,7 @@ TG.registerCountry('uae', 'en', {
         'Most visitors admire it from outside.'
       ],
       history: [
+        'Around 1900 heavy taxes on the Persian side of the Gulf made many traders leave. Dubai took no customs duty, and the Ruler gave them land beside the Creek. Their families are still part of the city, and they brought their building crafts with them.',
         'The mosque was built in 1979 for the Shia community near the old Textile Souk. It is also known as the Ali ibn Abi Talib Mosque.',
         'Its coloured tiles follow the building style of Persia and recall the long links between the Creek and the Persian coast.'
       ],
@@ -4149,7 +4157,9 @@ TG.registerCountry('uae', 'en', {
         'Works in ink, wood and paint by calligraphers from the Arab world, Iran, Türkiye and beyond show how far one alphabet can be stretched.'
       ],
       history: [
-        'It opened on 12 June 2002 in the old house of Hamad Al Midfa. The whole museum is about one art, the art of beautiful Arabic writing.'
+        'Arabic writing became a great art because of the Quran. Muslims wanted to write its words as beautifully as they could, and over the centuries masters in Baghdad, Istanbul and Persia set rules for each style. In the Gulf most children learned their letters from a local teacher, who wrote verses for them on wooden boards.',
+        'It opened on 12 June 2002 in the old house of Hamad Al Midfa. The whole museum is about one art, the art of beautiful Arabic writing.',
+        'Most of the works are on paper and show verses from the Quran. In 2006 Sudan gave the museum 16 wooden boards of the kind used in Quran schools. There are also tools of the art, such as silver ink pots from the 18th century and boxes for pens.'
       ],
       religious: null,
       highlights: ['Classic and modern scripts', 'Hands-on activities for children'],
@@ -4238,8 +4248,10 @@ TG.registerCountry('uae', 'en', {
         'Models and films make it easy to follow, even for children.'
       ],
       history: [
+        'For a long time people believed that little had happened in this desert before oil and pearls. Digs in Sharjah proved the opposite. At Jebel Faya stone tools show that early humans were here more than 120,000 years ago. At Jebel Buhais, Mleiha and Dibba graves, houses and a fort from later times came to light.',
         'Excavations in Sharjah have been going on since 1973, when a team from Iraq came as the first. The emirate set up its own team in 1993 under Professor Sabah Jasim.',
-        'In the same year the museum was opened. Four years later it got more room and moved to its present building in Halwan in May 1997.'
+        'In the same year the museum was opened. Four years later it got more room and moved to its present building in Halwan in May 1997.',
+        'It is regarded as the first museum in the UAE that is only for archaeology. The halls follow time, from the Stone Age to the centuries just before Islam, so a visit here is a good start before you drive out to Mleiha.'
       ],
       religious: null,
       highlights: ['Gold bridle from Mleiha', 'Early South Arabian inscriptions', 'Little Archaeologist hall for children'],
@@ -4412,7 +4424,8 @@ TG.registerCountry('uae', 'en', {
       ],
       history: [
         'Work began in 2014, and Sheikh Sultan bin Muhammad Al Qasimi opened the mosque on 10 May 2019. It cost about 300 million dirhams.',
-        'With room for about 25,000 people it is the largest mosque in the emirate. Before that, King Faisal Mosque was the largest.'
+        'With room for about 25,000 people it is the largest mosque in the emirate. Before that, King Faisal Mosque was the largest.',
+        'Visitors of any religion may come in. They have paths of their own, so that the people at prayer are not disturbed. At night the lit domes can be seen from the desert road from far away.'
       ],
       religious: ['An active mosque. Muslims may join all prayers; visitors of other faiths are welcome in the visitor areas outside prayer times.'],
       highlights: ['Central dome 45 metres high', 'Gold and stone calligraphy', 'Night lighting'],
@@ -4454,7 +4467,10 @@ TG.registerCountry('uae', 'en', {
         'Its two slim minarets and wide prayer hall overlook Al Ittihad Square. Before Sharjah Mosque was built, it was the largest in the emirate, with room for about 16,000 people.'
       ],
       history: [
+        'In the 1980s Sharjah was growing fast, and the old small mosques no longer had room for everyone on Fridays. Work on a new large mosque began in 1984. The architect Abdul Rahman Al Junaidi chose clean lines and almost no decoration, with one small dome between two simple minarets.',
         'It opened in 1987 and is named after King Faisal of Saudi Arabia, who is remembered for his support of the emirate.',
+        'Many people think that Saudi Arabia paid for it. The King Faisal Foundation has said that it had no part in the cost or the planning. The plain style had an effect on later buildings in the country.',
+        'On the second floor is the office of Islamic affairs, with a library of almost 7,000 books on Islamic history and thought.',
         'It has room for more than 16,000 people. For over 30 years it was the largest mosque in Sharjah, until Sharjah Mosque opened in 2019.'
       ],
       religious: ['An active Friday mosque, open to Muslims for all prayers.'],
@@ -5158,7 +5174,8 @@ TG.registerCountry('uae', 'en', {
         'One of the largest mosques in Ajman has a white exterior, decorated domes and tall minarets. It is most beautiful when it is lit after sunset.'
       ],
       history: [
-        'It opened in 2018 and is named after Sheikh Zayed bin Sultan, the first President of the UAE.'
+        'It opened in 2018 and is named after Sheikh Zayed bin Sultan, the first President of the UAE.',
+        'Sheikh Zayed ruled Abu Dhabi from 1966 and led the young country from 1971 until his death in 2004. Mosques in several emirates carry his name, among them the great white mosque in Abu Dhabi and those of Fujairah and Ras Al Khaimah.'
       ],
       religious: ['An active Friday mosque, open to Muslims for all prayers. Other visitors should ask permission before going in.'],
       highlights: ['Painted domes', 'Evening lighting'],
@@ -5578,8 +5595,10 @@ TG.registerCountry('uae', 'en', {
         'A rough path climbs to the ruins of a medieval palace and water tank above the palm gardens. In the plain below lie more than a hundred prehistoric tombs.'
       ],
       history: [
+        'The tombs at Shimal are far older, from the Umm an-Nar and Wadi Suq periods. The oldest were built between 2600 and 2000 BC. Archaeologists dug here in the 1980s, and in 1989 the government put Shimal under protection.',
+        'The old trading town of Julfar lay below on the coast. To keep raiders away from the town and the palm gardens, a wall about 7 kilometres long was built from here to the sea. It is known as Wadi Sur and had watchtowers about every 150 metres. Parts of it can still be seen.',
         'People call it the palace of the Queen of Sheba or Queen Zenobia, but it was built for the rulers of Julfar in the Middle Ages. The heritage department dates it to the 13th to 16th centuries and calls it the only old Islamic palace known in the UAE.',
-        'The tombs at Shimal are far older, from the Umm an-Nar and Wadi Suq periods. The oldest were built between 2600 and 2000 BC. Archaeologists dug here in the 1980s, and in 1989 the government put Shimal under protection.'
+        'After the 16th century the palace was no longer a home for rulers. The people of the gardens climbed up to it when danger came. Shimal is now on the UAE\'s list of places proposed for UNESCO World Heritage.'
       ],
       religious: null,
       highlights: ['Palace ruins and cistern', 'Wadi Suq tombs'],
@@ -6002,7 +6021,9 @@ TG.registerCountry('uae', 'en', {
         'White granite and marble, 65 domes and tall minarets rise against the mountains. The mosque and its courtyards can hold about 28,000 worshippers.'
       ],
       history: [
-        'It opened in 2015 and is named after the founding President of the UAE. It follows the Ottoman style and is the second largest mosque in the country. Sources differ on how many people it holds, from 20,000 to 32,000.'
+        'Fujairah is the home of Al Bidya Mosque, the oldest mosque in the UAE that is still used. It is tiny and was built of stone and mud. For the big prayers of Friday and Eid the city needed far more room. Work on this great mosque began in May 2010.',
+        'It opened in 2015 and is named after the founding President of the UAE. It follows the Ottoman style and is the second largest mosque in the country. Sources differ on how many people it holds, from 20,000 to 32,000.',
+        'The Ruler, Sheikh Hamad bin Mohammed Al Sharqi, attended the first Eid prayer here. The mosque has 65 domes and six minarets, and the tallest are about 100 metres high. Reports of the cost differ between 200 and 237 million dirhams. White stone outside and the bare brown mountains behind it make it visible from far away.'
       ],
       religious: ['An active Friday mosque, open to Muslims for all prayers.'],
       highlights: ['Mountain backdrop', 'Night lighting'],
@@ -6046,7 +6067,9 @@ TG.registerCountry('uae', 'en', {
         'Archaeology halls show soapstone vessels, copper and pottery from local graves. Heritage halls cover farming, fishing, crafts, clothes and weapons.'
       ],
       history: [
-        'A small display began in a library in 1969, with coins, farm tools, pottery and weapons. The museum opened in November 1991, when the emirate also set up its department for antiquities and heritage.'
+        'A small display began in a library in 1969, with coins, farm tools, pottery and weapons. The museum opened in November 1991, when the emirate also set up its department for antiquities and heritage.',
+        'In 1998 it was enlarged with two big halls for archaeology and three for heritage. Many of the finds come from graves at Qidfa, Al Bidya, Dibba and Al Bithnah. They lie in the narrow strip between the mountains and the sea.',
+        'There are Bronze and Iron Age weapons, painted pots, vessels cut from soft stone and silver coins from before Islam. An ostrich egg is among the best-known pieces. Together they show that people lived and traded on this coast thousands of years ago.'
       ],
       religious: null,
       highlights: ['Bronze and Iron Age finds', 'Model palm-frond house'],
