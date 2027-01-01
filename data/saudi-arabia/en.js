@@ -1241,7 +1241,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       religious: null,
       highlights: ['Four circular corner towers', 'Central courtyard', "Mosque and well inside the courtyard", 'Coastal Hajj-route history'],
-      hours: { summary: 'Unconfirmed — check locally', details: [], note: "A project sign at Al-Khuraybah lists restoration work at Al-Muwaylih from March 2025 to March 2026; ask locally whether any part is closed." },
+      hours: { summary: 'Unconfirmed — check locally', details: [], note: "A project sign at Al-Khuraybah lists restoration work at Al-Muwaylih from March 2025 to March 2026; ask locally whether any part is closed. Visitor photos show a fence around the fort, so you may only be able to see it from outside. The ruins of old stone houses nearby are roped off and propped up." },
       tickets: { required: false, price: 'Free (likely)', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Tabuk (TUU) or Al-Wajh (EJH)', road: 'Near Al-Muwaylih village, on the Duba–Sharma road.', transport: 'Car.' },
       bestTime: 'October – April', duration: '30–45 minutes', dress: 'Casual.', tips: ['Combine with Duba and the Red Sea coast.', "The fort is protected by the antiquities law: do not write on, damage or remove anything."]

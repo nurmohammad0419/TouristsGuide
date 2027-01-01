@@ -5120,6 +5120,69 @@ TG.registerMedia('saudi-arabia', { spots: {
  ],
  "al-muwaylih-castle": [
   {
+   "src": "assets/photos/al-muwaylih-castle/3.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-muwaylih-castle/4.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-muwaylih-castle/5.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-muwaylih-castle/6.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-muwaylih-castle/7.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/7-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-muwaylih-castle/8.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/8-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-muwaylih-castle/9.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/9-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-muwaylih-castle/10.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/10-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/al-muwaylih-castle/11.webp",
+   "thumb": "assets/photos/al-muwaylih-castle/11-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
    "src": "assets/photos/al-muwaylih-castle/1.webp",
    "thumb": "assets/photos/al-muwaylih-castle/1-sm.webp",
    "credit": "اسماعيل مولوي",
