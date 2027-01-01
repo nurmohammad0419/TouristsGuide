@@ -2272,7 +2272,10 @@ TG.registerCountry('egypt', 'en', {
       coords: [27.221, 33.93], wiki: 'https://en.wikipedia.org/wiki/Giftun_Islands',
       tagline: 'White sand and clear water, an hour from the hotel.',
       overview: ['Two desert islands off Hurghada have pale beaches and shallow turquoise water. Day boats stop at reefs around them for snorkelling and then at a beach such as Orange Bay or Mahmya.'],
-      history: ['The islands are part of a protected area, so there is no hotel on them. Visitor numbers and beach areas are limited to protect the reefs and the seabirds that nest here.'],
+      history: [
+        'The islands are old coral reefs that were left above the water when the level of the sea changed. Nobody lives on them, because there is no fresh water. Fishermen from the coast used the beaches for short stops.',
+        'When diving brought crowds to Hurghada in the 1980s and 1990s, anchors broke a lot of coral. Mooring lines were then fixed at the reefs so that boats do not have to drop anchor. The islands are part of a protected area, so there is no hotel on them. Visitor numbers and beach areas are limited to protect the reefs and the seabirds that nest here.'
+      ],
       religious: null,
       highlights: ['Snorkelling over coral gardens', 'Long sandy beaches', 'Chance of seeing dolphins'],
       hours: { summary: 'Day trips, about 8:30 – 16:30', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2289,8 +2292,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Fish market, mosque and seaside cafés.',
       overview: ['Away from the resorts, the old quarter of El Dahar has a real market, and the harbour has boat builders and a busy fish market. The marina next to it is lined with cafés, with the white El Mina Mosque beside the water.'],
       history: [
-        'Hurghada was founded as a fishing village in the early 20th century, and oil was found nearby soon afterwards.',
-        'Hotels followed from the 1980s, and it is now the largest resort town on the Red Sea.'
+        'At the end of the 19th century fishermen of the Ababda people settled by a natural harbour here. In 1905 the place was recognised as a town, and a visitor of 1906 counted only six simple houses.',
+        'Oil was found nearby in 1913, and a British company began to export it. Workers came from Upper Egypt, and the old quarter of El Dahar grew around their market and mosque. King Farouk had a rest house built by the sea.',
+        'During the wars with Israel the coast was a military zone. Peace in 1979 opened the door to visitors. In the 1980s the governor decided that the future lay in tourism and not in oil. Hotels were built along more than 30 kilometres of coast, and Hurghada became the largest resort town on the Red Sea. The marina with its promenade followed in the 2000s.'
       ],
       religious: null,
       highlights: ['El Mina Mosque', 'Marina promenade', 'Fish market', 'El Dahar souk'],
@@ -2307,7 +2311,10 @@ TG.registerCountry('egypt', 'en', {
       coords: [27.1606, 33.8217],
       tagline: 'A cool evening with the pharaohs by the sea.',
       overview: ['If you cannot travel to Luxor, this modern museum gives a good taste of ancient Egypt, with statues, jewellery, coffins and royal objects, arranged around the idea of beauty.'],
-      history: ['It opened in February 2020 as the first antiquities museum on the Red Sea coast and was built together with a private partner.'],
+      history: [
+        'Millions of people come to the Red Sea for the beach and never see the Nile Valley. The idea of this museum was to bring some of Egypt\'s past to them. It opened in February 2020 as the first antiquities museum on the Red Sea coast and was built together with a private partner, which was new for the country.',
+        'The objects came from the stores of older museums. They follow the theme of beauty and daily life through the ages, from perfume jars, mirrors and jewellery of ancient Egypt to furniture of the royal family of the 19th and 20th centuries. A few weeks after the opening the museum had to close for a time because of the coronavirus.'
+      ],
       religious: null,
       highlights: ['Statue of Queen Meritamun', 'Ancient cosmetics and jewellery', 'Royal carriages and dress'],
       hours: { summary: 'Daily from 10:00 to 12:00 or 13:00, and from 17:00 to about 22:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2339,7 +2346,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [27.4079, 33.676], wiki: 'https://en.wikipedia.org/wiki/El_Gouna',
       tagline: 'Lagoons, bridges and kites on the wind.',
       overview: ['A planned resort town is spread over islands and lagoons north of Hurghada, with low coloured houses, marinas and bike paths. Its steady wind and shallow water make it a top place for kitesurfing.'],
-      history: ['The businessman Samih Sawiris began building El Gouna in 1989. The El Gouna Film Festival has brought Arab and foreign stars here since 2017.'],
+      history: [
+        'In 1989 the businessman Samih Sawiris was looking for a place on the empty coast to keep his boat and build a few houses for friends. The plan grew into a whole town. Canals were dug so that sea water could flow between small islands, and the name means the lagoon.',
+        'Architects were asked to avoid high towers. Many houses use domes, arches and earth colours, an idea taken from Hassan Fathy and the villages of Nubia. The American Michael Graves designed one of the best-known hotels.',
+        'The town has its own hospital, schools, a branch of a Berlin university, a football club and a system for using waste water again in the gardens. The El Gouna Film Festival has brought Arab and foreign stars here since 2017.'
+      ],
       religious: null,
       highlights: ['Abu Tig Marina', 'Kitesurf beaches', 'Lagoon boat rides'],
       hours: { summary: 'Always open; visitors may need to pass a gate', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2359,8 +2370,10 @@ TG.registerCountry('egypt', 'en', {
         'More than 1,100 steps climb to the cave where Saint Anthony lived alone.'
       ],
       history: [
-        'Anthony, an Egyptian farmer\'s son, withdrew into this desert in the late 3rd century and is called the father of monks. His followers built the monastery after his death in 356.',
-        'It was attacked and rebuilt several times. The paintings date mostly from 1232 and 1233.'
+        'Anthony was born about 251, the son of a rich farmer on the Nile. One day he heard in church the words about giving everything to the poor. He sold his land and went away to live alone. In the end he settled in a cave high above this spring. He is called the father of monks and is said to have lived to the age of 105.',
+        'After his death in 356 his followers built small cells and a church near the water. This makes it one of the oldest monasteries in the world. His life story, written by Bishop Athanasius, was read everywhere and led people in many lands to become monks.',
+        'The monastery was attacked and rebuilt several times. Late in the 15th century it was even left empty for some decades. High walls were put up, and for a long time visitors were pulled up in a basket because there was no door.',
+        'The paintings in the old church date mostly from 1232 and 1233. They were black with smoke until Italian and American specialists cleaned them in the late 1990s. Under the floor of another church, remains of very early cells came to light.'
       ],
       religious: ['A working Coptic Orthodox monastery.'],
       highlights: ['Church of Saint Anthony with wall paintings', 'Cave of Saint Anthony', 'Old walls and gardens'],
@@ -2378,8 +2391,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A cave church in a red valley.',
       overview: ['Smaller and quieter than Saint Anthony\'s, this monastery hides in a narrow valley near the sea. Its cave church holds the tomb of Saint Paul and simple, lively wall paintings.'],
       history: [
-        'Tradition says that Paul of Thebes lived here alone for about 80 years, fed by a raven, and that Anthony visited him before he died in the 4th century.',
-        'A monk repainted parts of the church in 1713, which explains the childlike style of some figures.'
+        'Tradition says that Paul came from Thebes and fled into this desert as a young man, when Christians were being killed under the emperor Decius about 250. He lived alone in a cave for about 80 years. A palm tree gave him clothes and fruit, and a raven brought him half a loaf of bread each day.',
+        'When he was very old, Saint Anthony found him, and that day the raven brought a whole loaf. Anthony buried him soon after. The story was written down by Saint Jerome, and the raven and the two lions that dug the grave appear in pictures of Paul everywhere.',
+        'A church was built around the cave, probably in the 5th century, and the monastery grew above it. It always had close ties with Saint Anthony\'s. Raids left it empty for long periods, and it came back to life around 1700.',
+        'A monk repainted parts of the cave church in 1713, which explains the childlike style of some figures. The paintings were cleaned and the walls made safe between 2001 and 2005 with American help.'
       ],
       religious: ['A working Coptic Orthodox monastery.'],
       highlights: ['Cave Church of Saint Paul', 'Old tower', 'Mill and spring'],
@@ -2397,8 +2412,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A sleepy port that once fed Mecca.',
       overview: ['Most visitors pass by this small town between Hurghada and Marsa Alam, which has kept its old lanes, wooden balconies and seafront. The Ottoman fort tells the story of the port and its desert road.'],
       history: [
-        'For centuries pilgrims and grain left from here for Arabia, and coffee and spices came back. Ancient ships to the land of Punt and Roman ships to India used harbours nearby.',
-        'The fort was built by the Ottomans in the 16th century. French and British soldiers fought over it in 1799 and 1801. When the Suez Canal opened in 1869, the town lost its trade.'
+        'This is the point where the Red Sea comes closest to the Nile, so the desert road through Wadi Hammamat was used for thousands of years. Roman ships to India sailed from Myos Hormos, about eight kilometres north of the town. The same harbour was busy again in the 13th century with pilgrims and with traders in pepper.',
+        'The Ottomans founded the present town. Sultan Selim II ordered the fort in 1571 to guard the harbour. For centuries grain for Mecca and Medina left from here, and coffee and spices came back.',
+        'Napoleon\'s soldiers took the fort in 1799, and two British ships fired thousands of balls at it without success. In 1801 a British army from India landed here and marched to the Nile.',
+        'When the Suez Canal opened in 1869, the town lost its trade. In the early 20th century an Italian company mined phosphate nearby and built offices, houses and a church, which still stand by the shore. Later the mines closed too, and that is why the quiet old streets have survived.'
       ],
       religious: null,
       highlights: ['Ottoman fort', 'Old police station on the seafront', 'Coral reefs just off the beach'],
@@ -2415,7 +2432,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [25.338, 34.739], wiki: 'https://en.wikipedia.org/wiki/Abu_Dabbab',
       tagline: 'Swim beside giant green turtles.',
       overview: ['Sea grass grows in this wide sandy bay, and large green turtles come to graze on it a short swim from the beach. With great luck you may also see a dugong, the shy sea cow.'],
-      history: ['Only a small number of dugongs are left along the Egyptian coast. Rangers and researchers ask swimmers to keep their distance, because noise and crowds drive the animals away.'],
+      history: [
+        'The bay was known only to fishermen and Bedouin until the coast road and the airport of Marsa Alam brought visitors in the early 2000s. The sea grass on its sandy floor is the reason why green turtles and sometimes a dugong come so close to the beach.',
+        'Dugongs are related to elephants and not to whales. Sailors who saw them from far away may have started the old tales of mermaids. Only a small number are left along the Egyptian coast. Rangers and researchers ask swimmers to keep their distance, because noise and crowds drive the animals away.',
+        'Scientists know the area for something else as well. Many very small earthquakes happen under these hills, and local people have long told of a sound like distant cannon.'
+      ],
       religious: null,
       highlights: ['Green sea turtles', 'Sea grass meadow', 'Reefs on both sides of the bay'],
       hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2431,7 +2452,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [24.9858, 34.9966], wiki: 'https://en.wikipedia.org/wiki/Samadai_Reef',
       tagline: 'A reef where wild dolphins come to sleep.',
       overview: ['A horseshoe-shaped reef forms a calm lagoon where spinner dolphins rest during the day. Boats stay outside, and swimmers may enter only the marked part.'],
-      history: ['After uncontrolled tourism disturbed the animals, the authorities closed the reef and reopened it in January 2004 with zones, limited visitor numbers and a fee. It became a model for other places.'],
+      history: [
+        'The reef has the shape of a horseshoe, and the water inside is calm and shallow. Spinner dolphins hunt far out at night and come here by day to rest and to look after their young. They are named after their habit of turning in the air when they jump.',
+        'In the early 2000s the news spread, and up to several hundred people a day jumped into the water to swim with them. The animals could not sleep and began to stay away. After this uncontrolled tourism the authorities closed the reef.',
+        'It reopened in January 2004 with zones, limited visitor numbers and a fee. The inner part belongs to the dolphins alone. The dolphins came back, and the plan became a model for other places.'
+      ],
       religious: null,
       highlights: ['Wild spinner dolphins', 'Coral towers', 'Clear shallow lagoon'],
       hours: { summary: 'Day boats, usually 9:00 – 15:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2448,8 +2473,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Emerald mines, gazelles and empty beaches.',
       overview: ['A wide desert valley runs down to mangroves and some of the quietest beaches in Egypt. Inland are gazelles, acacia trees and the ruins of Roman emerald mines.'],
       history: [
-        'The Romans knew this area as Mons Smaragdus, the emerald mountain, and mined green stones at Sikait and nearby places.',
-        'The park was created in 2003. The Ababda, who have lived here for generations, work as guides and share their coffee tradition.'
+        'The Romans knew this area as Mons Smaragdus, the emerald mountain. It was the only source of emeralds in their whole empire. Hundreds of narrow shafts were cut by hand at Sikait and nearby places. Miners lived there in stone houses, and small temples were cut into the rock.',
+        'Mining went on into Islamic times and then stopped. The French traveller Frédéric Cailliaud found the forgotten mines again in 1816 for Muhammad Ali. The stones left were poor, and better ones came from Colombia.',
+        'The park was created in 2003. It protects mountains, desert, mangroves and reefs together, with gazelles, ibex, turtles and dugongs. The Ababda, who have lived here for generations, work as guides and share their coffee tradition, called jabana.'
       ],
       religious: null,
       highlights: ['Mangroves and seabirds', 'Temple and mines of Sikait', 'Ras Hankorab beach', 'Ababda culture'],
@@ -2466,7 +2492,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [26.7458, 33.947], wiki: 'https://en.wikipedia.org/wiki/Safaga',
       tagline: 'Wind, dunes of black sand and deep reefs.',
       overview: ['This working port town has steady wind for windsurfers and good diving beyond the bay. Many Egyptians also come for its black sand and salty water, which they believe help skin and joint problems.'],
-      history: ['Ferries to Duba in Saudi Arabia leave from here, and ships once carried phosphate from the mines behind. In ancient times the port of Mersa Gawasis, a little to the south, sent expeditions to Punt.'],
+      history: [
+        'The bay is sheltered by an island and has been a good harbour since ancient times. About 22 kilometres south lies Mersa Gawasis, the oldest known seaport of the pharaohs on this coast. Ships were built on the Nile, taken apart, carried across the desert and put together again here. One text speaks of more than 3,000 men for a single journey.',
+        'From there they sailed to Punt for incense, gold and ebony, mostly between 2000 and 1750 BC. Since 2001 archaeologists from Boston and Naples have found caves with ship timbers and coils of rope that look as if the sailors had just left them.',
+        'The modern town grew in the 20th century around the export of phosphate from the mines behind. Ferries to Duba in Saudi Arabia carry workers and pilgrims. In December 1991 the ferry Salem Express hit a reef near here on the way back from Jeddah, and more than 400 people died. Today strong winds and quiet reefs draw surfers and divers.'
+      ],
       religious: null,
       highlights: ['Windsurfing', 'Reefs of Abu Kafan and Panorama', 'Quiet beaches'],
       hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2483,9 +2513,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Seventeen centuries of prayer at the foot of Mount Sinai.',
       overview: ['Granite walls enclose the oldest Christian monastery that has never stopped working. Visitors see the basilica, the bush that monks connect with the burning bush of Moses, and a small museum with some of the oldest icons in the world.'],
       history: [
-        'A chapel was built here in the 4th century. Emperor Justinian ordered the walls and the church between 548 and 565, and the timber roof still has beams from that time.',
-        'A document kept here is said to record a promise of protection from the Prophet Muhammad (peace be upon him), and a small mosque was built inside the walls in Fatimid times. The library is second in importance only to the Vatican\'s. The Codex Sinaiticus, a 4th-century Bible, came from here.',
-        'UNESCO listed the area in 2002. An Egyptian court ruling about the monastery\'s land caused wide debate in May 2025; the monastery has stayed open to visitors.'
+        'Christian hermits lived at the foot of the mountain in the 4th century and honoured a bush that they believed to be the burning bush of Moses. Emperor Justinian ordered the high walls and the church between 548 and 565. The timber roof still has beams from that time, and the same monks\' community has prayed here ever since.',
+        'A document kept here is said to record a promise of protection from the Prophet Muhammad (peace be upon him), and a small mosque was built inside the walls in Fatimid times. The name came later, when monks said they had found the body of Saint Catherine of Alexandria on a nearby peak.',
+        'The desert and the walls saved treasures that were lost elsewhere. There are about 2,000 icons, some from the 6th century, and a library of old manuscripts second only to the Vatican\'s. The German scholar Tischendorf took most of the Codex Sinaiticus, a 4th-century Bible, in the 19th century. In 1975 more of its pages were found behind a wall.',
+        'UNESCO listed the area in 2002. A court ruling of May 2025 said that the land belongs to the state and that the monks may use it. This caused wide debate. In October 2026 the archbishop agreed to sign a contract with Egypt to settle the question. The monastery has stayed open to visitors.'
       ],
       religious: ['A working Greek Orthodox monastery. The mountain and the site are holy to Jews, Christians and Muslims.'],
       highlights: ['Basilica with the mosaic of the Transfiguration', 'Burning bush', 'Icons and manuscripts in the Sacred Sacristy'],
@@ -2506,8 +2537,10 @@ TG.registerCountry('egypt', 'en', {
         'There are two ways: a long camel path, and 3,750 stone steps laid by monks.'
       ],
       history: [
-        'By a tradition going back to at least the 4th century, this is where Moses received the Ten Commandments. Scholars have suggested other mountains as well.',
-        'The Qur\'an also speaks of Mount Sinai, and the place is honoured by Jews, Christians and Muslims.'
+        'By a tradition going back to at least the 4th century, this is where Moses received the Ten Commandments. The pilgrim Egeria climbed the mountain around 383 and wrote that monks showed her the place. Scholars have suggested other mountains as well, and there is no proof.',
+        'The Qur\'an also speaks of Mount Sinai and of God\'s words to Moses, and the place is honoured by Jews, Christians and Muslims. On the top, at 2,285 metres, stand a small mosque and a chapel. The chapel was built in 1934 with stones of a church from the time of Justinian.',
+        'Monks laid some 3,750 steps straight up the rock. One story says that a single monk made them as a penance. The easier camel path was made in the 19th century under the ruler Abbas I, who wanted to build a palace on a mountain nearby.',
+        'The Jebeliya Bedouin guide the walkers. By their tradition they descend from soldiers whom Justinian sent to guard the monastery.'
       ],
       religious: ['A place of prayer for three faiths; please be quiet on the summit.'],
       highlights: ['Sunrise from the summit', 'Steps of Repentance', 'Elijah\'s Basin with old cypress trees'],
@@ -2524,7 +2557,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [27.733, 34.253], wiki: 'https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park',
       tagline: 'Where two gulfs meet over a wall of coral.',
       overview: ['At the southern tip of Sinai, coral walls drop hundreds of metres into deep blue water full of fish. On land there are mangroves, a salt lake and a narrow crack in the ground made by earthquakes.'],
-      history: ['This was Egypt\'s first national park, created in 1983. Clean currents from the Gulf of Aqaba and the Gulf of Suez meet here, so the reefs are among the richest in the northern Red Sea.'],
+      history: [
+        'The southern tip of Sinai is an old coral reef that was lifted above the sea. Clean currents from the Gulf of Aqaba and the Gulf of Suez meet here, so the reefs are among the richest in the northern Red Sea. The seabed falls away to great depths close to the shore.',
+        'Soon after Sinai came back to Egypt, people feared that hotels and fishing would destroy this place. In 1983 it became Egypt\'s first national park. Fishing was banned and fixed moorings were set for boats, and it grew into a model for parks around the Red Sea.',
+        'Ships have often come to grief here. The cargo ship Yolanda sank in 1980, and divers still see the bathroom tiles and toilets it carried. Further west lies the Thistlegorm, a British supply ship bombed in October 1941 with motorcycles and trucks on board. Jacques Cousteau made it known in the 1950s, and it is one of the most famous wrecks in the world.'
+      ],
       religious: null,
       highlights: ['Shark and Yolanda reefs', 'Mangrove channel', 'Magic Lake', 'Snorkelling from the shore'],
       hours: { summary: 'Daily about 8:00 – 17:00', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2540,7 +2577,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [27.913, 34.329], wiki: 'https://en.wikipedia.org/wiki/Naama_Bay',
       tagline: 'The lively heart of Sharm.',
       overview: ['A crescent of sand is backed by a car-free promenade with cafés, shops, dive centres and night life. Glass-bottom boats and day trips leave from the jetties.'],
-      history: ['Sharm El Sheikh was a small fishing and military place until the 1970s. Naama Bay was the first part to be built for tourists and made the town famous among divers.'],
+      history: [
+        'Sharm El Sheikh was a small fishing and military place for most of its history. Israel occupied Sinai in the war of 1967 and built the first small hotels and diving centres in this bay. After the peace treaty of 1979 the land was returned to Egypt step by step, and Sharm was handed back in April 1982.',
+        'Naama Bay was the first part to be built for tourists and made the town famous among divers. In the 1990s it had its hotels, its promenade and its night life, while the other bays were still empty.',
+        'The town has hosted many peace meetings and the UN climate conference of 2022. It has also known hard times. Bombs killed dozens of people here and in the old market in July 2005, and tourism fell after 2011 and again after a Russian plane was brought down in 2015. Each time the visitors came back.'
+      ],
       religious: null,
       highlights: ['Evening promenade', 'Dive centres', 'Glass-bottom boats'],
       hours: { summary: 'Always open; busiest from sunset to midnight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2556,7 +2597,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [27.8668, 34.2949], wiki: 'https://en.wikipedia.org/wiki/Al_Sahaba_Mosque',
       tagline: 'A fairy-tale mosque above the old market.',
       overview: ['Fatimid, Mamluk and Ottoman shapes mix in this striking mosque with its two tall minarets and crowd of domes. Around it, the Old Market sells spices, lamps and fresh fish, and a cliff with a waterfall is lit in the evening.'],
-      history: ['The mosque was designed by the Egyptian architect Fouad Tawfik and opened in 2017. It can hold about 3,000 people.'],
+      history: [
+        'The quarter around Sharm el-Maya harbour is the oldest part of the town. Before the big hotels came, fishermen and traders had their simple shops here. People still call it the Old Market, although most of the buildings are new.',
+        'Work on the mosque began in 2011 with donations collected by a local charity. In 2015 President el-Sisi told the government to pay for the last stage. It was designed by the Egyptian architect Fouad Tawfik and opened in 2017. It can hold about 3,000 people.',
+        'The architect mixed Fatimid, Mamluk and Ottoman forms, with two tall minarets and many domes against the red cliff. The name honours the companions of the Prophet Muhammad (peace be upon him).'
+      ],
       religious: ['A working mosque. Robes are usually lent to visitors.'],
       highlights: ['Mosque at night', 'Old Market', 'Artificial waterfall'],
       hours: { summary: 'Mosque open daily outside prayer times; market until late evening', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2589,8 +2634,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Four famous reefs in a busy strait.',
       overview: ['Jackson, Woodhouse, Thomas and Gordon reefs stand in a row in the narrow strait, with coral walls, turtles and sometimes sharks. Most boat trips from Sharm stop here to dive or snorkel.'],
       history: [
-        'Gordon and Jackson reefs carry the wrecks of cargo ships. The reefs are named after British map makers of the 19th century.',
-        'The strait is the only way to the Gulf of Aqaba, and closing it was one of the causes of the war of 1967. Egypt handed Tiran Island to Saudi Arabia under an agreement approved in 2017.'
+        'Four reefs stand in a line in the middle of the strait, named Gordon, Thomas, Woodhouse and Jackson after British map makers of the 19th century. The narrow passage has always been dangerous. Two cargo ships that ran aground in the early 1980s can still be seen on Gordon and Jackson.',
+        'In late Roman times an island called Iotabe had a customs station for goods from Arabia and India. Many scholars think that it was Tiran.',
+        'The strait is the only way by sea to the Gulf of Aqaba. Egypt closed it to Israeli ships in May 1967, and this was one of the causes of the war that began in June. International peacekeepers have watched over free passage since 1982.',
+        'Egypt handed Tiran Island and its neighbour Sanafir to Saudi Arabia under an agreement approved in 2017. Boats from Sharm visit the reefs, but nobody goes ashore.'
       ],
       religious: null,
       highlights: ['Jackson Reef', 'Rusty shipwreck on Gordon Reef', 'Drift snorkelling'],
@@ -2608,8 +2655,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Barefoot, slow and very blue.',
       overview: ['Once a Bedouin village, Dahab has a long seafront of cushions, cafés and small dive shops. You can snorkel straight from the shore, learn to freedive or kitesurf, and watch the mountains of Saudi Arabia turn pink across the gulf.'],
       history: [
-        'Bedouin of the Muzeina tribe have lived here for a long time, and the Nabataeans had a port nearby about 2,000 years ago. Backpackers began to come in the 1970s and 1980s.',
-        'A bomb attack on the promenade killed 23 people in April 2006. The town recovered and is a favourite of independent travellers.'
+        'The Nabataeans, the people of Petra, had a small port here about 2,000 years ago. Egyptian archaeologists have dug out walls and storerooms of it close to the beach. The name means gold, perhaps because of the colour of the sand.',
+        'Bedouin of the Muzeina tribe have lived here for a long time from fishing, dates and goats. Their village, Assalah, is now the northern part of the town. Backpackers began to come in the 1970s and 1980s, slept in palm huts and learned to dive.',
+        'The bay with its steady wind later became known for windsurfing and kitesurfing. A bomb attack on the promenade killed 23 people in April 2006. The town recovered and is a favourite of independent travellers, and since 2020 also of people who work online.'
       ],
       religious: null,
       highlights: ['Seafront promenade of Masbat', 'Lagoon for wind sports', 'Lighthouse Reef', 'Nabataean ruins'],
@@ -2627,8 +2675,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A deep blue circle beside the shore.',
       overview: ['A sinkhole about 100 metres deep opens in the reef a few steps from the beach. For snorkellers it is easy and beautiful, with a coral wall full of fish around the rim.'],
       history: [
-        'The hole is famous among divers for the Arch, a tunnel at about 55 metres that leads to the open sea. Many divers have died trying to reach it, and plaques on the cliff remember some of them.',
-        'Bedouin families run the simple cafés on the shore.'
+        'The hole is a natural shaft in the reef, about 100 metres deep, just a few steps from the shore. It probably began as a cave that formed in the limestone when the sea was much lower, and its roof later fell in.',
+        'Divers made it famous from the 1970s on. Its great danger is the Arch, a tunnel at about 55 metres that leads to the open sea. It looks closer than it is, and at that depth ordinary air clouds the mind. Many divers have died trying to reach it, and plaques on the cliff remember some of them.',
+        'Snorkellers who stay at the surface see the same blue and the living coral wall in safety. The hole is also a world centre of freediving, where people go down on a single breath. Bedouin families run the simple cafés on the shore.'
       ],
       religious: null,
       highlights: ['Snorkelling around the rim', 'Coral wall called the Bells', 'Seaside cafés'],
@@ -2646,8 +2695,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Huts, stars and a lagoon beyond the last road.',
       overview: ['North of the Blue Hole, mountains drop straight into the sea. A small Bedouin settlement has simple beach huts, and beyond it a shallow lagoon glows in every shade of blue.'],
       history: [
-        'The area has been protected since 1992 for its reefs, rare desert plants and animals such as the ibex.',
-        'Local Bedouin run the boats, camels and camps, so most of your money stays with them.'
+        'Mountains of red granite reach almost to the water here, and for a long time the only way in was on foot, by camel or by boat. That is why the coast stayed as it was when others were built up. Bedouin of the Muzeina tribe have their summer fishing camp here.',
+        'The area has been protected since 1992 for its reefs, rare desert plants and animals such as the ibex. More than 160 kinds of plants have been counted, some of them found nowhere else in Egypt.',
+        'Travellers found the shallow Blue Lagoon a little further north in the last twenty years, and kitesurfers love it. Local Bedouin run the boats, camels and camps, so most of your money stays with them.'
       ],
       religious: null,
       highlights: ['Coastal walk from the Blue Hole', 'Blue Lagoon', 'Night sky without lights'],
@@ -2664,7 +2714,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [29.1461, 34.5949], wiki: 'https://en.wikipedia.org/wiki/Coloured_Canyon',
       tagline: 'Striped rock walls, narrow enough to touch both sides.',
       overview: ['Water and wind have cut a winding canyon through sandstone with bands of red, yellow, purple and white. In places it is so narrow that you turn sideways, and there are a few easy scrambles.'],
-      history: ['The layers of sand were laid down hundreds of millions of years ago, and metals in the rock gave them their colours. Flash floods still shape the canyon.'],
+      history: [
+        'The sand was laid down by rivers and shallow seas hundreds of millions of years ago and pressed into stone. Water carrying iron and manganese ran through it and painted the bands of red, yellow, purple and white.',
+        'Later the land rose and broke when the Red Sea opened. Rain that fell only now and then cut the narrow passage, in places hardly wider than one person. Flash floods still shape the canyon, so guides do not go in when rain is expected.',
+        'The Bedouin of Nuweiba knew the place as a way through the mountains. Travellers on jeep tours made it known in the 1980s and 1990s, and it is now one of the best-known desert walks in Sinai.'
+      ],
       religious: null,
       highlights: ['Natural colour patterns', 'Narrow passages', 'Jeep ride through Wadi Watir'],
       hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2681,8 +2735,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A castle on a coral island.',
       overview: ['A small fortress with round towers sits on a rocky island close to the shore, with the coasts of four countries around it. The reef below is good for snorkelling.'],
       history: [
-        'Crusaders built a fort here in the 12th century to control the road between Cairo and Damascus and to tax pilgrims and traders.',
-        'Saladin took the island about 1170 and made it stronger. The fort was restored in the 1980s. It is often called Saladin\'s Citadel.'
+        'The small island has the only good natural harbour in this part of the gulf. Ships may have stopped here already in the time of the pharaohs, on the way to the copper mines of Timna, and that is where the name comes from.',
+        'The Crusader king Baldwin I reached the gulf in 1116, and a fort was built here to control the road between Cairo and Damascus and to tax pilgrims and traders. Saladin took the island about 1170 and made the walls stronger. In 1182 the Crusader lord Raynald of Châtillon tried to win it back and failed.',
+        'The fort was later left empty when the governor moved to Aqaba. The Scottish artist David Roberts drew it in 1839, and his picture made it known in Europe.',
+        'Egypt restored it in the 1980s. The nearby town of Taba was the last piece of Sinai to return to Egypt. That happened in March 1989, after a ruling by international judges.'
       ],
       religious: null,
       highlights: ['Restored towers and walls', 'View of Egypt, Israel, Jordan and Saudi Arabia', 'Coral reef'],
@@ -2700,8 +2756,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Empty beaches and palm-leaf huts.',
       overview: ['The coast north and south of this small port is the quietest in Sinai, with simple beach camps between the mountains and the sea. It is a place to read, swim and do very little.'],
       history: [
-        'A Turkish fort was built here in 1893. The Tarabin and Muzeina Bedouin live on either side of the town.',
-        'Ferries to Aqaba in Jordan have sailed from here since the 1980s.'
+        'Nuweiba lies on a wide plain where valleys from the mountains meet the sea. The Tarabin and Muzeina Bedouin live on either side of the town. The old fort at Tarabin was built in 1893 under Khedive Abbas Hilmi II on the ruins of an earlier one. Police guarded the coast and the well from there.',
+        'In the years of Israeli occupation after 1967 a farming village stood here, and young travellers came to camp on the beach. Sinai returned to Egypt in 1982. Ferries to Aqaba in Jordan have sailed from here since the 1980s, with workers, pilgrims and trucks.',
+        'Simple camps with huts of palm and bamboo spread along the coast to Taba in the 1990s. Many closed in the hard years after 2011, and some have opened again. The quiet beach and the view across to the mountains of Saudi Arabia are still the same.'
       ],
       religious: null,
       highlights: ['Beach camps of Ras Shitan', 'Tarabin fort', 'Ferry to Jordan'],
@@ -2719,8 +2776,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A town of salt and mud that melted in the rain.',
       overview: ['The ruined old town of Siwa rises above the market like a giant sandcastle. Its walls are made of kershef, blocks of salt, rock and mud. Paths climb to the top for a view over palms, lakes and dunes.'],
       history: [
-        'The people of Siwa built Shali around 1203 to protect themselves from raiders, and for centuries everyone lived inside the walls.',
-        'Three days of heavy rain in 1926 melted so many houses that families moved out. Parts were restored with European Union support, and the fort reopened in November 2020.'
+        'The people of Siwa are Amazigh and speak their own language, Siwi. An old local book, the Siwa Manuscript, tells that after many raids only forty men were left. They built Shali around 1203 on this hill to protect themselves, and for centuries everyone lived inside the walls.',
+        'They built with karshif, blocks of salt and mud from the lake shore. As families grew they could not build outward, so they built up, and houses stood five or six floors high above dark narrow lanes.',
+        'Siwa ruled itself until soldiers of Muhammad Ali took it in 1820. After that it was safer, and people began to build houses below. Three days of heavy rain in 1926 melted so much of the salt walls that the last families moved out.',
+        'Parts were restored with European Union support in the old way, and the fort reopened in November 2020. The old mosque with its chimney-like minaret is used again.'
       ],
       religious: null,
       highlights: ['Walk to the top at sunset', 'Old mosque with a chimney-like minaret', 'House of Siwa Museum nearby'],
@@ -2738,8 +2797,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Where Alexander asked his secret question.',
       overview: ['On a rock above the palm groves stand the remains of the temple of Amun, whose oracle was famous across the ancient world. An old mosque and the ruined village of Aghurmi surround it.'],
       history: [
-        'The temple dates from the 26th dynasty, in the 6th century BC. Herodotus tells that the Persian king Cambyses sent an army to destroy the oracle and that it vanished in a sandstorm.',
-        'Alexander the Great crossed the desert to come here in 331 BC. The priests greeted him as the son of the god, but he never said what he had asked.'
+        'The temple was built under King Amasis in the 6th century BC for the god Amun. People asked a question, and the priests carried the statue of the god on a boat. The way it moved was the answer. Greeks believed in this oracle as much as in Delphi, and athletes and kings sent gifts.',
+        'Herodotus tells that the Persian king Cambyses sent an army of 50,000 men to destroy it, and that the army vanished in a sandstorm. No certain trace of it has ever been found.',
+        'Alexander the Great crossed the desert to come here in 331 BC. Writers say that his party got lost and that two ravens showed them the way. The priests greeted him as the son of the god. He told nobody what he had asked, only that he had heard what he wished to hear.',
+        'By Roman times the oracle was almost forgotten. The village of Aghurmi grew around the temple on the rock, and its people stayed there until the 20th century. The second temple, Umm Ubayda, was blown up for its stone at the end of the 19th century.'
       ],
       religious: null,
       highlights: ['Chamber of the oracle', 'View over the palm groves', 'Old minaret of Aghurmi'],
@@ -2757,8 +2818,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A hill full of tombs.',
       overview: ['Hundreds of tombs are cut into this cone-shaped hill at the edge of town, like holes in a honeycomb. In the best of them, the tomb of Si-Amun, a bearded man is painted among Egyptian gods.'],
       history: [
-        'The tombs were used from about the 6th century BC to Roman times.',
-        'In the Second World War families hid here from air raids and found several painted tombs while making space.'
+        'Siwa was rich when its oracle was famous. From about the 6th century BC to Roman times its people were buried in this cone of rock, which is full of holes like a honeycomb. The name means mountain of the dead.',
+        'The finest tomb belongs to Si-Amun, perhaps a Greek merchant who followed Egyptian beliefs. He is painted with a beard and curly hair, his son wears a Greek cloak, and the sky goddess Nut stands beside a tree. Another tomb shows crocodiles, which is rare in an oasis.',
+        'In the Second World War Italian planes bombed Siwa, and families moved into the old tombs for shelter. While making space they broke into several painted rooms that nobody had known. The Egyptian archaeologist Ahmed Fakhry came to record them and to stop the damage.'
       ],
       religious: null,
       highlights: ['Tomb of Si-Amun', 'Tomb of the Crocodile', 'View over Siwa'],
@@ -2775,7 +2837,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [29.197, 25.5501],
       tagline: 'A round stone pool among the palms.',
       overview: ['Clear water bubbles up into a deep round pool in the middle of the date groves. Young Siwans dive in, and cafés under the trees serve fresh juice and dates.'],
-      history: ['The spring is also called Ain Juba. Despite its name, there is no proof that Cleopatra ever came. Herodotus wrote about a spring in Siwa that felt cold at noon and warm at midnight, and it may be this one.'],
+      history: [
+        'Siwa lives from some 200 springs, and each of them has belonged to certain gardens for centuries. Old rules say how many hours of water each family gets. This spring, also called Ain Juba, is one of the largest. A round stone basin was built around it.',
+        'In the 5th century BC Herodotus wrote about a Fountain of the Sun near the temple of Amun that was cold at noon and warm at midnight, and it may be this one. In truth the water keeps the same temperature, and only the air around it changes.',
+        'Despite its name, there is no proof that Cleopatra ever came. The name was probably given for visitors. In older days brides of Siwa came to bathe at springs in the palm gardens before the wedding.'
+      ],
       religious: null,
       highlights: ['Swimming in the spring', 'Shady cafés', 'Bike ride through the palms'],
       hours: { summary: 'Always open', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2791,7 +2857,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [29.204, 25.6147],
       tagline: 'Float like a cork in turquoise pools.',
       overview: ['Long rectangular pools, left by salt mining, are filled with water so clear and blue that it does not look real. The water is so salty that you cannot sink.'],
-      history: ['Salt has been taken from Siwa\'s lakes for centuries, and lamps and bowls made of it are sold in town. The pools became famous through travellers\' photos in the last ten years.'],
+      history: [
+        'Siwa lies below the level of the sea, and its water has no way out. In the heat the lakes dry at the edges and leave thick crusts of salt. In ancient times this salt was so pure that it was sent to the temples of Egypt and as a gift to the kings of Persia.',
+        'People of the oasis have always used it. They built their houses with salt blocks, and today craftsmen make lamps and bowls from it. Large amounts are also dug for sale abroad, where salt is spread on icy roads.',
+        'The bright turquoise pools are the trenches left by this digging, filled again with water. They became famous through travellers\' photos in the last ten years. So much salt is in them that you float without moving.'
+      ],
       religious: null,
       highlights: ['Floating in the pools', 'White salt banks', 'Salt crafts'],
       hours: { summary: 'Daily in daylight', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2807,7 +2877,10 @@ TG.registerCountry('egypt', 'en', {
       coords: [29.1911, 25.481],
       tagline: 'Tea and sunset beside a salt lake.',
       overview: ['A causeway leads to a small palm grove at the edge of Lake Siwa. People gather in the late afternoon for mint tea and one of the best sunsets in the desert.'],
-      history: ['The palm gardens here belong to local families. The level of the lake rises and falls with the water that drains from Siwa\'s fields, so the island is not always an island.'],
+      history: [
+        'The palm gardens here belong to local families. Dates and olives have been the wealth of Siwa for as long as anyone can remember, and its olive oil and dates are still sold all over Egypt. A spring among the trees gives fresh water in the middle of the salt lake.',
+        'The level of the lake rises and falls with the water that drains from Siwa\'s fields, so the island is not always an island. A road on a bank of earth now leads across. Since many new wells were drilled from the 1980s on, too much drainage water has been harming trees in low places, and the state has been closing wells and building canals.'
+      ],
       religious: null,
       highlights: ['Sunset over the lake', 'Palm garden café'],
       hours: { summary: 'Daily until after sunset', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2823,7 +2896,12 @@ TG.registerCountry('egypt', 'en', {
       coords: [29.13, 25.4], wiki: 'https://en.wikipedia.org/wiki/Great_Sand_Sea',
       tagline: 'Dunes to the horizon, with a hot spring in the middle.',
       overview: ['The third largest area of dunes on Earth begins at the edge of Siwa. Jeep drivers race up and down the slopes, stop for sandboarding and swim with you in Bir Wahed, a hot pool among the dunes.'],
-      history: ['The dunes cover about 72,000 square kilometres of Egypt and Libya. The German explorer Gerhard Rohlfs gave the sea of sand its name during his journey of 1874.'],
+      history: [
+        'The dunes cover about 72,000 square kilometres of Egypt and Libya. Some of them run in straight lines for more than 100 kilometres and are as high as a tall building. Under the sand are shells and bones of an ancient sea.',
+        'The German explorer Gerhard Rohlfs gave the sea of sand its name during his journey of 1874. His camels could not cross the high dunes, and his party nearly died of thirst before rare rain saved them. They then turned north and reached Siwa.',
+        'In the south lie pieces of yellow natural glass about 29 million years old, made when something from space hit the desert. The scarab in a famous chest ornament of Tutankhamun was cut from it.',
+        'In the 1930s explorers such as Ralph Bagnold learned to drive cars over the dunes. In the Second World War the Long Range Desert Group used this skill to appear far behind the enemy lines, with Siwa as one of its bases.'
+      ],
       religious: null,
       highlights: ['Jeep ride over the dunes', 'Bir Wahed hot spring', 'Fossil shells', 'Sunset and camp fire'],
       hours: { summary: 'Trips by arrangement, usually from about 14:00 until after sunset', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2839,7 +2917,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [27.37, 28.17], wiki: 'https://en.wikipedia.org/wiki/White_Desert_National_Park',
       tagline: 'Chalk mushrooms under a sky full of stars.',
       overview: ['Wind has carved white chalk into mushrooms, domes and animals that glow pink at sunset and look like snow under the moon. Most people camp for one night, and desert foxes often visit the fire.'],
-      history: ['This was a seabed about 80 million years ago, and the chalk is made of tiny sea creatures. The area became a protected reserve in 2002.'],
+      history: [
+        'This was a seabed about 80 million years ago. The chalk is made of countless tiny sea creatures, and with sharp eyes you can find shells in the sand. When the sea went back, wind and rare rain cut away the soft parts and left towers, mushrooms and shapes like animals.',
+        'Thousands of years ago the land was green enough for hunters. They left stone tools and drawings of animals in a cave. Later caravans between Farafra and Bahariya stopped at the small springs, and there are traces from Roman times near them.',
+        'Bedouin and oasis drivers began to bring campers in the 1980s. The area became a protected reserve in 2002, because cars were breaking the soft chalk. For some years camping was stopped or needed special permits, so ask for the present rules before you travel.'
+      ],
       religious: null,
       highlights: ['Mushroom and Chicken rocks', 'Camping under the stars', 'Desert foxes', 'Agabat valley'],
       hours: { summary: 'Trips by arrangement', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2855,7 +2937,11 @@ TG.registerCountry('egypt', 'en', {
       coords: [27.6617, 28.4301], wiki: 'https://en.wikipedia.org/wiki/Black_Desert_(Egypt)',
       tagline: 'Small black volcanoes and a ridge that sparkles.',
       overview: ['South of Bahariya, cone-shaped hills are covered with black stones over orange sand. Further on, a low ridge beside the road is full of glittering crystals, with a natural arch.'],
-      history: ['The black stones are remains of old volcanic activity. The crystals of the so-called Crystal Mountain are mostly calcite and barite.'],
+      history: [
+        'The black stones are remains of old volcanic activity. Hot rock pushed up through the sandstone and limestone some 20 million years ago. The hard dark layer on top of the hills broke slowly and covered the yellow sand below with black gravel.',
+        'The crystals of the so-called Crystal Mountain are mostly calcite and barite, and not quartz as many people think. They formed when hot water full of minerals ran through cracks in the rock. Road builders are said to have uncovered the small hill, with its natural arch, when the road between the oases was made.',
+        'Please take nothing with you. Many crystals have already been broken off by visitors, and the place is part of the landscape that the reserve was made to protect.'
+      ],
       religious: null,
       highlights: ['Climb a black hill for the view', 'Crystal Mountain arch', 'Stop on the way to the White Desert'],
       hours: { summary: 'Daily in daylight, usually as part of a desert trip', note: 'Hours change in Ramadan and on holidays. Check before you go.' },
@@ -2872,8 +2958,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'Hot springs, palm gardens and golden mummies.',
       overview: ['The nearest big oasis to Cairo is the starting point for desert trips. In its main town, Bawiti, you can bathe in hot springs, see tombs painted in strong colours and look at a few of the famous golden mummies.'],
       history: [
-        'Bahariya was known for its wine in ancient times. The painted tombs belonged to rich traders of the 26th dynasty.',
-        'In 1996 a donkey\'s leg broke through the roof of a tomb, by the usual story, and a cemetery of Greek and Roman times came to light. Many of its mummies wear gilded masks.'
+        'Bahariya was known for its wine in ancient times and lay on the caravan road between the Nile and Libya. The governor Amenhotep Huy had a tomb here around 1300 BC. In the 26th dynasty, about 550 BC, rich traders such as Zed-Amun-ef-ankh and his son Bannentiu were buried in rooms with colours that still shine.',
+        'A small temple here bears the name of Alexander the Great. Ahmed Fakhry, the archaeologist who loved the oases most, recorded these places from 1938 on.',
+        'In 1996 a donkey\'s leg broke through the roof of a tomb, by the usual story, and a huge cemetery of Greek and Roman times came to light. Zahi Hawass made it known in 1999 as the Valley of the Golden Mummies. Many of the dead wear gilded masks, and experts think that thousands still lie in the sand. A few are shown in the museum in Bawiti.',
+        'An asphalt road from Cairo was finished in the 1970s, and iron mines and desert tours brought work to the oasis.'
       ],
       religious: null,
       highlights: ['Golden mummies display', 'Tombs of Zed-Amun-ef-ankh and Bannentiu', 'Hot springs', 'English Mountain'],
@@ -2891,8 +2979,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A medieval mud-brick town, still standing.',
       overview: ['Narrow covered lanes lead between tall mud-brick houses with carved wooden beams over the doors. A mosque, a school, a mill and a potters\' quarter show how a whole desert town worked.'],
       history: [
-        'The town was founded in the 12th century under the Ayyubids on top of a Roman fort. Its minaret, 21 metres high, is from that time, and the oldest door beams carry dates of the 16th century.',
-        'A Dutch project restored many houses in the 2000s.'
+        'The Romans had a fort here to guard the edge of the desert. Archaeologists found a part of its thick wall under the houses in 2006. In the 12th century, under the Ayyubids, a new town grew on top of it, and it became the main town of the oasis.',
+        'The mud-brick minaret of the Nasr el-Din mosque, 21 metres high, is from that time. The lanes were roofed against the sun and could be closed with gates at night. Each quarter belonged to one large family.',
+        'Beams of acacia wood over the doors carry verses of the Qur\'an, the name of the owner and the builder, and the year. The oldest are from the 16th century. Blocks with hieroglyphs from old temples were used in some doorways. There was a court, a school, a mill and a smithy.',
+        'In the 20th century most families moved to new houses outside. A Dutch project led by Fred Leemhuis restored many buildings from 2002 on, and a small museum of village life was opened in one of them.'
       ],
       religious: null,
       highlights: ['Covered lanes', 'Ayyubid minaret', 'Carved acacia door beams', 'Ethnographic museum'],
@@ -2910,7 +3000,9 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'The best-kept Persian-period temple in Egypt.',
       overview: ['This temple of Amun stands among palms, with an avenue of sphinxes and walls full of unusual gods. On one of them a winged Seth fights a giant snake in bright blue and yellow.'],
       history: [
-        'It was begun in the 26th dynasty and largely decorated under the Persian king Darius I, about 500 BC.',
+        'Hibis was the capital of the oasis and stood where desert roads met. The temple was probably begun under King Psamtik II of the 26th dynasty, around 590 BC, on the site of an older one. Persia conquered Egypt in 525 BC, and King Darius I had the temple decorated about 500 BC. It is the best-preserved temple left from the time of Persian rule.',
+        'Darius is shown as a pharaoh giving gifts to Amun. The inner room has pictures of hundreds of gods from all over Egypt, like a catalogue. On one wall a winged god with the head of a falcon kills a snake. Some have compared it with later pictures of Saint George.',
+        'The last Egyptian kings added columns in front. Later a church was built at the side of the temple. The Metropolitan Museum of New York dug here and recorded the walls from 1909 on.',
         'Rising water threatened the temple, and a plan to move it was given up. It was strengthened where it stands and reopened in the 2010s.'
       ],
       religious: null,
@@ -2929,8 +3021,10 @@ TG.registerCountry('egypt', 'en', {
       tagline: 'A ghost town of early Christian chapels.',
       overview: ['More than 250 small mud-brick chapels with domes line streets on a desert hill, like a town without people. In two of them the ceilings are painted with Noah\'s ark, Moses, Daniel and Adam and Eve.'],
       history: [
-        'It is one of the oldest and best-kept Christian cemeteries in the world, used mainly from the 3rd to the 7th century.',
-        'The Chapel of the Exodus and the Chapel of Peace have some of the earliest large Bible scenes in Egypt.'
+        'It is one of the oldest and best-kept Christian cemeteries in the world, used mainly from the 3rd to the 7th century. There are 263 small chapels of mud brick, many with domes, standing in rows like the streets of a town. Before the Christians, people of the old religion were buried on the same hill.',
+        'The Roman emperors used the far oasis as a place of exile. Bishop Athanasius may have spent time here, and Nestorius, the patriarch of Constantinople whose teaching split the Church, was sent to Kharga in the 430s.',
+        'The Chapel of the Exodus and the Chapel of Peace have some of the earliest large Bible scenes in Egypt. In the first, Moses leads his people out of Egypt with Pharaoh\'s army behind them. In the second, Adam and Eve, Noah\'s ark and Daniel stand around figures of Peace, Justice and Prayer.',
+        'Travellers left Coptic, Arabic and modern writings on the walls. The dry air of the desert has kept both the buildings and the colours for some 1,600 years.'
       ],
       religious: null,
       highlights: ['Chapel of the Exodus', 'Chapel of Peace', 'View over the oasis'],
