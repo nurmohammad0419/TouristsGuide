@@ -733,6 +733,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["See the Hejaz Railway Museum and Al-Anbariya Mosque on the same walk."]
     },
     {
+      id: "house-of-fatima-bint-al-husayn", name: "House of Fatima bint Al-Husayn and Ihab Well", nativeName: "دار فاطمة بنت الحسين وبئر إهاب",
+      region: "madinah", city: "Madinah", categories: ["heritage", "religious"], muslimSite: true,
+      coords: [24.455453, 39.592150],
+      tagline: "Old walls of lava stone and mud brick linked to a great-granddaughter of the Prophet ﷺ.",
+      overview: ["This old stone house stands behind a fence in the western lava field of Madinah. The lower walls are black lava stone and the upper walls are mud brick. An old well is beside it. People call it the house of Fatima, the daughter of Al-Husayn.", "You cannot go in, and visitors say there is no sign. It is a short stop for people who like early Islamic history."],
+      history: ["Fatima was the daughter of Al-Husayn ibn Ali. Until the time of the caliph Al-Walid she lived in the house of her grandmother Fatima, beside the Prophet's Mosque. When Al-Walid made the mosque bigger, she had to leave. She built a new house in the lava field and had a well dug there.", "Old books say that she prayed and sprinkled water from her wudu on the spot, and then water came. People called a well here Zamzam and carried its water away as a gift.", "Ihab is another old name in this lava field. Al-Samhudi said that the well called Zamzam is the Well of Ihab. Other writers think it is the well that Fatima dug. So nobody can be sure which well this is."],
+      religious: ["The Well of Ihab is told to be one of the wells that the Prophet ﷺ visited. This comes from history books. Visiting the place is not a part of Hajj or Umrah."],
+      highlights: ["Lava stone and mud brick walls", "Old well", "Early Islamic story"],
+      hours: {"summary": "Open 24 hours", "details": [], "note": "You see it from outside the fence. The hours are from Google Maps (2 January 2027)."},
+      tickets: {"required": false, "price": "Free to see from outside", "how": ["No ticket needed for the outside."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "In the Al-Usayfirin area about 2.5 km south-west of the Prophet's Mosque, off Omar ibn Al-Khattab Road (the old Anbariya street).", "transport": "Taxi or ride-hailing."},
+      bestTime: "November – March",
+      duration: "10–15 minutes",
+      dress: "Modest clothing required.",
+      tips: ["Bring water. Visitors advise it.", "Search for the Arabic name بئر أهاب on your map."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
