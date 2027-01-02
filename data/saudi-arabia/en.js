@@ -716,6 +716,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["See it on the same trip as Quba Mosque and Al-Faqir Well."]
     },
     {
+      id: "dar-al-qalam-calligraphy-museum", name: "Dar Al Qalam Calligraphy Museum", nativeName: "متحف مركز الأمير محمد بن سلمان العالمي للخط العربي (دار القلم)",
+      region: "madinah", city: "Madinah", categories: ["heritage"],
+      coords: [24.463071, 39.601810],
+      tagline: "A free museum about the story of Arabic handwriting, near the Hejaz Railway station.",
+      overview: ["This museum is part of the Prince Mohammed bin Salman Global Center for Arabic Calligraphy, which many people know by its older name, Dar Al Qalam. It shows how Arabic writing grew and how Madinah helped to shape it.", "There are about 56 pieces: old Qurans, manuscripts, Islamic coins, carved stones, wall writing from the Prophet's Mosque and silver locks from Al-Rawdah. Visitors say that guides speak several languages and that a calligrapher may write your name."],
+      history: ["Dar Al Qalam was a calligraphy centre in Madinah. In 2020 it was given the name of Crown Prince Mohammed bin Salman, with a plan to make it a world centre.", "The Governor of Madinah, Prince Salman bin Sultan, opened the new centre on 22 December 2025. It also has classes, a library and exhibitions."],
+      religious: null,
+      highlights: ["Old Qurans and manuscripts", "Silver locks from Al-Rawdah", "Work by calligraphers today"],
+      hours: {"summary": "About 9 am – 10 pm", "details": [], "note": "Sources differ. Almunawarah says 9 am to 10 pm, the Ministry of Culture says 8 am to 5 pm, and Google Maps showed a closing time of 1 am (2 January 2027)."},
+      tickets: {"required": false, "price": "Free", "how": ["You can book a free visit on the Webook website."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "In the Al-Suqya area near the Hejaz Railway Museum, about 1 km south-west of the Prophet's Mosque.", "transport": "Taxi or walk."},
+      bestTime: "November – March",
+      duration: "1 hour",
+      dress: "Modest clothing required.",
+      tips: ["See the Hejaz Railway Museum and Al-Anbariya Mosque on the same walk."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
