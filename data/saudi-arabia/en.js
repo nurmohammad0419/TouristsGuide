@@ -5525,7 +5525,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'madinah', city: 'Madinah', categories: ['religious', 'heritage'],
       coords: [24.4767, 39.6877], 
       tagline: 'The history of Madinah and the Prophet\'s ﷺ era in models and artefacts.',
-      overview: ['Dar Al Madinah is a museum about the city\'s history, with detailed models of the Prophet\'s Mosque through the ages, the Prophet\'s ﷺ house, old Madinah, coins, manuscripts and Hejaz railway memorabilia.'],
+      overview: ['Dar Al Madinah is a museum about the city\'s history, with detailed models of the Prophet\'s Mosque through the ages, the Prophet\'s ﷺ house, old Madinah, coins, manuscripts and Hejaz railway memorabilia.', "The museum tells the story of Madinah mostly through large hand-made models. They show the city, its valleys, the battle places and the Prophet's Mosque as they were. Guides lead tours in several languages, and visitors say the tour is part of the ticket."],
       history: [
         'The museum began with a worry. When the Prophet\'s Mosque was enlarged, old features and inscriptions around it were removed. Abdulaziz Kaki, a son of the city, started to collect what could be saved.',
         'Opened in 2011 within the Knowledge Economic City area.',
@@ -5533,10 +5533,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       religious: ['Galleries explain the Seerah (life of the Prophet ﷺ), the early Muslim community and the development of the Prophet\'s Mosque.'],
       highlights: ['Model of the Prophet\'s Mosque in 622 CE', 'Old Madinah model', 'Rare manuscripts'],
-      hours: { summary: 'Typically Sat – Thu, morning and evening', details: [], note: 'Published hours differ widely between sources — confirm before going.' },
+      hours: { summary: 'About 11 am – 6 pm, closed Friday', details: [], note: "Google Maps showed a closing time of 6 pm on 2 January 2027. Guides give 11 am to 6 pm and say it is closed on Friday. Check before you go." },
       tickets: { required: true, price: 'Reported SAR 25 per adult and SAR 15 per child (check current price)', how: ['Buy at the entrance.'], links: [] },
-      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED)', road: 'About 10 minutes by car from the Prophet\'s Mosque.', transport: 'Taxi.' },
-      bestTime: 'Any time', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Great introduction before visiting Madinah\'s historic sites.']
+      gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED)', road: "In Knowledge Economic City, about 8 km east of the Prophet's Mosque, near the Haramain train station.", transport: 'Taxi.' },
+      bestTime: 'Any time', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Great introduction before visiting Madinah\'s historic sites.', "Bring some cash in riyals. Visitors say some counters do not take cards.", "Join a guided tour. The models mean much more with the story."]
     },
     {
       id: 'wadi-al-jinn', name: 'Wadi al-Jinn (Wadi al-Baida "Gravity Hill")', nativeName: 'وادي الجن (وادي البيضاء)',
