@@ -17143,6 +17143,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Combine it with a walk through Al-Wajh Old Town, where there are houses with carved wooden balconies.", "Do not confuse it with Al-Zurayb Castle, an older pilgrim fort inland from the town."]
     },
     {
+      id: "aynuna-leuke-kome", name: "Aynuna (Leuke Kome)", nativeName: "عينونة (لوكي كومي)",
+      region: "tabuk", city: "Al-Khuraybah, NEOM", categories: ["heritage"],
+      coords: [28.08697, 35.18350],
+      tagline: "Stone ruins of a Nabataean trading post, perhaps the lost port of Leuke Kome.",
+      overview: ["Aynuna is a field of stone ruins about 3 km inland from the sea at Al-Khuraybah. Many researchers think it was part of Leuke Kome, the \"white village\" where goods from the Red Sea were loaded onto camels for Petra.", "Today you see low walls, heaps of fallen stone and a wide view to the sea. On the hill above the valley are the ruins of a fortified Nabataean town that has not been excavated."],
+      history: ["A Saudi and Polish team dug here from 2014 to 2018. They found rows of square rooms around courtyards, probably stores and lodgings for caravans, with many shipping jars. About half of the 28 coins were Nabataean.", "The Greek writer Strabo says that the Roman general Aelius Gallus landed at Leuke Kome in 26 or 25 BC on his way to southern Arabia. Many of his soldiers were sick, and he stayed there for a summer and a winter.", "A Greek guide for sailors from the 1st century describes a harbour with a fort and a road to Petra. An officer there took a quarter of all goods as tax.", "The question is not settled. Other researchers look for Leuke Kome near Al-Wajh, or at Al-Qusayr to the south of it. No inscription with the name has been found at any of these places."],
+      religious: null,
+      highlights: ["Nabataean stores and caravan lodgings", "Ruined hilltop town above Wadi Aynuna", "View to the Red Sea"],
+      hours: {"summary": "No published hours; go in daylight", "details": [], "note": "This is an open archaeological site in the NEOM area. Access can change, so ask locally first."},
+      tickets: {"required": false, "price": "Not published", "how": ["We found no ticket for this place. Ask locally about current access."], "links": []},
+      gettingThere: {"airport": "NEOM Bay Airport", "road": "In Wadi Aynuna, about 3 km inland from Al-Khuraybah, north of Sharma. The map pin marks the area of the trading post.", "transport": "Car."},
+      bestTime: "October – April",
+      duration: "1 hour",
+      dress: "Sturdy shoes and sun protection.",
+      tips: ["Do not climb on the walls or pick up pottery, coins or stones. Antiquities are protected by law.", "There is no shade, so bring water.", "Combine it with Al-Khuraybah Old Village on the coast."]
+    },
+    {
       id: 'al-wajh-historic-mosques', name: 'Historic Mosques of Al-Wajh (Al-Ashraf & Al-Badiwi)', nativeName: 'مسجد الأشراف ومسجد البديوي',
       region: 'tabuk', city: 'Al-Wajh', categories: ['religious', 'heritage'],
       coords: [26.2261, 36.4586],
