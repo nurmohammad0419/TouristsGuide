@@ -631,6 +631,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Visitors say toilets and services are limited, so plan ahead.", "Walk along Wadi Al-Aqiq on the same trip.", "Do not climb on the old walls."]
     },
     {
+      id: "anbariya-mosque-madinah", name: "Al-Anbariya Mosque, Madinah", nativeName: "مسجد العنبرية",
+      region: "madinah", city: "Madinah", categories: ["religious", "heritage"], muslimSite: true,
+      coords: [24.461599, 39.601711],
+      tagline: "A small Ottoman mosque of dark volcanic stone, beside the old Hejaz Railway station.",
+      overview: ["Al-Anbariya Mosque (مسجد العنبرية) is one of the best-kept Ottoman buildings in Madinah. It has dark basalt walls, a large central dome, smaller domes over the entrance and two slim minarets with pointed tops. It is also called the Mosque of Sultan Abdulhamid.", "The prayer hall is small, about 10 by 10 metres. Inside, the dome is painted with Ottoman plant patterns. At night the building is lit and looks very beautiful."],
+      history: ["The mosque was built in 1326 AH (1908) under Sultan Abdulhamid II as part of the Madinah station project. In that same year the first trains of the Hejaz Railway reached Madinah from Damascus.", "It takes its name from the Anbariya district. The mosque was restored in 1423 to 1424 AH (about 2002 to 2003)."],
+      religious: ["It is a working mosque for the daily prayers. The Friday prayer is not held here, and there is no minbar."],
+      highlights: ["Dark basalt walls", "Large central dome", "Two Ottoman minarets", "Hejaz Railway Museum next door"],
+      hours: {"summary": "Open 24 hours", "details": [], "note": "The hours are from Google Maps (2 January 2027). Visitors say the door may be locked between prayers, so come at a prayer time to see the inside."},
+      tickets: {"required": false, "price": "Free", "how": ["No ticket needed."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "On Omar ibn Al-Khattab Road beside the Hejaz Railway Museum, about 1.2 km south-west of the Prophet's Mosque.", "transport": "Taxi or walk."},
+      bestTime: "November – March",
+      duration: "15–20 minutes",
+      dress: "Modest clothing required.",
+      tips: ["Visit the Hejaz Railway Museum on the same trip. It is next door.", "Do not take photos of people while they pray."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
