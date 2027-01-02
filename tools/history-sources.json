@@ -1,4 +1,37 @@
 {
+ "aris-well-bir-al-khatam": {
+  "checked": "2027-01-02",
+  "sources": [
+   "Sahih al-Bukhari 5879 (the ring) and 3674 (Abu Musa at the well)",
+   "guidetomedina.com: آبار المدينة المنورة",
+   "saudi-guide.com: بئر الخاتم",
+   "Al-Madina newspaper: بئر أريس معلم تاريخي ارتبط بالسيرة النبوية",
+   "Sign, Google Maps listing and pin from the site owner (January 2027)"
+  ]
+ },
+ "al-sirah-journey-to-quba": {
+  "checked": "2027-01-02",
+  "sources": [
+   "alsirah.sa: The Journey to Quba",
+   "umrah.guide: The Sirah Experience at Quba (July 2026)",
+   "Ahwal newspaper / Saudi Press Agency, 29 November 2026",
+   "Booking pages: Halayalla, Platinumlist, GetYourGuide (prices, rules)",
+   "Google Maps listing and pin from the site owner (January 2027)"
+  ]
+ },
+ "ethiq-well-bustan-al-mustadal": {
+  "checked": "2027-01-02",
+  "sources": [
+   "Sign at the well, seen in a screenshot from the site owner (January 2027)",
+   "Ahwal newspaper / Saudi Press Agency, 29 November 2026: بستان المستظل بجوار مسجد قباء",
+   "alsirah.sa: Bustan AlMustadal and Ethiq Well",
+   "Visit Madinah: Adhq Well",
+   "Halayalla and Seyaha booking pages (ticket prices)",
+   "Dr Fahad Al-Wahbi on X: Al-Samhudi and Adhq Well",
+   "Sahih al-Bukhari 3906 (Abu Bakr shading the Prophet)",
+   "Google Maps listing and pin from the site owner (January 2027)"
+  ]
+ },
  "al-jamaan-farm-tarout": {
   "checked": "2027-01-02",
   "sources": [
@@ -3925,9 +3958,13 @@
   ]
  },
  "al-dirah-asalah-museum": {
-  "checked": "2026-12-28",
+  "checked": "2027-01-02",
   "sources": [
-   "Saudipedia: Al-Dirah Neighborhood in Tarout"
+   "Saudipedia: Al-Dirah Neighborhood in Tarout",
+   "Saudi Press Agency, 24 July 2025: متحف أصالة الديرة ذاكرة الماضي.. وروعة الحاضر",
+   "tawfeqalshams.sa: Ishtar Museum in Tarout Island",
+   "Al-Qatif Today (alqhat.com): International Museum Day in Al-Dirah",
+   "Google Maps listing from the site owner (2 January 2027)"
   ]
  },
  "al-imarah-palace-shuwayhitiyah": {
