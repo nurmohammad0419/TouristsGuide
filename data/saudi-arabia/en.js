@@ -597,6 +597,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Wear strong shoes with a good grip. The climb is short but rocky.", "Go in the early morning or late afternoon, and carry water.", "Do not climb over or through a fence."]
     },
     {
+      id: "quba-castle-madinah", name: "Quba Castle, Madinah", nativeName: "قلعة قباء",
+      region: "madinah", city: "Madinah", categories: ["heritage"],
+      coords: [24.447521, 39.612770],
+      tagline: "An Ottoman stone fort from about 1915, on a hill north of Quba Mosque.",
+      overview: ["Quba Castle (قلعة قباء) is a square stone fort with three floors. It stands on high ground between Quba Mosque and the city centre. Rows of narrow openings in the thick walls let soldiers look out and shoot. It has one door, on the north side, under a round stone arch.", "The castle has been restored. Most people stop for photos of the outside on the way to or from Quba Mosque."],
+      history: ["The Saudi tourism and antiquities commission gives 1915 as the year it was built, with an area of 218 square metres. Its job was to watch the people coming to Madinah and to stop attacks.", "Many sources say that Fakhri Pasha built it. He was the last Ottoman commander of Madinah and held the city through a long siege until January 1919. A Saudi researcher disagrees. Using Ottoman documents, he says the builder was the governor Hafiz Pasha.", "By 2014 the walls had cracks, and the commission began a restoration. Some guides call the place the fort of Banu Qaynuqa, a tribe from the time of the Prophet ﷺ. The building you see is not from that time."],
+      religious: null,
+      highlights: ["Three-floor stone fort", "Rows of narrow openings for soldiers", "Hilltop setting near Quba Mosque"],
+      hours: {"summary": "Open 24 hours", "details": [], "note": "The hours are from Google Maps (2 January 2027) and are for the outside. Visitors say the inside may be closed."},
+      tickets: {"required": false, "price": "Free to see from outside", "how": ["No ticket needed for the outside."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "On a hill about 1 km north of Quba Mosque. The map pin is approximate.", "transport": "Taxi or ride-hailing."},
+      bestTime: "November – March",
+      duration: "15–20 minutes",
+      dress: "Modest clothing required.",
+      tips: ["The late afternoon light is good for photos.", "See it on the same trip as Quba Mosque."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
