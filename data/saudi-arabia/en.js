@@ -614,6 +614,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["The late afternoon light is good for photos.", "See it on the same trip as Quba Mosque."]
     },
     {
+      id: "urwah-ibn-al-zubayr-palace", name: "Palace and Well of Urwah ibn Al-Zubayr", nativeName: "قصر وبئر عروة بن الزبير",
+      region: "madinah", city: "Madinah", categories: ["heritage", "archaeology"],
+      coords: [24.449941, 39.581222],
+      tagline: "Stone ruins beside Wadi Al-Aqiq, named after a great scholar of early Madinah.",
+      overview: ["The Palace of Urwah (قصر عروة بن الزبير) stands on a low hill on the east bank of Wadi Al-Aqiq, about 3.5 km from the Prophet's Mosque. You see thick walls of dark lava stone and the lines of old rooms.", "The Well of Urwah (بئر عروة) is close to the palace, by the valley. In photos it is covered with an iron grid, so do not expect to drink from it.", "The building had three courtyards with rooms around them, a kitchen and a gate on the south side. After many years behind a fence, the site was restored and opened as an open-air museum."],
+      history: ["Urwah ibn Al-Zubayr was one of the seven leading jurists of Madinah. His father was the companion Al-Zubayr and his mother was Asma, the daughter of Abu Bakr. He learned much from his aunt Aishah. He died in 94 AH (about 713).", "He moved out to Al-Aqiq, farmed the land and dug a well that became famous for its sweet water. In the Umayyad period many well-known people had palaces and gardens along this valley.", "Travellers from Makkah used to fill up with water at the Well of Urwah. Al-Zubayr ibn Bakkar, a historian of Madinah, wrote that his father had its water boiled and sent in bottles to the caliph Harun Al-Rashid in Raqqa.", "Archaeologists dug here from 1433 AH (2012). They found a buried stone building from the early Islamic period, which they think is probably the palace itself, along with pottery and glass."],
+      religious: null,
+      highlights: ["Walls of dark lava stone", "Remains of three courtyards", "Well of Urwah", "Wadi Al-Aqiq beside it"],
+      hours: {"summary": "Until about midnight", "details": [], "note": "Google Maps showed both open 24 hours and a closing time of 12 midnight (2 January 2027). Another listing says 5 pm to 11 pm. The well was listed as closed that afternoon. The evening is the safest time to go."},
+      tickets: {"required": false, "price": "Free, as far as we found", "how": ["We found no ticket for this place."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "West of the city on Omar ibn Al-Khattab Road, the old road towards the Miqat Mosque at Dhul Hulayfah.", "transport": "Taxi or ride-hailing."},
+      bestTime: "November – March",
+      duration: "20–30 minutes",
+      dress: "Modest clothing required.",
+      tips: ["Visitors say toilets and services are limited, so plan ahead.", "Walk along Wadi Al-Aqiq on the same trip.", "Do not climb on the old walls."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
