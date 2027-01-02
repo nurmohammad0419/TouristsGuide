@@ -870,13 +870,15 @@
   ]
  },
  "seven-mosques": {
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "sources": [
    "Saudipedia: The Seven Mosques",
    "Arab News: Seven Madinah mosques",
    "Islamic Architectural Heritage: Al-Fath Mosque",
    "Visit Madinah",
-   "Okaz"
+   "Okaz",
+   "OpenStreetMap: مسجد سلمان الفارسي and مسجد الفتح (positions)",
+   "Google Maps listing from the site owner (January 2027)"
   ]
  },
  "miqat-dhul-hulayfah": {

@@ -2466,7 +2466,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       region: 'madinah', city: 'Madinah', categories: ['religious', 'heritage'],
       muslimSite: true, coords: [24.4767, 39.5970], 
       tagline: 'Small historic mosques at the site of the Battle of the Trench.',
-      overview: ['A group of small mosques on the western slopes of Mount Sal\'a, beside the large modern Al-Khandaq Mosque. The area marks where the Muslims dug a trench to defend Madinah.'],
+      overview: ['A group of small mosques on the western slopes of Mount Sal\'a, beside the large modern Al-Khandaq Mosque. The area marks where the Muslims dug a trench to defend Madinah.', "Salman Al-Farsi Mosque (مسجد سلمان الفارسي) stands at the foot of Mount Sela, about 40 m south of Al-Fath Mosque. It is small and built of dark stone. It carries the name of the companion whose idea it was to dig the trench."],
       history: [
         'In 627 CE (5 AH) a confederate army besieged Madinah. On the advice of Salman al-Farsi, the Muslims dug a trench (khandaq) across the open northern approach. After weeks of siege and a fierce storm, the attackers withdrew.',
         'The mosques stand where the Prophet ﷺ and his companions are said to have prayed and kept watch. They were first built of stone while Umar ibn Abd al-Aziz was governor of Madinah, about 706 to 712.',
@@ -2478,7 +2478,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       hours: { summary: 'Area open daily; mosques open for prayers', details: [], note: '' },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED)', road: 'About 4 km north-west of the Prophet\'s Mosque.', transport: 'Taxi or ziyarat tour.' },
-      bestTime: 'Morning', duration: '1 hour', dress: 'Modest clothes.', tips: ['Read the story of Al-Ahzab before visiting.']
+      bestTime: 'Morning', duration: '1 hour', dress: 'Modest clothes.', tips: ['Read the story of Al-Ahzab before visiting.', "Some photos on map apps under the name Salman Al-Farsi Mosque show a different building, Al-Anbariya Mosque near the old railway station. Use the place beside Al-Fath Mosque.", "Roads and small mosques here are sometimes closed for maintenance. Look from outside if a door is locked."]
     },
     {
       id: 'hejaz-railway-museum', name: 'Hejaz Railway Museum, Madinah', nativeName: 'متحف سكة حديد الحجاز',
