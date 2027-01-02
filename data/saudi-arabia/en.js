@@ -10636,22 +10636,24 @@ TG.registerCountry('saudi-arabia', 'en', {
       tagline: 'Where the Prophet ﷺ signed a treaty that opened the way for Islam\'s peaceful spread.',
       overview: [
         'Al-Hudaybiyah, in the Al-Shumaisi area of Bahrah Governorate just outside the boundary of the sacred area around Makkah, is the site of one of the most consequential events in early Islamic history: the Treaty of Hudaybiyyah, signed in 6 AH (628 CE).',
-        'The site preserves a historic mosque and an ancient well associated with the episode, and sits on the edge of the Haram boundary — marked here by one of several boundary mosques around Makkah.'
+        'Visitors today see a modern mosque on the old Jeddah to Makkah road, about 22 km west of the Grand Mosque. Behind it are old stone walls without a roof, inside a fence. An old well linked with the story is also in the area. The edge of the Haram is close by, and the mosque stands outside it.'
       ],
       history: [
         'In 628 CE, the Prophet Muhammad ﷺ led some 1,400 companions from Madinah intending to perform Umrah, but was stopped by the Quraysh of Makkah at Hudaybiyyah. After tense negotiations, a ten-year truce was agreed — on terms that initially seemed unfavourable to the Muslims but ultimately allowed Islam to spread rapidly through the Arabian Peninsula over the following two years.',
         'The companions famously pledged personal loyalty to the Prophet ﷺ at Hudaybiyyah under a tree, an event known as the Pledge of Ridwan, commemorated in the Qur\'an (Surah Al-Fath). The treaty was broken by the Quraysh two years later, providing the pretext for the conquest of Makkah in 630 CE.',
-        'The well at the site is traditionally associated with a reported miracle during the episode, and the mosque built here marks the location where the treaty negotiations and pledge are believed to have taken place.',
-        'The present name, Al-Shumaisi, is said to come from a man of that name who dug a well here. Historians do not agree about the mosque that visitors see today. Dr Fawaz Al-Dahhas of Umm Al-Qura University told Al Bayan that it was built near the site in the Saudi period, and that the original mosque was taken down and its place lost.'
+        'Sahih al-Bukhari tells that the well of Hudaybiyah ran dry, and that water came back after the Prophet ﷺ rinsed his mouth and poured the water into it. It is not certain that the old well seen today is the same one. The place of the tree is not known either: companions who came back later could not find it.',
+        'The present name, Al-Shumaisi, is said to come from a man of that name who dug a well here. Historians do not agree about the mosque that visitors see today. Dr Fawaz Al-Dahhas of Umm Al-Qura University told Al Bayan that it was built near the site in the Saudi period, and that the original mosque was taken down and its place lost.',
+        'An older small mosque, known as the Mosque of the Tree, once stood here. Ibrahim Rifat Pasha saw a stone in it that dated a building to 1250 AH (1834 to 1835). Makkah newspaper reported in 2015 that it was pulled down around 1399 AH (1979), built again, and then removed before anyone prayed in it. The present mosque was built later beside the road.',
+        'Many guides call the walls behind the mosque the old mosque of Hudaybiyah, but this is disputed. Dr Al-Dahhas and Othman Al-Barakati, whose family once governed Al-Shumaisi, told Makkah newspaper that they are the remains of a guard post on the old Hajj road, about 200 to 250 years old. Al-Barakati said that guards there blew whistles to tell the next post that a caravan was coming.'
       ],
       religious: ['The Treaty of Hudaybiyyah and the Pledge of Ridwan are turning points in the Seerah, illustrating patience and strategic restraint; the Qur\'anic chapter Al-Fath ("The Victory") was revealed in connection with this episode, and many pilgrims visit the site to reflect on its significance.'],
-      highlights: ['Historic mosque marking the treaty site', 'Ancient well linked to the episode', 'Direct connection to the Qur\'anic chapter Al-Fath', 'One of the Haram boundary markers around Makkah'],
-      hours: { summary: 'Open daily, outside prayer times for sightseeing', details: [], note: '' },
+      highlights: ['Modern mosque near the place of the treaty', 'Ancient well linked to the episode', 'Direct connection to the Qur\'anic chapter Al-Fath', 'Old stone walls behind the mosque'],
+      hours: { summary: 'Open daily, outside prayer times for sightseeing', details: [], note: 'Google Maps lists the mosque as open 24 hours (January 2027). Please do not disturb people who are praying.' },
       tickets: { required: false, price: 'Free', how: ['No ticket needed.'], links: [] },
       gettingThere: { airport: 'King Abdulaziz International (JED), Jeddah', road: 'Al-Shumaisi area, Bahrah Governorate, on the Jeddah–Makkah corridor.', transport: 'Car or taxi; often combined with Haramain ziyarat tours.' },
       bestTime: 'Morning', duration: '45 minutes',
       dress: 'Modest clothing.',
-      tips: ['A meaningful stop for pilgrims travelling between Jeddah and Makkah.']
+      tips: ['A meaningful stop for pilgrims travelling between Jeddah and Makkah.', 'The old walls are fenced. Look at them from outside and do not take soil or stones.', 'The mosque is outside the Haram boundary, so some people staying in Makkah put on ihram here for Umrah.']
     },
     {
       id: 'al-shuaibah-historic-port', name: 'Historic Al-Shuaibah Port', nativeName: 'ميناء الشعيبة التاريخي',
