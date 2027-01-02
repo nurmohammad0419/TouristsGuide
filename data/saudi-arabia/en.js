@@ -17153,7 +17153,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       highlights: ["Nabataean stores and caravan lodgings", "Ruined hilltop town above Wadi Aynuna", "View to the Red Sea"],
       hours: {"summary": "No published hours; go in daylight", "details": [], "note": "This is an open archaeological site in the NEOM area. Access can change, so ask locally first."},
       tickets: {"required": false, "price": "Not published", "how": ["We found no ticket for this place. Ask locally about current access."], "links": []},
-      gettingThere: {"airport": "NEOM Bay Airport", "road": "In Wadi Aynuna, about 3 km inland from Al-Khuraybah, north of Sharma. The map pin marks the area of the trading post.", "transport": "Car."},
+      gettingThere: {"airport": "NEOM Bay Airport", "road": "In Wadi Aynuna, about 3 km inland from Al-Khuraybah, north of Sharma. The map pin marks the trading post. The ruined hilltop town is about 300 m to the north-east, at 28.0891210, 35.1854891.", "transport": "Car."},
       bestTime: "October – April",
       duration: "1 hour",
       dress: "Sturdy shoes and sun protection.",
