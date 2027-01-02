@@ -8465,6 +8465,57 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   }
  ],
+ "madyan-countryside-resort": [
+  {
+   "src": "assets/photos/madyan-countryside-resort/1.webp",
+   "thumb": "assets/photos/madyan-countryside-resort/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/madyan-countryside-resort/2.webp",
+   "thumb": "assets/photos/madyan-countryside-resort/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/madyan-countryside-resort/3.webp",
+   "thumb": "assets/photos/madyan-countryside-resort/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/madyan-countryside-resort/4.webp",
+   "thumb": "assets/photos/madyan-countryside-resort/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/madyan-countryside-resort/5.webp",
+   "thumb": "assets/photos/madyan-countryside-resort/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/madyan-countryside-resort/6.webp",
+   "thumb": "assets/photos/madyan-countryside-resort/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/madyan-countryside-resort/7.webp",
+   "thumb": "assets/photos/madyan-countryside-resort/7-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
  "duba-corniche": [
   {
    "src": "assets/photos/duba-corniche/1.webp",

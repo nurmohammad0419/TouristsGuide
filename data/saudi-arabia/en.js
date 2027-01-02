@@ -6269,7 +6269,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       religious: null,
       highlights: ["Feeding farm animals and birds", "Arabian horses and riding lessons", "Raised wooden seats with a sea view", "Farm honey, milk and butter"],
       hours: {"summary": "Afternoon to about 8 pm", "details": [], "note": "These times are from social media posts. Some say 2 pm and some 3:30 pm for the opening, so check with the farm before you go."},
-      tickets: {"required": true, "price": "About SAR 10–15, as visitors reported", "how": ["Pay at the farm. Visitors say children under 4 enter free, and that horse riding, the bird area and fish feeding cost extra."], "links": []},
+      tickets: {"required": false, "price": "About SAR 10–15, as visitors reported", "how": ["Pay at the farm. Visitors say children under 4 enter free, and that horse riding, the bird area and fish feeding cost extra."], "links": []},
       gettingThere: {"airport": "King Fahd International (DMM)", "road": "On the east coast of Tarout Island, near Al-Ramlah Al-Bayda beach, in Qatif Governorate. The map pin is approximate.", "transport": "Car or taxi."},
       bestTime: "November – March",
       duration: "1–2 hours",
@@ -10178,6 +10178,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Stay outside the railing — the shaft is deep and parts of it have collapsed.', 'Combine with the Madyan Shuaib tombs on the same visit.']
     },
     {
+      id: "madyan-countryside-resort", name: "Madyan Countryside Resort, Al-Bad'", nativeName: "منتجع مدين الريفي",
+      region: "tabuk", city: "Al-Bad'", categories: ["nature", "heritage"],
+      coords: [28.4722219, 34.9508052],
+      tagline: "Palm gardens, old trucks, painted carriages and Arabian oryx near Al-Bad'.",
+      overview: ["Madyan Countryside Resort is a green farm resort on the road from Al-Bad' to Maqna. Date palms stand around wide lawns with seats. Along the garden wall there is a row of old American pickup trucks, and two painted horse carriages with leather seats stand under the trees.", "There is also a small animal area. The site owner photographed a white Arabian oryx and a blackbuck antelope with twisted horns here. Visitors describe a café, a restaurant, cottages, hotel rooms, a stable and a riding arena."],
+      history: ["The resort is modern. The earliest visitor videos we found are from early 2025, and we found no published opening date. A tourism society from Tabuk also included it on a tour of the region's sights.", "Its name comes from Madyan, the ancient land around the Al-Bad' oasis. The rock-cut tombs of Madyan Shuaib are about 5 km away in a straight line."],
+      religious: null,
+      highlights: ["Row of old American pickup trucks", "Painted horse carriages", "Arabian oryx and blackbuck", "Date palms and lawns"],
+      hours: {"summary": "Hours not published", "details": [], "note": "We found no visiting hours. A booking guide lists hotel check-in from 12 noon. Contact the resort before a day visit."},
+      tickets: {"required": "partial", "price": "Ask the resort", "how": ["We found no published entry fee for day visitors. Rooms and cottages are booked separately."], "links": []},
+      gettingThere: {"airport": "NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)", "road": "On the Al-Bad' to Maqna road, just west of Al-Bad' town in Tabuk Province.", "transport": "Car."},
+      bestTime: "October – April",
+      duration: "1–2 hours",
+      dress: "Modest clothes.",
+      tips: ["Combine it with Madyan Shuaib and the beaches of Maqna.", "Do not put your hands through the animal fences.", "Ask before you climb on the old trucks or carriages."]
+    },
+    {
       id: 'al-usaifir-al-bad', name: 'Al-Usaifir Archaeological Site, Al-Bad\'', nativeName: 'موقع الأصيفر الأثري',
       region: 'tabuk', city: 'Al-Bad\'', categories: ['archaeology', 'heritage'],
       coords: [28.4830, 35.0060],
@@ -11528,12 +11545,15 @@ TG.registerCountry('saudi-arabia', 'en', {
       tagline: 'Three stone-and-juniper mountain villages of the Sarawat highlands.',
       overview: [
         'Bani Saad, in Maysan Governorate, preserves a cluster of traditional Sarawat mountain villages built in the distinctive local style: dry-stone walls combined with "arar" (juniper) timber, designed to withstand the steep, damp highland terrain.',
-        'Al-Kalada, around 600 years old and the largest of the three, includes two defensive forts and a mosque; Laghab and Al-Ghadran (in the Jedarah area) are smaller settlements built in the same architectural tradition, together illustrating the layered, terraced village planning typical of this part of the Hijaz highlands.'
+        'Al-Kalada, around 600 years old and the largest of the three, includes two defensive forts and a mosque; Laghab and Al-Ghadran (in the Jedarah area) are smaller settlements built in the same architectural tradition, together illustrating the layered, terraced village planning typical of this part of the Hijaz highlands.',
+        'A fourth group of old stone houses stands beside the modern town of Bani Saad, about 6 km north-east of Al-Kalada. Google Maps calls it Bani Saad Old Settlements (القرى), at 20.9502, 40.8120. Its walls are built of stones without mortar, and one small window is decorated with white stones set on black.'
       ],
       history: [
         'Villages across the Sarawat range developed a shared architectural response to their environment — steep slopes, seasonal rain and the need for defence — using local stone and juniper wood rather than imported materials, giving the region a visually distinct and highly durable vernacular style.',
         'Al-Kalada\'s long occupation, continuous enough to require two forts and a mosque, suggests it held a more central role within its cluster of villages than its smaller neighbours.',
-        'Bani Saad is one of the six centres of Maysan, about 190 km east of Makkah. Only 28,765 people live in the whole governorate, one of the smallest numbers in Makkah Province.'
+        'Bani Saad is one of the six centres of Maysan, about 190 km east of Makkah. Only 28,765 people live in the whole governorate, one of the smallest numbers in Makkah Province.',
+        'The area is named after the Bani Saad tribe. Many people believe Halimah al-Sadiyyah, who nursed the Prophet Muhammad ﷺ as a child, lived here. Researchers do not agree: some place the land of her people north of Taif or east of Makkah.',
+        'Okaz newspaper reported rock drawings and early Arabic inscriptions near the village of Al-Dhuwaibat in Bani Saad. One of them is dated to the first century of Islam. The paper also said that rain and floods have damaged many of the old forts.'
       ],
       highlights: ['Al-Kalada village — about 600 years old, with two forts and a mosque', 'Laghab archaeological village', 'Al-Ghadran heritage village, Jedarah area', 'Traditional Sarawat stone-and-juniper architecture'],
       hours: { summary: 'Open villages, daylight hours', details: [], note: '' },
@@ -11541,7 +11561,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       gettingThere: { airport: 'Taif Regional Airport (TIF) or Abha Regional Airport (AHB)', road: 'Bani Saad area, Maysan Governorate.', transport: 'Car recommended, with some walking between villages.' },
       bestTime: 'Cooler months', duration: '1.5–2 hours for all three',
       dress: 'Casual, sturdy shoes.',
-      tips: ['Start at Al-Kalada, the largest and most complete of the three villages, before visiting the smaller sites.']
+      tips: ['Start at Al-Kalada, the largest and most complete of the three villages, before visiting the smaller sites.', 'Stay on the paths. The old walls are loose, so do not climb them or enter damaged rooms.']
     },
     {
       id: 'asfah-archaeological-village', name: 'Asfah Archaeological Village (Jabal Bathrah)', nativeName: 'قرية أصفة الأثرية (جبل بثرة)',
