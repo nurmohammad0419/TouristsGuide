@@ -10461,7 +10461,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       religious: null,
       highlights: ["Row of old American pickup trucks", "Painted horse carriages", "Arabian oryx and blackbuck", "Date palms and lawns"],
       hours: {"summary": "Hours not published", "details": [], "note": "We found no visiting hours. A booking guide lists hotel check-in from 12 noon. Contact the resort before a day visit."},
-      tickets: {"required": "partial", "price": "Ask the resort", "how": ["We found no published entry fee for day visitors. Rooms and cottages are booked separately."], "links": []},
+      tickets: {"required": false, "price": "SAR 10 per ticket", "how": ["A visitor paid SAR 10 for one ticket (January 2027). Rooms and cottages are booked separately."], "links": []},
       gettingThere: {"airport": "NEOM Bay Airport (NUM) or Tabuk Regional Airport (TUU)", "road": "On the Al-Bad' to Maqna road, just west of Al-Bad' town in Tabuk Province.", "transport": "Car."},
       bestTime: "October – April",
       duration: "1–2 hours",
