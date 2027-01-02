@@ -8370,6 +8370,101 @@ TG.registerMedia('saudi-arabia', { spots: {
    "page": ""
   }
  ],
+ "north-duba-corniche": [
+  {
+   "src": "assets/photos/north-duba-corniche/1.webp",
+   "thumb": "assets/photos/north-duba-corniche/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/north-duba-corniche/2.webp",
+   "thumb": "assets/photos/north-duba-corniche/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/north-duba-corniche/3.webp",
+   "thumb": "assets/photos/north-duba-corniche/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/north-duba-corniche/4.webp",
+   "thumb": "assets/photos/north-duba-corniche/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/north-duba-corniche/5.webp",
+   "thumb": "assets/photos/north-duba-corniche/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/north-duba-corniche/6.webp",
+   "thumb": "assets/photos/north-duba-corniche/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
+ "duba-fish-market": [
+  {
+   "src": "assets/photos/duba-fish-market/1.webp",
+   "thumb": "assets/photos/duba-fish-market/1-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-fish-market/2.webp",
+   "thumb": "assets/photos/duba-fish-market/2-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-fish-market/3.webp",
+   "thumb": "assets/photos/duba-fish-market/3-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-fish-market/4.webp",
+   "thumb": "assets/photos/duba-fish-market/4-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-fish-market/5.webp",
+   "thumb": "assets/photos/duba-fish-market/5-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-fish-market/6.webp",
+   "thumb": "assets/photos/duba-fish-market/6-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  },
+  {
+   "src": "assets/photos/duba-fish-market/7.webp",
+   "thumb": "assets/photos/duba-fish-market/7-sm.webp",
+   "credit": "Shared by site owner",
+   "license": "",
+   "page": ""
+  }
+ ],
  "duba-corniche": [
   {
    "src": "assets/photos/duba-corniche/1.webp",
