@@ -2694,7 +2694,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       tagline: 'Site of the first major battle in Islamic history.',
       overview: [
         'The town of Badr lies about 150 km south-west of Madinah. Visitors can see the battlefield plain, the Martyrs of Badr cemetery and Al-Areesh Mosque, which marks the spot where the Prophet Muhammad ﷺ built a palm-frond shelter (the "areesh") to direct the battle and pray.',
-        'The Qur\'an\'s account of the battle (Surah Al-Anfal 8:42) names the plain\'s two edges: Al-Udwah Al-Dunya, the nearer valley slope toward Madinah where the Muslim army camped, and Al-Udwah Al-Quswa, the farther slope toward Makkah where the Quraysh force made camp before the fighting. North-west of the battlefield, the sandy rise of Jabal Al-Mala\'ikah ("Mount of Angels") is remembered in historical accounts as the place from which angels were described as descending to support the Muslim ranks.'
+        'The Qur\'an\'s account of the battle (Surah Al-Anfal 8:42) names the plain\'s two edges: Al-Udwah Al-Dunya, the nearer valley slope toward Madinah where the Muslim army camped, and Al-Udwah Al-Quswa, the farther slope toward Makkah where the Quraysh force made camp before the fighting. North-west of the battlefield, the sandy rise of Jabal Al-Mala\'ikah ("Mount of Angels") is remembered in historical accounts as the place from which angels were described as descending to support the Muslim ranks.', "The Martyrs of Badr cemetery (مقبرة شهداء بدر) is an open, stony field with a wall around it. You see it from outside. Close to it is a memorial with the names of the men who were killed."
       ],
       history: [
         'Badr was a halt with wells on the caravan road between Makkah and Syria. Early in 624 the Muslims of Madinah set out to meet a rich Quraysh caravan led by Abu Sufyan. He heard of it, took another road and sent to Makkah for help, and an army came out.',
@@ -2705,10 +2705,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       religious: ['The Qur\'an calls the day of Badr Yawm al-Furqan, "the Day of Criterion" (Al-Anfal 8:41). The 14 Muslim martyrs of Badr are honoured, and the companions who fought at Badr hold a special status.'],
       highlights: ['Martyrs of Badr cemetery', 'Al-Areesh Mosque', 'Al-Udwah Al-Dunya & Al-Udwah Al-Quswa', 'Jabal Al-Mala\'ikah (Mount of Angels)', 'Battlefield plain'],
-      hours: { summary: 'Daytime', details: [], note: '' },
+      hours: { summary: 'Daytime', details: [], note: "Google Maps listed the cemetery as open 24 hours (2 January 2027)." },
       tickets: { required: false, price: 'Free', how: ['No booking.'], links: [] },
       gettingThere: { airport: 'Prince Mohammad bin Abdulaziz (MED)', road: 'About 2 hours from Madinah.', transport: 'Car or ziyarat tour.' },
-      bestTime: 'October – March', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Visit in Ramadan to reflect on the anniversary.']
+      bestTime: 'October – March', duration: '1–2 hours', dress: 'Modest clothes.', tips: ['Visit in Ramadan to reflect on the anniversary.', "Stand quietly at the cemetery and do not climb the wall."]
     },
     {
       id: 'jabal-al-malaika', name: 'Jabal Al-Malaika (Mount of Angels), Badr', nativeName: 'جبل الملائكة',
