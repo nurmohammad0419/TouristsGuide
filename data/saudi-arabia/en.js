@@ -699,6 +699,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Walk here from Quba Mosque. Visitors say it takes about 5 minutes.", "The floor is in the sun at midday, so come in the morning or late afternoon."]
     },
     {
+      id: "al-ihn-well-al-yusayrah", name: "Al-Ihn Well (Al-Yusayrah)", nativeName: "بئر العِهن (اليُسيرة)",
+      region: "madinah", city: "Madinah", categories: ["religious", "heritage"], muslimSite: true,
+      coords: [24.438003, 39.629632],
+      tagline: "An old well cut into the rock in the palm farms of Al-Awali.",
+      overview: ["Al-Ihn Well (بئر العهن) is in Al-Awali, a little more than 1 km east of Quba Mosque. It is cut into the rock and lined with black stone. Next to it are palm trees and the ruins of a stone building.", "Recent visitors say that the place is closed for restoration, so you may only see it from outside."],
+      history: ["The well watered a garden of Banu Umayyah, a clan of the Ansar who had their homes here. Later it belonged to a family descended from Umar ibn Al-Khattab. Today the well and its garden are an endowment of the Al-Barzanji family.", "The historian Al-Samhudi listed it among the old wells of Madinah. He thought that it is the same well that older books call Al-Yusayrah."],
+      religious: ["It is told that the Prophet ﷺ stopped at a well called Al-Asirah, which means the difficult one. He changed its name to Al-Yusayrah, the easy one, and made wudu with its water. That it was this well is the view of historians and is not certain.", "Visiting the well is not a part of Hajj or Umrah."],
+      highlights: ["Well cut into the rock", "Ruins of a stone building", "Palm garden"],
+      hours: {"summary": "Check before you go", "details": [], "note": "Google Maps listed it as open until midnight (2 January 2027), but reviews there say it is closed for restoration."},
+      tickets: {"required": false, "price": "Free, as far as we found", "how": ["We found no ticket for this place."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "In Al-Awali, about 4 km south-east of the Prophet's Mosque.", "transport": "Taxi or ride-hailing."},
+      bestTime: "November – March",
+      duration: "15–20 minutes",
+      dress: "Modest clothing required.",
+      tips: ["See it on the same trip as Quba Mosque and Al-Faqir Well."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
