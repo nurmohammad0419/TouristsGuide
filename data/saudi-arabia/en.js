@@ -650,7 +650,7 @@ TG.registerCountry('saudi-arabia', 'en', {
     {
       id: "al-faqir-well-salman-al-farsi", name: "Al-Faqir Well (Well of Salman Al-Farsi)", nativeName: "بئر الفُقير (بئر سلمان الفارسي)",
       region: "madinah", city: "Madinah", categories: ["religious", "heritage"], muslimSite: true,
-      coords: [24.446590, 39.631553],
+      coords: [24.4446639, 39.6326657],
       tagline: "A very old well among date palms, linked to the freedom of Salman Al-Farsi.",
       overview: ["Al-Faqir Well (بئر الفُقير) is about 3 km south-east of the Prophet's Mosque, beside an orchard of date palms. It is also called the Well of Salman Al-Farsi. The Madinah Region Development Authority restored it, and it opened again to visitors in March 2024.", "A visitor centre tells the story of the well and of Salman with a film room and touch screens. Visitors say that the show is free and that you can taste the well water. The palm garden itself is usually seen from outside."],
       history: ["The well is from before Islam. Its name comes from an Arabic word for the holes dug to plant young palms.", "Salman came from Persia in search of the true faith and was sold into slavery. He worked in an orchard in Madinah. To be free he had to plant 300 palms and pay 40 uqiyah of gold."],
@@ -658,7 +658,7 @@ TG.registerCountry('saudi-arabia', 'en', {
       highlights: ["Restored old well", "Visitor centre with a film about Salman", "Date palm orchard"],
       hours: {"summary": "Sat – Thu 9 am – 5 pm; Fri 9 am – 12 noon and 2:30 – 5 pm", "details": [], "note": "From Visit Madinah. Google Maps showed the same 9 am to 5 pm on 2 January 2027."},
       tickets: {"required": false, "price": "Free, as visitors report", "how": ["You can also book a tour on the visitor centre's website."], "links": []},
-      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "About 3 km south-east of the Prophet's Mosque, off the Hijrah Road. The map pin marks Salman's orchard and is approximate.", "transport": "Taxi or ride-hailing."},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "In Al-Awali, about 3 km south-east of the Prophet's Mosque.", "transport": "Taxi or ride-hailing."},
       bestTime: "November – March",
       duration: "20–30 minutes",
       dress: "Modest clothing required.",
