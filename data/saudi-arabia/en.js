@@ -563,6 +563,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Wear strong shoes and do not climb on the walls. The stones can be loose.", "The palm farms around it are private. Ask before you go in.", "Do not mix it up with Quba Fort, a different fort near Quba Mosque."]
     },
     {
+      id: "kaab-bin-al-ashraf-fort", name: "Fort of Ka'b bin Al-Ashraf", nativeName: "حصن كعب بن الأشرف",
+      region: "madinah", city: "Madinah", categories: ["heritage"],
+      coords: [24.4187210, 39.6335351],
+      tagline: "Ruins of a large stone fort from before Islam, on a rocky rise south of Madinah.",
+      overview: ["This fort (حصن كعب بن الأشرف) is a square ruin of dark volcanic stone in the south-east of Madinah, on the way to the Wadi Buthan dam. It is about 3 km from Quba Mosque. Do not expect a full castle: what you see are foundations, low walls, fallen stones and the remains of towers.", "A Madinah guide gives its size as 33 by 33 metres. It had one gate on the west side, eight towers, rooms along the inside walls and an open yard in the middle. The walls are about one metre thick and still stand up to 4 metres high in places. Some of the stones are 140 cm long."],
+      history: ["The Heritage Commission's sign dates the fort to the time before Islam and the first years of Islam. It says some of the towers may have been rebuilt in later Islamic times.", "It is named after Ka'b bin Al-Ashraf, a rich poet. His father was from the Nabhan clan of the Tayy tribe. His mother was from Banu Nadir, a Jewish tribe of Madinah, and he became one of its leaders. Muslim sources say that after the Battle of Badr in 624 he went to Makkah and urged Quraysh to fight the Muslims again, which broke the agreement of Madinah. He was killed near his fort in 3 AH by a group led by Muhammad ibn Maslamah. The account is in Sahih al-Bukhari and Sahih Muslim.", "Banu Nadir left Madinah in 4 AH (625) after a siege. The sign links this fort to that event. They were allowed to take what they could carry, but not their weapons."],
+      religious: null,
+      highlights: ["Square fort on a rocky rise", "Walls of very large volcanic stones", "Remains of the towers", "Heritage Commission sign in Arabic"],
+      hours: {"summary": "Until about 8 pm", "details": [], "note": "The closing time is from Google Maps (2 January 2027). Go in daylight. We could not confirm if you can always go inside."},
+      tickets: {"required": false, "price": "Free, as far as we found", "how": ["We found no ticket for this place."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "South-east of Madinah, on the way to the Wadi Buthan dam, about 6 km from the Prophet's Mosque. Visitors say the last part is an unpaved road.", "transport": "Car. A taxi driver may need the map pin."},
+      bestTime: "November – March",
+      duration: "20–30 minutes",
+      dress: "Modest clothing required.",
+      tips: ["Wear strong shoes. The ground is rough and full of loose stones.", "The site is protected by law. Do not move stones, write on them or climb the walls.", "It is not suitable for wheelchairs."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
