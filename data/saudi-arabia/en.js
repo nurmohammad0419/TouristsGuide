@@ -750,6 +750,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Bring water. Visitors advise it.", "Search for the Arabic name بئر أهاب on your map."]
     },
     {
+      id: "old-al-hanakiyah", name: "Old Al-Hanakiyah", nativeName: "الحناكية القديمة",
+      region: "madinah", city: "Al-Hanakiyah", categories: ["heritage"],
+      coords: [24.897349, 40.514990],
+      tagline: "Old mud houses beside a wide valley, on the road from Madinah to Qassim.",
+      overview: ["Al-Hanakiyah is a town about 100 km north-east of Madinah. Its old part has empty houses of mud and stone with pointed arches, small windows and beautiful shapes around some doors. Many walls are broken.", "The old Qal'ah Mosque stands in the same historic quarter and has been renewed. After rain there can be water in the valley, and families come for picnics."],
+      history: ["The old name of this place was Batn Nakhl, the valley of palms. It was a stop on the pilgrim road from Iraq to Madinah. In the 9th century the writer Ibn Rustah described it as a busy place with many palms, fields and wells.", "The Ottomans had a fort here. In 1228 AH (1813) the army of the First Saudi State fought an Ottoman force around it and won.", "The people of the town built the Qal'ah Mosque together more than 100 years ago. It was first named after the local leader Hamad ibn Sumayhah. The Prince Mohammed bin Salman Project for Developing Historical Mosques has enlarged it, and it now holds 171 people."],
+      religious: null,
+      highlights: ["Old mud houses", "Decorated doorways", "Qal'ah Mosque", "Wadi Al-Hanakiyah"],
+      hours: {"summary": "Daylight hours", "details": [], "note": "We found no official hours. Google Maps gives none."},
+      tickets: {"required": false, "price": "Free, as far as we found", "how": ["We found no ticket for this place."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "About 100 km north-east of Madinah on the Qassim road. The old houses are just north of the town.", "transport": "Car."},
+      bestTime: "November – March",
+      duration: "1 hour",
+      dress: "Modest clothing required.",
+      tips: ["Do not go inside the old houses. The walls and roofs can fall.", "Stay out of the valley when it rains. Floods come fast."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
