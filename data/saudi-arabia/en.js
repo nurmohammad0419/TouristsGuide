@@ -682,6 +682,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["There are two Alamoudi museums, one in Makkah and one in Madinah. Check that your map shows the Madinah one.", "See it on the same trip as Uhud."]
     },
     {
+      id: "bani-unayf-mosque-musabbih", name: "Bani Unayf Mosque (Masjid Musabbih)", nativeName: "مسجد بني أُنيف (مسجد مُصبِّح)",
+      region: "madinah", city: "Madinah", categories: ["religious", "heritage"], muslimSite: true,
+      coords: [24.435840, 39.615479],
+      tagline: "A small mosque of black lava stone with no roof, a short walk from Quba Mosque.",
+      overview: ["Bani Unayf Mosque is about 500 m south-west of Quba Mosque, beside palm farms. People in Madinah also call it Masjid Musabbih (مسجد مصبح). It is small, open to the sky and built of black lava stone in the old Madinah style.", "The mosque was restored in 1442 AH (2020 to 2021). New paths, plants and stone arches make it a calm place to stop."],
+      history: ["Banu Unayf were a small clan from the tribe of Bali. They lived near Quba as allies of Banu Amr ibn Awf. The mosque carries their name.", "Old historians of Madinah such as Al-Matari, Al-Fayruzabadi and Al-Samhudi wrote about it. One account says that Umar ibn Abd Al-Aziz built the mosque. It fell into ruin more than once.", "The name Musabbih comes from the Arabic word for morning. Some say that the Prophet ﷺ prayed the dawn prayer here on the day of the Hijrah. Others tell it differently, and one researcher says that the name is a mistake."],
+      religious: ["It is told that the Prophet ﷺ used to visit a sick young companion here, Talha ibn Al-Bara, and that he prayed at this spot."],
+      highlights: ["Black lava stone walls", "Open to the sky", "Quiet garden paths"],
+      hours: {"summary": "Until about 9:30 pm", "details": [], "note": "The closing time is from Google Maps (2 January 2027). Visit Saudi lists it as open all day."},
+      tickets: {"required": false, "price": "Free", "how": ["No ticket needed."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "About 500 m south-west of Quba Mosque, near the Hijrah Road.", "transport": "Taxi or walk."},
+      bestTime: "November – March",
+      duration: "15–20 minutes",
+      dress: "Modest clothing required.",
+      tips: ["Walk here from Quba Mosque. Visitors say it takes about 5 minutes.", "The floor is in the sun at midday, so come in the morning or late afternoon."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
