@@ -580,6 +580,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Wear strong shoes. The ground is rough and full of loose stones.", "The site is protected by law. Do not move stones, write on them or climb the walls.", "It is not suitable for wheelchairs."]
     },
     {
+      id: "cave-of-bani-haram", name: "Cave of Bani Haram (Cave of Prostration)", nativeName: "كهف بني حرام (غار السجدة)",
+      region: "madinah", city: "Madinah", categories: ["religious", "heritage"], muslimSite: true,
+      coords: [24.4742295, 39.5988176],
+      tagline: "A small cave on Mount Sela, linked to the Battle of the Trench.",
+      overview: ["This small cave is on the western side of Mount Sela (جبل سلع), a rocky hill north-west of the Prophet's Mosque. It is above Bani Haram Mosque and a short drive from the Seven Mosques. Many people also call it the Cave of Prostration (غار السجدة).", "The path up is steep bare rock. From near the cave you look out over the western part of the city."],
+      history: ["Bani Haram were a clan of the Ansar who lived in the valley below this hill. In 5 AH (627) an army from Makkah and its allies came to attack Madinah, and the Muslims dug a trench to stop it. Their camp was beside Mount Sela.", "Books on the history of Madinah say that the Prophet ﷺ spent nights in this cave during the siege. They also mention a spring close by, and say that the caliph Umar ibn Abd al-Aziz put up a building there. That building is gone."],
+      religious: ["The name Cave of Prostration comes from a report recorded by al-Tabarani. Mu'adh ibn Jabal looked for the Prophet ﷺ and found him here in a very long prostration. He told Mu'adh that Jibril had brought him a promise from Allah: \"We will not grieve you about your community.\" We could not confirm how strong scholars consider this report.", "Visiting the cave is not a part of Hajj or Umrah."],
+      highlights: ["Small cave in the dark rock", "View over western Madinah", "Bani Haram Mosque at the foot of the hill"],
+      hours: {"summary": "Open 24 hours", "details": [], "note": "The hours are from Google Maps (2 January 2027). Some visitors found a fence around the hill. If it is closed, look from below."},
+      tickets: {"required": false, "price": "Free", "how": ["No ticket needed."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "About 1.5 km north-west of the Prophet's Mosque. Start from Bani Haram Mosque at the foot of the hill.", "transport": "Taxi or ride-hailing."},
+      bestTime: "November – March",
+      duration: "20–30 minutes",
+      dress: "Modest clothing required.",
+      tips: ["Wear strong shoes with a good grip. The climb is short but rocky.", "Go in the early morning or late afternoon, and carry water.", "Do not climb over or through a fence."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
