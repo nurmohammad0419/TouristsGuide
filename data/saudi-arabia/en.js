@@ -2634,10 +2634,10 @@ TG.registerCountry('saudi-arabia', 'en', {
       ],
       religious: null,
       highlights: ['Lion Tombs', 'Ongoing excavations', 'Jabal Ikmah inscriptions'],
-      hours: { summary: 'Guided tours, typically daytime', details: [], note: 'Book in advance.' },
-      tickets: { required: true, price: 'Paid tour (price varies)', how: ['Book on the Experience AlUla website or app.'], links: [{ label: 'Experience AlUla', url: 'https://www.experiencealula.com' }] },
+      hours: { summary: 'Guided tours, typically daytime', details: [], note: "Book in advance. Visitors say that tickets may not be sold at the site. Google Maps showed Jabal Ikmah opening at 8 am (2 January 2027)." },
+      tickets: { required: true, price: 'From SAR 60 per person', how: ['Book on the Experience AlUla website or app.'], links: [{ label: 'Experience AlUla', url: 'https://www.experiencealula.com' }] },
       gettingThere: { airport: 'AlUla International (ULH)', road: 'A few kilometres north of AlUla Old Town.', transport: 'Car or AlUla shuttle.' },
-      bestTime: 'October – March', duration: '2–3 hours', dress: 'Hat and walking shoes.', tips: ['Combine with Hegra on the same day.']
+      bestTime: 'October – March', duration: '2–3 hours', dress: 'Hat and walking shoes.', tips: ['Combine with Hegra on the same day.', "Park free at Winter Park. A coach takes you from there to Dadan and then to Jabal Ikmah.", "At Dadan, use the binoculars at the viewpoint to see the lion tombs high on the cliff.", "Visitors like the rock-carving workshop at Jabal Ikmah, where you can cut your name in an ancient script. Some also recommend evening tours. Ask if they are running on your date."]
     },
     {
       id: 'khaybar', name: 'Khaybar Oasis & Fortress', nativeName: 'خيبر',
