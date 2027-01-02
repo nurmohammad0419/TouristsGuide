@@ -665,6 +665,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Do not confuse it with Salman Al-Farsi Mosque, which is at the Seven Mosques on the other side of the city.", "Show a driver the Arabic name: بئر الفقير."]
     },
     {
+      id: "alamoudi-museum-madinah", name: "Alamoudi Museum, Madinah", nativeName: "متحف أبوبكر العمودي بالمدينة المنورة",
+      region: "madinah", city: "Madinah", categories: ["heritage"],
+      coords: [24.493446, 39.610758],
+      tagline: "A private museum of old Hejaz life where you can dress up for photos.",
+      overview: ["Alamoudi Museum is a private heritage museum in a mud-style building north of the Prophet's Mosque, on the way to Uhud. It shows brass coffee pots, incense burners, old clothes, photographs and things people used at home in the past.", "You can try on traditional clothes and take photos. Ask the staff first. It is an easy stop for families."],
+      history: ["Abu Bakr Alamoudi, a collector, built his first museum in Makkah in 1422 AH (about 2001) and opened it to visitors in 1436 AH (about 2015). That one has more than 15,000 pieces, some over 150 years old. This Madinah branch is the second. The museum's account announced its opening in March 2023."],
+      religious: null,
+      highlights: ["Brass coffee pots and incense burners", "Traditional clothes to try on", "Old household objects"],
+      hours: {"summary": "Sat – Thu 8 am – 9 pm; Fri 1 – 9 pm", "details": [], "note": "Google Maps showed a closing time of 9 pm (2 January 2027). The Almunawarah website says 10:30 pm."},
+      tickets: {"required": false, "price": "About SAR 3", "how": ["Pay at the door."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "About 3 km north of the Prophet's Mosque, near Al-Dira' Mosque (مسجد الدرع), on the way to Uhud.", "transport": "Taxi or ride-hailing."},
+      bestTime: "November – March",
+      duration: "1 hour",
+      dress: "Modest clothing required.",
+      tips: ["There are two Alamoudi museums, one in Makkah and one in Madinah. Check that your map shows the Madinah one.", "See it on the same trip as Uhud."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
