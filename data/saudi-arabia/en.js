@@ -17126,6 +17126,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Combine with Al-Wajh Old Town and Castle.']
     },
     {
+      id: "al-wajh-castle", name: "Al-Wajh Castle (Al-Souq Castle)", nativeName: "قلعة الوجه (قلعة السوق)",
+      region: "tabuk", city: "Al-Wajh", categories: ["heritage"],
+      coords: [26.2272393, 36.4587115],
+      tagline: "A restored stone fort on the height above the old market and harbour.",
+      overview: ["Al-Wajh Castle stands on high ground in the old town, above the old market and the harbour. People also call it Al-Souq Castle (the market castle) or Al-Balda Castle (the town castle).", "It is a rectangular stone building. The gate is in the west wall and leads to a yard with rooms around it, and a watchtower stands at the western corner. The walls and the gate are easy to see and photograph from the street."],
+      history: ["Most sources say that the castle was built in 1276 AH (1859–1860), in the late Ottoman period. Some give 1875 instead. Soldiers here guarded the town and watched over the port and the market.", "Later the police of Al-Wajh used the building, and after them the Border Guard used it as a store.", "The national tourism and heritage commission restored it and planned a museum inside. Some guides say the museum is ready, while others say it is still being prepared."],
+      religious: null,
+      highlights: ["Stone walls and wooden gate", "Watchtower at the western corner", "Old market and harbour below"],
+      hours: {"summary": "Outside at any time; museum hours not confirmed", "details": [], "note": "Google Maps showed it as open 24 hours in January 2027, which may not be true for the inside. Ask locally before you plan a museum visit."},
+      tickets: {"required": false, "price": "Not published", "how": ["Seeing it from outside is free. We found no published price for the museum."], "links": []},
+      gettingThere: {"airport": "Al-Wajh (EJH)", "road": "In the old town of Al-Wajh, above the old market.", "transport": "Taxi."},
+      bestTime: "October – April",
+      duration: "20–30 minutes",
+      dress: "Modest clothes.",
+      tips: ["Combine it with a walk through Al-Wajh Old Town, where there are houses with carved wooden balconies.", "Do not confuse it with Al-Zurayb Castle, an older pilgrim fort inland from the town."]
+    },
+    {
       id: 'al-wajh-historic-mosques', name: 'Historic Mosques of Al-Wajh (Al-Ashraf & Al-Badiwi)', nativeName: 'مسجد الأشراف ومسجد البديوي',
       region: 'tabuk', city: 'Al-Wajh', categories: ['religious', 'heritage'],
       coords: [26.2261, 36.4586],
