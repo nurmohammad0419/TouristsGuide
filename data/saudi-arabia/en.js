@@ -17331,6 +17331,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ['Best suited to visitors with a strong interest in archaeology.']
     },
     {
+      id: "old-emirate-palace-umluj", name: "Old Emirate Palace, Umluj", nativeName: "قصر الإمارة القديم بأملج",
+      region: "tabuk", city: "Umluj", categories: ["heritage"],
+      coords: [25.023462, 37.265062],
+      tagline: "A white palace like a small fort, near the old harbour of Umluj.",
+      overview: ["The Old Emirate Palace stands in Al-Balad, the old quarter of Umluj, just north of the harbour. It looks like a small fort, with white walls, arched windows and carved wooden balconies called rawashin.", "People in Umluj also knew it as the Sharif's Palace. Visitors say the yard can be open while the rooms inside are locked, and that the upper floor can be off limits. Plan a short visit."],
+      history: ["The Ottoman government ordered the first building in 1304 AH (1886–1887) as a seat for the governor and his soldiers. One account says that it measured 30 by 25 metres and was built of black volcanic stone brought from the old site of Al-Hawra, north of the town.", "The same account says that Italian warships destroyed the fort in 1336 AH (1917–1918). Sharif Faisal ibn Hussein then asked the people of Umluj to build it again, with builders from Jeddah and in the style of the Red Sea coast.", "It was repaired in 1375 AH (1955–1956), when rooms and a second floor were added, and it became the seat of the local emirate. The offices moved to a new building in 1395 AH (1975). This may be why some guides give 1953 or 1954 as the date of the palace."],
+      religious: null,
+      highlights: ["White walls and carved wooden balconies", "Fort-like gate and battlements", "Old quarter and harbour close by"],
+      hours: {"summary": "Outside at any time; inside is not certain", "details": [], "note": "Google Maps showed it as open 24 hours in January 2027. We found no official hours for the inside."},
+      tickets: {"required": false, "price": "Not published", "how": ["We found no ticket for this place. A visitor wrote that names are recorded at the entrance."], "links": []},
+      gettingThere: {"airport": "Al-Wajh (EJH) or Red Sea International (RSI)", "road": "In Al-Balad, the old quarter of Umluj, just north of the harbour.", "transport": "Taxi."},
+      bestTime: "October – April",
+      duration: "20–30 minutes",
+      dress: "Modest clothes.",
+      tips: ["Go in the late afternoon, when the light on the white walls is soft.", "Walk to the old market and the harbour on the same trip."]
+    },
+    {
       id: 'umluj-museums', name: 'Museums of Umluj (Al Manakhah Heritage Museum & Umluj Museum)', nativeName: 'متحف المناخة ومتحف أملج',
       region: 'tabuk', city: 'Umluj', categories: ['heritage'],
       approx: true, coords: [25.0540, 37.2680],
