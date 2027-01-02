@@ -478,6 +478,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       dress: 'Modest clothing, comfortable shoes for the hill.', tips: ['Many hotels offer combined "ziyarat" tours: Uhud, Quba and the Seven Mosques.', 'Bring water and a hat — little shade on the hill.']
     },
     {
+      id: "masjid-al-fash", name: "Masjid Al-Fash, Mount Uhud", nativeName: "مسجد الفسح",
+      region: "madinah", city: "Madinah", categories: ["religious", "heritage"], muslimSite: true,
+      coords: [24.509989, 39.612851],
+      tagline: "A small black stone mosque at the foot of Mount Uhud, linked to the Prophet's ﷺ prayer after the battle.",
+      overview: ["Masjid Al-Fash, also called Masjid Uhud, is a tiny old mosque right against Mount Uhud, north of the martyrs' cemetery. Only low walls of black stone remain on three sides, about one metre high. The prayer niche is faced with red brick. The inside is about 6 by 4 metres.", "In a recent restoration the site got a wooden roof, a floor of small natural stones, stone paving around it, seats and information boards by the Heritage Commission."],
+      history: ["The Battle of Uhud took place here in 3 AH (625). The early historian Ibn Shabbah records from Rafi ibn Khadij that the Prophet ﷺ prayed in the small mosque at Uhud, in the ravine called Shi'b al-Jirar.", "Later historians of Madinah, such as Al-Matari and Al-Samhudi, say he prayed Zuhr and Asr at this spot after the fighting ended. Ibn Hisham reports that on the day of Uhud he prayed Zuhr sitting because of his wounds, and the Muslims behind him also prayed sitting.", "Historian Dr Fuad Al-Maghamsi says it was one of the places marked when Umar ibn Abd al-Aziz ordered a record of where the Prophet ﷺ had prayed in Madinah. The mosque has been repaired several times since. The latest work was done under King Salman, and the Saudi Press Agency described it in March 2025.", "The name is often linked to the Quran verse about making room in gatherings (58:11), which some say was revealed here. Writers report this only as a saying."],
+      religious: ["There is a cave in the mountain above the mosque, and many people say the Prophet ﷺ rested in it. Al-Matari, who died in 741 AH, wrote that this is not correct and that no reliable report supports it.", "Visiting this mosque is not a part of Hajj or Umrah."],
+      highlights: ["Old walls of black stone", "Prayer niche in red brick", "Wooden roof with lanterns", "Mount Uhud right behind it"],
+      hours: {"summary": "Open historic site", "details": [], "note": "We found no official opening hours. Go in daylight."},
+      tickets: {"required": false, "price": "Free", "how": ["No ticket needed."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "At the foot of Mount Uhud, about 700 m north of Sayyid al-Shuhada Mosque and the martyrs' cemetery, and about 5 km from the Prophet's Mosque.", "transport": "Taxi or ride-hailing."},
+      bestTime: "Early morning, October – March",
+      duration: "20–30 minutes",
+      dress: "Modest clothing required.",
+      tips: ["Visit it together with the martyrs' cemetery and the Archers' Hill.", "Do not climb to the cave. The rock is steep.", "Do not confuse it with Masjid Al-Fath at the Seven Mosques."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
@@ -6241,6 +6258,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tickets: { required: false, price: 'Free if accessible', how: ['Confirm current access locally.'], links: [] },
       gettingThere: { airport: 'King Fahd International (DMM)', road: 'Qatif.', transport: 'Taxi or ride-hailing.' },
       bestTime: 'November – March', duration: '30 minutes', dress: 'Modest clothes.', tips: ['Restored in 2025 and opened for special periods; check the Heritage Commission for current visiting times.']
+    },
+    {
+      id: "al-jamaan-farm-tarout", name: "Al-Jamaan Farm, Tarout Island", nativeName: "مزرعة الجمعان",
+      region: "eastern", city: "Qatif", categories: ["nature"],
+      coords: [26.56791, 50.08283],
+      tagline: "A family farm by the sea with a small zoo, horses and mangrove views.",
+      overview: ["Al-Jamaan Farm is a country farm on the east side of Tarout Island, right across from the sea. Children can feed goats, cows, ducks, geese and birds, and see monkeys and parrots. A recent visitor video also lists white peacocks, llamas, deer, an ostrich, raccoons, meerkats and turtles.", "The farm has a stable with Arabian horses and riding lessons for all ages. There are seats under the trees, a traditional heritage room and a raised wooden platform that looks over the mangroves and the sea."],
+      history: ["The farm is more than 40 years old. Its owner, Hassan Jamaan from Tarout Island, has loved horses since he was 19.", "In 2019 he began to turn it into a visitor farm. Al-Qatif Today newspaper called it the first farm of this kind on the island. It also sells its own milk, butter, honey and seasonal crops.", "Community events are held here too, such as National Day in September 2025 and a market run by more than 35 children in October 2025."],
+      religious: null,
+      highlights: ["Feeding farm animals and birds", "Arabian horses and riding lessons", "Raised wooden seats with a sea view", "Farm honey, milk and butter"],
+      hours: {"summary": "Afternoon to about 8 pm", "details": [], "note": "These times are from social media posts. Some say 2 pm and some 3:30 pm for the opening, so check with the farm before you go."},
+      tickets: {"required": true, "price": "About SAR 10–15, as visitors reported", "how": ["Pay at the farm. Visitors say children under 4 enter free, and that horse riding, the bird area and fish feeding cost extra."], "links": []},
+      gettingThere: {"airport": "King Fahd International (DMM)", "road": "On the east coast of Tarout Island, near Al-Ramlah Al-Bayda beach, in Qatif Governorate. The map pin is approximate.", "transport": "Car or taxi."},
+      bestTime: "November – March",
+      duration: "1–2 hours",
+      dress: "Modest clothing.",
+      tips: ["Ask the staff before you feed an animal, and watch small children near the horses.", "Some posts call it Al Ajman Park. The sign at the gate says Al Jamaan Farm.", "Combine it with Tarout Castle and Darin on the same island."]
     },
     {
       id: 'al-khidr-mosque-tarout', name: 'Al-Khidr Mosque, Tarout Island', nativeName: 'مسجد الخضر',
