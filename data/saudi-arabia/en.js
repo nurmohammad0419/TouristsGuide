@@ -546,6 +546,23 @@ TG.registerCountry('saudi-arabia', 'en', {
       tips: ["Do not look for an open well. Look for the circle and the tall sign.", "Ethiq Well, a short walk to the west, still has water."]
     },
     {
+      id: "bani-waqif-fort", name: "Bani Waqif Fort", nativeName: "حصن بني واقف",
+      region: "madinah", city: "Madinah", categories: ["heritage"],
+      coords: [24.4359678, 39.6199403],
+      tagline: "Old stone fort among date palms, about 500 m from Quba Mosque.",
+      overview: ["Bani Waqif Fort (حصن بني واقف) is a ruin of old stone walls about 500 m south-east of Quba Mosque. It stands between houses and palm farms. The walls enclose a long courtyard that had four entrances. Part of the fort has fallen down.", "It is a quiet stop for people who like history. From here you can see Jabal Ayr, the long mountain at the southern edge of Madinah."],
+      history: ["Before Islam, Madinah was not one town. It was a group of small settlements among palm groves, and each clan had its own fort for protection. This one is named after Bani Waqif, a clan of the Aws. The Aws were one of the two main tribes of the Ansar, who welcomed the Prophet ﷺ.", "The historian Al-Samhudi mentions the fort. The exact date it was built is not known. A Madinah researcher says the Ottomans later repaired it and used it as an army post, so some of the walls may be from that time.", "In January 2017 the press reported that the fort was neglected and that waste was dumped in it. The Saudi tourism and heritage commission said then that it was registered as a national heritage site and would be protected."],
+      religious: ["Books on the history of Madinah say that the Prophet ﷺ prayed in the mosque of Bani Waqif. This comes from historians, not from a well-known authentic hadith.", "Hilal ibn Umayyah, one of the three companions whose repentance is told in the Quran (At-Tawbah 9:118), was from Bani Waqif."],
+      highlights: ["Old stone walls", "Date palms around the fort", "View of Jabal Ayr"],
+      hours: {"summary": "Open 24 hours", "details": [], "note": "The hours are from Google Maps (2 January 2027). Go in daylight."},
+      tickets: {"required": false, "price": "Free, as far as we found", "how": ["We found no ticket for this place."], "links": []},
+      gettingThere: {"airport": "Prince Mohammad bin Abdulaziz International (MED)", "road": "About 500 m south-east of Quba Mosque, in the Asba area. In 2017 there was no paved road to the fort, so use the map pin.", "transport": "Taxi or ride-hailing."},
+      bestTime: "November – March",
+      duration: "15–20 minutes",
+      dress: "Modest clothing required.",
+      tips: ["Wear strong shoes and do not climb on the walls. The stones can be loose.", "The palm farms around it are private. Ask before you go in.", "Do not mix it up with Quba Fort, a different fort near Quba Mosque."]
+    },
+    {
       id: 'uhud-eye', name: 'Uhud Eye Viewpoint, Mount Uhud', nativeName: 'مطل جبل أحد',
       region: 'madinah', city: 'Madinah', categories: ['nature', 'modern'],
       coords: [24.52374, 39.61817],
